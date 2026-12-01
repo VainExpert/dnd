@@ -1,35 +1,3 @@
-const PAGES = [
-  ["Start", "Startseite", "content/home.md"],
-
-  ["Regeln", "Regelübersicht", "content/rules/index.md"],
-  ["Regeln", "Hausregeln & Tischkonventionen", "content/rules/house-rules/index.md"],
-  ["Regeln", "Gegenstands- & Herstellungsregeln", "content/rules/treasure-crafting/index.md"],
-  ["Regeln", "Reise- & Freizeitregeln", "content/rules/travel-downtime/index.md"],
-  ["Regeln", "Charakteroptionen", "content/rules/character-options/index.md"],
-  ["Regeln", "Kampfregeln", "content/rules/combat.md"],
-  ["Regeln", "Zauberregeln", "content/rules/spells.md"],
-  ["Regeln", "Statuseffekte", "content/rules/status-effects.md"],
-
-  ["Kern", "Spiele am Tisch", "content/rules/house-rules/games.md"],
-  ["Kern", "Sicherheitswerkzeuge & Erwartungen", "content/safety/index.md"],
-
-  ["Welt", "Lore-Übersicht", "content/lore/index.md"],
-  ["Welt", "Online-Kampagne", "content/lore/online-kampagne/index.md"],
-  ["Welt", "Hauptkampagne", "content/lore/hauptkampagne/index.md"],
-  ["Welt", "GM", "content/lore/gm/index.md"],
-  ["Welt", "Geteiltes Wissen", "content/lore/geteiltes-wissen/index.md"],
-  ["Welt", "Ortsverzeichnis", "content/lore/geteiltes-wissen/gazetteer.md"],
-  ["Welt", "Länder", "content/lore/geteiltes-wissen/country.md"],
-  ["Welt", "Religionen", "content/lore/geteiltes-wissen/religion.md"],
-
-  ["Handouts", "Handout-Übersicht", "content/handouts/index.md"],
-  ["Handouts", "Briefe / Requisitentexte", "content/handouts/briefe.md"],
-  ["Handouts", "Pamphlets", "content/handouts/pamphlets.md"],
-  ["Handouts", "Rätsel", "content/handouts/puzzles.md"],
-
-  ["Rückblicke", "Archiv der Sitzungsrückblicke", "content/recaps/index.md"],
-];
-
 const contentEl = document.getElementById("content");
 const searchEl = document.getElementById("search");
 
@@ -80,11 +48,11 @@ function normalizeInlineKind(kind) {
 
 function sanitizeMarkdownHref(url) {
   const value = String(url ?? "").trim();
-  if (!value) return null;
-  if (/^(https?:|mailto:|#|\/|\.\.?(?:\/|$))/i.test(value)) return value;
-  if (/^[a-z][a-z0-9+.-]*:/i.test(value)) return null;
-  if (/^[^\s<>"']+$/i.test(value)) return value;
-  return null;
+  if (!value || /[\u0000-\u001f\u007f-\u009f]/.test(value)) return null;
+  try {
+    const protocol = new URL(value, "https://dnd.invalid/").protocol;
+    return ["http:", "https:", "mailto:"].includes(protocol) ? value : null;
+  } catch { return null; }
 }
 
 function normalizeContentPath(path) {
@@ -100,7 +68,10 @@ function normalizeContentPath(path) {
 function resolveMarkdownHref(url, currentPath = "") {
   const href = sanitizeMarkdownHref(url);
   if (!href) return null;
-  if (href.startsWith("#") || /^(https?:|mailto:|\/)/i.test(href)) return href;
+  if (href.startsWith("#")) {
+    return currentPath ? `#${encodeURIComponent(`${currentPath}${href}`)}` : href;
+  }
+  if (/^(https?:|mailto:|\/)/i.test(href)) return href;
 
   const [targetPath, fragment = ""] = href.split("#", 2);
   const baseDir = String(currentPath || "").replaceAll("\\", "/").replace(/\/[^/]*$/, "");
@@ -265,6 +236,9 @@ async function getInlineReferenceStore(kind) {
       const basename = value.split("/").pop();
       addLookupKeys(store.filesByKey, value, value);
       addLookupKeys(store.filesByKey, basename, value);
+    }
+    for (const [alias, file] of Object.entries(payload?.aliases || {})) {
+      if (files.includes(file)) addLookupKeys(store.filesByKey, alias, file);
     }
   } catch (error) {
     console.warn(`Inline-Lookups fuer ${normalizedKind} konnten nicht geladen werden.`, error);
@@ -590,14 +564,16 @@ function simpleMarkdown(md, currentPath = "", { lookups = {} } = {}) {
 }
 
 async function loadPage(path) {
+  if (window.DND_PUBLICATION && !window.DND_PUBLICATION.contentFiles.includes(path)) {
+    return "<h1>Nicht gefunden</h1><p>Diese Seite ist nicht veröffentlicht.</p>";
+  }
   const res = await fetch(path, { cache: "no-cache" });
   if (!res.ok) {
-    contentEl.innerHTML = `<h1>Nicht gefunden</h1><p><code>${escapeHtml(path)}</code> konnte nicht geladen werden.</p>`;
-    return;
+    return `<h1>Nicht gefunden</h1><p><code>${escapeHtml(path)}</code> konnte nicht geladen werden.</p>`;
   }
   const md = await res.text();
   const lookups = await loadInlineReferenceLookups(md);
-  contentEl.innerHTML = simpleMarkdown(md, path, { lookups });
+  return simpleMarkdown(md, path, { lookups });
 }
 
 function getActivePathFromHash() {
@@ -606,33 +582,99 @@ function getActivePathFromHash() {
   try { return decodeURIComponent(h); } catch { return "content/home.md"; }
 }
 
-function wireRouting() {
-  async function onRoute() {
-    const active = getActivePathFromHash();
-    const [path, fragment = ""] = active.split("#", 2);
-    renderNav(path);
-    await loadPage(path);
-    if (fragment) {
-      const target = document.getElementById(fragment);
-      if (target) target.scrollIntoView({ block: "start" });
+// Only the newest user action may commit a page, search result, error or scroll.
+let viewRevision = 0;
+let searchIndexRequest;
+let searchIndex;
+
+function renderHomeCodex(existingHtml) {
+  const homeDocument = document.createElement("template");
+  homeDocument.innerHTML = existingHtml;
+  const introduction = { nodes: [] };
+  const sections = [];
+  let section = introduction;
+  let welcomeTitle = "Willkommen";
+  let welcomeId = "willkommen";
+  for (const node of homeDocument.content.children) {
+    if (node.tagName === "H1" && section === introduction) {
+      welcomeTitle = node.textContent;
+      welcomeId = node.id || welcomeId;
+    } else if (node.tagName === "H2") {
+      section = { title: node.textContent, id: node.id, nodes: [] };
+      sections.push(section);
+    } else {
+      section.nodes.push(node);
     }
   }
-  window.addEventListener("hashchange", onRoute);
-  onRoute();
+  const quickAccess = sections.find(entry => entry.title === "Schnellzugriff");
+  const shortcutDetails = {
+    "Hausregeln": ["§", "Die Regeln an unserem Spieltisch."],
+    "Sicherheitswerkzeuge": ["♧", "Gemeinsam sicher und entspannt spielen."],
+    "Charakteroptionen": ["✧", "Möglichkeiten für deinen nächsten Helden."],
+    "Kampagnen": ["⚑", "Welten, Geschichten und gemeinsame Abenteuer."],
+    "Sitzungsrückblicke": ["◷", "Erinnerungen an eure bisherigen Reisen."]
+  };
+  const shortcuts = quickAccess ? quickAccess.nodes.flatMap(node => [...node.querySelectorAll("li a")]) : [];
+  const introductionHtml = introduction.nodes.map(node => node.outerHTML).join("\n")
+    || "<p>Entdecke Magie, begegne Legenden und rüste dich für neue Wege. Das Wissen deiner Kampagne an einem Ort.</p>";
+  const emblem = path => `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="60" cy="60" r="52" opacity=".25"/><circle cx="60" cy="60" r="46" opacity=".3" stroke-dasharray="1 7"/><path d="${path}"/></svg>`;
+  const doors = [
+    { title:"Zauberbuch", small:"Die arkanen Künste", text:"Zaubertricks, Rituale und mächtige Magie. Jede Wirkung, jede Komponente, jede Regel.", href:"pages/zauber/spells.html", icon:emblem("M22 30q20-9 38 2v48q-18-11-38-2zm76 0q-20-9-38 2v48q18-11 38-2zM60 32v48M29 43l22-1m18 1 22-1") },
+    { title:"Bestiarium", small:"Wesen & Legenden", text:"Entdecke die Kreaturen deiner Welt, ihre Fähigkeiten und die Geschichten hinter ihnen.", href:"pages/bestiarium/bestiary.html", icon:emblem("m24 88 12-23-9-28 22 10 13-23 7 17 19-9-6 22 17 8-17 14-20-2-5 21-14-7zM61 57l14 1M38 68l15-4") },
+    { title:"Schatzkammer", small:"Ausrüstung & Artefakte", text:"Vom ersten Langschwert bis zum legendären Artefakt. Finde, was dein Abenteuer braucht.", href:"pages/items/items.html", icon:emblem("M25 56V43q0-17 18-17h34q18 0 18 17v13zM25 56h70v40H25zM38 28v28m44-28v28M53 51h14v17H53z") }
+  ];
+  const tools = [
+    ["⚄","Würfel werfen","pages/werkzeuge/dice.html"],
+    ["⚔","Kampf vorbereiten","pages/werkzeuge/combat-tracker.html"],
+    ["◇","Karten erkunden","pages/maps.html"],
+    ["✧","Charakteroptionen","pages/charakteroptionen/options.html"]
+  ];
+  const permitted = href => !window.DND_PUBLICATION || window.DND_PUBLICATION.pageFiles.includes(href);
+  return `<section class="hero" id="${escapeHtml(welcomeId)}" aria-label="Willkommen im Abenteuerkodex"><div class="hero-copy"><span class="section-eyebrow">${escapeHtml(welcomeTitle === "Willkommen" ? "Willkommen im Abenteuerkodex" : welcomeTitle)}</span><h1>Dein nächstes<br> Abenteuer beginnt hier.</h1><div class="hero-intro">${introductionHtml}</div><div class="hero-actions"><a class="codex-button" href="pages/zauber/spells.html">Sammlungen entdecken <span aria-hidden="true">→</span></a><a class="codex-button secondary" href="#content/recaps/index.md">Zur Kampagnenchronik</a></div></div></section>
+    ${shortcuts.length ? `<section class="home-section" aria-labelledby="${escapeHtml(quickAccess.id || "schnellzugriff")}"><div class="home-section-heading"><h2 id="${escapeHtml(quickAccess.id || "schnellzugriff")}">${escapeHtml(quickAccess.title)}</h2><span>Deine Kampagne griffbereit</span></div><div class="home-shortcuts">${shortcuts.map(link => {
+      const [icon, description] = shortcutDetails[link.textContent] || ["◇", "Kampagnenwissen entdecken."];
+      return `<a class="home-shortcut" href="${escapeHtml(link.getAttribute("href"))}"><span class="shortcut-emblem" aria-hidden="true">${icon}</span><span class="shortcut-copy"><strong>${link.innerHTML}</strong><span>${escapeHtml(description)}</span></span><span class="shortcut-arrow" aria-hidden="true">↗</span></a>`;
+    }).join("")}</div></section>` : ""}
+    <div class="home-section-heading"><h2>Wissen für deine Reise</h2><span>Wähle eine Sammlung</span></div>
+    <div class="collection-doors">${doors.filter(door => permitted(door.href)).map(door => `<a class="collection-door" href="${door.href}"><div class="door-illustration">${door.icon}</div><div class="door-copy"><small>${door.small}</small><h3>${door.title}</h3><p>${door.text}</p><strong>Sammlung öffnen <span aria-hidden="true">↗</span></strong></div></a>`).join("")}</div>
+    <div class="home-section-heading"><h2>Bereit für den Spieltisch</h2><span>Deine Werkzeuge griffbereit</span></div>
+    <div class="home-tools">${tools.filter(([, , href]) => permitted(href)).map(([icon,label,href]) => `<a class="home-tool" href="${href}"><span aria-hidden="true">${icon}</span>${label}</a>`).join("")}</div>
+    ${sections.filter(entry => !["Schnellzugriff", "Sammlungen"].includes(entry.title)).map(entry => `<section class="home-section"><div class="home-section-heading"><h2 id="${escapeHtml(entry.id)}">${escapeHtml(entry.title)}</h2></div>${entry.nodes.map(node => node.outerHTML).join("\n")}</section>`).join("")}`;
 }
 
-async function buildSearchIndex() {
-  const docs = [];
-  for (const [, title, path] of PAGES) {
-    try {
-      const [fetchPath] = path.split("#", 1);
-      const t = await fetch(fetchPath).then(r => r.ok ? r.text() : "");
-      docs.push({ title, path, text: (t || "").toLowerCase() });
-    } catch {
-      docs.push({ title, path, text: "" });
-    }
+async function onRoute() {
+  searchEl.value = "";
+  const revision = ++viewRevision;
+  const [path, fragment = ""] = getActivePathFromHash().split("#", 2);
+  renderNav();
+  contentEl.innerHTML = "<p>Seite wird geladen...</p>";
+  try {
+    const html = await loadPage(path);
+    if (revision !== viewRevision) return;
+    contentEl.innerHTML = path === "content/home.md" ? renderHomeCodex(html) : html;
+    if (fragment) document.getElementById(fragment)?.scrollIntoView({ block: "start" });
+  } catch {
+    if (revision === viewRevision) contentEl.innerHTML = `<h1>Nicht gefunden</h1><p><code>${escapeHtml(path)}</code> konnte nicht geladen werden.</p>`;
   }
-  return docs;
+}
+
+function buildSearchIndex() {
+  if (!searchIndexRequest) {
+    searchIndexRequest = (async () => {
+      const response = await fetch("data/search-index.json", { cache: "no-cache" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const manifest = await response.json();
+      if (manifest.version !== 1 || !Array.isArray(manifest.pages)) throw new Error("Ungültiger Suchindex");
+      searchIndex = manifest.pages
+        .filter(page => !window.DND_PUBLICATION || window.DND_PUBLICATION.contentFiles.includes(page.path))
+        .map(page => ({ title: page.title, path: page.path, text: page.text.toLowerCase() }));
+      return searchIndex;
+    })().catch(error => {
+      searchIndexRequest = undefined;
+      throw error;
+    });
+  }
+  return searchIndexRequest;
 }
 
 function renderSearchResults(matches) {
@@ -649,17 +691,38 @@ function renderSearchResults(matches) {
   `;
 }
 
-(async function init(){
-  wireRouting();
+async function onSearch() {
+  const q = (searchEl.value || "").trim().toLowerCase();
+  if (!q) return onRoute();
+  const revision = ++viewRevision;
+  renderNav();
+  if (!searchIndex) contentEl.innerHTML = "<h1>Suche</h1><p>Suchindex wird geladen...</p>";
+  try {
+    const index = await buildSearchIndex();
+    if (revision !== viewRevision) return;
+    renderSearchResults(index.filter(d => d.title.toLowerCase().includes(q) || d.text.includes(q)).slice(0, 30));
+  } catch {
+    if (revision === viewRevision) contentEl.innerHTML = "<h1>Suche</h1><p>Suchindex konnte nicht geladen werden. Bitte erneut suchen.</p>";
+  }
+}
 
-  const index = await buildSearchIndex();
-  searchEl.addEventListener("input", (e) => {
-    const q = (e.target.value || "").trim().toLowerCase();
-    if (!q) return;
-    const matches = index
-      .filter(d => d.title.toLowerCase().includes(q) || d.text.includes(q))
-      .slice(0, 30);
-    renderNav(null);
-    renderSearchResults(matches);
-  });
-})();
+searchEl.addEventListener("input", onSearch);
+window.addEventListener("hashchange", onRoute);
+document.addEventListener("click", event => {
+  if (event.defaultPrevented) return;
+  const link = event.target.closest?.("a[href]");
+  if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey
+    || link.target === "_blank" || link.hasAttribute("download")) return;
+  const destination = new URL(link.href, location.href);
+  if (destination.origin !== location.origin || destination.pathname !== location.pathname
+    || destination.search !== location.search || !destination.hash) return;
+  searchEl.value = "";
+  if (destination.hash === location.hash) {
+    event.preventDefault();
+    onRoute();
+  } else {
+    ++viewRevision; // Invalidate pending work before the hashchange event arrives.
+  }
+});
+onRoute();
+buildSearchIndex().catch(() => {}); // Warm the index; input is already wired.

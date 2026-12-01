@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Spieler-Charakter</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
@@ -56,9 +56,9 @@
     </main>
   </div>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, normalizePc, renderRichText, renderRollExpressionHtml } from "../../lib.js?v=2026-04-27-hitdice-links";
+    import { escapeHtml, loadIndex, loadMany, normalizePc, renderRichText, renderRollExpressionHtml, safeContentUrl } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -67,7 +67,8 @@
     const pcs = (await loadMany("../../data/pcs", files)).map(normalizePc);
 
     function card(p){
-      const portrait = p.portrait ? `<img loading="lazy" decoding="async" src="${escapeHtml(p.portrait)}" alt="" style="width:100%; border-radius:12px; border:1px solid rgba(255,255,255,.08); margin-bottom:10px;" />` : "";
+      const portraitUrl = safeContentUrl(p.portrait, { image: true });
+      const portrait = portraitUrl ? `<img loading="lazy" decoding="async" src="${escapeHtml(portraitUrl)}" alt="" style="width:100%; border-radius:12px; border:1px solid rgba(255,255,255,.08); margin-bottom:10px;" />` : "";
       const subtitle = [p.race, p.class, p.subclass ? `(${p.subclass})` : null, p.level ? `Lv ${p.level}` : null].filter(Boolean).join(" • ");
       return `
         <div class="mini-card">

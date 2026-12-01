@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Zauber</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
@@ -20,9 +20,9 @@
     </div>
   </main>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, normalizeSpell, buildLookupIndex, renderRichText } from "../../lib.js";
+    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, renderCompleteRecord, renderRecordFields } from "../../lib.js?v=codex-20261008";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
@@ -35,13 +35,11 @@
       throw new Error("Fehlende Zauber-ID");
     }
 
-    const files = await loadIndex("../../data/spells/index.json");
-    const spells = (await loadMany("../../data/spells", files)).map(normalizeSpell);
-    const spellLookup = buildLookupIndex(spells);
-
-    const spell =
-      spells.find(s => (s.id || "").toLowerCase() === id.toLowerCase()) ||
-      spells.find(s => (s.name || "").toLowerCase() === id.toLowerCase());
+    const entries = await loadCollectionMetadata("../../data/spells");
+    const spellLookup = buildLookupIndex(entries);
+    const match = findEntity(entries, id);
+    const rawSpell = match ? await fetchJson(`../../data/spells/${match.sourceFile}`) : null;
+    const spell = rawSpell ? normalizeSpell(rawSpell) : null;
 
     if (!spell) {
       view.innerHTML = `<p>Zauber nicht gefunden: <code>${escapeHtml(id)}</code></p>`;
@@ -63,6 +61,8 @@
       : (spell.text ? `<div class="mini-box-text">${renderRichText(spell.text, { lookups: { spell: spellLookup } })}</div>` : "");
 
     view.innerHTML = `
+      ${renderEntityArtwork(spell, "spell", { detail:true })}
+      <span class="section-eyebrow">Das Zauberbuch · ${escapeHtml(levelLabel)}</span>
       <h1>${escapeHtml(spell.name)}</h1>
       <p class="muted">${escapeHtml(levelLabel)}${tags ? " • " + escapeHtml(tags) : ""}</p>
 
@@ -73,6 +73,7 @@
           ${spell.range ? `<div><b>Reichweite:</b> ${renderRichText(spell.range, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : ""}
           ${spell.components ? `<div><b>Komponenten:</b> ${renderRichText(spell.components, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : ""}
           ${spell.duration ? `<div><b>Dauer:</b> ${renderRichText(spell.duration, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : ""}
+          <div><b>Ritual:</b> ${spell.ritual ? "Ja" : "Nein"} · <b>Konzentration:</b> ${spell.concentration ? "Ja" : "Nein"}</div>
         </div>
       </div>
 
@@ -84,6 +85,8 @@
       ${(spell.classes && spell.classes.length) ? `<p class="muted" style="margin-top:12px;">
         <b>Klassen:</b> ${escapeHtml(spell.classes.join(", "))}
       </p>` : ""}
+      ${Object.keys(rawSpell).some(key => !["id","name","level","school","casting_time","time","range","components","duration","ritual","concentration","classes","text","html","description","description_html"].includes(key)) ? `<div class="mini-box"><div class="mini-box-title">Weitere Zauberangaben</div>${renderRecordFields(rawSpell, { includeEmpty:false, omit:["id","name","level","school","casting_time","time","range","components","duration","ritual","concentration","classes","text","html","description","description_html"], lookups:{spell:spellLookup} })}</div>` : ""}
+      ${renderCompleteRecord(rawSpell, { lookups:{spell:spellLookup} })}
     `;
   </script>
 </body>

@@ -51,19 +51,209 @@ function normalizeTableDice(rawDice){
   return text;
 }
 
-function parseTableDiceSpec(diceStr){
-  const match = String(diceStr ?? "").trim().match(/^(\d*)d(\d+|%)$/i);
-  if (!match) return null;
+const DICE_LIMITS = Object.freeze({
+  dice: 1000,
+  sides: 1000000,
+  expressionLength: 1024,
+  tokens: 100,
+  batchRolls: 100,
+  batchDice: 10000,
+  averageCombinations: 200000
+});
 
-  const count = match[1] ? Number(match[1]) : 1;
-  const sides = match[2] === "%" ? 100 : Number(match[2]);
-  if (!Number.isFinite(count) || !Number.isFinite(sides) || count < 1 || sides < 1) return null;
+export function diceLimits(){ return DICE_LIMITS; }
 
-  return { count, sides };
+function validateDiceSpec(spec){
+  if (!Number.isSafeInteger(spec.count) || spec.count < 1) {
+    throw new Error("Die Würfelanzahl muss eine positive ganze Zahl sein.");
+  }
+  if (!Number.isSafeInteger(spec.sides) || spec.sides < 1) {
+    throw new Error("Die Seitenzahl muss eine positive ganze Zahl sein.");
+  }
+  if (spec.count > DICE_LIMITS.dice || spec.sides > DICE_LIMITS.sides) {
+    throw new Error(`Maximal ${DICE_LIMITS.dice} Würfel mit jeweils ${DICE_LIMITS.sides} Seiten erlaubt.`);
+  }
+  if (spec.mode != null && (!["kh", "kl", "dh", "dl"].includes(spec.mode) ||
+      !Number.isSafeInteger(spec.keepDropN) || spec.keepDropN < 0)) {
+    throw new Error("Ungültige Keep/Drop-Angabe: erwartet wird eine nichtnegative ganze Zahl.");
+  }
 }
 
-function randomInt(min, max){
-  return Math.floor(Math.random() * (max - min + 1)) + min;
+export function parseDiceToken(token, { allowKeep = true } = {}){
+  const raw = String(token ?? "").trim().replace(/w/gi, "d");
+  if (raw.length > DICE_LIMITS.expressionLength) throw new Error("Würfelausdruck ist zu lang.");
+  const match = raw.match(/^(\d*)d(\d+|%)(?:(kh|kl|dh|dl)(\d+))?$/i);
+  if (!match || (!allowKeep && match[3])) throw new Error(`Ungültiger Würfelausdruck: ${raw}`);
+  const spec = {
+    count: match[1] ? Number(match[1]) : 1,
+    sides: match[2] === "%" ? 100 : Number(match[2]),
+    mode: match[3]?.toLowerCase() ?? null,
+    keepDropN: match[4] != null ? Number(match[4]) : null,
+    raw
+  };
+  validateDiceSpec(spec);
+  return spec;
+}
+
+export function keepDice(rolls, mode, keepDropN){
+  if (mode == null) return [...rolls];
+  if (!["kh", "kl", "dh", "dl"].includes(mode) || !Number.isSafeInteger(keepDropN) || keepDropN < 0) {
+    throw new Error("Ungültige Keep/Drop-Angabe.");
+  }
+  const n = Math.min(keepDropN, rolls.length);
+  const sorted = [...rolls].sort((a, b) => a - b);
+  if (mode === "kh") return n === 0 ? [] : sorted.slice(-n);
+  if (mode === "kl") return sorted.slice(0, n);
+  if (mode === "dh") return sorted.slice(0, sorted.length - n);
+  return sorted.slice(n);
+}
+
+export function rollDice(spec, { random = Math.random } = {}){
+  validateDiceSpec(spec);
+  const rolls = Array.from({ length: spec.count }, () => randomInt(1, spec.sides, random));
+  const kept = keepDice(rolls, spec.mode, spec.keepDropN);
+  return { rolls, kept, sum: kept.reduce((sum, value) => sum + value, 0) };
+}
+
+export function parseDiceExpression(expression){
+  const raw = String(expression ?? "");
+  if (raw.length > DICE_LIMITS.expressionLength) throw new Error(`Ausdruck zu lang (maximal ${DICE_LIMITS.expressionLength} Zeichen).`);
+  const text = raw.trim().replace(/\s+/g, "").replace(/w/gi, "d");
+  const tokens = [];
+  let diceCount = 0;
+  for (let index = 0; index < text.length;){
+    const rest = text.slice(index);
+    const dice = rest.match(/^\d*d(?:\d+|%)(?:(?:kh|kl|dh|dl)\d+)?/i);
+    const number = rest.match(/^\d+(?:\.\d+)?/);
+    if (dice){
+      const spec = parseDiceToken(dice[0]);
+      diceCount += spec.count;
+      tokens.push({ type: "dice", v: dice[0], spec });
+      index += dice[0].length;
+    } else if (number){
+      if (!Number.isFinite(Number(number[0]))) throw new Error("Zahl außerhalb des erlaubten Bereichs.");
+      tokens.push({ type: "num", v: number[0] });
+      index += number[0].length;
+    } else if ("+-*/()".includes(text[index])){
+      tokens.push({ type: "op", v: text[index++] });
+    } else {
+      throw new Error(`Ungültiges Zeichen im Würfelausdruck: ${text[index]}`);
+    }
+    if (tokens.length > DICE_LIMITS.tokens) throw new Error(`Maximal ${DICE_LIMITS.tokens} Teile pro Ausdruck erlaubt.`);
+    if (diceCount > DICE_LIMITS.dice) throw new Error(`Maximal ${DICE_LIMITS.dice} Würfel pro Ausdruck erlaubt.`);
+  }
+  const rpn = [];
+  const operators = [];
+  const precedence = { "+": 1, "-": 1, "*": 2, "/": 2 };
+  let needsOperand = true;
+  const invalid = () => { throw new Error("Ungültiger Würfelausdruck: Zahlen, Operatoren und Klammern prüfen."); };
+  for (const token of tokens){
+    if (token.type !== "op"){
+      if (!needsOperand) invalid();
+      rpn.push(token);
+      needsOperand = false;
+    } else if (token.v === "("){
+      if (!needsOperand) invalid();
+      operators.push(token.v);
+    } else if (token.v === ")"){
+      if (needsOperand) invalid();
+      while (operators.length && operators.at(-1) !== "(") rpn.push({ type: "op", v: operators.pop() });
+      if (operators.pop() !== "(") invalid();
+      needsOperand = false;
+    } else {
+      if (needsOperand) invalid();
+      while (operators.length && operators.at(-1) !== "(" && precedence[operators.at(-1)] >= precedence[token.v]) {
+        rpn.push({ type: "op", v: operators.pop() });
+      }
+      operators.push(token.v);
+      needsOperand = true;
+    }
+  }
+  if (needsOperand || operators.includes("(")) invalid();
+  while (operators.length) rpn.push({ type: "op", v: operators.pop() });
+  return { tokens, rpn, diceCount };
+}
+
+function evaluateDiceRPN(rpn, diceValue){
+  const stack = [];
+  for (const token of rpn){
+    if (token.type === "num") stack.push(Number(token.v));
+    else if (token.type === "dice") stack.push(diceValue(token));
+    else {
+      const right = stack.pop();
+      const left = stack.pop();
+      if (token.v === "/" && right === 0) throw new Error("Division durch null ist nicht erlaubt.");
+      const value = token.v === "+" ? left + right : token.v === "-" ? left - right : token.v === "*" ? left * right : left / right;
+      if (!Number.isFinite(value)) throw new Error("Ergebnis außerhalb des erlaubten Zahlenbereichs.");
+      stack.push(value);
+    }
+  }
+  return stack[0];
+}
+
+export function rollDiceExpression(expression, { random = Math.random } = {}){
+  // Validate the entire expression before drawing any dice or allocating rolls.
+  const { rpn } = parseDiceExpression(expression);
+  const breakdown = [];
+  const total = evaluateDiceRPN(rpn, token => {
+    const rolled = rollDice(token.spec, { random });
+    const kept = token.spec.mode ? ` -> [${rolled.kept.join(",")}]` : "";
+    breakdown.push(`${token.v.replace(/d/gi, "W")} = [${rolled.rolls.join(",")}]${kept} = ${rolled.sum}`);
+    return rolled.sum;
+  });
+  return { total, breakdown };
+}
+
+function keptDiceCount(spec){
+  if (!spec.mode) return spec.count;
+  const amount = Math.min(spec.keepDropN, spec.count);
+  return spec.mode.startsWith("k") ? amount : spec.count - amount;
+}
+
+function diceAverageCost(spec){
+  const kept = keptDiceCount(spec);
+  return kept === 0 || kept === spec.count || spec.sides === 1 ? 0 : Math.pow(spec.sides, spec.count);
+}
+
+function averageDice(spec){
+  const kept = keptDiceCount(spec);
+  if (kept === 0) return { average: 0, diceAverage: 0 };
+  const diceAverage = spec.count * (spec.sides + 1) / 2;
+  if (kept === spec.count) return { average: diceAverage, diceAverage };
+  if (spec.sides === 1) return { average: kept, diceAverage };
+  let total = 0;
+  const rolls = Array(spec.count).fill(1);
+  function walk(index){
+    if (index === rolls.length){
+      total += keepDice(rolls, spec.mode, spec.keepDropN).reduce((sum, value) => sum + value, 0);
+      return;
+    }
+    for (let value = 1; value <= spec.sides; value++){
+      rolls[index] = value;
+      walk(index + 1);
+    }
+  }
+  walk(0);
+  return { average: total / Math.pow(spec.sides, spec.count), diceAverage };
+}
+
+export function expectedDiceExpression(expression){
+  const { rpn } = parseDiceExpression(expression);
+  const cost = rpn.filter(token => token.type === "dice").reduce((sum, token) => sum + diceAverageCost(token.spec), 0);
+  if (cost > DICE_LIMITS.averageCombinations) throw new Error(`Keep/Drop-Berechnung zu groß (maximal ${DICE_LIMITS.averageCombinations} Kombinationen).`);
+  let diceAverage = 0;
+  const average = evaluateDiceRPN(rpn, token => {
+    const result = averageDice(token.spec);
+    diceAverage += result.diceAverage;
+    return result.average;
+  });
+  return { average, diceAverage };
+}
+
+function randomInt(min, max, random = Math.random){
+  const sample = random();
+  if (!Number.isFinite(sample) || sample < 0 || sample >= 1) throw new Error("Ungültiger Zufallswert.");
+  return Math.floor(sample * (max - min + 1)) + min;
 }
 
 function formatTableValue(value){
@@ -208,18 +398,20 @@ function getTablePartLabel(table, index){
   return `Teil ${index + 1}`;
 }
 
-function rollTableValue(table){
+function rollTableValue(table, dice, random){
   if (table.rangeEntries.length){
-    const dice = parseTableDiceSpec(table.dice);
     const max = Math.max(...table.rangeEntries.map(entry => entry.max));
-    const roll = dice ? randomInt(1, dice.count * dice.sides) : randomInt(1, max);
-    const hit = table.rangeEntries.find(entry => roll >= entry.min && roll <= entry.max) ?? table.rangeEntries[0];
-    return { roll, value: hit?.value ?? null };
+    const roll = rollDice(dice ?? { count: 1, sides: max }, { random }).sum;
+    const hit = table.rangeEntries.find(entry => roll >= entry.min && roll <= entry.max);
+    if (!hit) throw new Error(`Kein Tabelleneintrag für Wurf ${roll}${table.dice ? ` (${table.dice})` : ""}.`);
+    return { roll, value: hit.value };
   }
 
   if (table.entries.length){
-    const value = table.entries[randomInt(0, table.entries.length - 1)];
-    return { roll: null, value };
+    const roll = dice ? rollDice(dice, { random }).sum : null;
+    const index = roll == null ? randomInt(0, table.entries.length - 1, random) : roll - 1;
+    if (index >= table.entries.length) throw new Error(`Kein Tabelleneintrag für Wurf ${roll} (${table.dice}).`);
+    return { roll, value: table.entries[index] };
   }
 
   return { roll: null, value: null };
@@ -298,11 +490,27 @@ export function escapeHtml(s){
 
 const IS_LOCAL = location.hostname === "localhost" || location.hostname === "127.0.0.1";
 const FETCH_CACHE = IS_LOCAL ? "no-cache" : "force-cache"; // ✅ fast on Pages, fresh on local dev
+const JSON_REQUESTS = new Map();
+const COLLECTION_REQUESTS = new Map();
 
-async function fetchJson(url){
-  const r = await fetch(url, { cache: FETCH_CACHE });
-  if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
-  return r.json();
+function requestKey(url){
+  const resolved = new URL(url, globalThis.document?.baseURI || globalThis.location?.href || "http://localhost/");
+  resolved.hash = "";
+  return resolved.href;
+}
+
+export async function fetchJson(url){
+  const key = requestKey(url);
+  if (!JSON_REQUESTS.has(key)) {
+    const request = (async () => {
+      const r = await fetch(url, { cache: FETCH_CACHE });
+      if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
+      return r.json();
+    })().finally(() => JSON_REQUESTS.delete(key));
+    JSON_REQUESTS.set(key, request);
+  }
+  // Keep only pending requests: later reads revalidate locally, and errors can retry.
+  return JSON_REQUESTS.get(key);
 }
 
 export async function loadIndex(indexPath){
@@ -312,25 +520,57 @@ export async function loadIndex(indexPath){
 
 // parallel loader with concurrency limit (prevents 1000 fetches at once)
 export async function loadMany(basePath, files, { concurrency = 12 } = {}){
-  const out = [];
-  let i = 0;
+  const key = JSON.stringify([requestKey(`${basePath}/`), files]);
+  if (COLLECTION_REQUESTS.has(key)) return COLLECTION_REQUESTS.get(key);
+  const request = loadBatch().finally(() => COLLECTION_REQUESTS.delete(key));
+  COLLECTION_REQUESTS.set(key, request);
+  return request;
 
-  async function worker(){
-    while (i < files.length){
-      const my = i++;
-      const f = files[my];
-      try {
-        const obj = await fetchJson(`${basePath}/${f}`);
-        if (obj) out.push(obj);
-      } catch (e){
-        console.warn("Failed to load", f, e);
+  async function loadBatch(){
+    const out = new Array(files.length);
+    let i = 0;
+
+    async function worker(){
+      while (i < files.length){
+        const my = i++;
+        const f = files[my];
+        try {
+          const obj = await fetchJson(`${basePath}/${f}`);
+          if (obj) out[my] = Array.isArray(obj) ? obj : { ...obj, sourceFile: f };
+        } catch (e){
+          console.warn("Failed to load", f, e);
+        }
       }
     }
-  }
 
-  const workers = Array.from({ length: Math.min(concurrency, files.length) }, worker);
-  await Promise.all(workers);
-  return out;
+    const limit = Math.max(1, Math.floor(Number(concurrency) || 12));
+    const workers = Array.from({ length: Math.min(limit, files.length) }, worker);
+    await Promise.all(workers);
+    return out.filter(Boolean);
+  }
+}
+
+export async function loadCollection(basePath, { normalize = value => value, concurrency = 12 } = {}){
+  const files = await loadIndex(`${basePath}/index.json`);
+  return (await loadMany(basePath, files, { concurrency })).map(normalize);
+}
+
+export async function loadCollectionMetadata(basePath){
+  const index = await fetchJson(`${basePath}/index.json`);
+  const files = new Set(index.files || []);
+  if (Array.isArray(index.entries)) {
+    return index.entries.filter(entry => files.has(entry.file)).map(entry => ({ ...deepRepair(entry), sourceFile: entry.file }));
+  }
+  // Compatibility with older local indexes; regenerated indexes avoid this scan.
+  return loadMany(basePath, [...files]);
+}
+
+export async function loadRecord(basePath, ref){
+  const entries = await loadCollectionMetadata(basePath);
+  const entry = findEntity(entries, ref);
+  if (!entry?.sourceFile) return null;
+  const record = await fetchJson(`${basePath}/${entry.sourceFile}`);
+  return record ? { ...record, sourceFile: entry.sourceFile } : null;
 }
 
 export function normalizeTable(raw, fallbackLabel = ""){
@@ -432,14 +672,18 @@ export function renderTableHtml(rawTable, rollResult){
   `;
 }
 
-export function rollTableEntry(rawTable){
+export function rollTableEntry(rawTable, { random = Math.random } = {}){
   const table = normalizeTable(rawTable);
   if (!table) return { roll: null, text: "(keine Tabelle)", value: null };
+  const dice = table.dice ? parseDiceToken(table.dice, { allowKeep: false }) : null;
+  const partCount = table.parts ? getTablePartCount(table) : 1;
+  if (partCount > DICE_LIMITS.batchRolls || partCount * (dice?.count ?? 1) > DICE_LIMITS.batchDice) {
+    throw new Error("Zu viele Würfe in der mehrteiligen Tabelle.");
+  }
 
   if (table.parts){
-    const partCount = getTablePartCount(table);
     const parts = Array.from({ length: partCount }, (_, index) => {
-      const rolled = rollTableValue(table);
+      const rolled = rollTableValue(table, dice, random);
       const rawValue = Array.isArray(rolled.value)
         ? (rolled.value[index] ?? rolled.value[rolled.value.length - 1] ?? "")
         : rolled.value;
@@ -461,7 +705,7 @@ export function rollTableEntry(rawTable){
     };
   }
 
-  const rolled = rollTableValue(table);
+  const rolled = rollTableValue(table, dice, random);
   if (rolled.value != null) {
     return {
       roll: rolled.roll,
@@ -524,6 +768,10 @@ export function buildLookupIndex(entries, { includeAliases = true } = {}){
     if (slug && !map.has(slug)) map.set(slug, value);
   }
 
+  // Canonical IDs take precedence over names and aliases, independent of fetch order.
+  for (const entry of entries || []){
+    if (entry?.id) add(entry.id, { id: String(entry.id), name: String(entry.name ?? entry.id) });
+  }
   for (const entry of entries || []){
     if (!entry) continue;
 
@@ -536,6 +784,10 @@ export function buildLookupIndex(entries, { includeAliases = true } = {}){
 
     add(hit.id, hit);
     add(hit.name, hit);
+    if (entry.sourceFile) {
+      add(String(entry.sourceFile).replace(/\.json$/i, ""), hit);
+      add(String(entry.sourceFile).split("/").pop().replace(/\.json$/i, ""), hit);
+    }
 
     if (includeAliases && Array.isArray(entry.aliases)) {
       for (const alias of entry.aliases) add(alias, hit);
@@ -543,6 +795,21 @@ export function buildLookupIndex(entries, { includeAliases = true } = {}){
   }
 
   return map;
+}
+
+export function findEntity(entries, ref){
+  const key = value => slugify(String(value ?? "").replace(/\.json$/i, ""));
+  const requested = key(typeof ref === "object" ? ref?.id : ref);
+  const name = key(typeof ref === "object" ? ref?.name : ref);
+  if (!requested && !name) return null;
+  return entries.find(entry => requested && key(entry.id) === requested)
+    || entries.find(entry => requested && (
+      key(entry.sourceFile) === requested
+      || key(String(entry.sourceFile || "").split("/").pop()) === requested
+      || (entry.aliases || []).some(alias => key(alias) === requested)))
+    || entries.find(entry => name && (key(entry.name) === name
+      || (entry.aliases || []).some(alias => key(alias) === name)))
+    || null;
 }
 
 export function normalizeEntityRef(ref){
@@ -645,7 +912,7 @@ export function spellLinkHtml(ref, spellIndex){
   if (!r) return "";
   const key = (r.id || "").toLowerCase();
   const hit = spellIndex?.get(key);
-  const label = (r.name || hit?.name || r.id);
+  const label = escapeHtml(r.name || hit?.name || r.id);
   if (hit?.id) {
     return `<a href="./spell.html?id=${encodeURIComponent(hit.id)}">${label}</a>`;
   }
@@ -654,7 +921,7 @@ export function spellLinkHtml(ref, spellIndex){
 }
 
 // ----------------------------------------------------------------------------
-// Rich text helpers (for trusted JSON content)
+// Rich text helpers (JSON and imported content are untrusted)
 // ----------------------------------------------------------------------------
 
 export function stripHtml(html){
@@ -666,26 +933,279 @@ export function stripHtml(html){
     .trim();
 }
 
-/**
- * Very small sanitizer to avoid accidental script injection from JSON.
- * (Not a full HTML sanitizer; it just removes <script> blocks and inline handlers.)
+const CONTENT_TAGS = new Set([
+  "a", "abbr", "b", "blockquote", "br", "caption", "code", "col", "colgroup",
+  "dd", "del", "div", "dl", "dt", "em", "h1", "h2", "h3", "h4", "h5", "h6",
+  "hr", "i", "img", "li", "mark", "ol", "p", "pre", "s", "small", "span",
+  "strong", "sub", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "tr", "u", "ul"
+]);
+const DROP_CONTENT_TAGS = new Set([
+  "applet", "audio", "base", "button", "canvas", "embed", "form", "frame", "frameset",
+  "head", "iframe", "input", "link", "math", "meta", "noembed", "noframes", "noscript",
+  "object", "option", "plaintext", "script", "select", "source", "style", "svg",
+  "template", "textarea", "title", "track", "video", "xmp"
+]);
+const CONTENT_CLASSES = new Set(["table-scroll", "roll-table", "muted", "small", "mono"]);
+const HTML_NAMESPACE = "http://www.w3.org/1999/xhtml";
+
+export function safeContentUrl(url, { image = false } = {}){
+  const value = String(url ?? "").trim();
+  if (!value || /[\u0000-\u001f\u007f-\u009f]/.test(value)) return null;
+  try {
+    // A fixed HTTP base prevents the current page's base element from affecting policy.
+    const protocol = new URL(value, "https://dnd.invalid/").protocol;
+    return (protocol === "https:" || protocol === "http:" || (!image && protocol === "mailto:")) ? value : null;
+  } catch { return null; }
+}
+
+/** Parse into inert template contents; reconstruct approved HTML instead of editing input.
+ * Character references, malformed markup and unquoted attributes use the native HTML parser.
+ * Never copy foreign namespaces, controls, inline CSS, identifiers or executable documents.
  */
-export function sanitizeHtml(html){
-  let s = String(html ?? "");
-  s = s.replace(/<script[\s\S]*?<\/script>/gi, "");
-  // remove inline handlers like onclick="..."
-  s = s.replace(/\son\w+\s*=\s*"[^"]*"/gi, "");
-  s = s.replace(/\son\w+\s*=\s*'[^']*'/gi, "");
-  s = s.replace(/\son\w+\s*=\s*[^\s>]+/gi, "");
-  // block javascript: URLs
-  s = s.replace(/\shref\s*=\s*"javascript:[^"]*"/gi, ' href="#"');
-  s = s.replace(/\shref\s*=\s*'javascript:[^']*'/gi, " href='#'");
-  return s;
+export function sanitizeHtml(html, { document: parserDocument = globalThis.document } = {}){
+  const source = String(html ?? "");
+  if (!source) return "";
+  // Non-browser consumers fail closed; there is no regex-based sanitization fallback.
+  if (!parserDocument?.createElement) return escapeHtml(source);
+  const input = parserDocument.createElement("template");
+  const output = parserDocument.createElement("template");
+  if (!input.content || !output.content) return escapeHtml(source);
+  input.innerHTML = source;
+
+  function copy(node, parent, depth = 0){
+    if (depth > 128) return;
+    if (node.nodeType === 3) {
+      parent.appendChild(parserDocument.createTextNode(node.data));
+      return;
+    }
+    if (node.nodeType !== 1 || node.namespaceURI !== HTML_NAMESPACE) return;
+    const tag = node.localName;
+    if (DROP_CONTENT_TAGS.has(tag)) return;
+    if (!CONTENT_TAGS.has(tag)) {
+      for (const child of node.childNodes) copy(child, parent, depth + 1);
+      return;
+    }
+    const clean = parserDocument.createElement(tag);
+    for (const { name, value } of node.attributes) {
+      if (name === "title" || (name === "alt" && tag === "img")) clean.setAttribute(name, value);
+      else if (name === "dir" && /^(ltr|rtl|auto)$/i.test(value)) clean.setAttribute(name, value);
+      else if (name === "lang" && /^[a-z0-9-]{1,35}$/i.test(value)) clean.setAttribute(name, value);
+      else if (name === "class") {
+        const classes = value.split(/\s+/).filter(token => CONTENT_CLASSES.has(token));
+        if (classes.length) clean.setAttribute(name, classes.join(" "));
+      } else if ((name === "href" && tag === "a") || (name === "src" && tag === "img")) {
+        const url = safeContentUrl(value, { image: tag === "img" });
+        if (url) clean.setAttribute(name, url);
+      } else if (name === "target" && tag === "a" && /^(?:_blank|_self|dnd-reference|dnd-dice)$/.test(value)) {
+        clean.setAttribute(name, value);
+      } else if (["td", "th"].includes(tag) && ["colspan", "rowspan"].includes(name) && /^[1-9]\d{0,2}$/.test(value)) {
+        clean.setAttribute(name, value);
+      } else if (tag === "th" && name === "scope" && /^(row|col|rowgroup|colgroup)$/.test(value)) {
+        clean.setAttribute(name, value);
+      } else if (tag === "col" && name === "span" && /^[1-9]\d{0,2}$/.test(value)) {
+        clean.setAttribute(name, value);
+      } else if (tag === "img" && ["width", "height"].includes(name) && /^[1-9]\d{0,3}$/.test(value)) {
+        clean.setAttribute(name, value);
+      } else if ((tag === "ol" && name === "start") || (tag === "li" && name === "value")) {
+        if (/^-?\d{1,6}$/.test(value)) clean.setAttribute(name, value);
+      }
+    }
+    if (tag === "a" && clean.hasAttribute("target")) clean.setAttribute("rel", "noopener noreferrer");
+    if (tag === "img") {
+      if (!clean.hasAttribute("src")) return;
+      clean.setAttribute("loading", "lazy");
+      clean.setAttribute("decoding", "async");
+    }
+    for (const child of node.childNodes) copy(child, clean, depth + 1);
+    parent.appendChild(clean);
+  }
+  for (const node of input.content.childNodes) copy(node, output.content);
+  return output.innerHTML;
 }
 
 // ----------------------------------------------------------------------------
 // Normalizers (support multiple JSON schemas)
 // ----------------------------------------------------------------------------
+
+// Codex presentation helpers share the same sanitized rich-text policy as rules.
+const CODEX_GLYPHS = {
+  book: '<path d="M22 30q20-9 38 2v48q-18-11-38-2zm76 0q-20-9-38 2v48q18-11 38-2zM60 32v48M29 40l22-1m-22 11 22-1m18-9 22-1m-22 11 22-1"/>',
+  shield: '<path d="M60 20 90 32v25c0 19-15 31-30 40-15-9-30-21-30-40V32zM60 34v44M43 54h34"/>',
+  flame: '<path d="M65 19c4 26 29 30 24 55-3 15-13 24-29 24S30 87 30 72c0-17 16-28 18-41 4 9 5 17 3 24 16-9 18-21 14-36zM61 59c1 14 17 17 11 31-2 5-7 8-13 6-14-5-10-18 2-37z"/>',
+  eye: '<path d="M18 60q42-47 84 0-42 47-84 0z"/><circle cx="60" cy="60" r="16"/><circle cx="60" cy="60" r="5"/><path d="M60 20v10m0 60v10M29 27l7 9m48 48 7 9M91 27l-7 9m-48 48-7 9"/>',
+  star: '<path d="m60 19 9 28 30 13-30 10-9 31-11-31-29-10 29-13zM28 25l6 7m52 57 6 7M92 25l-6 7m-52 57-6 7"/><circle cx="60" cy="60" r="7"/>',
+  moon: '<path d="M75 23a39 39 0 1 0 20 60A36 36 0 0 1 75 23zM82 38v16m-8-8h16M98 59v10m-5-5h10"/>',
+  skull: '<path d="M35 69c-19-36 9-49 25-49s44 13 25 49l-6 8v19H41V77zM49 80v16m11-16v16m11-16v16m-15-24 4-7 4 7"/><circle cx="45" cy="55" r="8"/><circle cx="75" cy="55" r="8"/>',
+  spiral: '<path d="M88 79C53 112 13 67 37 36c23-26 61-3 46 24-11 20-36 8-28-7 6-8 16 0 11 5M27 86l-8 13m73-72 9-9M47 16l-3-8m64 43 7-2"/>',
+  wand: '<path d="m29 93 51-52 9 9-52 51zM81 23v-9m20 29h10M95 27l8-8M60 29l-7-7M95 66l8 7"/><path d="m81 31 4 10 11 4-11 4-4 11-4-11-11-4 11-4z"/>',
+  sword: '<path d="m83 17 6 28-39 39-14-14zM29 64l27 27M38 81 21 98m-4-4 9 9M49 68l28-28"/>',
+  armor: '<path d="m43 23 17 8 17-8 19 20-15 12v38H39V55L24 43zM43 23v24l17 13 17-13V23M60 60v33M39 77h42"/>',
+  potion: '<path d="M47 20h26v12H47zm5 12v18c-27 19-30 48 8 48s35-29 8-48V32M38 76h44"/><circle cx="51" cy="66" r="3"/><circle cx="69" cy="84" r="3"/>',
+  ring: '<circle cx="60" cy="70" r="28"/><circle cx="60" cy="70" r="19"/><path d="m43 27 8-10h18l8 10-17 19zM43 27h34M51 17l9 29 9-29"/>',
+  chest: '<path d="M25 56V43q0-17 18-17h34q18 0 18 17v13zM25 56h70v40H25zM38 28v28m44-28v28M53 51h14v17H53zM32 80h15m26 0h15"/>',
+  beast: '<path d="m31 52-8-25 24 10q13-5 26 0l24-10-8 25v21L60 98 31 73zM42 58l10 5m26-5-10 5M52 78l8 5 8-5M60 83v9"/>',
+  dragon: '<path d="m24 88 12-23-9-28 22 10 13-23 7 17 19-9-6 22 17 8-17 14-20-2-5 21-14-7zM61 57l14 1M38 68l15-4M24 88l24 2M67 41l-5 12"/>'
+};
+
+export function codexGlyph(kind = "book"){
+  return `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="60" cy="60" r="54" opacity=".22"/><circle cx="60" cy="60" r="48" stroke-dasharray="1 8" opacity=".45"/>${CODEX_GLYPHS[kind] || CODEX_GLYPHS.book}</svg>`;
+}
+
+const CODEX_CREATURE_ART = {
+  "aarakocra": "assets/icons/monsters/aarakocra fighter.png",
+  "aboleth": "assets/icons/monsters/Aboleth.png",
+  "archer": "assets/icons/monsters/archer.png",
+  "beholder": "assets/icons/monsters/beholder.png",
+  "blink-dog": "assets/icons/monsters/blink dog.png",
+  "centaur-scout": "assets/icons/monsters/centaur scout.png",
+  "cerberus": "assets/icons/monsters/cerberus.png",
+  "cultist": "assets/icons/monsters/cultist.png",
+  "demilich": "assets/icons/monsters/demilich.png",
+  "devourer": "assets/icons/monsters/devourer.png",
+  "displacer-beast": "assets/icons/monsters/displacer beast.png",
+  "frog": "assets/icons/monsters/frog.png",
+  "gargoyle": "assets/icons/monsters/Gargoyle.png",
+  "ghost": "assets/icons/monsters/ghost.png",
+  "ghoul": "assets/icons/monsters/ghoul.png",
+  "gnoll-hunter": "assets/icons/monsters/gnoll hunter.png",
+  "green-hag": "assets/icons/monsters/green hag.png",
+  "kraken": "assets/icons/monsters/kraken.png",
+  "lion": "assets/icons/monsters/lion.png",
+  "night-hag": "assets/icons/monsters/night hag.png",
+  "ninja": "assets/icons/monsters/ninja.png",
+  "octopus": "assets/icons/monsters/octopus.png",
+  "orc-berserker": "assets/icons/monsters/orc berserker.png",
+  "owlbear": "assets/icons/monsters/owlbear.png",
+  "rat": "assets/icons/monsters/rat.png",
+  "sahuagin": "assets/icons/monsters/Sahuagin.png",
+  "scorpion": "assets/icons/monsters/scorpion.png",
+  "sea-hag": "assets/icons/monsters/Sea hag.png",
+  "shrieker": "assets/icons/monsters/shrieker.png",
+  "skeleton-knight": "assets/icons/monsters/skeleton knight.png",
+  "tortle": "assets/icons/monsters/tortle.png",
+  "tortle-druid": "assets/icons/monsters/tortle druid.png",
+  "treant": "assets/icons/monsters/treant.png",
+  "warlord": "assets/icons/monsters/warlord.png"
+};
+
+export function renderEntityArtwork(entry, kind, { detail = false, base = "../../" } = {}){
+  const school = slugify(entry?.school || "");
+  const schoolGlyphs = { bannmagie:"shield", beschworung:"spiral", erkenntnismagie:"eye", verzauberung:"moon", hervorrufung:"flame", illusion:"moon", nekromantie:"skull", verwandlung:"star", abjuration:"shield", conjuration:"spiral", divination:"eye", enchantment:"moon", evocation:"flame", necromancy:"skull", transmutation:"star" };
+  const category = `${entry?.item_category || ""} ${entry?.name || ""}`.toLowerCase();
+  let glyph = kind === "spell" ? schoolGlyphs[school] || "wand" : kind === "monster" ? "beast" : "chest";
+  if (kind === "item") {
+    if (/waffe|weapon|schwert|axt|bogen/.test(category)) glyph = "sword";
+    else if (/armor|rüstung|schild/.test(category)) glyph = "armor";
+    else if (/potion|trank|gift|öl/.test(category)) glyph = "potion";
+    else if (String(entry?.item_category || "").toLowerCase() === "ring" || /ring|amulet|kette/.test(String(entry?.name || "").toLowerCase())) glyph = "ring";
+    else if (/wand|staff|stab|zepter/.test(category)) glyph = "wand";
+  }
+  if (kind === "monster" && /dragon|drache/.test(`${entry?.type?.type} ${entry?.name}`.toLowerCase())) glyph = "dragon";
+  let imagePath = safeContentUrl(entry?.image || entry?.portrait || entry?.icon, { image:true });
+  if (!imagePath && kind === "monster") {
+    const keys = [entry?.id, entry?.sourceFile?.split("/").at(-1)?.replace(/\.json$/, ""), entry?.name].filter(Boolean).map(slugify);
+    const art = keys.map(key => CODEX_CREATURE_ART[key]).find(Boolean);
+    if (art) imagePath = base + art;
+  }
+  const label = kind === "spell" ? entry?.school || "Arkane Künste" : kind === "item" ? "Schatzkammer" : "Bestiarium";
+  return `<div class="record-art art-${escapeHtml(kind)}${detail ? " detail-art" : ""}">${imagePath ? `<img src="${escapeHtml(imagePath)}" alt="${escapeHtml(entry?.name || label)}" loading="lazy" decoding="async"/>` : codexGlyph(glyph)}<small>${escapeHtml(label)}</small></div>`;
+}
+
+const CODEX_FIELD_LABELS = {
+  id:"Kennung", name:"Name", type:"Typ", text:"Beschreibung", value:"Wert", amount:"Betrag", currency:"Währung", unit:"Einheit",
+  source:"Quelle", source_url:"Quellenlink", source_page:"Quellenseite", rules_version:"Regelversion", original_name:"Originalname", aliases:"Weitere Namen", tags:"Schlagwörter",
+  school:"Magieschule", level:"Zaubergrad", casting_time:"Wirkzeit", range:"Reichweite", components:"Komponenten", duration:"Dauer", concentration:"Konzentration", ritual:"Ritual", classes:"Klassen",
+  requires_attunement:"Einstimmung erforderlich", attunement_text:"Einstimmung", consumable:"Verbrauchbar", equippable:"Ausrüstbar", equip_slot:"Ausrüstungsplatz", stackable:"Stapelbar", item_category:"Gegenstandsart", rarity:"Seltenheit", price:"Preis", weight:"Gewicht",
+  weapon:"Waffeneigenschaften", armor:"Rüstungseigenschaften", charges:"Ladungen", uses:"Nutzungen", max:"Maximum", recharge:"Wiederaufladung", modifiers:"Modifikatoren", effects:"Effekte", use_cost:"Nutzungskosten", vendors:"Händler",
+  granted_action_ids:"Gewährte Aktionen", granted_spell_ids:"Gewährte Zauber", contained_item_ids:"Enthaltene Gegenstände", damage:"Schaden", damage_type:"Schadensart", properties:"Eigenschaften", mastery:"Waffenmeisterschaft",
+  size:"Größe", alignment:"Gesinnung", ac:"Rüstungsklasse", ac_note:"Rüstungshinweis", hp:"Trefferpunkte", average:"Durchschnitt", formula:"Würfelformel", speed:"Bewegung", speeds:"Bewegung", walk:"Laufen", fly:"Fliegen", swim:"Schwimmen", climb:"Klettern", burrow:"Graben", hover:"Schweben",
+  abilities:"Attribute", str:"Stärke", dex:"Geschicklichkeit", con:"Konstitution", int:"Intelligenz", wis:"Weisheit", cha:"Charisma", challenge:"Herausforderung", cr:"Herausforderungsgrad", xp:"Erfahrungspunkte", proficiency_bonus:"Übungsbonus",
+  actions:"Aktionen", bonus_actions:"Bonusaktionen", reactions:"Reaktionen", traits:"Eigenschaften", legendary_actions:"Legendäre Aktionen", legendary_actions_intro:"Legendäre Aktionen – Regeln", legendary_actions_per_round:"Legendäre Aktionen pro Runde", lair_actions:"Hortaktionen", regional_effects:"Regionale Effekte", mythic_actions:"Mythische Aktionen", legendary_description:"Legendäre Beschreibung", cost:"Kosten",
+  saving_throws:"Rettungswürfe", skills:"Fertigkeiten", senses:"Sinne", languages:"Sprachen", spellcasting:"Zauberwirken", spells:"Zauber", inventory:"Inventar", background:"Hintergrund", personality:"Persönlichkeit", notes:"Notizen", public_text:"Öffentliches Wissen",
+  damage_resistances:"Schadensresistenzen", damage_immunities:"Schadensimmunitäten", damage_vulnerabilities:"Schadensanfälligkeiten", condition_immunities:"Zustandsimmunitäten", darkvision:"Dunkelsicht", blindsight:"Blindsicht", truesight:"Wahrsicht", passive_perception:"Passive Wahrnehmung",
+  description:"Beschreibung", summary:"Überblick", entries:"Regeldetails", prerequisites:"Voraussetzungen", choice_sets:"Auswahlmöglichkeiten", license:"Lizenz", translation_note:"Übersetzungshinweis", levels:"Klassenstufen", starting_equipment:"Startausrüstung", ability_scores:"Attributswerte", ability_score_choices:"Attributsauswahl", skill_proficiencies:"Fertigkeiten", tool_proficiencies:"Werkzeuge", language_choices:"Sprachauswahl", spellcasting_overrides:"Zauberregeln", multiclass_requirements:"Mehrklassen-Voraussetzungen"
+};
+
+export function renderRecordValue(value, { lookups = {}, key = "" } = {}){
+  if (value == null || value === "") return '<span class="muted">—</span>';
+  if (typeof value === "boolean") return value ? "Ja" : "Nein";
+  if (Array.isArray(value)) {
+    if (!value.length) return '<span class="muted">—</span>';
+    const refKind = key === "granted_spell_ids" ? "spell" : key === "contained_item_ids" ? "item" : "";
+    const tokens = ["tags","aliases","classes","languages","vendors","properties","primary_abilities"].includes(key) && value.every(entry => typeof entry === "string" && !entry.includes("\n"));
+    return `<ul class="record-list${tokens ? " record-tokens" : ""}">${value.map(entry => `<li>${refKind && typeof entry === "string" ? renderRichText(`[[${refKind}:${entry}]]`, { lookups, inlineOnly:true }) : renderRecordValue(entry, { lookups, key })}</li>`).join("")}</ul>`;
+  }
+  if (typeof value === "object") return renderRecordFields(value, { lookups });
+  if (/_url$/.test(key)) {
+    const href = safeContentUrl(String(value));
+    if (href) return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(value)}</a>`;
+  }
+  return renderRichText(String(value), { lookups });
+}
+
+export function renderRecordFields(record, { omit = [], lookups = {}, includeEmpty = true } = {}){
+  const meaningful = value => value != null && value !== "" && (Array.isArray(value) ? value.some(meaningful) : typeof value === "object" ? Object.values(value).some(meaningful) : true);
+  const fields = Object.entries(record || {}).filter(([key,value]) => !omit.includes(key) && (includeEmpty || meaningful(value)));
+  return `<dl class="record-fields">${fields.map(([key,value]) => `<div class="record-field"><dt>${escapeHtml(CODEX_FIELD_LABELS[key] || key.replaceAll("_", " ").replaceAll("-", " "))}</dt><dd>${renderRecordValue(value, { lookups, key })}</dd></div>`).join("")}</dl>`;
+}
+
+export function renderCompleteRecord(record, { lookups = {} } = {}){
+  return `<details class="record-details"><summary>Vollständiger Eintrag · alle Angaben</summary>${renderRecordFields(record, { lookups, omit:["sourceFile"] })}</details>`;
+}
+
+export function itemKindLabel(entry){
+  const labels = { "wondrous-item":"Wundersamer Gegenstand", "adventuring-gear":"Abenteuerausrüstung", weapon:"Waffe", armor:"Rüstung", wand:"Zauberstab", potion:"Trank", ammunition:"Munition", scroll:"Schriftrolle", ring:"Ring", staff:"Magischer Stab", rod:"Zepter", item:"Gegenstand" };
+  const type = String(entry.type || "").trim();
+  const category = String(entry.item_category || "").trim();
+  const translated = value => labels[value.toLowerCase()] || value;
+  if (!type || type.toLowerCase() === "item") return translated(category) || "Gegenstand";
+  if (!category || category.toLowerCase() === type.toLowerCase()) return translated(type);
+  return `${translated(type)} · ${translated(category)}`;
+}
+
+export function setupCatalog({ grid, filters, total, label, description, onChange }){
+  const content = grid.closest(".content");
+  const intro = document.createElement("div");
+  intro.className = "collection-intro";
+  intro.innerHTML = `<div><span class="section-eyebrow">Die Sammlungen des Abenteuerkodex</span><h1>${escapeHtml(label)}</h1><p>${escapeHtml(description)}</p></div><span class="collection-mark" aria-hidden="true">✧</span>`;
+  if (!content.querySelector(".collection-intro")) content.prepend(intro);
+  const panel = filters[0]?.parentElement;
+  if (panel) panel.classList.add("filter-panel");
+  for (const filter of filters) {
+    const label = document.createElement("label");
+    label.className = "filter-label";
+    label.htmlFor = filter.id;
+    const text = document.createElement("span");
+    text.textContent = ({ level:"Zaubergrad", class:"Klasse", type:"Typ", rarity:"Seltenheit", vendor:"Händler", cr:"Herausforderungsgrad", size:"Größe" })[filter.id] || filter.getAttribute("aria-label") || "Filter";
+    filter.before(label);
+    label.append(text, filter);
+    if (filter.hidden) label.hidden = true;
+  }
+  const toolbar = document.createElement("div");
+  toolbar.className = "catalog-toolbar";
+  toolbar.innerHTML = '<p class="result-count" role="status" aria-live="polite"></p><div class="catalog-actions"><select class="select" aria-label="Sortierung"><option value="name">Name A–Z</option><option value="reverse">Name Z–A</option></select><button type="button" class="select" data-compact aria-pressed="false">Kompaktansicht</button><button type="button" class="select" data-reset>Filter zurücksetzen</button></div>';
+  grid.before(toolbar);
+  const sort = toolbar.querySelector("select");
+  sort.addEventListener("change", onChange);
+  toolbar.querySelector("[data-compact]").addEventListener("click", event => {
+    const compact = grid.classList.toggle("catalog-compact");
+    event.currentTarget.setAttribute("aria-pressed", String(compact));
+    event.currentTarget.textContent = compact ? "Detailansicht" : "Kompaktansicht";
+  });
+  toolbar.querySelector("[data-reset]").addEventListener("click", () => {
+    filters.forEach(filter => { filter.value = ""; });
+    const search = document.getElementById("q");
+    if (search) search.value = "";
+    sort.value = "name";
+    onChange();
+  });
+  return {
+    prepare(entries) {
+      toolbar.querySelector(".result-count").textContent = `${entries.length.toLocaleString("de-DE")} von ${total.toLocaleString("de-DE")} Einträgen`;
+      return [...entries].sort((a,b) => String(a.name).localeCompare(String(b.name), "de", { numeric:true }) * (sort.value === "reverse" ? -1 : 1));
+    }
+  };
+}
 
 export function normalizeSpell(raw){
   if (!raw || typeof raw !== "object") return raw;
@@ -693,7 +1213,7 @@ export function normalizeSpell(raw){
 
   const d = (raw.description && typeof raw.description === "object") ? raw.description : null;
 
-  const html = raw.html ?? d?.html ?? "";
+  const html = raw.html ?? raw.description_html ?? d?.html ?? (typeof raw.description === "string" ? raw.description : "");
   const text =
     raw.text ??
     d?.text ??
@@ -701,13 +1221,15 @@ export function normalizeSpell(raw){
     (html ? stripHtml(html) : "");
 
   const level = raw.level != null ? Number(raw.level) : 0;
+  const cleanHtml = sanitizeHtml(html);
 
   return {
     ...raw,
     level: Number.isFinite(level) ? level : 0,
     casting_time: raw.casting_time ?? raw.time ?? raw.castingTime ?? raw.cast ?? "",
     text,
-    html: html ? sanitizeHtml(html) : ""
+    html: cleanHtml,
+    description_html: cleanHtml
   };
 }
 
@@ -716,8 +1238,7 @@ export function normalizeItem(raw){
   raw = deepRepair(raw);
 
   const d = (raw.description && typeof raw.description === "object") ? raw.description : null;
-  const descriptionHtml = typeof raw.description === "string" ? sanitizeHtml(raw.description) : "";
-  const html = raw.html ?? d?.html ?? descriptionHtml ?? "";
+  const html = raw.html ?? raw.description_html ?? d?.html ?? (typeof raw.description === "string" ? raw.description : "");
   const text =
     raw.text ??
     d?.text ??
@@ -726,12 +1247,13 @@ export function normalizeItem(raw){
 
   const attText = (typeof raw.attunement === "string" ? raw.attunement : (raw.attunement_text ?? ""));
   const attBool = (typeof raw.attunement === "boolean") ? raw.attunement : !!String(attText ?? "").trim();
+  const cleanHtml = sanitizeHtml(html);
 
   return {
     ...raw,
     text,
-    html: html ? sanitizeHtml(html) : "",
-    description_html: html ? sanitizeHtml(html) : "",
+    html: cleanHtml,
+    description_html: cleanHtml,
     attunement_text: attText,
     attunement: attBool,
     price: formatPrice(raw.price),
@@ -742,13 +1264,15 @@ export function normalizeItem(raw){
 }
 
 function normalizeMonsterSize(size){
-  return mapValue(size, {
+  return mapValue(repairText(size ?? "").trim(), {
     tiny: "Winzig",
     winzig: "Winzig",
     small: "Klein",
     klein: "Klein",
     medium: "Mittel",
     mittel: "Mittel",
+    "mittelgroß": "Mittel",
+    mittelgross: "Mittel",
     large: "Groß",
     "groß": "Groß",
     gross: "Groß",
@@ -760,7 +1284,7 @@ function normalizeMonsterSize(size){
 }
 
 function normalizeMonsterType(type){
-  return mapValue(type, {
+  return mapValue(repairText(type ?? "").trim(), {
     aberration: "Aberration",
     tier: "Tier",
     beast: "Tier",
@@ -785,12 +1309,20 @@ function normalizeMonsterType(type){
     monstrosity: "Monstrosität",
     schlick: "Schleim",
     ooze: "Schleim",
+    swarm: "Schwarm",
+    schwarm: "Schwarm",
     pflanze: "Pflanze",
     plant: "Pflanze",
     untoter: "Untot",
     untot: "Untot",
     undead: "Untot"
   });
+}
+
+function normalizeMonsterChallenge(challenge){
+  const fields = challenge && typeof challenge === "object" ? challenge : {};
+  const cr = repairText(String(fields.cr ?? (typeof challenge === "object" ? "" : challenge) ?? "")).trim();
+  return { ...fields, cr: /^[-–—]+$/.test(cr) ? "—" : cr };
 }
 
 function normalizeMonsterAlignment(al){
@@ -883,6 +1415,7 @@ export function normalizeMonster(raw){
         ? { ...raw.type, type: normalizeMonsterType(raw.type.type) }
         : { type: normalizeMonsterType(raw.type), tags: [] },
       alignment: normalizeMonsterAlignment(raw.alignment),
+      challenge: normalizeMonsterChallenge(raw.challenge ?? raw.challenge_rating),
       xp: raw.xp ?? raw.challenge?.xp ?? ""
     };
   }
@@ -910,7 +1443,9 @@ export function normalizeMonster(raw){
   const abilities = parseAbilitiesFromAttributesArray(raw.attributes);
 
   const size = normalizeMonsterSize(raw.size);
-  const type = { type: normalizeMonsterType(raw.type), tags: [] };
+  const type = raw.type && typeof raw.type === "object"
+    ? { ...raw.type, type: normalizeMonsterType(raw.type.type) }
+    : { type: normalizeMonsterType(raw.type ?? raw.creature_type), tags: [] };
   const alignment = normalizeMonsterAlignment(raw.alignment);
 
   const saving_throws = Array.isArray(raw["saving-throws"]) ? raw["saving-throws"].join(", ") : (raw.saving_throws ?? "");
@@ -925,8 +1460,8 @@ export function normalizeMonster(raw){
   const senses = Array.isArray(raw.senses) ? raw.senses.join(", ") : (raw.senses ?? "");
   const languages = Array.isArray(raw.languages) ? raw.languages : (raw.languages ? [String(raw.languages)] : []);
 
-  const cr = raw.challenge != null ? String(raw.challenge) : (raw.challenge?.cr ?? "");
-  const challenge = { cr, proficiency_bonus: proficiencyBonusFromCR(cr) };
+  const challenge = normalizeMonsterChallenge(raw.challenge ?? raw.challenge_rating);
+  if (challenge.proficiency_bonus == null) challenge.proficiency_bonus = proficiencyBonusFromCR(challenge.cr);
 
   const traits = Array.isArray(raw.traits)
     ? raw.traits.map(t => ({ name: t.name, text: t.text ?? t.value ?? "" }))
@@ -1366,7 +1901,8 @@ export function linkifyRefs(text, { base = null, lookups = {}, routes = null } =
     const attrs = kind === "roll"
       ? ' target="dnd-dice" rel="noopener"'
       : ' target="dnd-reference" rel="noopener"';
-    out += href ? `<a href="${href}"${attrs}>${label}</a>` : label;
+    href = safeContentUrl(href);
+    out += href ? `<a href="${escapeHtml(href)}"${attrs}>${label}</a>` : label;
     last = start + String(m[0]).length;
   }
 
@@ -1375,12 +1911,7 @@ export function linkifyRefs(text, { base = null, lookups = {}, routes = null } =
 }
 
 function sanitizeMarkdownHref(url){
-  const value = String(url ?? "").trim();
-  if (!value) return null;
-  if (/^(https?:|mailto:|#|\/|\.\.?(?:\/|$))/i.test(value)) return value;
-  if (/^[a-z][a-z0-9+.-]*:/i.test(value)) return null;
-  if (/^[^\s<>"']+$/i.test(value)) return value;
-  return null;
+  return safeContentUrl(url);
 }
 
 function applyInlineMarkdown(text){

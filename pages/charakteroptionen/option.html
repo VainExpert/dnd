@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Charakteroption</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
@@ -20,9 +20,9 @@
     </div>
   </main>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { buildLookupIndex, escapeHtml, loadIndex, loadMany, renderRichText, slugify } from "../../lib.js?v=inline-refs-20260430";
+    import { buildLookupIndex, escapeHtml, findEntity, loadIndex, loadMany, renderRichText, sanitizeHtml, slugify, renderCompleteRecord, renderRecordFields } from "../../lib.js?v=codex-20261008";
 
     const COLLECTIONS = {
       class: { label: "Klasse", basePath: "../../data/classes", indexPath: "../../data/classes/index.json" },
@@ -115,7 +115,8 @@
     }
 
     function renderDescription(option, fallback){
-      if (option.html || option.description_html) return option.html || option.description_html;
+      const html = option.html || option.description_html || option.description?.html;
+      if (html) return sanitizeHtml(html);
       if (Array.isArray(option.entries) && option.entries.some(isMeaningful)) {
         return option.entries.map(entry => renderEntry(entry, option)).join("");
       }
@@ -235,9 +236,7 @@
       console.warn("Charakteroption-Lookups konnten nicht aufgebaut werden.", error);
     }
 
-    const option = entries.find(entry => String(entry.id).toLowerCase() === id.toLowerCase())
-      || entries.find(entry => String(entry.name).toLowerCase() === id.toLowerCase())
-      || entries.find(entry => String(entry.sourceFile).toLowerCase() === id.toLowerCase());
+    const option = findEntity(entries, id);
 
     if (!option) {
       view.innerHTML = `<p>${escapeHtml(collection.label)} nicht gefunden: <code>${escapeHtml(id)}</code></p>`;
@@ -266,6 +265,11 @@
         <div class="mini-box-title">Beschreibung</div>
         <div class="mini-box-text">${renderDescription(option, description)}</div>
       </div>` : ""}
+      <div class="mini-box" style="margin-top:18px;">
+        <div class="mini-box-title">Weitere Regeln &amp; Auswahlmöglichkeiten</div>
+        ${renderRecordFields(option, { includeEmpty:false, omit:["id","name","sourceFile","collectionLabel","source","rules_version","description","description_html","html","text","summary","entries"], lookups:optionLookups })}
+      </div>
+      ${renderCompleteRecord(Object.fromEntries(Object.entries(option).filter(([key]) => !["sourceFile","collectionLabel"].includes(key))), { lookups:optionLookups })}
     `;
   </script>
 </body>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>HTML sanitizer browser regressions</title>
+<link rel="stylesheet" href="../styles.css">
+<main class="main">
+  <h1>HTML sanitizer browser regressions</h1>
+  <p>This local test uses controlled canaries and the production sanitizer.</p>
+  <p id="result" role="status">Running…</p>
+  <ul id="results"></ul>
+  <h2>Formatted description</h2>
+  <div id="formatting"></div>
+  <div id="fixtures" hidden></div>
+</main>
+<script type="module">
+  import { sanitizeHtml } from "../lib.js?v=html-sanitizer-20261008";
+  import { attacks, formattedDescription, assertSafeFragment } from "./html-sanitizer-fixtures.mjs";
+  const fixtureRoot = document.getElementById("fixtures");
+  const results = document.getElementById("results");
+  const status = document.getElementById("result");
+  function record(label) {
+    const row = document.createElement("li");
+    row.textContent = label;
+    results.appendChild(row);
+  }
+  try {
+    // Positive control: prove inline handlers are enabled in this browser.
+    window.__sanitizerCanaryCount = 0;
+    const control = document.createElement("button");
+    control.setAttribute("onclick", "window.__sanitizerCanaryCount++");
+    control.click();
+    if (window.__sanitizerCanaryCount !== 1) throw new Error("Execution control did not fire");
+    record("PASS: inline-handler positive control fired");
+    window.__sanitizerCanaryCount = 0;
+    for (const [label, html] of attacks) {
+      const container = document.createElement("div");
+      container.innerHTML = sanitizeHtml(html);
+      fixtureRoot.appendChild(container);
+      assertSafeFragment(container);
+      // Exercise surviving nodes. Links lost executable schemes; prevent safe navigation.
+      container.addEventListener("click", event => event.preventDefault());
+      for (const element of container.querySelectorAll("*")) {
+        for (const type of ["click", "mouseover", "error", "load", "focus"]) element.dispatchEvent(new Event(type, { bubbles: true, cancelable: true }));
+      }
+      record(`PASS: ${label}`);
+    }
+    const formatting = document.getElementById("formatting");
+    formatting.innerHTML = sanitizeHtml(formattedDescription);
+    assertSafeFragment(formatting);
+    if (!formatting.querySelector("table td[rowspan]") || !formatting.querySelector("strong") || !formatting.querySelector("a[target=_blank]")) throw new Error("Formatting was lost");
+    record("PASS: formatted description, table and safe links");
+    // Allow asynchronous loads/frame tasks to run before reading the execution canary.
+    await new Promise(resolve => setTimeout(resolve, 300));
+    if (window.__sanitizerCanaryCount !== 0) throw new Error("A sanitized payload executed");
+    status.textContent = `PASS: ${attacks.length} attack cases; zero payload executions; formatting preserved.`;
+    status.dataset.state = "passed";
+  } catch (error) {
+    status.textContent = `FAIL: ${error.message}`;
+    status.dataset.state = "failed";
+  }
+</script>
+</html>

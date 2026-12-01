@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Monster</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
@@ -20,12 +20,13 @@
     </div>
   </main>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
     import {
       escapeHtml,
-      loadIndex,
-      loadMany,
+      safeContentUrl,
+      loadRecord,
+      loadCollectionMetadata,
       fmtSigned,
       mod,
       normalizeMonster,
@@ -37,65 +38,31 @@
       resolveEntityRef,
       entityLinkHtml,
       normalizeEntityRef,
-      slugify
-    } from "../../lib.js?v=2026-04-27-hitdice-links";
+      renderEntityArtwork, renderRecordFields, renderCompleteRecord
+    } from "../../lib.js?v=codex-20261008";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
-    const isPlayerView = params.get("view") === "player";
+    const isPublicSite = !!window.DND_PUBLICATION;
+    const isPlayerView = isPublicSite || params.get("view") === "player";
 
     if (!id) {
       view.innerHTML = "<p>Fehlende Monster-ID.</p>";
       throw new Error("Fehlende Monster-ID");
     }
 
-    async function fetchJson(url) {
-      const res = await fetch(url, { cache: "no-cache" });
-      if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-      return res.json();
-    }
-
+    let rawMonster;
     async function loadMonster(idParam) {
-      const rawId = String(idParam || "").trim();
-      const candidates = Array.from(new Set([
-        rawId,
-        slugify(rawId),
-        rawId.toLowerCase()
-      ].filter(Boolean)));
-
-      for (const candidate of candidates) {
-        try {
-          const raw = await fetchJson(`../../data/monsters/${encodeURIComponent(candidate)}.json`);
-          return normalizeMonster(raw);
-        } catch {}
-
-        for (const folder of ["de", "eng"]) {
-          try {
-            const raw = await fetchJson(`../../data/monsters/${folder}/${encodeURIComponent(candidate)}.json`);
-            return normalizeMonster(raw);
-          } catch {}
-        }
-      }
-
-      const files = await loadIndex("../../data/monsters/index.json");
-      const monsters = (await loadMany("../../data/monsters", files)).map(normalizeMonster);
-      const lowered = rawId.toLowerCase();
-      const slug = slugify(rawId);
-
-      return (
-        monsters.find(x => String(x.id || "").toLowerCase() === lowered) ||
-        monsters.find(x => String(x.name || "").toLowerCase() === lowered) ||
-        monsters.find(x => slugify(x.id || x.name || "") === slug) ||
-        null
-      );
+      const record = await loadRecord("../../data/monsters", idParam);
+      rawMonster = record;
+      return record ? normalizeMonster(record) : null;
     }
 
     async function loadSpellLookup() {
-      const files = await loadIndex("../../data/spells/index.json").catch(() => []);
-      const spells = await loadMany("../../data/spells", files).catch(() => []);
-      return buildLookupIndex(spells.map(normalizeSpell));
+      const entries = await loadCollectionMetadata("../../data/spells").catch(() => []);
+      return buildLookupIndex(entries);
     }
 
     function formatSpeed(speed) {
@@ -184,7 +151,7 @@
     function monsterActions(m){
       const currentId = encodeURIComponent(m.id || id || m.name || "");
       return `<div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;">
-        <a class="select" href="monster.html?id=${currentId}&view=${isPlayerView ? "gm" : "player"}">${isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
+        <a class="select" href="monster.html?id=${currentId}&view=${isPublicSite ? "player" : isPlayerView ? "gm" : "player"}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
         <a class="select" href="../werkzeuge/creature-builder.html?monster=${currentId}">Im Builder bearbeiten</a>
       </div>`;
     }
@@ -200,9 +167,10 @@
       const publicText = [m.public_text, m.description, m.lore, m.notes].find(value => value && !isSecretValue(value)) || "";
       view.innerHTML = `
         ${monsterActions(m)}
+        ${renderEntityArtwork(m, "monster", { detail:true })}
+        <span class="section-eyebrow">Das Bestiarium</span>
         <h1>${escapeHtml(m.name)}</h1>
         <p class="muted">${escapeHtml(typeLine)}</p>
-        ${m.image || m.portrait ? `<img src="${escapeHtml(m.image || m.portrait)}" alt="${escapeHtml(m.name)}" style="max-width:260px;border-radius:8px;margin:8px 0 12px;" />` : ""}
         <div class="mini-box">
           <div class="mini-box-title">Öffentliches Wissen</div>
           <div class="mini-box-text">${publicText ? renderRichText(publicText, { lookups: { spell: spellLookup } }) : "Keine öffentlichen Details hinterlegt."}</div>
@@ -250,6 +218,8 @@
 
       view.innerHTML = `
         ${monsterActions(m)}
+        ${renderEntityArtwork(m, "monster", { detail:true })}
+        <span class="section-eyebrow">Das Bestiarium</span>
         <h1>${escapeHtml(m.name)}</h1>
         <p class="muted">${escapeHtml(typeLine)}</p>
 
@@ -260,12 +230,12 @@
             <div><b>TP:</b> ${escapeHtml(m.hp?.average)}${m.hp?.formula ? ` <span class="muted">(${renderHitDice(m.hp.formula)})</span>` : ""}</div>
             <div><b>Bewegung:</b> ${escapeHtml(formatSpeed(m.speed))}</div>
             <div style="margin-top:8px;">
-              <b>STR</b> ${ab.str ?? "—"} (${fmtSigned(mod(ab.str ?? 10))}) •
-              <b>DEX</b> ${ab.dex ?? "—"} (${fmtSigned(mod(ab.dex ?? 10))}) •
-              <b>CON</b> ${ab.con ?? "—"} (${fmtSigned(mod(ab.con ?? 10))}) •
-              <b>INT</b> ${ab.int ?? "—"} (${fmtSigned(mod(ab.int ?? 10))}) •
-              <b>WIS</b> ${ab.wis ?? "—"} (${fmtSigned(mod(ab.wis ?? 10))}) •
-              <b>CHA</b> ${ab.cha ?? "—"} (${fmtSigned(mod(ab.cha ?? 10))})
+              <b>STR</b> ${escapeHtml(ab.str ?? "—")} (${fmtSigned(mod(ab.str ?? 10))}) •
+              <b>DEX</b> ${escapeHtml(ab.dex ?? "—")} (${fmtSigned(mod(ab.dex ?? 10))}) •
+              <b>CON</b> ${escapeHtml(ab.con ?? "—")} (${fmtSigned(mod(ab.con ?? 10))}) •
+              <b>INT</b> ${escapeHtml(ab.int ?? "—")} (${fmtSigned(mod(ab.int ?? 10))}) •
+              <b>WIS</b> ${escapeHtml(ab.wis ?? "—")} (${fmtSigned(mod(ab.wis ?? 10))}) •
+              <b>CHA</b> ${escapeHtml(ab.cha ?? "—")} (${fmtSigned(mod(ab.cha ?? 10))})
             </div>
           </div>
         </div>
@@ -313,12 +283,15 @@
           </div>` : ""}
 
         <p class="muted" style="margin-top:12px;">
-          ${m.challenge?.cr ? `<b>HG:</b> ${escapeHtml(m.challenge.cr)}` : ""}
+          ${m.challenge?.cr != null && m.challenge.cr !== "" ? `<b>HG:</b> ${escapeHtml(m.challenge.cr)}` : ""}
           ${m.challenge?.proficiency_bonus != null ? ` • <b>ÜB:</b> ${escapeHtml(fmtSigned(m.challenge.proficiency_bonus))}` : ""}
-          ${m.xp ? ` • <b>EP:</b> ${escapeHtml(m.xp)}` : ""}
+          ${m.xp != null && m.xp !== "" ? ` • <b>EP:</b> ${escapeHtml(m.xp)}` : ""}
           ${m.source ? ` • <b>Quelle:</b> ${escapeHtml(typeof m.source === "string" ? m.source : "homebrew")}` : ""}
         </p>
       `;
+      const extraFields = Object.fromEntries(Object.entries(rawMonster).filter(([key]) => !["id","name","sourceFile","size","type","alignment","ac","ac_note","hp","speed","abilities","saving_throws","skills","senses","languages","damage_vulnerabilities","damage_resistances","damage_immunities","condition_immunities","spellcasting","traits","actions","legendary_actions","legendary_actions_intro","challenge","xp","source"].includes(key)));
+      if (Object.keys(extraFields).length) view.insertAdjacentHTML("beforeend", `<div class="mini-box" style="margin-top:18px;"><div class="mini-box-title">Weitere Fähigkeiten &amp; Hintergründe</div>${renderRecordFields(extraFields, { lookups:{spell:spellLookup} })}</div>`);
+      view.insertAdjacentHTML("beforeend", renderCompleteRecord(rawMonster, { lookups:{spell:spellLookup} }));
       }
     } catch (error) {
       if (!view.innerHTML.trim()) {

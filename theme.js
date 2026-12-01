@@ -18,7 +18,7 @@
 
   function getTheme(){
     const saved = readSavedTheme();
-    return saved === "light" || saved === "dark" ? saved : "dark";
+    return saved === "light" || saved === "dark" ? saved : "light";
   }
 
   function setTheme(theme){
@@ -28,7 +28,7 @@
     writeSavedTheme(theme);
     const button = document.querySelector("[data-theme-toggle]");
     if (button) {
-      button.textContent = theme === "light" ? "Dunkel" : "Hell";
+      button.textContent = theme === "light" ? "☾ Nacht" : "☀ Pergament";
       button.title = theme === "light" ? "Dunklen Modus aktivieren" : "Hellen Modus aktivieren";
       button.setAttribute("aria-label", button.title);
     }

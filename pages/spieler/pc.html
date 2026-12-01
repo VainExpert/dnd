@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Spieler</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
   <style>
     .pc-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
     .pc-action{display:inline-flex;align-items:center;justify-content:center;padding:9px 11px;border:1px solid rgba(225,91,79,.35);border-radius:8px;background:rgba(225,91,79,.12);color:var(--text);text-decoration:none;cursor:pointer}
@@ -49,12 +49,15 @@
     </div>
   </main>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
     import {
       escapeHtml,
-      loadIndex,
-      loadMany,
+      safeContentUrl,
+      fetchJson,
+      loadCollection,
+      loadCollectionMetadata,
+      loadRecord,
       fmtSigned,
       mod,
       linkifyRefs,
@@ -66,28 +69,22 @@
       renderRollExpressionHtml,
       buildLookupIndex,
       resolveEntityRef,
-      entityLinkHtml
-    } from "../../lib.js?v=2026-04-27-hitdice-links";
+      entityLinkHtml,
+      renderCompleteRecord
+    } from "../../lib.js?v=codex-20261008";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
-    const isPlayerView = params.get("view") === "player";
+    const isPublicSite = !!window.DND_PUBLICATION;
+    const isPlayerView = isPublicSite || params.get("view") === "player";
     const isSheetView = params.get("sheet") === "1";
     const includeGmFields = params.get("gm") === "1" && !isPlayerView;
 
     if (!id) {
       view.innerHTML = "<p>Fehlende SC-ID.</p>";
       throw new Error("Fehlende SC-ID");
-    }
-
-    const cacheMode = (location.hostname === "localhost" || location.hostname === "127.0.0.1") ? "no-cache" : "force-cache";
-
-    async function fetchJson(url){
-      const r = await fetch(url, { cache: cacheMode });
-      if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
-      return r.json();
     }
 
     async function loadPc(){
@@ -101,18 +98,7 @@
         return await fetchJson(`../../data/pcs/${encodeURIComponent(id)}.json`);
       } catch {}
 
-      const files = await loadIndex("../../data/pcs/index.json").catch(() => []);
-      const pcs = await loadMany("../../data/pcs", files).catch(() => []);
-      const key = id.toLowerCase();
-      return pcs.find(p => String(p.id || "").toLowerCase() === key) ||
-             pcs.find(p => String(p.name || "").toLowerCase() === key) ||
-             null;
-    }
-
-    async function loadLinkedLookup(basePath, normalize){
-      const files = await loadIndex(`${basePath}/index.json`).catch(() => []);
-      const entries = await loadMany(basePath, files).catch(() => []);
-      return buildLookupIndex(entries.map(normalize));
+      return loadRecord("../../data/pcs", id).catch(() => null);
     }
 
     const rawPc = await loadPc();
@@ -122,30 +108,28 @@
       throw new Error("SC nicht gefunden");
     }
 
-    const [itemLookup, spellLookup, classEntries, featEntries, spellEntries, itemEntries] = await Promise.all([
-      loadLinkedLookup("../../data/items", normalizeItem),
-      loadLinkedLookup("../../data/spells", normalizeSpell),
-      loadIndex("../../data/classes/index.json")
-        .then(files => loadMany("../../data/classes", files))
-        .catch(() => []),
-      loadIndex("../../data/feats/index.json")
-        .then(files => loadMany("../../data/feats", files))
-        .catch(() => []),
-      loadIndex("../../data/spells/index.json")
-        .then(files => loadMany("../../data/spells", files))
-        .catch(() => []),
-      loadIndex("../../data/items/index.json")
-        .then(files => loadMany("../../data/items", files))
-        .catch(() => [])
-    ]);
+    const [itemEntries, spellEntries, classEntries, featEntries] = await (isPlayerView ? Promise.all([
+      loadCollectionMetadata("../../data/items").catch(() => []),
+      loadCollectionMetadata("../../data/spells").catch(() => []),
+      Promise.resolve([]),
+      Promise.resolve([])
+    ]) : Promise.all([
+      loadCollection("../../data/items", { normalize: normalizeItem }).catch(() => []),
+      loadCollection("../../data/spells", { normalize: normalizeSpell }).catch(() => []),
+      loadCollection("../../data/classes").catch(() => []),
+      loadCollection("../../data/feats").catch(() => [])
+    ]));
+    const itemLookup = buildLookupIndex(itemEntries);
+    const spellLookup = buildLookupIndex(spellEntries);
 
     titleEl.textContent = p.name || "SC";
 
     const subtitle = [p.race, p.class, p.subclass ? `(${p.subclass})` : null, p.level ? `Lv ${p.level}` : null]
       .filter(Boolean).join(" &bull; ");
 
-    const portrait = p.portrait
-      ? `<img src="${escapeHtml(p.portrait)}" alt="${escapeHtml(p.name || "SC")}" style="width:180px;height:220px;object-fit:cover;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.25);" />`
+    const portraitUrl = safeContentUrl(p.portrait, { image: true });
+    const portrait = portraitUrl
+      ? `<img src="${escapeHtml(portraitUrl)}" alt="${escapeHtml(p.name || "SC")}" style="width:180px;height:220px;object-fit:cover;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.25);" />`
       : "";
 
     const ab = p.abilities || {};
@@ -172,26 +156,25 @@
 
     const classLookup = new Map();
     for (const entry of classEntries.filter(Boolean)) {
-      for (const key of [entry.id, entry.name, entry.original_name]) {
+      for (const key of [entry.id, entry.name, entry.original_name, ...(entry.aliases || [])]) {
         const slug = textKey(key);
         if (slug && !classLookup.has(slug)) classLookup.set(slug, entry);
       }
     }
     const selectedClassData = classLookup.get(textKey(p.class)) || classLookup.get(String(p.class || "").toLowerCase()) || null;
     const sortedFeats = featEntries.filter(Boolean).sort((a, b) => displayName(a).localeCompare(displayName(b), "de"));
-    const sortedSpells = spellEntries.filter(Boolean).map(normalizeSpell).sort((a, b) => displayName(a).localeCompare(displayName(b), "de"));
+    const sortedSpells = [...spellEntries].sort((a, b) => displayName(a).localeCompare(displayName(b), "de"));
 
     function displayName(entry){
       return entry?.name || entry?.original_name || entry?.id || "";
     }
     const itemCatalog = [...new Map(itemEntries
       .filter(Boolean)
-      .map(normalizeItem)
       .map(item => [item.id || item.name, item])).values()]
       .sort((a, b) => String(a.name || a.id || "").localeCompare(String(b.name || b.id || ""), "de"));
     const fullItemLookup = new Map();
     for (const item of itemCatalog) {
-      for (const key of [item.id, item.name]) {
+      for (const key of [item.id, item.name, ...(item.aliases || [])]) {
         const slug = textKey(key);
         if (slug && !fullItemLookup.has(slug)) fullItemLookup.set(slug, item);
       }
@@ -1969,7 +1952,7 @@
       const sheetUrl = `pc.html?id=${currentId}&sheet=1`;
       return `
         <div class="pc-actions">
-          <a class="pc-action" href="${escapeHtml(isPlayerView ? gmUrl : playerUrl)}">${isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
+          <a class="pc-action" href="${escapeHtml(isPublicSite ? playerUrl : isPlayerView ? gmUrl : playerUrl)}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
           <a class="pc-action" href="../werkzeuge/character-builder.html?pc=${currentId}">Im Builder bearbeiten</a>
           <a class="pc-action" href="${escapeHtml(sheetUrl)}">Charactersheet exportieren</a>
           ${isSheetView ? `<button class="pc-action" type="button" id="printSheet">Drucken / PDF</button>` : ""}
@@ -2001,12 +1984,12 @@
               <div class="mini-box" style="margin-top:12px;">
                 <div class="mini-box-title">Attribute</div>
                 <div class="mini-box-text">
-                  <b>STR</b> ${ab.str ?? "-"} (${fmtSigned(mod(ab.str ?? 10))}) &bull;
-                  <b>DEX</b> ${ab.dex ?? "-"} (${fmtSigned(mod(ab.dex ?? 10))}) &bull;
-                  <b>CON</b> ${ab.con ?? "-"} (${fmtSigned(mod(ab.con ?? 10))}) &bull;
-                  <b>INT</b> ${ab.int ?? "-"} (${fmtSigned(mod(ab.int ?? 10))}) &bull;
-                  <b>WIS</b> ${ab.wis ?? "-"} (${fmtSigned(mod(ab.wis ?? 10))}) &bull;
-                  <b>CHA</b> ${ab.cha ?? "-"} (${fmtSigned(mod(ab.cha ?? 10))})
+                  <b>STR</b> ${escapeHtml(ab.str ?? "-")} (${fmtSigned(mod(ab.str ?? 10))}) &bull;
+                  <b>DEX</b> ${escapeHtml(ab.dex ?? "-")} (${fmtSigned(mod(ab.dex ?? 10))}) &bull;
+                  <b>CON</b> ${escapeHtml(ab.con ?? "-")} (${fmtSigned(mod(ab.con ?? 10))}) &bull;
+                  <b>INT</b> ${escapeHtml(ab.int ?? "-")} (${fmtSigned(mod(ab.int ?? 10))}) &bull;
+                  <b>WIS</b> ${escapeHtml(ab.wis ?? "-")} (${fmtSigned(mod(ab.wis ?? 10))}) &bull;
+                  <b>CHA</b> ${escapeHtml(ab.cha ?? "-")} (${fmtSigned(mod(ab.cha ?? 10))})
                 </div>
               </div>
             ` : ""}
@@ -2223,9 +2206,9 @@
     }
 
     function stripHtml(html){
-      const tmp = document.createElement("div");
+      const tmp = document.createElement("template");
       tmp.innerHTML = html || "";
-      return tmp.textContent || tmp.innerText || "";
+      return tmp.content.textContent || "";
     }
 
     const character = p.character || {};
@@ -2242,15 +2225,15 @@
     const dynamicWeaponsHtml = renderDynamicWeapons(dynamicInventoryEntries);
     const dynamicActionsHtml = renderDynamicActions(dynamicInventoryEntries);
     const dynamicSpellsHtml = renderDynamicSpells(dynamicInventoryEntries);
-    const characterInventoryEditorHtml = renderCharacterInventoryEditor();
-    const resourceList = collectResources({ spellcasting, features, inventoryEntries: dynamicInventoryEntries });
-    const resourceTrackerHtml = renderResourceTracker(resourceList);
+    const characterInventoryEditorHtml = isPlayerView ? "" : renderCharacterInventoryEditor();
+    const resourceList = isPlayerView ? [] : collectResources({ spellcasting, features, inventoryEntries: dynamicInventoryEntries });
+    const resourceTrackerHtml = isPlayerView ? "" : renderResourceTracker(resourceList);
 
     const identityDetails = renderDefinitionList(Object.entries(identity).filter(([key]) => !["name", "player_name", "class", "race"].includes(key)));
     const combatDetails = renderDefinitionList(Object.entries(combat).filter(([key]) => key !== "attacks_and_cantrips"));
     const spellcastingDetails = renderDefinitionList(Object.entries(spellcasting));
     const equipmentDetails = renderDefinitionList(Object.entries(equipment).filter(([key]) => !["items", "currency", "attuned_magic_items_listed"].includes(key)));
-    const levelUpHtml = renderLevelUpPanel(selectedClassData);
+    const levelUpHtml = isPlayerView ? "" : renderLevelUpPanel(selectedClassData);
     const rawSections = [
       ["Identität", identityDetails],
       ["Kampf", combatDetails],
@@ -2303,12 +2286,12 @@
               <div class="mini-box-title">Attribute</div>
               <div class="mini-box-text">
                 <div>
-                  <b>STR</b> ${ab.str ?? "-"} (${fmtSigned(mod(ab.str ?? 10))}) &bull;
-                  <b>DEX</b> ${ab.dex ?? "-"} (${fmtSigned(mod(ab.dex ?? 10))}) &bull;
-                  <b>CON</b> ${ab.con ?? "-"} (${fmtSigned(mod(ab.con ?? 10))}) &bull;
-                  <b>INT</b> ${ab.int ?? "-"} (${fmtSigned(mod(ab.int ?? 10))}) &bull;
-                  <b>WIS</b> ${ab.wis ?? "-"} (${fmtSigned(mod(ab.wis ?? 10))}) &bull;
-                  <b>CHA</b> ${ab.cha ?? "-"} (${fmtSigned(mod(ab.cha ?? 10))})
+                  <b>STR</b> ${escapeHtml(ab.str ?? "-")} (${fmtSigned(mod(ab.str ?? 10))}) &bull;
+                  <b>DEX</b> ${escapeHtml(ab.dex ?? "-")} (${fmtSigned(mod(ab.dex ?? 10))}) &bull;
+                  <b>CON</b> ${escapeHtml(ab.con ?? "-")} (${fmtSigned(mod(ab.con ?? 10))}) &bull;
+                  <b>INT</b> ${escapeHtml(ab.int ?? "-")} (${fmtSigned(mod(ab.int ?? 10))}) &bull;
+                  <b>WIS</b> ${escapeHtml(ab.wis ?? "-")} (${fmtSigned(mod(ab.wis ?? 10))}) &bull;
+                  <b>CHA</b> ${escapeHtml(ab.cha ?? "-")} (${fmtSigned(mod(ab.cha ?? 10))})
                 </div>
               </div>
             </div>
@@ -2346,6 +2329,7 @@
         ${rawSections.map(([sectionTitle, html]) => renderInfoBox(sectionTitle, html)).join("")}
       </div>
     `;
+      view.insertAdjacentHTML("beforeend", renderCompleteRecord(rawPc, { lookups:{spell:spellLookup, item:itemLookup} }));
       bindLevelUpPanel();
       bindResourceTracker(resourceList);
       bindCharacterInventoryEditor();

@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Gegenstände</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
@@ -51,19 +51,20 @@
 
     <main class="main">
       <div class="content" style="max-width:1100px;">
+        <div class="collection-intro"><div><span class="section-eyebrow">Die Sammlungen des Abenteuerkodex</span><h1>Die Schatzkammer</h1><p>Ausrüstung für die nächste Reise und Artefakte für große Geschichten. Entdecke Preise, Eigenschaften und sämtliche Regeln.</p></div><span class="collection-mark" aria-hidden="true">✧</span></div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
           <select id="type" class="select"><option value="">Alle Typen</option></select>
           <select id="rarity" class="select"><option value="">Alle Seltenheiten</option></select>
           <select id="vendor" class="select"><option value="">Alle Händler</option></select>
         </div>
-        <div id="grid" class="card-grid"></div>
+        <div id="grid" class="card-grid"><p class="catalog-empty" role="status">Die Schatzkammer wird geöffnet …</p></div>
       </div>
     </main>
   </div>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, normalizeItem, renderRichText } from "../../lib.js?v=2026-04-20-vendor-filter";
+    import { escapeHtml, loadIndex, loadMany, normalizeItem, renderRichText, renderEntityArtwork, setupCatalog, itemKindLabel } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -82,12 +83,7 @@
     }
 
     function kindDisplay(item){
-      const type = String(item.type ?? "").trim();
-      const category = String(item.item_category ?? "").trim();
-      if (!type) return category || "Item";
-      if (!category || category.toLowerCase() === type.toLowerCase()) return type;
-      if (type.toLowerCase() === "item") return category;
-      return `${type} - ${category}`;
+      return itemKindLabel(item);
     }
 
     function attunementDisplay(item){
@@ -135,6 +131,7 @@
 
       return `
         <div class="mini-card">
+          ${renderEntityArtwork(item, "item")}
           <div class="mini-head">
             <div class="mini-title"><a href="${href}">${escapeHtml(item.name)}</a></div>
             <div class="mini-sub">${escapeHtml(kindDisplay(item))}${item.rarity ? " &bull; " + escapeHtml(item.rarity) : ""}</div>
@@ -150,6 +147,7 @@
             ${tagSummary ? `<div class="mini-footer muted">Tags: ${tagSummary}</div>` : ""}
             ${item.source ? `<div class="mini-footer muted">Quelle: ${escapeHtml(item.source)}</div>` : ""}
           </div>
+          <a class="catalog-open" href="${href}">Alle Gegenstandsdetails <span aria-hidden="true">↗</span></a>
         </div>
       `;
     }
@@ -196,7 +194,7 @@
         ...(item.tags ?? []),
         ...(item.modifiers ?? []),
         ...(item.effects ?? []),
-        ...(item.vendors ?? [])
+        ...(item.vendors ?? []), JSON.stringify(item)
       ].join(" ").toLowerCase();
 
       if (query && !haystack.includes(query)) return false;
@@ -213,8 +211,10 @@
       const vendor = vendorEl.value;
 
       const filtered = items.filter(item => matches(item, query, type, rarity, vendor));
-      grid.innerHTML = filtered.map(card).join("") || "<p>Keine Treffer.</p>";
+      grid.innerHTML = catalog.prepare(filtered).map(card).join("") || '<p class="catalog-empty">Keine Gegenstände gefunden. Ändere die Suche oder setze die Filter zurück.</p>';
     }
+
+    const catalog = setupCatalog({ grid, filters:[typeEl,rarityEl,vendorEl], total:items.length, label:"Die Schatzkammer", description:"Ausrüstung für die nächste Reise und Artefakte für große Geschichten. Entdecke Preise, Eigenschaften und sämtliche Regeln.", onChange:render });
 
     qEl.addEventListener("input", render);
     typeEl.addEventListener("change", render);

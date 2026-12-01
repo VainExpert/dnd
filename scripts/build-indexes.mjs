@@ -1,10 +1,11 @@
 // scripts/build-indexes.mjs
 import fs from "node:fs";
 import path from "node:path";
+import { collectionIndex } from "./collection-identities.mjs";
 
 /**
  * Generates index.json files for JSON-backed collections:
- *   data/<collection>/index.json  -> { files: [...] }
+ *   data/<collection>/index.json  -> { files: [...], entries: [{id, name, file, aliases?}], aliases?: { alias: file } }
  *
  * Also generates a maps index from images in:
  *   assets/maps/  -> data/maps/index.json  -> { maps: [{ title, file, tags, blurb }] }
@@ -12,7 +13,12 @@ import path from "node:path";
  * Supported map image extensions: .webp, .png, .jpg, .jpeg
  */
 
-const jsonCollections = ["spells", "items", "pcs", "tables"];
+const jsonCollections = ["spells", "items", "pcs", "tables", "classes", "classes/subclasses", "classes/options/metamagic", "races", "feats", "backgrounds", "monsters/npc"];
+
+function writeCollectionIndex(dir, files) {
+  const entries = files.map(file => ({ file, record: JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")) }));
+  fs.writeFileSync(path.join(dir, "index.json"), JSON.stringify(collectionIndex(entries), null, 2) + "\n");
+}
 
 // --- JSON collections --------------------------------------------------------
 for (const c of jsonCollections) {
@@ -29,7 +35,7 @@ for (const c of jsonCollections) {
     .filter((f) => f.endsWith(".json") && f !== "index.json")
     .sort((a, b) => a.localeCompare(b, "en"));
 
-  fs.writeFileSync(path.join(dir, "index.json"), JSON.stringify({ files }, null, 2));
+  writeCollectionIndex(dir, files);
   console.log(`Wrote data/${c}/index.json (${files.length} files)`);
 }
 
@@ -248,11 +254,11 @@ if (!fs.existsSync(monstersDir)) {
       .filter((f) => f.endsWith(".json") && f !== "index.json")
       .sort((a, b) => a.localeCompare(b, "en"));
 
-    fs.writeFileSync(path.join(folderDir, "index.json"), JSON.stringify({ files }, null, 2));
+    writeCollectionIndex(folderDir, files);
     rootFiles.push(...files.map((file) => path.posix.join(folder, file)));
     console.log(`Wrote data/monsters/${folder}/index.json (${files.length} files)`);
   }
 
-  fs.writeFileSync(path.join(monstersDir, "index.json"), JSON.stringify({ files: rootFiles }, null, 2));
+  writeCollectionIndex(monstersDir, rootFiles);
   console.log(`Wrote data/monsters/index.json (${rootFiles.length} files)`);
 }

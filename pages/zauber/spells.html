@@ -4,13 +4,13 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Zauber-Liste</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <div class="title">Zauber-Liste</div>
+      <div class="title">Zauberbuch</div>
       <div class="subtitle">Liste aller Zauber</div>
     </div>
     <div class="search">
@@ -51,6 +51,7 @@
 
     <main class="main">
       <div class="content" style="max-width:1100px;">
+        <div class="collection-intro"><div><span class="section-eyebrow">Die Sammlungen des Abenteuerkodex</span><h1>Das Zauberbuch</h1><p>Von kleinen Zaubertricks bis zu mächtiger Magie. Finde den passenden Zauber und lies seine vollständige Wirkung.</p></div><span class="collection-mark" aria-hidden="true">✧</span></div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
           <select id="level" class="select">
             <option value="">Alle Level</option>
@@ -63,14 +64,14 @@
           </select>
         </div>
 
-        <div id="grid" class="card-grid"></div>
+        <div id="grid" class="card-grid"><p class="catalog-empty" role="status">Das Zauberbuch wird geöffnet …</p></div>
       </div>
     </main>
   </div>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, normalizeSpell, buildLookupIndex, renderRichText } from "../../lib.js";
+    import { escapeHtml, loadIndex, loadMany, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, setupCatalog } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -111,6 +112,7 @@
 
       return `
         <div class="mini-card">
+          ${renderEntityArtwork(s, "spell")}
           <div class="mini-head">
             <div class="mini-title"><a href="${href}">${escapeHtml(s.name)}</a></div>
             <div class="mini-sub">${escapeHtml(levelLabel)}${tags ? " • " + escapeHtml(tags) : ""}</div>
@@ -125,6 +127,7 @@
             ${(s.text || s.html) ? `<div class="mini-box"><div class="mini-box-title">Effekt</div><div class="mini-box-text">${renderRichText(excerpt(s.text || ""), { lookups: { spell: spellLookup }, inlineOnly: true })}</div></div>` : ""}
             ${(s.classes && s.classes.length) ? `<div class="mini-footer muted">Klassen: ${escapeHtml(s.classes.join(", "))}</div>` : ""}
           </div>
+          <a class="catalog-open" href="${href}">Alle Zauberdetails <span aria-hidden="true">↗</span></a>
         </div>
       `;
     }
@@ -134,7 +137,7 @@
         s.id,
         s.name, s.school, s.casting_time, s.time, s.range, s.duration, s.components,
         ...(s.classes || []),
-        s.text
+        s.text, JSON.stringify(s)
       ].join(" ").toLowerCase();
 
       if (q && !hay.includes(q)) return false;
@@ -149,8 +152,10 @@
       const cls = classEl.value;
 
       const filtered = spells.filter(s => matches(s, q, lvl, cls));
-      grid.innerHTML = filtered.map(card).join("") || `<p>Keine Treffer.</p>`;
+      grid.innerHTML = catalog.prepare(filtered).map(card).join("") || `<p class="catalog-empty">Keine Zauber gefunden. Ändere die Suche oder setze die Filter zurück.</p>`;
     }
+
+    const catalog = setupCatalog({ grid, filters:[levelEl,classEl], total:spells.length, label:"Das Zauberbuch", description:"Von kleinen Zaubertricks bis zu mächtiger Magie. Finde den passenden Zauber und lies seine vollständige Wirkung.", onChange:render });
 
     qEl.addEventListener("input", render);
     levelEl.addEventListener("change", render);

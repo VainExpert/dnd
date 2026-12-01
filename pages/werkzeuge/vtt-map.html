@@ -4,9 +4,9 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Kartenmodus</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
-  <script src="../../nav.js" defer></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
+  <script src="../../nav.js?v=codex-20261008" defer></script>
   <style>
     .vtt-shell{ display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:12px; align-items:stretch; min-height:calc(100vh - 128px); }
     .vtt-main{ min-width:0; display:grid; grid-template-rows:auto minmax(420px,1fr); gap:10px; }
@@ -148,7 +148,7 @@
   </div>
 
   <script type="module">
-    import { escapeHtml } from "../../lib.js";
+    import { escapeHtml, safeContentUrl } from "../../lib.js?v=codex-20261008";
 
     const STORAGE_KEY = "dnd.vttMaps.v1";
     const MAP_USAGE_KEY = "dnd.mapUsageLog.v1";
@@ -486,7 +486,8 @@
       const selected = obj.id === selectedId ? " selected" : "";
       const locked = obj.locked ? " locked" : "";
       if (obj.type === "token" || obj.type === "icon"){
-        const img = obj.imagePath ? `<img src="${escapeHtml(obj.imagePath)}" alt="">` : `<span>${escapeHtml((obj.label || "T").slice(0,2))}</span>`;
+        const imageUrl = safeContentUrl(obj.imagePath, { image: true });
+        const img = imageUrl ? `<img src="${escapeHtml(imageUrl)}" alt="">` : `<span>${escapeHtml((obj.label || "T").slice(0,2))}</span>`;
         return `<div class="vtt-object vtt-token${selected}${locked}" data-object="${escapeHtml(obj.id)}" style="${style}" title="${escapeHtml(obj.label)}">${img}</div>`;
       }
       if (obj.type === "marker"){

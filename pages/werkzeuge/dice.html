@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Würfel</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 
   <style>
     .tool-row{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
@@ -272,7 +272,7 @@
         <div class="mini-box-text">
           <div class="tool-row">
             <label class="small">Anzahl</label>
-            <input id="quickCount" class="select" type="number" min="1" value="1" style="width:110px;">
+            <input id="quickCount" class="select" type="number" min="1" max="1000" step="1" value="1" style="width:110px;">
             <label class="small">Modifikator</label>
             <input id="quickMod" class="select" type="number" step="1" value="0" style="width:110px;">
           </div>
@@ -299,7 +299,7 @@ Vorteil: 2W20kh1+5"></textarea>
 
           <div class="tool-row" style="margin-top:10px;">
             <label class="small">Jede Zeile wiederholen</label>
-            <input id="repeat" class="select" type="number" min="1" value="1" style="width:110px;">
+            <input id="repeat" class="select" type="number" min="1" max="100" step="1" value="1" style="width:110px;">
             <button id="rollExpr" class="btn">Würfeln</button>
             <div id="animArea" class="roll-anim"></div>
             <button id="clearHistory" class="btn">Verlauf leeren</button>
@@ -308,6 +308,7 @@ Vorteil: 2W20kh1+5"></textarea>
       </div>
     </div>
 
+    <p id="rollError" class="small" role="alert" hidden></p>
     <div class="grid" style="margin-top:14px;">
       <div class="mini-box">
         <div class="mini-box-title">Münzwurf</div>
@@ -467,9 +468,9 @@ Vorteil: 2W20kh1+5"></textarea>
   </div>
 </main>
 
-<script src="../../nav.js"></script>
+<script src="../../nav.js?v=codex-20261008"></script>
 <script type="module">
-  import { escapeHtml, normalizeTable, rollTableEntry, renderTableHtml } from "../../lib.js";
+  import { escapeHtml, normalizeTable, rollTableEntry, renderTableHtml, diceLimits, parseDiceToken, parseDiceExpression, rollDiceExpression, expectedDiceExpression } from "../../lib.js?v=codex-20261008";
   import { TABLE_FILES, TABLE_DATA_BY_FILE } from "../../data/tables/tables-data.js?v=3";
 
   function randInt(min, max){
@@ -484,135 +485,14 @@ Vorteil: 2W20kh1+5"></textarea>
     return normalizeDiceExpression(expr).replace(/d/gi, "W");
   }
 
-  function parseDiceToken(tok){
-    const normalized = normalizeDiceExpression(tok);
-    const m = normalized.match(/^(\d*)d(\d+|%)(?:(kh|kl|dh|dl)(\d+))?$/i);
-    if (!m) return null;
-    const count = m[1] ? Number(m[1]) : 1;
-    const sides = (m[2] === "%") ? 100 : Number(m[2]);
-    const mode = m[3] ? m[3].toLowerCase() : null;
-    const keepDropN = m[4] ? Number(m[4]) : null;
-    return { count, sides, mode, keepDropN, raw: normalized };
-  }
-
-  function rollDice(spec){
-    const rolls = Array.from({ length: spec.count }, () => randInt(1, spec.sides));
-    let kept = [...rolls];
-    if (spec.mode && spec.keepDropN != null){
-      const n = Math.max(0, Math.min(spec.keepDropN, rolls.length));
-      const sorted = [...rolls].sort((a, b) => a - b);
-      if (spec.mode === "kh") kept = sorted.slice(-n);
-      if (spec.mode === "kl") kept = sorted.slice(0, n);
-      if (spec.mode === "dh") kept = sorted.slice(0, sorted.length - n);
-      if (spec.mode === "dl") kept = sorted.slice(n);
-    }
-    const sum = kept.reduce((a, b) => a + b, 0);
-    return { rolls, kept, sum };
-  }
-
-  function tokenize(expr){
-    const s = normalizeDiceExpression(expr);
-    const tokens = [];
-    let i = 0;
-    const isOp = c => ["+","-","*","/","(",")"].includes(c);
-
-    while (i < s.length){
-      const c = s[i];
-      if (isOp(c)){
-        tokens.push({ type:"op", v:c });
-        i++;
-        continue;
-      }
-      const diceMatch = s.slice(i).match(/^(\d*d(\d+|%)(?:kh\d+|kl\d+|dh\d+|dl\d+)?)?/i);
-      if (diceMatch && diceMatch[0]){
-        const tok = diceMatch[0];
-        if (tok.includes("d") || tok.includes("D")){
-          tokens.push({ type:"dice", v:tok });
-          i += tok.length;
-          continue;
-        }
-      }
-      const num = s.slice(i).match(/^\d+(\.\d+)?/);
-      if (num){
-        tokens.push({ type:"num", v:num[0] });
-        i += num[0].length;
-        continue;
-      }
-      tokens.push({ type:"unknown", v:c });
-      i++;
-    }
-    return tokens;
-  }
-
-  function toRPN(tokens){
-    const out = [];
-    const ops = [];
-    const prec = { "+":1, "-":1, "*":2, "/":2 };
-    for (const t of tokens){
-      if (t.type === "num" || t.type === "dice"){
-        out.push(t);
-        continue;
-      }
-      if (t.type === "op"){
-        const op = t.v;
-        if (op === "("){
-          ops.push(op);
-          continue;
-        }
-        if (op === ")"){
-          while (ops.length && ops[ops.length - 1] !== "(") out.push({ type:"op", v:ops.pop() });
-          if (ops.length && ops[ops.length - 1] === "(") ops.pop();
-          continue;
-        }
-        while (ops.length && ops[ops.length - 1] !== "(" && prec[ops[ops.length - 1]] >= prec[op]){
-          out.push({ type:"op", v:ops.pop() });
-        }
-        ops.push(op);
-      }
-    }
-    while (ops.length) out.push({ type:"op", v:ops.pop() });
-    return out;
-  }
-
-  function evalRPN(rpn){
-    const stack = [];
-    const breakdownParts = [];
-
-    function pushVal(val, label){
-      stack.push({ value: val, label });
-    }
-
-    for (const t of rpn){
-      if (t.type === "num"){
-        pushVal(Number(t.v), t.v);
-      } else if (t.type === "dice"){
-        const spec = parseDiceToken(t.v);
-        if (!spec) throw new Error(`Bad dice token: ${t.v}`);
-        const r = rollDice(spec);
-        const keptStr = spec.mode ? ` -> [${r.kept.join(",")}]` : "";
-        breakdownParts.push(`${formatDiceExpression(t.v)} = [${r.rolls.join(",")}]${keptStr} = ${r.sum}`);
-        pushVal(r.sum, `${formatDiceExpression(t.v)}=${r.sum}`);
-      } else if (t.type === "op"){
-        const b = stack.pop();
-        const a = stack.pop();
-        if (!a || !b) throw new Error("Invalid expression");
-        let v = 0;
-        if (t.v === "+") v = a.value + b.value;
-        if (t.v === "-") v = a.value - b.value;
-        if (t.v === "*") v = a.value * b.value;
-        if (t.v === "/") v = a.value / b.value;
-        pushVal(v, `(${a.label}${t.v}${b.label})`);
-      }
-    }
-
-    if (stack.length !== 1) throw new Error("Invalid expression");
-    return { total: stack[0].value, breakdown: breakdownParts };
-  }
+  const limits = diceLimits();
 
   function rollExpression(expr){
-    const tokens = tokenize(expr);
-    if (tokens.some(t => t.type === "unknown")) throw new Error("Invalid characters in expression");
-    return evalRPN(toRPN(tokens));
+    return rollDiceExpression(expr);
+  }
+
+  function expectedExpression(expr){
+    return expectedDiceExpression(expr || "0");
   }
 
   const historyEl = document.getElementById("history");
@@ -718,58 +598,6 @@ Vorteil: 2W20kh1+5"></textarea>
     return Array.from(counts, ([roll, count]) => ({ roll, probability: count / 400 }));
   }
 
-  function averageDiceToken(tok){
-    const spec = parseDiceToken(tok);
-    if (!spec) return { average: 0, diceAverage: 0 };
-    const rollAverage = (spec.sides + 1) / 2;
-    const diceAverage = spec.count * rollAverage;
-    if (!spec.mode || spec.keepDropN == null){
-      return { average: diceAverage, diceAverage };
-    }
-
-    let total = 0;
-    let combinations = 0;
-    const rolls = Array(spec.count).fill(1);
-    function walk(index){
-      if (index >= rolls.length){
-        const sorted = [...rolls].sort((a, b) => a - b);
-        const n = Math.max(0, Math.min(spec.keepDropN, sorted.length));
-        let kept = sorted;
-        if (spec.mode === "kh") kept = sorted.slice(-n);
-        if (spec.mode === "kl") kept = sorted.slice(0, n);
-        if (spec.mode === "dh") kept = sorted.slice(0, sorted.length - n);
-        if (spec.mode === "dl") kept = sorted.slice(n);
-        total += kept.reduce((sum, value) => sum + value, 0);
-        combinations++;
-        return;
-      }
-      for (let value = 1; value <= spec.sides; value++){
-        rolls[index] = value;
-        walk(index + 1);
-      }
-    }
-
-    if (Math.pow(spec.sides, spec.count) <= 200000) walk(0);
-    else total = diceAverage, combinations = 1;
-    return { average: total / combinations, diceAverage };
-  }
-
-  function expectedExpression(expr){
-    const tokens = tokenize(expr || "0");
-    if (!tokens.length) return { average: 0, diceAverage: 0 };
-    if (tokens.some(t => t.type === "unknown")) throw new Error("Invalid characters in damage expression");
-
-    let diceAverage = 0;
-    const rpn = toRPN(tokens).map(t => {
-      if (t.type !== "dice") return t;
-      const avg = averageDiceToken(t.v);
-      diceAverage += avg.diceAverage;
-      return { type:"num", v:String(avg.average) };
-    });
-    const average = evalRPN(rpn).total;
-    return { average, diceAverage };
-  }
-
   function chanceForMode(kind, mode, bonus, target){
     const dist = d20Distribution(mode);
     let success = 0;
@@ -809,8 +637,8 @@ Vorteil: 2W20kh1+5"></textarea>
     try{
       damage = expectedExpression(probDamageEl.value || "0");
       extraDamage = expectedExpression(probExtraDamageEl.value || "0");
-    } catch {
-      probResultEl.innerHTML = '<div class="small" style="margin-top:10px;">Schadensausdruck konnte nicht ausgewertet werden.</div>';
+    } catch (error) {
+      probResultEl.innerHTML = `<div class="small" role="alert" style="margin-top:10px;">${escapeHtml(error.message)}</div>`;
       return null;
     }
 
@@ -891,7 +719,7 @@ Vorteil: 2W20kh1+5"></textarea>
 
   for (const d of QUICK){
     quickDiceEl.appendChild(makeChip(`<b>W${d}</b> Wurf`, async () => {
-      const n = Math.max(1, Number(quickCountEl.value || 1));
+      const n = Number(quickCountEl.value || 1);
       const mod = Number(quickModEl.value || 0);
       const expr = `${n}d${d}${mod ? (mod > 0 ? `+${mod}` : `${mod}`) : ""}`;
       await animateRoll(expr, "");
@@ -917,9 +745,28 @@ Vorteil: 2W20kh1+5"></textarea>
   const exprEl = document.getElementById("expr");
   const repeatEl = document.getElementById("repeat");
   const animArea = document.getElementById("animArea");
+  const rollErrorEl = document.getElementById("rollError");
+
+  function showRollError(error){
+    rollErrorEl.textContent = error?.message || "Wurf konnte nicht ausgewertet werden.";
+    rollErrorEl.hidden = false;
+  }
+
+  function clearRollError(){
+    rollErrorEl.textContent = "";
+    rollErrorEl.hidden = true;
+  }
+
+  function validateBatch(items, repeat = 1){
+    if (!Number.isSafeInteger(repeat) || repeat < 1) throw new Error("Wiederholungen müssen eine positive ganze Zahl sein.");
+    if (!items.length) throw new Error("Bitte einen Würfelausdruck eingeben.");
+    if (items.length * repeat > limits.batchRolls) throw new Error(`Maximal ${limits.batchRolls} Würfe pro Auftrag erlaubt.`);
+    const diceCount = items.reduce((sum, item) => sum + parseDiceExpression(item.expr).diceCount, 0) * repeat;
+    if (diceCount > limits.batchDice) throw new Error(`Maximal ${limits.batchDice} einzelne Würfel pro Auftrag erlaubt.`);
+  }
 
   function uniqDiceTokens(expr){
-    return tokenize(expr).filter(t => t.type === "dice").map(t => t.v);
+    return parseDiceExpression(expr).tokens.filter(t => t.type === "dice").map(t => t.v);
   }
 
   function dieFace(sides){
@@ -940,6 +787,20 @@ Vorteil: 2W20kh1+5"></textarea>
   }
 
   async function animateRoll(expr, label){
+    try {
+      // Validate before starting the animation or adding anything to the log.
+      parseDiceExpression(expr);
+      clearRollError();
+      await animateValidatedRoll(expr, label);
+      return true;
+    } catch (error) {
+      animArea.innerHTML = "";
+      showRollError(error);
+      return false;
+    }
+  }
+
+  async function animateValidatedRoll(expr, label){
     const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const diceTokens = uniqDiceTokens(expr);
     animArea.innerHTML = "";
@@ -997,15 +858,27 @@ Vorteil: 2W20kh1+5"></textarea>
     setTimeout(() => { animArea.innerHTML = ""; }, 1200);
   }
 
-  document.getElementById("rollExpr").addEventListener("click", async () => {
-    const lines = parseLines(exprEl.value || "");
-    const rep = Math.max(1, Number(repeatEl.value || 1));
-    for (const line of lines){
-      const { label, expr } = splitLabel(line);
-      for (let i = 0; i < rep; i++){
-        const lbl = label ? (rep > 1 ? `${label} #${i + 1}` : label) : (rep > 1 ? `Roll #${i + 1}` : "");
-        await animateRoll(expr, lbl);
+  const rollExprBtn = document.getElementById("rollExpr");
+  let batchRunning = false;
+  rollExprBtn.addEventListener("click", async () => {
+    if (batchRunning) return;
+    try {
+      const items = parseLines(exprEl.value || "").map(splitLabel);
+      const rep = Number(repeatEl.value || 1);
+      validateBatch(items, rep);
+      batchRunning = true;
+      rollExprBtn.disabled = true;
+      for (const { label, expr } of items){
+        for (let i = 0; i < rep; i++){
+          const lbl = label ? (rep > 1 ? `${label} #${i + 1}` : label) : (rep > 1 ? `Roll #${i + 1}` : "");
+          if (!await animateRoll(expr, lbl)) return;
+        }
       }
+    } catch (error) {
+      showRollError(error);
+    } finally {
+      batchRunning = false;
+      rollExprBtn.disabled = false;
     }
   });
 
@@ -1203,7 +1076,7 @@ Vorteil: 2W20kh1+5"></textarea>
           exprEl.value = (exprEl.value ? (exprEl.value.trimEnd() + "\n") : "") + formatDiceExpression(it.expr);
           return;
         }
-        addHistory(it.path, it.expr, rollExpression(it.expr));
+        animateRoll(it.expr, it.path);
       });
     });
   }
@@ -1242,8 +1115,12 @@ Vorteil: 2W20kh1+5"></textarea>
         extractStatus.textContent = `${key} geladen: ${id} (${items.length} Ausdrücke gefunden)`;
         renderExtractList(items);
         if (auto && items.length){
-          for (const it of items){
-            try { addHistory(it.path, it.expr, rollExpression(it.expr)); } catch {}
+          try {
+            validateBatch(items);
+            clearRollError();
+            for (const it of items) addHistory(it.path, it.expr, rollExpression(it.expr));
+          } catch (error) {
+            showRollError(error);
           }
         }
       } catch {
@@ -1303,8 +1180,8 @@ Vorteil: 2W20kh1+5"></textarea>
           </div>
         </div>
       `;
-    } catch {
-      tableResult.innerHTML = '<div class="small">Tabelle konnte nicht gewürfelt werden.</div>';
+    } catch (error) {
+      tableResult.innerHTML = `<div class="small" role="alert">${escapeHtml(error.message)}</div>`;
     }
   }
 

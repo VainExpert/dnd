@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { collectionIndex, collectionIssues } from "./collection-identities.mjs";
+import { buildSearchManifest } from "./publication-policy.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataRoot = path.join(root, "data");
@@ -15,7 +17,7 @@ function toDisplay(filePath) {
 
 function walk(dir, files = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name === ".git") continue;
+    if ([".git", "dist", "node_modules"].includes(entry.name)) continue;
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) walk(fullPath, files);
     else if (entry.isFile()) files.push(fullPath);
@@ -87,6 +89,7 @@ function checkIndexReferences(files) {
     .filter(file => path.basename(file) === "index.json")) {
     const indexJson = parseJsonFile(indexPath);
     const baseDir = path.dirname(indexPath);
+    const entries = [];
     for (const file of listedIndexFiles(indexJson)) {
       const target = path.resolve(baseDir, file);
       if (!target.startsWith(baseDir + path.sep)) {
@@ -97,7 +100,32 @@ function checkIndexReferences(files) {
         errors.push(`${toDisplay(indexPath)}: missing indexed file ${file}`);
         continue;
       }
-      if (target.endsWith(".json")) parseJsonFile(target, { ignoreNotRelevant: false });
+      if (target.endsWith(".json")) {
+        const record = parseJsonFile(target, { ignoreNotRelevant: false });
+        if (record) entries.push({ file, record });
+      }
+    }
+    const issues = collectionIssues(entries);
+    for (const issue of issues) errors.push(`${toDisplay(indexPath)}: ${issue}`);
+    if (!issues.length && entries.length) {
+      const generated = collectionIndex(entries);
+      if (JSON.stringify(indexJson.entries) !== JSON.stringify(generated.entries)) {
+        errors.push(`${toDisplay(indexPath)}: stale lookup metadata (run node scripts/build-lookup-indexes.mjs)`);
+      }
+      const expected = generated.aliases || {};
+      const actual = indexJson.aliases || {};
+      for (const key of new Set([...Object.keys(expected), ...Object.keys(actual)])) {
+        if (expected[key] !== actual[key]) errors.push(`${toDisplay(indexPath)}: stale alias mapping "${key}" (regenerate the index)`);
+      }
+    }
+    // Image catalogs are indexed collections too; their full file paths are IDs.
+    for (const catalog of [indexJson?.maps, indexJson?.icons].filter(Array.isArray)) {
+      const ids = new Map();
+      for (const entry of catalog) {
+        const id = String(entry.id || entry.file || "").trim().normalize("NFKC").toLowerCase();
+        if (ids.has(id)) errors.push(`${toDisplay(indexPath)}: duplicate canonical ID "${id}" in asset catalog`);
+        ids.set(id, entry);
+      }
     }
   }
 }
@@ -217,6 +245,14 @@ function main() {
   }
   checkJsonFiles(files, activeDataFiles);
   checkIndexReferences(files);
+  try {
+    const actual = JSON.parse(readText(path.join(dataRoot, "search-index.json")));
+    if (JSON.stringify(actual) !== JSON.stringify(buildSearchManifest())) {
+      errors.push("data/search-index.json: stale search manifest (run npm run build:search)");
+    }
+  } catch (error) {
+    errors.push(`Search manifest check failed: ${error.message} (run npm run build:search)`);
+  }
   checkHtmlAssetLinks(files);
   checkInlineModules(files);
   checkMojibake(files);

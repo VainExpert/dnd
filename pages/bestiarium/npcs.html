@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>NSC</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
@@ -57,9 +57,9 @@
     </main>
   </div>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, fmtSigned, mod, renderRichText, formatSpeedList, renderRollExpressionHtml } from "../../lib.js?v=2026-04-27-hitdice-links";
+    import { escapeHtml, loadIndex, loadMany, fmtSigned, mod, renderRichText, formatSpeedList, renderRollExpressionHtml } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -133,6 +133,12 @@
     }
 
     function card(n){
+      if (window.DND_PUBLICATION) {
+        return `<div class="mini-card"><div class="mini-head">
+          <div class="mini-title"><a href="./npc.html?id=${encodeURIComponent(n.id || n.name || "")}&view=player">${escapeHtml(n.name)}</a></div>
+          <div class="mini-sub">${escapeHtml([n.race, n.role, n.faction, n.alignment].filter(Boolean).join(" • "))}</div>
+          </div><div class="mini-body">${n.public_text ? renderRichText(n.public_text) : "Keine öffentlichen Details hinterlegt."}</div></div>`;
+      }
       const ab = n.abilities || {};
       const subtitle = [n.race, n.role, n.faction].filter(Boolean).join(" • ");
       const details = [n.type, n.alignment].filter(Boolean).join(", ");
@@ -152,12 +158,12 @@
             <div class="mini-box">
               <div class="mini-box-title">Attribute</div>
               <div class="mini-box-text">
-                <span class="abi"><b>STR</b> ${ab.str ?? "—"} (${fmtSigned(mod(ab.str ?? 10))})</span>
-                <span class="abi"><b>DEX</b> ${ab.dex ?? "—"} (${fmtSigned(mod(ab.dex ?? 10))})</span>
-                <span class="abi"><b>CON</b> ${ab.con ?? "—"} (${fmtSigned(mod(ab.con ?? 10))})</span>
-                <span class="abi"><b>INT</b> ${ab.int ?? "—"} (${fmtSigned(mod(ab.int ?? 10))})</span>
-                <span class="abi"><b>WIS</b> ${ab.wis ?? "—"} (${fmtSigned(mod(ab.wis ?? 10))})</span>
-                <span class="abi"><b>CHA</b> ${ab.cha ?? "—"} (${fmtSigned(mod(ab.cha ?? 10))})</span>
+                <span class="abi"><b>STR</b> ${escapeHtml(ab.str ?? "—")} (${fmtSigned(mod(ab.str ?? 10))})</span>
+                <span class="abi"><b>DEX</b> ${escapeHtml(ab.dex ?? "—")} (${fmtSigned(mod(ab.dex ?? 10))})</span>
+                <span class="abi"><b>CON</b> ${escapeHtml(ab.con ?? "—")} (${fmtSigned(mod(ab.con ?? 10))})</span>
+                <span class="abi"><b>INT</b> ${escapeHtml(ab.int ?? "—")} (${fmtSigned(mod(ab.int ?? 10))})</span>
+                <span class="abi"><b>WIS</b> ${escapeHtml(ab.wis ?? "—")} (${fmtSigned(mod(ab.wis ?? 10))})</span>
+                <span class="abi"><b>CHA</b> ${escapeHtml(ab.cha ?? "—")} (${fmtSigned(mod(ab.cha ?? 10))})</span>
               </div>
             </div>
 

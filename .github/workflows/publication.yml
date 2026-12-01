@@ -1,0 +1,35 @@
+name: Public publication
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-publication:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: npm ci --ignore-scripts
+      - run: npm run check
+      - run: npm test
+      - run: npm run build:public
+      - name: Verify public URLs on a static server
+        shell: bash
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory dist/public > /tmp/dnd-public-http.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for attempt in {1..30}; do
+            if curl --silent --fail http://127.0.0.1:8765/index.html > /dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/verify-public-http.mjs

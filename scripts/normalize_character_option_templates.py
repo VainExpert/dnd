@@ -428,6 +428,7 @@ def common(data: dict[str, Any], option_type: str, entries: list[dict[str, Any]]
         "id": data.get("id", ""),
         "type": option_type,
         "name": data.get("name", ""),
+        "aliases": data.get("aliases", []),
         "original_name": data.get("original_name"),
         "rules_version": data.get("rules_version", "2024"),
         "source": data.get("source", ""),
@@ -661,6 +662,8 @@ NORMALIZERS = {
 
 def normalize_dir(option_type: str, directory: Path) -> int:
     files: list[str] = []
+    aliases: dict[str, str] = {}
+    entries: list[dict[str, Any]] = []
     count = 0
     for path in sorted(directory.glob("*.json")):
         if path.name == "index.json":
@@ -669,8 +672,21 @@ def normalize_dir(option_type: str, directory: Path) -> int:
         normalized = NORMALIZERS[option_type](data)
         save_json(path, normalized)
         files.append(path.name)
+        identity = normalized.get("id") or normalized.get("slug") or path.stem
+        metadata = {"id": identity, "name": normalized.get("name") or normalized.get("title") or identity, "file": path.name}
+        if normalized.get("aliases"):
+            metadata["aliases"] = normalized["aliases"]
+        entries.append(metadata)
+        if normalized.get("id") and slugify(normalized["id"]) != slugify(path.stem):
+            aliases[normalized["id"]] = path.name
+        aliases.update({alias: path.name for alias in normalized.get("aliases", [])})
         count += 1
-    save_json(directory / "index.json", {"files": sorted(files, key=str.lower)})
+    files.sort(key=str.lower)
+    entries_by_file = {entry["file"]: entry for entry in entries}
+    index = {"files": files, "entries": [entries_by_file[filename] for filename in files]}
+    if aliases:
+        index["aliases"] = aliases
+    save_json(directory / "index.json", index)
     return count
 
 

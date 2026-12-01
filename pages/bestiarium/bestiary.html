@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Bestiarium</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
 </head>
 <body>
   <header class="topbar">
@@ -51,6 +51,7 @@
 
     <main class="main">
       <div class="content" style="max-width:1100px;">
+        <div class="collection-intro"><div><span class="section-eyebrow">Die Sammlungen des Abenteuerkodex</span><h1>Das Bestiarium</h1><p>Wundersame Wesen und gefährliche Gegner. Durchsuche die Kreaturen nach Typ, Größe und Herausforderung.</p></div><span class="collection-mark" aria-hidden="true">✧</span></div>
         <div class="mini-box" style="margin-bottom:12px;">
           <div class="mini-box-title">Weitere Sammlung</div>
           <div class="mini-box-text">
@@ -58,32 +59,25 @@
           </div>
         </div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
-          <select id="cr" class="select">
+          <select id="cr" class="select" aria-label="Herausforderungsgrad (HG)">
             <option value="">Alle Herausforderungsgrade (HG)</option>
-            <option>0</option><option>1/8</option><option>1/4</option><option>1/2</option>
-            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
-            <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
           </select>
-          <select id="size" class="select">
+          <select id="size" class="select" aria-label="Größe">
             <option value="">Alle Größen</option>
-            <option>Winzig</option><option>Klein</option><option>Mittel</option><option>Groß</option><option>Riesig</option><option>Gigantisch</option>
           </select>
-          <select id="type" class="select">
+          <select id="type" class="select" aria-label="Kreaturentyp">
             <option value="">Alle Typen</option>
-            <option>Aberration</option><option>Tier</option><option>Himmelswesen</option><option>Konstrukt</option><option>Drache</option>
-            <option>Elementar</option><option>Feenwesen</option><option>Unhold</option><option>Riese</option><option>Humanoid</option>
-            <option>Monstrosität</option><option>Schleim</option><option>Pflanze</option><option>Untot</option>
           </select>
         </div>
 
-        <div id="grid" class="card-grid"></div>
+        <div id="grid" class="card-grid"><p class="catalog-empty" role="status">Das Bestiarium wird geöffnet …</p></div>
       </div>
     </main>
   </div>
 
-  <script src="../../nav.js"></script>
+  <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, mod, fmtSigned, normalizeMonster, renderRichText, renderRollExpressionHtml } from "../../lib.js?v=2026-04-27-hitdice-links";
+    import { escapeHtml, loadIndex, loadMany, mod, fmtSigned, normalizeMonster, renderRichText, renderRollExpressionHtml, renderEntityArtwork, setupCatalog } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -143,6 +137,12 @@
     }
 
     function card(m){
+      if (window.DND_PUBLICATION) {
+        return `<div class="mini-card">${renderEntityArtwork(m, "monster")}<div class="mini-head">
+          <div class="mini-title"><a href="./monster.html?id=${encodeURIComponent(m.id || m.name || "")}&view=player">${escapeHtml(m.name)}</a></div>
+          <div class="mini-sub">${escapeHtml([m.size, m.type?.type, m.alignment].filter(Boolean).join(" • "))}</div>
+          </div><div class="mini-body">${m.public_text ? renderRichText(m.public_text) : "Keine öffentlichen Details hinterlegt."}</div><a class="catalog-open" href="./monster.html?id=${encodeURIComponent(m.id || m.name || "")}&view=player">Zum Eintrag <span aria-hidden="true">↗</span></a></div>`;
+      }
       const ab = m.abilities || {};
       const cr = m.challenge?.cr ?? "—";
       const pb = m.challenge?.proficiency_bonus != null ? fmtSigned(m.challenge.proficiency_bonus) : "—";
@@ -181,6 +181,7 @@
 
       return `
         <div class="mini-card">
+          ${renderEntityArtwork(m, "monster")}
           <div class="mini-head">
             <div class="mini-title"><a href="./monster.html?id=${encodeURIComponent(m.id || m.name || "")}">${escapeHtml(m.name)}</a></div>
             <div class="mini-sub">${escapeHtml(typeLine)}</div>
@@ -197,12 +198,12 @@
             <div class="mini-box">
               <div class="mini-box-title">Fähigkeiten</div>
               <div class="mini-box-text">
-                <span class="abi"><b>STR</b> ${ab.str ?? "—"} (${fmtSigned(mod(ab.str ?? 10))})</span>
-                <span class="abi"><b>DEX</b> ${ab.dex ?? "—"} (${fmtSigned(mod(ab.dex ?? 10))})</span>
-                <span class="abi"><b>CON</b> ${ab.con ?? "—"} (${fmtSigned(mod(ab.con ?? 10))})</span>
-                <span class="abi"><b>INT</b> ${ab.int ?? "—"} (${fmtSigned(mod(ab.int ?? 10))})</span>
-                <span class="abi"><b>WIS</b> ${ab.wis ?? "—"} (${fmtSigned(mod(ab.wis ?? 10))})</span>
-                <span class="abi"><b>CHA</b> ${ab.cha ?? "—"} (${fmtSigned(mod(ab.cha ?? 10))})</span>
+                <span class="abi"><b>STR</b> ${escapeHtml(ab.str ?? "—")} (${fmtSigned(mod(ab.str ?? 10))})</span>
+                <span class="abi"><b>DEX</b> ${escapeHtml(ab.dex ?? "—")} (${fmtSigned(mod(ab.dex ?? 10))})</span>
+                <span class="abi"><b>CON</b> ${escapeHtml(ab.con ?? "—")} (${fmtSigned(mod(ab.con ?? 10))})</span>
+                <span class="abi"><b>INT</b> ${escapeHtml(ab.int ?? "—")} (${fmtSigned(mod(ab.int ?? 10))})</span>
+                <span class="abi"><b>WIS</b> ${escapeHtml(ab.wis ?? "—")} (${fmtSigned(mod(ab.wis ?? 10))})</span>
+                <span class="abi"><b>CHA</b> ${escapeHtml(ab.cha ?? "—")} (${fmtSigned(mod(ab.cha ?? 10))})</span>
               </div>
             </div>
 
@@ -225,6 +226,7 @@
 
             <div class="mini-footer muted">${m.source ? `Quelle: ${escapeHtml(typeof m.source === "string" ? m.source : "homebrew")}` : ""}</div>
           </div>
+          <a class="catalog-open" href="./monster.html?id=${encodeURIComponent(m.id || m.name || "")}">Alle Kreaturendetails <span aria-hidden="true">↗</span></a>
         </div>
       `;
     }
@@ -255,6 +257,7 @@
         ...(m.actions || []).flatMap(a => [a.name, a.type, a.text]),
         ...(m.legendary_actions || []).flatMap(a => [a.name, a.text]),
         m.legendary_actions_intro,
+        JSON.stringify(m),
       ].join(" ").toLowerCase();
 
       if (q && !hay.includes(q)) return false;
@@ -267,6 +270,28 @@
     const files = await loadIndex("../../data/monsters/index.json");
     const monsters = (await loadMany("../../data/monsters", files)).map(normalizeMonster);
 
+    const alphabetical = (a, b) => a.localeCompare(b, "de");
+    const sizeOrder = ["Winzig", "Klein", "Mittel", "Groß", "Riesig", "Gigantisch"];
+    const sizeRank = value => sizeOrder.includes(value) ? sizeOrder.indexOf(value) : sizeOrder.length;
+    function challengeValue(value){
+      const fraction = value.match(/^(\d+)\s*\/\s*(\d+)$/);
+      const numeric = fraction ? Number(fraction[1]) / Number(fraction[2]) : Number(value);
+      return Number.isFinite(numeric) && numeric >= 0 ? numeric : Infinity;
+    }
+    function fillOptions(select, values, compare = alphabetical){
+      const unique = [...new Set(values.filter(value => value != null && value !== ""))].sort(compare);
+      for (const value of unique){
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = value;
+        select.append(option);
+      }
+    }
+    fillOptions(sizeEl, monsters.map(m => m.size), (a, b) => sizeRank(a) - sizeRank(b) || alphabetical(a, b));
+    fillOptions(typeEl, monsters.map(m => m.type?.type));
+    fillOptions(crEl, monsters.map(m => m.challenge?.cr), (a, b) => challengeValue(a) - challengeValue(b) || alphabetical(a, b));
+    if (window.DND_PUBLICATION) crEl.hidden = true;
+
     function render(){
       const q = (qEl.value || "").trim().toLowerCase();
       const cr = crEl.value || "";
@@ -274,8 +299,10 @@
       const type = typeEl.value || "";
 
       const filtered = monsters.filter(m => matches(m, q, cr, size, type));
-      grid.innerHTML = filtered.map(card).join("") || `<p>Keine Treffer.</p>`;
+      grid.innerHTML = catalog.prepare(filtered).map(card).join("") || `<p class="catalog-empty">Keine Treffer. Ändere die Suche oder setze die Filter zurück.</p>`;
     }
+
+    const catalog = setupCatalog({ grid, filters:[crEl,sizeEl,typeEl], total:monsters.length, label:"Das Bestiarium", description:"Wundersame Wesen, gefährliche Gegner und die Geschichten hinter ihnen. Durchsuche die Kreaturen nach Typ, Größe und Herausforderung.", onChange:render });
 
     qEl.addEventListener("input", render);
     crEl.addEventListener("change", render);

@@ -4,9 +4,9 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>Gruppeninventar</title>
-  <link rel="stylesheet" href="../../styles.css?v=theme-20260422"/>
-  <script src="../../theme.js?v=theme-20260422"></script>
-  <script src="../../nav.js" defer></script>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
+  <script src="../../nav.js?v=codex-20261008" defer></script>
   <style>
     .inventory-shell{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.42fr);gap:14px;align-items:start}
     .inventory-panel{border:1px solid var(--rule);border-radius:8px;background:var(--card-tint);padding:14px}
@@ -140,7 +140,7 @@
   </div>
 
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, normalizeItem, repairText, slugify } from "../../lib.js";
+    import { escapeHtml, loadIndex, loadMany, normalizeItem, repairText, slugify } from "../../lib.js?v=codex-20261008";
 
     const STORAGE_KEY = "dnd.inventory.v1";
     const COINS = [

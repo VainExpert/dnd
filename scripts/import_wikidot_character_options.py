@@ -518,7 +518,7 @@ def import_entry(
 
     filename = f"{record['id']}.json"
     output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / filename).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_record(output_dir, filename, record)
     return filename
 
 
@@ -581,7 +581,7 @@ def import_class_entry(
 
     filename = f"{record['id']}.json"
     output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / filename).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_record(output_dir, filename, record)
     return filename
 
 
@@ -631,7 +631,7 @@ def import_subclass_entry(
 
     filename = f"{record['id']}.json"
     output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / filename).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_record(output_dir, filename, record)
     return filename
 
 
@@ -681,7 +681,7 @@ def parse_option_records(
         }
         filename = f"{record['id']}.json"
         output_dir.mkdir(parents=True, exist_ok=True)
-        (output_dir / filename).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        write_record(output_dir, filename, record)
         files.append(filename)
         current = None
 
@@ -734,7 +734,31 @@ def attach_options_to_class(class_path: Path, field: str, files: list[str], base
 
 def write_index(output_dir: Path, files: list[str]) -> None:
     files = sorted(set(files), key=lambda value: value.lower())
-    (output_dir / "index.json").write_text(json.dumps({"files": files}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    aliases: dict[str, str] = {}
+    entries: list[dict[str, Any]] = []
+    for filename in files:
+        record = json.loads((output_dir / filename).read_text(encoding="utf-8"))
+        identity = record.get("id") or record.get("slug") or Path(filename).stem
+        metadata = {"id": identity, "name": record.get("name") or record.get("title") or identity, "file": filename}
+        if record.get("aliases"):
+            metadata["aliases"] = record["aliases"]
+        entries.append(metadata)
+        if record.get("id") and slugify(record["id"]) != slugify(Path(filename).stem):
+            aliases[record["id"]] = filename
+        aliases.update({alias: filename for alias in record.get("aliases", [])})
+    index = {"files": files, "entries": entries}
+    if aliases:
+        index["aliases"] = aliases
+    (output_dir / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def write_record(output_dir: Path, filename: str, record: dict[str, Any]) -> None:
+    target = output_dir / filename
+    if target.exists():
+        previous = json.loads(target.read_text(encoding="utf-8"))
+        if previous.get("aliases"):
+            record["aliases"] = previous["aliases"]
+    target.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def main() -> None:

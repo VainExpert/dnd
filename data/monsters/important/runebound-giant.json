@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 130,
-    "formula": ""
+    "formula": "12d12 + 52"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 22,
     "dex": 8,
@@ -31,16 +33,33 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
       "name": "Runebound",
-      "text": "The giant's body is coated in magical\nrunes granted by a runespeaker that provide it with\nadditional strength. The giant gains one of the\nfollowing runic bonuses:\n* Rune of Destruction – The giant's greatclub\nattacks deal double damage to objects and\nstructures. In addition, when the giant hits a\ncreature with its greatclub, that creature must\nsucceed on a DC 17 Strength saving throw or be\npushed up to 15 feet in a straight line and\nknocked prone.\n* Rune of Immortality – The giant's maximum hit\npoints is increased by 20. In addition, if damage\nreduces the giant to 0 hit points, it must make a\nConstitution saving throw with a DC of 5 + the\ndamage taken, unless the damage was from a\ncritical hit. On a success, the giant drops to 1 hit\npoint instead.\n* Rune of Warding – The giant has advantage on\nsaving throws against spells and other magical\neffects."
+      "text": "The giant's body is coated in magical\nrunes granted by a runespeaker that provide it with\nadditional strength. The giant gains one of the\nfollowing runic bonuses:\n* Rune of Destruction – The giant's greatclub\nattacks deal double damage to objects and\nstructures. In addition, when the giant hits a\ncreature with its greatclub, that creature must\nsucceed on a DC 17 Strength saving throw or be\npushed up to 15 feet in a straight line and\nknocked prone.\n* Rune of Immortality – The giant's maximum hit\npoints is increased by 20. In addition, if damage\nreduces the giant to 0 hit points, it must make a\nConstitution saving throw with a DC of 5 + the\ndamage taken, unless the damage was from a\ncritical hit. On a success, the giant drops to 1 hit\npoint instead.\n* Rune of Warding – The giant has advantage on\nsaving throws against spells and other magical\neffects.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Runic Weapon",
-      "text": "The giant's greatclub is imbued with\npowerful arcane runes, causing attacks with that\nweapon to deal an additional 4 (1d8) force damage\n(included in the attack)."
+      "text": "The giant's greatclub is imbued with\npowerful arcane runes, causing attacks with that\nweapon to deal an additional 4 (1d8) force damage\n(included in the attack).",
+      "damage": [
+        {
+          "type": "force",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -52,13 +71,52 @@
     {
       "name": "Runic Greatclub",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit,\nreach 10 ft., one target. Hit: 19 (3d8 + 6)\nbludgeoning damage plus 4 (1d8) force damage."
+      "text": "Melee Weapon Attack: +9 to hit,\nreach 10 ft., one target. Hit: 19 (3d8 + 6)\nbludgeoning damage plus 4 (1d8) force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d8+6",
+          "average": 19,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "force",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Rock",
       "type": "special",
-      "text": "Ranged Weapon Attack: +9 to hit, range\n60/240 ft., one target. Hit: 22 (3d10) + 6)\nbludgeoning damage."
+      "text": "Ranged Weapon Attack: +9 to hit, range\n60/240 ft., one target. Hit: 22 (3d10) + 6)\nbludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 9",
+  "condition_immunities": [
+    "charmed"
+  ]
 }

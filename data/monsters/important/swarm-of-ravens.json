@@ -1,34 +1,46 @@
 {
   "name": "Swarm of Ravens",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 371,
   "size": "Medium",
   "type": {
-    "type": "swarm",
+    "type": "beast",
     "tags": [
       "medium",
-      "swarm",
+      "beast",
       "cr1/4",
       "monster-manual"
     ]
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 24,
-    "formula": ""
+    "average": 11,
+    "formula": "2d8 + 2"
   },
   "speed": {
+    "walk": 10,
     "fly": 50
   },
   "abilities": {
     "str": 6,
     "dex": 14,
-    "con": 8,
-    "int": 3,
+    "con": 12,
+    "int": 5,
     "wis": 12,
     "cha": 6
   },
-  "skills": {},
+  "skills": {
+    "Perception": 5
+  },
   "languages": [],
+  "senses": "Passive Perception 15",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -37,15 +49,72 @@
   "traits": [
     {
       "name": "Swarm",
-      "text": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny raven. The swarm can't regain hit points or gain temporary hit points."
+      "text": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny raven. The swarm can't regain Hit Points or gain Temporary Hit Points."
     }
   ],
   "actions": [
     {
       "name": "Beaks",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target in the swarm's space. Hit: 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage, or 2 (1d4) Piercing damage if the swarm is Bloodied.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Cacophony (Recharge 6)",
+      "text": "Wisdom Saving Throw: DC 10, one creature in the swarm's space. Failure: The target has the Deafened condition until the start of the swarm's next turn. While Deafened, the target also has Disadvantage on ability checks and attack rolls.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "swarm_size": "Tiny",
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "prone",
+    "restrained",
+    "stunned"
+  ],
+  "habitat": [
+    "Hill",
+    "Swamp",
+    "Urban"
+  ]
 }

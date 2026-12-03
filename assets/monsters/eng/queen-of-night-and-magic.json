@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 180,
-    "formula": ""
+    "formula": "24d8 + 72"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -104,5 +105,46 @@
       "text": "The Queen of Night and Magic targets a creature, object, or magical effect that she can see. For every spell affecting the target, the Queen makes a Charisma check; the DC equals 10 + the spell's level. On a success, the spell is dispelled."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "18 with mage armor",
+  "saving_throws": "Con +10, Wis +11",
+  "senses": "truesight 120 ft., passive Perception 21",
+  "damage_immunities": [
+    "cold; bludgeoning, piercing, and slashing from weapons that aren't made of cold iron"
+  ],
+  "condition_immunities": [
+    "charmed, frightened"
+  ],
+  "damage_resistances": [
+    "fire, lightning"
+  ],
+  "speed_note": "30 ft., fly 60 ft. (hover)",
+  "reactions": [
+    {
+      "name": "Sudden Fraying",
+      "text": "When the Queen of Night and Magic is targeted by a spell or included in a spell's area, she can use her Unravel ability on it. The Queen does not need to see a spell to target it with this reaction, but she must be able to see at least some portion of an area or object affected by the spell."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "The Queen of Night and Magic can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The Queen of Night and Magic regains spent legendary actions at the start of her turn."
+    },
+    {
+      "name": "Cantrip",
+      "text": "The Queen of Night and Magic casts a cantrip."
+    },
+    {
+      "name": "Swirling Stars",
+      "text": "The Queen of Night and Magic makes one star strike attack. Having a foe within 5 feet of the Queen doesn't cause this attack to be made with disadvantage."
+    },
+    {
+      "name": "Teleport",
+      "text": "The Queen of Night and Magic uses her Teleport ability."
+    },
+    {
+      "name": "Spell (2 actions)",
+      "text": "The Queen of Night and Magic casts a spell."
+    }
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Needle Blight",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 43,
   "size": "Medium",
   "type": {
     "type": "plant",
@@ -12,11 +16,17 @@
   },
   "alignment": "neutral evil",
   "ac": 12,
-  "hp": {
-    "average": 11,
-    "formula": ""
+  "initiative": {
+    "bonus": 1,
+    "score": 11
   },
-  "speed": {},
+  "hp": {
+    "average": 16,
+    "formula": "3d8 + 3"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 12,
@@ -29,6 +39,7 @@
   "languages": [
     "understands Common but can't speak"
   ],
+  "senses": "Blindsight 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -37,15 +48,18 @@
   "traits": [],
   "actions": [
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) piercing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 6 (2d4 + 1) Slashing damage."
     },
     {
       "name": "Needles",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +3 to hit, range 30/60 ft., one target. Hit: 8 (2d6 + 1) piercing damage."
+      "text": "Ranged Attack Roll: +3, range 30/60 ft. Hit: 6 (2d4 + 1) Piercing damage."
     }
   ],
-  "source": "creature"
+  "condition_immunities": [
+    "deafened"
+  ],
+  "habitat": [
+    "Forest"
+  ]
 }

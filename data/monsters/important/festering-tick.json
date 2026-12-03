@@ -14,9 +14,11 @@
   "ac": 10,
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "2d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 12,
     "dex": 11,
@@ -37,15 +39,57 @@
   "traits": [
     {
       "name": "Explosive Death",
-      "text": "When the tick dies, it explodes in a\nshower of blood. Each creature within 5 feet of it\nmust succeed on a DC 10 Dexterity saving throw or\ntake 5 (2d4) necrotic damage."
+      "text": "When the tick dies, it explodes in a\nshower of blood. Each creature within 5 feet of it\nmust succeed on a DC 10 Dexterity saving throw or\ntake 5 (2d4) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "2d4",
+          "average": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5ft.,\none target. Hit: 3 (1d4 + 1) piercing damage and\nthe tick attaches to the target. While attached, the\ntick doesn’t attack. Instead, at the start of each of\nthe tick’s turns, the creature it is attached to takes\n3 (1d6) necrotic damage and the tick gains the\nsame amount of temporary hit points. While the\ntick is attached, a creature may use its action to\nmake a DC 10 Athletics check, prying the tick loose\non a success."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5ft.,\none target. Hit: 3 (1d4 + 1) piercing damage and\nthe tick attaches to the target. While attached, the\ntick doesn’t attack. Instead, at the start of each of\nthe tick’s turns, the creature it is attached to takes\n3 (1d6) necrotic damage and the tick gains the\nsame amount of temporary hit points. While the\ntick is attached, a creature may use its action to\nmake a DC 10 Athletics check, prying the tick loose\non a success.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "start-of-turn",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 9"
 }

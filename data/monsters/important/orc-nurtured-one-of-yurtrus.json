@@ -15,9 +15,11 @@
   "ac": 9,
   "hp": {
     "average": 30,
-    "formula": ""
+    "formula": "4d8+12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 8,
@@ -43,7 +45,24 @@
     },
     {
       "name": "Corrupted Carrier",
-      "text": "When the orc is reduced to 0 hit points, it explodes, and any creature within 10 feet of it must make a DC 13 Constitution saving throw. On a failed save, the creature takes 14 (4d6) poison damage and becomes poisoned. On a success, the creature takes half as much damage and isn't poisoned. A creature poisoned by this effect can repeat the save at the end of each of its turn, ending the effect on itself on a success. While poisoned by this effect, a creature can't regain hit points."
+      "text": "When the orc is reduced to 0 hit points, it explodes, and any creature within 10 feet of it must make a DC 13 Constitution saving throw. On a failed save, the creature takes 14 (4d6) poison damage and becomes poisoned. On a success, the creature takes half as much damage and isn't poisoned. A creature poisoned by this effect can repeat the save at the end of each of its turn, ending the effect on itself on a success. While poisoned by this effect, a creature can't regain hit points.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Nurtured One of Yurtrus",
@@ -54,7 +73,32 @@
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4+2) slashing damage plus 2 (1d4) necrotic damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4+2) slashing damage plus 2 (1d4) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Corrupted Vengeance",
@@ -62,5 +106,6 @@
       "text": "The orc reduces itself to 0 hit points, triggering its Corrupted Carrier trait."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10"
 }

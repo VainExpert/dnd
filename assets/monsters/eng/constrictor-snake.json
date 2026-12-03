@@ -1,5 +1,9 @@
 {
   "name": "Constrictor Snake",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 351,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -11,12 +15,17 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 12,
+  "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "2d10 + 2"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -27,8 +36,12 @@
     "wis": 10,
     "cha": 3
   },
-  "skills": {},
+  "skills": {
+    "Perception": 2,
+    "Stealth": 4
+  },
   "languages": [],
+  "senses": "Blindsight 10 ft.; Passive Perception 12",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -38,14 +51,17 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage."
     },
     {
       "name": "Constrict",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) bludgeoning damage, and the target is grappled (escape DC 14). Until this grapple ends, the creature is restrained, and the snake can't constrict another target."
+      "text": "Strength Saving Throw: DC 12, one Medium or smaller creature the snake can see within 5 feet. Failure: 7 (3d4) Bludgeoning damage, and the target has the Grappled condition (escape DC 12)."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Swamp",
+    "Underwater"
+  ]
 }

@@ -1,22 +1,22 @@
 {
   "id": "wiederholender-schuss",
   "type": "item",
-  "name": "Wiederholender Schuss",
+  "name": "Repeating Shot",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "weapon",
-  "rarity": "ungewöhnlich",
-  "requires_attunement": false,
-  "attunement_text": "",
+  "source": "EFA",
+  "item_category": "adventuring-gear",
+  "rarity": "uncommon",
+  "requires_attunement": true,
+  "attunement_text": "requires attunement",
   "consumable": false,
   "equippable": false,
   "equip_slot": null,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,15 +39,53 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_attack",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "own_weapon": true,
+        "ranged_weapon": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "own_weapon": true,
+        "ranged_weapon": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese magische Waffe (kann jede sein, die die Munition-Eigenschaft hat) gibt einen +1 Bonus auf Angriffs- und Schadenwürfe und ignoriert die Munition-Eigenschaft. Wenn du keine Munition für die Waffe hast, produziert die Waffe selbst pro Schuss ein Stück magische Munition pro Angriff. Diese magsiche Munition verschwindet nach jedem Treffer.",
+  "text": "This magic weapon grants a +1 bonus to attack and damage rolls made with it when it's used to make a ranged attack, and it ignores the Loading property if it has that property.\n\nIf the weapon lacks ammunition, it produces its own, automatically creating one piece of magic ammunition when the wielder makes a ranged attack roll with it. The ammunition created by the weapon vanishes the instant after it hits or misses a target.",
   "tags": [
-    "magisch",
-    "kampf",
-    "waffe",
-    "bonus"
+    "adventuring-gear",
+    "attunement",
+    "magic",
+    "combat",
+    "weapon",
+    "Bonuses"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 112,
+  "aliases": [
+    "Wiederholender Schuss"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear",
+    "attunement"
   ]
 }

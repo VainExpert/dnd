@@ -1,23 +1,31 @@
 {
   "name": "Quaggoth Thonot",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 251,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "monstrosity",
     "tags": [
       "medium",
-      "humanoid",
+      "monstrosity",
       "cr3",
-      "monster-manual",
-      "quaggoth"
+      "monster-manual"
     ]
   },
   "alignment": "chaotic neutral",
-  "ac": 13,
+  "ac": 15,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 45,
-    "formula": ""
+    "average": 67,
+    "formula": "9d8 + 27"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -25,7 +33,7 @@
     "dex": 12,
     "con": 16,
     "int": 6,
-    "wis": 12,
+    "wis": 14,
     "cha": 7
   },
   "skills": {
@@ -34,6 +42,7 @@
   "languages": [
     "Undercommon"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 12",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -41,25 +50,37 @@
   },
   "traits": [
     {
-      "name": "Wounded Fury",
-      "text": "While it has 10 hit points or fewer, the quaggoth has advantage on attack rolls. In addition, it deals an extra 7 (2d6) damage to any target it hits with a melee attack."
-    },
-    {
-      "name": "Innate Spellcasting (Psionics)",
-      "text": "The quaggoth's innate spellcasting ability is Wisdom (spell save DC 11 ). The quaggoth can innately cast the following spells, requiring no components:\n\n* At will: <i>feather fall, mage hand </i>(the hand is invisible)\n\n* 1/day each: <i>cure wounds, enlarge/reduce, heat metal, mirror image</i>"
+      "name": "Bloodied Fury",
+      "text": "While Bloodied, the quaggoth has Advantage on attack rolls."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The quaggoth makes two claw attacks."
+      "text": "The quaggoth makes two Claw attacks."
     },
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Slashing damage plus 5 (2d4) Psychic damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The quaggoth casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability (spell save DC 12):\n\nAt Will: Mage Hand (the hand is Invisible), Minor Illusion\n\n2/Day: Mind Spike"
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "reactions": [
+    {
+      "name": "Psionic Defense (3/Day)",
+      "text": "The quaggoth casts Feather Fall or Shield in response to the spell's trigger, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

@@ -1,22 +1,22 @@
 {
   "id": "warme-kleidung",
   "type": "item",
-  "name": "Warme Kleidung",
+  "name": "Warm Clothes",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schneider",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Tailor",
+    "Jeweler"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "item_category": "clothing",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "body",
   "stackable": true,
   "weight": {
     "value": 4,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 15,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,9 +40,20 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn getragen: - Vorteil gegen Effekte von kaltem Wetter und bei Heimlichkeit-Würfen in Winterumgebungen - Nachteil gegen Effekte von heißem Wetter.",
+  "text": "If worn: - Advantage against effects of cold weather and in secrecy throws in winter environments - disadvantage against effects of hot weather.",
   "tags": [
-    "kleidung",
-    "wetter"
+    "clothing",
+    "equippable",
+    "slot-body",
+    "weather conditions"
+  ],
+  "aliases": [
+    "Warme Kleidung"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-body"
   ]
 }

@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d6 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -46,11 +48,32 @@
     },
     {
       "name": "Poison Affinity",
-      "text": "The sorcerer has green dragon\nancestry. When the sorcerer casts a spell that deals\npoison damage, it deals 3 additional damage. In\naddition, the sorcerer can spend one sorcery point\nto gain resistance to poison for 1 hour."
+      "text": "The sorcerer has green dragon\nancestry. When the sorcerer casts a spell that deals\npoison damage, it deals 3 additional damage. In\naddition, the sorcerer can spend one sorcery point\nto gain resistance to poison for 1 hour.",
+      "damage": [
+        {
+          "type": "varies",
+          "amount": 3,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The sorcerer is a 6th-level spellcaster.\nIts spellcasting ability is Charisma (spell save DC\n14, +6 to hit with spell attacks). The sorcerer has\nthe following sorcerer spells prepared:\n\n* Cantrips (at will): <i>acid splash, dancing lights, poison spray</i>\n\n* 1st level (4 slots): <i>false life, ray of sickness</i>\n\n* 2nd level (3 slots): <i>crown of madness, mirror image, spider climb</i>\n\n* 3rd level (3 slots): <i>fly, slow, stinking cloud</i>"
+      "text": "The sorcerer is a 6th-level spellcaster.\nIts spellcasting ability is Charisma (spell save DC\n14, +6 to hit with spell attacks). The sorcerer has\nthe following sorcerer spells prepared:\n\n* Cantrips (at will): <i>acid splash, dancing lights, poison spray</i>\n\n* 1st level (4 slots): <i>false life, ray of sickness</i>\n\n* 2nd level (3 slots): <i>crown of madness, mirror image, spider climb</i>\n\n* 3rd level (3 slots): <i>fly, slow, stinking cloud</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Sorcery Points",
@@ -61,8 +84,29 @@
     {
       "name": "Dagger",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 4\n(1d4 + 2) piercing damage."
+      "text": "Melee or Ranged Weapon Attack: +5 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 4\n(1d4 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "draconic resilience",
+  "saving_throws": "Con +6, Cha +6",
+  "senses": "passive Perception 11"
 }

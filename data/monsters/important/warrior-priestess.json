@@ -15,9 +15,11 @@
   "ac": 18,
   "hp": {
     "average": 26,
-    "formula": ""
+    "formula": "4d8 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 8,
@@ -41,7 +43,21 @@
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The priestess is a 3th-level spellcaster.\nIts spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). The priestess has the\nfollowing cleric spells prepared:\n\n* Cantrips (at will): <i>guidance, sacred flame</i>\n\n* 1st level (4 slots): <i>bless, cure wounds, divine favor, shield of faith</i>\n\n* 2nd level (2 slots): <i>magic weapon, spiritual weapon</i>"
+      "text": "The priestess is a 3th-level spellcaster.\nIts spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). The priestess has the\nfollowing cleric spells prepared:\n\n* Cantrips (at will): <i>guidance, sacred flame</i>\n\n* 1st level (4 slots): <i>bless, cure wounds, divine favor, shield of faith</i>\n\n* 2nd level (2 slots): <i>magic weapon, spiritual weapon</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Guided Strike (1/Short Rest)",
@@ -52,8 +68,29 @@
     {
       "name": "Flail",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 6 (1d8 + 2) bludgeoning damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 6 (1d8 + 2) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chainmail, shield",
+  "saving_throws": "Wis +5, Cha +3",
+  "senses": "passive Perception 13"
 }

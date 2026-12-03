@@ -1,27 +1,38 @@
 {
-  "name": "Akolyth",
-  "size": "Mittelgroß",
+  "name": "Acolyte",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 247,
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1/4",
       "monster-manual",
-      "any race"
+      "cleric"
     ]
   },
-  "alignment": "any alignment",
-  "ac": 10,
-  "hp": {
-    "average": 9,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 13,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 11,
+    "formula": "2d8 + 2"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
-    "str": 10,
+    "str": 14,
     "dex": 10,
-    "con": 10,
+    "con": 12,
     "int": 10,
     "wis": 14,
     "cha": 11
@@ -31,25 +42,96 @@
     "Religion": 2
   },
   "languages": [
-    "any one language (usually Common)"
+    "Common"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Zaubersprechen",
-      "text": "Der Akolyth ist ein Zauberwirker der Stufe 1. Seine Zauberfertigkeit ist Weisheit (ZauberrettungswurfDC 12, +4 auf Treffer bei Zauberangriffen). Der Akolyth hat folgende Klerikerzauber vorbereitet:\n\n* Cantrips (beliebig oft): Licht, Heilige Flamme, Thaumaturgie\n\n* Stufe 1 (3 Zauberplätze): Segnen, Wunden heilen, Zuflucht"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Verein",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +2 zum Treffer, Reichweite5 ft: , ein Ziel. Treffer: 2 (1d4) Bludgeoning-Schaden."
+      "name": "Mace",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Radiant Flame",
+      "text": "Ranged Attack Roll: +4, range 60 ft. Hit: 7 (2d6) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The priest casts one of the following spells, using Wisdom as the spellcasting ability:\n\nAt Will: Light, Thaumaturgy"
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Priest Acolyte",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Divine Aid (1/Day)",
+      "text": "The priest casts Bless, Healing Word, or Sanctuary, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "gear": [
+    "Chain Shirt",
+    "Holy Symbol",
+    "Mace"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Individual",
+    "Relics"
+  ],
+  "aliases": [
+    "Akolyth"
+  ]
 }

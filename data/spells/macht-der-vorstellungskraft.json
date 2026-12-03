@@ -1,18 +1,66 @@
 {
   "id": "macht-der-vorstellungskraft",
-  "name": "Macht der Vorstellungskraft",
+  "name": "Phantasmal Force",
   "level": 2,
-  "school": "Illusionsmagie",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G, M (Vlies)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Illusion",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a bit of fleece)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du erschaffst eine Illusion, die sich im Geist einer Kreatur in Reichweite festsetzt, das du sehen kannst.\nDas Ziel muss einen INT-Rettungswurf machen.\nBei Fehlschlag: Ein Fantasieobjekt, das nicht größer als ein 3 m Würfel ist wird für die Wirkungsdauer für dein Ziel wahrnehmbar.\nDie Fantasie umfasst Geräusche, Temperatur und andere Reize, die nur das Ziel wahrnimmt.\nDas Ziel kann die Fantasie mit einem Nachforschung-Wurf untersuchen.\nBei Erfolg: Illusion erkannt und der Zauber endet.\nWährend die Illusion wirkt, behandelt das Ziel die Fantasie, als wäre sie real und rationalisiert alle unlogischen Interaktionen. Es kann auch Schaden durch die Illusion nehmen (imaginäre Kreatur kann das Ziel angreifen, Säure, Lava oder Feuer können schaden). In jeder deiner Runden kann die Fantasie dem Ziel 1W6 physischen Schaden zufügen, wenn es im Bereich oder einem 1,5 m Umkreis ist, vorausgesetzt die Illusion stellt eine Kreatur oder Gefahr dar.\nDer Zauber hat keine Wirkung auf Untote oder Konstrukte."
+  "text": "You attempt to craft an illusion in the mind of a creature you can see within range. The target makes an Intelligence saving throw. On a failed save, you create a phantasmal object, creature, or other phenomenon that is no larger than a 10-foot Cube and that is perceivable only to the target for the duration. The phantasm includes sound, temperature, and other stimuli.\n\nThe target can take a Study action to examine the phantasm with an Intelligence (Investigation) check against your spell save DC. If the check succeeds, the target realizes that the phantasm is an illusion, and the spell ends.\n\nWhile affected by the spell, the target treats the phantasm as if it were real and rationalizes any illogical outcomes from interacting with it. For example, if the target steps through a phantasmal bridge and survives the fall, it believes the bridge exists and something else caused it to fall.\n\nAn affected target can even take damage from the illusion if the phantasm represents a dangerous creature or hazard. On each of your turns, such a phantasm can deal 2d8 Psychic damage to the target if it is in the phantasm's area or within 5 feet of the phantasm. The target perceives the damage as a type appropriate to the illusion.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 304,
+  "aliases": [
+    "Macht der Vorstellungskraft"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "int",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "psychic",
+      "dice": "2d8",
+      "text": "On each of your turns, such a phantasm can deal 2d8 Psychic damage to the target if it is in the phantasm's area or within 5 feet of the phantasm.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "saving-throw",
+    "save-int",
+    "damage",
+    "damage-psychic",
+    "area",
+    "area-cube"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "saving-throw",
+    "save-int",
+    "damage",
+    "damage-psychic",
+    "area",
+    "area-cube"
+  ]
 }

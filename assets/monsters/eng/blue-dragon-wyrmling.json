@@ -1,5 +1,9 @@
 {
   "name": "Blue Dragon Wyrmling",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 48,
   "size": "Medium",
   "type": {
     "type": "dragon",
@@ -7,16 +11,22 @@
       "medium",
       "dragon",
       "cr3",
-      "monster-manual"
+      "monster-manual",
+      "chromatic"
     ]
   },
   "alignment": "lawful evil",
   "ac": 17,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 52,
-    "formula": ""
+    "average": 65,
+    "formula": "10d8 + 20"
   },
   "speed": {
+    "walk": 30,
     "burrow": 15,
     "fly": 60
   },
@@ -35,6 +45,7 @@
   "languages": [
     "Draconic"
   ],
+  "senses": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -43,15 +54,30 @@
   "traits": [],
   "actions": [
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage plus 3 (1d6) lightning damage."
+      "name": "Multiattack",
+      "text": "The dragon makes two Rend attacks."
     },
     {
-      "name": "Lightning Breath (Recharge 5-6)",
-      "type": "special",
-      "text": "The dragon exhales lightning in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Slashing damage plus 3 (1d6) Lightning damage."
+    },
+    {
+      "name": "Lightning Breath (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 12, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 21 (6d6) Lightning damage. Success: Half damage."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 2,
+    "wis": 2
+  },
+  "damage_immunities": [
+    "lightning"
+  ],
+  "habitat": [
+    "Coastal",
+    "Desert"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

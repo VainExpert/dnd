@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "7d12 + 21"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 14,
@@ -50,7 +52,14 @@
     },
     {
       "name": "Rage (4/Day)",
-      "text": "As a bonus action, the brute can\nenter a rage for 1 minute. While raging, the\nbrute gains the following benefits:\n* Advantage on Strength checks and Strength\nsaving throws\n* Melee weapon attacks deal an additional 2\ndamage.\n* The brute gains resistance to bludgeoning,\npiercing, and slashing damage."
+      "text": "As a bonus action, the brute can\nenter a rage for 1 minute. While raging, the\nbrute gains the following benefits:\n* Advantage on Strength checks and Strength\nsaving throws\n* Melee weapon attacks deal an additional 2\ndamage.\n* The brute gains resistance to bludgeoning,\npiercing, and slashing damage.",
+      "damage": [
+        {
+          "type": "varies",
+          "amount": 2,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Totem of the Bear",
@@ -70,8 +79,37 @@
     {
       "name": "Greataxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5\nft., one target. Hit: 10 (1d12 + 4) slashing damage,\nor 12 (1d12 + 6) slashing damage if raging."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5\nft., one target. Hit: 10 (1d12 + 4) slashing damage,\nor 12 (1d12 + 6) slashing damage if raging.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d12+4",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d12+6",
+          "average": 12,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "unarmored defense",
+  "saving_throws": "Str +5, Con +5",
+  "senses": "passive Perception 11"
 }

@@ -1,6 +1,10 @@
 {
   "name": "Banshee",
-  "size": "Mittelgroß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 29,
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +14,18 @@
       "monster-manual"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 58,
-    "formula": ""
+    "average": 54,
+    "formula": "12d8"
   },
   "speed": {
+    "walk": 5,
     "fly": 40
   },
   "abilities": {
@@ -32,36 +41,73 @@
     "Common",
     "Elvish"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
   "traits": [
     {
-      "name": "Leben erkennen",
-      "text": "Die Banshee kann auf magische Weise die Anwesenheit von Lebewesen in einer Entfernung von bis5 miles zu  Wahrnehmen, die keine Untoten oder Konstrukte sind. Sie weiß, in welcher Richtung sie sich befinden, kennt jedoch nicht ihren genauen Standort."
+      "name": "Detect Life",
+      "text": "The banshee magically senses the direction of creatures up to 1 mile away that aren't Constructs or Undead."
     },
     {
-      "name": "Körperlose Bewegung",
-      "text": "Die Banshee kann sich durch andere Wesen und Objekte hindurchbewegen, als wären diese schwieriges Gelände. Sie erleidet 5 (1d10) Kraftschaden, wenn sie ihren Zug innerhalb eines Objekts beendet."
+      "name": "Incorporeal Movement",
+      "text": "The banshee can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
     }
   ],
   "actions": [
     {
-      "name": "Verführerische Berührung",
-      "type": "special",
-      "text": "Nahkampf-Zauberangriff: +4 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 12 (3d6 + 2) nekrotischer Schaden."
+      "name": "Multiattack",
+      "text": "The banshee makes two Corrupting Touch attacks and uses Horrify."
     },
     {
-      "name": "Schreckliches Gesicht",
-      "type": "special",
-      "text": "Jede nicht untote Kreatur im Umkreis 60 ftvon [Entfernung] um die Banshee, die sie sehen kann, muss einenDC 13Weisheits-Rettungswurf bestehen oder ist 1 Minute lang verängstigt. Ein verängstigtes Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen, mit Nachteil, wenn sich die Banshee in Sichtweite befindet, und beendet den Effekt auf sich selbst bei Erfolg. Wenn der Rettungswurf eines Ziels erfolgreich ist oder der Effekt für es endet, ist das Ziel für die nächsten 24 Stunden immun gegen das „Schreckliche Antlitz“ der Banshee."
+      "name": "Corrupting Touch",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Necrotic damage."
     },
     {
-      "name": "Heulen (1/Tag)",
-      "type": "special",
-      "text": "Die Banshee stößt einen klagenden Schrei aus, sofern sie sich nicht im Sonnenlicht befindet. Dieser Schrei hat keine Wirkung auf Konstrukte und Untote. Alle anderen Kreaturen im Umkreis 30 ftvon [Entfernung] um sie, die sie hören können, müssen einenDC 13Konstitutions-Rettungswurf durchführen. Bei einem Fehlschlag sinken die Trefferpunkte der Kreatur auf 0. Bei Erfolg erleidet die Kreatur 10 (3d6) psychischen Schaden. Die klagende Banshee ist eine boshafte Kreatur, die aus dem Geist einer Elfin entstanden ist. Ihr Gesicht ist von einem wilden Haarstrudel umrahmt, ihr Körper ist in dünne Lumpen gehüllt, die um sie herum flattern und wehen."
+      "name": "Horrify",
+      "text": "Wisdom Saving Throw: DC 13, one creature the banshee can see within 60 feet that can see the banshee. Failure: The target has the Frightened condition until the start of the banshee's next turn. Success: The target is immune to this banshee's Horrify for 24 hours."
+    },
+    {
+      "name": "Deathly Wail (1/Day)",
+      "text": "The banshee releases a mournful wail if it isn't in sunlight. Constitution Saving Throw: DC 13, each creature within 30 feet that can hear the wail and isn't a Construct or an Undead. Failure: If the target has 25 Hit Points or fewer, it drops to 0 Hit Points. Otherwise, the target takes 10 (3d6) Psychic damage."
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 40 ft. (hover)",
+  "saving_throws": {
+    "wis": 2
+  },
+  "damage_resistances": [
+    "acid",
+    "bludgeoning",
+    "fire",
+    "lightning",
+    "piercing",
+    "slashing",
+    "thunder"
+  ],
+  "damage_immunities": [
+    "cold",
+    "necrotic",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Storm Giant",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 302,
   "size": "Huge",
   "type": {
     "type": "giant",
@@ -12,11 +16,17 @@
   },
   "alignment": "chaotic good",
   "ac": 16,
+  "initiative": {
+    "bonus": 7,
+    "score": 17
+  },
   "hp": {
     "average": 230,
-    "formula": ""
+    "formula": "20d12 + 100"
   },
   "speed": {
+    "walk": 50,
+    "fly": 25,
     "swim": 50
   },
   "abilities": {
@@ -24,54 +34,72 @@
     "dex": 14,
     "con": 20,
     "int": 16,
-    "wis": 18,
+    "wis": 20,
     "cha": 18
   },
   "skills": {
     "Arcana": 8,
     "Athletics": 14,
     "History": 8,
-    "Perception": 9
+    "Perception": 10
   },
   "languages": [
     "Common",
     "Giant"
   ],
+  "senses": "Darkvision 120 ft.; Truesight 30 ft.; Passive Perception 20",
   "challenge": {
     "cr": "13",
+    "xp": 10000,
     "proficiency_bonus": 5
   },
   "traits": [
     {
       "name": "Amphibious",
       "text": "The giant can breathe air and water."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The giant's innate spellcasting ability is Charisma (spell save DC 17). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect magic, feather fall, levitate, light</i>\n\n* 3/day each: <i>control weather, water breathing</i>"
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The giant makes two greatsword attacks."
+      "text": "The giant makes two attacks, using Storm Sword or Thunderbolt in any combination."
     },
     {
-      "name": "Greatsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 30 (6d6 + 9) slashing damage."
+      "name": "Storm Sword",
+      "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 23 (4d6 + 9) Slashing damage plus 13 (3d8) Lightning damage."
     },
     {
-      "name": "Rock",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +14 to hit, range 60/240 ft., one target. Hit: 35 (4d12 + 9) bludgeoning damage."
+      "name": "Thunderbolt",
+      "text": "Ranged Attack Roll: +14, range 500 ft. Hit: 22 (2d12 + 9) Lightning damage, and the target has the Blinded and Deafened conditions until the start of the giant's next turn."
     },
     {
-      "name": "Lightning Strike (Recharge 5-6)",
-      "type": "special",
-      "text": "The giant hurls a magical lightning bolt at a point it can see within 500 feet of it. Each creature within 10 feet of that point must make a DC 17 Dexterity saving throw, taking 54 (12d8) lightning damage on a failed save, or half as much damage on a successful one."
+      "name": "Lightning Storm (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 18, each creature in a 10-foot-radius, 40-foot-high Cylinder originating from a point the giant can see within 500 feet. Failure: 55 (10d10) Lightning damage. Success: Half damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The giant casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 18):\n\nAt Will: Detect Magic, Light\n\n1/Day: Control Weather"
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 25 ft. (hover)",
+  "saving_throws": {
+    "str": 14,
+    "con": 10,
+    "wis": 10,
+    "cha": 9
+  },
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_immunities": [
+    "lightning",
+    "thunder"
+  ],
+  "habitat": [
+    "Coastal",
+    "Underwater"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

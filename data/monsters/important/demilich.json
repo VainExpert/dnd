@@ -1,5 +1,9 @@
 {
   "name": "Demilich",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 96,
   "size": "Tiny",
   "type": {
     "type": "undead",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral evil",
   "ac": 20,
+  "initiative": {
+    "bonus": 17,
+    "score": 27
+  },
   "hp": {
-    "average": 80,
-    "formula": ""
+    "average": 180,
+    "formula": "72d4"
   },
   "speed": {
+    "walk": 5,
     "fly": 30
   },
   "abilities": {
@@ -29,35 +38,142 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Truesight 120 ft.; Passive Perception 13",
   "challenge": {
     "cr": "18",
-    "proficiency_bonus": 6
+    "xp": 20000,
+    "proficiency_bonus": 6,
+    "xp_in_lair": 22000
   },
   "traits": [
     {
-      "name": "Avoidance",
-      "text": "If the demilich is subjected to an effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails."
-    },
-    {
-      "name": "Legendary Resistance (3/Day)",
+      "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
       "text": "If the demilich fails a saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Turn Immunity",
-      "text": "The demilich is immune to effects that turn undead."
+      "name": "Undead Restoration",
+      "text": "If the demilich is destroyed, it reforms and regains all its Hit Points in 1d10 days unless a Wish spell is cast on its remains."
     }
   ],
   "actions": [
     {
-      "name": "Howl (Recharge 5-6)",
-      "type": "special",
-      "text": "The demilich emits a bloodcurdling howl. Each creature within 30 feet of the demilich that can hear the howl must succeed on a DC 15 Constitution saving throw or drop to 0 hit points. On a successful save, the creature is frightened until the end of its next turn."
+      "name": "Multiattack",
+      "text": "The demilich makes three Necrotic Burst attacks."
     },
     {
-      "name": "Life Drain",
-      "type": "special",
-      "text": "The demilich targets up to three creatures that it can see within 10 feet of it. Each target must succeed on a DC 19 Constitution saving throw or take 21 (6d6) necrotic damage, and the demilich regains hit points equal to the total damage dealt to all targets."
+      "name": "Necrotic Burst",
+      "text": "Melee or Ranged Attack Roll: +11, reach 5 ft. or range 120 ft. Hit: 24 (7d6) Necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "7d6",
+          "average": 24,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Howl (Recharge 5–6)",
+      "text": "Constitution Saving Throw: DC 19, each creature in a 30-foot Emanation originating from the demilich. Failure: 70 (20d6) Psychic damage. Failure or Success: The target has the Frightened condition until the start of the demilich's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "20d6",
+          "average": 70,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "saving_throws": {
+    "dex": 11,
+    "con": 6,
+    "int": 11,
+    "wis": 9
+  },
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "damage_immunities": [
+    "necrotic",
+    "poison",
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "stunned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Energy Drain",
+      "text": "Constitution Saving Throw: DC 19, one creature the demilich can see within 120 feet. Failure: The target's Hit Point maximum decreases by 14 (4d6). Failure or Success: The demilich can't take this action again until the start of its next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Grave-Dust Flight",
+      "text": "The demilich flies up to its Fly Speed, shedding grave dust. Each creature within 5 feet of the demilich as it moves is targeted once by the following effect. Constitution Saving Throw: DC 19. Failure: The target has the Blinded condition until the end of the demilich's next turn. Failure or Success: The demilich can't take this action again until the start of its next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Necrosis",
+      "text": "The demilich makes one Necrotic Burst attack."
+    }
+  ],
+  "legendary_actions_per_round": 3,
+  "legendary_actions_in_lair": 4,
+  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Arcana"
+  ],
+  "regional_effects": [
+    "The region containing a demilich's lair is twisted by its presence, creating the following effects:",
+    "Enervating Domain. Whenever a creature other than the demilich or one of its allies finishes a Long Rest within 1 mile of the lair, the creature must succeed on a DC 20 Constitution saving throw or have its Hit Point maximum reduced by 1d4. This reduction lasts until the creature finishes a Long Rest outside that area.\nTravel Ward. Creatures can't use teleportation or planar travel to enter or exit the lair.",
+    "If the demilich dies or moves its lair elsewhere, these effects end immediately."
+  ]
 }

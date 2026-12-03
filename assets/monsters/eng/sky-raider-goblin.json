@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "2d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 14,
@@ -61,5 +63,13 @@
       "text": "As an action the goblin can\nthrow a grenado to a point it can see within 30 feet.\nWhen a grenado is thrown, roll initiative for it. The\ngrenado explodes on its next turn. When a grenado\nexplodes, all creatures within 10 feet must succeed\non a DC 12 Dexterity saving throw, taking 3 (1d6)\npiercing and 3 (1d6) fire damage on a failed save, or\nhalf as much on a successful one. The grenado also\nignites flammable materials in the area."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "Darkvision 60 ft., Passive Perception 9",
+  "reactions": [
+    {
+      "name": "Parachute",
+      "text": "The goblin can deploy the parachute as\na reaction while falling, or as an action otherwise.\nThe parachute requires at least a 10 foot cube of\nunoccupied space in which to deploy, and it doesn’t\nopen fast enough to slow a fall of less than 60 ft. If\nit has sufficient time and space to deploy properly,\nthe parachute allows its wearer to land without\ntaking falling damage. Once it has been used, the\nparachute takes 10 minutes to repack."
+    }
+  ]
 }

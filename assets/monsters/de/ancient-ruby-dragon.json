@@ -1,6 +1,6 @@
 {
-  "name": "Uralter Rubindrache",
-  "size": "Gigantisch",
+  "name": "Ancient Ruby Dragon",
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "strongholds-and-followers"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 23,
   "hp": {
     "average": 299,
-    "formula": ""
+    "formula": "26d20 + 26"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -36,43 +37,84 @@
   "languages": [
     "Common",
     "Draconic",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "23",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 50000
   },
   "traits": [
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache\neinen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the dragon fails\na saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Aura-Verstärkung",
-      "text": "Bei Zaubern, die Verbündete innerhalb von  wirken30\nfeet, erhöht sich die Schwierigkeitsklasse für den Rettungswurf um 4."
+      "name": "Amplification Aura",
+      "text": "Allies’ spells cast within 30\nfeet have their saving throw DC increased by 4."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache führt drei Angriffe aus: einen\nmit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon makes three attacks: one\nwith its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 zum Treffen, Reichweite:4,5 m .,\nein Ziel. Treffer: 17 (2d10 + 6) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft.,\none target. Hit: 17 (2d10 + 6) piercing damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 zum Treffen, Reichweite:3 m .,\nein Ziel. Treffer: 13 (2d6 + 6) Schnittschaden."
+      "text": "Melee Weapon Attack: +13 to hit, reach 10 ft.,\none target. Hit: 13 (2d6 + 6) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 auf Treffer; Reichweite20 ft: .,\nein Ziel. Treffer: 15 (2d8 + 6) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +13 to hit; reach 20 ft.,\none target. Hit: 15 (2d8 + 6) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +15, Int +15, Wis +11, Cha +14",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 28",
+  "damage_immunities": [
+    "fire, lightning"
+  ],
+  "damage_resistances": [
+    "bludgeoning, slashing, and piercing from nonmagical attacks"
+  ],
+  "damage_vulnerabilities": [
+    "psychic"
+  ],
+  "speed_note": "40 ft., fly 80 ft. (hover)",
+  "psionics": [
+    {
+      "name": "Charges",
+      "text": "26 | ***Recharge:*** 1d10 | ***Fracture:*** 32"
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) Check."
+    },
+    {
+      "name": "Psionics",
+      "text": "The dragon uses a psionic ability."
+    },
+    {
+      "name": "Psionic Shift (Costs 2 Actions)",
+      "text": "The dragon\nreleases a wave of telekinetic energy from its mind.\nEvery creature within 15 feet must make a DC 24\nIntelligence saving throw or take 15 (2d6 + 8) force\ndamage and be knocked prone. The dragon then\ncan move up to half its movement speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing\nfrom the options below. Only one legendary action\noption can be used at a time and only at the end of\nanother creature’s turn. The dragon regains spent\nlegendary actions at the start of its turn.",
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the\ndragon takes a lair action to cause one of the\nfollowing effects. The dragon can’t use the same\neffect two rounds in a row.\n\n* The dragon manifests <i>amplify</i> at no cost.\n\n* The dragon manifests <i>the real</i> at no cost. It\ndoes not require concentration and lasts for\n10 minutes.\n\n* The dragon casts <i>dispel magic</i>. The spell automatically\nends spells of 5th level or lower. For\neach spell of 6th level or higher on the target,\nmake an ability check using the dragon’s\nIntelligence as its spellcasting ability. The DC\nequals 10 + the spell’s leveI. On a successful\ncheck, the spell ends.",
+  "regional_effects_intro": "Intelligent creatures who sleep within 12 miles of\na ruby dragon’s lair dream of people they know\ntransforming into other people, of places they’ve\nbeen dissolving to reveal barren wastelands.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-ruby-dragon",
+  "aliases": [
+    "Uralter Rubindrache"
+  ]
 }

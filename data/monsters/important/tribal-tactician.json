@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
@@ -41,7 +43,14 @@
   "traits": [
     {
       "name": "Combat Maneuvers (3/Short Rest)",
-      "text": "Tacticians have\ntrained all their life to excel in combat and as a\nresult have mastered special combat maneuvers\nthat they can use in combat. Whenever the\ntactician makes a melee weapon attack, it can\nchoose to execute one of these maneuvers to add\nadditional effects to the attack. In addition to these\nother effects, all maneuvers cause the attacks to\ndeal an additional 1d8 damage. Each tactician has\ntwo random maneuvers from the list below\navailable for use:\n\n* Crippling Strike – The target's speed is 0 on its next turn.\n* Dizzying Strike – Concentration saving throws made as a result of this attack's damage are made at disadvantage.\n* Precise Strike – This attack is made with advantage.\n* Weakening Strike – The next weapon attack made by the target deals half damage (rounded down)."
+      "text": "Tacticians have\ntrained all their life to excel in combat and as a\nresult have mastered special combat maneuvers\nthat they can use in combat. Whenever the\ntactician makes a melee weapon attack, it can\nchoose to execute one of these maneuvers to add\nadditional effects to the attack. In addition to these\nother effects, all maneuvers cause the attacks to\ndeal an additional 1d8 damage. Each tactician has\ntwo random maneuvers from the list below\navailable for use:\n\n* Crippling Strike – The target's speed is 0 on its next turn.\n* Dizzying Strike – Concentration saving throws made as a result of this attack's damage are made at disadvantage.\n* Precise Strike – This attack is made with advantage.\n* Weakening Strike – The next weapon attack made by the target deals half damage (rounded down).",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "1d8",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -53,18 +62,83 @@
     {
       "name": "Battleaxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or\n8 (1d10 + 3) slashing damage if used with two\nhands."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or\n8 (1d10 + 3) slashing damage if used with two\nhands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Unarmed Strike",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit,\nreach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning\ndamage."
+      "text": "Melee Weapon Attack: +4 to hit,\nreach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Handaxe",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range\n20/60 ft., one target. Hit: 5 (1d6 + 3) slashing\ndamage."
+      "text": "Ranged Weapon Attack: +5 to hit, range\n20/60 ft., one target. Hit: 5 (1d6 + 3) slashing\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide",
+  "saving_throws": "Str +5, Con +5",
+  "senses": "passive Perception 11"
 }

@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d10 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
@@ -48,13 +50,56 @@
     {
       "name": "Halberd",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 10\nft., one target. Hit: 8 (1d10 + 3) slashing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 10\nft., one target. Hit: 8 (1d10 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Skystrike (3/Day)",
       "type": "special",
-      "text": "As the dragoon returns to the\nground after using its Unnatural Athletics, it\nperforms a special weapon attack using the pointed\nend of its halberd against an enemy within 10 ft. of\nthe space it landed. On a hit, the target takes takes\n15 (1d10 + 2d6 + 3) piercing damage and must\nsucceed on a DC 13 Strength saving throw or be\nknocked prone."
+      "text": "As the dragoon returns to the\nground after using its Unnatural Athletics, it\nperforms a special weapon attack using the pointed\nend of its halberd against an enemy within 10 ft. of\nthe space it landed. On a hit, the target takes takes\n15 (1d10 + 2d6 + 3) piercing damage and must\nsucceed on a DC 13 Strength saving throw or be\nknocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+2d6+3",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chain shirt",
+  "senses": "passive Perception 10",
+  "bonus_actions": [
+    {
+      "name": "Unnatural Athletics",
+      "text": "The Dragoon\nexpends half of its total movement to leap 20 feet\nvertically and move up to 10 feet horizontally\nbefore returning to the ground in an unoccupied\nspace. If the dragoon moves away from an enemy\nwhen using this feature, attacks of opportunity\nagainst it are made with disadvantage."
+    }
+  ]
 }

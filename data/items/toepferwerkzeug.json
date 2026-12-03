@@ -1,18 +1,18 @@
 {
   "id": "toepferwerkzeuge",
   "type": "item",
-  "name": "Töpferwerkzeuge",
+  "name": "Potter's Tools",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Werkzeugladen",
-    "Juwelier",
-    "Taverne"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Tool Shop",
+    "Jeweler",
+    "Tavern"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 10,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,10 +41,30 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeug-Set für Keramik/Töpferei. Nutzen: Erkennt was ein Keramikobjekt in den letzten 24 h beinhaltet hat (SG 15). Fertigen: Lampe, Krug",
+  "text": "- Ability: Intelligence\n- Utilize: Discern what a ceramic object held in the past 24 hours (DC 15)\n- Craft: Jug, Lamp",
   "tags": [
-    "handwerk",
-    "werkzeug",
-    "nützlich"
+    "adventuring-gear",
+    "Handicraft",
+    "tool",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Töpferwerkzeuge"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Discern what a ceramic object held in the past 24 hours",
+      "ability": "int",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

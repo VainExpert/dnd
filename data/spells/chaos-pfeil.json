@@ -1,16 +1,68 @@
 {
   "id": "chaos-pfeil",
-  "name": "Chaos Pfeil",
+  "name": "Chaos Bolt",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer"
+    "Sorcerer"
   ],
-  "text": "Du wirfst Chaos-Energie nach einer Kreatur in Reichweite.\nFühre einen Fernkampf-Zauberangriff gegen das Ziel durch.\nBei Treffer: 2W8 + 1W6 Schaden. Einer der W8 entscheidet über den Schadentyp (1-Säure, 2-Kälte, 3-Feuer, 4-Energie, 5-Blitz, 6-Gift, 7-Psychisch, 8-Donner).\nWenn beide Werte gleich sind, springt die Energie auf eine andere Kreatur in 9 m Entfernung zu dir über. Mache einen neuen Angriffs- und Schadenswurf. Die Energie kann auch hier weiterspringen.\nJede Kreatur kann nur einmal pro Wirken des Zaubers als Ziel gewählt werden.\n\nAuf höheren Level: pro Level 1W6 mehr Schaden"
+  "text": "You hurl an undulating, warbling mass of chaotic energy at one creature in range. Make a ranged spell attack against the target. On a hit, the target takes 2d8 + 1d6 damage. Choose one of the d8s. The number rolled on that die determines the attack's damage type, as shown below.\n\nChaos Bolt\nd8 | Damage Type\n1 | Acid\n2 | Cold\n3 | Fire\n4 | Force\n5 | Lightning\n6 | Poison\n7 | Psychic\n8 | Thunder\n\nIf you roll the same number on both d8s, the chaotic energy leaps from the target to a different creature of your choice within 30 feet of it. Make a new attack roll against the new target, and make a new damage roll, which could cause the chaotic energy to leap again.\n\nA creature can be targeted only once by each casting of this spell.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, each target takes 2d8 + 1d6 extra damage of the type rolled for each slot level above 1st.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 151,
+  "aliases": [
+    "Chaos Pfeil"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "varies",
+      "dice": "2d8+1d6",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 2d8 + 1d6 damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, each target takes 2d8 + 1d6 extra damage of the type rolled for each slot level above 1st.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-varies",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-varies",
+    "scaling"
+  ]
 }

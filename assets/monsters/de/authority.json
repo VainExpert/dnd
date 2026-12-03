@@ -1,6 +1,6 @@
 {
-  "name": "Behörde",
-  "size": "Mittelgroß",
+  "name": "Authority",
+  "size": "Medium",
   "type": {
     "type": "celestial",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 97,
-    "formula": ""
+    "formula": "13d8 + 39"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -30,37 +31,54 @@
   "skills": {},
   "languages": [
     "all",
-    "telepathy 18 m."
+    "telepathy 60 ft."
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
-      "name": "Engelswaffen",
-      "text": "Die Angriffe der Autorität\nsind magischer Natur. Wenn die Autorität mit\neiner beliebigen Waffe trifft, verursacht die Waffe zusätzlich 9 (2d8)\nStrahlungsschaden (im Angriff enthalten)."
+      "name": "Angelic Weapons",
+      "text": "The Authority’s weapon\nattacks are magical. When the Authority hits with\nany weapon, the weapon deals an extra 9 (2d8)\nradiant damage (included in the attack)."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Die Autorität hat einen Vorteil\nbei Rettungswürfen gegen Zauber und andere magische\nEffekte, die von bösen Charakteren und Quellen ausgehen."
+      "name": "Magic Resistance",
+      "text": "The Authority has advantage\non saving throws against spells and other magical\neffects from evil characters and sources."
     },
     {
-      "name": "Schutzaura gegen das Böse",
-      "text": "Böse Kreaturen\nerhalten einen Nachteil bei Angriffswürfen gegen alle\nVerbündeten innerhalb5 feetdes Wirkungsbereichs der Autorität. Verbündete in diesem\nBereich können nicht von bösen Kreaturen verzaubert,\nverängstigt oder besessen werden. Ist ein Verbündeter bereits durch böse Magie verzaubert,\nverängstigt oder besessen, erhält er\neinen Vorteil bei jedem neuen Rettungswurf gegen\nden entsprechenden Effekt."
+      "name": "Aura of Protection Against Evil",
+      "text": "Evil creatures\nhave disadvantage on attack rolls against all\nallies within 5 feet of the Authority. Allies in this\narea can’t be charmed, frightened, or possessed\nby evil creatures. If an ally is already charmed,\nfrightened, or possessed by evil magic, the ally\nhas advantage on any new saving throw against\nthe relevant effect."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Autorität führt drei Angriffe\nmit dem Leuchtenden Schwert aus."
+      "text": "The Authority makes three attacks\nwith the Brightsword."
     },
     {
-      "name": "Leuchtendes Schwert",
+      "name": "Brightsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 auf Treffer,\nReichweite10 ft: , ein Ziel. Treffer: 14 (3d6 + 4) Schnittschaden\nund 9 (2d8) Strahlungsschaden. Böse Kreaturen erleiden zusätzlich 9 (2d8) Strahlungsschaden."
+      "text": "Melee Weapon Attack: +7 to hit,\nreach 10 ft., one target. Hit: 14 (3d6 + 4) slashing\ndamage and 9 (2d8) radiant damage. Evil creatures take an extra 9 (2d8) radiant damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +5, Con +6",
+  "senses": "truesight 60 ft., passive Perception 19",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "radiant; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/authority",
+  "aliases": [
+    "Behörde"
+  ]
 }

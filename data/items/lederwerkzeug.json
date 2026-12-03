@@ -1,25 +1,25 @@
 {
   "id": "ledererwerkzeuge",
   "type": "item",
-  "name": "Ledererwerkzeuge",
+  "name": "Leatherworker's Tools",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Lederer",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Leatherworker",
+    "Apothecary",
     "Alchemist",
-    "Werkzeugladen",
-    "Bücherladen",
-    "Juwelier",
-    "Fischer"
+    "Tool Shop",
+    "Bookshop",
+    "Jeweler",
+    "Fishmonger"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -32,7 +32,7 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -48,11 +48,31 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeugset zum Bearbeiten von Leder. Nutzen: Kann Design zu Ledergegenstand hinzufügen (SG 10). Fertigen: Schleuder, Peitsche, Lederrüstung, Beschlagene Lederrüstung, Rucksack, Pergament, Beutel, Köcher, Wasserschlauch, Papierbehälter, Armbrustbolzen-Schachtel",
+  "text": "- Ability: Dexterity\n- Utilize: Add a design to a leather item (DC 10)\n- Craft: Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin",
   "tags": [
-    "lederer",
-    "handwerk",
-    "werkzeug",
-    "nützlich"
+    "adventuring-gear",
+    "leatherworker",
+    "Handicraft",
+    "tool",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Ledererwerkzeuge"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Add a design to a leather item",
+      "ability": "dex",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

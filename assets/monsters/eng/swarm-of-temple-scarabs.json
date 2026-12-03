@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 36,
-    "formula": ""
+    "formula": "8d8"
   },
   "speed": {
+    "walk": 25,
     "climb": 25
   },
   "abilities": {
@@ -49,5 +50,12 @@
       "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 10 (4d4) piercing damage and the\ntarget must succeed on a DC 12 Constitution\nsaving throw or 1d4 scarabs burrows under the\nskin of the target. A creature may use one of its\nattack actions to attempt to cut out a scarab. That\ncreature makes a DC 10 sleight of hand check,\ncutting it out of the victim on a success and\ndealing 3 damage to the swarm. Success or fail, the\ncreature in which the scarab is burrowed takes 1\npoint of piercing damage from this maneuver.\n\nIf a scarab is burrowed, at the end of each of its\nturns it moves closer to the creature’s brain,\ndealing an additional 1 piercing damage. If the\nscarab is not removed after 3 turns of being\nburrowed, it latches on to the brain of the creature\nand takes control of its body until removed. A\ncreature that has a scarab removed from its brain\nfalls unconscious for 1d4 days."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60ft., passive Perception 10",
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, slashing"
+  ]
 }

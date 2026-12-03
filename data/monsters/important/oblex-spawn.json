@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 18,
-    "formula": ""
+    "formula": "4d4 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 8,
     "dex": 16,
@@ -44,6 +46,43 @@
       "text": "If the oblex takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Pseudopod",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 2 (1d4) psychic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "psychic",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 217,
+  "saving_throws": "Int +4, Cha +2",
+  "senses": "blindsight 60 ft. (blind beyond this distance), passive Perception 12",
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, prone"
+  ]
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Uralter Titan",
-  "size": "Gigantisch",
+  "name": "Ancient Titan",
+  "size": "Gargantuan",
   "type": {
     "type": "celestial",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "neutral gut",
+  "alignment": "neutral good",
   "ac": 15,
   "hp": {
     "average": 198,
-    "formula": ""
+    "formula": "12d20 + 72"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 27,
     "dex": 13,
@@ -35,7 +37,7 @@
     "Giant",
     "Primordial",
     "Titan",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "12",
@@ -44,35 +46,45 @@
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der uralte Titan hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The ancient titan has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die Zauberfertigkeit des uralten Titanen ist Charisma (ZauberrettungswurfDC 17). Der uralte Titan kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\n3/Tag: Machtwort: Betäuben\n\n1/Tag: Machtwort: Töten"
+      "name": "Innate Spellcasting",
+      "text": "The ancient titan's spellcasting ability is Charisma (spell save DC 17). The ancient titan can innately cast the following spells, requiring no material components:\n\n3/day: power word stun\n\n1/day: power word kill"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der uralte Titan führt zwei Großschwertangriffe oder zwei Langbogenangriffe aus"
+      "text": "The ancient titan makes two greatsword attacks or two longbow attacks"
     },
     {
-      "name": "Großschwert",
+      "name": "Greatsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 38 (8d6 + 8) Schnittschaden."
+      "text": "Melee Weapon Attack: +12 to hit, reach 10 ft., one target. Hit: 38 (8d6 + 8) slashing damage."
     },
     {
-      "name": "Langbogen",
+      "name": "Longbow",
       "type": "special",
-      "text": "Fernkampfangriff: +5 auf Treffer, Reichweite150/640  Fuß, ein Ziel. Treffer: 19 (4d8 + 1) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +5 to hit, range 150/640 ft., one target. Hit: 19 (4d8 + 1) piercing damage."
     },
     {
-      "name": "Unheimliche Singularität (Aufladezeit 5-6)",
+      "name": "Eldritch Singularity (Recharge 5-6)",
       "type": "special",
-      "text": "Der uralte Titan öffnet einen kurzzeitigen Riss in der unheimlichen Quelle, die seine Machtworte nährt. Dieser Riss entsteht an einer vom Titanen bestimmten Stelle innerhalb von 30 m. Jede Kreatur, die sich innerhalb60 feetvon  dieser Stelle befindet, muss einenDC 17  Konstitutionsrettungswurf durchführen. Bei einem Fehlschlag erleidet die Kreatur 28 (8d6) Kraftschaden, fällt zu Boden und wird  x10 feet  in Richtung der 1d6unheimlichen Singularität gezogen, wobei sie pro10 feet  Entfernung, die sie zurückgelegt hat, zusätzlich 3 (1d6) Schlagschaden erleidet. Bei einem erfolgreichen Rettungswurf erleidet das Ziel nur die Hälfte des Kraftschadens und wird weder zu Boden geworfen noch gezogen. Die Stelle, an der der Riss entsteht, wird bis zum Ende des nächsten Zuges des uralten Titanen zum Zentrum eines antimagischen Feldes mit einem Radius von 60 Fuß. Die Zauber des Titanen werden von diesem antimagischen Feld nicht beeinträchtigt."
+      "text": "The ancient titan opens a momentary rupture in the eldritch source that fuels its words of power. This rupture appears at a spot designated by the titan within 100 feet. Any creature within 60 feet of the spot must make a DC 17 Constitution saving throw. On a failure, the creature takes 28 (8d6) force damage, falls prone, and is pulled 1d6 x 10 feet toward the eldritch singularity, taking an additional 3 (1d6) bludgeoning damage per 10 feet they were dragged. If the saving throw succeeds, the target takes half as much force damage and isn't knocked prone or pulled. The spot where the rupture occurs becomes the center of a 60-foot-radius antimagic field until the end of the ancient titan's next turn. The titan's spells are not affected by this antimagic field."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate",
+  "saving_throws": "Con +10, Wis +7, Cha +9",
+  "senses": "darkvision 120 ft., passive Perception 17",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-titan",
+  "aliases": [
+    "Uralter Titan"
+  ]
 }

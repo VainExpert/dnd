@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 55,
-    "formula": ""
+    "formula": "10d8 + 10"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -33,7 +34,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -50,18 +52,83 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Gore",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons not made of adamantine"
+  ]
 }

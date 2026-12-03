@@ -1,5 +1,9 @@
 {
   "name": "Giant Wasp",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 361,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -11,12 +15,17 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 12,
+  "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 13,
-    "formula": ""
+    "average": 22,
+    "formula": "5d8"
   },
   "speed": {
+    "walk": 10,
     "fly": 50
   },
   "abilities": {
@@ -29,18 +38,52 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
     "proficiency_bonus": 2
   },
-  "traits": [],
+  "traits": [
+    {
+      "name": "Flyby",
+      "text": "The wasp doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
+    }
+  ],
   "actions": [
     {
       "name": "Sting",
-      "type": "special",
-      "text": "Sting. Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage plus 5 (2d4) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Urban"
+  ]
 }

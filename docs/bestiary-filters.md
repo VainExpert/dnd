@@ -14,6 +14,10 @@ become strings for reliable matching, including zero. Missing CR markers `--`
 and `—` share the `—` option after numeric ratings. Unknown labels and future
 ratings appear automatically when present in an indexed record.
 
+Revised stat blocks can list multiple valid sizes in `size_options`. The
+bestiary displays these sizes together and matches each of them in the size
+filter. Records with a single size use the existing `size` field.
+
 Text, size, type and CR constraints combine with AND. Clearing a dropdown removes
 only that constraint. Result ordering and existing monster links are preserved.
 Source records and their game statistics remain unchanged. Public publication

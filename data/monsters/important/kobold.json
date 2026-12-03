@@ -1,23 +1,32 @@
 {
   "name": "Kobold",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 185,
   "size": "Small",
   "type": {
-    "type": "humanoid",
+    "type": "dragon",
     "tags": [
       "small",
-      "humanoid",
+      "dragon",
       "cr1/8",
-      "monster-manual",
-      "kobold"
+      "monster-manual"
     ]
   },
-  "alignment": "lawful evil",
-  "ac": 12,
-  "hp": {
-    "average": 5,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 14,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 7,
+    "formula": "3d6 - 3"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 7,
     "dex": 15,
@@ -31,6 +40,7 @@
     "Common",
     "Draconic"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,25 +48,57 @@
   },
   "traits": [
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      "name": "Pack Tactics",
+      "text": "The kobold has Advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     },
     {
-      "name": "Pack Tactics",
-      "text": "The kobold has advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "name": "Sunlight Sensitivity",
+      "text": "While in sunlight, the kobold has Disadvantage on ability checks and attack rolls."
     }
   ],
   "actions": [
     {
       "name": "Dagger",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
-    },
-    {
-      "name": "Sling",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage."
+      "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 20/60 ft. Hit: 4 (1d4 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Kobold Warrior",
+  "gear": [
+    "Dagger ×3"
+  ],
+  "habitat": [
+    "Arctic",
+    "Coastal",
+    "Desert",
+    "Forest",
+    "Hill",
+    "Mountain",
+    "Swamp",
+    "Underdark",
+    "Urban"
+  ],
+  "treasure": [
+    "Armaments"
+  ],
+  "aliases": [
+    "Kobold Warrior"
+  ]
 }

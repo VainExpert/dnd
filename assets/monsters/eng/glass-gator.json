@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "7d10 + 7"
   },
   "speed": {
+    "walk": 30,
     "swim": 50
   },
   "abilities": {
@@ -69,5 +70,13 @@
       "text": "One creature that's already grappled by the glass gator takes 7 (2d4 + 2) bludgeoning damage plus 7 (2d6) poison damage, or half as much poison damage with a successful DC 11 Constitution saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "Blindsight 30 ft., passive Perception 12",
+  "reactions": [
+    {
+      "name": "Silt Cloud (Recharges after a Short or Long Rest)",
+      "text": "After taking damage while in water, the glass gator thrashes to stir up a 10-foot-radius cloud of silt around itself. The area inside the sphere is heavily obscured for 1 minute (10 rounds) in still water or 5 (2d4) rounds in a strong current. After stirring up the silt, the glass gator can move its speed."
+    }
+  ]
 }

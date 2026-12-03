@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 189,
-    "formula": ""
+    "formula": "18d12 + 72"
   },
   "speed": {
+    "walk": 30,
     "fly": 50,
     "swim": 30
   },
@@ -95,5 +96,32 @@
       "text": "The zmey breathes up to three 60-foot cones of fire, one from each of its heads. Creatures in a cone take 16 (3d10) fire damage, or half damage with a successful DC 16 Dexterity saving throw. If cones overlap, their damage adds together but each target makes only one saving throw. A zmey can choose whether this attack harms plants or plant creatures."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +9, Wis +8, Cha +6",
+  "senses": "blindsight 60 ft., darkvision 90 ft., passive Perception 18",
+  "condition_immunities": [
+    "paralyzed, unconscious"
+  ],
+  "damage_resistances": [
+    "cold, fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The zmey can take 1 legendary action per head, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The zmey regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Bite",
+      "text": "The zmey makes a bite attack."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The zmey makes a tail attack."
+    },
+    {
+      "name": "Trample",
+      "text": "The zmey moves up to half its land speed. It can enter enemy-occupied spaces but can't end its move there. Creatures in spaces the zmey enters must make successful DC 14 Dexterity saving throws or take 10 (1d8 + 6) bludgeoning damage and fall prone."
+    }
+  ]
 }

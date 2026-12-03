@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 32,
-    "formula": ""
+    "formula": "5d8 + 10"
   },
   "speed": {
+    "walk": 30,
     "fly": 15
   },
   "abilities": {
@@ -43,7 +44,15 @@
     },
     {
       "name": "Constrict Face",
-      "text": "When a map mimic touches a Medium or smaller creature or vice versa, it adheres to the creature, enveloping the creature's face and covering its eyes and ears and airways (escape DC 13). The target creature is immediately blinded and deafened, and it begins suffocating at the beginning of the mimic's next turn."
+      "text": "When a map mimic touches a Medium or smaller creature or vice versa, it adheres to the creature, enveloping the creature's face and covering its eyes and ears and airways (escape DC 13). The target creature is immediately blinded and deafened, and it begins suffocating at the beginning of the mimic's next turn.",
+      "rolls": [
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "False Appearance (Object Form Only)",
@@ -58,8 +67,34 @@
     {
       "name": "Pseudopod",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage. If the mimic is in object form, the target is subjected to its Constrict Face trait."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage. If the mimic is in object form, the target is subjected to its Constrict Face trait.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "acid"
+  ],
+  "condition_immunities": [
+    "prone"
+  ]
 }

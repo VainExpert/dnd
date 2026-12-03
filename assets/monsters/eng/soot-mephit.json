@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 21,
-    "formula": ""
+    "formula": "6d6"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -66,5 +67,15 @@
       "text": "A soot mephit can create a downpour of whitehot\nembers that affects a 20-foot radius sphere centered on itself. All\ncreatures caught in the storm must make a DC 12 Dexterity saving throw,\ntaking 10 (3d6) fire damage on a failed save, or half as much damage on\na successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ]
 }

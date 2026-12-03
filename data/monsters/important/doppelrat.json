@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "5d4 + 10"
   },
   "speed": {
+    "walk": 15,
     "climb": 15,
     "swim": 15
   },
@@ -46,14 +47,38 @@
     },
     {
       "name": "Running Doppelrats",
-      "text": "The hardest part of this monster is the sheer volume of attacks they generate. To model this, run them in groups of 4 for attack purposes and have those groups all use the same +5 to attack and do 1d4 damage. That way you need not roll 20 times for all of them, and you reduce the number of rolls required by a factor of 4."
+      "text": "The hardest part of this monster is the sheer volume of attacks they generate. To model this, run them in groups of 4 for attack purposes and have those groups all use the same +5 to attack and do 1d4 damage. That way you need not roll 20 times for all of them, and you reduce the number of rolls required by a factor of 4.",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "1d4",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 1 piercing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 1 piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Arcane Doubling (recharges after 10 minutes)",
@@ -63,8 +88,18 @@
     {
       "name": "Doppeling Disease",
       "type": "special",
-      "text": "At the end of a dopplerat encounter, every creature bitten by a doppelrat or its duplicates must succeed on a DC 12 Constitution saving throw or contract the degenerate cloning disease. During each long rest, the diseased creature grows and sloughs off a stillborn clone. The doppeling process leaves the diseased creature incapacitated for 1 hour, unable to move and barely able to speak (spellcasting is impossible in this state). When the incapacitation wears off, the creature makes a DC 12 Constitution saving throw; it recovers from the disease when it makes its second successful save. Humanoid clones created by the disease cannot be brought to life in any manner."
+      "text": "At the end of a dopplerat encounter, every creature bitten by a doppelrat or its duplicates must succeed on a DC 12 Constitution saving throw or contract the degenerate cloning disease. During each long rest, the diseased creature grows and sloughs off a stillborn clone. The doppeling process leaves the diseased creature incapacitated for 1 hour, unable to move and barely able to speak (spellcasting is impossible in this state). When the incapacitation wears off, the creature makes a DC 12 Constitution saving throw; it recovers from the disease when it makes its second successful save. Humanoid clones created by the disease cannot be brought to life in any manner.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +5",
+  "senses": "darkvision 60 ft., passive Perception 11"
 }

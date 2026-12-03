@@ -1,5 +1,9 @@
 {
   "name": "Manes",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 201,
   "size": "Small",
   "type": {
     "type": "fiend",
@@ -13,11 +17,17 @@
   },
   "alignment": "chaotic evil",
   "ac": 9,
+  "initiative": {
+    "bonus": -1,
+    "score": 9
+  },
   "hp": {
     "average": 9,
-    "formula": ""
+    "formula": "2d6 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 10,
     "dex": 9,
@@ -30,6 +40,7 @@
   "languages": [
     "understands Abyssal but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,10 +49,24 @@
   "traits": [],
   "actions": [
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 5 (2d4) slashing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 5 (2d4) Slashing damage."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Abyss"
+  ]
 }

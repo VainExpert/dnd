@@ -1,22 +1,32 @@
 {
-  "name": "Der uralte Silberdrache",
-  "size": "Gigantisch",
+  "name": "Ancient Silver Dragon",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 280,
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
       "gargantuan",
       "dragon",
       "cr23",
-      "monster-manual"
+      "monster-manual",
+      "metallic"
     ]
   },
-  "alignment": "gesetztreu-gut",
+  "alignment": "lawful good",
   "ac": 22,
+  "initiative": {
+    "bonus": 14,
+    "score": 24
+  },
   "hp": {
-    "average": 487,
-    "formula": ""
+    "average": 468,
+    "formula": "24d20 + 216"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -25,10 +35,9 @@
     "con": 29,
     "int": 18,
     "wis": 15,
-    "cha": 23
+    "cha": 26
   },
   "skills": {
-    "Arcana": 11,
     "History": 11,
     "Perception": 16,
     "Stealth": 7
@@ -37,52 +46,78 @@
     "Common",
     "Draconic"
   ],
+  "senses": "Blindsight 60 ft.; Darkvision 120 ft.; Passive Perception 26",
   "challenge": {
     "cr": "23",
-    "proficiency_bonus": 7
+    "xp": 50000,
+    "proficiency_bonus": 7,
+    "xp_in_lair": 62000
   },
   "traits": [
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (4/Day, or 5/Day in Lair)",
+      "text": "If the dragon fails a saving throw, it can choose to succeed instead."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Drache kann seine „Furchteinflößende Präsenz“ einsetzen. Anschließend führt er drei Angriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "name": "Multiattack",
+      "text": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Paralyzing Breath or (B) Spellcasting to cast Ice Knife (level 2 version)."
     },
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +17 auf Treffer, Reichweite15 ft: , ein Ziel. Treffer: 21 (2d10 + 10) Durchdringungsschaden."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +17, reach 15 ft. Hit: 19 (2d8 + 10) Slashing damage plus 9 (2d8) Cold damage."
     },
     {
-      "name": "Klaue",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +17 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 17 (2d6 + 10) Schnittschaden."
+      "name": "Cold Breath (Recharge 5–6)",
+      "text": "Constitution Saving Throw: DC 24, each creature in a 90-foot Cone. Failure: 67 (15d8) Cold damage. Success: Half damage."
     },
     {
-      "name": "Schwanz",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +17 auf Treffer, Reichweite20 ft: , ein Ziel. Treffer: 19 (2d8 + 10) Bludgeoning-Schaden."
+      "name": "Paralyzing Breath",
+      "text": "Constitution Saving Throw: DC 24, each creature in a 90-foot Cone. Failure: The target has the Incapacitated condition until the end of its next turn, when it repeats the save. Failure: The target has the Paralyzed condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
     },
     {
-      "name": "Furchterregende Präsenz",
-      "type": "special",
-      "text": "Jede Kreatur, die sich120 feetin der Nähe des Drachen befindet und ihn wahrnimmt, muss einenDC 21Weisheits-Rettungswurf bestehen oder wird für 1 Minute in Angst versetzt. Eine Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt auf sich selbst bei Erfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen die „Furchteinflößende Präsenz“ des Drachen."
-    },
-    {
-      "name": "Atemwaffen (Aufladezeit 5-6)",
-      "type": "special",
-      "text": "Der Drache setzt eine der folgenden Atemwaffen ein.\n\nKaltatem. Der Drache stößt einen eisigen Atemstoß in einem 90-Fuß-Kegel aus. Jede Kreatur in diesem Bereich muss einenDC 24  Konstitutions-Rettungswurf durchführen und erleidet bei einem misslungenen Rettungswurf 67 (15d8) Kälteschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens.\n\nLähmender Atem. Der Drache stößt in einem 90-Fuß-Kegel lähmendes Gas aus. Jede Kreatur in diesem Bereich muss einenDC 24  Konstitutions-Rettungswurf bestehen oder wird für 1 Minute gelähmt. Eine Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt auf sich selbst bei Erfolg beenden."
-    },
-    {
-      "name": "Form ändern",
-      "type": "special",
-      "text": "Der Drache verwandelt sich auf magische Weise in ein humanoides Wesen oder ein Tier, dessen Herausforderungsgrad nicht höher ist als sein eigener, oder kehrt in seine wahre Gestalt zurück. Er nimmt seine wahre Gestalt wieder an, wenn er stirbt. Alle Ausrüstungsgegenstände, die er trägt oder bei sich hat, werden von der neuen Gestalt absorbiert oder von ihr getragen (nach Wahl des Drachen).\n\nIn seiner neuen Gestalt behält der Drache seine Gesinnung, seine Trefferpunkte, seine Trefferwürfel, seine Sprachfähigkeit, seine Fertigkeiten, seine legendäre Resistenz, seine Höhlenaktionen sowie seine Intelligenz-, Weisheits- und Charismawerte sowie diese Aktion bei. Seine Werte und Fähigkeiten werden ansonsten durch die der neuen Gestalt ersetzt, mit Ausnahme etwaiger Klassenmerkmale oder legendärer Aktionen dieser Gestalt."
+      "name": "Spellcasting",
+      "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 23, +15 to hit with spell attacks):\n\nAt Will: Detect Magic, Hold Monster, Ice Knife (level 2 version), Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n1/Day Each: Control Weather, Ice Storm (level 7 version), Teleport, Zone of Truth"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 7,
+    "wis": 9
+  },
+  "damage_immunities": [
+    "cold"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Chill",
+      "text": "The dragon uses Spellcasting to cast Hold Monster. The dragon can't take this action again until the start of its next turn."
+    },
+    {
+      "name": "Cold Gale",
+      "text": "Dexterity Saving Throw: DC 23, each creature in a 60-foot-long, 10-foot-wide Line. Failure: 14 (4d6) Cold damage, and the target is pushed up to 30 feet straight away from the dragon. Success: Half damage only. Failure or Success: The dragon can't take this action again until the start of its next turn."
+    },
+    {
+      "name": "Pounce",
+      "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+    }
+  ],
+  "legendary_actions_per_round": 3,
+  "legendary_actions_in_lair": 4,
+  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "habitat": [
+    "Mountain",
+    "Urban"
+  ],
+  "treasure": [
+    "Arcana"
+  ],
+  "regional_effects": [
+    "The region containing an adult or ancient silver dragon's lair is changed by its magic, creating the following effects:",
+    "Gentle Gusts. Winds buoy creatures that fall within 1 mile of the lair. Such creatures descend at a rate of 60 feet per round and take no damage from falling.\nSun and Storms. While in its lair, the dragon can cast Control Weather, requiring no Material components and using the same spellcasting ability as its Spellcasting action.",
+    "If the dragon dies or moves its lair elsewhere, these effects end immediately."
+  ],
+  "aliases": [
+    "Der uralte Silberdrache"
+  ]
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Wunderschön",
-  "size": "Mittelgroß",
+  "name": "Beldora",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "illuskan human"
     ]
   },
-  "alignment": "chaotisch gut",
+  "alignment": "chaotic good",
   "ac": 12,
   "hp": {
     "average": 18,
-    "formula": ""
+    "formula": "4d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -47,15 +49,27 @@
   "traits": [],
   "actions": [
     {
-      "name": "Kurzschwert",
+      "name": "Shortsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 5 (1d6+2) Schnittschaden, ."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6+2) slashing damage, ."
     },
     {
-      "name": "Handarmbrust",
+      "name": "Hand Crossbow",
       "type": "special",
-      "text": "Fernkampfangriff: +4 auf den Treffer, Reichweite30/120  Fuß, ein Ziel. Treffer: 5 (1d6+2) Durchschlagschaden. Beldora hat zehn Armbrustbolzen dabei."
+      "text": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6+2) piercing damage. Beldora carries ten crossbow bolts."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "qpassive Perception 13",
+  "reactions": [
+    {
+      "name": "Duck and Cover",
+      "text": "Beldora adds 2 to her AC against on melee attack that would hit her. To do so, Duvessa must see the attacker and can't be grappled or restrained."
+    }
+  ],
+  "roleplaying_information": "Beldora is a member of the harpers who survives using her wits and wiles. She looks like a homeless waif, but she's a survivor who shies away from material wealth.\n\n**Ideal:** \"We should all strive to help one another\"\n\n**Bond:** \"I'll risk my life to protect the powerless.\"\n\n**Flaw:** \"I like lying to people. Makes life more interesting, no?\"",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/beldora",
+  "aliases": [
+    "Wunderschön"
+  ]
 }

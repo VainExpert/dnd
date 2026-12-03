@@ -1,18 +1,18 @@
 {
   "id": "landkarten",
   "type": "item",
-  "name": "Landkarten",
+  "name": "Map",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Bücherladen",
-    "Feine Künste",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Bookshop",
+    "Fine Arts",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "wondrous-item",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,15 +37,37 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "skill_survival",
+      "value": 5,
+      "condition": {
+        "using_item": true,
+        "activity": "navigation"
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Eine Landkarte einer Region (Land oder Meer) aus Papier oder Pergament. Gibt +5 auf Überlebenskunst, um sich in der dargestellten Region zurechtzufinden.",
+  "text": "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.",
   "tags": [
-    "navigation",
-    "überleben",
-    "abenteuer",
-    "soziales"
+    "wondrous-item",
+    "Navigation",
+    "Survivors",
+    "adventuring",
+    "Social"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 227,
+  "aliases": [
+    "Landkarten"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item"
   ]
 }

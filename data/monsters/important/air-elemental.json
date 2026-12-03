@@ -1,6 +1,10 @@
 {
-  "name": "Luftelementar",
-  "size": "Groß",
+  "name": "Air Elemental",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 13,
+  "size": "Large",
   "type": {
     "type": "elemental",
     "tags": [
@@ -12,11 +16,18 @@
   },
   "alignment": "neutral",
   "ac": 15,
+  "initiative": {
+    "bonus": 5,
+    "score": 15
+  },
   "hp": {
     "average": 90,
-    "formula": ""
+    "formula": "12d10 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 10,
+    "fly": 90
+  },
   "abilities": {
     "str": 14,
     "dex": 20,
@@ -27,34 +38,97 @@
   },
   "skills": {},
   "languages": [
-    "Auran"
+    "Primordial (Auran)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Luftform",
-      "text": "Das Elementar kann das Feld einer feindlichen Kreatur betreten und dort stehen bleiben. Es kann sich durch ein Feld bewegen, das nur so1 inchbreit ist wie  , ohne sich hindurchzwängen zu müssen."
+      "name": "Air Form",
+      "text": "The elemental can enter a creature's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Das Elementarwesen führt zwei Schlagangriffe aus."
+      "name": "Multiattack",
+      "text": "The elemental makes two Thunderous Slam attacks."
     },
     {
-      "name": "Friede sei mit euch",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d8 + 5) Bludgeoning-Schaden."
+      "name": "Thunderous Slam",
+      "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 14 (2d8 + 5) Thunder damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "thunder",
+          "dice": "2d8+5",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Wirbelwind (Aufladen 4-6)",
-      "type": "special",
-      "text": "Jedes Wesen im Bereich des Elementars muss einenDC 13  Stärke-Rettungswurf durchführen. Bei einem Fehlschlag erleidet das Ziel 15 (3d8 + 2) Bludgeoning-Schaden, wird in zufälliger Richtung vom Elementar 20 feetweggeschleudert und zu Boden geworfen. Wenn ein geschleudertes Ziel auf ein Objekt wie eine Wand oder den Boden trifft, erleidet es 3 (1d6) Bludgeoning-Schaden pro10 feet  , um das es geschleudert wurde. Wird das Ziel auf eine andere Kreatur geschleudert, muss diese einenDC 13  Geschicklichkeits-Rettungswurf bestehen oder denselben Schaden erleiden und zu Boden geworfen werden.\n\nIst der Rettungswurf erfolgreich, erleidet das Ziel nur die Hälfte des Bludgeoning-Schadens und wird weder weggeschleudert noch zu Boden geworfen."
+      "name": "Whirlwind (Recharge 4–6)",
+      "text": "Strength Saving Throw: DC 13, one Medium or smaller creature in the elemental's space. Failure: 24 (4d10 + 2) Thunder damage, and the target is pushed up to 20 feet straight away from the elemental and has the Prone condition. Success: Half damage only.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "thunder",
+          "dice": "4d10+2",
+          "average": 24,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 90 ft. (hover)",
+  "damage_resistances": [
+    "bludgeoning",
+    "lightning",
+    "piercing",
+    "slashing"
+  ],
+  "damage_immunities": [
+    "poison",
+    "thunder"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained",
+    "unconscious"
+  ],
+  "habitat": [
+    "Desert",
+    "Mountain",
+    "Planar, Air"
+  ],
+  "aliases": [
+    "Luftelementar"
+  ]
 }

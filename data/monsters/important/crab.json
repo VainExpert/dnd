@@ -1,5 +1,9 @@
 {
   "name": "Crab",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 351,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,17 +16,22 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 2,
-    "formula": ""
+    "average": 3,
+    "formula": "1d4 + 1"
   },
   "speed": {
+    "walk": 20,
     "swim": 20
   },
   "abilities": {
-    "str": 2,
+    "str": 6,
     "dex": 11,
-    "con": 10,
+    "con": 12,
     "int": 1,
     "wis": 8,
     "cha": 2
@@ -31,6 +40,7 @@
     "Stealth": 2
   },
   "languages": [],
+  "senses": "Blindsight 30 ft.; Passive Perception 9",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -45,9 +55,28 @@
   "actions": [
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +0 to hit, reach 5 ft., one target. Hit: 1 bludgeoning damage."
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Coastal",
+    "Underwater"
+  ]
 }

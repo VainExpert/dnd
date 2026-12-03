@@ -1,18 +1,63 @@
 {
   "id": "feenfeuer",
-  "name": "Feenfeuer",
+  "name": "Faerie Fire",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "18 m (6 m Würfel)",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
   "components": "V",
-  "duration": "Konzentration, bis zu 1 min",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Druide"
+    "Bard",
+    "Druid"
   ],
-  "text": "Jeder Gegenstand in einem 6 m Würfel in Reichweite wird von einfarbigem Licht eingerahmt. Auch Kreaturen werden umrahmt, es sei denn sie bestehen einen DEX-Rettungswurf.\nWährend der Wirkungsdauer geben die betroffenen Ziele in einem 3 m Radius ein gedimmtes Licht ab.\nAngreifer sind bei Angriffen gegen die betroffene Ziele im Vorteil, wenn sie ihr Ziel sehen können. Betroffene profitieren nicht von Unsichtbarkeit."
+  "text": "Objects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice). Each creature in the Cube is also outlined if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed Dim Light in a 10-foot radius and can't benefit from the Invisible condition.\n\nAttack rolls against an affected creature or object have Advantage if the attacker can see it.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 271,
+  "aliases": [
+    "Feenfeuer"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "light",
+      "text": "For the duration, objects and affected creatures shed Dim Light in a 10-foot radius and can't benefit from the Invisible condition.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "light",
+    "area",
+    "area-cube"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "light",
+    "area",
+    "area-cube"
+  ]
 }

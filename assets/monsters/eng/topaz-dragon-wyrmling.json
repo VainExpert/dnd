@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "6d8"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -56,5 +57,18 @@
       "text": "Melee Weapon Attack: +3 to hit, reach 5 ft.,\none target. Hit: 6 (1d10 + 1) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +3, Int +3, Wis +2, Cha +3",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 14",
+  "damage_vulnerabilities": [
+    "psychic"
+  ],
+  "speed_note": "30 ft., fly 60 ft. (hover)",
+  "psionics": [
+    {
+      "name": "Charges",
+      "text": "6 | ***Recharge:*** 1d4 | ***Fracture:*** 5"
+    }
+  ]
 }

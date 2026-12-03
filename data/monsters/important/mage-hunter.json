@@ -15,9 +15,11 @@
   "ac": 17,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d10 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 8,
@@ -43,7 +45,20 @@
   "traits": [
     {
       "name": "Divine Smite",
-      "text": "When the hunter hits with a melee\nweapon attack, it can expend a spell slot to deal an\naddition 9 (2d8) radiant damage, in addition to the\nweapon's damage. This damage increases by 1d8\nradiant damage per spell slot level above 1st."
+      "text": "When the hunter hits with a melee\nweapon attack, it can expend a spell slot to deal an\naddition 9 (2d8) radiant damage, in addition to the\nweapon's damage. This damage increases by 1d8\nradiant damage per spell slot level above 1st.",
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "2d8",
+          "average": 9,
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "1d8",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Great Weapon Fighting Style",
@@ -51,7 +66,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The hunter is a 6th-level spellcaster. Its\nspellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). The hunter has the\nfollowing paladin spells prepared:\n\n* 1st level (4 slots): <i>bane, detect magic, hunter's mark, shield of faith</i>\n\n* 2nd level (2 slots): <i>hold person, magic weapon, misty step</i>"
+      "text": "The hunter is a 6th-level spellcaster. Its\nspellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). The hunter has the\nfollowing paladin spells prepared:\n\n* 1st level (4 slots): <i>bane, detect magic, hunter's mark, shield of faith</i>\n\n* 2nd level (2 slots): <i>hold person, magic weapon, misty step</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Vow of Enmity (1/Day)",
@@ -67,7 +96,25 @@
     {
       "name": "Pike",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft.,\none target. Hit: 8 (1d10 + 3) piercing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft.,\none target. Hit: 8 (1d10 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Lay on Hands (2/Day)",
@@ -75,5 +122,14 @@
       "text": "The hunter touches a creature\nand restores 15 hit points to it."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "splint mail",
+  "saving_throws": "Str +3, Dex +2, Con +5, Int +4, Wis +6, Cha +9",
+  "senses": "passive Perception 10",
+  "reactions": [
+    {
+      "name": "Spell Slash",
+      "text": "When a creature within 10 feet of the\nhunter casts a spell, it can use its reaction to make\na weapon attack against that creature. If that\ncreature is concentrating on a spell, it has\ndisadvantage on the saving throw to maintain its\nconcentration."
+    }
+  ]
 }

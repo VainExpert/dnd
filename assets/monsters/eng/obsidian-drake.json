@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 207,
-    "formula": ""
+    "formula": "18d12 + 90"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -40,7 +41,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -80,5 +82,26 @@
       "text": "The drake slams a claw in the\nground and causes a volcano to rise up at a target\nlocation within 120 ft. This volcano is 30 ft. high with\na 5 foot radius mouth and a 20 foot radius base. The\nvolcano begins to erupt, going dormant after 1 minute.\nWhile the volcano is erupting, on initiative count 20\n(losing ties), the following effects occur:\n* Lava flows out 10 feet in every direction from the\nmouth of the volcano. This area is considered\ndifficult terrain. Creatures that move through an area\ncovered in lava take 11 (2d10) fire damage for every\n5 feet they move.\n* Boulders erupt from the volcano and into the sky.\nOne of these boulders flies towards a random\ncreature within 120 feet of the volcano (including\nthe drake). That creature must succeed on a DC 10\nDexterity saving throw or take 44 (8d10)\nbludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con + 10, Wis +7, Cha +8",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 17",
+  "damage_immunities": [
+    "fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Claw or Bite",
+      "text": "The drake makes one claw or bite attack."
+    },
+    {
+      "name": "Detect",
+      "text": "The drake makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Molten Obsidian (Costs 2 Actions)",
+      "text": "The drake uses its\nMolten Obsidian ability."
+    }
+  ],
+  "legendary_actions_intro": "The drake can take 3 legendary actions, choosing from\nthe options below. Only one legendary action can be\nused at a time and only at the end of another creature’s\nturn. The drake regains spent legendary actions at the\nstart of its turn."
 }

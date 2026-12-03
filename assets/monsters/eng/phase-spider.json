@@ -1,5 +1,9 @@
 {
   "name": "Phase Spider",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 239,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -11,26 +15,32 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 13,
+  "ac": 14,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
-    "average": 32,
-    "formula": ""
+    "average": 45,
+    "formula": "7d10 + 7"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
     "str": 15,
-    "dex": 15,
+    "dex": 16,
     "con": 12,
     "int": 6,
     "wis": 10,
     "cha": 6
   },
   "skills": {
-    "Stealth": 6
+    "Stealth": 7
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -38,24 +48,44 @@
   },
   "traits": [
     {
-      "name": "Ethereal Jaunt",
-      "text": "As a bonus action, the spider can magically shift from the Material Plane to the Ethereal Plane, or vice versa."
+      "name": "Ethereal Sight",
+      "text": "The spider can see 60 feet into the Ethereal Plane while on the Material Plane and vice versa."
     },
     {
       "name": "Spider Climb",
-      "text": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      "text": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     },
     {
       "name": "Web Walker",
-      "text": "The spider ignores movement restrictions caused by webbing."
+      "text": "The spider ignores movement restrictions caused by webs, and the spider knows the location of any other creature in contact with the same web."
     }
   ],
   "actions": [
     {
+      "name": "Multiattack",
+      "text": "The spider makes two Bite attacks."
+    },
+    {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 18 (4d8) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Piercing damage plus 9 (2d8) Poison damage. If this damage reduces the target to 0 Hit Points, the target becomes Stable, and it has the Poisoned condition for 1 hour. While Poisoned, the target also has the Paralyzed condition."
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Ethereal Jaunt",
+      "text": "The spider teleports from the Material Plane to the Ethereal Plane or vice versa."
+    }
+  ],
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Planar, Ethereal",
+    "Underdark",
+    "Urban"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

@@ -15,9 +15,11 @@
   "ac": 20,
   "hp": {
     "average": 270,
-    "formula": ""
+    "formula": "20d10 + 160"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 26,
     "dex": 18,
@@ -37,7 +39,8 @@
   ],
   "challenge": {
     "cr": "16",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 15000
   },
   "traits": [
     {
@@ -83,5 +86,17 @@
       "text": "The demon chooses what to summon and attempts a\nmagical summoning.\nA gharros has a 50% chance of summoning 1d6 vrocks, 1d4 hezrous,\n1d3 glabrezus, 1d2 nalfeshnees, or one marilith.\nA summoned demon appears in an unoccupied space within 60 feet of\nits summoner, acts as an ally of its summoner, and can’t summon other\ndemons. It remains for 1 minute, until it or its summoner dies, or until its\nsummoner dismisses it as an action."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +13, Wis +9, Cha +1",
+  "senses": "truesight 120 ft., passive Perception 19",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

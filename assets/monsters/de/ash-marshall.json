@@ -1,6 +1,6 @@
 {
   "name": "Ash Marshall",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "fey",
     "tags": [
@@ -10,13 +10,15 @@
       "strongholds-and-followers"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 20,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d10 + 75"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 12,
@@ -40,41 +42,49 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
-      "name": "Die Abstammung der Fey",
-      "text": "Magie kann den Marshall\nnicht einschläfern."
+      "name": "Fey Ancestry",
+      "text": "Magic cannot put the Marshall\nto sleep."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Marschall hat einen Vorteil\nbei Rettungswürfen gegen Zauber und andere\nmagische Effekte."
+      "name": "Magic Resistance",
+      "text": "The Marshall has advantage\non saving throws against spells and other\nmagical effects."
     },
     {
-      "name": "Befehl Fey",
-      "text": "Als Mitglied des Hofes\nvon Arkadien kann der Marschall den Zauber dominate\nmonster (DC 15) nach Belieben auf jede Feenwesen oder jeden Elfen wirken."
+      "name": "Command Fey",
+      "text": "As a member of the Court\nof Arcadia, the Marshall can cast <i>dominate\nmonster</i> (DC 15) at will on any fey creature or elf."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Marshalls\nist Charisma (ZauberrettungswurfDC 15). Der\nMarshall kann die folgenden Zauber von Natur aus wirken,\nohne dass dafür materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Jägerzeichen, Brandmal-Schlag\n\n* 1/Tag: Tote erwecken"
+      "name": "Innate Spellcasting",
+      "text": "The Marshall’s innate spellcasting\nability is Charisma (spell save DC 15). The\nMarshall can innately cast the following spells,\nrequiring no material components:\n\n* At will: <i>hunter’s mark, branding smite</i>\n\n* 1/day: <i>raise dead</i>"
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Der Marschall ist ein Zauberwirker der 9. Stufe.\nSeine Zauberfertigkeit ist Charisma (Zauber\nrettungswurfDC 15, +7 auf Treffer bei Zauberangriffen). Der Marschall\nhat folgende Zauber vorbereitet:\n\n* Cantrips (beliebig oft): Feuerblitz, Magische Hand, Kleine Illusion, Taschenspielertrick\n\n* 1. Stufe (4 Plätze): Magie entdecken, Identifizieren, Magischer Pfeil\n\n* 2. Stufe (3 Plätze): Gedanken lesen, Spiegelbild, Windstoß, Nebelschritt\n\n* 3. Stufe (3 Plätze): Zauberabwehr, Fliegen, Feuerball\n\n* 4. Stufe (3 Plätze): Verbannung, Dimensionspforte\n\n* 5. Stufe (1 Platz): Kältekegel, Monster fesseln"
+      "name": "Spellcasting",
+      "text": "The Marshall is a 9th-level spellcaster.\nHis spellcasting ability is Charisma (spell\nsave DC 15, +7 to hit with spell attacks). The Marshall\nhas the following spells prepared:\n\n* Cantrips (at will): <i>fire bolt, mage hand, minor illusion, prestidigitation</i>\n\n* 1st level (4 slots): <i>detect magic, identify, magic missile</i>\n\n* 2nd level (3 slots): <i>detect thoughts, mirror image, gust of wind, misty step</i>\n\n* 3rd level (3 slots): <i>counterspell, fly, fireball</i>\n\n* 4th level (3 slots): <i>banishment, dimension door</i>\n\n* 5th level (1 slot): <i>cone of cold, hold monster</i>"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Marschall führt drei Ashsword-Angriffe\naus. Treffen zwei Angriffe dasselbe Ziel, hat dieses\nZiel in der nächsten Runde Nachteil bei allen Nahkampfangriffen,\nan denen der Marschall nicht beteiligt ist."
+      "text": "The Marshall makes three Ashsword\nattacks. If two attacks hit the same target, that\ntarget has disadvantage on any melee attacks\nthat don’t include the Marshall for the next round."
     },
     {
-      "name": "Asche-Schwert",
+      "name": "Ashsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite\n1,5 m, ein Ziel. Treffer: 9 (1d8 + 5) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach\n5 ft., one target. Hit: 9 (1d8 + 5) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Str +9, Con +9, Wis +7, Cha +7",
+  "senses": "passive Perception 21",
+  "damage_resistances": [
+    "fire, lightning"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ash-marshall"
 }

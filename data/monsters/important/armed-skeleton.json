@@ -1,6 +1,6 @@
 {
-  "name": "Bewaffnetes Skelett",
-  "size": "Mittelgroß",
+  "name": "Armed Skeleton",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "homebrew"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 13,
   "hp": {
     "average": 26,
-    "formula": ""
+    "formula": "4d8 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 14,
@@ -38,21 +40,54 @@
   },
   "traits": [
     {
-      "name": "Bewaffneter Vorteil",
-      "text": "Das Skelett hat einen Vorteil bei Stärke-Proben (Leichtathletik), die zum Ringen durchgeführt werden."
+      "name": "Armed Advantage",
+      "text": "The skeleton has advantage on Strength (Athletics) checks made to grapple."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das Skelett führt vier Klauenangriffe aus."
+      "text": "The skeleton makes four claw attacks."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite5ft: , ein Ziel.  Treffer: 3 (1d4 + 1) Schnittschaden."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5ft., one target.  Hit: 3 (1d4 + 1) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_vulnerabilities": [
+    "bludgeoning"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/armed-skeleton",
+  "aliases": [
+    "Bewaffnetes Skelett"
+  ]
 }

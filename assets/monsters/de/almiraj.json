@@ -1,6 +1,6 @@
 {
-  "name": "Admiral's",
-  "size": "Klein",
+  "name": "Almiraj",
+  "size": "Small",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +10,15 @@
       "tomb-of-annihilation"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 13,
   "hp": {
     "average": 3,
-    "formula": ""
+    "formula": "1d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 2,
     "dex": 16,
@@ -37,16 +39,21 @@
   },
   "traits": [
     {
-      "name": "Scharfe Sinne",
-      "text": "Der Almiraj hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf das Gehör oder das Sehvermögen beruhen."
+      "name": "Keen Senses",
+      "text": "The almiraj has advantage on Wisdom (Perception) checks that rely on hearing or sight."
     }
   ],
   "actions": [
     {
       "name": "Horn",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 auf Treffer, Reichweite5ft: , ein Ziel. Treffer: 5 (1d4 +3) Durchschlagschaden."
+      "text": "Mele Weapon Attack: +5 to hit, reach 5ft., one target. Hit: 5 (1d4 +3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 30ft., passive Perception 14",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/almiraj",
+  "aliases": [
+    "Admiral's"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 93,
-    "formula": ""
+    "formula": "11d8 + 44"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 13,
@@ -71,5 +73,17 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage. If the target is neither undead nor a construct, it also takes 5 (1d10) necrotic damage, or half damage with a successful DC 15 Constitution saving throw. Plants, oozes, and creatures with the Amphibious, Water Breathing, or Water Form traits have disadvantage on this saving throw. If the saving throw fails by 5 or more, the target also gains one level of exhaustion."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +4, Con +7, Cha +5",
+  "senses": "darkvision 120 ft., passive Perception 15",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "acid, cold; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ]
 }

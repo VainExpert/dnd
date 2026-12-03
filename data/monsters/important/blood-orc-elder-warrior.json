@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 13,
@@ -37,7 +39,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
@@ -58,18 +61,65 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10\n(2d4 + 5) piercing damage."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10\n(2d4 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d4+5",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Greataxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit:\n18 (2d12 + 5) slashing damage."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit:\n18 (2d12 + 5) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d12+5",
+          "average": 18,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Terrorize (1/day)",
       "type": "special",
-      "text": "The elder warrior roars and displays its trophies,\nwhich are visible to all creatures within 30 feet that can see it. Creatures\nof the elder warrior’s choice within that area must make a DC 16 Wisdom\nsaving throw or be frightened of the warrior for 1 minute. While frightened,\nthey are paralyzed. A frightened creature can repeat the saving throw at\nthe end of each of its turns, ending the effect on a success."
+      "text": "The elder warrior roars and displays its trophies,\nwhich are visible to all creatures within 30 feet that can see it. Creatures\nof the elder warrior’s choice within that area must make a DC 16 Wisdom\nsaving throw or be frightened of the warrior for 1 minute. While frightened,\nthey are paralyzed. A frightened creature can repeat the saving throw at\nthe end of each of its turns, ending the effect on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chain shirt",
+  "saving_throws": "Str +8, Con +6",
+  "senses": "darkvision 60 ft., passive Perception 11"
 }

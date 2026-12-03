@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 126,
-    "formula": ""
+    "formula": "12d10 + 60"
   },
   "speed": {
+    "walk": 30,
     "climb": 30,
     "swim": 30
   },
@@ -35,7 +36,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
@@ -68,5 +70,19 @@
       "text": "The elemental bristles with\ncountless tiny icicles which it then launches at a 10-\nfoot cube area it can see within 30 feet of it. Each\ncreature in the area must make a DC 15 Dexterity\nsaving throw, taking 7 (3d4) piercing damage plus 7\n(3d4) cold damage on a failed save, or half as much on\na successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "cold, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "damage_vulnerabilities": [
+    "fire, thunder"
+  ]
 }

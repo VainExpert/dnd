@@ -1,17 +1,53 @@
 {
   "id": "dornenwuchs",
-  "name": "Dornenwuchs",
+  "name": "Spike Growth",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "45 m (6 m Radius)",
-  "components": "V, G, M (7 scharfe Dornen oder geschärfte Zweige)",
-  "duration": "Konzentration, bis zu 10 min",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "150 feet",
+  "components": "V, S, M (seven thorns)",
+  "duration": "Concentration, up to 10 minutes",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Waldläufer"
+    "Druid",
+    "Ranger"
   ],
-  "text": "Der Boden in einem 6 m Radius, auf einen Punkt in Reichweite zentriert, wird von Stacheln und Dornen bewachsen.\nDer Bereich wird für die Wirkungsdauer zu schwierigem Terrain.\nBewegt sich eine Kreatur in oder innerhalb des Bereiches erleidet sie pro 1,5 m 2W4 Stichschaden.\nDer Boden ist getarnt und sieht natürlich aus. Jede Kreatur, die den Bereich nicht sehen kann wenn der Zauber gewirkt wird, muss einen WIS-Rettungswurf bestehen um das Gelände vor dem Betreten als gefährlich wahrzunehmen."
+  "text": "The ground in a 20-foot-radius Sphere centered on a point within range sprouts hard spikes and thorns. The area becomes Difficult Terrain for the duration. When a creature moves into or within the area, it takes 2d4 Piercing damage for every 5 feet it travels.\n\nThe transformation of the ground is camouflaged to look natural. Any creature that can't see the area when the spell is cast must take a Search action and succeed on a Wisdom (Perception or Survival) check against your spell save DC to recognize the terrain as hazardous before entering it.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 319,
+  "aliases": [
+    "Dornenwuchs"
+  ],
+  "damage": [
+    {
+      "type": "piercing",
+      "dice": "2d4",
+      "text": "When a creature moves into or within the area, it takes 2d4 Piercing damage for every 5 feet it travels.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-piercing",
+    "area",
+    "area-sphere"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-piercing",
+    "area",
+    "area-sphere"
+  ]
 }

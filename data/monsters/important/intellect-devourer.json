@@ -1,5 +1,9 @@
 {
   "name": "Intellect Devourer",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 179,
   "size": "Tiny",
   "type": {
     "type": "aberration",
@@ -12,16 +16,22 @@
   },
   "alignment": "lawful evil",
   "ac": 12,
-  "hp": {
-    "average": 21,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 28,
+    "formula": "8d4 + 8"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 6,
     "dex": 14,
     "con": 13,
-    "int": 12,
+    "int": 14,
     "wis": 11,
     "cha": 10
   },
@@ -30,9 +40,9 @@
     "Stealth": 4
   },
   "languages": [
-    "understands Deep Speech but can't speak",
-    "telepathy 60 ft."
+    "understands Deep Speech but can't speak; telepathy 60 ft."
   ],
+  "senses": "Blindsight 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -40,31 +50,75 @@
   },
   "traits": [
     {
-      "name": "Detect Sentience",
-      "text": "The intellect devourer can sense the presence and location of any creature within 300 feet of it that has an Intelligence of 3 or higher, regardless of interposing barriers, unless the creature is protected by a mind blank spell."
+      "name": "Detect Intelligence",
+      "text": "The intellect devourer magically senses the location of any creature within 300 feet of itself that has an Intelligence score of 3 or higher, regardless of interposing barriers."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The intellect devourer makes one attack with its claws and uses Devour Intellect."
+      "text": "The intellect devourer makes one Claw attack and uses Devour Intellect."
     },
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d4+2",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Devour Intellect",
-      "type": "special",
-      "text": "The intellect devourer targets one creature it can see within 10 feet of it that has a brain. The target must succeed on a DC 12 Intelligence saving throw against this magic or take 11 (2d10) psychic damage. Also on a failure, roll 3d6: If the total equals or exceeds the target's Intelligence score, that score is reduced to 0. The target is stunned until it regains at least one point of Intelligence."
+      "text": "Intelligence Saving Throw: DC 12, one creature the intellect devourer can see within 5 feet. Failure: 11 (2d10) Psychic damage, and the target has the Stunned condition until the end of the intellect devourer's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "2d10",
+          "average": 11,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Body Thief",
-      "type": "special",
-      "text": "The intellect devourer initiates an Intelligence contest with an incapacitated humanoid within 5 feet of it that isn't protected by protection from evil and good. If it wins the contest, the intellect devourer magically consumes the target's brain, teleports into the target's skull, and takes control of the target's body. While inside a creature, the intellect devourer has total cover against attacks and other effects originating outside its host. The intellect devourer retains its Intelligence, Wisdom, and Charisma scores, as well as its understanding of Deep Speech, its telepathy, and its traits. It otherwise adopts the target's statistics. It knows everything the creature knew, including spells and languages.\n\nIf the host body dies, the intellect devourer must leave it. A protection from evil and good spell cast on the body drives the intellect devourer out. The intellect devourer is also forced out if the target regains its devoured brain by means of a wish. By spending 5 feet of its movement, the intellect devourer can voluntarily leave the body, teleporting to the nearest unoccupied space within 5 feet of it. The body then dies, unless its brain is restored within 1 round."
+      "name": "Steal Body",
+      "text": "Intelligence Saving Throw: DC 12, one Small or Medium creature within 5 feet that has the Incapacitated condition, is a Humanoid or Beast, and has 10 Hit Points or fewer. Failure: The intellect devourer possesses the target, consumes its brain, and teleports inside its skull. While there, the intellect devourer has Total Cover against attacks and other effects originating outside its host. The intellect devourer retains its Intelligence, Wisdom, and Charisma scores; its understanding of Deep Speech; its telepathy; and its Detect Intelligence trait. It otherwise adopts the target's game statistics. It knows everything the target knew, including spells and languages.\n\nIf the host body dies, the intellect devourer must leave it. The intellect devourer is also forced out if the target regains its devoured brain by means of a Wish spell. By spending 5 feet of its movement, the intellect devourer can voluntarily leave the body, teleporting to the nearest unoccupied space within 5 feet of it. The body then dies unless its brain is restored before the end of the intellect devourer's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "psychic"
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

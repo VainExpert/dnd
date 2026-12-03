@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 123,
-    "formula": ""
+    "formula": "19d8 + 38"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 16,
     "dex": 18,
@@ -88,5 +90,41 @@
       "text": "The Snow Queen causes the temperature around her to drop dramatically. Every creature within 30 feet of the Snow Queen must make a successful DC 17 Constitution saving throw or gain 1 level of exhaustion. Immunity to cold grants immunity to Cold Snap."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +9, Con +7, Cha +9",
+  "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 20",
+  "damage_immunities": [
+    "cold"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, exhaustion"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't cold iron"
+  ],
+  "reactions": [
+    {
+      "name": "Frozen Shards",
+      "text": "When the Snow Queen is hit by a melee attack, she can strike her attacker with shards from her icy crown. The attacker takes 11 (2d10) piercing damage and 11 (2d10) cold damage, or no damage with a successful DC 17 Dexterity saving throw."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "The Snow Queen can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The Snow Queen regains spent legendary actions at the start of her turn."
+    },
+    {
+      "name": "Ice Crown",
+      "text": "The Snow Queen makes an ice crown attack."
+    },
+    {
+      "name": "Snowblind",
+      "text": "One target that the Snow Queen can see within 100 feet must succeed on a DC 17 Constitution saving throw or be blinded by swirling snow until the end of its next turn."
+    },
+    {
+      "name": "Snowfall Mantle (2 Actions)",
+      "text": "The Snow Queen throws her mantle of snow at a point she can see within 60 feet. An area within 30 feet of that point instantly becomes covered in deep snow. Creatures in the area must succeed on a DC 17 Strength saving throw or be restrained. The area becomes difficult terrain, costing 2 feet of movement for every 1 foot moved. The difficult terrain lasts until the end of the Snow Queen's next turn, at which time her mantle returns to her shoulders."
+    }
+  ]
 }

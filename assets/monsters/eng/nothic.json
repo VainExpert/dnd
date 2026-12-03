@@ -1,5 +1,9 @@
 {
   "name": "Nothic",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 228,
   "size": "Medium",
   "type": {
     "type": "aberration",
@@ -12,11 +16,17 @@
   },
   "alignment": "neutral evil",
   "ac": 15,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 16,
@@ -28,44 +38,43 @@
   "skills": {
     "Arcana": 3,
     "Insight": 4,
-    "Perception": 2,
+    "Perception": 4,
     "Stealth": 5
   },
   "languages": [
     "Undercommon"
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 14",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Keen Sight",
-      "text": "The nothic has advantage on Wisdom (Perception) checks that rely on sight."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The nothic makes two claw attacks."
+      "text": "The nothic makes two Claw attacks."
     },
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Slashing damage."
     },
     {
       "name": "Rotting Gaze",
-      "type": "special",
-      "text": "The nothic targets one creature it can see within 30 ft. of it. The target must succeed on a DC 12 Constitution saving throw against this magic or take 10 (3d6) necrotic damage."
-    },
-    {
-      "name": "Weird Insight",
-      "type": "special",
-      "text": "The nothic targets one creature it can see within 30 ft. of it. The target must contest its Charisma (Deception) check against the nothic's Wisdom (Insight) check. If the nothic wins, it magically learns one fact or secret about the target. The target automatically wins if it is immune to being charmed."
+      "text": "Constitution Saving Throw: DC 13, one creature the nothic can see within 120 feet. Failure: 17 (5d6) Necrotic damage. Success: Half damage."
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Weird Insight (Recharge 6)",
+      "text": "Wisdom Saving Throw: DC 14, one creature the nothic can see within 120 feet. Failure: The nothic magically learns one fact or secret about the target."
+    }
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "3d10 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 10,
@@ -52,5 +54,16 @@
       "text": "Ranged Weapon Attack: +4 to hit, range\n30/120 ft., one target. Hit: 4 (1d4 + 2) piercing\ndamage plus 1 cold damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison, cold"
+  ],
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, unconscious"
+  ],
+  "damage_vulnerabilities": [
+    "thunder, fire"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d10 + 75"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 12,
@@ -33,12 +35,27 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The Magistrate is a 13th-level\nspellcaster. Its spellcasting ability is Wisdom\n(spell save DC 17, +9 to hit with spell attacks). It\ncan innately cast the following spells, requiring\nno components:\n\n* At will: <i>enhance ability</i>"
+      "text": "The Magistrate is a 13th-level\nspellcaster. Its spellcasting ability is Wisdom\n(spell save DC 17, +9 to hit with spell attacks). It\ncan innately cast the following spells, requiring\nno components:\n\n* At will: <i>enhance ability</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 17,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
@@ -54,13 +71,61 @@
     {
       "name": "Morningstar",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach\n10 ft., one target. Hit: 12 (2d8 + 3) piercing damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach\n10 ft., one target. Hit: 12 (2d8 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+3",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Storm Strike (Recharge 6)",
       "type": "special",
-      "text": "Lightning arcs from the\nMagistrate toward up to three targets it can see\nwithin 120 feet. Three bolts then leap from those\ntargets to as many as three other targets, each of\nwhich must be within 10 feet of the first target. A\ncreature can be targeted by only one bolt.\nA target must make a DC 17 Dexterity saving\nthrow. A creature takes 14 (4d6) lightning damage\nand 14 (4d6) radiant damage on a failed save, or\nhalf as much damage on a successful one."
+      "text": "Lightning arcs from the\nMagistrate toward up to three targets it can see\nwithin 120 feet. Three bolts then leap from those\ntargets to as many as three other targets, each of\nwhich must be within 10 feet of the first target. A\ncreature can be targeted by only one bolt.\nA target must make a DC 17 Dexterity saving\nthrow. A creature takes 14 (4d6) lightning damage\nand 14 (4d6) radiant damage on a failed save, or\nhalf as much damage on a successful one.",
+      "damage": [
+        {
+          "type": "lightning",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Int +6, Wis +9, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 19",
+  "damage_immunities": [
+    "fire, lightning"
+  ],
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

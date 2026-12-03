@@ -1,6 +1,6 @@
 {
-  "name": "Land",
-  "size": "Mittelgroß",
+  "name": "Ala",
+  "size": "Medium",
   "type": {
     "type": "fey",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
   "hp": {
     "average": 127,
-    "formula": ""
+    "formula": "15d8 + 60"
   },
   "speed": {
+    "walk": 30,
     "fly": 40
   },
   "abilities": {
@@ -43,39 +44,51 @@
   },
   "traits": [
     {
-      "name": "Vorbeiflug",
-      "text": "Der Ala löst keinen Gelegenheitsangriff aus, wenn er sich aus der Reichweite eines Gegners fliegt."
+      "name": "Flyby",
+      "text": "The ala doesn't provoke an opportunity attack when it flies out of an enemy's reach."
     },
     {
-      "name": "Giftiges Fleisch",
-      "text": "Das Gift des Ala durchdringt sein Fleisch. Eine Kreatur, die einen erfolgreichen Bissangriff gegen einen Ala ausführt, muss einenDC 16  Konstitutions-Rettungswurf durchführen; bei einem Fehlschlag erleidet die Kreatur 10 (3d6) Giftschaden."
+      "name": "Poison Flesh",
+      "text": "The ala's poison infuses its flesh. A creature that makes a successful bite attack against an ala must make a DC 16 Constitution saving throw; if it fails, the creature takes 10 (3d6) poison damage."
     },
     {
-      "name": "Die Kraft des Sturms",
-      "text": "Wenn ein Gewitter über einem Ala und seinem Ziel tobt, erfolgt der Rettungswurf gegen „Blitzkuss“ mit Nachteil."
+      "name": "Storm's Strength",
+      "text": "If an electrical storm is raging around an ala and its target, the saving throw against Lightning's Kiss is made with disadvantage."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Ala führt zwei Klauenangriffe oder einen Klauen- und einen Bissangriff aus."
+      "text": "The ala makes two claw attacks or one claw and one bite attack."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf den Trefferwurf, Reichweite5 ft: , ein Ziel. Treffer: 10 (1d10 + 5) Durchdringungsschaden; außerdem muss das Ziel einenDC 16Rettungswurf bestehen oder erleidet 10 (3d6) Giftschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (1d10 + 5) piercing damage, and the target must succeed on a DC 16 saving throw or take 10 (3d6) poison damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d8 + 5) Schnittschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage."
     },
     {
-      "name": "Der Kuss des Blitzes (Recharge 5-6)",
+      "name": "Lightning's Kiss (Recharge 5-6)",
       "type": "special",
-      "text": "Ein Ziel innerhalb des Bereichs50 feetmuss einenDC 16Geschicklichkeits-Rettungswurf durchführen. Bei einem misslungenen Rettungswurf erleidet es 28 (8d6) Blitzschaden, bei einem erfolgreichen Rettungswurf nur die Hälfte dieses Schadens."
+      "text": "One target within 50 feet must make a DC 16 Dexterity saving throw. It takes 28 (8d6) lightning damage on a failed save, or half as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 19",
+  "damage_immunities": [
+    "lightning, poison, thunder"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ala",
+  "aliases": [
+    "Land"
+  ]
 }

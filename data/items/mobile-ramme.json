@@ -1,16 +1,16 @@
 {
   "id": "mobile-ramme",
   "type": "item",
-  "name": "Mobile Ramme",
+  "name": "Portable Ram",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "armor",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 4,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -35,17 +35,38 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "ability_check_str",
+      "value": 4,
+      "condition": {
+        "using_item": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wird verwendet um Türen oder ähnliches zu zerstören. Die Verwendung gibt einen +4 Bonus auf den zugehörigen Stärke-Wurf. 1 anderer Charakter kann helfen und zusätzlich Vorteil geben.",
+  "text": "You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check.",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "nützlich",
-    "schwer",
-    "zerstörung",
-    "stärke"
+    "adventuring-gear",
+    "adventuring",
+    "weapon",
+    "utility",
+    "heavy",
+    "Destruction",
+    "strength"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 228,
+  "aliases": [
+    "Mobile Ramme"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

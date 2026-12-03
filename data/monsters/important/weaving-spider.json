@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 25,
-    "formula": ""
+    "formula": "10d4"
   },
   "speed": {
+    "walk": 40,
     "climb": 40
   },
   "abilities": {
@@ -55,18 +56,76 @@
     {
       "name": "Trimming Blade",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage and possible unmaking."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage and possible unmaking.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Poisoned Needle Shuttle",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 30 ft., one target. Hit: 7 (1d8 + 3) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or become paralyzed. The target repeats the saving throw at the end of each of its turns, ending the effect on itself with a success."
+      "text": "Ranged Weapon Attack: +5 to hit, range 30 ft., one target. Hit: 7 (1d8 + 3) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or become paralyzed. The target repeats the saving throw at the end of each of its turns, ending the effect on itself with a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Unmaking",
       "type": "special",
-      "text": "The weaving spider's speed and its slim, sharp blade can slice cloth, leather, and paper into scraps very quickly. Whenever a weaving spider's trimming blade attack roll exceeds the target's armor class by 5 or more, the target must succeed on a DC 13 Dexterity saving throw or one of their possessions becomes unusable or damaged until repaired (DM's choice)"
+      "text": "The weaving spider's speed and its slim, sharp blade can slice cloth, leather, and paper into scraps very quickly. Whenever a weaving spider's trimming blade attack roll exceeds the target's armor class by 5 or more, the target must succeed on a DC 13 Dexterity saving throw or one of their possessions becomes unusable or damaged until repaired (DM's choice)",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, paralyzed, poisoned"
+  ]
 }

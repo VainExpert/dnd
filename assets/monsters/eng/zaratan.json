@@ -14,9 +14,10 @@
   "ac": 25,
   "hp": {
     "average": 507,
-    "formula": ""
+    "formula": "26d20 + 234"
   },
   "speed": {
+    "walk": 10,
     "swim": 50
   },
   "abilities": {
@@ -76,5 +77,35 @@
       "text": "The zaratan makes one bite attack against a Huge or smaller creature it is grappling. If the attack hits, the target takes 26 (3d10 + 10) piercing damage, is swallowed, and the grapple ends. A swallowed creature is blinded and restrained, but has total cover against attacks and effects outside the zaratan. A swallowed creature takes 28 (8d6) acid damage at the start of each of the zaratan's turns. The zaratan can have any number of creatures swallowed at once. If the zaratan takes 40 damage or more on a single turn from a creature inside it, the zaratan must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the zaratan. If the zaratan dies, swallowed creatures are no longer restrained and can escape by using 30 feet of movement, exiting prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Int +8, Wis +8, Cha +8",
+  "senses": "blindsight 120 ft., passive Perception 10",
+  "damage_immunities": [
+    "cold, poison"
+  ],
+  "condition_immunities": [
+    "frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "fire, lightning, thunder; bludgeoning, piercing, slashing"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The zaratan can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The zaratan regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Move",
+      "text": "The zaratan moves up to half its speed."
+    },
+    {
+      "name": "Swipe",
+      "text": "The zaratan makes one flipper attack."
+    },
+    {
+      "name": "Consume (2 actions)",
+      "text": "The zaratan makes one bite attack or uses Swallow."
+    }
+  ]
 }

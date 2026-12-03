@@ -1,16 +1,77 @@
 {
   "id": "frost-finger",
-  "name": "Frost-Finger",
+  "name": "Frost Fingers",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (4,5 m Kegel)",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "Self (15-foot Cone)",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Magier"
+    "Wizard"
   ],
-  "text": "Kälte schießt aus deinen Fingerspitzen in einem 4,5 m Kegel.\nJede Kreatur im Bereich muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 2W8 Kälteschaden, sonst die Hälfte. Die Kälte friert nichtmagische Flüssigkeiten im Bereich, die nicht getragen oder gehalten werden.\n\nAuf höheren Level gewirkt: +1W8 Kälteschaden pro Level."
+  "text": "Freezing cold blasts from your fingertips in a 15-foot cone. Each creature in that area must make a Constitution saving throw, taking 2d8 cold damage on a failed save, or half as much damage on a successful one.\n\nThe cold freezes nonmagical liquids in the area that aren't being worn or carried.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.",
+  "source": "IDRotF",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-idrotf.json",
+  "source_page_number": 318,
+  "aliases": [
+    "Frost-Finger"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "cold",
+      "dice": "2d8",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "Each creature in that area must make a Constitution saving throw, taking 2d8 cold damage on a failed save, or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d8"
+      },
+      "base_level": 1,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-cold",
+    "scaling",
+    "area",
+    "area-cone"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-cold",
+    "scaling",
+    "area",
+    "area-cone"
+  ]
 }

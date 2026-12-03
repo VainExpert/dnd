@@ -1,20 +1,54 @@
 {
   "id": "springen",
-  "name": "Springen",
+  "name": "Jump",
   "level": 1,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (Hinterbein einer Heuschrecke)",
-  "duration": "1 min",
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action",
+  "range": "Touch",
+  "components": "V, S, M (a grasshopper's hind leg)",
+  "duration": "1 minute",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Druide",
-    "Waldläufer",
-    "Zauberer",
-    "Magier"
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du berührst eine Kreatur.\nDie Sprungdistanz der Kreatur wird verdreifacht, bis der Zauber endet."
+  "text": "You touch a willing creature. Once on each of its turns until the spell ends, that creature can jump up to 30 feet by spending 10 feet of movement.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 290,
+  "aliases": [
+    "Springen"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ]
 }

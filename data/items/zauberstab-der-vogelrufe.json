@@ -1,23 +1,23 @@
 {
   "id": "zauberstab-der-vogelrufe",
   "type": "item",
-  "name": "Zauberstab der Vogelrufe",
+  "name": "Wand of Birdcalls",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Schreiner"
+    "Carpenter"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "wand",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,13 +41,26 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Holzstab hat 10 Ladungen. Wenn der Stab gehalten wird, kann mit einer Aktion eine Ladung verwendet werden um ein Vogellaut erzeugt werden, der bis zu 36 m gehört werden kann. Der Stab bekommt 1W6+4 Ladungen jeden Morgen zurück. Wenn die letzte Ladung verwendet wurde, muss ein W20 gewürfelt werden. Bei einer 1 verwandelt sich der Stab in Federn und ist verloren.",
+  "text": "This wooden rod has 10 charges. When the rod is held, one action can be used to produce a bird's sound that can be heard up to 36 meters. 1d6+4 charges back every morning. If the last charge was used, a d20 In a 1, the rod turns into feathers and is lost.",
   "tags": [
-    "magisch",
-    "zauberstab",
+    "wand",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "magic",
     "illusion",
-    "ladungen",
-    "aktion",
-    "kommunikation"
+    "Loads",
+    "action",
+    "Communication"
+  ],
+  "aliases": [
+    "Zauberstab der Vogelrufe"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable"
   ]
 }

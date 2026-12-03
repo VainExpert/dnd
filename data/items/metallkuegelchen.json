@@ -1,19 +1,19 @@
 {
   "id": "metallkuegelchen",
   "type": "item",
-  "name": "1000 Metallkügelchen",
+  "name": "Ball Bearings",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Schneider"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Tailor"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "wondrous-item",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -26,7 +26,7 @@
   },
   "price": {
     "amount": 1,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -42,11 +42,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Ein Beutel mit 1000 Metallkügelchen. Mit einer Aktion können die Kügelchen ausgeschüttet werden. Sie breiten sich von da über ein 3 m Quadrat aus. Eine Kreatur in dem Bereich muss einen DEX-Rettungswurf (SG 10) machen oder fällt auf den Boden. Es braucht 10 min um alle Kügelchen wieder einzusammeln.",
+  "text": "As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings.",
   "tags": [
-    "abenteuer",
-    "hindernis",
-    "kampf",
-    "nützlich"
+    "wondrous-item",
+    "save-dex",
+    "adventuring",
+    "Obstacle",
+    "combat",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 224,
+  "aliases": [
+    "1000 Metallkügelchen"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "save-dex"
   ]
 }

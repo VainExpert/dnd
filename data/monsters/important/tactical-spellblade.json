@@ -15,9 +15,11 @@
   "ac": 19,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d10 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 11,
@@ -51,7 +53,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The spellblade is a 6th-level spellcaster.\nIts spellcasting ability is Intelligence (spell save DC\n13, +5 to hit with spell attacks). The spellblade has\nthe following wizard spells prepared:\n\n* Cantrips (at will): <i>fire bolt, shocking grasp</i>\n\n* 1st level (3 slots): <i>detect magic, feather fall, jump, shield</i>"
+      "text": "The spellblade is a 6th-level spellcaster.\nIts spellcasting ability is Intelligence (spell save DC\n13, +5 to hit with spell attacks). The spellblade has\nthe following wizard spells prepared:\n\n* Cantrips (at will): <i>fire bolt, shocking grasp</i>\n\n* 1st level (3 slots): <i>detect magic, feather fall, jump, shield</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -63,7 +79,33 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach\n5 ft., one target. Hit: 7 (1d8 + 3) slashing damage,\nor 8 (1d10 + 3) slashing damage if used with two\nhands."
+      "text": "Melee Weapon Attack: +6 to hit, reach\n5 ft., one target. Hit: 7 (1d8 + 3) slashing damage,\nor 8 (1d10 + 3) slashing damage if used with two\nhands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Action Surge (1/Short Rest)",
@@ -71,5 +113,14 @@
       "text": "The spellblade makes\nfour longsword attacks."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "splint mail, shield",
+  "saving_throws": "Str +6, Dex +3",
+  "senses": "passive Perception 14",
+  "reactions": [
+    {
+      "name": "Protective Fighting",
+      "text": "When a creature the spellblade\ncan see attacks an ally within 5 feet of the\nspellblade, it can use its reaction to impose\ndisadvantage on that attack roll as long as the\nspellblade is wielding a shield."
+    }
+  ]
 }

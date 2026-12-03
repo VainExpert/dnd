@@ -1,6 +1,6 @@
 {
   "name": "Allip (ToH)",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 18,
   "hp": {
     "average": 33,
-    "formula": ""
+    "formula": "6d8 + 6"
   },
-  "speed": {},
+  "speed": {
+    "fly": 30
+  },
   "abilities": {
     "str": 6,
     "dex": 13,
@@ -40,20 +42,23 @@
   },
   "traits": [
     {
-      "name": "Gezimmer",
-      "text": "Der Allip murmelt wirr vor sich hin und erzeugt dabei eine hypnotische Wirkung. Alle Kreaturen in30 ft diesem Bereich, die nicht handlungsunfähig sind, müssen einenDC 11  Weisheits-Rettungswurf bestehen. Bei einem misslungenen Rettungswurf wird die Kreatur für die Dauer des Zaubers verzaubert. Solange sie von diesem Zauber verzaubert ist, ist die Kreatur\nhandlungsunfähig und hat eine Bewegungsgeschwindigkeit von 0. Der Effekt endet für eine betroffene Kreatur, wenn sie Schaden erleidet oder wenn jemand anderes eine Aktion einsetzt, um die Kreatur aus ihrer Benommenheit zu reißen."
+      "name": "Babble",
+      "text": "The allip incoherently mutters to itself, creating a hypnotic effect. All creatures within 30 ft. that aren’t incapacitated must succeed on a DC 11 Wisdom saving throw. On a failed save, the creature becomes charmed for the duration. While charmed by this spell, the creature is\nincapacitated and has a speed of 0. The effect ends for an affected creature if it takes any damage or if someone else uses an action to shake the creature out of its stupor."
     },
     {
-      "name": "Wahnsinn",
-      "text": "Jeder, der einen Allip mit einem Zauber oder Effekt angreift, der direkten Kontakt mit seinem gequälten Geist herstellt, muss einenDC 11  Weisheits-Rettungswurf bestehen oder 7 (2d6) psychischen Schaden erleiden."
+      "name": "Madness",
+      "text": "Anyone targeting an allip with a spell or effect that would make direct contact with its tortured mind must succeed on a DC 11 Wisdom saving throw or take 7 (2d6) psychic damage."
     }
   ],
   "actions": [
     {
-      "name": "Ein Hauch von Wahnsinn",
+      "name": "Touch of Insanity",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (2d6 + 1) psychischer Schaden."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) psychic damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "armored flight suit",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/allip-toh"
 }

@@ -1,17 +1,62 @@
 {
   "id": "verstricken",
-  "name": "Verstricken",
+  "name": "Entangle",
   "level": 1,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "27 m (6 m Quadrat)",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "90 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Waldläufer"
+    "Druid",
+    "Ranger"
   ],
-  "text": "Unkraut und Ranken wachsen in einem 6 m Quadrat in Reichweite aus dem Boden.\nWährend der Wirkungsdauer ist dieser Bereich schwieriges Terrain.\nJede Kreatur, die in dem Bereich ist, wenn der Zauber gewirkt wird, muss einen STR-Rettungswurf bestehen, andernfalls werden sie von den Pflanzen umschlungen und festgesetzt.\nDiese Kreaturen können als Aktion einen STR-Rettungswurf machen.\nBei Erfolg befreien sie sich.\nWenn der Zauber endet, verwelken die beschworenen Pflanzen."
+  "text": "Grasping plants sprout from the ground in a 20-foot square within range. For the duration, these plants turn the ground in the area into Difficult Terrain. They disappear when the spell ends.\n\nEach creature (other than you) in the area when you cast the spell must succeed on a Strength saving throw or have the Restrained condition until the spell ends. A Restrained creature can take an action to make a Strength (Athletics) check against your spell save DC. On a success, it frees itself from the grasping plants and is no longer Restrained by them.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 268,
+  "aliases": [
+    "Verstricken"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "restrained",
+      "operation": "apply",
+      "text": "Each creature (other than you) in the area when you cast the spell must succeed on a Strength saving throw or have the Restrained condition until the spell ends.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "condition",
+    "condition-restrained"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "condition",
+    "condition-restrained"
+  ]
 }

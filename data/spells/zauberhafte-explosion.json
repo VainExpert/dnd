@@ -1,16 +1,104 @@
 {
   "id": "zauberhafte-explosion",
-  "name": "Zauberhafte Explosion",
+  "name": "Sorcerous Burst",
   "level": 0,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer"
+    "Sorcerer"
   ],
-  "text": "Du schleuderst magische Energie auf eine Kreatur oder ein Objekt in Reichweite.\nDu machst einen Fernkampf-Zauberangriff gegen das Ziel.\nBei Treffer: 1W8 Schaden von einem der folgenden Typen (selbst wählbar): Säure, Kälte, Feuer, Blitz, Gift, Psychisch oder Schall.\nWenn du für den Schaden eine 8 würfelst, kannst du einen weiteren W8 werfen und diesen zum Schaden addieren. Die Anzahl maximal hinzufügbarer Würfelwürfe entspricht deinem Zauberfähigkeit-Modifikator.\n\nAuf höheren Level: Schaden steigt um je 1W8 auf Level 5, 11 und 17."
+  "text": "You cast sorcerous energy at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.\n\nIf you roll an 8 on a d8 for this spell, you can roll another d8, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier.\n\nCantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 318,
+  "aliases": [
+    "Zauberhafte Explosion"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "varies",
+      "dice": "1d8",
+      "type_choices": [
+        "acid",
+        "cold",
+        "fire",
+        "lightning",
+        "poison",
+        "psychic",
+        "thunder"
+      ],
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d8"
+        },
+        {
+          "level": 11,
+          "dice": "3d8"
+        },
+        {
+          "level": 17,
+          "dice": "4d8"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-acid",
+    "damage-cold",
+    "damage-fire",
+    "damage-lightning",
+    "damage-poison",
+    "damage-psychic",
+    "damage-thunder",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-acid",
+    "damage-cold",
+    "damage-fire",
+    "damage-lightning",
+    "damage-poison",
+    "damage-psychic",
+    "damage-thunder",
+    "scaling"
+  ]
 }

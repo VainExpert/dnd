@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 144,
-    "formula": ""
+    "formula": "17d10 + 51"
   },
   "speed": {
+    "walk": 30,
     "climb": 20
   },
   "abilities": {
@@ -81,5 +82,20 @@
       "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) bludgeoning damage plus 13 (2d12) psychic damage, and the target must make a successful DC 15 Wisdom saving throw or be stunned until the start of the spider's next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +6, Int +6",
+  "senses": "darkvision 240 ft., passive Perception 13",
+  "condition_immunities": [
+    "charmed, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "poison"
+  ],
+  "reactions": [
+    {
+      "name": "Ancient Hatred",
+      "text": "When reduced to 0 hp, the spider of Leng makes one final spit venom attack before dying."
+    }
+  ]
 }

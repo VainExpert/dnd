@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 114,
-    "formula": ""
+    "formula": "12d8 + 60"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 14,
@@ -72,5 +74,17 @@
       "text": "Melee Weapon Attack: +9 to hit, one target. Hit: 19 (4d6 + 5) piercing damage, and the target must make a successful DC 17 Constitution saving throw or gain one level of exhaustion."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Con +9, Cha +7",
+  "senses": "blindsight 60 ft, passive Perception 16",
+  "damage_immunities": [
+    "bludgeoning, piercing, poison and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "blindness, lightning, poisoned"
+  ],
+  "damage_resistances": [
+    "acid, cold"
+  ]
 }

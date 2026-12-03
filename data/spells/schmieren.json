@@ -1,18 +1,61 @@
 {
   "id": "schmieren",
-  "name": "Schmieren",
+  "name": "Grease",
   "level": 1,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m (3 m Quadrat)",
-  "components": "V, G, M (ein bisschen Schweineschwarte oder Butter)",
-  "duration": "1 min",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a bit of pork rind or butter)",
+  "duration": "1 minute",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Schmieriges Fett bedeckt den Boden in einem 3 m Quadrat um einen Punkt in Reichweite.\nFür die Wirkungsdauer ist dort schwieriges Terrain.\nJede Kreatur in dem Bereich muss einen DEX-Rettungswurf schaffen, um nicht umzufallen. Kreaturen, die den Bereich betreten oder ihren Zug darin beginnen müssen auch einen DEX-Rettungswurf bestehen oder rutschen auch aus."
+  "text": "Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into Difficult Terrain for the duration.\n\nWhen the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the Prone condition. A creature that enters the area or ends its turn there must also succeed on that save or fall Prone.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 280,
+  "aliases": [
+    "Schmieren"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "prone",
+      "operation": "apply",
+      "text": "When the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the Prone condition.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "condition",
+    "condition-prone"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "condition",
+    "condition-prone"
+  ]
 }

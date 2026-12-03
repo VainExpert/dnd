@@ -14,9 +14,10 @@
   "ac": 20,
   "hp": {
     "average": 77,
-    "formula": ""
+    "formula": "14d8 + 14"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -38,12 +39,27 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The Knight’s innate spellcasting\nability is Wisdom (spell save DC 13, +5\nto hit with spell attacks). It can innately cast the\nfollowing spells, requiring no components:\n\n* Cantrips (at will): <i>mage hand </i>(the hand is invisible)\n\n* 3/day each: <i>invisibility, misty step, gust of wind</i>\n\n* 1/day each: <i>wind wall, gaseous form</i>"
+      "text": "The Knight’s innate spellcasting\nability is Wisdom (spell save DC 13, +5\nto hit with spell attacks). It can innately cast the\nfollowing spells, requiring no components:\n\n* Cantrips (at will): <i>mage hand </i>(the hand is invisible)\n\n* 3/day each: <i>invisibility, misty step, gust of wind</i>\n\n* 1/day each: <i>wind wall, gaseous form</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -55,8 +71,35 @@
     {
       "name": "The Sword of Clouds",
       "type": "special",
-      "text": "Melee Weapon Attack: +9\nto hit, reach 5 ft., one target. Hit: 15 (2d8 + 6)\npiercing damage."
+      "text": "Melee Weapon Attack: +9\nto hit, reach 5 ft., one target. Hit: 15 (2d8 + 6)\npiercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+6",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Dex +9, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

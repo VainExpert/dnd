@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 38,
-    "formula": ""
+    "formula": "11d4 + 22"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 3,
     "dex": 18,
@@ -56,5 +58,14 @@
       "text": "Ranged Weapon Attack: +6 to hit, range 20/60 ft., one target. Hit: 1 piercing damage plus 9 (2d8) lightning damage. If the attack misses, the target still takes 4 (1d8) lightning damage. Whether the attack hits or misses its intended target, every other creature within 10 feet of the target takes 9 (2d8) lightning damage, or half damage with a successful DC 14 Dexterity saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7",
+  "senses": ", passive Perception 10",
+  "damage_immunities": [
+    "lightning, thunder"
+  ],
+  "damage_resistances": [
+    "piercing from nonmagical weapons"
+  ]
 }

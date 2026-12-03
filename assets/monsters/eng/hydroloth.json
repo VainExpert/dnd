@@ -15,9 +15,10 @@
   "ac": 15,
   "hp": {
     "average": 135,
-    "formula": ""
+    "formula": "18d8 + 54"
   },
   "speed": {
+    "walk": 20,
     "swim": 40
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -67,6 +69,43 @@
       "text": "While submerged in liquid, the hydroloth has advantage on attack rolls."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The hydroloth makes two melee attacks. In place of one of these attacks, it can cast one spell that takes 1 action to cast."
+    },
+    {
+      "name": "Claws",
+      "type": "special",
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 16 (2d10 + 5) piercing damage."
+    },
+    {
+      "name": "Steal Memory (1/Day)",
+      "type": "special",
+      "text": "The hydroloth targets one creature it can see within 60 feet of it. The target takes 4d6 psychic damage, and it must make a DC 16 Intelligence saving throw. On a successful save, the target becomes immune to this hydroloth's Steal Memory for 24 hours. On a failed save, the target loses all proficiencies, it can't cast spells, it can't understand language, and if its Intelligence and Charisma scores are higher than 5, they become 5. Each time the target finishes a long rest, it can repeat the saving throw, ending the effect on itself on a success. A greater restoration or remove curse spell cast on the target ends this effect early."
+    },
+    {
+      "name": "Teleport",
+      "type": "special",
+      "text": "The hydroloth magically teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 249,
+  "senses": "blindsight 60 ft., darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

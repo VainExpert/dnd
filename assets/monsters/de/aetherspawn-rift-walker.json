@@ -1,6 +1,6 @@
 {
-  "name": "Ätherbrut-Risswanderer",
-  "size": "Mittelgroß",
+  "name": "Aetherspawn Rift Walker",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,14 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 15,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "10d8 + 20"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -38,39 +39,52 @@
   },
   "traits": [
     {
-      "name": "Ätherausbruch",
-      "text": "Wenn der Risswanderer stirbt, explodiert er\nin einem Ausbruch elementarer Energie. Jede Kreatur in5\nfeetseiner Nähe muss einenDC 13Geschicklichkeits-Rettungswurf durchführen\nund erleidet bei einem misslungenen Rettungswurf 14 (4d6) Schaden der Art, die\nder Elementar-Einstimmung des Risswanderers entspricht,\noder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens."
+      "name": "Aether Eruption",
+      "text": "When the rift walker dies, it explodes\nin a burst of elemental energy. Each creature within 5\nfeet of it must make a DC 13 Dexterity saving throw,\ntaking 14 (4d6) damage of the type corresponding to\nthe rift walker's Elemental Attunement on a failed save,\nor half as much damage on a successful one."
     },
     {
-      "name": "Elementare Einstimmung",
-      "text": "Der Risswanderer ist mit\nentweder arkaner, eisiger, feuriger oder blitzartiger Energie erfüllt. Die Angriffe des Risswanderers\nverursachen zusätzlichen Schaden basierend auf diesem\nElement (im Angriff enthalten) und er verfügt über Resistenzen\ngegen das entsprechende Element. Darüber hinaus löst jeder Angriff\nmit einem bestimmten Element einen zusätzlichen Effekt aus.\n\n* Arkan – zusätzlicher Kraftschaden und das Ziel muss einenDC 13  Weisheits-Rettungswurf bestehen oder wird bis zum nächsten Zug des Riftwalkers zum Schweigen gebracht; Widerstand gegen Kraftschaden\n* Eis – zusätzlicher Kälteschaden und die Geschwindigkeit des Ziels wird bis zum nächsten Zug des Riftwalkers halbiert; Widerstand gegen Kälteschaden\n* Feuer – zusätzlicher Feuerschaden und wenn das Ziel eine Kreatur oder ein brennbares Objekt ist, entzündet es sich. Bis eine Kreatur eine Aktion ausführt, um das Feuer zu löschen, erleidet das Ziel zu Beginn jedes seiner Züge 3 (1d6) Feuerschaden; Widerstand gegen Feuerschaden\n* Blitz – zusätzlicher Blitzschaden und das Ziel kann bis zum nächsten Zug des Riftwalkers keine Reaktionen ausführen; Widerstand gegen Blitzschaden"
+      "name": "Elemental Attunement",
+      "text": "The rift walker is infused with\neither arcane, ice, fire, or lightning energy. The rift\nwalker's attacks deal extra damage based upon this\nelement (included in the attack) and it has resistances\nto the corresponding element. In addition, each attack\nwith a specific element causes an additional effect.\n\n* Arcane – bonus force damage and target must succeed on a DC 13 Wisdom saving throw or be silenced until the rift walker's next turn; resistance to force damage\n* Ice - bonus cold damage and target's speed halved until the rift walker's next turn; resistance to cold damage\n* Fire – bonus fire damage and if the target is a creature or a flammable object, it ignites. Until a creature takes an action to douse the fire, the target takes 3 (1d6) fire damage at the start of each of its turns; resistance to fire damage\n* Lightning – bonus lightning damage and target can't take reactions until the rift walker's next turn; resistance to lightning damage"
     },
     {
-      "name": "Es kommt zu überhöhten Preisen",
-      "text": "Wenn die Zauberklinge dasselbe\nZiel in einem einzigen\nZug mit beiden Ätherklingen-Angriffen trifft, explodiert das Ziel unter Freisetzung elementarer Energie. Diese\nKreatur erleidet zusätzlich 7 (2d6) Schaden einer Art,\ndie der Elementar-Einstimmung des Wächters entspricht."
+      "name": "Overcharging Strikes",
+      "text": "If the spellblade hits the same\ntarget with both of its aether blade attacks in a single\nturn, the target detonates with elemental energy. That\ncreature takes an additional 7 (2d6) damage of a type\ncorresponding to the guardian's Elemental Attunement."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Rift-Walker führt zwei Nahkampfangriffe aus."
+      "text": "The rift walker makes two melee attacks."
     },
     {
-      "name": "Ätherangriff",
+      "name": "Aether Strike",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5\nft: , ein Ziel. Treffer: 6 (1d6 + 3) Bludgeoning-Schaden\nplus 7 (2d6) Schaden der Art, die der\nElementar-Einstimmung des Riftwalkers entspricht."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 6 (1d6 + 3) bludgeoning damage\nplus 7 (2d6) damage of the type corresponding to the\nrift walker's Elemental Attunement."
     },
     {
-      "name": "Elementarsplitter",
+      "name": "Elemental Shards",
       "type": "special",
-      "text": "Fernkampfangriff: +5 auf den Trefferwurf,\nReichweite30/90  Fuß, ein Ziel. Treffer: 5 (1d4 + 3) Durchdringungsschaden\nplus 7 (2d6) Schaden der Art,\ndie der Elementar-Einstimmung\ndes Risswanderers entspricht."
+      "text": "Ranged Weapon Attack: +5 to hit,\nrange 30/90 ft., one target. Hit: 5 (1d4 + 3) piercing\ndamage plus 7 (2d6) damage of the type\ncorresponding to the rift walker's Elemental\nAttunement."
     },
     {
-      "name": "Äther-Schritt (Aufladen 4-6)",
+      "name": "Aether Step (Recharge 4-6)",
       "type": "special",
-      "text": "Der Risswanderer teleportiert sich\nzu60 feeteinem freien Feld, das er sehen kann. Anschließend\nführt er zwei Ätherangriffe aus, wobei der erste\nmit Vorteil ausgeführt wird."
+      "text": "The rift walker teleports up\nto 60 feet to an unoccupied space it can see. It then\nmakes two aether strike attacks, the first of which is\nmade with advantage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 12",
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, slashing damage from nonmagical weapons; see Elemental Attunement"
+  ],
+  "speed_note": "30 ft., fly 30 ft. (hover)",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aetherspawn-rift-walker",
+  "aliases": [
+    "Ätherbrut-Risswanderer"
+  ]
 }

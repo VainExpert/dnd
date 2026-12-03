@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 40,
-    "formula": ""
+    "formula": "9d4 + 18"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -56,5 +57,28 @@
       "text": "The uraeus exhales a 15-foot cone of fire. Creatures in the area take 10 (3d6) fire damage, or half damage with a successful DC 12 Dexterity saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 10 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "fire; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Ward Bond",
+      "text": "The uraeus forms a magical bond with a willing creature within 5 feet. Afterward, no matter how great the distance between them, the uraeus knows the distance and direction to its bonded ward and is aware of the creature's general state of health. The bond lasts until the uraeus or the ward dies, or the uraeus ends the bond as an action."
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Bonded Savior",
+      "text": "When the uraeus' bonded ward takes damage, the uraeus can transfer the damage to itself instead. The uraeus' damage resistance and immunity don't apply to transferred damage."
+    }
+  ]
 }

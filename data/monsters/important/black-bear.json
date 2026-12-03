@@ -1,6 +1,10 @@
 {
-  "name": "Schwarzbär",
-  "size": "Mittelgroß",
+  "name": "Black Bear",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 349,
+  "size": "Medium",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,52 +14,72 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 19,
-    "formula": ""
+    "formula": "3d8 + 6"
   },
   "speed": {
-    "climb": 30
+    "walk": 30,
+    "climb": 30,
+    "swim": 30
   },
   "abilities": {
     "str": 15,
-    "dex": 10,
+    "dex": 12,
     "con": 14,
     "int": 2,
     "wis": 12,
     "cha": 7
   },
-  "skills": {},
+  "skills": {
+    "Perception": 5
+  },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Feiner Geruchssinn",
-      "text": "Der Bär hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf dem Geruchssinn beruhen."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Bär greift zweimal an: einmal mit seinem Biss und einmal mit seinen Krallen."
+      "name": "Multiattack",
+      "text": "The bear makes two Rend attacks."
     },
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 5 (1d6 + 2) Durchdringungsschaden."
-    },
-    {
-      "name": "Krallen",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 7 (2d4 + 2) Schnittschaden."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest"
+  ],
+  "aliases": [
+    "Schwarzbär"
+  ]
 }

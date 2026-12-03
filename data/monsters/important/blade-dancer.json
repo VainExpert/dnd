@@ -1,6 +1,6 @@
 {
-  "name": "Klingen-Tänzer",
-  "size": "Mittelgroß",
+  "name": "Blade Dancer",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,11 @@
   "ac": 17,
   "hp": {
     "average": 81,
-    "formula": ""
+    "formula": "6d10 + 4d8 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 18,
@@ -37,51 +39,118 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
-      "name": "Kampfmagier",
-      "text": "Der Tänzer kann die somatischen\nBestandteile von Zaubersprüchen ausführen, selbst wenn er in einer oder beiden Händen Waffen oder einen\nSchild hält."
+      "name": "Combat Caster",
+      "text": "The dancer can perform the somatic\ncomponents of spells even when it has weapons or a\nshield in one or both hands."
     },
     {
-      "name": "Kampfmanöver (3/kurze Erholung)",
-      "text": "Tänzer haben\nihr ganzes Leben lang trainiert, um im Kampf zu glänzen, und haben dadurch\nspezielle Kampfmanöver gemeistert, die sie\nim Kampf einsetzen können. Immer wenn der Tänzer einen Nahkampf-\nWaffenangriff ausführt, kann er sich entscheiden, eines dieser\nManöver auszuführen, um dem Angriff zusätzliche Effekte zu verleihen. Zusätzlich\nzu diesen anderen Effekten bewirken alle Manöver, dass die\nAngriffe zusätzlichen1d8Schaden verursachen. Jeder Tänzer\nverfügt über zwei zufällige Manöver aus der folgenden Liste,\ndie er einsetzen kann:\n\n* Entwaffnungsangriff – Das Ziel muss einenDC\n16  Stärke-Rettungswurf bestehen oder seine Waffe zu seinen\nFüßen fallen lassen.\n\n* Ablenkungsschlag – Der nächste Angriff, den ein Verbündeter\ngegen das Ziel ausführt, erfolgt mit Vorteil.\n\n* Täuschungsangriff – Der nächste Angriffswurf, den du\ngegen ein Ziel innerhalb von  5 feetausführst, erfolgt mit Vorteil.\n\n* Stolperangriff – Wenn das Ziel groß oder kleiner ist, muss es\neinenDC 16  Stärke-Rettungswurf bestehen oder wird\nzu Boden geworfen."
+      "name": "Combat Maneuvers (3/Short Rest)",
+      "text": "Dancers have trained\nall their life to excel in combat and as a result have\nmastered special combat maneuvers that they can use\nin combat. Whenever the dancer makes a melee\nweapon attack, it can choose to execute one of these\nmaneuvers to add additional effects to the attack. In\naddition to these other effects, all maneuvers cause the\nattacks to deal an additional 1d8 damage. Each dancer\nhas two random maneuvers from the list below\navailable for use:\n\n* Disarming Attack – The target must succeed on a DC\n16 Strength saving throw or drop its weapon at its\nfeet.\n\n* Distracting Strike – The next attack an ally makes\nagainst the target is made with advantage.\n\n* Feinting Attack – The next attack roll you make\nagainst a target within 5 feet is made with advantage.\n\n* Trip Attack – If the target is Large or smaller, it must\nsucceed on a DC 16 Strength saving throw or be\nknocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "1d8",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Inspirieren (3/Kurze Pause)",
-      "text": "Eine beliebige, uninspirierte Kreatur im\n60 feetWirkungsbereich des Tänzers, die ihn hören kann, erhält einen d8-\nInspirationswürfel. Einmal innerhalb der nächsten 10 Minuten kann diese\nKreatur diesen Würfel werfen und die gewürfelte Zahl zu\neinem ihrer Fähigkeitsproben, Angriffswürfe oder Rettungswürfe addieren.\nDieser Würfel muss geworfen werden, bevor entschieden wird, ob der Wurf\nerfolgreich ist oder nicht."
+      "name": "Inspire (3/Short Rest)",
+      "text": "Target uninspired creature within\n60 feet of the dancer that can hear it gains a d8\ninspiration die. Once within the next 10 minutes, that\ncreature can roll that die and add the number rolled to\none ability check, attack roll, or saving throw it makes.\nThis die must be rolled before it is decided if the roll\nsucceeds or fails."
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Der Tänzer ist ein Zauberwirker der Stufe 3. Seine\nZauberfertigkeit ist Charisma (Zauber-RettungswurfDC 15, +7 auf\nTreffer bei Zauberangriffen). Der Tänzer hat die folgenden\nBardenzauber vorbereitet:\n\n* Cantrips (beliebig oft): Klingenabwehr, Magische Hand\n\n* 1. Stufe (4 Plätze): Heldentum, Schlaf, Unsichtbarer Diener\n\n* 2. Stufe (2 Plätze): Unsichtbarkeit, Suggestion"
+      "name": "Spellcasting",
+      "text": "The dancer is a 3th-level spellcaster. Its\nspellcasting ability is charisma (spell save DC 15, +7 to\nhit with spell attacks). The dancer has the following\nbard spells prepared:\n\n* Cantrips (at will): <i>blade ward, mage hand</i>\n\n* 1st level (4 slots): <i>heroism, sleep, unseen servant</i>\n\n* 2nd level (2 slots): <i>invisibility, suggestion</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Kampfstil mit zwei Waffen",
-      "text": "Der Tänzer addiert seinen Fähigkeitsmodifikator\nzum Schaden seiner Angriffe mit der Nebenhandwaffe hinzu."
+      "name": "Two-Weapon Fighting Style",
+      "text": "The dancer adds its ability\nmodifier to the damage of its off-hand weapon attacks."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Tänzer führt drei Angriffe mit seinem\nKrummsäbel oder drei Fernkampfangriffe mit seinem Dolch aus."
+      "text": "The dancer makes three attacks with its\nscimitar or three ranged attacks with its dagger."
     },
     {
-      "name": "Krumsäbel",
+      "name": "Scimitar",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite 1,5 m.,\nein Ziel. Treffer: 7 (1d6 + 4) Schnittschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft.,\none target. Hit: 7 (1d6 + 4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Dolch",
+      "name": "Dagger",
       "type": "special",
-      "text": "Fernkampfangriff: +8 auf Treffer, Reichweite20/18 m., ein Ziel. Treffer: 6 (1d4 + 4\n) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +8 to hit, range 20/60\nft., one target. Hit: 6 (1d4 + 4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+4",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Aktionsschub (1/Kurze Erholung)",
+      "name": "Action Surge (1/Short Rest)",
       "type": "special",
-      "text": "Der Tänzer führt fünf\nKrummschwertangriffe aus."
+      "text": "The dancer makes five\nscimitar attacks."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "half plate",
+  "saving_throws": "Str +4, Con +7",
+  "senses": "passive Perception 10",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blade-dancer",
+  "aliases": [
+    "Klingen-Tänzer"
+  ]
 }

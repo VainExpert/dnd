@@ -1,18 +1,18 @@
 {
   "id": "edelstein-der-helligkeit",
   "type": "item",
-  "name": "Edelstein der Helligkeit",
+  "name": "Gem of Brightness",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Juwelier"
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wondrous-item",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 100,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,12 +41,33 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieses Prisma hat 50 Ladungen. Wenn du es hältst, kannst du als Aktion eins von drei Befehlswörtern aussprechen und den entsprechenden Effekt auslösen: Mit dem ersten Befehlswort spendet der Edelstein im Radius von 9 m helles Licht und im Radius von weiteren 9 m gedimmtes Licht. Dieser Effekt verbraucht keine Ladung. Er hält an, bis du eine Bonus Aktion verwendest, um das Befehlswort nochmals auszusprechen oder bis du einen anderen Effekt des Edelsteins verwendest. Das zweite Befehlswort verbraucht eine Ladung und schießt einen blendenden Lichtstrahl auf eine Kreatur im Abstand von bis zu 18 m von dir, die du sehen kannst. Die Kreatur muss einen SG-15 CON-Rettungswurf bestehen, oder sie ist 1 min lang blind. Die Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt bei einem Erfolg beenden. Das dritte Befehlswort verbraucht 5 Ladungen. Daraufhin geht ein blendender Lichtkegel von 9 m vom Edelstein aus. Jede Kreatur in dem Kegel muss einen Rettungswurf ausführen, als wäre sie von dem Lichtstrahl getroffen worden, der durch das zweite Befehlswort erzeugt wird. Wenn alle Ladungen des Edelsteins verbraucht wurden, wird der Edelstein zu einem nichtmagischen Edelstein, der 50 GM wert ist.",
+  "text": "This prism has 50 charges. While you are holding it, you can take a Magic action and use one of three command words to cause one of the following effects:\n\n- First Command Word. The gem sheds Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. This effect doesn't expend a charge. It lasts until you take a Bonus Action to repeat the command word or until you use another function of the gem.\n- Second Command Word. You expend 1 charge and cause the gem to fire a brilliant beam of light at one creature you can see within 60 feet of yourself. The creature must succeed on a DC 15 Constitution saving throw or have the Blinded condition for 1 minute. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success.\n- Third Command Word. You expend 5 charges and cause the gem to flare with intense light in a 30-foot Cone. Each creature in the Cone makes a saving throw as if struck by the beam created with the second command word.\n\nWhen all of the gem's charges are expended, the gem becomes a nonmagical jewel worth 50 GP.",
   "tags": [
-    "magisch",
-    "licht",
-    "edelstein",
-    "nützlich",
-    "befehlswörter"
+    "wondrous-item",
+    "save-con",
+    "magic",
+    "light",
+    "precious stone",
+    "utility",
+    "Command words"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 264,
+  "aliases": [
+    "Edelstein der Helligkeit"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "save-con"
   ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Ogre Zombie",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 346,
   "size": "Large",
   "type": {
     "type": "undead",
@@ -12,11 +16,17 @@
   },
   "alignment": "neutral evil",
   "ac": 8,
+  "initiative": {
+    "bonus": -2,
+    "score": 8
+  },
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "9d10 + 36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 6,
@@ -29,6 +39,7 @@
   "languages": [
     "understands Common and Giant but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -37,15 +48,28 @@
   "traits": [
     {
       "name": "Undead Fortitude",
-      "text": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+      "text": "If damage reduces the zombie to 0 Hit Points, it makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, the zombie drops to 1 Hit Point instead."
     }
   ],
   "actions": [
     {
-      "name": "Morningstar",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "wis": 0
+  },
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Shadowfell",
+    "Underdark",
+    "Urban"
+  ]
 }

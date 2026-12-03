@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 90
+  },
   "abilities": {
     "str": 14,
     "dex": 22,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -72,5 +75,15 @@
       "text": "The devil performs a quick spin that\ngenerates a whirlwind in a 10 ft. radius sphere\ncentered on itself. All other creatures within this\nwhirlwind must succeed on a DC 13 Strength\nsaving throw or take 10 (3d6) bludgeoning damage\nand be flung up to 20 feet away from the whirlwind\nin a random direction and knocked prone. If a\nthrown target strikes an object, such as a·wall or\nfloor, the target takes 3 (1d6) bludgeoning damage\nfor every 10 feet it was thrown. If the target is\nthrown at another creature, that creature must\nsucceed on a DC 13 Dexterity saving throw or take\nthe same damage and be knocked prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "grappled, restrained, poisoned, paralyzed"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical, nonsilvered weapons"
+  ]
 }

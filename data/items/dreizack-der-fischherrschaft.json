@@ -1,25 +1,25 @@
 {
   "id": "dreizack-der-fischherrschaft",
   "type": "item",
-  "name": "Dreizack der Fischherrschaft",
+  "name": "Trident of Fish Command",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Fischer",
-    "Reittierhändler"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Fishmonger",
+    "Mount Dealer"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "ungewöhnlich",
-  "requires_attunement": false,
-  "attunement_text": "",
+  "rarity": "uncommon",
+  "requires_attunement": true,
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -27,9 +27,21 @@
   },
   "price": {
     "amount": 250,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "thrown",
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d10",
+    "range": "20/60",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": 3,
@@ -43,13 +55,42 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Dreizack ist eine magische Waffe. Er hat drei Ladungen. Wenn du ihn trägst, kannst du als Aktion eine Ladung verbrauchen, um den Zauber Tier beherrschen (SG 15) damit auf ein Tier zu wirken, das eine angeborene Schwimmbewegungsrate hat. Der Dreizack erhält täglich im Morgengrauen 1W3 verbrauchte Ladungen zurück.",
+  "text": "This magic weapon has 3 charges, and it regains 1d3 expended charges daily at dawn. While you carry it, you can expend 1 charge to cast Dominate Beast (save DC 15) from it on a Beast that has a Swim Speed.",
   "tags": [
-    "waffe",
-    "magisch",
-    "wasser",
-    "zauber",
-    "tiere",
-    "dreizack"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "thrown",
+    "versatile",
+    "damage-piercing",
+    "magic",
+    "Water",
+    "Magic",
+    "Animals",
+    "Trident"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 317,
+  "aliases": [
+    "Dreizack der Fischherrschaft"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "spell_name": "Dominate Beast",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "thrown",
+    "versatile",
+    "damage-piercing"
   ]
 }

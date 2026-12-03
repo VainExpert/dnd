@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 95,
-    "formula": ""
+    "formula": "10d8 + 50"
   },
   "speed": {
+    "walk": 20,
     "swim": 40
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
@@ -65,5 +67,16 @@
       "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10\n(2d6 + 3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 12",
+  "condition_immunities": [
+    "blinded"
+  ],
+  "damage_resistances": [
+    "\"bludgeoning, piercing, and slashing"
+  ],
+  "damage_vulnerabilities": [
+    "lightning"
+  ]
 }

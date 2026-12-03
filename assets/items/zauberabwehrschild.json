@@ -1,13 +1,13 @@
 {
   "id": "magicitem-zauberabwehrschild",
   "type": "item",
-  "name": "Zauberabwehrschild",
+  "name": "Spellguard Shield",
   "rules_version": "2024",
-  "source": "a-z.html",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "sehr selten",
+  "rarity": "very rare",
   "requires_attunement": true,
-  "attunement_text": "Schild",
+  "attunement_text": "requires attunement",
   "consumable": false,
   "equippable": true,
   "equip_slot": "off-hand",
@@ -21,7 +21,12 @@
     "currency": "gp"
   },
   "weapon": null,
-  "armor": null,
+  "armor": {
+    "base": 2,
+    "dex_bonus": false,
+    "stealth_disadvantage": false,
+    "type": "shield"
+  },
   "charges": {
     "max": null,
     "recharge": ""
@@ -34,6 +39,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diesen Schild hältst, bist du bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil und Zauberangriffe gegen dich sind im Nachteil.",
-  "tags": []
+  "text": "While holding this Shield, you have Advantage on saving throws against spells and other magical effects, and spell attack rolls have Disadvantage against you.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 305,
+  "aliases": [
+    "Zauberabwehrschild"
+  ]
 }

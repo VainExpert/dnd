@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 76,
-    "formula": ""
+    "formula": "9d10 + 27"
   },
   "speed": {
+    "walk": 40,
     "climb": 30
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -45,24 +47,77 @@
     },
     {
       "name": "Pounce",
-      "text": "If the jaguar moves at least 20 feet straight toward\na creature and then hits it with a claw attack on the same turn,\nthat target must succeed on a DC 15 Strength saving throw or be\nknocked prone. If the target is prone, the jaguar can make one bite\nattack against it as a bonus action."
+      "text": "If the jaguar moves at least 20 feet straight toward\na creature and then hits it with a claw attack on the same turn,\nthat target must succeed on a DC 15 Strength saving throw or be\nknocked prone. If the target is prone, the jaguar can make one bite\nattack against it as a bonus action.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Surprise Attack",
-      "text": "If the sabertooth jaguar surprises a creature and hits\nit with an attack during the first round of combat, the target takes an\nextra 10 (3d6) damage from the attack."
+      "text": "If the sabertooth jaguar surprises a creature and hits\nit with an attack during the first round of combat, the target takes an\nextra 10 (3d6) damage from the attack.",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 27\n(4d10 + 5) piercing damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 27\n(4d10 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "4d10+5",
+          "average": 27,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12\n(2d6 + 5) slashing damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12\n(2d6 + 5) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 13"
 }

@@ -1,5 +1,9 @@
 {
   "name": "Rakshasa",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 253,
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -11,12 +15,18 @@
     ]
   },
   "alignment": "lawful evil",
-  "ac": 16,
-  "hp": {
-    "average": 110,
-    "formula": ""
+  "ac": 17,
+  "initiative": {
+    "bonus": 8,
+    "score": 18
   },
-  "speed": {},
+  "hp": {
+    "average": 221,
+    "formula": "26d8 + 104"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 14,
     "dex": 17,
@@ -27,37 +37,59 @@
   },
   "skills": {
     "Deception": 10,
-    "Insight": 8
+    "Insight": 8,
+    "Perception": 8
   },
   "languages": [
     "Common",
     "Infernal"
   ],
+  "senses": "Truesight 60 ft.; Passive Perception 18",
   "challenge": {
     "cr": "13",
+    "xp": 10000,
     "proficiency_bonus": 5
   },
   "traits": [
     {
-      "name": "Limited Magic Immunity",
-      "text": "The rakshasa can't be affected or detected by spells of 6th level or lower unless it wishes to be. It has advantage on saving throws against all other spells and magical effects."
+      "name": "Greater Magic Resistance",
+      "text": "The rakshasa automatically succeeds on saving throws against spells and other magical effects, and the attack rolls of spells automatically miss it. Without the rakshasa's permission, no spell can observe the rakshasa remotely or detect its thoughts, creature type, or alignment."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The rakshasa's innate spellcasting ability is Charisma (spell save DC 18, +10 to hit with spell attacks). The rakshasa can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect thoughts, disguise self, mage hand, minor illusion</i>\n\n* 3/day each: <i>charm person, detect magic, invisibility, major image, suggestion</i>\n\n* 1/day each: <i>dominate person, fly, plane shift, true seeing</i>"
+      "name": "Fiendish Restoration",
+      "text": "If the rakshasa dies outside the Nine Hells, its body turns to ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The rakshasa makes two claw attacks"
+      "text": "The rakshasa makes three Cursed Touch attacks."
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage, and the target is cursed if it is a creature. The magical curse takes effect whenever the target takes a short or long rest, filling the target's thoughts with horrible images and dreams. The cursed target gains no benefit from finishing a short or long rest. The curse lasts until it is lifted by a remove curse spell or similar magic."
+      "name": "Cursed Touch",
+      "text": "Melee Attack Roll: +10, reach 5 ft. Hit: 12 (2d6 + 5) Slashing damage plus 19 (3d12) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target gains no benefit from finishing a Short or Long Rest."
+    },
+    {
+      "name": "Baleful Command (Recharge 5–6)",
+      "text": "Wisdom Saving Throw: DC 18, each enemy in a 30-foot Emanation originating from the rakshasa. Failure: 28 (8d6) Psychic damage, and the target has the Frightened and Incapacitated conditions until the start of the rakshasa's next turn."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The rakshasa casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 18):\n\nAt Will: Detect Magic, Detect Thoughts, Disguise Self, Mage Hand, Minor Illusion\n\n1/Day Each: Fly, Invisibility, Major Image, Plane Shift"
     }
   ],
-  "source": "creature"
+  "damage_vulnerabilities": [
+    "piercing damage from weapons wielded by creatures under the effect of a Bless spell"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened"
+  ],
+  "habitat": [
+    "Planar, Nine Hells",
+    "Urban"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

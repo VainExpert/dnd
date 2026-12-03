@@ -15,9 +15,10 @@
   "ac": 14,
   "hp": {
     "average": 40,
-    "formula": ""
+    "formula": "9d8"
   },
   "speed": {
+    "walk": 30,
     "climb": 20
   },
   "abilities": {
@@ -34,7 +35,9 @@
     "Stealth": 5,
     "Survival": 6
   },
-  "languages": [],
+  "languages": [
+    "Common plus any one language"
+  ],
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -55,18 +58,47 @@
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (ld4) slashing damage."
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (ld4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shortsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (l d6 +3) slashing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (l d6 +3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shortbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 6 (ld6 +3) piercing damage."
+      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 6 (ld6 +3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "darkvision 60 ft., passive Perception 14"
 }

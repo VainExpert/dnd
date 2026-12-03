@@ -1,23 +1,31 @@
 {
   "name": "Winged Kobold",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 185,
   "size": "Small",
   "type": {
-    "type": "humanoid",
+    "type": "dragon",
     "tags": [
       "small",
-      "humanoid",
+      "dragon",
       "cr1/4",
-      "monster-manual",
-      "kobold"
+      "monster-manual"
     ]
   },
-  "alignment": "lawful evil",
-  "ac": 13,
+  "alignment": "neutral",
+  "ac": 15,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
-    "average": 7,
-    "formula": ""
+    "average": 10,
+    "formula": "4d6 - 4"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -33,6 +41,7 @@
     "Common",
     "Draconic"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -40,25 +49,72 @@
   },
   "traits": [
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      "name": "Pack Tactics",
+      "text": "The kobold has Advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     },
     {
-      "name": "Pack Tactics",
-      "text": "The kobold has advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "name": "Sunlight Sensitivity",
+      "text": "While in sunlight, the kobold has Disadvantage on ability checks and attack rolls."
     }
   ],
   "actions": [
     {
-      "name": "Dagger",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+      "name": "Dragon-Tooth Blade",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Dropped Rock",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, one target directly below the kobold. Hit: 6 (1d6 + 3) bludgeoning damage."
+      "name": "Chromatic Spittle",
+      "text": "Ranged Attack Roll: +5, range 30 ft. Hit: 6 (1d6 + 3) damage of a type chosen by the kobold: Acid, Cold, Fire, Lightning, or Poison.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Arctic",
+    "Coastal",
+    "Desert",
+    "Forest",
+    "Hill",
+    "Mountain",
+    "Swamp",
+    "Underdark",
+    "Urban"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

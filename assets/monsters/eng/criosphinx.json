@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 228,
-    "formula": ""
+    "formula": "24d10 + 96"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -68,5 +70,27 @@
       "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13\n(2d8 + 4) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "truesight 120 ft., passive Perception 18",
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed, frightened"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Ram Attack",
+      "text": "The sphinx makes one ram attack."
+    },
+    {
+      "name": "Teleport (Costs 2 Actions)",
+      "text": "The sphinx magically teleports, along\nwith any equipment it is wearing or carrying, up to 120 feet to an\nunoccupied space it can see."
+    }
+  ],
+  "legendary_actions_intro": "The sphinx can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and\nonly at the end of another creature’s turn. The sphinx regains spent\nlegendary actions at the start of its turn."
 }

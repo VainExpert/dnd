@@ -1,17 +1,74 @@
 {
   "id": "chromatische-kugel",
-  "name": "Chromatische Kugel",
+  "name": "Chromatic Orb",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "27 m",
-  "components": "V, G, M (Diamant im Wert von mind. 50 GM)",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "90 feet",
+  "components": "V, S, M (a diamond worth 50+ GP)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du wirfst eine Säure, Kälte, Feuer, Blitz, Gift oder Schall Kugel auf eine Kreatur in Reichweite, die du sehen kannst.\nMache einen Fernkampf-Zauberangriff gegen das Ziel.\nBei Treffer: 3W8 Schaden, des gewählten Typs\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Schaden"
+  "text": "You hurl an orb of energy at a target within range. Choose Acid, Cold, Fire, Lightning, Poison, or Thunder for the type of orb you create, and then make a ranged spell attack against the target. On a hit, the target takes 3d8 damage of the chosen type.\n\nIf you roll the same number on two or more of the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an attack roll against the new target, and make a new damage roll. The orb can't leap again unless you cast the spell with a level 2+ spell slot.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 249,
+  "aliases": [
+    "Chromatische Kugel"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "varies",
+      "dice": "3d8",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 3d8 damage of the chosen type.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d8"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-varies",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-varies",
+    "scaling"
+  ]
 }

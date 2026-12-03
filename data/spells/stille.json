@@ -1,18 +1,66 @@
 {
   "id": "stille",
-  "name": "Stille",
+  "name": "Silence",
   "level": 2,
-  "school": "Illusionsmagie",
-  "casting_time": "1 Aktion",
-  "range": "36 m (6 m Sphäre)",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 10 min",
+  "school": "Illusion",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 10 minutes",
   "concentration": true,
   "ritual": true,
   "classes": [
-    "Barde",
-    "Kleriker",
-    "Waldläufer"
+    "Bard",
+    "Cleric",
+    "Ranger"
   ],
-  "text": "Für die Wirkungsdauer kann kein Ton in einer 6 m Sphäre erzeugt werden oder die Sphäre durchdringen.\nDie Sphäre wird an einem Punkt deiner Wahl in Reichweite erzeugt.\nAlle Kreaturen und Gegenstände, die vollständig in der Sphäre sind, sind taub und gegen Schallschaden immun.\nIn der Sphäre kann kein Zauber gewirkt werden, der eine verbale Komponente enthält."
+  "text": "For the duration, no sound can be created within or pass through a 20-foot-radius Sphere centered on a point you choose within range. Any creature or object entirely inside the Sphere has Immunity to Thunder damage, and creatures have the Deafened condition while entirely inside it. Casting a spell that includes a Verbal component is impossible there.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 316,
+  "aliases": [
+    "Stille"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "deafened",
+      "operation": "apply",
+      "text": "Any creature or object entirely inside the Sphere has Immunity to Thunder damage, and creatures have the Deafened condition while entirely inside it.",
+      "inferred_from_text": true
+    },
+    {
+      "kind": "damage-defense",
+      "operation": "immunity",
+      "damage_type": "thunder",
+      "text": "Any creature or object entirely inside the Sphere has Immunity to Thunder damage, and creatures have the Deafened condition while entirely inside it.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "ritual",
+    "condition",
+    "condition-deafened",
+    "damage-defense",
+    "area",
+    "area-sphere"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "ritual",
+    "condition",
+    "condition-deafened",
+    "damage-defense",
+    "area",
+    "area-sphere"
+  ]
 }

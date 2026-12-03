@@ -1,23 +1,33 @@
 {
   "name": "Grimlock",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 160,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "aberration",
     "tags": [
       "medium",
-      "humanoid",
+      "aberration",
       "cr1/4",
-      "monster-manual",
-      "grimlock"
+      "monster-manual"
     ]
   },
   "alignment": "neutral evil",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30,
+    "climb": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 12,
@@ -29,36 +39,23 @@
   "skills": {
     "Athletics": 5,
     "Perception": 3,
-    "Stealth": 3
+    "Stealth": 5
   },
-  "languages": [
-    "Undercommon"
-  ],
+  "languages": [],
+  "senses": "Blindsight 30 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Blind Senses",
-      "text": "The grimlock can't use its blindsight while deafened and unable to smell."
-    },
-    {
-      "name": "Keen Hearing and Smell",
-      "text": "The grimlock has advantage on Wisdom (Perception) checks that rely on hearing or smell."
-    },
-    {
-      "name": "Stone Camouflage",
-      "text": "The grimlock has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Spiked Bone Club",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 2 (1d4) piercing damage."
+      "name": "Bone Cudgel",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underdark"
+  ]
 }

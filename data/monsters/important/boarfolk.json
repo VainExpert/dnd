@@ -15,9 +15,11 @@
   "ac": 10,
   "hp": {
     "average": 16,
-    "formula": ""
+    "formula": "3d10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 10,
@@ -50,13 +52,50 @@
     {
       "name": "Gore",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4\n(1d6 + 1) piercing damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4\n(1d6 + 1) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Greatclub",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit:\n5 (1d8 + 1) bludgeoning damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit:\n5 (1d8 + 1) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10"
 }

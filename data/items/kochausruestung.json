@@ -1,21 +1,21 @@
 {
   "id": "kochausruestung",
   "type": "item",
-  "name": "Kochausrüstung",
+  "name": "Cook's Utensils",
   "vendors": [
-    "Schwarzmarkt",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Black Market",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Werkzeugladen",
-    "Taverne"
+    "Tool Shop",
+    "Tavern"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "armor",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -28,7 +28,7 @@
   },
   "price": {
     "amount": 1,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -44,11 +44,38 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Komplette Ausrüstung zum Kochen. Nutzen: Kann zum Verbessern vom Geschmack von Speisen und Getränken (SG 10) oder zum Erkennen von vergiftetem oder verdorbenem Essen genutzt werden (SG 10). Fertigen: Rationen",
+  "text": "- Ability: Wisdom\n- Utilize: Improve food's flavor (DC 10), or detect spoiled or poisoned food (DC 15)\n- Craft: Rations",
   "tags": [
-    "nützlich",
-    "essen",
-    "trinken",
-    "rast"
+    "adventuring-gear",
+    "utility",
+    "Food",
+    "Drinks",
+    "camping"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 220,
+  "aliases": [
+    "Kochausrüstung"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Improve food's flavor",
+      "ability": "wis",
+      "dc": 10,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "label": "detect spoiled or poisoned food",
+      "ability": "wis",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

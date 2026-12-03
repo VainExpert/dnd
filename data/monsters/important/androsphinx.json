@@ -1,22 +1,31 @@
 {
   "name": "Androsphinx",
-  "size": "Groß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 294,
+  "size": "Large",
   "type": {
-    "type": "monstrosity",
+    "type": "celestial",
     "tags": [
       "large",
-      "monstrosity",
+      "celestial",
       "cr17",
       "monster-manual"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 17,
+  "initiative": {
+    "bonus": 12,
+    "score": 22
+  },
   "hp": {
     "average": 199,
-    "formula": ""
+    "formula": "19d10 + 95"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -24,52 +33,152 @@
     "dex": 10,
     "con": 20,
     "int": 16,
-    "wis": 18,
-    "cha": 23
+    "wis": 23,
+    "cha": 18
   },
   "skills": {
     "Arcana": 9,
-    "Perception": 10,
+    "Perception": 12,
     "Religion": 15
   },
   "languages": [
-    "Common",
-    "Sphinx"
+    "Celestial",
+    "Common"
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 22",
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "xp": 18000,
+    "proficiency_bonus": 6,
+    "xp_in_lair": 20000
   },
   "traits": [
     {
-      "name": "Unergründlich",
-      "text": "Die Sphinx ist immun gegen alle Effekte, die ihre Gefühle wahrnehmen oder ihre Gedanken lesen würden, sowie gegen alle Wahrsagezauber, denen sie sich widersetzt. Weisheitswürfe (Einsicht), mit denen die Absichten oder die Aufrichtigkeit der Sphinx ermittelt werden sollen, erfolgen mit Nachteil."
+      "name": "Inscrutable",
+      "text": "No magic can observe the sphinx remotely or detect its thoughts without its permission. Wisdom (Insight) checks made to ascertain its intentions or sincerity are made with Disadvantage."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Angriffe der Sphinx sind magischer Natur."
-    },
-    {
-      "name": "Zaubersprechen",
-      "text": "Die Sphinx ist eine Zauberwirkerin der Stufe 12. Ihre Zauberfertigkeit ist Weisheit (ZauberrettungswurfDC 18, +10 auf Treffer bei Zauberangriffen). Sie benötigt keine materiellen Komponenten, um ihre Zauber zu wirken. Die Sphinx hat die folgenden Klerikerzauber vorbereitet:\n\n* Cantrips (beliebig oft): Heilige Flamme, Erbarmen für Sterbende, Thaumaturgie\n\n* 1. Stufe (4 Plätze): Befehl, Böses und Gutes erkennen, Magie erkennen\n\n* 2. Stufe (3 Plätze): Geringe Wiederherstellung, Zone der Wahrheit\n\n* 3. Stufe (3 Plätze): Magie bannen, Sprachen\n\n* 4. Stufe (3 Plätze): Verbannung, Bewegungsfreiheit\n\n* 5. Stufe (2 Plätze): Flammenschlag, Große Wiederherstellung\n\n* 6. Stufe (1 Platz): Heldenfest"
+      "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+      "text": "If the sphinx fails a saving throw, it can choose to succeed instead."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Die Sphinx führt zwei Klauenangriffe aus."
+      "name": "Multiattack",
+      "text": "The sphinx makes two Claw attacks and uses Roar."
     },
     {
-      "name": "Klaue",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 17 (2d10 + 6) Schnittschaden."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +12, reach 5 ft. Hit: 20 (4d6 + 6) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "4d6+6",
+          "average": 20,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Brüllen (3 Mal pro Tag)",
-      "type": "special",
-      "text": "Die Sphinx stößt ein magisches Brüllen aus. Jedes Mal, wenn sie vor dem Ende einer langen Ruhepause brüllt, wird das Brüllen lauter und die Wirkung ist anders, wie unten beschrieben. Jede Kreatur im Umkreis500 feetvon  der Sphinx, die das Brüllen hören kann, muss einen Rettungswurf durchführen.\n\nErstes Brüllen. Jede Kreatur, die einenDC 18  Weisheits-Rettungswurf verfehlt, ist 1 Minute lang verängstigt. Eine verängstigte Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und beendet den Effekt auf sich selbst bei Erfolg.\n\nZweites Brüllen. Jede Kreatur, die einenDC 18  Weisheits-Rettungswurf verfehlt, ist 1 Minute lang betäubt und verängstigt. Eine verängstigte Kreatur ist gelähmt und kann den Rettungswurf am Ende jedes ihrer Züge wiederholen; bei Erfolg endet der Effekt auf sie.\n\nDrittes Brüllen. Jede Kreatur führt einenDC 18  Konstitutions-Rettungswurf durch. Bei einem misslungenen Rettungswurf erleidet die Kreatur 44 (8d10) Blitzschaden und wird zu Boden geworfen. Bei einem erfolgreichen Rettungswurf erleidet die Kreatur nur die Hälfte des Schadens und wird nicht zu Boden geworfen."
+      "name": "Roar (3/Day)",
+      "text": "The sphinx emits a magical roar. Whenever it roars, the roar has a different effect, as detailed below (the sequence resets when it takes a Long Rest):\n\nFirst Roar. Wisdom Saving Throw: DC 20, each enemy in a 500-foot Emanation originating from the sphinx. Failure: The target has the Frightened condition for 1 minute.\nSecond Roar. Wisdom Saving Throw: DC 20, each enemy in a 500-foot Emanation originating from the sphinx. Failure: The target has the Paralyzed condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.\nThird Roar. Constitution Saving Throw: DC 20, each enemy in a 500-foot Emanation originating from the sphinx. Failure: 44 (8d10) Thunder damage, and the target has the Prone condition. Success: Half damage only.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 20,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 20,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "thunder",
+          "dice": "8d10",
+          "average": 44,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The sphinx casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 20):\n\nAt Will: Detect Evil and Good, Thaumaturgy\n\n1/Day Each: Detect Magic, Dispel Magic, Greater Restoration, Heroes' Feast, Zone of Truth",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 20,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Sphinx of Valor",
+  "saving_throws": {
+    "dex": 6,
+    "con": 11,
+    "int": 9,
+    "wis": 12
+  },
+  "damage_resistances": [
+    "necrotic",
+    "radiant"
+  ],
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Arcane Prowl",
+      "text": "The sphinx can teleport up to 30 feet to an unoccupied space it can see, and it makes one Claw attack."
+    },
+    {
+      "name": "Weight of Years",
+      "text": "Constitution Saving Throw: DC 16, one creature the sphinx can see within 120 feet. Failure: The target gains 1 Exhaustion level. While the target has any Exhaustion levels, it appears 3d10 years older. Failure or Success: The sphinx can't take this action again until the start of its next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "legendary_actions_per_round": 3,
+  "legendary_actions_in_lair": 4,
+  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "habitat": [
+    "Desert",
+    "Planar, Upper"
+  ],
+  "treasure": [
+    "Arcana"
+  ],
+  "regional_effects": [
+    "The region containing a sphinx of lore's or sphinx of valor's lair is altered by its presence, creating the following effects:",
+    "Distant Sight. While in its lair, the sphinx can cast Clairvoyance, requiring no spell components and using the same spellcasting ability as its Spellcasting action. When cast this way, the spell's range is 1 mile.\nInfusion of Knowledge. Whenever the sphinx or one of its allies takes a Study action while within 1 mile of the lair, it adds 1d6 to any ability check it makes for that action.",
+    "If the sphinx dies or moves its lair elsewhere, these effects end immediately."
+  ]
 }

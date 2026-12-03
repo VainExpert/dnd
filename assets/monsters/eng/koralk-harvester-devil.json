@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 136,
-    "formula": ""
+    "formula": "16d10 + 48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 16,
     "dex": 13,
@@ -71,5 +73,17 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) piercing damage and the target must make a successful DC 15 Constitution saving throw or become poisoned. While poisoned this way, the target takes 10 (3d6) poison damage at the start of each of its turns, from liquefaction of its innards. A successful save renders the target immune to the koralk's poison for 24 hours. If a creature dies while poisoned by a koralk, its body bursts open, spewing vile liquid and a newly-formed lemure devil. The lemure is under the command of any higher-order devil nearby. The poison can be neutralized by lesser restoration, protection from poison, or comparable magic. If the lemure is killed, the original creature can be restored to life by resurrection or comparable magic."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +7, Wis +4, Cha +5",
+  "senses": "darkvision 120 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't silvered"
+  ]
 }

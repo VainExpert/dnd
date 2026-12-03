@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 21,
-    "formula": ""
+    "formula": "6d8 . 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -55,23 +57,79 @@
     {
       "name": "Ghost Wings",
       "type": "special",
-      "text": "The ravenfolk scout furiously \"beats\" a set of phantasmal wings. Every creature within 5 feet of the ravenfolk must make a successful DC 12 Dexterity saving throw or be blinded until the start of the ravenfolk's next turn."
+      "text": "The ravenfolk scout furiously \"beats\" a set of phantasmal wings. Every creature within 5 feet of the ravenfolk must make a successful DC 12 Dexterity saving throw or be blinded until the start of the ravenfolk's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack. +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 +2) piercing damage."
+      "text": "Ranged Weapon Attack. +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 +2) piercing damage.",
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Peck",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Rapier",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8+ 2) piercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8+ 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather armor",
+  "saving_throws": "Dex+4, Con +1, Wis +4, Cha +3",
+  "senses": "darkvision 120 ft., passive Perception 16"
 }

@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 58,
-    "formula": ""
+    "formula": "9d8 + 18"
   },
   "speed": {
+    "walk": 40,
     "climb": 20,
     "swim": 20
   },
@@ -47,7 +48,15 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The wampus cat's innate spellcasting ability is Charisma (spell save DC 13). She can innately cast the following spells, requiring no material components:\n\n* At will: <i>disguise self </i>(appearance of a female human)<i>, mage hand</i>\n\n* 2/day: <i>hex</i>"
+      "text": "The wampus cat's innate spellcasting ability is Charisma (spell save DC 13). She can innately cast the following spells, requiring no material components:\n\n* At will: <i>disguise self </i>(appearance of a female human)<i>, mage hand</i>\n\n* 2/day: <i>hex</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Magic Resistance",
@@ -58,13 +67,40 @@
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Yowl (Recharge 5-6)",
       "type": "special",
-      "text": "Intelligent creatures within 60 feet of the cat who are able to hear its voice must make a DC 13 Charisma saving throw. Those who fail find the sound of the wampus cat's voice pleasant and alluring, so that the cat has advantage on Charisma checks against them for 1 minute. The affected characters cannot attack the wampus cat during this time unless they are wounded in that time."
+      "text": "Intelligent creatures within 60 feet of the cat who are able to hear its voice must make a DC 13 Charisma saving throw. Those who fail find the sound of the wampus cat's voice pleasant and alluring, so that the cat has advantage on Charisma checks against them for 1 minute. The affected characters cannot attack the wampus cat during this time unless they are wounded in that time.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "cha",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 12"
 }

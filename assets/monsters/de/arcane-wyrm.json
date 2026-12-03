@@ -1,6 +1,6 @@
 {
-  "name": "Arkaner Wyrm",
-  "size": "Winzig",
+  "name": "Arcane Wyrm",
+  "size": "Tiny",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,14 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 12,
   "hp": {
     "average": 14,
-    "formula": ""
+    "formula": "4d6"
   },
   "speed": {
+    "walk": 0,
     "fly": 30
   },
   "abilities": {
@@ -38,20 +39,29 @@
   },
   "traits": [
     {
-      "name": "Arkanes Flackern",
-      "text": "Anstatt zu fliegen, kann sich der Wyrm\nzwischen verschiedenen Orten teleportieren, indem er\ndiese Menge an Bewegung aufwendet."
+      "name": "Arcane Flicker",
+      "text": "Instead of flying, the wyrm can\nteleport between locations by expending that\nmuch movement."
     },
     {
-      "name": "Durchscheinender Körper",
-      "text": "Der Drache hat einen Vorteil bei\nVersteck-Proben."
+      "name": "Translucent Body",
+      "text": "The wyrm has advantage on\nStealth checks."
     }
   ],
   "actions": [
     {
-      "name": "Arkaner Salve",
+      "name": "Arcane Volley",
       "type": "special",
-      "text": "Der Wyrm feuert zwei Blitze arkaner\nEnergie auf ein oder zwei Ziele in einem Umkreis von 36 m[…] ab. Diese\nBlitze treffen automatisch und verursachen 3 (1d4 + 1) Kraftschaden."
+      "text": "The wyrm unleashes 2 jolts of arcane\nenergy at one or two targets within 120 feet. These\njolts automatically hit and deal 3 (1d4 + 1) force\ndamage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "condition_immunities": [
+    "prone"
+  ],
+  "speed_note": "0 ft., fly 30 ft. (hover)",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/arcane-wyrm",
+  "aliases": [
+    "Arkaner Wyrm"
+  ]
 }

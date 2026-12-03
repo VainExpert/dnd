@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "5d6+10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 7,
     "dex": 15,
@@ -42,7 +44,21 @@
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The kobold is a 3rd-level spellcaster. Its spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It has the following sorcerer spells prepared:\n\n* Cantrips (at will): <i>fire bolt, mage hand, mending, poison spray</i>\n\n* 1st level (4 slots): <i>charm person, chromatic orb, expeditious retreat</i>\n\n* 2nd level (2 slots): <i>scorching ray</i>"
+      "text": "The kobold is a 3rd-level spellcaster. Its spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It has the following sorcerer spells prepared:\n\n* Cantrips (at will): <i>fire bolt, mage hand, mending, poison spray</i>\n\n* 1st level (4 slots): <i>charm person, chromatic orb, expeditious retreat</i>\n\n* 2nd level (2 slots): <i>scorching ray</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Sorcery Points",
@@ -61,8 +77,28 @@
     {
       "name": "Dagger",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 it, one target. Hit: 4 (1d4+2) piercing damage."
+      "text": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 it, one target. Hit: 4 (1d4+2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 9"
 }

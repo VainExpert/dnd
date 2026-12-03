@@ -14,9 +14,11 @@
   "ac": 20,
   "hp": {
     "average": 210,
-    "formula": ""
+    "formula": "20d12 + 80"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 15,
@@ -38,7 +40,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -72,5 +75,14 @@
       "text": "Maladar has a 50% chance of\nsummoning a member of his court in an adjacent unoccupied space. If successful, roll a d12\nand consult the below chart. Each member of his\ncourt may only be summoned once per day in this\nmanner. If the same member is summoned twice,\nnothing happens.\n* 1-4: Baron Malgas\n* 5–7: Korsoth Vastikan\n* 8–9: The Queen of Bones\n* 10–11: Lord Rall\n* 12: Uursovk"
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Str +9, Dex +6, Con +8, Wis +4, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "condition_immunities": [
+    "charmed, petrified"
+  ],
+  "damage_resistances": [
+    "psychic"
+  ]
 }

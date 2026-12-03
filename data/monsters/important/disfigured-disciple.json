@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 10,
@@ -49,8 +51,33 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 6 (1d8 + 2) slashing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 6 (1d8 + 2) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 8",
+  "additional_sections": {
+    "Head": "***Serpent's Tongue*** - The disciple has a large snake-like\ntongue that can smell the air for nearby enemies. The\ndisciple gains a blindsight of 20 ft.\n\n***Swarming Eyes*** - The disciple's face is covered in over a\ndozen extra eyes. It is immune to the blinded condition\nand gains darkvision 60 ft.\n\n***Putrid Boils*** - The disciple's face is coated in putrid\nboils and blisters. Whenever a creature touches the\ndisciple or hits it with a melee weapon attack while\nwithin 5 feet, that creature takes 5 (1d10) acid damage\nas a boil bursts with vile pus.",
+    "Body": "***Jagged Spine*** - The disciple has massive spikes\nprotruding from its spine. Any creature that attempts\nto grapple the disciple takes 11 (2d10) piercing\ndamage.\n\n***Winged Horror*** - The disciple has a set of large bat-like\nwings, providing it with a 30 ft. fly speed.\n\n***Thick Flesh*** - The disciple's face and body are colored a\ndeep purple and its flesh becomes as tough as armor.\nNon-magical weapon attacks against the disciple deal 3\nless damage to a minimum of 1.",
+    "Arms": "***Tentacled*** - The disciple's left arm is a long, sticky\ntentacle. The disciple's off-hand attack is the following:\n* ***Tentacle.*** Melee Weapon Attack: +4 to hit, reach 10\nft., one target. Hit: 7 (1d10 + 2) bludgeoning\ndamage and the target is grappled if it is size Large\nor smaller. A creature can break free of this grapple\nby using its action and succeeding on a DC 12\nStrength saving throw.\n\n***Carved Bone*** - The disciple's left hand is sliced off and\nthe remaining bone has been filed down to a sharp\npoints. The disciple's off-hand attack is the following:\n* ***Bone Spear.*** Melee Weapon Attack: +4 to hit, reach 5\nft., one target. Hit: 5 (1d6 + 2) piercing damage plus\n3 (1d6) necrotic damage.\n\n***Dual Claws*** - The disciple's left arm is raw bone that\nsplits into two distinct forearms at the elbow. At the\nend of each of these is a set of vicious claws. The\ndisciple's off-hand attack is the following:\n* ***Dual Claw.*** Melee Weapon Attack: +4 to hit, reach 5\nft., one target. Hit: 9 (2d4 + 4) slashing damage."
+  }
 }

@@ -1,23 +1,34 @@
 {
   "name": "Spy",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 295,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
+  "alignment": "neutral",
   "ac": 12,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "6d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30,
+    "climb": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 15,
@@ -31,44 +42,99 @@
     "Insight": 4,
     "Investigation": 5,
     "Perception": 6,
-    "Persuasion": 5,
-    "Sleight of Hand": 4,
-    "Stealth": 4
+    "Sleight Of Hand": 4,
+    "Stealth": 6
   },
   "languages": [
-    "any two languages"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 16",
   "challenge": {
     "cr": "1",
     "xp": 200,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Cunning Action",
-      "text": "On each of its turns, the spy can use a bonus action to take the Dash, Disengage, or Hide action."
-    },
-    {
-      "name": "Sneak Attack (1/Turn)",
-      "text": "The spy deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 ft. of an ally of the spy that isn't incapacitated and the spy doesn't have disadvantage on the attack roll."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
-      "type": "special",
-      "text": "The spy makes two melee attacks."
-    },
-    {
       "name": "Shortsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage plus 7 (2d6) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hand Crossbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "text": "Ranged Attack Roll: +4, range 30/120 ft. Hit: 5 (1d6 + 2) Piercing damage plus 7 (2d6) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Cunning Action",
+      "text": "The spy takes the Dash, Disengage, or Hide action."
+    }
+  ],
+  "gear": [
+    "Hand Crossbow",
+    "Shortsword",
+    "Thieves' Tools"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Implements",
+    "Individual"
+  ]
 }

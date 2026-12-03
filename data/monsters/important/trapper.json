@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "10d10+30"
   },
   "speed": {
+    "walk": 10,
     "climb": 10
   },
   "abilities": {
@@ -50,8 +51,38 @@
     {
       "name": "Smother",
       "type": "special",
-      "text": "One Large or smaller creature within 5 feet of the trapper must succeed on a DC 14 Dexterity saving throw or be grappled (escape DC 14). Until the grapple ends, the target takes 17 (4d6+3) bludgeoning damage plus 3 (1d6) acid damage at the start of each of its turns. While grappled in this way, the target is restrained, blinded, and at risk of suffocating. The trapper can smother only one creature at a time."
+      "text": "One Large or smaller creature within 5 feet of the trapper must succeed on a DC 14 Dexterity saving throw or be grappled (escape DC 14). Until the grapple ends, the target takes 17 (4d6+3) bludgeoning damage plus 3 (1d6) acid damage at the start of each of its turns. While grappled in this way, the target is restrained, blinded, and at risk of suffocating. The trapper can smother only one creature at a time.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "4d6+3",
+          "average": 17,
+          "inferred_from_text": true
+        },
+        {
+          "type": "acid",
+          "dice": "1d6",
+          "average": 3,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 30 ft., darkvision 60 ft., passive Perception 11"
 }

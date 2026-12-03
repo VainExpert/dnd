@@ -14,11 +14,12 @@
   "ac": 16,
   "hp": {
     "average": 104,
-    "formula": ""
+    "formula": "16d8 + 32"
   },
   "speed": {
-    "fly": 40,
-    "burrow": 20
+    "walk": 40,
+    "burrow": 20,
+    "fly": 40
   },
   "abilities": {
     "str": 21,
@@ -34,7 +35,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
@@ -69,5 +71,13 @@
       "text": "The dust ghoul unleashes a hellish\nshriek. Each creature that is within 60 feet of the ghoul and can hear it\nmust succeed on a DC 13 Constitution saving throw or be paralyzed for\n1 minute. The target can repeat the saving throw at the end of each of its\nturns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 18",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ]
 }

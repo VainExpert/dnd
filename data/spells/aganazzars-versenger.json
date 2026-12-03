@@ -1,17 +1,73 @@
 {
   "id": "aganazzars-versenger",
-  "name": "Aganazzars Versenger",
+  "name": "Aganazzar's Scorcher",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (9 m x 1,5 m Linie)",
-  "components": "V, G, M (eine rote Drachenschuppe)",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a red dragon's scale)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Eine 9 m lange und 1,5 m breite Linie aus Flamme geht von dir in eine von dir gewählte Richtung.\nJede Kreatur in der Linie muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 3W8 Feuerschaden, sonst die Hälfte\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Schaden"
+  "text": "A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 3d8 fire damage on a failed save, or half as much damage on a successful one.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 150,
+  "aliases": [
+    "Aganazzars Versenger"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "3d8",
+      "on_success": "half",
+      "text": "A creature takes 3d8 fire damage on a failed save, or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d8"
+      },
+      "base_level": 2,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling"
+  ]
 }

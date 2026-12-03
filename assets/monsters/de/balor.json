@@ -1,6 +1,10 @@
 {
-  "name": "Wert",
-  "size": "Riesig",
+  "name": "Balor",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 26,
+  "size": "Huge",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +15,18 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 19,
+  "initiative": {
+    "bonus": 14,
+    "score": 24
+  },
   "hp": {
-    "average": 262,
-    "formula": ""
+    "average": 287,
+    "formula": "23d12 + 138"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -28,59 +37,80 @@
     "wis": 16,
     "cha": 22
   },
-  "skills": {},
+  "skills": {
+    "Perception": 9
+  },
   "languages": [
-    "Abyssal",
-    "telepathy 36 m."
+    "Abyssal; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 19",
   "challenge": {
     "cr": "19",
+    "xp": 22000,
     "proficiency_bonus": 6
   },
   "traits": [
     {
-      "name": "Sterbenskampf",
-      "text": "Wenn der Balor stirbt, explodiert er, und jede Kreatur in30 feetseinem Umkreis muss einenDC 20Geschicklichkeits-Rettungswurf durchführen; bei einem misslungenen Rettungswurf erleidet sie 70 (20d6) Feuerschaden, bei einem erfolgreichen Rettungswurf nur die Hälfte dieses Schadens. Die Explosion entzündet brennbare Gegenstände in diesem Bereich, die nicht getragen oder mitgeführt werden, und zerstört die Waffen des Balors."
+      "name": "Death Throes",
+      "text": "The balor explodes when it dies. Dexterity Saving Throw: DC 20, each creature in a 30-foot Emanation originating from the balor. Failure: 31 (9d6) Fire damage plus 31 (9d6) Force damage. Success: Half damage. Failure or Success: If the balor dies outside the Abyss, it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
     },
     {
       "name": "Fire Aura",
-      "text": "Zu Beginn jedes Zuges des Balors erleidet jede Kreatur in5 feeteinem Umkreis von  um ihn herum 10 (3d6) Feuerschaden, und brennbare Gegenstände in dieser Aura, die nicht getragen oder bei sich geführt werden, entzünden sich. Eine Kreatur, die den Balor berührt oder ihn mit einem Nahkampfangriff trifft, während sie sich in5 feeteinem Umkreis von  um ihn herum befindet, erleidet 10 (3d6) Feuerschaden."
+      "text": "At the end of each of the balor's turns, each creature in a 5-foot Emanation originating from the balor takes 13 (3d8) Fire damage."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Balor hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the balor fails a saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Balors sind magischer Natur."
+      "name": "Magic Resistance",
+      "text": "The balor has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Balor führt zwei Angriffe aus: einen mit seinem Langschwert und einen mit seiner Peitsche."
+      "name": "Multiattack",
+      "text": "The balor makes one Flame Whip attack and one Lightning Blade attack."
     },
     {
-      "name": "Langschwert",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +14 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 21 (3d8 + 8) Schnittschaden plus 13 (3d8) Blitzschaden. Wenn der Balor einen kritischen Treffer landet, würfelt er dreimal statt zweimal."
+      "name": "Flame Whip",
+      "text": "Melee Attack Roll: +14, reach 30 ft. Hit: 18 (3d6 + 8) Force damage plus 17 (5d6) Fire damage. If the target is a Huge or smaller creature, the balor pulls the target up to 25 feet straight toward itself, and the target has the Prone condition."
     },
     {
-      "name": "Peitsche",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +14 zum Treffen, Reichweite30 ft: , ein Ziel. Treffer: 15 (2d6 + 8) Schnittschaden plus 10 (3d6) Feuerschaden; außerdem muss das Ziel einenDC 20Stärke-Rettungswurf bestehen, sonst wird es bis zu25 feet  in Richtung des Balors gezogen."
-    },
-    {
-      "name": "Teleport",
-      "type": "special",
-      "text": "Der Balor teleportiert sich auf magische Weise – zusammen mit jeglicher Ausrüstung, die er trägt oder bei sich hat –120 feetzu einem freien Feld, das er sehen kann."
-    },
-    {
-      "name": "Variante: Dämon beschwören (1/Tag)",
-      "type": "special",
-      "text": "Der Dämon wählt aus, was er beschwören möchte, und unternimmt einen magischen Beschwörungsversuch.\n\nEin Balor hat eine 50-prozentige Chance, Vrocks,1d6Hezrous,1d4Glabrezus,1d3Nalfeshnees,1d21d8Mariliths oder einen Goristro zu beschwören.\n\nEin beschworener Dämon erscheint auf einem unbesetzten Feld in60 feet  Entfernung zu seinem Beschwörer, handelt als Verbündeter seines Beschwörers und kann keine anderen Dämonen beschwören. Er bleibt 1 Minute lang bestehen, bis er oder sein Beschwörer stirbt oder bis sein Beschwörer ihn als Aktion entlässt."
+      "name": "Lightning Blade",
+      "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 21 (3d8 + 8) Force damage plus 22 (4d10) Lightning damage, and the target can't take Reactions until the start of the balor's next turn."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 12,
+    "wis": 9
+  },
+  "damage_resistances": [
+    "cold",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened",
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Teleport",
+      "text": "The balor teleports itself or a willing demon within 10 feet of itself up to 60 feet to an unoccupied space the balor can see."
+    }
+  ],
+  "habitat": [
+    "Planar, Abyss"
+  ],
+  "treasure": [
+    "Armaments"
+  ],
+  "aliases": [
+    "Wert"
+  ]
 }

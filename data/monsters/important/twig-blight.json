@@ -1,5 +1,9 @@
 {
   "name": "Twig Blight",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 43,
   "size": "Small",
   "type": {
     "type": "plant",
@@ -11,26 +15,33 @@
     ]
   },
   "alignment": "neutral evil",
-  "ac": 13,
-  "hp": {
-    "average": 4,
-    "formula": ""
+  "ac": 14,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 7,
+    "formula": "2d6"
+  },
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 6,
-    "dex": 13,
-    "con": 12,
+    "dex": 14,
+    "con": 11,
     "int": 4,
     "wis": 8,
     "cha": 3
   },
   "skills": {
-    "Stealth": 3
+    "Stealth": 4
   },
   "languages": [
     "understands Common but can't speak"
   ],
+  "senses": "Blindsight 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,16 +49,41 @@
   },
   "traits": [
     {
-      "name": "False Appearance",
-      "text": "While the blight remains motionless, it is indistinguishable from a dead shrub."
+      "name": "Pack Tactics",
+      "text": "The blight has Advantage on an attack roll against a creature if at least one of the blight's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "condition_immunities": [
+    "deafened"
+  ],
+  "habitat": [
+    "Forest"
+  ]
 }

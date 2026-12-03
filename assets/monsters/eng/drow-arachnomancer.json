@@ -15,9 +15,10 @@
   "ac": 15,
   "hp": {
     "average": 162,
-    "formula": ""
+    "formula": "25d8 + 50"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -41,7 +42,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -73,6 +75,34 @@
       "text": "The drow ignores movement restrictions caused by webbing."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The drow makes two poisonous touch attacks or two bite attacks. The first of these attacks that hits each round deals an extra 26 (4d12) poison damage to the target."
+    },
+    {
+      "name": "Poisonous Touch (Humanoid Form Only)",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 28 (8d6) poison damage."
+    },
+    {
+      "name": "Bite (Giant Spider Form Only)",
+      "type": "special",
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) piercing damage, and the target must make a DC 15 Constitution saving throw, taking 26 (4d12) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way."
+    },
+    {
+      "name": "Web (Giant Spider Form Only Recharge 5-6)",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +8 to hit, range 30/60 ft., one target. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 15 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage)."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 182,
+  "ac_note": "studded leather",
+  "saving_throws": "Con +7, Int +9, Cha +8",
+  "senses": "blindsight 10 ft., darkvision 120 ft., passive Perception 17",
+  "damage_resistances": [
+    "poison"
+  ]
 }

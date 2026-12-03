@@ -1,6 +1,10 @@
 {
-  "name": "Der schreckliche Yeti",
-  "size": "Riesig",
+  "name": "Abominable Yeti",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 340,
+  "size": "Huge",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +14,18 @@
       "monster-manual"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 15,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 137,
-    "formula": ""
+    "formula": "11d12 + 66"
   },
   "speed": {
+    "walk": 40,
     "climb": 40
   },
   "abilities": {
@@ -28,51 +37,56 @@
     "cha": 9
   },
   "skills": {
-    "Perception": 5,
-    "Stealth": 4
+    "Perception": 9,
+    "Stealth": 8
   },
   "languages": [
     "Yeti"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 19",
   "challenge": {
     "cr": "9",
+    "xp": 5000,
     "proficiency_bonus": 4
   },
   "traits": [
     {
-      "name": "Angst vor dem Feuer",
-      "text": "Erleidet der Yeti Feuerschaden, hat er bis zum Ende seines nächsten Zuges Nachteil bei Angriffswürfen und Eigenschaftsproben."
-    },
-    {
-      "name": "Feiner Geruchssinn",
-      "text": "Der Yeti hat einen Vorteil bei Weisheits- (Wahrnehmungs-)Proben, die auf dem Geruchssinn beruhen."
-    },
-    {
-      "name": "Schneetarnung",
-      "text": "Der Yeti hat einen Vorteil bei Geschicklichkeitsproben (Verbergen), die er unternimmt, um sich in verschneitem Gelände zu verstecken."
+      "name": "Fear of Fire",
+      "text": "If the yeti takes Fire damage, it has Disadvantage on attack rolls and ability checks until the end of its next turn."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Yeti kann seinen „Eisigen Blick“ einsetzen und führt zwei Klauenangriffe aus."
+      "name": "Multiattack",
+      "text": "The yeti can use its Chilling Gaze and makes two attacks, using Claw or Ice Throw in any combination."
     },
     {
-      "name": "Klaue",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite:1,5 m ., ein Ziel. Treffer: 14 (2d6 + 7) Schnittschaden plus 7 (2d6) Kälteschaden."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +11, reach 5 ft. Hit: 14 (2d6 + 7) Slashing damage plus 7 (2d6) Cold damage."
     },
     {
-      "name": "Eisiger Blick",
-      "type": "special",
-      "text": "Der Yeti wählt eine Kreatur als Ziel, die er in30 feetseiner Sichtweite sieht. Wenn das Ziel den Yeti sehen kann, muss es einenDC 18Konstitutions-Rettungswurf gegen diesen Zauber bestehen oder 21 (6d6) Kälteschaden erleiden und anschließend für 1 Minute gelähmt sein, es sei denn, es ist immun gegen Kälteschaden. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und beendet den Effekt auf sich selbst bei Erfolg. Wenn der Rettungswurf des Ziels erfolgreich ist oder der Effekt auf es endet, ist das Ziel 1 Stunde lang immun gegen den Blick dieses Yetis."
+      "name": "Ice Throw",
+      "text": "Ranged Attack Roll: +11, range 60/240 ft. Hit: 12 (2d4 + 7) Bludgeoning damage plus 7 (2d6) Cold damage."
     },
     {
-      "name": "Kalter Atem (Aufladezeit 6)",
-      "type": "special",
-      "text": "Der Yeti stößt einen 9 Meter breiten Kegel eiskalter Luft aus. Jedes Wesen in diesem Bereich muss einenDC 18Konstitutions-Rettungswurf durchführen und erleidet bei einem misslungenen Rettungswurf 45 (10d8) Kälteschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens."
+      "name": "Chilling Gaze",
+      "text": "Constitution Saving Throw: DC 18, one creature the yeti can see within 30 feet. Failure: 21 (6d6) Cold damage, and the target has the Paralyzed condition until the start of the yeti's next turn unless the target has Immunity to Cold damage. Success: The target is immune to this yeti's Chilling Gaze for 1 hour."
+    },
+    {
+      "name": "Cold Breath (Recharge 6)",
+      "text": "Constitution Saving Throw: DC 18, each creature in a 30-foot Cone. Failure: 45 (10d8) Cold damage. Success: Half damage."
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "cold"
+  ],
+  "habitat": [
+    "Arctic"
+  ],
+  "treasure": [
+    "Any"
+  ],
+  "aliases": [
+    "Der schreckliche Yeti"
+  ]
 }

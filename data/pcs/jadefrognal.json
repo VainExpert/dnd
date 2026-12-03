@@ -4,26 +4,26 @@
       "name": "Jade Frognal",
       "player_name": "Sarah",
       "class": {
-        "name": "Druidin",
+        "name": "Druid",
         "level": 3,
-        "subclass": "Zirkel des Landes"
+        "subclass": "Circle of the Land"
       },
-      "race": "Tiefen-Gnom",
-      "background": "Volksheld",
-      "alignment": "chaotisch-gut",
+      "race": "Deep Gnome",
+      "background": "Folk Hero",
+      "alignment": "Chaotic Good",
       "deity": null,
-      "gender": "weiblich",
+      "gender": "Female",
       "age": 79,
-      "size": "Klein",
+      "size": "Small",
       "height": 1.05,
       "weight": 19,
       "appearance": {
-        "skin": "gebräunt",
-        "eyes": "grün",
-        "hair": "rot"
+        "skin": "Brown",
+        "eyes": "green",
+        "hair": "red"
       },
       "organizations": [
-        "Tybalds Abenteuertruppe"
+        "Tybald's adventure troupe"
       ],
       "allies": []
     },
@@ -62,28 +62,28 @@
     "proficiency_bonus": 2,
     "inspiration": false,
     "skills": {
-      "Akrobatik": 1,
-      "Arkane Kunde": 4,
-      "Athletik": -1,
-      "Auftreten": 2,
-      "Einschüchtern": 2,
-      "Fingerfertigkeit": 1,
-      "Geschichte": 2,
-      "Heimlichkeit": 1,
+      "Acrobatics": 1,
+      "Arcana": 4,
+      "Athletics": -1,
+      "Performance": 2,
+      "Intimidation": 2,
+      "Sleight of Hand": 1,
+      "History": 2,
+      "Stealth": 1,
       "Medizin": 4,
-      "Mit Tieren umgehen": 4,
-      "Motiv erkennen": 2,
-      "Nachforschungen": 2,
-      "Naturkunde": 4,
+      "Animal Handling": 4,
+      "Insight": 2,
+      "Investigation": 2,
+      "Nature": 4,
       "Religion": 2,
-      "Täuschen": 2,
-      "Überlebenskunst": 4,
-      "Überzeugen": 2,
-      "Wahrnehmung": 4
+      "Deception": 2,
+      "Survival": 4,
+      "Persuasion": 2,
+      "Perception": 4
     },
     "passive_scores": {
-      "passive_wahrnehmung": 14,
-      "passiver_einblick": 12,
+      "passive_perception": 14,
+      "passive_insight": 12,
       "passive_nachforschungen": 12
     },
     "combat": {
@@ -100,7 +100,7 @@
         "resistances": [],
         "immunities": [],
         "advantages": [
-          "Vorteil auf INT-, WIS- und CHA-Rettungswürfe gegen Magie (Gnomische Gerissenheit)"
+          "Advantage on INT, WIS and CHA rescue throws against magic (gnomic cunning)"
         ],
         "condition_immunities": []
       },
@@ -110,27 +110,27 @@
       },
       "attacks_and_cantrips": [
         {
-          "name": "Zauberstab der Wälder*",
+          "name": "Magic Wand of the Forests*",
           "attack_bonus": 3,
-          "damage": "1d6+1 Wucht",
+          "damage": "1d6+1 force",
           "properties": [
-            "Einfach",
-            "Vielseitig",
-            "10 Aufladungen",
-            "*-Effekt"
+            "simple",
+            "versatile",
+            "10 Charges",
+            "*-effect"
           ],
           "notes": [
-            "Magische Waffe: +2 auf Angriffs- und Schadenswürfe (bereits verrechnet).",
-            "Zauberangriff: +2 (wenn gehalten; separat als Item-Effekt geführt)."
+            "Magical weapon: +2 on attack and damage throws (already charged).",
+            "Magic Attack: +2 (when held; conducted separately as an item effect)."
           ]
         },
         {
           "name": "Sichel",
           "attack_bonus": 1,
-          "damage": "1d4-1 Hieb",
+          "damage": "1d4-1 stroke",
           "properties": [
-            "Einfach",
-            "Leicht"
+            "simple",
+            "light"
           ],
           "item_ref": {
             "id": "sichel",
@@ -138,14 +138,14 @@
           }
         },
         {
-          "name": "Kurzbogen",
+          "name": "Shortbow",
           "attack_bonus": 3,
-          "damage": "1d6+1 Stich",
+          "damage": "1d6+1 Stitch",
           "properties": [
-            "Einfach",
-            "Munition",
-            "Reichweite 24 m / 100 m",
-            "Peinigen"
+            "simple",
+            "ammunition",
+            "Range 24 m / 100 m",
+            "Torture"
           ],
           "item_ref": {
             "id": "kurzbogen",
@@ -155,16 +155,16 @@
         {
           "name": "Unbewaffneter Schlag",
           "attack_bonus": 1,
-          "damage": "0 Wucht"
+          "damage": "0 Force"
         },
         {
-          "name": "Gift versprühen",
+          "name": "Poison Spray",
           "attack_bonus": 4,
-          "damage": "1d12 Gift",
+          "damage": "1d12 poison",
           "properties": [
-            "Reichweite 3 m",
+            "Range 3 m",
             "V/G",
-            "weitere Effekte"
+            "Other effects"
           ],
           "spell_ref": {
             "id": "gift-verspruehen",
@@ -172,13 +172,13 @@
           }
         },
         {
-          "name": "Schockgriff",
+          "name": "Shocking Grasp",
           "attack_bonus": 4,
           "damage": "1d8 Blitz",
           "properties": [
-            "Berührung",
+            "Touch",
             "V/G",
-            "weitere Effekte"
+            "Other effects"
           ],
           "spell_ref": {
             "id": "schockgriff",
@@ -188,53 +188,53 @@
       ],
       "actions": {
         "standard": [
-          "Angriff",
+          "attack",
           "Ausweichen",
           "Beeinflussen",
           "Interagieren",
           "Flucht",
           "Helfen",
-          "Magie",
+          "Magic",
           "Packen",
           "Sprint",
-          "Stoßen",
+          "Buoys",
           "Studieren",
           "Verstecken",
           "Verwenden",
           "Vorbereiten",
-          "Wilder Vertrauter (Magie-Aktion; siehe Merkmale)",
-          "Hilfe des Landes (Magie-Aktion; siehe Merkmale)"
+          "Wild familiar (magic action; see features)",
+          "Help of the country (magic action; see features)"
         ],
         "bonus_actions": [
-          "Tiergestalt (siehe Merkmale)"
+          "Animal shape (see characteristics)"
         ],
         "reactions": [
-          "Gelegenheitsangriff"
+          "Attack of opportunity"
         ]
       }
     },
     "proficiencies": {
       "armor": [
-        "Leichte Rüstung und Schilde"
+        "Light armor and shields"
       ],
       "weapons": [
-        "Einfache Waffen"
+        "Simple Weapons"
       ],
       "tools": [
-        "Kochutensilien",
-        "Kräuterkundeausrüstung",
+        "Cook's Utensils",
+        "Herbalism Kit",
         "Landfahrzeuge"
       ],
       "languages": [
-        "Gemeinsprache",
-        "Eichhörnchen",
-        "Druidisch",
-        "Gnomisch",
-        "Zwergisch"
+        "Common",
+        "Squirrels",
+        "Druid",
+        "Gnomish",
+        "Dwarvish"
       ]
     },
     "spellcasting": {
-      "spellcasting_class": "Druidin",
+      "spellcasting_class": "Druid",
       "spellcasting_ability": "WIS",
       "spellcasting_ability_mod": 2,
       "spell_save_dc": 12,
@@ -250,69 +250,69 @@
       "cantrips": [
         {
           "id": "druidenkunst",
-          "name": "Druidenkunst"
+          "name": "Druidcraft"
         },
         {
           "id": "flammen-kontrollieren",
-          "name": "Flammen kontrollieren"
+          "name": "Control Flames"
         },
         {
           "id": "gift-verspruehen",
-          "name": "Gift versprühen"
+          "name": "Poison Spray"
         },
         {
           "id": "schockgriff",
-          "name": "Schockgriff"
+          "name": "Shocking Grasp"
         }
       ],
       "level_1_spells_listed": [
         {
           "id": "eismesser",
-          "name": "Eismesser"
+          "name": "Ice Knife"
         },
         {
           "id": "gift-und-krankheit-entdecken",
-          "name": "Gift und Krankheit entdecken"
+          "name": "Detect Poison and Disease"
         },
         {
           "id": "mit-tieren-sprechen",
-          "name": "Mit Tieren sprechen"
+          "name": "Speak with Animals"
         },
         {
           "id": "schlaf",
-          "name": "Schlaf"
+          "name": "sleep"
         },
         {
           "id": "tierfreundschaft",
-          "name": "Tierfreundschaft"
+          "name": "Animal Friendship"
         },
         {
           "id": "vertrauten-finden",
-          "name": "Vertrauten finden"
+          "name": "Find Familiar"
         },
         {
           "id": "wunden-heilen",
-          "name": "Wunden heilen"
+          "name": "Cure Wounds"
         }
       ],
       "level_2_spells_listed": [
         {
           "id": "dornenwuchs",
-          "name": "Dornenwuchs"
+          "name": "Spike Growth"
         },
         {
           "id": "nebelschritt",
-          "name": "Nebelschritt"
+          "name": "Misty Step"
         },
         {
           "id": "staubteufel",
-          "name": "Staubteufel"
+          "name": "Dust Devil"
         }
       ],
       "prepared_spells_marked_on_sheet": [
-        "Mit Tieren sprechen",
-        "Schlaf",
-        "Nebelschritt"
+        "Speak with Animals",
+        "sleep",
+        "Misty Step"
       ],
       "always_prepared": [
         {
@@ -320,60 +320,60 @@
           "spells": [
             {
               "id": "mit-tieren-sprechen",
-              "name": "Mit Tieren sprechen"
+              "name": "Speak with Animals"
             }
           ]
         },
         {
-          "source": "Zirkel des Landes - Zaubersatz (Gemäßigtes Land)",
+          "source": "Circle of the Land - Magic Set (Moderate Land)",
           "spells": [
             {
               "id": "schlaf",
-              "name": "Schlaf"
+              "name": "sleep"
             },
             {
               "id": "nebelschritt",
-              "name": "Nebelschritt"
+              "name": "Misty Step"
             }
           ]
         }
       ],
       "special_sources": [
         {
-          "source": "Zauberstab der Wälder",
+          "source": "Magic Wand of the Forests",
           "spells": [
             {
               "id": "spurloses-gehen",
-              "name": "Spurloses Gehen"
+              "name": "Pass without Trace"
             },
             {
               "id": "mit-tieren-sprechen",
-              "name": "Mit Tieren sprechen"
+              "name": "Speak with Animals"
             },
             {
               "id": "tierfreundschaft",
-              "name": "Tierfreundschaft"
+              "name": "Animal Friendship"
             },
             "Baumhaut",
             {
               "id": "tiere-oder-pflanzen-aufspueren",
-              "name": "Tiere oder Pflanzen aufspüren"
+              "name": "Locate Animals or Plants"
             },
             {
               "id": "mit-pflanzen-sprechen",
-              "name": "Mit Pflanzen sprechen"
+              "name": "Speak with Plants"
             },
             {
               "id": "erwecken",
-              "name": "Erwecken"
+              "name": "Awaken"
             },
             {
               "id": "dornenwand",
-              "name": "Dornenwand"
+              "name": "Wall of Thorns"
             }
           ],
           "notes": [
-            "Wirken über Aufladungen (siehe Item-Details)."
+            "Acting over charges (see item details)."
           ]
         },
         {
@@ -381,11 +381,11 @@
           "spells": [
             {
               "id": "vertrauten-finden",
-              "name": "Vertrauten finden"
+              "name": "Find Familiar"
             }
           ],
           "notes": [
-            "Kann ohne Materialkomponente als Magie-Aktion gewirkt werden, indem ein Zauberplatz oder eine Verwendung von Tiergestalt ausgegeben wird."
+            "Can be done as a magic action without material component by issuing a magic place or use of animal form."
           ]
         }
       ]
@@ -393,117 +393,117 @@
     "features": {
       "racial": [
         {
-          "name": "Gnomische Gerissenheit",
+          "name": "Gnomic cunning",
           "effects": [
-            "Vorteil auf INT-, WIS- und CHA-Rettungswürfe gegen Magie"
+            "Advantage on INT, WIS and CHA rescue throws against magic"
           ]
         },
         {
           "name": "Bessere Dunkelsicht",
-          "description": "36 m (Graustufen)"
+          "description": "36 m (grey stages)"
         },
         {
-          "name": "Stein Tarnung",
+          "name": "Stone camouflage",
           "effects": [
-            "Vorteil auf Heimlichkeit in felsigem Terrain"
+            "Advantage on secrecy in rocky terrain"
           ]
         }
       ],
       "class": [
         {
-          "name": "Zauberwirken",
-          "description": "Du bekommst alle Zauberplätze nach einer Langen Rast zurück. Nach jeder Langen Rast kannst du deine Zauber austauschen, außer deine immer vorbereiteten Zauber und Zaubertricks."
+          "name": "Spellcasting",
+          "description": "You get all the magic sites back after a long rest, and after each long rest you can exchange your spells, except for your always-prepared spells and magic tricks."
         },
         {
           "name": "Druidisch",
-          "description": "Du kannst Druidisch. Du hast „Mit Tieren sprechen“ immer vorbereitet. Mit Druidisch kannst du versteckte Nachrichten hinterlassen; andere Druiden können sie finden/lesen. Andere können eine Nachricht mit SG 15 Nachforschungen finden, aber ohne Magie nicht lesen."
+          "description": "You can find Druid. You've always prepared \"Talk to animals.\" With Druid you can leave hidden messages; other Druids can find/read them. Others can find a message with DC 15 research, but without magic, they can't read."
         },
         {
-          "name": "Ursprüngliche Ordnung: Magier",
+          "name": "Original Order: Magicians",
           "effects": [
-            "Zusätzlicher Druiden-Zaubertrick: „Gift versprühen“",
-            "+2 Bonus auf Arkane Kunde",
-            "+2 Bonus auf Naturkunde"
+            "Additional Druid Magic Trick: “Spraying Poison”",
+            "+2 Bonus on Arkane customer",
+            "+2 Bonus on natural history"
           ]
         },
         {
-          "name": "Tiergestalt",
-          "activation": "Bonusaktion",
+          "name": "Wild Shape",
+          "activation": "Bonus action",
           "uses": "2",
           "recovery": {
             "long_rest": true,
             "short_rest": 1
           },
-          "duration": "1 Stunde (oder bis erneute Nutzung / Auflösen als Bonusaktion / kampfunfähig / Tod)",
+          "duration": "1 hour (or until reuse / dissolving as a bonus action / incapacitated / death)",
           "limitations": [
-            "Du kannst 4 Bestienformen kennen.",
-            "Bestienformen: keine Fluggeschwindigkeit, maximal HG 1/4.",
-            "Formen können bei Langer Rast ausgetauscht werden."
+            "You can know 4 beast forms.",
+            "Beastforms: no flight speed, maximum HG 1/4.",
+            "Shapes can be replaced with long latching."
           ],
           "effects": [
-            "Du behältst Persönlichkeit, Erinnerungen und Sprachen.",
-            "Du erhältst 3 temporäre TP.",
-            "Du behältst TP, Trefferwürfel, INT/WIS/CHA, Klassenmerkmale, Übungen (Fertigkeiten/Rettungswürfe) und Übungsbonus; ansonsten nutzt du Werte/Übungen der Bestienform.",
-            "Getragene Gegenstände verschmelzen; gehaltene Gegenstände kannst du weiter verwenden, wenn die Bestie es kann.",
-            "Du kannst keine Zauber wirken, behältst aber Konzentration für bereits gewirkte Zauber."
+            "You retain personality, memories and languages.",
+            "You get 3 temporary TP.",
+            "You keep TP, Hit Cube, INT/WIS/CHA, Class Features, Exercises (Skills/Rescue Throws) and Practice Bonus; otherwise you use Beast Form Values/Exercises.",
+            "Carried items merge; held items can continue to be used if the beast can.",
+            "You cannot cast spells, but keep concentration for already cast spells."
           ]
         },
         {
           "name": "Wilder Vertrauter",
-          "activation": "Magie-Aktion",
-          "cost": "1 Zauberplatz ODER 1 Verwendung von Tiergestalt",
-          "effect": "Wirke „Vertrauten finden“ ohne Materialkomponente. Der Vertraute ist ein Feenwesen und besteht bis zur nächsten Langen Rast."
+          "activation": "Magic action",
+          "cost": "1 Magic Site OR 1 Use of Animal Form",
+          "effect": "The familiar is a fairy creature and persists until the next Long Rest."
         }
       ],
       "subclass": [
         {
-          "name": "Zirkel des Landes - Zauber (Sätze)",
-          "description": "Du erhältst einen Satz der folgenden Zauber vorbereitet. Du kannst den Satz bei jeder Langen Rast wechseln.",
+          "name": "Circle of the Land - Magic (Sentences)",
+          "description": "You will be prepared with one set of the following spells, and you can change the set at any long rest.",
           "spell_sets": [
             {
-              "name": "Gemäßigtes Land",
+              "name": "Temperate Country",
               "spells": {
-                "cantrip": "Schockgriff",
-                "level_1": "Schlaf",
-                "level_2": "Nebelschritt"
+                "cantrip": "Shocking Grasp",
+                "level_1": "sleep",
+                "level_2": "Misty Step"
               }
             },
             {
               "name": "Trockenes Land",
               "spells": {
-                "cantrip": "Feuerpfeil",
-                "level_1": "Brennende Hände",
-                "level_2": "Verschwimmen"
+                "cantrip": "Fire Bolt",
+                "level_1": "Burning Hands",
+                "level_2": "Blur"
               }
             },
             {
               "name": "Eisiges Land",
               "spells": {
-                "cantrip": "Kältestrahl",
-                "level_1": "Nebelwolke",
-                "level_2": "Person festhalten"
+                "cantrip": "Ray of Frost",
+                "level_1": "Fog Cloud",
+                "level_2": "Hold Person"
               }
             },
             {
               "name": "Tropisches Land",
               "spells": {
-                "cantrip": "Säurespritzer",
-                "level_1": "Strahl der Übelkeit",
-                "level_2": "Netz"
+                "cantrip": "Acid Splash",
+                "level_1": "Ray of Sickness",
+                "level_2": "Web"
               }
             }
           ],
           "always_prepared_spells": []
         },
         {
-          "name": "Hilfe des Landes",
-          "activation": "Magie-Aktion",
-          "cost": "1 Verwendung von Tiergestalt",
+          "name": "Aid from the country",
+          "activation": "Magic action",
+          "cost": "1 Use of animal shape",
           "range": 18,
-          "area": "3 m Sphäre",
+          "area": "3 m sphere",
           "effects": [
-            "Schaden: Jede Kreatur deiner Wahl in der Sphäre erhält 2d6 nekrotischen Schaden (halber Schaden bei erfolgreichem CON-Rettungswurf).",
-            "Heilung: Eine Kreatur deiner Wahl in der Sphäre wird um 2d6 TP geheilt."
+            "Damage: Every creature of your choice in the sphere receives 2d6 Necrotic damage (half damage in case of successful CON rescue throw).",
+            "Healing: A creature of your choice in the sphere will be 2d6 TP healed."
           ],
           "always_prepared_spells": []
         }
@@ -511,31 +511,31 @@
       "background": [
         {
           "name": "Rustikale Gastfreundschaft",
-          "description": "Du findest im einfachen Volk immer einen Platz zum Verstecken, Rasten oder Erholen (außer du hast dich als Gefahr präsentiert). Das einfache Volk beschützt dich vor Suchenden, sofern es nicht das eigene Leben riskieren muss."
+          "description": "You will always find a place in the common people to hide, rest or relax (unless you have presented yourself as a danger), and the common people will protect you from seekers unless they have to risk their own lives."
         }
       ],
       "talents_and_magic_items_text": [
         {
-          "name": "Zauberstab der Wälder",
-          "type": "Magischer Gegenstand (eingestimmt), Druidischer Fokus",
+          "name": "Magic Wand of the Forests",
+          "type": "Magical Object (tuned), Druid Focus",
           "effects": [
-            "Magische Waffe: +2 auf Angriffs- und Schadenswürfe (in der Waffenzeile bereits verrechnet).",
-            "+2 auf Zauberangriffswürfe, wenn du den Stab hältst."
+            "Magical weapon: +2 on attack and damage throws (already charged in the weapon line).",
+            "+2 on magic attack throws when holding the staff."
           ],
           "charges": {
             "max": 10,
-            "recharge": "Jeden Morgen erhält der Stab 1d6+4 der verbrauchten Aufladungen zurück.",
+            "recharge": "Every morning the staff receives 1d6+4 of the used charges back.",
             "spells_by_charge_cost": [
               {
-                "spell": "Spurloses Gehen",
+                "spell": "Pass without Trace",
                 "charge_cost": 0
               },
               {
-                "spell": "Mit Tieren sprechen",
+                "spell": "Speak with Animals",
                 "charge_cost": 1
               },
               {
-                "spell": "Tierfreundschaft",
+                "spell": "Animal Friendship",
                 "charge_cost": 1
               },
               {
@@ -543,27 +543,27 @@
                 "charge_cost": 2
               },
               {
-                "spell": "Tiere oder Pflanzen aufspüren",
+                "spell": "Locate Animals or Plants",
                 "charge_cost": 2
               },
               {
-                "spell": "Mit Pflanzen sprechen",
+                "spell": "Speak with Plants",
                 "charge_cost": 3
               },
               {
-                "spell": "Erwecken",
+                "spell": "Awaken",
                 "charge_cost": 5
               },
               {
-                "spell": "Dornenwand",
+                "spell": "Wall of Thorns",
                 "charge_cost": 6
               }
             ],
             "tree_form": {
               "name": "Baumform",
-              "activation": "Aktion",
+              "activation": "Action",
               "charge_cost": 1,
-              "effect": "Pflanze den Stab in den Boden: Er wird zu einem Baum (18 m hoch; Stamm 1,5 m; Krone bis 6 m). Umkehrbar per Berührung + Aktion + Befehlswort. Kreaturen im Baum fallen beim Zurückverwandeln zu Boden."
+              "effect": "Plant the rod in the ground: it becomes a tree (18m high; trunk 1.5m; crown to 6m). Reversible by touch + action + command word. Creatures in the tree fall to the ground when they turn back."
             }
           }
         }
@@ -583,7 +583,7 @@
       },
       "items": [
         {
-          "name": "Kurzbogen",
+          "name": "Shortbow",
           "quantity": 1,
           "weight": 1,
           "item_ref": {
@@ -601,7 +601,7 @@
           }
         },
         {
-          "name": "Schild (RK +2, wenn gehalten)",
+          "name": "Sign (RK +2 if held)",
           "quantity": 1,
           "weight": 3,
           "item_ref": {
@@ -610,7 +610,7 @@
           }
         },
         {
-          "name": "Lederrüstung (Leicht, RK = 11 + DEX-Modifikator)",
+          "name": "Leather armour (lightweight, RK = 11 + DEX modifier)",
           "quantity": 1,
           "weight": 5,
           "item_ref": {
@@ -619,7 +619,7 @@
           }
         },
         {
-          "name": "Gewöhnliche Kleidung",
+          "name": "Traveler's Clothes",
           "quantity": 1,
           "weight": 1.5,
           "item_ref": {
@@ -628,7 +628,7 @@
           }
         },
         {
-          "name": "Gewöhnlicher Heiltrank (2d4+2 TP)",
+          "name": "Ordinary healing drink ()2d4+2 TP",
           "quantity": 5,
           "weight": 2,
           "item_ref": {
@@ -637,12 +637,12 @@
           }
         },
         {
-          "name": "Halskette mit einem Smaragd",
+          "name": "Necklace with an Emerald",
           "quantity": 1,
           "weight": 0.5
         },
         {
-          "name": "Kräuterkundeausrüstung",
+          "name": "Herbalism Kit",
           "quantity": 1,
           "weight": 1.5,
           "item_ref": {
@@ -665,12 +665,12 @@
               }
             },
             {
-              "name": "Kochutensilien",
+              "name": "Cook's Utensils",
               "quantity": 1,
               "weight": 4
             },
             {
-              "name": "Öl",
+              "name": "Oil",
               "quantity": 2,
               "weight": 1,
               "item_ref": {
@@ -684,7 +684,7 @@
               "weight": 2.5
             },
             {
-              "name": "Zunderkästchen",
+              "name": "Tinderbox",
               "quantity": 1,
               "weight": 0.5,
               "item_ref": {
@@ -702,7 +702,7 @@
               }
             },
             {
-              "name": "Schlafsack",
+              "name": "Bedroll",
               "quantity": 1,
               "weight": 3.5,
               "item_ref": {
@@ -719,24 +719,24 @@
       ],
       "attunedagic_items_listed": [
         {
-          "name": "Zauberstab der Wälder (Druidischer Fokus)",
+          "name": "Magic Wand of the Forests (Druidian Focus)",
           "quantity": 1
         }
       ]
     },
     "wild_shape_forms_listed": [
       {
-        "name": "Oktopus"
+        "name": "Octopus"
       },
       {
-        "name": "Elch"
+        "name": "Elk"
       },
       {
-        "name": "Katze"
+        "name": "Cat"
       },
       {
-        "name": "Sumpfadder",
-        "size": "Klein",
+        "name": "Swamp Adder",
+        "size": "Small",
         "type": "beast",
         "alignment": "gessinnungslos",
         "armor_class": 13,
@@ -777,19 +777,19 @@
         },
         "challenge_rating": "1/4 (50 XP)",
         "traits": [
-          "Sumpf-Tarnung: Die Sumpfadder hat Vorteil auf Geschicklichkeits (Heimlichkeit) Würfe, solange sie sich im Sumpf befindet."
+          "Swamp camouflage: The swamp vein has an advantage on skill (secrecy) throws as long as it is in the swamp."
         ],
         "actions": [
-          "Biss: Nahkampfwaffenangriff +5, Reichweite 1,5 m, ein Ziel. Treffer: 1 Stichschaden, und das Ziel muss einen Konstitutions-Rettungswurf DC 11 bestehen oder vergiftet werden. Solange vergiftet, ist das Ziel gelähmt und erleidet zu Beginn jedes seiner Züge 3 (1d6) Giftschaden. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen, um den Effekt bei einem Erfolg zu beenden."
+          "Bite. Melee Weapon Attack: +5 to hit, reach 1.5 m, one target. Hit: 1 Piercing damage, and the target must succeed on a DC 11 Constitution saving throw or be Poisoned. While Poisoned, the target is Paralyzed and takes 3 (1d6) Poison damage at the start of each of its turns. It can repeat the save at the end of each of its turns, ending the effect on a success."
         ]
       }
     ],
     "personality": {
       "traits": [
-        "Als Veganerin beschützt du alle Tiere."
+        "As a vegan, you protect all animals."
       ],
       "ideals": [
-        "Du beschützt alle Tiere, die es nicht selbst können."
+        "You protect all animals that can’t do it yourself."
       ],
       "motivation": [],
       "flaws": []

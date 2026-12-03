@@ -1,18 +1,69 @@
 {
   "id": "tierfreundschaft",
-  "name": "Tierfreundschaft",
+  "name": "Animal Friendship",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (etwas zu Essen)",
-  "duration": "24 h",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a morsel of food)",
+  "duration": "24 hours",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Druide",
-    "Waldläufer"
+    "Bard",
+    "Druid",
+    "Ranger"
   ],
-  "text": "Du überzeugst ein Tier, dass du freundlich ihm gegenüber bist.\nWähle ein Tier in Reichweite, das du sehen kannst und das dich sehen und hören kann.\nEs schlägt fehl, wenn der INT-Wert des Tieres größer als 3 ist.\nDas Tier muss einen WIS-Rettungswurf machen oder es wird für die Wirkungsdauer von dir bezaubert.\nWenn du oder einer deiner Begleiter das Ziel verletzt, endet der Zauber.\n\nAuf höheren Level gewirkt: pro Level 1 zusätzliches Tier"
+  "text": "Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. If you or one of your allies deals damage to the target, the spell ends.\n\nUsing a Higher-Level Spell Slot. You can target one additional Beast for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 239,
+  "aliases": [
+    "Tierfreundschaft"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "charmed",
+      "operation": "apply",
+      "text": "The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. You can target one additional Beast for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed",
+    "scaling"
+  ]
 }

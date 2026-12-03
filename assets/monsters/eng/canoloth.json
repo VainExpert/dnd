@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 120,
-    "formula": ""
+    "formula": "16d8 + 48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 18,
     "dex": 10,
@@ -58,6 +60,39 @@
       "text": "The canoloth can't be surprised while it isn't incapacitated."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The canoloth makes two attacks: one with its tongue or its bite and one with its claws."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 25 (6d6 + 4) piercing damage."
+    },
+    {
+      "name": "Claws",
+      "type": "special",
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15 (2d10 + 4) slashing damage."
+    },
+    {
+      "name": "Tongue",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +7 to hit, range 30 ft., one target. Hit: 17 (2d12 + 4) piercing damage. If the target is Medium or smaller, it is grappled (escape DC 15), pulled up to 30 feet toward the canoloth, and is restrained until the grapple ends. The canoloth can grapple one target at a time with its tongue."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 247,
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., truesight 120 ft., passive Perception 19",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

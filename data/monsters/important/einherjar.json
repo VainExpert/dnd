@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 119,
-    "formula": ""
+    "formula": "14d8 + 56"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 16,
@@ -58,7 +60,15 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The einherjar's innate spellcasting ability is Wisdom (spell save DC 13). It can innately cast the following spells, requiring no material components:"
+      "text": "The einherjar's innate spellcasting ability is Wisdom (spell save DC 13). It can innately cast the following spells, requiring no material components:",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "At will",
@@ -78,13 +88,54 @@
     {
       "name": "Asgardian Battleaxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 15 (2d8 + 6) slashing damage when used one handed or 17 (2d10 + 6) when used two-handed."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 15 (2d8 + 6) slashing damage when used one handed or 17 (2d10 + 6) when used two-handed.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d8+6",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Handaxe",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 7 (1d6 + 4) slashing damage."
+      "text": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 7 (1d6 + 4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chain mail and shield",
+  "senses": "darkvision 60 ft., truesight 60 ft., passive Perception 15",
+  "damage_resistances": [
+    "piercing weapons that are nonmagical"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Pegasus",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 235,
   "size": "Large",
   "type": {
     "type": "celestial",
@@ -12,11 +16,16 @@
   },
   "alignment": "chaotic good",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 59,
-    "formula": ""
+    "formula": "7d10 + 21"
   },
   "speed": {
+    "walk": 60,
     "fly": 90
   },
   "abilities": {
@@ -36,6 +45,7 @@
     "Elvish",
     "and Sylvan but can't speak"
   ],
+  "senses": "Passive Perception 16",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -45,9 +55,19 @@
   "actions": [
     {
       "name": "Hooves",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 7 (1d6 + 4) Bludgeoning damage plus 5 (2d4) Radiant damage."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 4,
+    "con": 5,
+    "wis": 4,
+    "cha": 3
+  },
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Planar, Upper"
+  ]
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Amphipteren",
-  "size": "Mittelgroß",
+  "name": "Amphiptere",
+  "size": "Medium",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 15,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d8 + 24"
   },
   "speed": {
+    "walk": 20,
     "climb": 20,
     "fly": 60,
     "swim": 20
@@ -42,30 +43,36 @@
   },
   "traits": [
     {
-      "name": "Vorbeiflug",
-      "text": "Der Amphipter löst keinen Gelegenheitsangriff aus, wenn er sich aus der Reichweite eines Gegners fliegt."
+      "name": "Flyby",
+      "text": "The amphiptere doesn't provoke an opportunity attack when it flies out of an enemy's reach."
     },
     {
-      "name": "Schwarmverhalten",
-      "text": "Bis zu zwei Amphipteren können sich gleichzeitig denselben Platz teilen. Ein Amphipter erhält einen Vorteil bei Nahkampfangriffswürfen, wenn er sich seinen Platz mit einem anderen Amphipter teilt, der nicht handlungsunfähig ist."
+      "name": "Swarming",
+      "text": "Up to two amphipteres can share the same space at the same time. The amphiptere has advantage on melee attack rolls if it is sharing its space with another amphiptere that isn't incapacitated."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Amphiptere führt einen Bissangriff und einen Stachelangriff aus."
+      "text": "The amphiptere makes one bite attack and one stinger attack."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , eine Kreatur. Treffer: 7 (1d6 + 4) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 7 (1d6 + 4) piercing damage."
     },
     {
       "name": "Stinger",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf den Treffer, Reichweite5 ft: 0 m, eine Kreatur. Treffer: 7 (1d6 + 4) Durchbohrungsschaden plus 10 (3d6) Giftschaden; das Ziel muss einen erfolgreichenDC 13Konstitutions-Rettungswurf bestehen oder wird für 1 Stunde vergiftet."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 7 (1d6 + 4) piercing damage plus 10 (3d6) poison damage, and the target must make a successful DC 13 Constitution saving throw or be poisoned for 1 hour."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 10 ft., passive Perception 15",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/amphiptere",
+  "aliases": [
+    "Amphipteren"
+  ]
 }

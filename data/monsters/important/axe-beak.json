@@ -1,22 +1,32 @@
 {
-  "name": "Axt-Schnabel",
-  "size": "Groß",
+  "name": "Axe Beak",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 24,
+  "size": "Large",
   "type": {
-    "type": "beast",
+    "type": "monstrosity",
     "tags": [
       "large",
-      "beast",
+      "monstrosity",
       "cr1/4",
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 19,
-    "formula": ""
+    "formula": "3d10 + 3"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 14,
     "dex": 12,
@@ -27,6 +37,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -35,10 +46,34 @@
   "traits": [],
   "actions": [
     {
-      "name": "Schnäbel",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d8 + 2) Schnittschaden."
+      "name": "Beak",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Arctic",
+    "Grassland",
+    "Hill"
+  ],
+  "aliases": [
+    "Axt-Schnabel"
+  ]
 }

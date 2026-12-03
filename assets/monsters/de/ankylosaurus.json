@@ -1,22 +1,33 @@
 {
   "name": "Ankylosaurus",
-  "size": "Riesig",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 348,
+  "size": "Huge",
   "type": {
     "type": "beast",
     "tags": [
       "huge",
       "beast",
       "cr3",
-      "monster-manual"
+      "monster-manual",
+      "dinosaur"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 15,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 68,
-    "formula": ""
+    "formula": "8d12 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 11,
@@ -27,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 11",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -35,10 +47,18 @@
   "traits": [],
   "actions": [
     {
-      "name": "Schwanz",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 18 (4d6 + 4) Bludgeoning-Schaden. Ist das Ziel eine Kreatur, muss sie einenDC 14Stärke-Rettungswurf bestehen, sonst wird sie zu Boden geworfen."
+      "name": "Multiattack",
+      "text": "The ankylosaurus makes two Tail attacks."
+    },
+    {
+      "name": "Tail",
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 6
+  },
+  "habitat": [
+    "Grassland"
+  ]
 }

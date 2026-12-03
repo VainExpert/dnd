@@ -1,6 +1,6 @@
 {
-  "name": "Schwarzes Skelett",
-  "size": "Mittelgroß",
+  "name": "Black Skeleton",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
   "hp": {
     "average": 71,
-    "formula": ""
+    "formula": "13d8 + 13"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 11,
     "dex": 19,
@@ -34,30 +36,85 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
-      "name": "Meister des Kurzschwerts",
-      "text": "Schwarze Skelette erhalten Verteidigungsboni (+2 auf\nRK) und Boni auf Angriffe (+2 auf Treffer), wenn sie zwei Kurzschwerter führen\n(in den Werten enthalten)."
+      "name": "Shortsword Masters",
+      "text": "Black skeletons gain defensive bonuses (+2 to\nAC) and bonuses to attack (+2 to hit) when wielding two shortswords\n(included in the statistics)."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das schwarze Skelett führt zwei Klauenangriffe oder zwei\nKurzschwertangriffe aus."
+      "text": "The black skeleton makes two claw attacks or two\nshortsword attacks."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffen, Reichweite 1,5 m., ein Ziel. Treffer: 8\n(1d8 + 4) Schnittschaden, und der Stärke-Wert des Ziels wird\num 1d4. verringert. Das Ziel stirbt, wenn seine Stärke dadurch auf 0 sinkt. Andernfalls\nhält die Verringerung so lange an, bis das Ziel eine kurze oder lange Erholung absolviert hat."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8\n(1d8 + 4) slashing damage, and the target’s Strength score is reduced\nby 1d4. The target dies if this reduces its strength to 0. Otherwise, the\nreduction lasts until the target finishes a short or long rest.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Kurzschwert",
+      "name": "Shortsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite 1,5 m., ein Ziel.\nTreffer: 11 (2d6 + 4) Durchdringungsschaden, und der Stärke-Wert des Ziels wird\num 1d4. verringert. Das Ziel stirbt, wenn seine Stärke dadurch auf 0 sinkt. Andernfalls\nhält die Verringerung so lange an, bis das Ziel eine kurze oder lange Erholung absolviert hat"
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target.\nHit: 11 (2d6 + 4) piercing damage, and the target’s Strength score is\nreduced by 1d4. The target dies if this reduces its strength to 0. Otherwise,\nthe reduction lasts until the target finishes a short or long rest",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chain shirt",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_vulnerabilities": [
+    "bludgeoning, radiant"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/black-skeleton",
+  "aliases": [
+    "Schwarzes Skelett"
+  ]
 }

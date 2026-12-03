@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 28,
-    "formula": ""
+    "formula": "8d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 18,
@@ -63,13 +65,78 @@
     {
       "name": "Straight Razor",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) slashing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+4",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Unclean Cut",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature that is grappled by the vile barber, incapacitated, or restrained. Hit: 6 (1d4 + 4) slashing damage plus 7 (2d6) necrotic damage. The creature and all its allies who see this attack must make successful DC 15 Wisdom saving throws or become frightened for 1d4 rounds."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature that is grappled by the vile barber, incapacitated, or restrained. Hit: 6 (1d4 + 4) slashing damage plus 7 (2d6) necrotic damage. The creature and all its allies who see this attack must make successful DC 15 Wisdom saving throws or become frightened for 1d4 rounds.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+4",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "60 ft., passive Perception 9",
+  "condition_immunities": [
+    "frightened"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered or made of cold iron"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Nimble Escape",
+      "text": "The vile barber takes the Disengage or Hide action."
+    },
+    {
+      "name": "Pilfer",
+      "text": "The vile barber takes the Use an Object action or makes a Dexterity (Sleight of Hand) check."
+    },
+    {
+      "name": "Shadow Step",
+      "text": "The vile barber magically teleports from an area of dim light or darkness it currently occupies, along with any equipment it is wearing or carrying, up to 80 feet to any other area of dim light or darkness it can see. The barber then has advantage on the first melee attack it makes before the end of the turn."
+    }
+  ]
 }

@@ -1,17 +1,17 @@
 {
   "id": "staub-des-niesens-und-erstickens",
   "type": "item",
-  "name": "Staub des Niesens und Erstickens",
+  "name": "Dust of Sneezing and Choking",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wondrous-item",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 250,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,11 +40,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieses Pulver wird in einem kleinen Behälter aufbewahrt und ähnelt feinem Sand. Es ähnelt dem Staub des Verschwindens, und der Zauber Identifizieren enthüllt das Pulver als solchen. Der Behälter enthält ausreichend Pulver für einen Einsatz. Du kannst als Aktion eine Handvoll des Pulvers in die Luft werfen. Du und jede atmende Kreatur im Abstand von bis zu 9 m von dir müsst einen SG-15 CON-Rettungswurf bestehen. Anderenfalls kann die betroffene Kreatur beziehungsweise der betroffene Charakter nicht atmen und niest unkontrollierbar. Auf diese Weise betroffene Kreaturen sind kampfunfähig und beginnen zu ersticken. Solange sie bei Bewusstsein ist, kann eine Kreatur den Rettungswurf am Ende jedes ihrer Züge wiederholen. Bei einem Erfolg endet der Effekt. Der Zauber Schwache Genesung kann den Effekt ebenfalls beenden.",
+  "text": "Found in a small container, this powder resembles Dust of Disappearance, and Identify reveals it to be such. There is enough of it for one use.\n\nAs a Utilize action, you can throw the dust into the air, forcing yourself and every creature in a 30-foot Emanation originating from you to make a DC 15 Constitution saving throw. Constructs, Elementals, Oozes, Plants, and Undead succeed on the save automatically.\n\nOn a failed save, a creature begins sneezing uncontrollably; it has the Incapacitated condition and is suffocating. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success. The effect also ends on any creature targeted by a Lesser Restoration spell.",
   "tags": [
-    "magisch",
-    "staub",
-    "aktion",
-    "kampfunfähig"
+    "wondrous-item",
+    "save-con",
+    "magic",
+    "Dust",
+    "action",
+    "incapacitated"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 255,
+  "aliases": [
+    "Staub des Niesens und Erstickens"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "save-con"
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Blutgolem",
-  "size": "Groß",
+  "name": "Blood Golem",
+  "size": "Large",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 102,
-    "formula": ""
+    "formula": "12d10 + 36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 14,
     "dex": 19,
@@ -31,62 +33,75 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
-      "name": "Amorph",
-      "text": "Der Blutgolem kann sich durch einen Raum bewegen, der genauso schmal wie\n1 inchbreit ist, ohne sich hindurchzwängen zu müssen."
+      "name": "Amorphous",
+      "text": "The blood golem can move through a space as narrow as\n1 inch wide without squeezing."
     },
     {
       "name": "Berserk",
-      "text": "Wenn der Blutgolem seinen Zug mit 40 oder\nweniger Trefferpunkten beginnt, würfle einen W6. Bei einer 6 gerät der Golem in Raserei. In jedem seiner Züge, während er\nin Raserei ist, greift der Golem die nächstgelegene Kreatur an, die er sehen kann. Befindet sich keine Kreatur\nin ausreichender Nähe, um sie anzugreifen, greift der Golem einen Gegenstand an, wobei\ner Gegenstände bevorzugt, die kleiner sind als er selbst. Sobald der Blutgolem\ndurchdreht, bleibt er in diesem Zustand, bis er zerstört wird oder alle seine Trefferpunkte\nzurückgewinnt.\n\nDer Schöpfer des Golems kann, sofern er sich60 feetin  Reichweite des durchgedrehten Golems befindet, versuchen,\nihn zu beruhigen, indem er mit fester und überzeugender Stimme spricht. Der Golem muss\nseinen Schöpfer hören können, der eine Aktion ausführen muss, um einenDC 15  Charisma\n(Überzeugungs-)Wurf durchzuführen. Gelingt der Wurf, hört der Golem auf, Amok zu laufen.\nErleidet er Schaden, während er noch 40 Trefferpunkte oder weniger hat, könnte der Golem\nerneut Amok laufen."
+      "text": "When the blood golem starts its turn with 40 hit points or\nfewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while\nberserk, the golem attacks the nearest creature it can see. If no creature\nis near enough to move to and attack, the golem attacks an object, with\npreference for an object smaller than itself. Once the blood golem goes\nberserk, it continues to do so until it is destroyed or regains all its hit\npoints.\n\nThe golem’s creator, if within 60 feet of the berserk golem, can try\nto calm it by speaking firmly and persuasively. The golem must be able\nto hear its creator, who must take an action to make a DC 15 Charisma\n(Persuasion) check. If the check succeeds, the golem ceases being berserk.\nIf it takes damage while still at 40 hit points or fewer, the golem might go\nberserk again."
     },
     {
-      "name": "Blut tropft",
-      "text": "Der Blutgolem nimmt seinen gesamten Platz ein. Andere Kreaturen\nkönnen diesen Platz betreten, doch eine Kreatur, die dies tut, ist dem\n„Verschlingen“ des Blutgolems ausgesetzt und erhält Nachteil auf ihren Rettungswurf.\n\nKreaturen im Inneren des Blutgolems sind nicht sichtbar und genießen vollständige Deckung.\nEine Kreatur innerhalb5 feet  des Blutgolems kann eine Aktion ausführen, um\neine Kreatur oder einen Gegenstand aus dem Würfel zu ziehen. Dazu ist ein erfolgreicherDC\n12  Stärke-Check erforderlich, und die Kreatur, die den Versuch unternimmt, erleidet 10 (3d6)\nnekrotischen Schaden.\n\nDer Blutgolem kann jeweils nur eine große Kreatur oder bis zu vier mittlere\noder kleinere Kreaturen in sich aufnehmen."
+      "name": "Blood Ooze",
+      "text": "The blood golem takes up its entire space. Other creatures\ncan enter the space, but a creature that does so is subjected to the blood\ngolem’s Engulf and has disadvantage on the saving throw.\n\nCreatures inside the blood golem can’t be seen and have total cover.\nA creature within 5 feet of the blood golem can take an action to pull\na creature or object out of the cube. Doing so requires a successful DC\n12 Strength check, and the creature making the attempt takes 10 (3d6)\nnecrotic damage.\n\nThe blood golem can hold only one Large creature or up to four Medium\nor smaller creatures inside it at a time."
     },
     {
-      "name": "Blutgefühl",
-      "text": "Der Blutgolem kann die Anwesenheit von\nBlut in Lebewesen in einer Entfernung von bis zu1 mile  metern magisch wahrnehmen. Er kennt die ungefähre Richtung,\nin der sie sich befinden, jedoch nicht ihre genaue Position."
+      "name": "Blood Sense",
+      "text": "The blood golem can magically sense the presence of\nblood in living creatures up to 1 mile away. It knows the general direction\nthey’re in but not their exact locations."
     },
     {
-      "name": "Blutspritzer",
-      "text": "Jedes Mal, wenn der Golem im Kampf getroffen wird, spritzt eine Blutfontäne\naus seinem Körper. Alle Kreaturen im Umkreis10 feetvon  des Golems müssen\neinenDC 15  Geschicklichkeits-Rettungswurf bestehen, sonst sind sie bis zum Ende\ndes nächsten Zuges der Kreatur geblendet."
+      "name": "Blood Splatter",
+      "text": "Any time the golem is hit in combat, a gout of blood\nerupts from its body. All creatures within 10 feet of the golem must\nsucceed on a DC 15 Dexterity saving throw or be blinded until the end of\nthe creature’s next turn."
     },
     {
-      "name": "Unveränderliche Form",
-      "text": "Der Golem ist immun gegen alle Zauber und Effekte, die\nseine Gestalt verändern würden."
+      "name": "Immutable Form",
+      "text": "The golem is immune to any spell or effect that\nwould alter its form."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Golem hat einen Vorteil bei Rettungswürfen gegen\nZauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The golem has advantage on saving throws against\nspells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Golems sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The golem’s weapon attacks are magical."
     },
     {
       "name": "Split",
-      "text": "Wenn ein Blutgolem die maximale Trefferpunktzahl für seine Trefferwürfel\nerreicht, teilt er sich in zwei identische Golems. Jeder Golem verfügt über\ndie Hälfte der maximalen Trefferpunktzahl des ursprünglichen Golems. Neue Golems sind eine\nGröße kleiner als der ursprüngliche Golem."
+      "text": "When a blood golem reaches its maximum hit points for its Hit\nDice, it splits into two identical golems. Each golem has hit points equal\nto half the maximum hit points of the original golem. New golems are one\nsize smaller than the original golem."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Golem führt zwei Schlagangriffe aus."
+      "text": "The golem makes two slam attacks."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite10 ft\n., ein Ziel. Treffer:\n13 (2d8 + 4\n) Bludgeoning-Schaden, und das Ziel muss einenDC 15\nKonstitutions-Rettungswurf durchführen. Bei einem misslungenen Rettungswurf erleidet das Ziel 22 (4d8 +\n4\n) Bludgeoning-Schaden plus 14 (3d6 + 4\n) nekrotischen Schaden; seine maximalen Trefferpunkte\nwerden um den Wert des nekrotischen Schadens verringert, und der\nBlutgolem erhält Trefferpunkte in Höhe dieses Wertes zurück. Die Verringerung der\nmaximalen Trefferpunkte des Ziels hält an, bis das Ziel eine lange Ruhepause beendet hat. Das\nZiel stirbt, wenn dadurch seine maximalen Trefferpunkte auf 0 sinken."
+      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit:\n13 (2d8 + 4) bludgeoning damage, and the target must make a DC 15\nConstitution saving throw. On a failed save, the target takes 22 (4d8 +\n4) bludgeoning damage plus 14 (3d6 + 4) necrotic damage; its hit point\nmaximum is reduced by the amount equal to the necrotic damage, and the\nblood golem regains hit points equal to that amount. The reduction in the\ntarget’s hit point maximum lasts until the target finishes a long rest. The\ntarget dies if this reduces its hit point maximum to 0."
     },
     {
-      "name": "Verschlingen",
+      "name": "Engulf",
       "type": "special",
-      "text": "Der Blutgolem bewegt sich um seine Bewegungsreichweite vorwärts. Dabei kann er\ndie Felder von Kreaturen der Größe „Groß“ oder kleiner betreten. Immer wenn der Blutgolem\ndas Feld einer Kreatur betritt, muss diese einenDC 12Geschicklichkeits-Rettungswurf durchführen.\n\nBei einem erfolgreichen Rettungswurf kann die Kreatur wählen, ob sie\nvom Blutgolem zurück oder zur Seite5 feet gestoßen werden möchte. Eine Kreatur, die sich dagegen entscheidet, gestoßen zu werden,\nerleidet die Folgen eines misslungenen Rettungswurfs.\n\nBei einem misslungenen Rettungswurf betritt der Blutgolem das Feld der Kreatur, und die\nKreatur erleidet 10 (3d6) nekrotischen Schaden und wird verschlungen. Die verschlungene\nKreatur kann nicht atmen, ist gefesselt und erleidet zu\nBeginn jedes Zuges des Blutgolems 21 (6d6) nekrotischen Schaden. Wenn sich der Blutgolem bewegt,\nbewegt sich die verschlungene Kreatur mit ihm.\n\nEine verschlungene Kreatur kann versuchen zu entkommen, indem sie eine Aktion verwendet, um einen\nDC 12Stärke-Check durchzuführen. Bei Erfolg entkommt die Kreatur und begibt sich auf ein\nFeld ihrer Wahl innerhalb5 feetvon  vom Blutgolem."
+      "text": "The blood golem moves up to its speed. While doing so, it can\nenter Large or smaller creatures’ spaces. Whenever the blood golem enters\na creature’s space, the creature must make a DC 12 Dexterity saving throw.\n\nOn a successful save, the creature can choose to be pushed 5 feet back\nor to the side of the blood golem. A creature that chooses not to be pushed\nsuffers the consequences of a failed saving throw.\n\nOn a failed save, the blood golem enters the creature’s space, and the\ncreature takes 10 (3d6) necrotic damage and is engulfed. The engulfed\ncreature can’t breathe, is restrained, and takes 21 (6d6) necrotic damage at\nthe start of each of the blood golem’s turns. When the blood golem moves,\nthe engulfed creature moves with it.\n\nAn engulfed creature can try to escape by taking an action to make a\nDC 12 Strength check. On a success, the creature escapes and enters a\nspace of its choice within 5 feet of the blood golem."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, poison, psychic; bludgeoning, piercing, and slashing from nonmagical weapons that aren’t adamantine"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blood_golem",
+  "aliases": [
+    "Blutgolem"
+  ]
 }

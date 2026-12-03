@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 31,
-    "formula": ""
+    "formula": "9d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -39,7 +41,21 @@
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The shaman is a 3rd-level spellcaster.\nHis spellcasting ability is Intelligence (spell save DC\n12, +4 to hit with spell attacks). He has the\nfollowing Wizard spells prepared:\n\n* Cantrips (at will): <i>fire bolt, minor illusion</i>\n\n* 1st level (4 slots): <i>color spray, grease, mage armor</i>\n\n* 2nd level (2 slots): <i>blindness/deafness, enlarge/reduce</i>"
+      "text": "The shaman is a 3rd-level spellcaster.\nHis spellcasting ability is Intelligence (spell save DC\n12, +4 to hit with spell attacks). He has the\nfollowing Wizard spells prepared:\n\n* Cantrips (at will): <i>fire bolt, minor illusion</i>\n\n* 1st level (4 slots): <i>color spray, grease, mage armor</i>\n\n* 2nd level (2 slots): <i>blindness/deafness, enlarge/reduce</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -51,8 +67,27 @@
     {
       "name": "Scimitar",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5\nft., one target. Hit: 5 (1d6 + 2) slashing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5\nft., one target. Hit: 5 (1d6 + 2) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10"
 }

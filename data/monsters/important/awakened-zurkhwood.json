@@ -1,6 +1,6 @@
 {
-  "name": "Das erwachte Zurkhwood",
-  "size": "Riesig",
+  "name": "Awakened Zurkhwood",
+  "size": "Huge",
   "type": {
     "type": "plant",
     "tags": [
@@ -10,13 +10,15 @@
       "out-of-the-abyss"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 13,
   "hp": {
     "average": 59,
-    "formula": ""
+    "formula": "7d12+14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 19,
     "dex": 6,
@@ -36,20 +38,50 @@
   },
   "traits": [
     {
-      "name": "Schein",
-      "text": "Solange der Baum sich nicht bewegt, ist er von einem gewöhnlichen Zorkholzpilz nicht zu unterscheiden."
+      "name": "False Appearance",
+      "text": "While the tree remains motionless, it is indistinguishable from a normal zurkhwood mushroom."
     },
     {
-      "name": "Stumm",
-      "text": "Wenn das erweckte Zurkhholz von einem Mykoniden-Herrscher erschaffen wurde, kann es nicht sprechen."
+      "name": "Mute",
+      "text": "If the awakened zurkhwood was created by a myconid sovereign, it can't speak."
     }
   ],
   "actions": [
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffer, Reichweite10 ft: , ein Ziel. Treffer: 14 (3d6 + 4) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 14 (3d6 + 4) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d6+4",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft.",
+  "damage_resistances": [
+    "bludgeoning, piercing"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/awakened-zurkhwood",
+  "aliases": [
+    "Das erwachte Zurkhwood"
+  ]
 }

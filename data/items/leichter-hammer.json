@@ -1,21 +1,21 @@
 {
   "id": "leichter-hammer",
   "type": "item",
-  "name": "Leichter Hammer",
+  "name": "Light Hammer",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 1,
@@ -23,9 +23,20 @@
   },
   "price": {
     "amount": 2,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d4",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "light",
+      "thrown"
+    ],
+    "range": "20/60",
+    "mastery": [
+      "Nick"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,15 +52,32 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "wucht",
-    "einfach",
-    "nahkampf",
-    "leicht",
-    "geworfen",
-    "reichweite",
-    "kerben"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "light",
+    "thrown",
+    "damage-bludgeoning",
+    "adventuring",
+    "combat",
+    "bludgeoning",
+    "simple",
+    "melee",
+    "Disposaled",
+    "Range",
+    "Notches"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Leichter Hammer"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "thrown",
+    "damage-bludgeoning"
   ]
 }

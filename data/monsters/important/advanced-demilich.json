@@ -1,6 +1,6 @@
 {
-  "name": "Fortgeschrittene Demilich",
-  "size": "Winzig",
+  "name": "Advanced Demilich",
+  "size": "Tiny",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 21,
   "hp": {
     "average": 172,
-    "formula": ""
+    "formula": "23d4 + 115"
   },
   "speed": {
+    "walk": 0,
     "fly": 30
   },
   "abilities": {
@@ -35,41 +36,149 @@
   },
   "languages": [
     "All",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "24",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 62000
   },
   "traits": [
     {
-      "name": "Nichtigerklärung",
-      "text": "Wenn der Demi-Lich einem Effekt ausgesetzt ist, der es ihm ermöglicht,\neinen Rettungswurf durchzuführen, um nur den halben Schaden zu erleiden, erleidet er stattdessen keinen Schaden,\nwenn der Rettungswurf gelingt, und nur den halben Schaden, wenn er misslingt."
+      "name": "Annulment",
+      "text": "If the demi-lich is subjected to an effect that allows it to\nmake a saving throw to take only half damage, it instead takes no damage\nif it succeeds on the saving throw, and only half damage if it fails."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Demi-Lich einen Rettungswurf verfehlt,\nkann er stattdessen beschließen, ihn zu bestehen."
+      "name": "Legendary Resistance (3/day)",
+      "text": "If the demi-lich fails a saving throw, it\ncan choose to succeed instead."
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Der Demi-Lich ist ein Zauberwirker der Stufe 18. Seine\nZauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 21, +13\nauf Treffer bei Zauberangriffen). Er hat die folgenden Zauber\nvorbereitet:\n\nCantrips (beliebig oft): Magische Hand, Kleiner Zauber, Froststrahl\n\n* 1. Stufe (4 Plätze): Magie entdecken, Magischer Geschoss, Schild, Donnerwelle\n\n* 2. Stufe (3 Plätze): Säurepfeil, Gedanken lesen, Unsichtbarkeit, Spiegelbild\n\n* 3. Stufe (3 Plätze): Tote beleben, Gegenzauber, Magie bannen, Feuerball\n\n* 4. Stufe (3 Plätze): Verwüstung, Dimensionspforte\n\n* 5. Stufe (3 Plätze): Wolkenkill, Hellsehen\n\n* 6. Stufe (1 Platz): Zersetzen, Kugel der Unverwundbarkeit\n\n* 7. Stufe (1 Platz): Finger des Todes, Ebenenwechsel\n\n* 8. Stufe (1 Platz): Monster beherrschen, Machtwort: Betäuben\n\n* 9. Stufe (1 Platz): Machtwort: Töten"
+      "name": "Spellcasting",
+      "text": "The demi-lich is an 18th level spellcaster. Its\nspellcasting ability is Intelligence (spell save DC 21, +13\nto hit with spell attacks). It has the following spells\nprepared:\n\nCantrips (at will): <i>mage hand, prestidigitation, ray of frost</i>\n\n* 1st level (4 slots): <i>detect magic, magic missile, shield, thunderwave</i>\n\n* 2nd level (3 slots): <i>acid arrow, detect thoughts, invisibility, mirror\nimage</i>\n\n* 3rd level (3 slots): <i>animate dead, counterspell, dispel magic, fireball</i>\n\n* 4th level (3 slots): <i>blight, dimension door</i>\n\n* 5th level (3 slots): <i>cloudkill, scrying</i>\n\n* 6th level (1 slot): <i>disintegrate, globe of invulnerability</i>\n\n* 7th level (1 slot): <i>finger of death, plane shift</i>\n\n* 8th level (1 slot): <i>dominate monster, power word stun</i>\n\n* 9th level (1 slot): <i>power word kill</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 21,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 13,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Immunität aktivieren",
-      "text": "Der Demi-Lich ist immun gegen Effekte, die Untote vertreiben."
+      "name": "Turn Immunity",
+      "text": "The demi-lich is immune to effects that turn undead."
     }
   ],
   "actions": [
     {
-      "name": "Das Leben auslaugen",
+      "name": "Drain Life",
       "type": "special",
-      "text": "Jede nicht untote Kreatur im Umkreis10 feetvon  des Demi-Lichs\nmuss einenDC 17  Konstitutions-Rettungswurf gegen diesen Zauber durchführen und erleidet\n21 (6d6) nekrotischen Schaden; der Demi-Lich erhält Lebenspunkte in Höhe der\nGesamtsumme des allen Zielen zugefügten Schadens zurück."
+      "text": "Each non-undead creature within 10 feet of the demi-lich\nmust make a DC 17 Constitution saving throw against this magic, taking\n21 (6d6) necrotic damage, and the demi-lich regains hit points equal to the\ntotal dealt to all targets.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "6d6",
+          "average": 21,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Seelenzerstörer (Aufladen 6)",
+      "name": "Soul Shatter (Recharge 6)",
       "type": "special",
-      "text": "Der Halb-Lich spricht eine Reihe abscheulicher Zauberworte.\nAlle Kreaturen im30 feetWirkungsbereich des Halb-Lichs, die er sehen kann, müssen\neinenDC 17Konstitutions-Rettungswurf bestehen oder auf 0 Trefferpunkte sinken.\nBei einem erfolgreichen Rettungswurf erleidet die Kreatur 22 (4d10) psychischen Schaden und ist\nbis zum Ende ihres nächsten Zuges verängstigt."
+      "text": "The demi-lich emits a string of vile words\nof power. All creatures within 30 feet of the demi-lich that it can see must\nsucceed on a DC 17 Constitution saving throw or drop to 0 hit points.\nOn a successful save, the creature takes 22 (4d10) psychic damage and is\nfrightened until the end of its next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "4d10",
+          "average": 22,
+          "timing": "successful-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +12, Int +13, Wis +12",
+  "senses": "truesight 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "\"necrotic, poison, psychic; bludgeoning,"
+  ],
+  "condition_immunities": [
+    "\"charmed, deafened, exhaustion,"
+  ],
+  "damage_resistances": [
+    "\"bludgeoning, piercing, and slashing"
+  ],
+  "speed_note": "0 ft., fly 30 ft. (hover)",
+  "legendary_actions": [
+    {
+      "name": "Flight",
+      "text": "The demi-lich can move up to its full movement speed and does\nnot invoke opportunity attacks while doing so."
+    },
+    {
+      "name": "Bone Dust",
+      "text": "Blinding bone dust swirls magically around the demi-lich.\nEach creature within 5 feet of the demi-lich must succeed on a DC 17\nConstitution saving throw or be blinded until the end of the creature’s\nnext turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Frightening Glare (Costs 2 Actions)",
+      "text": "The demi-lich targets one\ncreature it can see within 60 feet of it. If the target can see the demilich,\nit must succeed on a DC 17 Wisdom saving throw against this magic\nor become frightened until the end of the demi-lich’s next turn. If the\ntarget fails the saving throw by 5 or more, it is also paralyzed for the same\nduration. A target that succeeds on the saving throw is immune to the\nDreadful Glare effect for the next 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Profane Curse (Costs 3 Actions)",
+      "text": "The demi-lich targets one creature it\ncan see within 30 feet of it. The target must succeed on a DC 17 Wisdom\nsaving throw or be magically cursed. Until the curse ends, the target has\ndisadvantage on ability checks, attack rolls, and saving throws. The target\ncan repeat the saving throw at the end of each of its turns, ending the curse\non a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "legendary_actions_intro": "The demi-lich can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only at\nthe end of another creature’s turn. The demi-lich regains spent legendary\nactions at the start of its turn.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/advanced-demilich",
+  "aliases": [
+    "Fortgeschrittene Demilich"
+  ]
 }

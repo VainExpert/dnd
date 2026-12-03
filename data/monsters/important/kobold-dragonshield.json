@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 44,
-    "formula": ""
+    "formula": "8d6+16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 12,
     "dex": 15,
@@ -65,8 +67,19 @@
     {
       "name": "Spear",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 it, one target. Hit: 4 (ld6+l) piercing damage, or 5 (ld8+l) piercing damage if used with two hands to make a melee attack."
+      "text": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 it, one target. Hit: 4 (ld6+l) piercing damage, or 5 (ld8+l) piercing damage if used with two hands to make a melee attack.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor, shield",
+  "senses": "darkvision 60 ft., passive Perception 11"
 }

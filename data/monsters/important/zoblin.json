@@ -15,9 +15,11 @@
   "ac": 10,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d6 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 8,
@@ -45,8 +47,41 @@
     {
       "name": "Vicious Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach\n5ft., one target. Hit: 3 (1d4 + 1) piercing damage, and\nthe zoblin attaches to the target. While attached, the\nzoblin doesn’t attack. Instead, at the start of each of\nthe zoblin’s turns, that creature takes 5 (2d4) necrotic\ndamage. While the zoblin is attached, that creature’s\nmovement speed is also reduced by 10 ft. A creature\nmay use its action to make a DC 11 Athletics check,\nprying the zoblin loose on a success."
+      "text": "Melee Weapon Attack: +3 to hit, reach\n5ft., one target. Hit: 3 (1d4 + 1) piercing damage, and\nthe zoblin attaches to the target. While attached, the\nzoblin doesn’t attack. Instead, at the start of each of\nthe zoblin’s turns, that creature takes 5 (2d4) necrotic\ndamage. While the zoblin is attached, that creature’s\nmovement speed is also reduced by 10 ft. A creature\nmay use its action to make a DC 11 Athletics check,\nprying the zoblin loose on a success.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "start-of-turn",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

@@ -1,0 +1,182 @@
+{
+  "id": "discipline-domain",
+  "type": "subclass",
+  "name": "Discipline Domain",
+  "original_name": "Discipline Domain",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/cleric:discipline-domain",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/cleric:discipline-domain",
+    "https://5e.tools/data/class/class-cleric.json"
+  ],
+  "source_page": 53,
+  "summary": "Blend preventative protection and healing with offensive divine magic.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Blend preventative protection and healing with offensive divine magic."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Discipline Domain"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Discipline Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Holy Bolt"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spend Channel Divinity to make a ranged spell attack as a Bonus Action."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Atonement"
+    },
+    {
+      "type": "paragraph",
+      "text": "Healing spells bless their targets, who can benefit when you later damage a foe with magic."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Luminous Barrier"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spend Channel Divinity to ward the creatures protected by Atonement."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 17: Ultimate Penitence"
+    }
+  ],
+  "class": "Cleric",
+  "class_id": "kleriker",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Discipline Domain",
+        "Discipline Spells",
+        "Holy Bolt",
+        "Atonement"
+      ],
+      "feature_details": [
+        {
+          "name": "Discipline Domain"
+        },
+        {
+          "name": "Discipline Spells",
+          "spells": [
+            "arcane vigor",
+            "guiding bolt",
+            "magic weapon",
+            "shield of faith",
+            "prayer of mending",
+            "protection from energy",
+            "guardian of faith",
+            "stoneskin",
+            "circle of power",
+            "destructive wave"
+          ]
+        },
+        {
+          "name": "Holy Bolt",
+          "dice": [
+            "2d10",
+            "1d10"
+          ],
+          "text": "Spend Channel Divinity to make a ranged spell attack as a Bonus Action."
+        },
+        {
+          "name": "Atonement",
+          "text": "Healing spells bless their targets, who can benefit when you later damage a foe with magic."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Luminous Barrier"
+      ],
+      "feature_details": [
+        {
+          "name": "Luminous Barrier",
+          "text": "Spend Channel Divinity to ward the creatures protected by Atonement."
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Ultimate Penitence"
+      ],
+      "feature_details": [
+        {
+          "name": "Ultimate Penitence"
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "arcane vigor",
+          "guiding bolt",
+          "magic weapon",
+          "shield of faith"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "prayer of mending",
+          "protection from energy"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "guardian of faith",
+          "stoneskin"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "circle of power",
+          "destructive wave"
+        ]
+      }
+    ]
+  }
+}

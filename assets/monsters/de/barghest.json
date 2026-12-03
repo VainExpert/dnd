@@ -1,6 +1,6 @@
 {
   "name": "Barghest",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,15 @@
       "shapechanger"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 17,
   "hp": {
     "average": 90,
-    "formula": ""
+    "formula": "12d10+24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 60
+  },
   "abilities": {
     "str": 19,
     "dex": 15,
@@ -37,45 +39,59 @@
     "Common",
     "Goblin",
     "Infernal",
-    "telepathy 18 m."
+    "telepathy 60 ft."
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
-      "name": "Gestaltwandler",
-      "text": "Der Barghest kann seine Aktion nutzen, um sich in einen kleinen Goblin zu verwandeln oder wieder seine wahre Gestalt anzunehmen. Abgesehen von seiner Größe und Geschwindigkeit sind seine Werte in beiden Formen identisch. Ausrüstung, die er trägt oder bei sich hat, wird nicht mitverwandelt. Der Barghest nimmt seine wahre Gestalt wieder an, wenn er stirbt."
+      "name": "Shapechanger",
+      "text": "The barghest can use its action to polymorph into a Small goblin or back into its true form. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. The barghest reverts to its true form if it dies."
     },
     {
-      "name": "Feuervertreibung",
-      "text": "Wenn der Barghest seinen Zug beginnt und dabei von Flammen umhüllt ist, die mindestens10 feetdie Höhe oder Breite eines  [Angaben einfügen] haben, muss er einenDC 15  Charisma-Rettungswurf bestehen, sonst wird er augenblicklich in die Gehenna verbannt. Plötzliche Flammenausbrüche (wie der Atem eines roten Drachen oder ein Feuerball-Zauber) haben diese Wirkung nicht auf den Barghest."
+      "name": "Fire Banishment",
+      "text": "When the barghest starts its turn engulfed in flames that are at least 10 feet high or wide, it must succeed on a DC 15 Charisma saving throw or be instantly banished to Gehenna. Instantaneous bursts of flame (such as a red dragon's breath or a fireball spell) don't have this effect on the barghest."
     },
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Der Barghest hat einen Vorteil bei Weisheits- (Wahrnehmungs-)Proben, die auf dem Geruchssinn beruhen."
+      "name": "Keen Smell",
+      "text": "The barghest has advantage on Wisdom (Perception) checks that rely on smell."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Barghests ist Charisma (ZauberrettungswurfDC 12). Er kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Levitation, Kleine Illusion, Spurlos verschwinden\n\n* Je 1 Mal pro Tag: Person bezaubern, Dimensionspforte, Suggestion"
+      "name": "Innate Spellcasting",
+      "text": "The barghest's innate spellcasting ability is Charisma (spell save DC 12). It can innately cast the following spells, requiring no material components::\n\n* At will: <i>levitate, minor illusion, pass without trace</i>\n\n* 1/day each: <i>charm person, dimension door, suggestion</i>"
     },
     {
-      "name": "Nahrung für die Seele",
-      "text": "Ein Barghest kann sich von der Leiche eines von ihm getöteten Humanoiden ernähren, der seit weniger als 10 Minuten tot ist, und dabei sowohl Fleisch als auch Seele verschlingen. Diese Nahrungsaufnahme dauert mindestens 1 Minute und zerstört den Körper des Opfers. Die Seele des Opfers bleibt 24 Stunden lang im Barghest gefangen; danach wird sie verdaut. Stirbt der Barghest, bevor die Seele verdaut ist, wird diese freigesetzt.\n\nSolange die Seele eines Humanoiden im Barghest gefangen ist, hat jede Form der Wiederbelebung, die funktionieren könnte, nur eine 50-prozentige Chance auf Erfolg; im Erfolgsfall wird die Seele aus dem Barghest befreit. Sobald die Seele einer Kreatur jedoch verdaut ist, kann keine sterbliche Magie diesen Humanoiden wieder zum Leben erwecken."
+      "name": "Soul Feeding",
+      "text": "A barghest can feed on the corpse of a humanoid that it killed that has been dead for less than 10 minutes, devouring both flesh and soul in doing so. This feeding takes at least 1 minute, and it destroys the victim's body. The victim's soul is trapped in the barghest for 24 hours, after which time it is digested. If the barghest dies before the soul is digested, the soul is released.\n\nWhile a humanoid's soul is trapped in a barghest, any form of revival that could work has only a 50 percent chance of doing so, freeing the soul from the barghest if it is successful. Once a creature's soul is digested, however, no mortal magic can return that humanoid to life."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 13 (2d8+4) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8+4) piercing damage."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d8+4) Schnittschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8+4) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft., darkvision 60 ft.",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "60 ft. (30 ft.in goblin form)",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/barghest"
 }

@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "14d8 + 42"
   },
   "speed": {
+    "walk": 30,
     "burrow": 30
   },
   "abilities": {
@@ -76,5 +77,16 @@
       "text": "The sand silhouette turns into a 60-foot radius roiling cloud of dust and sand filled with frightening shapes. A creature that starts its turn inside the cloud must choose whether to close its eyes and be blinded until the start of its next turn, or keep its eyes open and make a DC 15 Wisdom saving throw. If the saving throw fails, the creature is frightened for 1 minute. A frightened creature repeats the Wisdom saving throw at the end of each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., tremorsense 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, grappled, frightened, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Bone Naga (Spirit)",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 53,
   "size": "Large",
   "type": {
     "type": "undead",
@@ -10,41 +14,70 @@
       "monster-manual"
     ]
   },
-  "alignment": "lawful evil",
+  "alignment": "neutral evil",
   "ac": 15,
-  "hp": {
-    "average": 58,
-    "formula": ""
+  "initiative": {
+    "bonus": 3,
+    "score": 13
   },
-  "speed": {},
+  "hp": {
+    "average": 65,
+    "formula": "10d10 + 10"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 15,
     "dex": 16,
     "con": 12,
-    "int": 15,
+    "int": 16,
     "wis": 15,
-    "cha": 16
+    "cha": 15
   },
   "skills": {},
   "languages": [
     "Common plus one other language"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Spellcasting",
-      "text": "The naga is a 5th-level spellcaster (spell save DC 12, +4 to hit with spell attacks) that needs only verbal components to cast its spells. Its spellcasting ability is Intelligence, and it has the following wizard spells prepared:\n\n* Cantrips (at will): <i>mage hand, minor illusion, ray of frost</i>\n\n* 1st level (4 slots): <i>charm person, sleep</i>\n\n* 2nd level (3 slots): <i>detect thoughts, hold person</i>\n\n* 3rd level (2 slots): <i>lightning bolt</i>"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
+      "name": "Multiattack",
+      "text": "The naga makes two Bite attacks. It can replace any attack with a use of Serpentine Gaze."
+    },
+    {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 10 ft., one creature. Hit: 10 (2d6 + 3) piercing damage plus 10 (3d6) poison damage."
+      "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 10 (2d6 + 3) Piercing damage plus 7 (2d6) Necrotic damage."
+    },
+    {
+      "name": "Serpentine Gaze",
+      "text": "Wisdom Saving Throw: DC 13, one creature the naga can see within 60 feet. Failure: 13 (3d6 + 3) Psychic damage, and the target has the Charmed condition until the start of the naga's next turn."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The naga casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 13):\n\nAt Will: Mage Hand, Thaumaturgy\n\n1/Day Each: Command, Detect Thoughts, Lightning Bolt"
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Bone Naga",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "exhaustion",
+    "paralyzed",
+    "poisoned"
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

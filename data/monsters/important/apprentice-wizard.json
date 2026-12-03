@@ -1,6 +1,6 @@
 {
-  "name": "Zauberlehrling",
-  "size": "Mittelgroß",
+  "name": "Apprentice Wizard",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,11 @@
   "ac": 10,
   "hp": {
     "average": 9,
-    "formula": ""
+    "formula": "2d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 10,
@@ -40,16 +42,52 @@
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Der Lehrling ist ein Zauberwirker der Stufe 1. Seine Zauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 12, +4 auf Treffer bei Zauberangriffen). Er hat die folgenden Zauber vorbereitet:\n\n* Cantrips (beliebig oft): Feuerblitz, Ausbessern, Taschenspielertrick\n\n* Stufe 1 (2 Zauberplätze): Brennende Hände, Selbstverkleidung, Schild"
+      "name": "Spellcasting",
+      "text": "The apprentice is a 1st-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). It has the following wizard spells prepared:\n\n* Cantrips (at will): <i>fire bolt, mending, prestidigitation</i>\n\n* 1st level (2 slots): <i>burning hands, disguise self, shield</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Dolch",
+      "name": "Dagger",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +2 auf den Trefferwurf, Reichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 2 (1d4) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft, one target. Hit: 2 (1d4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/apprentice-wizard",
+  "aliases": [
+    "Zauberlehrling"
+  ]
 }

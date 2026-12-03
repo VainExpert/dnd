@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 210,
-    "formula": ""
+    "formula": "12d20 + 84"
   },
   "speed": {
+    "walk": 40,
     "swim": 50
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "16",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 15000
   },
   "traits": [
     {
@@ -77,5 +79,55 @@
       "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target grappled\nby the dragon crab. Hit: 16 (2d10 + 5) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +12, Wis +8, Cha +5",
+  "senses": "darkvision 120 ft., passive Perception 18",
+  "damage_immunities": [
+    "piercing and slashing from nonmagical weapons"
+  ],
+  "damage_resistances": [
+    "bludgeoning from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon crab makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Gleam",
+      "text": "The dragon crab reflects light into the eyes of one target it can\nsee within 60 feet. The target must succeed on a DC 18 Dexterity saving\nthrow or be blinded until the end of the dragon crab’s next turn."
+    },
+    {
+      "name": "Pincer (Costs 2 Actions)",
+      "text": "The dragon crab performs two pincer attacks\nor uses Crush on up to two creatures it already has grappled.\nCast a Spell (Costs 3 Actions). The dragon crab casts a spell from its\nlist of prepared spells, using a spell slot as normal."
+    }
+  ],
+  "legendary_actions_intro": "The dragon crab can take 3 legendary actions, choosing from the\noptions below. Only one legendary action option can be used at a time and\nonly at the end of another creature’s turn. The dragon crab regains spent\nlegendary actions at the start of its turn.",
+  "lair_actions": [
+    {
+      "name": "Riptide",
+      "text": "Pools of water within 120 feet of the dragon crab that it can see\nsurge outward in a grasping tide. Any creature on the ground within 20\nfeet of such a pool must succeed on a DC 15 Strength saving throw or be\npulled up to 20 feet into the water and knocked prone."
+    },
+    {
+      "name": "Pooling Shadow",
+      "text": "Magical darkness spreads from a chosen point within\n60 feet of the dragon crab, filling a 15-foot radius sphere until the dragon\ncrab dismisses it as an action, uses this lair action again, or dies. The\ndarkness spreads around corners. A creature with darkvision can’t see\nthrough this darkness, and nonmagical light can’t illuminate it. If any of\nthe effect’s area overlaps with an area of light created by a spell of 2nd\nlevel or lower, the spell that created the light is dispelled."
+    },
+    {
+      "name": "Treacherous Hoards",
+      "text": "A heap of the dragon crab’s treasure hoard\ncollapses over one target within 120 feet that the dragon crab can see.\nThe creature must succeed on a DC 15 Dexterity saving throw or take 10\n(3d6) bludgeoning damage and be knocked prone and buried. The buried\ntarget is restrained and unable to breathe or stand up. The creature can\ntake an action to make a DC 15 Strength check, ending the buried state\non a success."
+    }
+  ],
+  "lair_actions_intro": "On Initiative count 20 (losing initiative ties), the dragon crab can take a\nlair action to cause one of the following effects; it can’t use the same effect\ntwo rounds in a row:",
+  "regional_effects": [
+    {
+      "name": "Subservient Seas",
+      "text": "The dragon crab can influence the behavior of\naquatic creatures within 6 miles of the lair that have an intelligence score\nof 3 or lower, charming them, usually to lure them into the lair as food\nalthough they can be directed to swarm and attack creatures. If the dragon\ncrab unbalances the local ecosystem through use of this power, the ability\nceases to function for 1d20 months, until balance is restored. Most dragon\ncrabs use this ability very sparingly."
+    },
+    {
+      "name": "Eldritch Tides",
+      "text": "Surface waters in a 4-mile radius above the dragon\ncrab’s lairs are prone to strange currents, unpredictable winds, and\neven some whirlpools. The dragon crab has no control over these and\nthey cannot be used to its direct tactical advantage, but they increase\nthe difficulty of seagoing navigation by 5 for any vessels or swimming\ncreatures that attempt to traverse them. Local sea life has adapted to these\nstrange currents; anything born within the 4-mile radius of the effect\nsuffers no penalties in navigating it."
+    }
+  ],
+  "regional_effects_intro": "The region containing a dragon crab’s lair is warped by the creature’s\ncursed presence, creating the following magical effects:"
 }

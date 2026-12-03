@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 49,
-    "formula": ""
+    "formula": "9d8 + 9"
   },
-  "speed": {},
+  "speed": {
+    "walk": 35
+  },
   "abilities": {
     "str": 14,
     "dex": 20,
@@ -34,7 +36,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -63,5 +66,15 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage. If the target is a creature other than an undead, it must succeed on a DC 12 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "necrotic"
+  ]
 }

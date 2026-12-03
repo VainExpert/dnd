@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 537,
-    "formula": ""
+    "formula": "43d10 + 301"
   },
   "speed": {
+    "walk": 30,
     "climb": 30,
     "fly": 80
   },
@@ -112,5 +113,34 @@
       "text": "Camazotz can breathe a 30-foot cone of unholy fire. Any creature caught in the area takes 55 (10d10) damage, half of which is fire, the other half is necrotic, or half as much damage with a successful DC 22 Dexterity saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +13, Con +14, Wis +13, Cha +14",
+  "senses": "blindsight 120 ft., darkvision 40 ft., passive Perception 23",
+  "damage_immunities": [
+    "fire, poison, thunder"
+  ],
+  "condition_immunities": [
+    "charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned"
+  ],
+  "damage_resistances": [
+    "acid, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Camazotz can take 2 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. Camazotz regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Detect",
+      "text": "Camazotz makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "Camazotz beats his wings, extinguishing mundane and magical light sources alike. Each creature within 10 feet must succeed on a DC 21 Dexterity saving throw or take 14 (4d6) fire damage. Camazotz can then fly up to half his flying speed."
+    }
+  ]
 }

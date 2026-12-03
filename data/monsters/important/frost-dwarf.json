@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "2d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 13,
     "dex": 12,
@@ -43,13 +45,52 @@
     {
       "name": "Battleaxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Frost Breath",
       "type": "special",
-      "text": "The frost dwarf exhales a 15-foot cone of freezing air.\nEach creature in the area must make a DC 12 Constitution saving throw,\ntaking 7 (2d6) cold damage on a failed saving throw, or half as much\ndamage on a successful one."
+      "text": "The frost dwarf exhales a 15-foot cone of freezing air.\nEach creature in the area must make a DC 12 Constitution saving throw,\ntaking 7 (2d6) cold damage on a failed saving throw, or half as much\ndamage on a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "damage_resistances": [
+    "cold"
+  ]
 }

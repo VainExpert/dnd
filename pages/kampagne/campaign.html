@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Geteilte Kampagnen</title>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
+  <script src="../../theme.js?v=codex-20261008"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="title">Geteilte Kampagnen</div></div>
+    <a class="home-btn" href="../../index.html">Startseite</a>
+  </header>
+  <main class="main">
+    <div class="content">
+      <p id="status" role="status">Kampagnen werden geladen …</p>
+      <section id="invitation" class="mini-box" hidden>
+        <h1 class="mini-box-title">Kampagneneinladung</h1>
+        <p id="inviteInstructions">Falls du bereits ein Konto hast, melde dich zuerst unten an. Für ein neues Konto vergib ein Passwort mit mindestens 12 Zeichen.</p>
+        <form class="mini-box-text" id="acceptInvite" method="post">
+          <label id="invitePassword">Neues Passwort <input class="select" type="password" name="password" autocomplete="new-password" minlength="12" maxlength="256" required></label>
+          <button class="select" type="submit">Einladung annehmen</button>
+        </form>
+      </section>
+      <section id="signIn" class="mini-box" hidden>
+        <h1 class="mini-box-title">Anmelden</h1>
+        <form class="mini-box-text" id="login" method="post">
+          <label>Benutzername <input class="select" name="username" autocomplete="username" maxlength="64" required></label>
+          <label>Passwort <input class="select" type="password" name="password" autocomplete="current-password" maxlength="256" required></label>
+          <button class="select" type="submit">Anmelden</button>
+        </form>
+      </section>
+      <section id="campaigns" hidden>
+        <button id="logout" class="select" type="button">Abmelden</button>
+        <div id="campaignList"></div>
+      </section>
+    </div>
+  </main>
+  <script type="module">
+    import { campaignEndpoint, campaignError, campaignRequest } from "../../campaign-client.js";
+
+    const status = document.getElementById("status");
+    const signIn = document.getElementById("signIn");
+    const form = document.getElementById("login");
+    const campaigns = document.getElementById("campaigns");
+    const campaignList = document.getElementById("campaignList");
+    const logout = document.getElementById("logout");
+    const inviteForm = document.getElementById("acceptInvite");
+    const invitePassword = document.getElementById("invitePassword");
+    let inviteCode = new URLSearchParams(location.hash.slice(1)).get("invite");
+
+    function renderEntries(label, path, key, campaign, entries) {
+      const section = document.createElement("section");
+      const title = document.createElement("h3");
+      title.textContent = label;
+      const list = document.createElement("ul");
+      for (const entry of entries) {
+        const row = document.createElement("li");
+        const link = document.createElement("a");
+        link.textContent = entry.name;
+        link.href = `${path}?${new URLSearchParams({ campaign, [key]: entry.id })}`;
+        row.append(link);
+        list.append(row);
+      }
+      if (!entries.length) {
+        const row = document.createElement("li");
+        row.textContent = "Keine Einträge";
+        list.append(row);
+      }
+      section.append(title, list);
+      return section;
+    }
+
+    async function showCampaigns(username) {
+      signIn.hidden = Boolean(username);
+      campaigns.hidden = !username;
+      document.getElementById("invitation").hidden = !inviteCode;
+      document.getElementById("inviteInstructions").hidden = Boolean(username);
+      invitePassword.hidden = Boolean(username);
+      inviteForm.elements.password.disabled = Boolean(username);
+      campaignList.replaceChildren();
+      status.textContent = "";
+      if (!username) return;
+      const memberships = await campaignRequest("campaigns");
+      const details = await Promise.all(memberships.map(({ id }) => campaignRequest(campaignEndpoint(id))));
+      status.textContent = details.length ? `Angemeldet als ${username}` : `${username} ist noch keiner Kampagne zugeordnet.`;
+      for (const { id, name, role, characters, maps } of details) {
+        const section = document.createElement("section");
+        section.className = "mini-box";
+        const heading = document.createElement("h2");
+        heading.className = "mini-box-title";
+        heading.textContent = `${name} (${role === "dm" ? "Spielleitung" : "Spieler"})`;
+        const workspace = document.createElement("a");
+        workspace.className = "pc-action";
+        workspace.textContent = "Kampagne öffnen";
+        workspace.href = `workspace.html?${new URLSearchParams({ campaign: id })}`;
+        section.append(heading,
+          workspace,
+          renderEntries("Charaktere", "../spieler/pc.html", "id", id, characters),
+          renderEntries("Kampfkarten", "../werkzeuge/vtt-map.html", "map", id, maps));
+        campaignList.append(section);
+      }
+    }
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      const button = form.querySelector("button");
+      button.disabled = true;
+      try {
+        const body = Object.fromEntries(new FormData(form));
+        const session = await campaignRequest("session", { method: "POST", body });
+        form.reset();
+        await showCampaigns(session.username);
+      } catch (error) {
+        status.textContent = error.status === 401 ? "Benutzername oder Passwort ist falsch."
+          : error.status === 429 ? "Zu viele Anmeldeversuche. Bitte warte eine Minute."
+          : "Die Kampagne konnte nicht geladen werden.";
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    inviteForm.addEventListener("submit", async event => {
+      event.preventDefault();
+      const button = inviteForm.querySelector("button");
+      button.disabled = true;
+      try {
+        const password = inviteForm.elements.password.value;
+        const session = await campaignRequest("invitations/accept", { method: "POST", body: { code: inviteCode, password } });
+        inviteCode = null;
+        inviteForm.reset();
+        history.replaceState(null, "", location.pathname + location.search);
+        await showCampaigns(session.username);
+        status.textContent = "Einladung angenommen.";
+      } catch (error) {
+        status.textContent = error.status === 404 ? "Diese Einladung ist ungültig oder abgelaufen."
+          : error.status === 403 ? "Melde dich mit dem Benutzernamen der Einladung an." : campaignError(error);
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    logout.addEventListener("click", async () => {
+      logout.disabled = true;
+      try {
+        await campaignRequest("session", { method: "DELETE" });
+        await showCampaigns(null);
+      } catch {
+        status.textContent = "Abmelden fehlgeschlagen.";
+      } finally {
+        logout.disabled = false;
+      }
+    });
+
+    try {
+      const session = await campaignRequest("session");
+      await showCampaigns(session.username);
+    } catch {
+      status.textContent = "Der Kampagnenserver ist nicht erreichbar.";
+    }
+  </script>
+</body>
+</html>

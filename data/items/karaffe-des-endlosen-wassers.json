@@ -1,19 +1,19 @@
 {
   "id": "karaffe-des-endlosen-wassers",
   "type": "item",
-  "name": "Karaffe des endlosen Wassers",
+  "name": "Decanter of Endless Water",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Schneider",
-    "Fischer"
+    "Tailor",
+    "Fishmonger"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wondrous-item",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -26,7 +26,7 @@
   },
   "price": {
     "amount": 100,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -42,13 +42,34 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese verkorkte Karaffe klingt, als wäre Wasser darin, wenn du sie schüttelst. Die Karaffe wiegt 1 kg. Du kannst als Aktion den Stopfen entfernen und 1 von 3 Befehlswörtern aussprechen. Daraufhin fließt eine bestimmte Menge an Süß- oder Salzwasser aus der Karaffe (du entscheidest). Das Wasser fließt bis zum Beginn deines nächsten Zugs. Wähle eine der folgenden Optionen aus: 'Bach' erzeugt 4 l Wasser. 'Brunnen' erzeugt 20 l Wasser. 'Geysir' produziert 120 l Wasser, das in einem 9 m hohen und 30 cm breiten Geysir herausschießt. Wenn du die Karaffe hältst, kannst du den Geysir als Bonus Aktion auf eine Kreatur im Abstand von bis zu 9 m von dir richten, die du sehen kannst. Das Ziel muss einen SG-13 STR-Rettungswurf bestehen, oder es erleidet 1W4 Wuchtschaden und wird umgestoßen. Du kannst statt einer Kreatur auch einen Gegenstand als Ziel wählen, der nicht getragen oder gehalten wird und der nicht mehr als 100 kg wiegt, dieser wird entweder umgestoßen oder bis zu 4,5 m von dir weggeschoben.",
+  "text": "This stoppered flask sloshes when shaken, as if it contains water. The decanter weighs 2 pounds.\n\nYou can take a Magic action to remove the stopper and issue one of three command words, whereupon an amount of fresh water or salt water (your choice) pours out of the flask. The water stops pouring out at the start of your next turn. Choose from the following command words:\n\n- Splash. The decanter produces 1 gallon of water.\n- Fountain. The decanter produces 5 gallons of water.\n- Geyser. The decanter produces 30 gallons of water that gushes forth in a Line 30 feet long and 1 foot wide. If you're holding the decanter, you can aim the geyser in one direction (no action required). One creature of your choice in the Line must succeed on a DC 13 Strength saving throw or take 1d4 Bludgeoning damage and have the Prone condition. Instead of a creature, you can target one object in the Line that isn't being worn or carried and that weighs no more than 200 pounds. The object is knocked over by the geyser.",
   "tags": [
-    "magisch",
-    "wasser",
-    "befehlswort",
-    "nützlich",
-    "flüssigkeit",
-    "aktion"
+    "wondrous-item",
+    "save-str",
+    "magic",
+    "Water",
+    "Command word",
+    "utility",
+    "Liquid",
+    "action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 249,
+  "aliases": [
+    "Karaffe des endlosen Wassers"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "save-str"
   ]
 }

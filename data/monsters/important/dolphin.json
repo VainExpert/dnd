@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8+2"
   },
   "speed": {
+    "walk": 0,
     "swim": 60
   },
   "abilities": {
@@ -39,7 +40,15 @@
   "traits": [
     {
       "name": "Charge",
-      "text": "If the dolphin moves at least 30 feet straight toward a target and then hits it with a slam attack on the same turn, the target takes an extra 3 (1d6) bludgeoning damage."
+      "text": "If the dolphin moves at least 30 feet straight toward a target and then hits it with a slam attack on the same turn, the target takes an extra 3 (1d6) bludgeoning damage.",
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6",
+          "average": 3,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hold Breath",
@@ -50,8 +59,28 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6+2) bludgeoning damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6+2) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft., passive Perception 13"
 }

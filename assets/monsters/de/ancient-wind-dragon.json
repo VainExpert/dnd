@@ -1,6 +1,6 @@
 {
-  "name": "Uralter Winddrache",
-  "size": "Gigantisch",
+  "name": "Ancient Wind Dragon",
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 20,
   "hp": {
     "average": 425,
-    "formula": ""
+    "formula": "23d20 +184"
   },
   "speed": {
+    "walk": 40,
     "fly": 120
   },
   "abilities": {
@@ -48,65 +49,99 @@
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Drachen ist Charisma (ZauberrettungswurfDC 20). Er kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\nBeliebig oft: Federfall\n\nJe 5 Mal pro Tag: Blitzschlag, Eissturm"
+      "name": "Innate Spellcasting",
+      "text": "The dragon's innate spellcasting ability is Charisma (spell save DC 20). It can innately cast the following spells, requiring no material components:\n\nAt will: feather fall\n\n5/day each: lightning bolt, ice storm"
     },
     {
       "name": "Fog Vision",
-      "text": "Der Drache sieht normal, auch wenn die Sicht durch Nebel, Dunst, Wolken oder starken Wind eingeschränkt ist."
+      "text": "The dragon sees normally through light or heavy obscurement caused by fog, mist, clouds, or high wind."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the dragon fails a saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Drache hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The dragon has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Unkontrollierbar",
-      "text": "Die Bewegung des Drachen wird niemals durch schwieriges Gelände behindert, und seine Geschwindigkeit kann nicht durch Zauber oder magische Effekte verringert werden. Er kann nicht gefesselt werden (gemäß dem Zustand), und er befreit sich automatisch aus allen nichtmagischen Fesseln (wie Ketten, Verstrickung oder Festhalten), indem er5 feet  Bewegungspunkte aufwendet. Der Aufenthalt unter Wasser führt zu keinen Abzügen bei seiner Bewegung oder seinen Angriffen."
+      "name": "Uncontrollable",
+      "text": "The dragon's movement is never impeded by difficult terrain, and its speed can't be reduced by spells or magical effects. It can't be restrained (per the condition), and it escapes automatically from any nonmagical restraints (such as chains, entanglement, or grappling) by spending 5 feet of movement. Being underwater imposes no penalty on its movement or attacks."
     },
     {
-      "name": "Wirbelnde Winde",
-      "text": "Sturmwinde toben um den Drachen herum und machen ihn immun gegen Angriffe mit Fernkampfwaffen, mit Ausnahme von Angriffen durch Belagerungswaffen."
+      "name": "Whirling Winds",
+      "text": "Gale-force winds rage around the dragon, making it immune to ranged weapon attacks except for those from siege weapons."
     },
     {
-      "name": "Die Höhle des Winddrachen",
-      "text": "Bei einer Initiativwertung von 20 (bei Gleichstand verliert der Drache) führt der Drache eine Lair-Aktion aus, um einen der folgenden Effekte zu erzeugen; der Drache kann denselben Effekt nicht in zwei aufeinanderfolgenden Runden anwenden.\n\n- Sand und Staub wirbeln in einem Umkreis von 20 Fuß120 feetum den Drachen an einer Stelle auf, die der Drache sehen kann. Der Bereich erstreckt sich auch um Ecken herum. Der Bereich innerhalb der Kugel ist leicht verdeckt, und jede Kreatur in der Kugel muss zu Beginn ihres Zuges einen erfolgreichenDC 15Konstitutionsrettungswurf bestehen oder wird für 1 Minute geblendet. Eine geblendete Kreatur wiederholt den Rettungswurf zu Beginn jedes ihrer Züge und beendet den Effekt auf sich selbst bei Erfolg.\n\n- Eis- und Steinsplitter werden durch einen Windstoß von der Wand der Höhle gerissen und entlang eines 15-Fuß-Kegels geschleudert. Kreaturen im Kegel erleiden 18 (4d8) Bludgeoning-Schaden oder die Hälfte des Schadens bei einem erfolgreichenDC 15  Geschicklichkeits-Rettungswurf.\n\n- Ein Windstoß strömt vom Drachen in einem Radius von 60 Fuß nach außen, entweder knapp über dem Boden oder nahe der Decke. Befindet er sich nahe dem Boden, betrifft er alle Kreaturen, die sich in diesem Radius befinden; befindet er sich nahe der Decke, betrifft er alle fliegenden Kreaturen in diesem Radius. Betroffene Kreaturen müssen einen erfolgreichenDC 15  Stärke-Rettungswurf bestehen oder werden zu Boden geworfen und bis zum Ende ihres nächsten Zuges betäubt."
+      "name": "Wind Dragon's Lair",
+      "text": "On initiative count 20 (losing initiative ties), the dragon takes a lair action to generate one of the following effects; the dragon can't use the same effect two rounds in a row.\n\n- Sand and dust swirls up from the floor in a 20-foot radius sphere within 120 feet of the dragon at a point the dragon can see. The sphere spreads around corners. The area inside the sphere is lightly obscured, and each creature in the sphere at the start of its turn must make a successful DC 15 Constitution saving throw or be blinded for 1 minute. A blinded creature repeats the saving throw at the start of each of its turns, ending the effect on itself with a success.\n\n- Fragments of ice and stone are torn from the lair's wall by a blast of wind and flung along a 15-foot cone. Creatures in the cone take 18 (4d8) bludgeoning damage, or half damage with a successful DC 15 Dexterity saving throw.\n\n- A torrent of wind blasts outward from the dragon in a 60-foot radius, either racing just above the floor or near the ceiling. If near the floor, it affects all creatures standing in the radius; if near the ceiling, it affects all creatures flying in the radius. Affected creatures must make a successful DC 15 Strength saving throw or be knocked prone and stunned until the end of their next turn."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Winddrache kann seine „Furchteinflößende Präsenz“ einsetzen und führt anschließend drei Angriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The wind dragon can use its Frightful Presence and then makes three attacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +16 auf Treffer, Reichweite15 ft: , ein Ziel. Treffer: 22 (2d12 + 9) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +16 to hit, reach 15 ft., one target. Hit: 22 (2d12 + 9) piercing damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +16 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 18 (2d8 + 9) Schnittschaden."
+      "text": "Melee Weapon Attack: +16 to hit, reach 10 ft., one target. Hit: 18 (2d8 + 9) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +16 auf Treffer, Reichweite20 ft: , ein Ziel. Treffer: 20 (2d10 + 9) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +16 to hit, reach 20 ft., one target. Hit: 20 (2d10 + 9) bludgeoning damage."
     },
     {
-      "name": "Sturmhauch (Aufladezeit 5-6)",
+      "name": "Breath of Gales (Recharge 5-6)",
       "type": "special",
-      "text": "Der Drache stößt einen Windstoß in Form eines 27 Meter breiten Kegels aus. Jede Kreatur in diesem Kegel erleidet 55 (10d10) Bludgeoning-Schaden, wird vom Drachen 50 feetweggestoßen und zu Boden geworfen; ein erfolgreicherDC 23Stärke-Rettungswurf halbiert den Schaden und verhindert das Wegstoßen (nicht jedoch das Zu-Boden-Werfen). Alle Flammen im Kegel werden gelöscht."
+      "text": "The dragon exhales a blast of wind in a 90-foot cone. Each creature in that cone takes 55 (10d10) bludgeoning damage and is pushed 50 feet away from the dragon and knocked prone; a successful DC 23 Strength saving throw halves the damage and prevents being pushed (but not being knocked prone). All flames in the cone are extinguished."
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jede Kreatur, die sich in120 feetder Nähe des Drachen befindet und ihn wahrnimmt, muss einenDC 20Weisheits-Rettungswurf bestehen oder wird für 1 Minute in Angst versetzt. Eine Kreatur wiederholt den Rettungswurf am Ende ihres Zuges; bei Erfolg endet der Effekt für sie. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen die „Furchteinflößende Präsenz“ des Drachen."
+      "text": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 20 Wisdom saving throw or become frightened for 1 minute. A creature repeats the saving throw at the end of its turn, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +11, Con +15, Wis +10, Cha +12",
+  "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 27",
+  "damage_immunities": [
+    "lightning, ranged weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhausted, paralyzed, restrained"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The dragon can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each creature within 10 feet of the dragon must succeed on a DC 24 Dexterity saving throw or take 20 (2d10 + 9) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-wind-dragon",
+  "aliases": [
+    "Uralter Winddrache"
+  ]
 }

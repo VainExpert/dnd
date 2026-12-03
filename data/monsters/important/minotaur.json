@@ -1,5 +1,9 @@
 {
   "name": "Minotaur",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 215,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,17 @@
   },
   "alignment": "chaotic evil",
   "ac": 14,
-  "hp": {
-    "average": 76,
-    "formula": ""
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 85,
+    "formula": "10d10 + 30"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 11,
@@ -26,41 +36,86 @@
     "cha": 9
   },
   "skills": {
-    "Perception": 7
+    "Perception": 7,
+    "Survival": 7
   },
   "languages": [
     "Abyssal"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 17",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Charge",
-      "text": "If the minotaur moves at least 10 ft. straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be pushed up to 10 ft. away and knocked prone."
-    },
-    {
-      "name": "Labyrinthine Recall",
-      "text": "The minotaur can perfectly recall any path it has traveled."
-    },
-    {
-      "name": "Reckless",
-      "text": "At the start of its turn, the minotaur can gain advantage on all melee weapon attack rolls it makes during that turn, but attack rolls against it have advantage until the start of its next turn."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Greataxe",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) slashing damage."
+      "name": "Abyssal Glaive",
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 10 (1d12 + 4) Slashing damage plus 10 (3d6) Necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d12+4",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Gore",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage."
+      "name": "Gore (Recharge 5–6)",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 18 (4d6 + 4) Piercing damage. If the target is a Large or smaller creature and the minotaur moved 10+ feet straight toward it immediately before the hit, the target takes an extra 10 (3d6) Piercing damage and has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "4d6+4",
+          "average": 18,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Minotaur of Baphomet",
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Armaments"
+  ],
+  "aliases": [
+    "Minotaur of Baphomet"
+  ]
 }

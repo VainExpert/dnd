@@ -1,6 +1,6 @@
 {
   "name": "Azer Lavashaper",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,15 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 13,
   "hp": {
     "average": 38,
-    "formula": ""
+    "formula": "7d8 + 7"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 10,
@@ -36,29 +38,38 @@
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Azers\nist Charisma (ZauberrettungswurfDC 12, +4 auf Treffer bei\nZauberangriffen). Er kann die folgenden\nZauber von Natur aus wirken, ohne dass dafür Komponenten benötigt werden:\n\n* Beliebig oft: Heilen, Flamme erzeugen, Sprachen verstehen\n\n* Je 1/Tag: Brennende Hände, Versengender Strahl, Vergrößern/Verkleinern, Dunkelheitssicht"
+      "name": "Innate Spellcasting",
+      "text": "The azer’s innate spellcasting\nability is Charisma (spell save DC 12, +4 to hit with\nspell attacks). It can innately cast the following\nspells, requiring no components:\n\n* At will: <i>mending, produce flame, comprehend languages</i>\n\n* 1/day each: <i>burning hands, scorching ray, enlarge/reduce, darkvision</i>"
     },
     {
-      "name": "Beheizte Waffen",
-      "text": "Wenn der Azer mit einer metallenen\nNahkampfwaffe trifft, verursacht er zusätzlich 3 (1d6) Feuerschaden\n(im Angriff enthalten)."
+      "name": "Heated Weapons",
+      "text": "When the azer hits with a metal\nmelee weapon, it deals an extra 3 (1d6) fire damage\n(included in the attack)."
     },
     {
-      "name": "Beleuchtung",
-      "text": "Der Azer strahlt helles Licht in einem Umkreis von 3 Metern\nund schwaches Licht in einem Umkreis von weiteren 3 m."
+      "name": "Illumination",
+      "text": "The azer sheds bright light in a 10-foot\nradius and dim light for an additional 10 feet."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Azer führt zwei Angriffe mit seinem\nKriegshammer aus."
+      "text": "The azer makes two attacks with its\nwarhammer."
     },
     {
       "name": "Warhammer",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite\n1,5 m: 1, ein Ziel. Treffer: 6 (1d8 + 2) Bludgeoning-Schaden\noder 7 (1d10 + 2) Bludgeoning-Schaden, wenn\ndie Waffe für einen Nahkampfangriff mit beiden Händen eingesetzt wird, plus 3\n(1d6) Feuerschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach\n5ft., one target. Hit: 6 (1d8 + 2) bludgeoning\ndamage, or 7 (1d10 + 2) bludgeoning damage if\nused with two hands to make a melee attack, plus 3\n(1d6) fire damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 10",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/azer-lavashaper"
 }

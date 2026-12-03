@@ -15,9 +15,10 @@
   "ac": 19,
   "hp": {
     "average": 195,
-    "formula": ""
+    "formula": "26d8 + 78"
   },
   "speed": {
+    "walk": 30,
     "fly": 50
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 18000
   },
   "traits": [
     {
@@ -58,6 +60,35 @@
       "text": "The abishai is a 13th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 20, +12 to hit with spell attacks). The abishai has the following wizard spells prepared:\n\n* Cantrips (at will): <i>friends, mage hand, message, minor illusion, shocking grasp</i>\n\n* 1st level (4 slots): <i>chromatic orb, disguise self, expeditious retreat, magic missile, charm person, thunderwave</i>\n\n* 2nd level (3 slots): <i>darkness, mirror image, misty step</i>\n\n* 3rd level (3 slots): <i>dispel magic, fear, lightning bolt</i>\n\n* 4th level (3 slots): <i>dimension door, greater invisibility, ice storm</i>\n\n* 5th level (2 slots): <i>cone of cold, wall of force</i>\n\n* 6th level (1 slot): <i>chain lightning</i>\n\n* 7th level (1 slot): <i>teleport</i>"
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The abishai makes two attacks: one with its quarterstaff and one with its bite."
+    },
+    {
+      "name": "Quarterstaff",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage if used with two hands."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 13 (2d10 + 2) piercing damage plus 14 (4d6) lightning damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 161,
+  "ac_note": "natural armor",
+  "saving_throws": "Int +12, Wis +12",
+  "senses": "darkvision 120 ft., passive Perception 16",
+  "damage_immunities": [
+    "fire, lightning, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ]
 }

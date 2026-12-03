@@ -1,5 +1,9 @@
 {
   "name": "Faerie Dragon (Violet)",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 117,
   "size": "Tiny",
   "type": {
     "type": "dragon",
@@ -12,11 +16,16 @@
   },
   "alignment": "chaotic good",
   "ac": 15,
+  "initiative": {
+    "bonus": 5,
+    "score": 15
+  },
   "hp": {
-    "average": 14,
-    "formula": ""
+    "average": 35,
+    "formula": "10d4 + 10"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
@@ -34,8 +43,9 @@
   },
   "languages": [
     "Draconic",
-    "Sylvan"
+    "Sylvan; telepathy 60 ft. (faerie dragons only)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -43,37 +53,35 @@
   },
   "traits": [
     {
-      "name": "The Colors of Age",
-      "text": "A faerie dragon's scales change hue as it ages, moving through all the colors of the rainbow. All faerie dragons have innate spellcasting ability, gaining new spells as they mature.\n\nRed - 5 years or less\n\nOrange - 6-10 years\n\nYellow - 11-20 years\n\nGreen - 21-30 years\n\nBlue - 31-40 years\n\nIndigo - 41-50 years\n\nViolet - 51 years or more\n\nA green or older faerie dragon's CR increases to 2."
-    },
-    {
-      "name": "Superior Invisibility",
-      "text": "As a bonus action, the dragon can magically turn invisible until its concentration ends (as if concentrating on a spell). Any equipment the dragon wears or carries is invisible with it."
-    },
-    {
-      "name": "Limited Telepathy",
-      "text": "Using telepathy, the dragon can magically communicate with any other faerie dragon within 60 feet of it."
-    },
-    {
       "name": "Magic Resistance",
-      "text": "The faerie dragon has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The dragon's innate spellcasting ability is Charisma (spell save DC 13). It can innately cast a number of spells, requiring no material components. As the dragon ages and changes color, it gains additional spells as shown below.\n\n1/day each: <i>color spray, dancing lights, hallucinatory terrain, mage hand, major image, minor illusion, mirror image, polymorph, suggestion</i>"
+      "text": "The dragon has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 1 piercing damage."
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 7 (1d4 + 5) Piercing damage plus 3 (1d6) Psychic damage."
     },
     {
-      "name": "Euphoria Breath (Recharge 5-6)",
-      "type": "special",
-      "text": "The dragon exhales a puff of euphoria gas at one creature within 5 feet of it. The target must succeed on a DC 11 Wisdom saving throw, or for 1 minute, the target can't take reactions and must roll a d6 at the start of each of its turns to determine its behavior during the turn:\n\n* ***1-4.*** The target takes no action or bonus action and uses all of its movement to move in a random direction.\n\n* ***5-6.*** The target doesn't move, and the only thing it can do on its turn is make a DC 11 Wisdom saving throw, ending the effect on itself on a success."
+      "name": "Euphoria Breath (Recharge 5–6)",
+      "text": "Wisdom Saving Throw: DC 13, each creature in a 15-foot Cone. Failure: The target has the Incapacitated condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While Incapacitated, the target uses all its movement on each of its turns to move in a random direction."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):\n\nAt Will: Dancing Lights, Mage Hand, Minor Illusion\n\n1/Day Each: Hallucinatory Terrain, Polymorph"
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Faerie Dragon Adult",
+  "bonus_actions": [
+    {
+      "name": "Superior Invisibility",
+      "text": "The dragon casts Greater Invisibility on itself, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Forest"
+  ],
+  "treasure": [
+    "Implements"
+  ]
 }

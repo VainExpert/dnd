@@ -1,20 +1,92 @@
 {
   "id": "lagerfeuer-erschaffen",
-  "name": "Lagerfeuer erschaffen",
+  "name": "Create Bonfire",
   "level": 0,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m (1,5 m Würfel)",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Druide",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du erschaffst ein Lagerfeuer in Reichweite auf dem Boden, den du sehen kannst.\nFür die Wirkungsdauer füllt das Lagerfeuer einen 1,5 m Würfel.\nAlle Kreaturen im Bereich des Feuers müssen einen DEX-Rettungswurf machen oder erleiden 1W8 Feuerschaden, auch wenn der Bereich des Lagerfeuers zum ersten Mal betreten oder der Zug dort beendet wird.\n\nAuf höheren Level: Schaden steigt um je 1W8 auf Level 5, 11 und 17."
+  "text": "You create a bonfire on ground that you can see within range. Until the spell ends, the magic bonfire fills a 5-foot cube. Any creature in the bonfire's space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage. A creature must also make the saving throw when it moves into the bonfire's space for the first time on a turn or ends its turn there.\n\nThe bonfire ignites flammable objects in its area that aren't being worn or carried.\n\nThe spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 152,
+  "aliases": [
+    "Lagerfeuer erschaffen"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "1d8",
+      "timing": "failed-save",
+      "text": "Any creature in the bonfire's space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d8"
+        },
+        {
+          "level": 11,
+          "dice": "3d8"
+        },
+        {
+          "level": 17,
+          "dice": "4d8"
+        }
+      ],
+      "target": "damage",
+      "text": "The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling",
+    "area",
+    "area-cube"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling",
+    "area",
+    "area-cube"
+  ]
 }

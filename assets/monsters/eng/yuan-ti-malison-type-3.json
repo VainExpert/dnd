@@ -1,5 +1,9 @@
 {
   "name": "Yuan-ti Malison Type 3",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 344,
   "size": "Medium",
   "type": {
     "type": "monstrosity",
@@ -10,30 +14,37 @@
       "monster-manual"
     ]
   },
-  "alignment": "yuan-ti)",
+  "alignment": "neutral evil",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "12d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30,
+    "climb": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
     "con": 13,
     "int": 14,
-    "wis": 12,
-    "cha": 16
+    "wis": 16,
+    "cha": 12
   },
   "skills": {
-    "Deception": 5,
-    "Stealth": 4
+    "Stealth": "+4 (+6 while in snake form)"
   },
   "languages": [
     "Abyssal",
     "Common",
     "Draconic"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -41,48 +52,48 @@
   },
   "traits": [
     {
-      "name": "Shapechanger",
-      "text": "The yuan-ti can use its action to polymorph into a Medium snake, or back into its true form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It doesn't change form if it dies."
-    },
-    {
-      "name": "Innate Spellcasting (Yuan_ti Form Only)",
-      "text": "The yuan_ti's innate spellcasting ability is Charisma (spell save DC 13). The yuan_ti can innately cast the following spells, requiring no material components:\n\nAt will: animal friendship (snakes only)\n\n3/day: suggestion"
-    },
-    {
       "name": "Magic Resistance",
-      "text": "The yuan-ti has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Malison Type",
-      "text": "The yuan_ti has one of the following types:\n\nType 1: Human body with snake head\n\nType 2: Human head and body with snakes for arms\n\nType 3: Human head and upper body with a serpentine lower body instead of legs"
+      "text": "The yuan-ti has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack (Yuan_ti Form Only)",
-      "type": "special",
-      "text": "The yuan_ti makes two ranged attacks or two melee attacks, but can constrict only once."
+      "name": "Multiattack",
+      "text": "The yuan-ti makes two Poison Burst attacks, and it can use Spellcasting to cast Suggestion if available."
     },
     {
-      "name": "Bite (Snake Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 5 (1d4 + 3) piercing damage plus 7 (2d6) poison damage."
+      "name": "Poison Burst (Yuan-ti Form Only)",
+      "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 120 ft. Hit: 12 (2d8 + 3) Poison damage."
     },
     {
       "name": "Constrict",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the yuan_ti can't constrict another target."
+      "text": "Strength Saving Throw: DC 13, one Medium or smaller creature within 5 feet. Failure: 21 (4d8 + 3) Bludgeoning damage. The target has the Grappled condition (escape DC 13), and it has the Restrained condition until the grapple ends."
     },
     {
-      "name": "Scimitar (Yuan_ti Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
-    },
-    {
-      "name": "Longbow (Yuan_ti Form Only)",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+      "name": "Spellcasting (Yuan-ti Form Only)",
+      "text": "The yuan-ti casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 13):\n\nAt Will: Animal Friendship (snakes only)\n\n2/Day: Suggestion"
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Yuan-ti Malison (Type 3)",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Shape-Shift",
+      "text": "The yuan-ti shape-shifts into a Medium snake or returns to its true form. If it dies, it stays in its current form. The yuan-ti's game statistics are the same in each form, except where noted. Any equipment it is wearing or carrying isn't transformed."
+    }
+  ],
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Swamp",
+    "Urban"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

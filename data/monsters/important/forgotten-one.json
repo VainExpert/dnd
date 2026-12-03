@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "3d4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 3,
     "dex": 19,
@@ -39,7 +41,21 @@
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The forgotten one’s spellcasting ability is\nCharisma (spell save DC 15, +7 to hit with spell attacks). The forgotten\none can innately cast the following, requiring no material components.\n\n* At will: <i>blur</i>"
+      "text": "The forgotten one’s spellcasting ability is\nCharisma (spell save DC 15, +7 to hit with spell attacks). The forgotten\none can innately cast the following, requiring no material components.\n\n* At will: <i>blur</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Environmental Awareness",
@@ -54,8 +70,41 @@
     {
       "name": "Spear",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range\n20/60 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 7 (2d6) poison damage."
+      "text": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range\n20/60 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 7 (2d6) poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., tremorsense 90 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

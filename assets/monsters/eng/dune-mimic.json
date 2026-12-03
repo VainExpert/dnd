@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 168,
-    "formula": ""
+    "formula": "16d12 + 64"
   },
-  "speed": {},
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 20,
     "dex": 8,
@@ -71,5 +73,13 @@
       "text": "The dune mimic engulfs all creatures it has grappled. An engulfed creature can't breathe, is restrained, is no longer grappled, has total cover against attacks and other effects outside the dune mimic, and takes 18 (4d8) acid damage at the start of each of the dune mimic's turns. When the dune mimic moves, the engulfed creature moves with it. An engulfed creature can try to escape by taking an action to make a DC 15 Strength check. On a success, the creature escapes and enters a space of its choice within 5 feet of the dune mimic."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., tremorsense 30 ft., passive Perception 14",
+  "damage_immunities": [
+    "acid"
+  ],
+  "condition_immunities": [
+    "prone"
+  ]
 }

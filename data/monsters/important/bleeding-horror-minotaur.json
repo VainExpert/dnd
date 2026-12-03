@@ -1,6 +1,6 @@
 {
-  "name": "Blutiger Horror: Minotaurus",
-  "size": "Groß",
+  "name": "Bleeding Horror Minotaur",
+  "size": "Large",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 14,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d10 + 20"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 10,
@@ -34,47 +36,142 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
-      "name": "Last",
-      "text": "Wenn sich der Minotaurus mindestens10 feet  geradlinig auf ein Ziel zubewegt\nund es dann im selben Zug mit einem Hornstoß trifft, erleidet das Ziel\nzusätzliche 9 (2d8) Durchdringungsschaden. Handelt es sich bei dem Ziel um eine Kreatur, muss sie\neinenDC 15  Stärke-Rettungswurf bestehen oder wird bis zu10 feet  Weit weggestoßen und\nzu Boden geworfen."
+      "name": "Charge",
+      "text": "If the minotaur moves at least 10 feet straight toward a target\nand then hits it with a gore attack on the same turn, the target takes an\nextra 9 (2d8) piercing damage. If the target is a creature, it must succeed\non a DC 15 Strength saving throw or be pushed up to 10 feet away and\nknocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8",
+          "average": 9,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Schreckliches Aussehen",
-      "text": "Alle Wesen, die den Minotaurus direkt ansehen,\nmüssen einenDC 14Weisheits-Rettungswurf durchführen oder sind 1 Minute lang verängstigt. Ein\nWesen kann den Rettungswurf am Ende jedes seiner Züge wiederholen und\nden Effekt auf sich selbst bei Erfolg beenden. Wenn der Rettungswurf eines Wesens erfolgreich ist\noder der Effekt für es endet, ist das Wesen für die nächsten 24 Stunden immun gegen das schreckliche\nAussehen des Minotaurus."
+      "name": "Horrific Appearance",
+      "text": "All creatures who directly look at the minotaur\nmust make a DC 14 Wisdom saving throw or be frightened for 1 minute. A\ncreature can repeat the saving throw at the end of each of its turns, ending\nthe effect on itself on a success. If a creature’s saving throw is successful\nor the effect ends for it, the creature is immune to the minotaur’s horrific\nappearance for the next 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Minotaurus hat einen Vorteil bei Rettungswürfen\ngegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The minotaur has advantage on saving throws\nagainst spells and other magic effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Angriffe des Minotaurus sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The minotaur’s attacks are magical."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der blutige Horror-Minotaurus setzt seinen „Gore“-Angriff ein und\nführt einen Angriff mit seiner Klaue und einen mit seiner Großaxt aus, oder zwei mit seinen\nKlauen."
+      "text": "The bleeding horror minotaur uses its gore attack, and\nmakes one attack with its claw and one with its greataxe, or two with its\nclaws."
     },
     {
-      "name": "Um",
+      "name": "Gore",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 13\n(2d8 + 4) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 13\n(2d8 + 4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+4",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Greataxe",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer:\n11 (2d6 + 4) Schnittschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit:\n11 (2d6 + 4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 13\n(2d8 + 4) Schnittschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 13\n(2d8 + 4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d8+4",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +3, Con +5, Wis +3",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bleeding-horror-minotaur",
+  "aliases": [
+    "Blutiger Horror: Minotaurus"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Giant Hyena",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 357,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d10 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
@@ -29,23 +39,29 @@
     "Perception": 3
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1",
     "xp": 200,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Rampage",
-      "text": "When the hyena reduces a creature to 0 hit points with a melee attack on its turn, the hyena can take a bonus action to move up to half its speed and make a bite attack."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Piercing damage."
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Rampage (1/Day)",
+      "text": "Immediately after dealing damage to a creature that was already Bloodied, the hyena can move up to half its Speed, and it makes one Bite attack."
+    }
+  ],
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill"
+  ]
 }

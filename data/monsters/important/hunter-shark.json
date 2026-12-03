@@ -1,5 +1,9 @@
 {
   "name": "Hunter Shark",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 363,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,14 +16,21 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d10 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5,
+    "swim": 40
+  },
   "abilities": {
     "str": 18,
-    "dex": 13,
+    "dex": 14,
     "con": 15,
     "int": 1,
     "wis": 10,
@@ -29,16 +40,13 @@
     "Perception": 2
   },
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
   "traits": [
-    {
-      "name": "Blood Frenzy",
-      "text": "The shark has advantage on melee attack rolls against any creature that doesn't have all its hit points."
-    },
     {
       "name": "Water Breathing",
       "text": "The shark can breathe only underwater."
@@ -47,9 +55,29 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage."
+      "text": "Melee Attack Roll: +6 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. Hit: 14 (3d6 + 4) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "condition": "with Advantage if the target doesn't have all its Hit Points",
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d6+4",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underwater"
+  ]
 }

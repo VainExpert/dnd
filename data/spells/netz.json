@@ -1,18 +1,78 @@
 {
   "id": "netz",
-  "name": "Netz",
+  "name": "Web",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m (6 m Würfel)",
-  "components": "V, G, M (wenig Spinnennetz)",
-  "duration": "Konzentration, bis zu 1 h",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a bit of spiderweb)",
+  "duration": "Concentration, up to 1 hour",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du beschwörst ein dichtes, klebriges Netz in einem 6 m Würfel an einem Ort deiner Wahl in Reichweite. Die Netze sind schwieriges Terrain und verschleiern den Bereich leicht.\nEs muss zwischen Mauern, Wänden, Bäumen oder über den Fußboden, eine Wand oder eine Ecke gespannt sein. Ansonsten fällt es am Beginn deines nächsten Zuges in sich zusammen.\nEin gespanntes Netz hat eine Dicke von 1,5 m.\nJede Kreatur, die den Zug in dem Netz beginnt oder das Netz betritt, muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: festgesetzt, solange es in den Netzen ist oder bis es sich befreit.\nEine festgesetzte Kreatur kann als Aktion einen STR-Rettungswurf machen.\nBei Erfolg: nicht mehr festgesetzt.\nDie Netze sind brennbar und verbrennen innerhalb eines 1,5 m Würfels innerhalb von einer Runde. Alle Kreaturen, die ihren Zug innerhalb des verbrennenden Bereichs beginnen, erhalten 2W4 Feuerschaden."
+  "text": "You conjure a mass of sticky webbing at a point within range. The webs fill a 20-foot Cube there for the duration. The webs are Difficult Terrain, and the area within them is Lightly Obscured.\n\nIf the webs aren't anchored between two solid masses (such as walls or trees) or layered across a floor, wall, or ceiling, the web collapses on itself, and the spell ends at the start of your next turn. Webs layered over a flat surface have a depth of 5 feet.\n\nThe first time a creature enters the webs on a turn or starts its turn there, it must succeed on a Dexterity saving throw or have the Restrained condition while in the webs or until it breaks free.\n\nA creature Restrained by the webs can take an action to make a Strength (Athletics) check against your spell save DC. If it succeeds, it is no longer Restrained.\n\nThe webs are flammable. Any 5-foot Cube of webs exposed to fire burns away in 1 round, dealing 2d4 Fire damage to any creature that starts its turn in the fire.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 340,
+  "aliases": [
+    "Netz"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "2d4",
+      "text": "Any 5-foot Cube of webs exposed to fire burns away in 1 round, dealing 2d4 Fire damage to any creature that starts its turn in the fire.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "restrained",
+      "operation": "apply",
+      "text": "The first time a creature enters the webs on a turn or starts its turn there, it must succeed on a Dexterity saving throw or have the Restrained condition while in the webs or until it breaks free.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "condition",
+    "condition-restrained",
+    "area",
+    "area-cube"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "condition",
+    "condition-restrained",
+    "area",
+    "area-cube"
+  ]
 }

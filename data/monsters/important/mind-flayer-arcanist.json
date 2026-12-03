@@ -1,77 +1,152 @@
 {
   "name": "Mind Flayer Arcanist",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 214,
   "size": "Medium",
   "type": {
     "type": "aberration",
     "tags": [
       "medium",
       "aberration",
-      "cr8",
+      "cr11",
       "monster-manual"
     ]
   },
   "alignment": "lawful evil",
-  "ac": 15,
-  "hp": {
-    "average": 71,
-    "formula": ""
+  "ac": 16,
+  "initiative": {
+    "bonus": 6,
+    "score": 16
   },
-  "speed": {},
+  "hp": {
+    "average": 143,
+    "formula": "26d8 + 26"
+  },
+  "speed": {
+    "walk": 30,
+    "fly": 30
+  },
   "abilities": {
     "str": 11,
-    "dex": 12,
-    "con": 12,
-    "int": 19,
+    "dex": 14,
+    "con": 13,
+    "int": 20,
     "wis": 17,
     "cha": 17
   },
   "skills": {
-    "Arcana": 7,
-    "Deception": 6,
-    "Insight": 6,
-    "Perception": 6,
-    "Persuasion": 6,
-    "Stealth": 4
+    "Arcana": 13,
+    "Insight": 7,
+    "Perception": 7,
+    "Stealth": 6
   },
   "languages": [
     "Deep Speech",
-    "Undercommon",
-    "telepathy 120 ft."
+    "Undercommon; telepathy 120 ft."
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 17",
   "challenge": {
-    "cr": "8",
-    "proficiency_bonus": 3
+    "cr": "11",
+    "xp": 7200,
+    "proficiency_bonus": 4
   },
   "traits": [
     {
       "name": "Magic Resistance",
-      "text": "The mind flayer has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Innate Spellcasting (Psionics)",
-      "text": "The mind flayer's innate spellcasting ability is Intelligence (spell save DC 15). It can innately cast the following spells, requiring no components:\n\n* At will: <i>detect thoughts, levitate</i>\n\n* 1/day each: <i>dominate monster, plane shift </i>(self only)"
-    },
-    {
-      "name": "Spellcasting",
-      "text": "The mind flayer is a 10th-level spellcaster. Its spellcasting ability is Intelligence (save DC 15, +7 to hit with spell attacks). The mind flayer has the following wizard spells prepared:\n\n* Cantrips (at will): <i>blade ward, dancing lights, mage hand, shocking grasp</i>\n\n* 1st level (4 slots): <i>detect magic, disguise self, shield, sleep</i>\n\n* 2nd level (3 slots): <i>blur, invisibility, ray of enfeeblement</i>\n\n* 3rd level (3 slots): <i>clairvoyance, lightning bolt, sending</i>\n\n* 4th level (3 slots): <i>confusion, hallucinatory terrain</i>\n\n* 5th level (2 slots): <i>telekinesis, wall of force</i>"
+      "text": "The mind flayer has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Tentacles",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 15 (2d10 + 4) psychic damage. If the target is Medium or smaller, it is grappled (escape DC 15) and must succeed on a DC 15 Intelligence saving throw or be stunned until this grapple ends."
+      "name": "Multiattack",
+      "text": "The mind flayer makes three Arcane Tentacles attacks."
     },
     {
-      "name": "Extract Brain",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one incapacitated humanoid grappled by the mind flayer. Hit: The target takes 55 (10d10) piercing damage. If this damage reduces the target to 0 hit points, the mind flayer kills the target by extracting and devouring its brain."
+      "name": "Arcane Tentacles",
+      "text": "Melee or Ranged Attack Roll: +9, reach 5 ft. or range 120 ft. Hit: 27 (4d10 + 5) Psychic damage, and the mind flayer can teleport the target up to 30 feet to an unoccupied space the mind flayer can see on a surface or liquid large enough to support the target. If this damage reduces the target to 0 Hit Points, the mind flayer kills it and magically devours its brain.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "4d10+5",
+          "average": 27,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Mind Blast (Recharge 5-6)",
-      "type": "special",
-      "text": "The mind flayer magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a DC 15 Intelligence saving throw or take 22 (4d8 + 4) psychic damage and be stunned for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "name": "Mind Burst (Recharge 5–6)",
+      "text": "Intelligence Saving Throw: DC 17, each creature in a 40-foot Emanation originating from the mind flayer. Failure: 41 (8d8 + 5) Psychic damage, and the target has the Stunned condition until the end of the mind flayer's next turn. Success: Half damage only.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "8d8+5",
+          "average": 41,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The mind flayer casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 17):\n\nAt Will: Detect Magic, Detect Thoughts, Disguise Self, Mage Hand (the hand is Invisible)\n\n1/Day Each: Clairvoyance, Dimension Door, Fireball (level 5 version), Lightning Bolt (level 5 version), Plane Shift (self only), Sending",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 17,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "saving_throws": {
+    "dex": 6,
+    "int": 9,
+    "wis": 7,
+    "cha": 7
+  },
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened"
+  ],
+  "reactions": [
+    {
+      "name": "Shield (2/Day)",
+      "text": "The mind flayer casts Shield in response to that spell's trigger, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "gear": [
+    "Breastplate"
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 31,
-    "formula": ""
+    "formula": "7d6 + 7"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 14,
@@ -39,15 +41,52 @@
   "traits": [
     {
       "name": "Death Throes",
-      "text": "When a giant cave beetle reaches 0 hit points, it releases\na strong acidic cloud in a 5-foot radius. Creatures within this area must\nmake a DC 11 Constitution saving throw, taking 7 (2d6) acid damage on a\nfailed saving throw, or half as much damage on a successful saving throw.\nEvery giant cave beetle in 500 feet is capable of detecting the smell of\nthis acid."
+      "text": "When a giant cave beetle reaches 0 hit points, it releases\na strong acidic cloud in a 5-foot radius. Creatures within this area must\nmake a DC 11 Constitution saving throw, taking 7 (2d6) acid damage on a\nfailed saving throw, or half as much damage on a successful saving throw.\nEvery giant cave beetle in 500 feet is capable of detecting the smell of\nthis acid.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2)\nslashing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2)\nslashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "\"blindsight 60 ft. (blind beyond this radius), tremorsense 120 ft., passive"
 }

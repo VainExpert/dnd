@@ -1,16 +1,16 @@
 {
   "id": "alchemistenfeuer",
-  "type": "Gegenstand",
-  "name": "Alchemistenfeuer",
+  "type": "Item",
+  "name": "Alchemist's Fire",
   "vendors": [
-    "Schwarzmarkt",
-    "Abenteurerladen",
+    "Black Market",
+    "Adventurer's Shop",
     "Alchemist"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "Waffe",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,16 +40,39 @@
   "granted_spell_ids": [],
   "contained_item_ids": [],
   "effects": [],
-  "use_cost": "Aktion",
-  "text": "Mit einer Aktion kann eine Flasche Alchemistenfeuer auf eine Kreatur in 6 m Abstand geworfen werden. Das Ziel muss einen DEX-Rettungswurf machen oder wird davon getroffen und nimmt 1W4 Feuerschaden und brennt.",
+  "use_cost": "Action",
+  "text": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist's Fire. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning.",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "feuer",
-    "einfach",
-    "fernkampf",
-    "konsumiert",
-    "nützlich"
+    "adventuring-gear",
+    "consumable",
+    "save-dex",
+    "adventuring",
+    "weapon",
+    "combat",
+    "fire",
+    "simple",
+    "ranged",
+    "Consumed",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 222,
+  "aliases": [
+    "Alchemistenfeuer"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 8,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear",
+    "consumable",
+    "save-dex"
   ]
 }

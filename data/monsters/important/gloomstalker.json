@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 90,
-    "formula": ""
+    "formula": "12d10 + 24"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
@@ -59,23 +61,118 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one creature. Hit: 15 (2d8 + 6) piercing damage plus 7 (2d6) necrotic damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one creature. Hit: 15 (2d8 + 6) piercing damage plus 7 (2d6) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+6",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) necrotic damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+6",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Snatch",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one Medium or smaller creature. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) necrotic damage, and the target is grappled (escape DC 17). While grappled in this way, the target is restrained."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one Medium or smaller creature. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) necrotic damage, and the target is grappled (escape DC 17). While grappled in this way, the target is restrained.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+6",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shriek (Recharge 6)",
       "type": "special",
-      "text": "The gloomstalker emits a terrible shriek. Each enemy within 60 feet of the gloomstalker that can hear it must succeed on a DC 13 Constitution saving throw or be paralyzed until the end of the enemy’s next turn."
+      "text": "The gloomstalker emits a terrible shriek. Each enemy within 60 feet of the gloomstalker that can hear it must succeed on a DC 13 Constitution saving throw or be paralyzed until the end of the enemy’s next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Dex +6",
+  "senses": "darkvision 240 ft., passive Perception 16",
+  "damage_vulnerabilities": [
+    "radiant"
+  ]
 }

@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d8 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 16,
@@ -51,7 +53,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The heir is a 6th-level spellcaster. Its\nspellcasting ability is Wisdom (spell save DC 14, +6\nto hit with spell attacks). The heir has the following\ndruid spells prepared:\n\n* Cantrips (at will): <i>create bonfire, druidcraft, shillelagh, thorn whip</i>\n\n* 1st level (4 slots): <i>animal friendship, entangle, goodberry</i>\n\n* 2nd level (3 slots): <i>animal messenger, barkskin, beast sense, locate animals or plants, spider climb</i>\n\n* 3rd level (3 slots): <i>call lightning, plant growth, wind wall</i>"
+      "text": "The heir is a 6th-level spellcaster. Its\nspellcasting ability is Wisdom (spell save DC 14, +6\nto hit with spell attacks). The heir has the following\ndruid spells prepared:\n\n* Cantrips (at will): <i>create bonfire, druidcraft, shillelagh, thorn whip</i>\n\n* 1st level (4 slots): <i>animal friendship, entangle, goodberry</i>\n\n* 2nd level (3 slots): <i>animal messenger, barkskin, beast sense, locate animals or plants, spider climb</i>\n\n* 3rd level (3 slots): <i>call lightning, plant growth, wind wall</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Wild Shape - Dire Wolf (2/Day)",
@@ -62,8 +78,37 @@
     {
       "name": "Quarterstaff",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach\n5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning\ndamage or 5 (1d8 +1) bludgeoning damage if used\nwith two hands."
+      "text": "Melee Weapon Attack: +3 to hit, reach\n5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning\ndamage or 5 (1d8 +1) bludgeoning damage if used\nwith two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "saving_throws": "Int +4, Wis +6",
+  "senses": "passive Perception 16"
 }

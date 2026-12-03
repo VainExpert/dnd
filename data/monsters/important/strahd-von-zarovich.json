@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 144,
-    "formula": ""
+    "formula": "17d8+68"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 18,
@@ -42,7 +44,8 @@
   ],
   "challenge": {
     "cr": "15",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 13000
   },
   "traits": [
     {
@@ -63,7 +66,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "Strahd is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). Strahd has the following wizard spells prepared:\n\n* Cantrips (at will): <i>mage hand, prestidigitation, ray of frost</i>\n\n* 1st level (4 slots): <i>comprehend languages, fog cloud, sleep</i>\n\n* 2nd level (3 slots): <i>detect thoughts, gust of wind, mirror image</i>\n\n* 3rd level (3 slots): <i>animate dead, fireball, nondetection</i>\n\n* 4th level (3 slots): <i>blight, greater invisibility, polymorph</i>\n\n* 5th level (1 slot): <i>animate objects, scrying</i>"
+      "text": "Strahd is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). Strahd has the following wizard spells prepared:\n\n* Cantrips (at will): <i>mage hand, prestidigitation, ray of frost</i>\n\n* 1st level (4 slots): <i>comprehend languages, fog cloud, sleep</i>\n\n* 2nd level (3 slots): <i>detect thoughts, gust of wind, mirror image</i>\n\n* 3rd level (3 slots): <i>animate dead, fireball, nondetection</i>\n\n* 4th level (3 slots): <i>blight, greater invisibility, polymorph</i>\n\n* 5th level (1 slot): <i>animate objects, scrying</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 18,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spider Climb",
@@ -71,7 +88,19 @@
     },
     {
       "name": "Vampire Weaknesses",
-      "text": "Strahd has the following flaws.\n\n* Forbiddance: He can't enter a residence without an invitation from one of the occupants.\n\n* Harmed by Running Water: He takes 20 acid damage if he ends his turn in running water.\n\n* Stake to the Heart: If a piercing weapon made of wood is driven into his heart while he is incapacitated in his coffin, he is paralyzed until the stake is removed.\n\n* Sunlight Hypersensitivity: While in sunlight, Strahd takes 20 radiant damage at the start of his turn, and he has disadvantage on attack rolls and ability checks."
+      "text": "Strahd has the following flaws.\n\n* Forbiddance: He can't enter a residence without an invitation from one of the occupants.\n\n* Harmed by Running Water: He takes 20 acid damage if he ends his turn in running water.\n\n* Stake to the Heart: If a piercing weapon made of wood is driven into his heart while he is incapacitated in his coffin, he is paralyzed until the stake is removed.\n\n* Sunlight Hypersensitivity: While in sunlight, Strahd takes 20 radiant damage at the start of his turn, and he has disadvantage on attack rolls and ability checks.",
+      "damage": [
+        {
+          "type": "acid",
+          "amount": 20,
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "amount": 20,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -83,17 +112,81 @@
     {
       "name": "Unarmed Strike (Vampire Form Only)",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one creature. Hit: 8 (1d8+4) bludgeoning damage, plus 14 (4d6) necrotic damage. If the target is a creature, Strahd can grapple it (escape DC 18) instead of dealing the bludgeoning damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one creature. Hit: 8 (1d8+4) bludgeoning damage, plus 14 (4d6) necrotic damage. If the target is a creature, Strahd can grapple it (escape DC 18) instead of dealing the bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 18,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Bite (Bat or Vampire Form Only)",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one willing creature, or a creature that is grappled by Strahd, incapacitated, or restrained. Hit: 7 (1d6+4) piercing damage plus 10 (3d6) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage taken, and Strahd regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if  its hit point maximum is reduced to 0. A humanoid slain in this way and then buried in the ground rises the following night as a vampire spawn under Strahd's control."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one willing creature, or a creature that is grappled by Strahd, incapacitated, or restrained. Hit: 7 (1d6+4) piercing damage plus 10 (3d6) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage taken, and Strahd regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if  its hit point maximum is reduced to 0. A humanoid slain in this way and then buried in the ground rises the following night as a vampire spawn under Strahd's control.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Charm",
       "type": "special",
-      "text": "Strahd targets one humanoid he can see within 30 ft. of him. If the target can see Strahd, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed. The charmed target regards Strahd as a trusted friend to be heeded and protected. The target isn't under Strahd's control, but it takes Strahd's requests and actions in the most favorable way and lets Strahd bite it.\n\nEach time Strahd or his companions do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until Strahd is destroyed, is on a different plane of existence than the target, or takes a bonus action to end the effect."
+      "text": "Strahd targets one humanoid he can see within 30 ft. of him. If the target can see Strahd, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed. The charmed target regards Strahd as a trusted friend to be heeded and protected. The target isn't under Strahd's control, but it takes Strahd's requests and actions in the most favorable way and lets Strahd bite it.\n\nEach time Strahd or his companions do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until Strahd is destroyed, is on a different plane of existence than the target, or takes a bonus action to end the effect.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Children of the Night (1/day)",
@@ -101,5 +194,27 @@
       "text": "Strahd magically calls 2d4 swarms of bats or swarms rats, provided that the sun isn't up. While outdoors, Strahd can call 3d6 wolves instead. The called creatures arrive in 1d4 rounds, acting as allies of Strahd and obeying his spoken commands. The beasts remain for 1 hour, until Strahd dies, or until he dismisses them as a bonus action."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "source_page_number": 239,
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +9, Wis +7, Cha +9",
+  "senses": "darkvision 120 ft., passive Perception 22",
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Move",
+      "text": "Strahd moves up to his speed without provoking opportunity attacks."
+    },
+    {
+      "name": "Unarmed Strike",
+      "text": "Strahd makes one unarmed strike."
+    },
+    {
+      "name": "Bite (Costs 2 Actions)",
+      "text": "Strahd makes one bite attack."
+    }
+  ],
+  "legendary_actions_intro": "Strahd can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time, and only at the end of another creature's turn. Strahd regains spent legendary actions at the start of his turn."
 }

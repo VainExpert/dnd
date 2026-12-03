@@ -14,9 +14,11 @@
   "ac": 20,
   "hp": {
     "average": 108,
-    "formula": ""
+    "formula": "18d8 + 36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 10,
@@ -37,12 +39,21 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
       "name": "Eldritch Knight Spellcasting",
-      "text": "The warlord is a 9th level\nspellcaster. Its spellcasting ability is\nIntelligence (spell save DC 13, +5 to hit with spell\nattacks). The warlord has the following wizard spells\nprepared:\n\n* Cantrips: <i>message, true strike</i>\n\n* 1st level (4 slots): <i>charm person, fog cloud, magic missile, shield</i>\n\n* 2nd level (2 slots): <i>magic weapon, misty step</i>"
+      "text": "The warlord is a 9th level\nspellcaster. Its spellcasting ability is\nIntelligence (spell save DC 13, +5 to hit with spell\nattacks). The warlord has the following wizard spells\nprepared:\n\n* Cantrips: <i>message, true strike</i>\n\n* 1st level (4 slots): <i>charm person, fog cloud, magic missile, shield</i>\n\n* 2nd level (2 slots): <i>magic weapon, misty step</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Second Wind (Recharges after a Short or Long Rest)",
@@ -62,13 +73,60 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach\n5 ft., one target. Hit: 8 (1d8 + 4) slashing damage,\nor 9 (1d10 +4) slashing damage is used with two\nhands."
+      "text": "Melee Weapon Attack: +7 to hit, reach\n5 ft., one target. Hit: 8 (1d8 + 4) slashing damage,\nor 9 (1d10 +4) slashing damage is used with two\nhands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Javelin",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +6 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 7\n(1d6 + 4) piercing damage."
+      "text": "Melee or Ranged Weapon Attack: +6 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 7\n(1d6 + 4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Str +7, Dex +3, Int +6",
+  "senses": "passive Perception 10"
 }

@@ -14,9 +14,11 @@
   "ac": 20,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 13,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -57,5 +60,16 @@
       "text": "Melee Weapon Attack: +6 to hit,\nreach 5 ft., one target. Hit: 8 (1d8 + 4) slashing\ndamage or 9 (1d10 + 4) slashing damage if used\nwith two hands."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 14",
+  "damage_immunities": [
+    "force, necrotic, poison"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons that aren’t adamantine"
+  ]
 }

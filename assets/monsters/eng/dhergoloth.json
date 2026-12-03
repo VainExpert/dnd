@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 119,
-    "formula": ""
+    "formula": "14d8 +56"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 10,
@@ -51,6 +53,40 @@
       "text": "The dhergoloth's weapon attacks are magical."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The dhergoloth makes two claw attacks."
+    },
+    {
+      "name": "Claw",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) slashing damage."
+    },
+    {
+      "name": "Flailing Claws (Recharge 5-6)",
+      "type": "special",
+      "text": "The dhergoloth moves up to its walking speed in a straight line and targets each creature within 5 feet of it during its movement. Each target must succeed on a DC 14 Dexterity saving throw or take 22 (3d12 + 3) slashing damage."
+    },
+    {
+      "name": "Teleport",
+      "type": "special",
+      "text": "The dhergoloth magically teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 248,
+  "ac_note": "natural armor",
+  "saving_throws": "Str +6",
+  "senses": "blindsight 60 ft., darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

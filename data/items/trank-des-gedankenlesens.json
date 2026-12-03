@@ -1,17 +1,17 @@
 {
   "id": "trank-des-gedankenlesens",
   "type": "item",
-  "name": "Trank des Gedankenlesens",
+  "name": "Potion of Mind Reading",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "potion",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 800,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,13 +40,34 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diesen Trank trinkst, erhältst du den Effekt des Zaubers Gedanken wahrnehmen (Rettungswurf-SG 13), In der dickflüssigen, violetten Flüssigkeit des Tranks treibt eine ovale, rosafarbene Wolke.",
+  "text": "When you drink this potion, you gain the effect of the Detect Thoughts spell (save DC 13) for 10 minutes (no Concentration required).\n\nThis potion's dense, purple liquid has an ovoid cloud of pink floating in it.",
   "tags": [
-    "magisch",
-    "konsumiert",
-    "trank",
-    "flüssigkeit",
-    "zauber",
-    "gedanken wahrnehmen"
+    "potion",
+    "consumable",
+    "magic",
+    "Consumed",
+    "Daughter",
+    "Liquid",
+    "Magic",
+    "detect thoughts"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 288,
+  "aliases": [
+    "Trank des Gedankenlesens"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "spell_name": "Detect Thoughts",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "potion",
+    "consumable"
   ]
 }

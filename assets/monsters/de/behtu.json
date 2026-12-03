@@ -1,6 +1,6 @@
 {
   "name": "Behtu",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 14,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d6 + 24"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -44,25 +45,32 @@
   "traits": [],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d6 + 3) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
     },
     {
-      "name": "Kurzspeer",
+      "name": "Shortspear",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfwaffenangriff: +5 auf den Trefferwurf, Reichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 5 (1d4 + 3) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
     },
     {
-      "name": "Feueratem (Aufladezeit 6)",
+      "name": "Fire Breath (Recharge 6)",
       "type": "special",
-      "text": "Der Behtu speit Feuer in einem 4,5 Meter breiten Kegel. Jede Kreatur in diesem Bereich erleidet 21 (5d8) Feuerschaden oder nur die Hälfte des Schadens bei einem erfolgreichenDC 13Geschicklichkeits-Rettungswurf."
+      "text": "The behtu exhales fire in a 15-foot cone. Each creature in that area takes 21 (5d8) fire damage, or half damage with a successful DC 13 Dexterity saving throw."
     },
     {
-      "name": "Ichor-Infusionen",
+      "name": "Ichorous Infusions",
       "type": "special",
-      "text": "Behtu-Kriegstruppen führen1d6Fläschchen mit Ichor-Aufgüssen mit sich. Oft nehmen sie vor einem Hinterhalt einen Aufguss zu sich. In den folgenden2d6Runden erhalten die Behtus einen Bonus von +4 auf ihre Stärke- und Konstitutionswerte und vervierfachen ihre Grundgeschwindigkeit (einschließlich ihrer Klettergeschwindigkeit). Außerdem erhalten Behtus für die Dauer des Aufgusses einen Malus von -4 auf ihre Intelligenz- und Weisheitswerte. Ein Nicht-Behtu-Charakter, der einen Behtu-Trank zu sich nimmt, wird vergiftet und erleidet 10 (3d6) Giftschaden; ein erfolgreicherDC 14  Konstitutions-Rettungswurf gegen Gift halbiert den Schaden und hebt den Zustand „vergiftet“ auf."
+      "text": "Behtu war parties carry 1d6 vials of ichorous infusions. They often ingest an infusion before an ambush. For the next 2d6 rounds, the behtus gain a +4 bonus to their Strength and Constitution scores and quadruple their base speed (including their climb speed). Behtus also take a -4 penalty to their Intelligence and Wisdom scores for the duration of the infusion. A non-behtu character who ingests a behtu infusion becomes poisoned and takes 10 (3d6) poison damage; a successful DC 14 Constitution saving throw against poison reduces damage to half and negates the poisoned condition."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide armor",
+  "saving_throws": "Dex +5",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/behtu"
 }

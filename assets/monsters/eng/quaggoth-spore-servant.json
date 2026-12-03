@@ -1,9 +1,14 @@
 {
   "name": "Quaggoth Spore Servant",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 223,
   "size": "Medium",
   "type": {
     "type": "plant",
     "tags": [
+      "small",
       "medium",
       "plant",
       "cr1",
@@ -12,15 +17,19 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 45,
-    "formula": ""
+    "average": 37,
+    "formula": "5d8 + 15"
   },
   "speed": {
-    "climb": 20
+    "walk": 20
   },
   "abilities": {
-    "str": 17,
+    "str": 16,
     "dex": 12,
     "con": 16,
     "int": 2,
@@ -28,7 +37,10 @@
     "cha": 1
   },
   "skills": {},
-  "languages": [],
+  "languages": [
+    "telepathy 30 ft."
+  ],
+  "senses": "Blindsight 30 ft.; Passive Perception 8",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -37,15 +49,29 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
-      "type": "special",
-      "text": "The spore servant makes two claw attacks."
-    },
-    {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage plus 2 (1d4) Poison damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Myconid Spore Servant",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "blinded",
+    "charmed",
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

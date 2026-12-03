@@ -1,18 +1,75 @@
 {
   "id": "metall-erhitzen",
-  "name": "Metall erhitzen",
+  "name": "Heat Metal",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G, M (Stück Eisen und eine Flamme)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a piece of iron and a flame)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Druide"
+    "Bard",
+    "Druid"
   ],
-  "text": "Wähle einen verarbeiteten Gegenstand aus Metall in Reichweite, den du sehen kannst. Dieser wird glühend heiß.\nAlle Kreaturen in physischem Kontakt mit dem Gegenstand erleiden 2W8 Feuerschaden.\nBis der Zauber endet kannst du mit einer Bonus Aktion den Schaden erneut verursachen.\nEine Kreatur, die den Gegenstand hält oder trägt muss einen CON-Rettungswurf bestehen um den Gegenstand, falls möglich, fallenzulassen.\nFalls der Gegenstand nicht fallengelassen wird, ist die Kreatur bis zum Beginn deines nächsten Zuges im Nachteil bei Angriffs- und Fertigkeitswürfen.\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Schaden"
+  "text": "Choose a manufactured metal object, such as a metal weapon or a suit of Heavy or Medium metal armor, that you can see within range. You cause the object to glow red-hot. Any creature in physical contact with the object takes 2d8 Fire damage when you cast the spell. Until the spell ends, you can take a Bonus Action on each of your later turns to deal this damage again if the object is within range.\n\nIf a creature is holding or wearing the object and takes the damage from it, the creature must succeed on a Constitution saving throw or drop the object if it can. If it doesn't drop the object, it has Disadvantage on attack rolls and ability checks until the start of your next turn.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 284,
+  "aliases": [
+    "Metall erhitzen"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "2d8",
+      "text": "Any creature in physical contact with the object takes 2d8 Fire damage when you cast the spell.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d8"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-fire",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-fire",
+    "scaling"
+  ]
 }

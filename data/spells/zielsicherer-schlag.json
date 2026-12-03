@@ -1,20 +1,64 @@
 {
   "id": "zielsicherer-schlag",
-  "name": "Zielsicherer Schlag",
+  "name": "True Strike",
   "level": 0,
-  "school": "Erkenntnismagie",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "G",
-  "duration": "Konzentration, bis zu 1 Runde",
-  "concentration": true,
+  "school": "Divination",
+  "casting_time": "1 Action",
+  "range": "Self",
+  "components": "S, M (a weapon with which you have proficiency and that is worth 1+ CP)",
+  "duration": "Instantaneous",
+  "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Durch magische Einsicht kannst du einen Angriff mit der im Zauber verwendeten Waffe machen in dem du deine Zauberfähigkeit als Angriffs- und Schadensmodifikator verwendest, anstelle von deinem STR- oder DEX-Modifikator. Der Schadenstyp ist entweder der von der Waffe oder Strahlenschaden (deine Entscheidung)."
+  "text": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell's casting. The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack deals damage, it can be Radiant damage or the weapon's normal damage type (your choice).\n\nCantrip Upgrade. Whether you deal Radiant damage or the weapon's normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 336,
+  "aliases": [
+    "Zielsicherer Schlag"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "1d6"
+        },
+        {
+          "level": 11,
+          "dice": "2d6"
+        },
+        {
+          "level": 17,
+          "dice": "3d6"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. Whether you deal Radiant damage or the weapon's normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-divination",
+    "scaling",
+    "utility"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-divination",
+    "scaling",
+    "utility"
+  ]
 }

@@ -1,21 +1,21 @@
 {
   "id": "handaxt",
   "type": "item",
-  "name": "Handaxt",
+  "name": "Handaxe",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 1,
@@ -23,9 +23,20 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "slashing",
+    "properties": [
+      "light",
+      "thrown"
+    ],
+    "range": "20/60",
+    "mastery": [
+      "Vex"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,15 +52,32 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "hieb",
-    "einfach",
-    "nahkampf",
-    "leicht",
-    "geworfen",
-    "reichweite",
-    "ärgern"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "light",
+    "thrown",
+    "damage-slashing",
+    "adventuring",
+    "combat",
+    "slashing",
+    "simple",
+    "melee",
+    "Disposaled",
+    "Range",
+    "Annoying"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Handaxt"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "thrown",
+    "damage-slashing"
   ]
 }

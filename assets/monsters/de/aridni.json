@@ -1,6 +1,6 @@
 {
   "name": "Aridni",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "fey",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 15,
   "hp": {
     "average": 82,
-    "formula": ""
+    "formula": "15d6 + 30"
   },
   "speed": {
+    "walk": 20,
     "fly": 60
   },
   "abilities": {
@@ -45,34 +46,37 @@
   },
   "traits": [
     {
-      "name": "Vorbeiflug",
-      "text": "Der Aridni löst keinen Gelegenheitsangriff aus, wenn er sich aus der Reichweite eines Gegners fliegt."
+      "name": "Flyby",
+      "text": "The aridni doesn't provoke an opportunity attack when it flies out of an enemy's reach."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Aridni hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The aridni has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Aridni ist Charisma (ZauberrettungswurfDC 14). Er kann von Natur aus die folgenden Zauber wirken:\n\n* Beliebig oft: Tanzende Lichter, Magie entdecken, Unsichtbarkeit\n\n* 3/Tag: Person bezaubern, Feenfeuer, Magierrüstung\n\n* 1/Tag: Stachelwachstum"
+      "name": "Innate Spellcasting",
+      "text": "The aridni's innate spellcasting ability is Charisma (spell save DC 14). It can innately cast the following spells:\n\n* At will: <i>dancing lights, detect magic, invisibility</i>\n\n* 3/day: <i>charm person, faerie fire, mage armor</i>\n\n* 1/day: <i>spike growth</i>"
     }
   ],
   "actions": [
     {
-      "name": "Kurzschwert",
+      "name": "Short Sword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d6 + 5) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) piercing damage."
     },
     {
-      "name": "Elfen-Schleife",
+      "name": "Pixie Bow",
       "type": "special",
-      "text": "Fernkampfangriff: +8 auf Treffer, Reichweite40/160  Fuß, ein Ziel. Treffer: 7 (1d4 + 5) Durchschlagschaden."
+      "text": "Ranged Weapon Attack: +8 to hit, range 40/160 ft., one target. Hit: 7 (1d4 + 5) piercing damage."
     },
     {
       "name": "Slaver Arrows",
       "type": "special",
-      "text": "Ein Aridni kann zusätzlich zu dem normalen Schaden, den seine Pfeile verursachen, einen magischen Effekt hinzufügen. In diesem Fall wählt der Aridni einen der folgenden Effekte aus:\n\n* **Verwirrung.** Das Ziel muss einenDC 14  Weisheits-Rettungswurf bestehen oder wird für2d4-1  Runden verwirrt (wie beim Zauber).\n\n* **Angst.** Das Ziel muss einenDC 14  Weisheits-Rettungswurf bestehen oder wird für2d4  Runden verängstigt.\n\n* **Grauenhaftes Gelächter.** Das Ziel muss einenDC 14  Weisheits-Rettungswurf bestehen oder wird für2d4  Runden handlungsunfähig. Während es handlungsunfähig ist, liegt das Ziel am Boden und lacht unkontrolliert.\n\n* **Schlaf.** Das Ziel muss einenDC 14  Weisheits-Rettungswurf bestehen oder schläft für2d4  Minuten ein. Die Kreatur wacht auf, wenn sie Schaden erleidet oder wenn eine andere Kreatur eine Aktion ausführt, um sie wachzurütteln."
+      "text": "An aridni can add a magical effect in addition to the normal damage done by its arrows. If so, the aridni chooses from the following effects:\n\n* **Confusion.** The target must succeed on a DC 14 Wisdom saving throw or become confused (as the spell) for 2d4-1 rounds.\n\n* **Fear.** The target must succeed on a DC 14 Wisdom saving throw or become frightened for 2d4 rounds.\n\n* **Hideous Laughter.** The target must succeed on a DC 14 Wisdom saving throw or become incapacitated for 2d4 rounds. While incapacitated, the target is prone and laughing uncontrollably.\n\n* **Sleep.** The target must succeed on a DC 14 Wisdom saving throw or fall asleep for 2d4 minutes. The creature wakes up if it takes damage or if another creature takes an action to shake it awake."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +8",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aridni"
 }

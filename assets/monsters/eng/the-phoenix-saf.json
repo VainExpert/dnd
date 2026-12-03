@@ -14,10 +14,11 @@
   "ac": 21,
   "hp": {
     "average": 243,
-    "formula": ""
+    "formula": "18d10 + 144"
   },
   "speed": {
-    "walk": 450
+    "walk": 30,
+    "fly": 3450
   },
   "abilities": {
     "str": 25,
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "21",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 33000
   },
   "traits": [
     {
@@ -78,5 +80,18 @@
       "text": "The phoenix\nexhales a beam of brilliant, prismatic light in a\nline that is 10 feet wide and 1,000 feet long. Each\ncreature in that line must make a DC 22 Dexterity\nsaving throw, taking 45 (10d8) fire and 35 (10d6)\nradiant damage on a failed save, or half as much\ndamage on a successful one.\n\nIn battle, the phoenix is a unit with Attack +17 and\nPower +15 and can affect every unit in the battle."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Int +14, Wis +14, Cha +16",
+  "senses": "truesight 120 ft., passive Perception 24",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "radiant; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "speed_note": "30 ft., fly 3,450 ft. (hover)"
 }

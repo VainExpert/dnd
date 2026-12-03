@@ -1,20 +1,20 @@
 {
   "id": "diebeswerkzeug",
   "type": "item",
-  "name": "Diebeswerkzeug",
+  "name": "Thieves' Tools",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schwarzmarkt",
-    "Werkzeugladen",
-    "Juwelier",
-    "Feine Künste",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Black Market",
+    "Tool Shop",
+    "Jeweler",
+    "Fine Arts",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 25,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -43,12 +43,39 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeug-Set zum Schlösserknacken/Entschärfen. Nutzen: Schloss knacken (SG variabel) oder Falle entschärfen (SG variabel).",
+  "text": "- Ability: Dexterity\n- Utilize: Pick a lock (DC 15), or disarm a trap (DC 15)",
   "tags": [
-    "abenteuer",
-    "werkzeug",
-    "nützlich",
-    "schleichen",
-    "konsumiert"
+    "adventuring-gear",
+    "adventuring",
+    "tool",
+    "utility",
+    "Crawls",
+    "Consumed"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Diebeswerkzeug"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Pick a lock",
+      "ability": "dex",
+      "dc": 15,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "label": "disarm a trap",
+      "ability": "dex",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

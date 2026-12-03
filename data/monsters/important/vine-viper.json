@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 18,
-    "formula": ""
+    "formula": "4d4 + 8"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -46,13 +47,46 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none creature. Hit: 5 (1d4 + 3) piercing damage, and\nthe target must succeed on a DC 11 Constitution\nsaving throw against being magically petrified. On a\nfailed save, the creature begins to turn to wood and\nis restrained. It must repeat the saving throw at the\nend of its next turn. On a success, the effect ends.\nOn a failure, the create is petrified for the next 8\nhours."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none creature. Hit: 5 (1d4 + 3) piercing damage, and\nthe target must succeed on a DC 11 Constitution\nsaving throw against being magically petrified. On a\nfailed save, the creature begins to turn to wood and\nis restrained. It must repeat the saving throw at the\nend of its next turn. On a success, the effect ends.\nOn a failure, the create is petrified for the next 8\nhours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 11,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Nutrient Absorption",
       "type": "special",
-      "text": "The viper drives its tail into a\ntree or petrified creature within 5 feet, draining\nresources from the target to heal itself. The target\ntakes 5 (2d4) necrotic damage and the snake\nrestores hit points equal to the amount of necrotic\ndamage dealt."
+      "text": "The viper drives its tail into a\ntree or petrified creature within 5 feet, draining\nresources from the target to heal itself. The target\ntakes 5 (2d4) necrotic damage and the snake\nrestores hit points equal to the amount of necrotic\ndamage dealt.",
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "2d4",
+          "average": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 10ft., passive Perception 11"
 }

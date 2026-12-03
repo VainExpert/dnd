@@ -1,16 +1,74 @@
 {
   "id": "mondstrahl",
-  "name": "Mondstrahl",
+  "name": "Moonbeam",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "36 m (12 m x 1,5 m Zylinder)",
-  "components": "V, G, M (mehrere Mondsamen und 1 Stück Feldspat)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S, M (a moonseed leaf)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide"
+    "Druid"
   ],
-  "text": "Ein silbriger Strahl gedimmtes Licht scheint in einem 12 m hohen Zylinder mit einem 1,5 m Radius auf einen Punkt in Reichweite herab.\nWenn eine Kreatur in dem Bereich ihren Zug beginnt oder diesen zum ersten Mal betritt, wird sie von geisterhaften Flammen eingehüllt.\nSie muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 2W10 Strahlenschaden, sonst die Hälfte\nGestaltwandler sind beim Rettungswurf im Nachteil. Bei Fehlschlag nimmt er seine ursprüngliche Gestalt wieder an, bis er das Licht des Zaubers verlässt.\nDer Mondstrahl kann als Aktion 18 m in eine beliebige Richtung bewegt werden.\n\nAuf höheren Level gewirkt: pro Level 1W10 mehr Schaden"
+  "text": "A silvery beam of pale light shines down in a 5-foot-radius, 40-foot-high Cylinder centered on a point within range. Until the spell ends, Dim Light fills the Cylinder, and you can take a Magic action on later turns to move the Cylinder up to 60 feet.\n\nWhen the Cylinder appears, each creature in it makes a Constitution saving throw. On a failed save, a creature takes 2d10 Radiant damage, and if the creature is shape-shifted (as a result of the Polymorph spell, for example), it reverts to its true form and can't shape-shift until it leaves the Cylinder. On a successful save, a creature takes half as much damage only. A creature also makes this save when the spell's area moves into its space and when it enters the spell's area or ends its turn there. A creature makes this save only once per turn.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 300,
+  "aliases": [
+    "Mondstrahl"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "radiant",
+      "dice": "2d10",
+      "timing": "failed-save",
+      "text": "On a failed save, a creature takes 2d10 Radiant damage, and if the creature is shape-shifted (as a result of the Polymorph spell, for example), it reverts to its true form and can't shape-shift until it leaves the Cylinder.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d10"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-radiant",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-radiant",
+    "scaling"
+  ]
 }

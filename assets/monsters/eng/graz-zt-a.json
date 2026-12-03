@@ -14,9 +14,11 @@
   "ac": 20,
   "hp": {
     "average": 378,
-    "formula": ""
+    "formula": "36d10+180"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 22,
     "dex": 15,
@@ -37,7 +39,8 @@
   ],
   "challenge": {
     "cr": "24",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 62000
   },
   "traits": [
     {
@@ -78,5 +81,36 @@
       "text": "Graz'zt magically teleports, along with any equipment he is wearing or carrying, up to 120 feet to an unoccupied space he can see."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +9, Con +12, Wis +12",
+  "senses": "truesight 120 ft.",
+  "damage_immunities": [
+    "poison; bludgeoning, piercing, and slashing that is nonmagical"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Attack",
+      "text": "Graz'zt attacks once with the Wave of Sorrow."
+    },
+    {
+      "name": "Dance, My Puppet!",
+      "text": "One creature charmed by Graz'zt that Graz'zt can see must use its reaction to move up to its speed as Graz'zt directs."
+    },
+    {
+      "name": "Sow Discord",
+      "text": "Graz'zt casts crown of madness or dissonant whispers."
+    },
+    {
+      "name": "Teleport",
+      "text": "Graz'zt uses his Teleport action."
+    }
+  ],
+  "legendary_actions_intro": "Graz'zt can take 3 legendary actions, choosing from the options below. Only one legendary action can be used at a time and only at the end of another creautre's turn. Graz'zt regains spent legendary actions at the start of his turn."
 }

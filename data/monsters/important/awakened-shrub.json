@@ -1,6 +1,10 @@
 {
-  "name": "Erwachter Strauch",
-  "size": "Klein",
+  "name": "Awakened Shrub",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 23,
+  "size": "Small",
   "type": {
     "type": "plant",
     "tags": [
@@ -10,13 +14,19 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "neutral",
   "ac": 9,
+  "initiative": {
+    "bonus": -1,
+    "score": 9
+  },
   "hp": {
     "average": 10,
-    "formula": ""
+    "formula": "3d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 3,
     "dex": 8,
@@ -27,25 +37,48 @@
   },
   "skills": {},
   "languages": [
-    "one language known by its creator"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Schein",
-      "text": "Solange der Strauch stillsteht, ist er von einem normalen Strauch nicht zu unterscheiden."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Rechen",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +1 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 1 (1d4 - 1) Schnittschaden."
+      "name": "Rake",
+      "text": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 1,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "damage_resistances": [
+    "piercing"
+  ],
+  "habitat": [
+    "Forest"
+  ],
+  "aliases": [
+    "Erwachter Strauch"
+  ]
 }

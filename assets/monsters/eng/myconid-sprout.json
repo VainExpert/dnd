@@ -1,5 +1,9 @@
 {
   "name": "Myconid Sprout",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 222,
   "size": "Small",
   "type": {
     "type": "plant",
@@ -12,11 +16,17 @@
   },
   "alignment": "lawful neutral",
   "ac": 10,
-  "hp": {
-    "average": 7,
-    "formula": ""
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 3,
+    "formula": "1d6"
+  },
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 8,
     "dex": 10,
@@ -26,7 +36,10 @@
     "cha": 5
   },
   "skills": {},
-  "languages": [],
+  "languages": [
+    "telepathy 240 ft."
+  ],
+  "senses": "Darkvision 120 ft.; Passive Perception 10",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -34,25 +47,24 @@
   },
   "traits": [
     {
-      "name": "Distress Spores",
-      "text": "When the myconid takes damage, all other myconids within 240 feet of it can sense its pain."
-    },
-    {
       "name": "Sun Sickness",
-      "text": "While in sunlight, the myconid has disadvantage on ability checks, attack rolls, and saving throws. The myconid dies if it spends more than 1 hour in direct sunlight."
+      "text": "While in sunlight, the myconid has Disadvantage on D20 Tests. The myconid dies if it spends more than 1 hour in sunlight."
     }
   ],
   "actions": [
     {
-      "name": "Fist",
-      "type": "special",
-      "text": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4- 1) bludgeoning damage plus 2 (1d4) poison damage."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 (1d4 - 1) Bludgeoning damage plus 2 (1d4) Poison damage."
     },
     {
-      "name": "Rapport Spores (3/Day)",
-      "type": "special",
-      "text": "A 10-foot radius of spores extends from the myconid. These spores can go around corners and affect only creatures with an Intelligence of 2 or higher that aren't undead, constructs, or elementals. Affected creatures can communicate telepathically with one another while they are within 30 feet of each other. The effect lasts for 1 hour."
+      "name": "Rapport Spores",
+      "text": "The myconid expels spores in a 30-foot Emanation originating from itself. Creatures in that area with an Intelligence score of 2 or higher that aren't Constructs, Elementals, or Undead gain telepathy with a range of 30 feet for 1 hour."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

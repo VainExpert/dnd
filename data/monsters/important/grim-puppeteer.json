@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 98,
-    "formula": ""
+    "formula": "15d8 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 17,
@@ -38,7 +40,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
@@ -47,7 +50,15 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The puppeteer’s innate spellcasting\nability is Charisma (spell save DC 15). It can innately\ncast the following spells, requiring no components:\n\n* At will: <i>alter self, charm person, crown of madness</i>\n\n* 3/Day: <i>dominate person, hold person</i>"
+      "text": "The puppeteer’s innate spellcasting\nability is Charisma (spell save DC 15). It can innately\ncast the following spells, requiring no components:\n\n* At will: <i>alter self, charm person, crown of madness</i>\n\n* 3/Day: <i>dominate person, hold person</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Master Ventriloquist",
@@ -63,7 +74,25 @@
     {
       "name": "Razor Strings",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach\n15ft., one target. Hit: 10 (2d6 + 3) slashing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach\n15ft., one target. Hit: 10 (2d6 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Strings Attached (Recharge 5-6)",
@@ -71,5 +100,11 @@
       "text": "The puppeteer\nteleports to an unoccupied space within 120 feet and\nmakes three attacks with its razor strings against a\nsingle target, then casts dominate person on them. If at\nleast two of puppeteer’s attacks hit, the target has\ndisadvantage on their saving throw against the spell."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical, nonsilvered weapons"
+  ]
 }

@@ -1,18 +1,85 @@
 {
   "id": "flammenkugel",
-  "name": "Flammenkugel",
+  "name": "Flaming Sphere",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m (1,5 m Sphäre)",
-  "components": "V, G, M (Talg, Schwefel und Eisenpulver)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a ball of wax)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Zauberer",
-    "Magier"
+    "Druid",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Eine Flammende Sphäre mit 1,5 m Durchmesser erscheint an einer freien Stelle deiner Wahl in Reichweite und bleibt dort für die Wirkungsdauer bestehen. Jede Kreatur, die ihren Zug innerhalb von 1,5 m um die Sphäre beendet, muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 2W6 Feuerschaden, sonst die Hälfte\nAls Bonus Aktion kannst du die Sphäre um bis zu 9 m bewegen. Wenn die Sphäre eine Kreatur rammt, muss sie einen DEX-Rettungswurf gegen den Schaden der Sphäre durchführen und die Sphäre beendet ihre Bewegung. Sie kann über bis zu 1,5 m Hürden und bis zu 3 m breite Gruben bewegt werden. Sie entzündet brennbare Gegenstände, die nicht getragen oder gehalten werden. Sie strahlt in 6 m Radius helles Licht und gedimmtes Licht für weitere 6 m aus.\nAuf höheren Level gewirkt: pro Level 1W6 mehr Schaden"
+  "text": "You create a 5-foot-diameter sphere of fire in an unoccupied space on the ground within range. It lasts for the duration. Any creature that ends its turn within 5 feet of the sphere makes a Dexterity saving throw, taking 2d6 Fire damage on a failed save or half as much damage on a successful one.\n\nAs a Bonus Action, you can move the sphere up to 30 feet, rolling it along the ground. If you move the sphere into a creature's space, that creature makes the save against the sphere, and the sphere stops moving for the turn.\n\nWhen you move the sphere, you can direct it over barriers up to 5 feet tall and jump it across pits up to 10 feet wide. Flammable objects that aren't being worn or carried start burning if touched by the sphere, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 275,
+  "aliases": [
+    "Flammenkugel"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "2d6",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "Any creature that ends its turn within 5 feet of the sphere makes a Dexterity saving throw, taking 2d6 Fire damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "light",
+      "text": "Flammable objects that aren't being worn or carried start burning if touched by the sphere, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "light",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "light",
+    "scaling"
+  ]
 }

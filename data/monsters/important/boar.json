@@ -1,5 +1,9 @@
 {
   "name": "Boar",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 350,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,21 +16,28 @@
   },
   "alignment": "unaligned",
   "ac": 11,
-  "hp": {
-    "average": 11,
-    "formula": ""
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 13,
+    "formula": "2d8 + 4"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 13,
     "dex": 11,
-    "con": 12,
+    "con": 14,
     "int": 2,
     "wis": 9,
     "cha": 5
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 9",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -34,20 +45,43 @@
   },
   "traits": [
     {
-      "name": "Charge",
-      "text": "If the boar moves at least 20 ft. straight toward a target and then hits it with a tusk attack on the same turn, the target takes an extra 3 (1d6) slashing damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone."
-    },
-    {
-      "name": "Relentless (Recharges after a Short or Long Rest)",
-      "text": "If the boar takes 7 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+      "name": "Bloodied Fury",
+      "text": "While Bloodied, the boar has Advantage on attack rolls."
     }
   ],
   "actions": [
     {
-      "name": "Tusk",
-      "type": "special",
-      "text": "Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage."
+      "name": "Gore",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Piercing damage. If the target is a Medium or smaller creature and the boar moved 20+ feet straight toward it immediately before the hit, the target takes an extra 3 (1d6) Piercing damage and has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "1d6",
+          "average": 3,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Hill"
+  ]
 }

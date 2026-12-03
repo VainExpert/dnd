@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 17,
-    "formula": ""
+    "formula": "5d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 7,
     "dex": 15,
@@ -42,6 +44,10 @@
   },
   "traits": [
     {
+      "name": "Bossy Pants",
+      "text": "The kobold targets one ally it can see\nwithin 30 feet of it. If the target can see and hear\nthe kobold, the target can make one weapon attack\nas a reaction and gains advantage on the attack roll."
+    },
+    {
       "name": "Chatty Ring",
       "text": "As a bonus action the kobold ringleader\ncan activate this magic ring and one of its\nrecorded messages is played. The ring can store up\nto 11 messages. The messages replay in the order\nthey were recorded. Any new recordings replace the\noldest recording stored in the ring."
     },
@@ -58,13 +64,51 @@
     {
       "name": "Dagger",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 4 (1d4 + 2) piercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 4 (1d4 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Sling",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range\n30/120 ft., one target. Hit: 4 (1d4 + 2) bludgeoning\ndamage."
+      "text": "Ranged Weapon Attack: +4 to hit, range\n30/120 ft., one target. Hit: 4 (1d4 + 2) bludgeoning\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "darkvision 60 ft., Passive Perception 11"
 }

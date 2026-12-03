@@ -1,6 +1,6 @@
 {
-  "name": "Dampf",
-  "size": "Mittelgroß",
+  "name": "Angatra",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 17,
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "10d8 + 40"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 14,
     "dex": 20,
@@ -39,25 +41,40 @@
   },
   "traits": [
     {
-      "name": "Qualvoller Blick",
-      "text": "Wenn eine Kreatur, die die Augen des Angatra sehen kann, ihren Zug in30 feetReichweite des Angatra beginnt, muss sie einenDC 13Charisma-Rettungswurf durchführen, sofern der Angatra nicht handlungsunfähig ist und die Kreatur sehen kann. Bei einem misslungenen Rettungswurf wird die Schmerzschwelle der Kreatur gesenkt, sodass sie bis zum Ende ihres nächsten Zuges für alle Schadensarten anfällig ist. Sofern sie nicht überrascht wird, kann eine Kreatur den Rettungswurf vermeiden, indem sie zu Beginn ihres Zuges den Blick abwendet. Eine Kreatur, die den Blick abwendet, kann den Angatra eine volle Runde lang nicht sehen, bevor sie erneut entscheiden muss, ob sie den Blick wieder abwendet. Wenn die Kreatur in der Zwischenzeit den Angatra ansieht, muss sie sofort den Rettungswurf durchführen."
+      "name": "Agonizing Gaze",
+      "text": "When a creature that can see the angatra's eyes starts its turn within 30 feet of the angatra, it must make a DC 13 Charisma saving throw if the angatra isn't incapacitated and can see the creature. On a failed saving throw, the creature has its pain threshold lowered, so that it becomes vulnerable to all damage types until the end of its next turn. Unless it's surprised, a creature can avoid the saving throw by averting its eyes at the start of its turn. A creature that averts its eyes can't see the angatra for one full round, when it chooses anew whether to avert its eyes again. If the creature looks at the angatra in the meantime, it must immediately make the save."
     },
     {
-      "name": "Der Zorn der Ahnen",
-      "text": "Der Angatra erkennt jeden, der aus seinem Stamm stammt, sofort. Er hat einen Vorteil bei Angriffswürfen gegen solche Kreaturen, und diese Kreaturen haben einen Nachteil bei Rettungswürfen gegen die Eigenschaften und Angriffe des Angatra."
+      "name": "Ancestral Wrath",
+      "text": "The angatra immediately recognizes any individual that is descended from its tribe. It has advantage on attack rolls against such creatures, and those creatures have disadvantage on saving throws against the angatra's traits and attacks."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Angatra führt zwei Angriffe mit seinen Klauen aus."
+      "text": "The angatra makes two attacks with its claws."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf den Treffer, Reichweite5 ft: 0, eine Kreatur. Treffer: 10 (2d4 + 5) Durchbohrungsschaden; außerdem muss die Kreatur einenDC 15Konstitutions-Rettungswurf bestehen oder wird bis zum Ende ihres nächsten Zuges vor Schmerz gelähmt."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one creature. Hit: 10 (2d4 + 5) piercing damage, and the creature must succeed on a DC 15 Constitution saving throw or be paralyzed by pain until the end of its next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/angatra",
+  "aliases": [
+    "Dampf"
+  ]
 }

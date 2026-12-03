@@ -1,0 +1,186 @@
+{
+  "id": "hollow-warden",
+  "type": "subclass",
+  "name": "Hollow Warden",
+  "original_name": "Hollow Warden",
+  "rules_version": "2024",
+  "source": "Ravenloft: The Horrors Within",
+  "source_id": "RHW",
+  "source_url": "https://dnd2024.wikidot.com/ranger:hollow-warden",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/ranger:hollow-warden",
+    "https://5e.tools/data/class/class-ranger.json"
+  ],
+  "source_page": 20,
+  "summary": "Adopt a frightening transformation that helps control nearby enemies and rewards fighting while badly injured.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Adopt a frightening transformation that helps control nearby enemies and rewards fighting while badly injured."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Hollow Warden"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Hollow Warden Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Wrath of the Wild"
+    },
+    {
+      "type": "paragraph",
+      "text": "Take on a terrifying form with defensive bonuses and effects that frighten or punish nearby foes."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 7: Hungering Might"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add your Wisdom modifier to Constitution saves, with a minimum bonus of +1. Gain a source of healing from hits while Bloodied."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 11: Rot and Violence"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add offensive benefits to your transformed state."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 15: Ancient Might"
+    }
+  ],
+  "class": "Ranger",
+  "class_id": "waldlaeufer",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Hollow Warden",
+        "Hollow Warden Spells",
+        "Wrath of the Wild"
+      ],
+      "feature_details": [
+        {
+          "name": "Hollow Warden"
+        },
+        {
+          "name": "Hollow Warden Spells",
+          "spells": [
+            "wrathful smite",
+            "alter self",
+            "phantom steed",
+            "dominate beast",
+            "steel wind strike"
+          ]
+        },
+        {
+          "name": "Wrath of the Wild",
+          "conditions": [
+            "incapacitated",
+            "frightened"
+          ],
+          "saving_throw_abilities": [
+            "wis"
+          ],
+          "text": "Take on a terrifying form with defensive bonuses and effects that frighten or punish nearby foes."
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Hungering Might"
+      ],
+      "feature_details": [
+        {
+          "name": "Hungering Might",
+          "dice": [
+            "1d10"
+          ],
+          "saving_throw_abilities": [
+            "con"
+          ],
+          "text": "Add your Wisdom modifier to Constitution saves, with a minimum bonus of +1. Gain a source of healing from hits while Bloodied."
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "features": [
+        "Rot and Violence"
+      ],
+      "feature_details": [
+        {
+          "name": "Rot and Violence",
+          "text": "Add offensive benefits to your transformed state."
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Ancient Might"
+      ],
+      "feature_details": [
+        {
+          "name": "Ancient Might",
+          "conditions": [
+            "frightened",
+            "exhaustion"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "wrathful smite"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "alter self"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "phantom steed"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 13,
+        "spells": [
+          "dominate beast"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "spells": [
+          "steel wind strike"
+        ]
+      }
+    ]
+  }
+}

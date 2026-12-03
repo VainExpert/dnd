@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 14,
@@ -64,5 +66,16 @@
       "text": "The crystalline horror launches a spray\nof razor-sharp shards of glass from its body in a 30-foot cone. Each\ncreature in that area must make a DC 13 Dexterity saving throw, taking\n17 (5d6) piercing damage on a failed save, or half as much damage on\na successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_resistances": [
+    "cold"
+  ],
+  "reactions": [
+    {
+      "name": "Bend Light",
+      "text": "The crystalline horror can refract natural light into a\nbright light that makes it harder to be hit by melee attacks.\nThe crystalline horror adds 3 to its AC against one melee\nattack that would hit it. To do so, the crystalline horror\nmust see the attack. This ability cannot be used in natural\nor magical darkness."
+    }
+  ]
 }

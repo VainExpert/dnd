@@ -1,5 +1,9 @@
 {
   "name": "Giant Toad",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 360,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,12 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d10 + 6"
   },
   "speed": {
-    "swim": 40
+    "walk": 30,
+    "swim": 30
   },
   "abilities": {
     "str": 15,
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -37,24 +47,27 @@
   "traits": [
     {
       "name": "Amphibious",
-      "text": "The toad can breathe air and water"
+      "text": "The toad can breathe air and water."
     },
     {
       "name": "Standing Leap",
-      "text": "The toad's long jump is up to 20 ft. and its high jump is up to 10 ft., with or without a running start."
+      "text": "The toad's Long Jump is up to 20 feet and its High Jump is up to 10 feet with or without a running start."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 5 (1d10) poison damage, and the target is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the toad can't bite another target."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage plus 5 (2d4) Poison damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12)."
     },
     {
       "name": "Swallow",
-      "type": "special",
-      "text": "The toad makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the toad, and it takes 10 (3d6) acid damage at the start of each of the toad's turns. The toad can have only one target swallowed at a time.\n\nIf the toad dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone."
+      "text": "The toad swallows a Medium or smaller target it is grappling. While swallowed, the target isn't Grappled but has the Blinded and Restrained conditions, and it has Total Cover against attacks and other effects outside the toad. In addition, the target takes 10 (3d6) Acid damage at the end of each of the toad's turns. The toad can have only one target swallowed at a time, and it can't use Bite while it has a swallowed target. If the toad dies, a swallowed creature is no longer Restrained and can escape from the corpse using 5 feet of movement, exiting with the Prone condition."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Coastal",
+    "Forest",
+    "Swamp",
+    "Underdark"
+  ]
 }

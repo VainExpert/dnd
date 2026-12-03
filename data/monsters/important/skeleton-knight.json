@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 37,
-    "formula": ""
+    "formula": "5d8 + 15"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 15,
@@ -39,8 +41,49 @@
     {
       "name": "Melee Weapon",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target.\nHit: varies, damage is determined by weapon. Battleaxe or longsword: 5\n(1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with\ntwo hands. Greatsword: 9 (2d6 + 1) slashing damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target.\nHit: varies, damage is determined by weapon. Battleaxe or longsword: 5\n(1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with\ntwo hands. Greatsword: 9 (2d6 + 1) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+1",
+          "average": 5,
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+1",
+          "average": 6,
+          "alternative": true,
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "2d6+1",
+          "average": 9,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "armor scraps",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_vulnerabilities": [
+    "bludgeoning"
+  ]
 }

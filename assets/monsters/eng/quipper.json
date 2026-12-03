@@ -1,5 +1,9 @@
 {
   "name": "Quipper",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 366,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,11 +16,18 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5,
+    "swim": 40
+  },
   "abilities": {
     "str": 2,
     "dex": 16,
@@ -27,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -34,20 +46,18 @@
   },
   "traits": [
     {
-      "name": "Blood Frenzy",
-      "text": "The quipper has advantage on melee attack rolls against any creature that doesn't have all its hit points."
-    },
-    {
       "name": "Water Breathing",
-      "text": "The quipper can breathe only underwater."
+      "text": "The piranha can breathe only underwater."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 1 piercing damage."
+      "text": "Melee Attack Roll: +5 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. Hit: 1 Piercing damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Piranha",
+  "habitat": [
+    "Underwater"
+  ]
 }

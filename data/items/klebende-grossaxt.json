@@ -1,23 +1,23 @@
 {
   "id": "klebende-grossaxt",
   "type": "item",
-  "name": "Klebende Großaxt",
+  "name": "Sticky Greataxe",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "weapon",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 100,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,15 +37,47 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_attack",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese Großaxt fühlt sich sehr klebrig an. Sie gibt einen +1 Bonus auf Angriffs- und Schadenswürfe. Manchmal scheint sie in getroffenen Kreaturen kleben zu bleiben und mehr Schaden zu verursachen.",
+  "text": "This large axe feels very sticky, it gives a +1 bonus to attack and damage throws, and sometimes it seems to stick in hit creatures and cause more damage.",
   "tags": [
-    "waffe",
-    "kampf",
-    "magisch",
-    "bonus"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "combat",
+    "magic",
+    "Bonuses"
+  ],
+  "aliases": [
+    "Klebende Großaxt"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

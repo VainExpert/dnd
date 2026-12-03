@@ -1,6 +1,6 @@
 {
-  "name": "Abgrundgestalt (B)",
-  "size": "Mittelgroß",
+  "name": "Abyssal Wretch (B)",
+  "size": "Medium",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,15 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 11,
   "hp": {
     "average": 18,
-    "formula": ""
+    "formula": "4d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 9,
     "dex": 12,
@@ -36,6 +38,26 @@
     "proficiency_bonus": 2
   },
   "traits": [],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
+    }
+  ],
+  "source": "creature",
+  "senses": "darkvision 120 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/abyssal-wretch-b",
+  "aliases": [
+    "Abgrundgestalt (B)"
+  ]
 }

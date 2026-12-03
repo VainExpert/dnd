@@ -1,23 +1,32 @@
 {
   "name": "Lizard King/Queen",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 197,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "elemental",
     "tags": [
       "medium",
-      "humanoid",
+      "elemental",
       "cr4",
-      "monster-manual",
-      "lizardfolk"
+      "monster-manual"
     ]
   },
-  "alignment": "chaotic evil",
+  "alignment": "neutral",
   "ac": 15,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d8 + 24"
   },
   "speed": {
+    "walk": 30,
+    "burrow": 20,
     "swim": 30
   },
   "abilities": {
@@ -30,48 +39,52 @@
   },
   "skills": {
     "Perception": 4,
-    "Stealth": 5,
-    "Survival": 4
+    "Stealth": 5
   },
   "languages": [
-    "Abyssal",
-    "Draconic"
+    "Draconic",
+    "Primordial (Terran)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Hold Breath",
-      "text": "The lizardfolk can hold its breath for 15 minutes."
-    },
-    {
-      "name": "Skewer",
-      "text": "Once per turn, when the lizardfolk makes a melee attack with its trident and hits, the target takes an extra 10 (3d6) damage, and the lizardfolk gains temporary hit points equal to the extra damage dealt."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The lizardfolk makes two attacks: one with its bite and one with its claws or trident or two melee attacks with its trident."
+      "text": "The lizardfolk makes one Bite attack and one Earthen Maul attack."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Piercing damage. If the target is a creature that isn't a Construct or an Undead, the lizardfolk gains Temporary Hit Points equal to the damage dealt."
     },
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) slashing damage."
-    },
-    {
-      "name": "Trident",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 6 (1d6 + 3) piercing damage, or 7 (1d8 + 3) piercing damage if used with two hands to make a melee attack."
+      "name": "Earthen Maul",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Lizardfolk Sovereign",
+  "saving_throws": {
+    "con": 4,
+    "wis": 2
+  },
+  "condition_immunities": [
+    "frightened"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Charge",
+      "text": "The lizardfolk moves up to its Speed or Swim Speed straight toward an enemy it can see."
+    }
+  ],
+  "habitat": [
+    "Forest",
+    "Swamp"
+  ],
+  "treasure": [
+    "Individual"
+  ]
 }

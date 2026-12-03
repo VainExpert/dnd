@@ -1,5 +1,9 @@
 {
   "name": "Dire Wolf",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 352,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 14,
-  "hp": {
-    "average": 37,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 22,
+    "formula": "3d10 + 6"
+  },
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 17,
     "dex": 15,
@@ -26,10 +36,11 @@
     "cha": 7
   },
   "skills": {
-    "Perception": 3,
+    "Perception": 5,
     "Stealth": 4
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -37,20 +48,36 @@
   },
   "traits": [
     {
-      "name": "Keen Hearing and Smell",
-      "text": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
-    },
-    {
       "name": "Pack Tactics",
-      "text": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The wolf has Advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Piercing damage. If the target is a Large or smaller creature, it has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Hill"
+  ]
 }

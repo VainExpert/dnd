@@ -1,20 +1,20 @@
 {
   "id": "steinmetzwerkzeug",
   "type": "item",
-  "name": "Steinmetzwerkzeug",
+  "name": "Mason's Tools",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Werkzeugladen",
-    "Juwelier",
-    "Tempel"
+    "Tool Shop",
+    "Jeweler",
+    "Temple"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 10,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -43,10 +43,30 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeug-Set für Steinbearbeitung. Nutzen: Kann ein Symbol oder ein Loch in Stein zu hauen (SG 10). Fertigen: Flaschenzug",
+  "text": "- Ability: Strength\n- Utilize: Chisel a symbol or hole in stone (DC 10)\n- Craft: Block and Tackle",
   "tags": [
-    "handwerk",
-    "werkzeug",
-    "nützlich"
+    "adventuring-gear",
+    "Handicraft",
+    "tool",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Steinmetzwerkzeug"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Chisel a symbol or hole in stone",
+      "ability": "str",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Marilith",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 204,
   "size": "Large",
   "type": {
     "type": "fiend",
@@ -12,12 +16,19 @@
     ]
   },
   "alignment": "chaotic evil",
-  "ac": 18,
-  "hp": {
-    "average": 189,
-    "formula": ""
+  "ac": 16,
+  "initiative": {
+    "bonus": 10,
+    "score": 20
   },
-  "speed": {},
+  "hp": {
+    "average": 220,
+    "formula": "21d10 + 105"
+  },
+  "speed": {
+    "walk": 40,
+    "climb": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 20,
@@ -26,55 +37,79 @@
     "wis": 16,
     "cha": 20
   },
-  "skills": {},
+  "skills": {
+    "Perception": 8
+  },
   "languages": [
-    "Abyssal",
-    "telepathy 120 ft."
+    "Abyssal; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 18",
   "challenge": {
     "cr": "16",
+    "xp": 15000,
     "proficiency_bonus": 5
   },
   "traits": [
     {
-      "name": "Magic Resistance",
-      "text": "The marilith has advantage on saving throws against spells and other magical effects."
+      "name": "Demonic Restoration",
+      "text": "If the marilith dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
     },
     {
-      "name": "Magic Weapons",
-      "text": "The marilith's weapon attacks are magical."
+      "name": "Magic Resistance",
+      "text": "The marilith has Advantage on saving throws against spells and other magical effects."
     },
     {
       "name": "Reactive",
-      "text": "The marilith can take one reaction on every turn in combat."
+      "text": "The marilith can take one Reaction on every turn of combat."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The marilith can make seven attacks: six with its longswords and one with its tail."
+      "text": "The marilith makes six Pact Blade attacks and uses Constrict."
     },
     {
-      "name": "Longsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage."
+      "name": "Pact Blade",
+      "text": "Melee Attack Roll: +10, reach 5 ft. Hit: 10 (1d10 + 5) Slashing damage plus 7 (2d6) Necrotic damage."
     },
     {
-      "name": "Tail",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one creature. Hit: 15 (2d10 + 4) bludgeoning damage. If the target is Medium or smaller, it is grappled (escape DC 19). Until this grapple ends, the target is restrained, the marilith can automatically hit the target with its tail, and the marilith can't make tail attacks against other targets."
-    },
-    {
-      "name": "Teleport",
-      "type": "special",
-      "text": "The marilith magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see."
-    },
-    {
-      "name": "Variant: Summon Demon (1/Day)",
-      "type": "special",
-      "text": "The demon chooses what to summon and attempts a magical summoning.\n\nA marilith has a 50 percent chance of summoning 1d6 vrocks, 1d4 hezrous, 1d3 glabrezus, 1d2 nalfeshnees, or one marilith.\n\nA summoned demon appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other demons. It remains for 1 minute, until it or its summoner dies, or until its summoner dismisses it as an action."
+      "name": "Constrict",
+      "text": "Strength Saving Throw: DC 17, one Medium or smaller creature the marilith can see within 5 feet. Failure: 15 (2d10 + 4) Bludgeoning damage. The target has the Grappled condition (escape DC 14), and it has the Restrained condition until the grapple ends."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 9,
+    "con": 10,
+    "wis": 8,
+    "cha": 10
+  },
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Teleport (Recharge 5–6)",
+      "text": "The marilith teleports up to 120 feet to an unoccupied space it can see."
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "Trigger: The marilith is hit by a melee attack roll while holding a weapon. Response: The marilith adds 5 to its AC against that attack, possibly causing it to miss."
+    }
+  ],
+  "habitat": [
+    "Planar, Abyss"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

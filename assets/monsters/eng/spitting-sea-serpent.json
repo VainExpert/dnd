@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 97,
-    "formula": ""
+    "formula": "13d10 + 26"
   },
   "speed": {
+    "walk": 10,
     "swim": 40
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
@@ -66,5 +68,13 @@
       "text": "Ranged Weapon Attack: +8 to hit, range 60 ft., one target. Hit: 15\n(3d6 + 5) acid damage. This attack can be used underwater."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "poisoned, prone"
+  ]
 }

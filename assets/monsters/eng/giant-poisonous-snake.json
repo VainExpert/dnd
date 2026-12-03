@@ -1,5 +1,9 @@
 {
   "name": "Giant Poisonous Snake",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 361,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,12 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 14,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
   "speed": {
-    "swim": 30
+    "walk": 40,
+    "swim": 40
   },
   "abilities": {
     "str": 10,
@@ -31,6 +40,7 @@
     "Perception": 2
   },
   "languages": [],
+  "senses": "Blindsight 10 ft.; Passive Perception 12",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -40,9 +50,16 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 6 (1d4 + 4) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one."
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 6 (1d4 + 4) Piercing damage plus 4 (1d8) Poison damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Giant Venomous Snake",
+  "habitat": [
+    "Coastal",
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Swamp"
+  ]
 }

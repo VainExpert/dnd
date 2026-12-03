@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 21,
-    "formula": ""
+    "formula": "6d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 7,
     "dex": 14,
@@ -64,5 +66,12 @@
       "text": "Melee Weapon Attack: +4 to hit, reach 15 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 30 ft. (blind beyond this radius), tremorsense 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "blinded"
+  ]
 }

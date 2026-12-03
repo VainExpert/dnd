@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 225,
-    "formula": ""
+    "formula": "30d8 + 90"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 20,
@@ -38,7 +40,8 @@
   ],
   "challenge": {
     "cr": "18",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 20000
   },
   "traits": [
     {
@@ -62,6 +65,26 @@
       "text": "When the drow uses its action to cast a spell, it can make one weapon attack as a bonus action."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The drow makes three scimitar attacks."
+    },
+    {
+      "name": "Scimitar",
+      "type": "special",
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) slashing damage plus 18 (4d8) poison damage. In addition, the target has disadvantage on the next saving throw it makes against a spell the drow casts before the end of the drow's next turn."
+    },
+    {
+      "name": "Hand Crossbow",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +11 to hit, range 30/120 ft., one target. Hit: 8 (1d6 + 5) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 hour. If the saving throw fails by 5 or more, the target is also unconscious while poisoned in this way. The target regains consciousness if it takes damage or if another creature takes an action to shake it."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 183,
+  "ac_note": "18 with mage armor",
+  "saving_throws": "Dex +11, Con +9, Cha +10",
+  "senses": "darkvision 120 ft., passive Perception 18"
 }

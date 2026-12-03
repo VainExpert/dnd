@@ -1,0 +1,289 @@
+{
+  "id": "circle-of-the-land-druid-warcraft",
+  "type": "subclass",
+  "name": "Circle of the Land (Druid, Warcraft)",
+  "original_name": "Circle of the Land",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/druid:circle-of-the-land",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/druid:circle-of-the-land",
+    "https://5e.tools/data/class/class-druid.json"
+  ],
+  "source_page": 25,
+  "summary": "Druid specialization using the Circle of the Land feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Druid specialization using the Circle of the Land feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Circle of the Land"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Circle of the Land Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Land's Aid"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Natural Recovery"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Nature's Ward"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Nature's Sanctuary"
+    }
+  ],
+  "class": "Druid (Warcraft)",
+  "class_id": "druide-warcraft",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Circle of the Land",
+        "Circle of the Land Spells",
+        "Land's Aid"
+      ],
+      "feature_details": [
+        {
+          "name": "Circle of the Land"
+        },
+        {
+          "name": "Circle of the Land Spells",
+          "spells": [
+            "blur",
+            "burning hands",
+            "fire bolt",
+            "fireball",
+            "blight",
+            "wall of stone",
+            "fog cloud",
+            "hold person",
+            "ray of frost",
+            "sleet storm",
+            "ice storm",
+            "cone of cold",
+            "misty step",
+            "shocking grasp",
+            "sleep",
+            "lightning bolt",
+            "freedom of movement",
+            "tree stride",
+            "acid splash",
+            "ray of sickness",
+            "web",
+            "stinking cloud",
+            "polymorph",
+            "insect plague"
+          ]
+        },
+        {
+          "name": "Land's Aid",
+          "dice": [
+            "2d6",
+            "1d6",
+            "3d6",
+            "4d6"
+          ],
+          "saving_throw_abilities": [
+            "con"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Natural Recovery"
+      ],
+      "feature_details": [
+        {
+          "name": "Natural Recovery"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Nature's Ward"
+      ],
+      "feature_details": [
+        {
+          "name": "Nature's Ward",
+          "conditions": [
+            "poisoned"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Nature's Sanctuary"
+      ],
+      "feature_details": [
+        {
+          "name": "Nature's Sanctuary",
+          "conditions": [
+            "incapacitated"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Arid Land",
+        "spells": [
+          "blur",
+          "burning hands",
+          "fire bolt"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Arid Land",
+        "spells": [
+          "fireball"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "Arid Land",
+        "spells": [
+          "blight"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Arid Land",
+        "spells": [
+          "wall of stone"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Polar Land",
+        "spells": [
+          "fog cloud",
+          "hold person",
+          "ray of frost"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Polar Land",
+        "spells": [
+          "sleet storm"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "Polar Land",
+        "spells": [
+          "ice storm"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Polar Land",
+        "spells": [
+          "cone of cold"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Temperate Land",
+        "spells": [
+          "misty step",
+          "shocking grasp",
+          "sleep"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Temperate Land",
+        "spells": [
+          "lightning bolt"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "Temperate Land",
+        "spells": [
+          "freedom of movement"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Temperate Land",
+        "spells": [
+          "tree stride"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Tropical Land",
+        "spells": [
+          "acid splash",
+          "ray of sickness",
+          "web"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Tropical Land",
+        "spells": [
+          "stinking cloud"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "Tropical Land",
+        "spells": [
+          "polymorph"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Tropical Land",
+        "spells": [
+          "insect plague"
+        ]
+      }
+    ]
+  }
+}

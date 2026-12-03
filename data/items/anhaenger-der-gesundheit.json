@@ -1,19 +1,19 @@
 {
   "id": "anhaenger-der-gesundheit",
-  "type": "Wundersamer Gegenstand",
-  "name": "Anhänger der Gesundheit",
+  "type": "Wondrous Item",
+  "name": "Periapt of Health",
   "vendors": [
-    "Ishmar's Magisches Allerlei"
+    "Ishmar's Magical Sundries"
   ],
   "rules_version": "2024",
-  "source": "DMG'24",
-  "item_category": "Wundersamer Gegenstand",
-  "rarity": "ungewöhnlich",
+  "source": "XDMG",
+  "item_category": "wondrous-item",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": null,
+  "attunement_text": "requires attunement",
   "consumable": false,
   "equippable": true,
-  "equip_slot": "hals",
+  "equip_slot": "neck",
   "stackable": false,
   "weight": {
     "value": 0,
@@ -21,7 +21,7 @@
   },
   "price": {
     "amount": 150,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -31,24 +31,41 @@
   },
   "uses": {
     "max": 1,
-    "recharge": "Lange Rast"
+    "recharge": "Long Rest"
   },
   "modifiers": [],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "contained_item_ids": [],
   "effects": [
-    "2W4 + 2 Heilung"
+    "2d4 + 2 healing"
   ],
-  "use_cost": "Aktion",
-  "text": "Wenn du diesen Anhänger trägst, kannst du mit einer Aktion 2W4 + TP bei dir selbst heilen. Diese Fähigkeitkann nur einmal pro Tag genutzt werden und wird am Morgen zurückgesetzt. Außerdem hat der Träger Vorteil auf Rettungswürfe gegen den Vergiftet Zustand (bekommen oder beenden).",
+  "use_cost": "Action",
+  "text": "While wearing this pendant, you can take a Magic action to regain 2d4 + 2 Hit Points. Once used, this property can't be used again until the next dawn.\n\nIn addition, you have Advantage on saving throws to avoid or end the Poisoned condition while you wear this pendant.",
   "tags": [
-    "magisch",
-    "schutz",
-    "nützlich",
-    "abenteuer",
-    "einstimmung",
-    "anhänger",
-    "heilung"
+    "wondrous-item",
+    "equippable",
+    "slot-neck",
+    "attunement",
+    "magic",
+    "protection",
+    "utility",
+    "adventuring",
+    "Consistency",
+    "Trailers",
+    "healing"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 284,
+  "aliases": [
+    "Anhänger der Gesundheit"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "equippable",
+    "slot-neck",
+    "attunement"
   ]
 }

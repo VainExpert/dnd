@@ -14,9 +14,10 @@
   "ac": 27,
   "hp": {
     "average": 738,
-    "formula": ""
+    "formula": "36d20 + 360"
   },
   "speed": {
+    "walk": 20,
     "fly": 140
   },
   "abilities": {
@@ -35,7 +36,8 @@
   ],
   "challenge": {
     "cr": "30",
-    "proficiency_bonus": 9
+    "proficiency_bonus": 9,
+    "xp": 155000
   },
   "traits": [
     {
@@ -96,5 +98,29 @@
       "text": "Melee Weapon Attack: +19 to hit, reach 15 ft., one target. Hit:\n45 (10d6 + 10) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +19, Con +19",
+  "senses": "darkvision 120 ft., tremorsense 60 ft., passive Perception 26",
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "\"acid, cold, fire, lightning, thunder;"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Attack",
+      "text": "The Ravager makes one claw or bite attack."
+    },
+    {
+      "name": "Move",
+      "text": "The Ravager moves up to half of its speed."
+    },
+    {
+      "name": "Charge (Costs 2 Actions)",
+      "text": "The Ravager charges at a target of its choice and makes one claw attack."
+    }
+  ],
+  "legendary_actions_intro": "The Ravager can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The Ravager regains spent legendary\nactions at the start of its turn."
 }

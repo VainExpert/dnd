@@ -4,12 +4,12 @@
   "aliases": [],
   "source": "homebrew",
   "image": "",
-  "kind": "Verbündeter",
+  "kind": "Ally",
   "npc": true,
   "size": "Medium",
   "creature_type": "Humanoid",
-  "subtype": "Mensch",
-  "alignment": "rechtschaffen gut",
+  "subtype": "Human",
+  "alignment": "Lawful Good",
   "armor_class": {
     "value": 15,
     "note": "[[item:beschlagene-lederruestung]]"
@@ -62,7 +62,7 @@
     "Überlebenskunst": 10
   },
   "damage_resistances": [
-    "Feuer"
+    "fire"
   ],
   "damage_immunities": [],
   "damage_vulnerabilities": [],
@@ -76,9 +76,9 @@
   "languages": {
     "speaks": [
       "Weltsprache",
-      "Drakonisch",
-      "Zwergisch",
-      "Elfisch"
+      "Draconic",
+      "Dwarvish",
+      "Elvish"
     ],
     "understands": []
   },
@@ -145,21 +145,69 @@
         "level_2": 3,
         "level_3": 3,
         "level_4": 2
-      }
+      },
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 17,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Multiangriff",
+      "name": "Multi-attack",
       "text": "Amalia makes two attacks with her weapons."
     },
     {
       "name": "Rapier +1",
-      "text": "*Nahkampfwaffenangriff:* +11, 1,5 m, 1 Ziel. *Treffer:* 1W8 + 7 piercing damage."
+      "text": "*Melee Weapon Attack:* +11, 1.5 m, 1 target. *Hit:* 1d8 +7 piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+7",
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow +3",
-      "text": "*Fernkampfwaffenangriff:* +15, 45/180 m, 1 Ziel. *Treffer:* 1W8 + 8 piercing damage."
+      "text": "*Ranged Weapon Attack:* +15, 45/180 m, 1 target. *Hit:* 1d8 +8 piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+8",
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "bonus_actions": [

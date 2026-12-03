@@ -1,17 +1,84 @@
 {
   "id": "dornenpeitsche",
-  "name": "Dornenpeitsche",
+  "name": "Thorn Whip",
   "level": 0,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (der Stamm einer Pflanze mit Dornen)",
-  "duration": "Unmittelbar",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (the stem of a plant with thorns)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Druide"
+    "Druid"
   ],
-  "text": "Du erschaffst eine lange, rankenartige mit Dornen bedeckte Peitsche, die auf deinen Befehl hin nach einer Kreatur in Reichweite schlägt.\nFühre einen Nahkampf-Zauberangriff gegen das Ziel durch.\nBei Treffer: 1W6 Stichschaden und wenn es sich um eine große oder kleinere Kreatur handelt, wird sie 3 m auf dich zu gezogen.\n\nAuf höheren Level: Schaden steigt um je 1W6 auf Level 5, 11 und 17."
+  "text": "You create a vine-like whip covered in thorns that lashes out at your command toward a creature in range. Make a melee spell attack against the target. On a hit, the target takes 1d6 Piercing damage, and if it is Large or smaller, you can pull it up to 10 feet closer to you.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 333,
+  "aliases": [
+    "Dornenpeitsche"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "melee",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "piercing",
+      "dice": "1d6",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d6 Piercing damage, and if it is Large or smaller, you can pull it up to 10 feet closer to you.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d6"
+        },
+        {
+          "level": 11,
+          "dice": "3d6"
+        },
+        {
+          "level": 17,
+          "dice": "4d6"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-transmutation",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-piercing",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-transmutation",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-piercing",
+    "scaling"
+  ]
 }

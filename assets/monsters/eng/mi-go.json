@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 76,
-    "formula": ""
+    "formula": "8d8 + 40"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -70,5 +71,17 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (3d6 + 4) slashing damage, and the target is grappled (escape DC 13). If both claw attacks strike the same target in a single turn, the target takes an additional 13 (2d12) psychic damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +6, Con +8, Cha +4",
+  "senses": "blindsight 30 ft., darkvision 240 ft., passive Perception 15",
+  "damage_resistances": [
+    "radiant, cold"
+  ],
+  "reactions": [
+    {
+      "name": "Spore Release",
+      "text": "When a mi-go dies, it releases its remaining spores. All living creatures within 10 feet take 14 (2d8 + 5) poison damage and become poisoned; a successful DC 16 Constitution saving throw halves the damage and prevents poisoning. A poisoned creature repeats the saving throw at the end of its turn, ending the effect on itself with a success."
+    }
+  ]
 }

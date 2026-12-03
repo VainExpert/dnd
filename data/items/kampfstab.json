@@ -1,22 +1,22 @@
 {
   "id": "kampfstab",
   "type": "item",
-  "name": "Kampfstab",
+  "name": "Quarterstaff",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Schreiner"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 2,
@@ -24,9 +24,19 @@
   },
   "price": {
     "amount": 2,
-    "currency": "SM"
+    "currency": "sp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -42,13 +52,28 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "wucht",
-    "einfach",
-    "nahkampf",
-    "vielseitig",
-    "umwerfen"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "versatile",
+    "damage-bludgeoning",
+    "adventuring",
+    "combat",
+    "bludgeoning",
+    "simple",
+    "melee",
+    "topple"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Kampfstab"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "damage-bludgeoning"
   ]
 }

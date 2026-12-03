@@ -1,25 +1,25 @@
 {
   "id": "wuestenkleidung",
   "type": "item",
-  "name": "Wüstenkleidung",
+  "name": "Desert Clothing",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Schneider",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Tailor",
+    "Jeweler"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "item_category": "clothing",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "body",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -43,9 +43,20 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diese Wüstenkleidung trägst, aber keine Mittlere oder Schwere Rüstung, schaffst du automatisch Rettungswürfe gegen die Effekte von extreme Hitze.",
+  "text": "When you wear this desert garment, but not medium or heavy armor, you automatically create rescue throws against the effects of extreme heat.",
   "tags": [
-    "kleidung",
-    "wetter"
+    "clothing",
+    "equippable",
+    "slot-body",
+    "weather conditions"
+  ],
+  "aliases": [
+    "Wüstenkleidung"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-body"
   ]
 }

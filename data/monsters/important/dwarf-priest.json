@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "5d8 + 5"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 10,
     "dex": 10,
@@ -46,13 +48,65 @@
     },
     {
       "name": "Divine Eminence",
-      "text": "As a bonus action, the priest can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If the priest expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st."
+      "text": "As a bonus action, the priest can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If the priest expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st.",
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The priest is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 14, +6 to hit with spell attacks). The priest has the following cleric spells prepared:\n\n* Cantrips (at will): <i>light, sacred flame, thaumaturgy</i>\n\n* 1st level (4 slots): <i>cure wounds, guiding bolt, sanctuary</i>\n\n* 2nd level (3 slots): <i>lesser restoration, spiritual weapon</i>\n\n* 3rd level (2 slots): <i>dispel magic, spirit guardians</i>"
+      "text": "The priest is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 14, +6 to hit with spell attacks). The priest has the following cleric spells prepared:\n\n* Cantrips (at will): <i>light, sacred flame, thaumaturgy</i>\n\n* 1st level (4 slots): <i>cure wounds, guiding bolt, sanctuary</i>\n\n* 2nd level (3 slots): <i>lesser restoration, spiritual weapon</i>\n\n* 3rd level (2 slots): <i>dispel magic, spirit guardians</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Mace",
+      "type": "special",
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 999,
+  "ac_note": "chain shirt",
+  "senses": "darkvision, passive Perception 13",
+  "damage_resistances": [
+    "poison"
+  ]
 }

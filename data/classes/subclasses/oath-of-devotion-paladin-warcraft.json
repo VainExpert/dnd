@@ -1,0 +1,170 @@
+{
+  "id": "oath-of-devotion-paladin-warcraft",
+  "type": "subclass",
+  "name": "Oath of Devotion (Paladin, Warcraft)",
+  "original_name": "Oath of Devotion",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/paladin:oath-of-devotion",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/paladin:oath-of-devotion",
+    "https://5e.tools/data/class/class-paladin.json"
+  ],
+  "source_page": 48,
+  "summary": "Paladin specialization using the Oath of Devotion feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Paladin specialization using the Oath of Devotion feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Oath of Devotion"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Oath of Devotion Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Sacred Weapon"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 7: Aura of Devotion"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 15: Smite of Protection"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 20: Holy Nimbus"
+    }
+  ],
+  "class": "Paladin (Warcraft)",
+  "class_id": "paladin-warcraft",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Oath of Devotion",
+        "Oath of Devotion Spells",
+        "Sacred Weapon"
+      ],
+      "feature_details": [
+        {
+          "name": "Oath of Devotion"
+        },
+        {
+          "name": "Oath of Devotion Spells",
+          "spells": [
+            "protection from evil and good",
+            "shield of faith",
+            "aid",
+            "zone of truth",
+            "beacon of hope",
+            "dispel magic",
+            "freedom of movement",
+            "guardian of faith",
+            "commune",
+            "flame strike"
+          ]
+        },
+        {
+          "name": "Sacred Weapon"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Aura of Devotion"
+      ],
+      "feature_details": [
+        {
+          "name": "Aura of Devotion",
+          "conditions": [
+            "charmed"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Smite of Protection"
+      ],
+      "feature_details": [
+        {
+          "name": "Smite of Protection",
+          "spells": [
+            "divine smite"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "features": [
+        "Holy Nimbus"
+      ],
+      "feature_details": [
+        {
+          "name": "Holy Nimbus"
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "protection from evil and good",
+          "shield of faith"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "aid",
+          "zone of truth"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "beacon of hope",
+          "dispel magic"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 13,
+        "spells": [
+          "freedom of movement",
+          "guardian of faith"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "spells": [
+          "commune",
+          "flame strike"
+        ]
+      }
+    ]
+  }
+}

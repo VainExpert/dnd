@@ -14,9 +14,11 @@
   "ac": 19,
   "hp": {
     "average": 187,
-    "formula": ""
+    "formula": "15d12 + 90"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 29,
     "dex": 15,
@@ -37,7 +39,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -72,5 +75,14 @@
       "text": "A volcano giant can exhale a cloud\nof warm and sulfuric gas in a 30-foot cone. All creatures in the area must\nsucceed on a DC 19 Constitution saving throw or take 35 (10d6) acid\ndamage and be poisoned for 1 minute."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +11",
+  "senses": "passive Perception 19",
+  "damage_immunities": [
+    "fire"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ]
 }

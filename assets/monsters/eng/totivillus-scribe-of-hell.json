@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 299,
-    "formula": ""
+    "formula": "26d8 + 182"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -57,7 +58,7 @@
     },
     {
       "name": "Spellcasting",
-      "text": "Totivillus is a 20th-level spellcaster who uses Intelligence as his spellcasting ability (spell save DC 23, +15 to hit with spell attacks). He requires no material components to cast his spells. Totivillus has the following wizard spells prepared:\n\nCantrips (at will): chill touch, light, minor illusion, poison spray, prestidigitation\n\n1st level (4 slots): comprehend languages, disguise self, illusory script, magic missile, unseen servant\n\n2nd level (3 slots): blindness/deafness, hold person, mirror image, misty step\n\n3rd level (3 slots): counterspell, dispel magic, haste, protection from energy\n\n4th level (3 slots): banishment, dimension door, greater invisibility, polymorph\n\n5th level (3 slots): dominate person, geas, modify memory, passwall\n\n6th level (2 slots): eyebite, guards and wards, mass suggestion\n\n7th level (2 slots): forcecage, plane shift\n\n8th level (1 slot): feeblemind\n\n9th level (1 slot): time stop"
+      "text": "Totivillus is a 20th-level spellcaster who uses Intelligence as his spellcasting ability (spell save DC 23, +15 to hit with spell attacks). He requires no material components to cast his spells. Totivillus has the following wizard spells prepared:\n\nCantrips (at will): chill touch, light, minor illusion, poison spray, prestidigitation\n\n1st level (4 slots): comprehend languages, disguise self, illusory script, magic missile, unseen servant\n\n2nd level (3 slots): blindness/deafness, hold person, mirror image, misty step\n\n3rd level (3 slots): counterspell, dispel magic, haste, protection from energy\n\n4th level (3 slots): banishment, dimension door, greater invisibility, polymorph\n\n5th level (3 slots): dominate person, geas, modify memory, passwall\n\n6th level (2 slots): eyebite, guards and wards, mass suggestion\n\n7th level (2 slots): forcecage, plane shift\n\n8th level (1 slot): Befuddlement\n\n9th level (1 slot): time stop"
     },
     {
       "name": "Magic Resistance",
@@ -93,5 +94,35 @@
       "text": "Ranged Spell Attack: +15 to hit, range 120 ft., one target. Hit: 65 (10d12) force damage plus 33 (6d10) thunder damage; a successful DC 20 Dexterity saving throw halves thunder damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +11, Con +14, Int +15, Wis +13, Cha +11",
+  "senses": "truesight 30 ft., darkvision 60 ft., passive Perception 23",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Totivillus can take 3 legendary actions, choosing from the options below",
+      "text": "Only one option can be used at a time and only at the end of another creature's turn. Totivillus regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Claw Attack",
+      "text": "Totivillus makes one claw attack."
+    },
+    {
+      "name": "Devil's Mark",
+      "text": "Totivillus sprays magical ink from his fingertips at a single target within 30 feet. The target must make a successful DC 23 Dexterity saving throw or receive a devil's mark: a tattoo in the shape of Totivillus's personal seal. All devils have advantage on spell attacks made against the devil.marked creature, and the creature has disadvantage on saving throws made against spells and abilities used by devils. The mark can be removed by remove curse if the caster also makes a successful DC 23 spellcasting check. The mark reveals itself as desecrated to detect evil and good. It often shifts its position on the body, especially when it's concealed (and usually at the most inconvenient moment). Because such marks are sometimes placed on those who've made pacts with devils, NPC paladins and clerics might assume that any character bearing a devil's mark is in league with evil forces."
+    },
+    {
+      "name": "Cast a Spell (Costs 3 Actions)",
+      "text": "Totivillus casts a spell from its list of prepared spells, using a spell slot as normal."
+    }
+  ]
 }

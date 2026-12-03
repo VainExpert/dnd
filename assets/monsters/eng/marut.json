@@ -15,9 +15,10 @@
   "ac": 22,
   "hp": {
     "average": 432,
-    "formula": ""
+    "formula": "32d10 + 256"
   },
   "speed": {
+    "walk": 40,
     "fly": 30
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "25",
-    "proficiency_bonus": 8
+    "proficiency_bonus": 8,
+    "xp": 75000
   },
   "traits": [
     {
@@ -58,6 +60,41 @@
       "text": "The marut has advantage on saving throws against spells and other magical effects."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The marut makes two slam attacks."
+    },
+    {
+      "name": "Unerring Slam",
+      "type": "special",
+      "text": "Melee Weapon Attack: automatic hit, reach 5 ft., one target. Hit: 60 force damage, and the target is pushed up to 5 feet away from the marut if it is Huge or smaller."
+    },
+    {
+      "name": "Blazing Edict (Recharge 5-6)",
+      "type": "special",
+      "text": "Arcane energy emanates from the marut's chest in a 60-foot cube. Every creature in that area takes 45 radiant damage. Each creature that takes any of this damage must succeed on a DC 20 Wisdom saving throw or be stunned until the end of the marut's next turn."
+    },
+    {
+      "name": "Justify",
+      "type": "special",
+      "text": "The marut targets up to two creatures it can see within 60 feet of it. Each target must succeed on a DC 20 Charisma saving throw or be teleported to a teleportation circle in the Hall of Concordance in Sigil. A target fails automatically if it is incapacitated. If either target is teleported in this way, the marut teleports with it to the circle.\nAfter teleporting in this way, the marut can't use this action again until it finishes a short or long rest."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 213,
+  "ac_note": "natural armor",
+  "saving_throws": "Int +12, Wis +10, Cha +12",
+  "senses": "darkvision 60 ft., passive Perception 20",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "speed_note": "40 ft., fly 30 ft. (hover)"
 }

@@ -1,23 +1,23 @@
 {
   "id": "wiederkehrende-waffe",
   "type": "item",
-  "name": "Wiederkehrende Waffe",
+  "name": "Returning Weapon",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "EFA",
   "item_category": "weapon",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,15 +37,49 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_attack",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese magische Waffe (kann jede sein, die die Geworfen-Eigenschaft hat) gibt einen +1 Bonus auf Angriffs- und Schadenwürfe. Wenn du die Waffe wirfst, erscheint sie direkt danach wieder in deiner Hand.",
+  "text": "This magic weapon grants a +1 bonus to attack and damage rolls made with it, and it returns to your hand immediately after you use it to make a ranged attack roll.",
   "tags": [
-    "magisch",
-    "kampf",
-    "waffe",
-    "bonus"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "magic",
+    "combat",
+    "Bonuses"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 112,
+  "aliases": [
+    "Wiederkehrende Waffe"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

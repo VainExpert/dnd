@@ -1,20 +1,49 @@
 {
   "id": "magische-waffe",
-  "name": "Magische Waffe",
+  "name": "Magic Weapon",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Berührung",
-  "components": "V, G",
-  "duration": "1 h",
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action",
+  "range": "Touch",
+  "components": "V, S",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
     "Paladin",
-    "Waldläufer",
-    "Zauberer",
-    "Magier"
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du berührst eine nichtmagische Waffe.\nBis der Zauber endet wird die Waffe magisch und hat einen +1 Bonus auf Angriffs- und Schadenswürfe.\nDer Zauber endet früher, wenn du den Zauber erneut wirkst.\n\nAuf höheren Level gewirkt: Bonus auf +2 bei Level 3-5 Platz und +3 bei Level 6 oder höheren Platz"
+  "text": "You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic weapon with a +1 bonus to attack rolls and damage rolls. The spell ends early if you cast it again.\n\nUsing a Higher-Level Spell Slot. The bonus increases to +2 with a level 3-5 spell slot. The bonus increases to +3 with a level 6+ spell slot.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 295,
+  "aliases": [
+    "Magische Waffe"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. The bonus increases to +2 with a level 3-5 spell slot. The bonus increases to +3 with a level 6+ spell slot.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ]
 }

@@ -1,17 +1,81 @@
 {
   "id": "maximilian-s-erdgriff",
-  "name": "Maximilian's Erdgriff",
+  "name": "Maximilian's Earthen Grasp",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "9 m (1,5 m Würfel)",
-  "components": "V, G, M (Miniatur Hand aus Lehm)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a miniature hand sculpted from clay)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Wähle einen freien Ort in Reichweite, den du sehen kannst. Eine Hand mittlerer Größe aus kompakter Erde erscheint dort und greift nach einem Wesen in 1,5 m Entfernung, das du sehen kannst.\nDas Ziel muss einen STR-Rettungswurf machen.\nBei Fehlschlag: 2W6 Hiebschaden und für die Wirkungsdauer gefesselt\nAls Aktion kann die Hand das Ziel quetschen. Das Ziel muss erneut einen STR-Rettungswurf machen.\nBei Fehlschlag: 2W6 Hiebschaden, sonst die Hälfte\nDie Kreatur kann sich mit einem STR-Wurf gegen deinen Zauberrettung-SG machen.\nBei Erfolg: Ziel entkommt und ist nicht mehr von der Hand gefesselt\nAls Aktion kann die Hand ein anderes Wesen greifen oder sich in Reichweite bewegen. Bei diesen Aktionen wird ein bereits gefesseltes Ziel losgelassen."
+  "text": "You choose a 5-foot-square unoccupied space on the ground that you can see within range. A Medium hand made from compacted soil rises there and reaches for one creature you can see within 5 feet of it. The target must make a Strength saving throw. On a failed save, the target takes 2d6 bludgeoning damage and is restrained for the spell's duration.\n\nAs an action, you can cause the hand to crush the restrained target, which must make a Strength saving throw. The target takes 2d6 bludgeoning damage on a failed save, or half as much damage on a successful one.\n\nTo break out, the restrained target can use its action to make a Strength check against your spell save DC. On a success, the target escapes and is no longer restrained by the hand.\n\nAs an action, you can cause the hand to reach for a different creature or to move to a different unoccupied space within range. The hand releases a restrained target if you do either.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 161,
+  "aliases": [
+    "Maximilian's Erdgriff"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "bludgeoning",
+      "dice": "2d6",
+      "timing": "failed-save",
+      "text": "On a failed save, the target takes 2d6 bludgeoning damage and is restrained for the spell's duration.",
+      "inferred_from_text": true
+    },
+    {
+      "type": "bludgeoning",
+      "dice": "2d6",
+      "on_success": "half",
+      "text": "The target takes 2d6 bludgeoning damage on a failed save, or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "restrained",
+      "operation": "apply",
+      "text": "On a failed save, the target takes 2d6 bludgeoning damage and is restrained for the spell's duration.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-bludgeoning",
+    "condition",
+    "condition-restrained"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-bludgeoning",
+    "condition",
+    "condition-restrained"
+  ]
 }

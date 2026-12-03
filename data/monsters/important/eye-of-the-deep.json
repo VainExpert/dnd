@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 117,
-    "formula": ""
+    "formula": "18d8 + 36"
   },
   "speed": {
+    "walk": 5,
     "swim": 20
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -54,7 +56,15 @@
     },
     {
       "name": "Stun Cone",
-      "text": "An eye of the deep’s central eye produces a cone extending\nstraight ahead from its front to a range of 30 feet. At the start of each\nof its turns, the eye of the deep decides which way the cone faces and\nwhether the cone is active. All creatures in this area must succeed on a DC\n15 Constitution saving throw or be stunned for 1 minute. A creature can\nrepeat the saving throw at the end of each of its turns, ending the effect on\nitself on a success."
+      "text": "An eye of the deep’s central eye produces a cone extending\nstraight ahead from its front to a range of 30 feet. At the start of each\nof its turns, the eye of the deep decides which way the cone faces and\nwhether the cone is active. All creatures in this area must succeed on a DC\n15 Constitution saving throw or be stunned for 1 minute. A creature can\nrepeat the saving throw at the end of each of its turns, ending the effect on\nitself on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -66,18 +76,77 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 12\n(3d6 + 2) piercing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 12\n(3d6 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d6+2",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Pincers",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit:\n15 (3d8 + 2) bludgeoning damage. The target is grappled (escape DC 12)\nif the eye of the deep isn’t already grappling a creature, and the target is\nrestrained until the grapple ends."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit:\n15 (3d8 + 2) bludgeoning damage. The target is grappled (escape DC 12)\nif the eye of the deep isn’t already grappling a creature, and the target is\nrestrained until the grapple ends.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d8+2",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Eye Rays",
       "type": "special",
-      "text": "Each of the creature’s eyes stalks can produce a magical ray\nonce per round. The creature can aim both of its eye rays in any direction\nand they have a range of 150 feet.\n\n1. ***Paralytic Ray.*** Using its left eye, the eye of the deep unleashes a\npowerful paralytic beam. The target must make a DC 15 Wisdom saving\nthrow or be paralyzed for 1 minute. A creature can repeat the saving throw\nat the end of each of its turns, ending the effect on itself on a success.\n\n2. ***Enfeeblement Ray.*** Using its right eye, the eye of the deep unleashes\na powerful ray of enfeeblement. The target must make a DC 15 Wisdom\nsaving throw or deal half damage with all attacks that use Strength for 1\nminute. A creature can repeat the saving throw at the end of each of its\nturns, ending the effect on itself on a success.\n\n3. ***Major Image.*** The eye of the deep concentrates its eye rays together\nto project a major image illusion. The illusion is generated at any point\nwithin range and in the eye of the deep’s line of sight. Seeing through the\nillusion requires a successful DC 15 Intelligence (Investigation) check."
+      "text": "Each of the creature’s eyes stalks can produce a magical ray\nonce per round. The creature can aim both of its eye rays in any direction\nand they have a range of 150 feet.\n\n1. ***Paralytic Ray.*** Using its left eye, the eye of the deep unleashes a\npowerful paralytic beam. The target must make a DC 15 Wisdom saving\nthrow or be paralyzed for 1 minute. A creature can repeat the saving throw\nat the end of each of its turns, ending the effect on itself on a success.\n\n2. ***Enfeeblement Ray.*** Using its right eye, the eye of the deep unleashes\na powerful ray of enfeeblement. The target must make a DC 15 Wisdom\nsaving throw or deal half damage with all attacks that use Strength for 1\nminute. A creature can repeat the saving throw at the end of each of its\nturns, ending the effect on itself on a success.\n\n3. ***Major Image.*** The eye of the deep concentrates its eye rays together\nto project a major image illusion. The illusion is generated at any point\nwithin range and in the eye of the deep’s line of sight. Seeing through the\nillusion requires a successful DC 15 Intelligence (Investigation) check.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 15,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "ability": "int",
+          "skill": "investigation",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 14"
 }

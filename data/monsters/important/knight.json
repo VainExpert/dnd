@@ -1,23 +1,33 @@
 {
   "name": "Knight",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 184,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr3",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
+  "alignment": "neutral",
   "ac": 18,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d8 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 11,
@@ -28,40 +38,106 @@
   },
   "skills": {},
   "languages": [
-    "any one language (usually Common)"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Brave",
-      "text": "The knight has advantage on saving throws against being frightened."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The knight makes two melee attacks."
+      "text": "The knight makes two attacks, using Greatsword or Heavy Crossbow in any combination."
     },
     {
       "name": "Greatsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage plus 4 (1d8) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Heavy Crossbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage."
-    },
-    {
-      "name": "Leadership (Recharges after a Short or Long Rest)",
-      "type": "special",
-      "text": "For 1 minute, the knight can utter a special command or warning whenever a nonhostile creature that it can see within 30 ft. of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and understand the knight. A creature can benefit from only one Leadership die at a time. This effect ends if the knight is incapacitated."
+      "text": "Ranged Attack Roll: +2, range 100/400 ft. Hit: 11 (2d10) Piercing damage plus 4 (1d8) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d10",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "saving_throws": {
+    "con": 4,
+    "wis": 2
+  },
+  "condition_immunities": [
+    "frightened"
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "Trigger: The knight is hit by a melee attack roll while holding a weapon. Response: The knight adds 2 to its AC against that attack, possibly causing it to miss."
+    }
+  ],
+  "gear": [
+    "Greatsword",
+    "Heavy Crossbow",
+    "Plate Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments",
+    "Individual"
+  ]
 }

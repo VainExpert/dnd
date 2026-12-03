@@ -1,5 +1,9 @@
 {
   "name": "Lizard",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 364,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 2,
-    "formula": ""
+    "formula": "1d4"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -29,18 +38,46 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 30 ft.; Passive Perception 9",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [],
+  "traits": [
+    {
+      "name": "Spider Climb",
+      "text": "The lizard can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+    }
+  ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +0 to hit, reach 5 ft., one target. Hit: 1 piercing damage."
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Coastal",
+    "Desert",
+    "Forest",
+    "Swamp",
+    "Underdark"
+  ]
 }

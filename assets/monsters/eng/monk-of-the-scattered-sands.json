@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "10d8 + 20"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 10,
     "dex": 16,
@@ -65,5 +67,14 @@
       "text": "The monk sends a stream of sand\nat a target within 30 ft. The target must make a DC\n13 Dexterity saving throw, taking 15 (6d4)\nbludgeoning damage and becoming blinded until\nthe end of their next turn on a fail, or half as much\ndamage and are not blinded on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "unarmored defense",
+  "saving_throws": "Dex +6, Wis +6",
+  "senses": "passive Perception 13",
+  "reactions": [
+    {
+      "name": "Dancing Winds (2/Day)",
+      "text": "When the monk is targeted\nby a ranged spell attack with no other targets, it can\nquickly kick up a spiral of wind that alters its\ntrajectory away from the monk. The monk takes no\ndamage from this attack. As part of the same\nreaction, the monk makes a ranged spell attack\nagainst another creature within 60 ft. with a +5\nbonus to the attack roll. On a hit, the spell strikes\nthe new target instead."
+    }
+  ]
 }

@@ -1,17 +1,50 @@
 {
   "id": "wasser-erschaffen-oder-zerstoeren",
-  "name": "Wasser erschaffen oder zerstören",
+  "name": "Create or Destroy Water",
   "level": 1,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (Prise Pulver oder mehrfarbiger Sand)",
-  "duration": "Unmittelbar",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a mix of water and sand)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Kleriker",
-    "Druide"
+    "Cleric",
+    "Druid"
   ],
-  "text": "Wasser erschaffen: Du erschaffst bis zu 40 l sauberes Wasser in einem offenen Behälter in Reichweite. Alternativ fällt das Wasser als Regen in einem 9 m Würfel in Reichweite und löscht offene Flammen in dem Bereich.\n\nWasser zerstören: Du zerstörst bis zu 40 l Wasser in einem offenen Behälter in Reichweite. Alternativ zerstörst du Nebel in einem 9 m Würfel in Reichweite.\n\nAuf höheren Level gewirkt: 45 l Wasser oder Würfel pro Level um 1,5 m vergrößert"
+  "text": "You do one of the following:\n\n- Create Water. You create up to 10 gallons of clean water within range in an open container. Alternatively, the water falls as rain in a 30-foot Cube within range, extinguishing exposed flames there.\n- Destroy Water. You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot Cube within range.\n\nUsing a Higher-Level Spell Slot. You create or destroy 10 additional gallons of water, or the size of the Cube increases by 5 feet, for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 258,
+  "aliases": [
+    "Wasser erschaffen oder zerstören"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. You create or destroy 10 additional gallons of water, or the size of the Cube increases by 5 feet, for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "area",
+    "area-cube",
+    "utility"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "area",
+    "area-cube",
+    "utility"
+  ]
 }

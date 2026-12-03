@@ -1,6 +1,10 @@
 {
-  "name": "Bewegte Rüstung",
-  "size": "Mittelgroß",
+  "name": "Animated Armor",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 16,
+  "size": "Medium",
   "type": {
     "type": "construct",
     "tags": [
@@ -10,13 +14,19 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 18,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 33,
-    "formula": ""
+    "formula": "6d8 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 14,
     "dex": 11,
@@ -27,32 +37,58 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 6",
   "challenge": {
     "cr": "1",
     "xp": 200,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Anfälligkeit für Magie",
-      "text": "Die Rüstung ist im Wirkungsbereich eines antimagischen Feldes handlungsunfähig. Wird sie von „Magie bannen“ getroffen, muss die Rüstung einen Konstitutions-Rettungswurf gegen die Zauber-Rettungs-DC des Zaubernden bestehen, andernfalls fällt sie für 1 Minute bewusstlos."
-    },
-    {
-      "name": "Schein",
-      "text": "Solange die Rüstung unbewegt bleibt, ist sie von einer gewöhnlichen Rüstung nicht zu unterscheiden."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Die Rüstung führt zwei Nahkampfangriffe aus."
+      "name": "Multiattack",
+      "text": "The armor makes two Slam attacks."
     },
     {
-      "name": "Friede sei mit euch",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 5 (1d6 + 2) Bludgeoning-Schaden."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "poison",
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "habitat": [
+    "Urban"
+  ],
+  "aliases": [
+    "Bewegte Rüstung"
+  ]
 }

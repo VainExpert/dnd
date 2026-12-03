@@ -1,6 +1,6 @@
 {
-  "name": "Aeshma (Wutdämon)",
-  "size": "Groß",
+  "name": "Aeshma (Rage Demon)",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,14 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 19,
   "hp": {
     "average": 216,
-    "formula": ""
+    "formula": "16d10 + 128"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -37,51 +38,68 @@
     "Abyssal",
     "Celestial",
     "Draconic",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die Zauberfertigkeit des Dämons ist Charisma\n(ZauberrettungswurfDC 15, +7 auf Treffer bei Zauberangriffen). Der Dämon kann von Natur aus\ndie folgenden Zauber wirken, ohne dass er dafür materielle Komponenten benötigt:\n\n* Beliebig oft: Verwüstung, Böses und Gutes erkennen, Magie bannen\n\n* Je 3/Tag: Fluch auferlegen, Spinnennetz"
+      "name": "Innate Spellcasting",
+      "text": "The demon’s spellcasting ability is Charisma\n(spell save DC 15, +7 to hit with spell attacks). The demon can innately\ncast the following spells, requiring no material components:\n\n* At will: <i>blight, detect evil and good, dispel magic</i>\n\n* 3/day each: <i>bestow curse, web</i>"
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Aeshma-Dämon hat einen Vorteil bei Rettungswürfen\ngegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The aeshma demon has advantage on saving throws\nagainst spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Aeshma-Dämons sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The aeshma demon’s weapon attacks are magical."
     },
     {
-      "name": "Leichtsinnig",
-      "text": "Zu Beginn seines Zuges kann der Aeshma-Dämon\nbei allen Nahkampf-Angriffswürfen, die er in diesem Zug ausführt, einen Vorteil erhalten,\nwährend Angriffe gegen ihn bis zum Beginn seines nächsten Zuges einen Vorteil haben."
+      "name": "Reckless",
+      "text": "At the start of its turn, the aeshma demon can gain advantage\non all melee weapon attack rolls it makes during that turn, but attack rolls\nagainst it have advantage until the start of its next turn."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Aeshma-Dämon führt zwei Nahkampfangriffe aus."
+      "text": "The aeshma demon makes two melee attacks."
     },
     {
-      "name": "Speer",
+      "name": "Spear",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfwaffenangriff: +10 auf den Trefferwurf, Reichweite 3 m. oder\nReichweite20/60  Fuß, ein Ziel. Treffer: 19 (3d8 + 6) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +10 to hit, reach 10 ft. or\nrange 20/60 ft., one target. Hit: 19 (3d8 + 6) piercing damage."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +10 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 15 (2d8 + 6) Schnittschaden."
+      "text": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 15 (2d8 + 6) slashing damage."
     },
     {
-      "name": "Dämon beschwören (1/Tag)",
+      "name": "Summon Demon (1/day)",
       "type": "special",
-      "text": "Der Dämon entscheidet, was er beschwören möchte,\nund unternimmt einen magischen Beschwörungsversuch. Ein Aeshma hat eine Chance von 30 %,\nVrocks,1d2Hezrous oder einen1d3 Glabrezu zu beschwören.\nEin beschworener Dämon erscheint auf einem freien Feld in60 feeteinem Umkreis von  um\nseinen Beschwörer, handelt als Verbündeter seines Beschwörers und kann keine anderen\nDämonen beschwören. Er bleibt 1 Minute lang bestehen, bis er oder sein Beschwörer stirbt oder bis sein\nBeschwörer ihn als Aktion entlässt."
+      "text": "The demon chooses what to summon\nand attempts a magical summoning. An aeshma has a 30% chance of\nsummoning 1d3 vrocks, 1d2 hezrous, or one glabrezu.\nA summoned demon appears in an unoccupied space within 60 feet of\nits summoner, acts as an ally of its summoner, and can’t summon other\ndemons. It remains for 1 minute, until it or its summoner dies, or until its\nsummoner dismisses it as an action."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Wis +7",
+  "senses": "darkvision 120 ft., passive Perception 21",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "\"cold, fire, lightning; bludgeoning, piercing, and slashing"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aeshma",
+  "aliases": [
+    "Aeshma (Wutdämon)"
+  ]
 }

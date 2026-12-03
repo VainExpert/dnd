@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 74,
-    "formula": ""
+    "formula": "8d8 + 4d6 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 14,
@@ -37,7 +39,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -50,7 +53,15 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The windwalker is a 9th-level\nspellcaster. Its spellcasting ability is wisdom (spell\nsave DC 15, +7 to hit with spell attacks). The\nwindwalker has the following druid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, gust, thunderclap</i>\n\n* 1st level (4 slots): <i>entangle, faerie fire, fog cloud</i>\n\n* 2nd level (3 slots): <i>barkskin, gust of wind, levitate, misty step</i>\n\n* 3rd level (3 slots): <i>call lightning, fly, sleet storm, wind wall</i>\n\n* 4th level (3 slots): no spells learned for this level\n\n* 5th level (1 slot): no spells learned for this level"
+      "text": "The windwalker is a 9th-level\nspellcaster. Its spellcasting ability is wisdom (spell\nsave DC 15, +7 to hit with spell attacks). The\nwindwalker has the following druid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, gust, thunderclap</i>\n\n* 1st level (4 slots): <i>entangle, faerie fire, fog cloud</i>\n\n* 2nd level (3 slots): <i>barkskin, gust of wind, levitate, misty step</i>\n\n* 3rd level (3 slots): <i>call lightning, fly, sleet storm, wind wall</i>\n\n* 4th level (3 slots): no spells learned for this level\n\n* 5th level (1 slot): no spells learned for this level",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Wild Shape Giant Eagle (2/Day)",
@@ -65,8 +76,37 @@
     {
       "name": "Quarterstaff",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach\n5 ft., one target. Hit: 3 (1d8 - 1) bludgeoning\ndamage, or 4 (1d10 - 1) bludgeoning damage if\nused with two hands."
+      "text": "Melee Weapon Attack: +3 to hit, reach\n5 ft., one target. Hit: 3 (1d8 - 1) bludgeoning\ndamage, or 4 (1d10 - 1) bludgeoning damage if\nused with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8-1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d10-1",
+          "average": 4,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "saving_throws": "Int +7, Wis +7",
+  "senses": "passive Perception 17"
 }

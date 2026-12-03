@@ -1,17 +1,71 @@
 {
   "id": "heilungsgeist",
-  "name": "Heilungsgeist",
+  "name": "Healing Spirit",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 Bonus Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Conjuration",
+  "casting_time": "1 Bonus Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Waldläufer"
+    "Druid",
+    "Ranger"
   ],
-  "text": "Du rufst einen Naturgeist, der in einem sichtbaren 1,5 m Würfel in Reichweite erscheint (als durchscheinendes Tier oder Feenwesen).\nBis der Zauber endet: Wenn du oder eine Kreatur, die du sehen kannst, den Geist-Raum zum ersten Mal in einem Zug betritt oder ihren Zug dort beginnt, kannst du sie ohne Aktion um 1W6 TP heilen (Konstrukte und Untote können nicht geheilt werden).\nAls Bonusaktion kannst du den Geist in deinem Zug bis zu 9 m bewegen.\nDer Geist kann insgesamt (1 + deinen Zauberwirken-Modifikator) Mal heilen (mindestens 2 Mal); danach verschwindet er.\n\nAuf höheren Level gewirkt: pro Level +1W6 Heilung."
+  "text": "You call forth a nature spirit to soothe the wounded. The intangible spirit appears in a space that is a 5-foot cube you can see within range. The spirit looks like a transparent beast or fey (your choice).\n\nUntil the spell ends, whenever you or a creature you can see moves into the spirit's space for the first time on a turn or starts its turn there, you can cause the spirit to restore 1d6 hit points to that creature (no action required). The spirit can't heal constructs or undead. The spirit can heal a number of times equal to 1 + your spellcasting ability modifier (minimum of twice). After healing that number of times, the spirit disappears.\n\nAs a bonus action on your turn, you can move the spirit up to 30 feet to a space you can see.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the healing increases by 1d6 for each slot level above 2nd.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 157,
+  "aliases": [
+    "Heilungsgeist"
+  ],
+  "damage": [],
+  "healing": [
+    {
+      "dice": "1d6",
+      "text": "Until the spell ends, whenever you or a creature you can see moves into the spirit's space for the first time on a turn or starts its turn there, you can cause the spirit to restore 1d6 hit points to that creature (no action required).",
+      "inferred_from_text": true
+    }
+  ],
+  "effects": [
+    {
+      "kind": "summon",
+      "text": "You call forth a nature spirit to soothe the wounded.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "healing",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 2,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the healing increases by 1d6 for each slot level above 2nd.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "healing",
+    "summon",
+    "scaling",
+    "area",
+    "area-cube"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "healing",
+    "summon",
+    "scaling",
+    "area",
+    "area-cube"
+  ]
 }

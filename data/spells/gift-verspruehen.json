@@ -1,20 +1,87 @@
 {
   "id": "gift-verspruehen",
-  "name": "Gift versprühen",
+  "name": "Poison Spray",
   "level": 0,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "3 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Druide",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Eine Wolke giftiges Gas fliegt in Richtung einer Kreatur in Reichweite, die du siehst.\nDas Ziel muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 1W12 Giftschaden\n\nAuf höheren Level: Schaden steigt um je 1W12 auf Level 5, 11 und 17."
+  "text": "You spray toxic mist at a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d12 Poison damage.\n\nCantrip Upgrade. The damage increases by 1d12 when you reach levels 5 (2d12), 11 (3d12), and 17 (4d12).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 306,
+  "aliases": [
+    "Gift versprühen"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "poison",
+      "dice": "1d12",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d12 Poison damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d12"
+        },
+        {
+          "level": 11,
+          "dice": "3d12"
+        },
+        {
+          "level": 17,
+          "dice": "4d12"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d12 when you reach levels 5 (2d12), 11 (3d12), and 17 (4d12).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-necromancy",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-poison",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-necromancy",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-poison",
+    "scaling"
+  ]
 }

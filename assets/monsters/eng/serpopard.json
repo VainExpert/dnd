@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "10d10 + 30"
   },
   "speed": {
+    "walk": 40,
     "swim": 30
   },
   "abilities": {
@@ -71,5 +72,13 @@
       "text": "The serpopard releases a jet of foul-smelling musk in a 15-foot cone that lasts for 2d4 rounds. Creatures in the cone must make DC 13 Dexterity saving throws. If the save succeeds, the creature moves to the nearest empty space outside the cone; if the saving throw fails, the creature becomes drenched in musk. A creature that enters the area of the cone while the musk persists is saturated automatically. A creature saturated in musk is poisoned. In addition, every creature that starts its turn within 5 feet of a saturated creature must make a successful DC 15 Constitution saving throw or be poisoned until the start of its next turn. Serpopard musk (and the poisoning) wear off naturally in 1d4 hours. A saturated creature can end the effect early by spending 20 minutes thoroughly washing itself, its clothes, and its equipment with water and soap."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "poison"
+  ]
 }

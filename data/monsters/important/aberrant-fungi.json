@@ -1,6 +1,6 @@
 {
-  "name": "Verrückte Pilze",
-  "size": "Groß",
+  "name": "Aberrant Fungi",
+  "size": "Large",
   "type": {
     "type": "plant",
     "tags": [
@@ -10,13 +10,14 @@
       "out-of-the-box-5e"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 6,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
   "speed": {
+    "walk": 5,
     "climb": 5
   },
   "abilities": {
@@ -38,10 +39,47 @@
   },
   "traits": [
     {
-      "name": "Todesausbruch",
-      "text": "Wenn die abnormen Pilze auf 0\nTrefferpunkte sinken, explodieren sie. Jede Kreatur im Umkreis20 ft\nvon .\nmuss einenDC 13\nKonstitutions-Rettungswurf\nbestehen oder erleidet 10 (3d6\n) psychischen Schaden und wird\nmit einer Krankheit infiziert. Wenn ein Humanoid infolge dieses Schadens auf 0\nTrefferpunkte sinkt, stirbt er. Nach\n24 Stunden sprießen winzige abnorme Pilze1d4\naus dem\nKörper und wachsen innerhalb von 7 Tagen zu ihrer vollen Größe heran.\n\nDie Sporen werden zerstört, wenn die Kreatur\nvon den Toten auferweckt wird oder wenn die Leiche von einem\nFluchbeseitigungszauber oder ähnlicher Magie getroffen wird, bevor die abnormen\nPilze sprießen.\n\nDie Sporen dringen in den Geist der betroffenen Kreatur ein und befallen\nsie für1d10\n\nMinuten mit kurzzeitiger Verrücktheit. Nach Ablauf dieser Zeit muss die Kreatur\neinenDC 13\nKonstitutions-Rettungswurf bestehen oder\nfür1d10\nx\n10 Stunden von langfristigem Wahnsinn befallen werden. Die Kreatur muss dann einenDC 11\nKonstitutions-Rettungswurf bestehen oder wird von unbestimmter Dauer\nvom Wahnsinn befallen. Der Wahnsinn kann durch eine „Lesser\nRestoration“ oder ähnliche Magie geheilt werden."
+      "name": "Death Burst",
+      "text": "When the aberrant fungi drops to 0\nhit points, it explodes. Each creature within 20 ft.\nof it must succeed on a DC 13 Constitution saving\nthrow or take 10 (3d6) psychic damage and become\ninfected with a disease. If a humanoid drops to 0\nhit points as a result of this damage, it dies. After\n24 hours, 1d4 Tiny aberrant fungi sprout from the\nbody, growing to full size in 7 days.\n\nThe spores are destroyed if the creature is raised\nfrom the dead, or if the corpse is targeted by a\nremove curse or similar magic, before the aberrant\nfungi sprout.\n\nSpores invade the affected creature’s mind, afflicting\nthe creature with short term madness for 1d10\nminutes. After that time elapses, the creature must\nsucceed on a DC 13 Constitution saving throw or\nbecome afflicted with long term madness for 1d10 x\n10 hours. The creature must then succeed on a DC 11\nConstitution saving throw or be afflicted with indefinite\nmadness. The madness can be cured by a lesser\nrestoration or similar magic.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindisght 30 ft. (blind beyond this radius), passive Perception 5",
+  "condition_immunities": [
+    "Blinded, Deafened, Exhaustion, Prone"
+  ],
+  "damage_resistances": [
+    "slashing"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aberrant-fungi",
+  "aliases": [
+    "Verrückte Pilze"
+  ]
 }

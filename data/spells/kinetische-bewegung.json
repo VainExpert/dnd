@@ -1,19 +1,51 @@
 {
   "id": "kinetische-bewegung",
-  "name": "Kinetische Bewegung",
+  "name": "Kinetic Jaunt",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Selbst",
-  "components": "G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action",
+  "range": "Self",
+  "components": "S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Zauberer",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du verstärkst deine Bewegung magisch mit einem der folgenden Effekte:\n\n * Deine Bewegungsgeschwindigkeit steigt um 3 m.\n\n * Du provozierst keine Gelegenheitsangriffe.\n\n * Du kannst normal durch den Bereich einer anderen Kreatur gehen. Wenn du deinen Zug im Bereich einer anderen Kreatur beendest, wirst du zur letzten freien Stelle gestoßen und nimmst 1W8 Energieschaden."
+  "text": "You magically empower your movement with dance-like steps, giving yourself the following benefits for the duration.\n\n- Your walking speed increases by 10 feet.\n- You don't provoke opportunity attacks.\n- You can move through the space of another creature, and it doesn't count as difficult terrain. If you end your turn in another creature's space, you are shunted to the last unoccupied space you occupied, and you take 1d8 force damage.",
+  "source": "SCC",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-scc.json",
+  "source_page_number": 37,
+  "aliases": [
+    "Kinetische Bewegung"
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "1d8",
+      "text": "If you end your turn in another creature's space, you are shunted to the last unoccupied space you occupied, and you take 1d8 force damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-force"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-force"
+  ]
 }

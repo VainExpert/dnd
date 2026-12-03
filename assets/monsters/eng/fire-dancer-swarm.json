@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 90,
-    "formula": ""
+    "formula": "12d8 + 36"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -61,5 +62,16 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 0 ft., one target in the swarm's space. Hit: 21 (6d6) fire damage, or 10 (3d6) fire damage if the swarm has half or fewer hit points."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing"
+  ],
+  "speed_note": "30 ft., fly 30 ft. (hover)"
 }

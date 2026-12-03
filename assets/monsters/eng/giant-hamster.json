@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 189,
-    "formula": ""
+    "formula": "18d12 + 72"
   },
   "speed": {
+    "walk": 40,
     "burrow": 20
   },
   "abilities": {
@@ -35,7 +36,8 @@
   ],
   "challenge": {
     "cr": "15",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 13000
   },
   "traits": [
     {
@@ -74,5 +76,16 @@
       "text": "One grappled creature must make a DC 17 Strength saving\nthrow or it is swallowed and the grapple ends. While swallowed, the\ncreature is blinded and restrained, it has total cover against attacks and\nother effects outside the hamster, and it takes 14 (4d6) acid damage and\n14 (4d6) necrotic damage at the start of each of the hamster’s turns. If the\nhamster takes 25 damage or more on a single turn from a creature inside\nit, the hamster must succeed on a DC 25 Constitution saving throw at the\nend of that turn or regurgitate all swallowed creatures, which fall prone\nin a space within 10 feet of it. If the hamster dies, a swallowed creature is\nno longer restrained by it and can escape from the corpse using 15 feet of\nmovement, exiting prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

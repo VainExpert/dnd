@@ -1,6 +1,10 @@
 {
-  "name": "Dachs",
-  "size": "Winzig",
+  "name": "Badger",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 349,
+  "size": "Tiny",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,42 +14,69 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
-  "ac": 10,
+  "alignment": "unaligned",
+  "ac": 11,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 3,
-    "formula": ""
+    "average": 5,
+    "formula": "1d4 + 3"
   },
   "speed": {
+    "walk": 20,
     "burrow": 5
   },
   "abilities": {
-    "str": 4,
+    "str": 10,
     "dex": 11,
-    "con": 12,
+    "con": 16,
     "int": 2,
     "wis": 12,
     "cha": 5
   },
-  "skills": {},
+  "skills": {
+    "Perception": 3
+  },
   "languages": [],
+  "senses": "Darkvision 30 ft.; Passive Perception 13",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Feiner Geruchssinn",
-      "text": "Der Dachs hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf dem Geruchssinn beruhen."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +2 auf Treffer, Reichweite5 ft: ., ein Ziel. Treffer: 1 Durchschlagschaden."
+      "name": "Bite",
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "poison"
+  ],
+  "habitat": [
+    "Forest"
+  ],
+  "aliases": [
+    "Dachs"
+  ]
 }

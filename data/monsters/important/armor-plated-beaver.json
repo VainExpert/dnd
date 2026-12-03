@@ -1,6 +1,6 @@
 {
-  "name": "Der gepanzerte Biber",
-  "size": "Mittelgroß",
+  "name": "Armor Plated Beaver",
+  "size": "Medium",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 17,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "5d8 + 5"
   },
   "speed": {
+    "walk": 20,
     "swim": 30
   },
   "abilities": {
@@ -40,20 +41,44 @@
   },
   "traits": [
     {
-      "name": "Den Atem anhalten",
-      "text": "Der gepanzerte Biber kann seinen Atem bis zu 20\nMinuten lang anhalten."
+      "name": "Hold Breath",
+      "text": "The armor-plated beaver can hold its breath for up to 20\nminutes."
     },
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Der gepanzerte Biber hat einen Vorteil bei Weisheits-\n(Wahrnehmungs-)Proben, die auf Geruch basieren."
+      "name": "Keen Smell",
+      "text": "The armor-plated beaver has advantage on Wisdom\n(Perception) checks based on scent."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d8\n+ 2) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8\n+ 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 10",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/armor-plated-beaver",
+  "aliases": [
+    "Der gepanzerte Biber"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d8 + 4"
   },
   "speed": {
+    "walk": 30,
     "climb": 20
   },
   "abilities": {
@@ -43,7 +44,15 @@
   "traits": [
     {
       "name": "Sneak Attack",
-      "text": "Once per turn, whenever the ninja\nattacks, it can deal an extra 7 (2d6) damage to one\ncreature hit with an attack if it had advantage on the\nattack roll or if it has an ally within 5 feet of its\ntarget that isn’t incapacitated."
+      "text": "Once per turn, whenever the ninja\nattacks, it can deal an extra 7 (2d6) damage to one\ncreature hit with an attack if it had advantage on the\nattack roll or if it has an ally within 5 feet of its\ntarget that isn’t incapacitated.",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Rigorous Training",
@@ -58,12 +67,48 @@
     {
       "name": "Dagger",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 5 (1d4 + 3) piercing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 5 (1d4 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Throwing Star",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit,\nrange 20/60 ft., one target. Hit: 5 (1d4 + 3)\npiercing damage."
+      "text": "Ranged Weapon Attack: +5 to hit,\nrange 20/60 ft., one target. Hit: 5 (1d4 + 3)\npiercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Smoke Bomb",
@@ -71,5 +116,13 @@
       "text": "The ninja throws a smoke bomb at its\nfeet. This creates a cloud of smoke in a 10-foot\nradius area that renders all creatures within it blind\nand heavily obscures the area to creatures outside\nof it. This cloud persists until the beginning of the\nninja’s next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "blindsight 10 ft., passive Perception 13",
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "poison"
+  ]
 }

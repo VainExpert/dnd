@@ -1,6 +1,6 @@
 {
-  "name": "Erwachsener Höhlendrache",
-  "size": "Riesig",
+  "name": "Adult Cave Dragon",
+  "size": "Huge",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 18,
   "hp": {
     "average": 243,
-    "formula": ""
+    "formula": "18d12 + 126"
   },
   "speed": {
+    "walk": 40,
     "climb": 40
   },
   "abilities": {
@@ -44,61 +45,103 @@
   },
   "traits": [
     {
-      "name": "Aura der Dunkelheit",
-      "text": "Ein ausgewachsener oder älterer Höhlendrache kann eine Aura der Dunkelheit erzeugen, die seinen Raum20 feet und die Umgebung ausfüllt. Diese Dunkelheit verhindert, dass normales Sehen und Dunkelheitssehen funktionieren. Blindsicht und Wahrsicht funktionieren normal. Das Aktivieren oder Deaktivieren der Aura ist eine Bonusaktion."
+      "name": "Darkness Aura",
+      "text": "An adult or older cave dragon can generate an aura of darkness that fills its space and the surrounding 20 feet. This darkness prevents normal vision and darkvision from functioning. Blindsight and truesight function normally. Activating or deactivating the aura is a bonus action."
     },
     {
       "name": "Earth Glide",
-      "text": "Ein erwachsener Höhlendrache gleitet durch Stein, Erde oder jegliche Art von Boden – mit Ausnahme von Metall – so mühelos wie ein Fisch durch das Wasser. Sein Graben hinterlässt keine Wellen oder andere Anzeichen seiner Anwesenheit und hinterlässt keinen Tunnel oder kein Loch, es sei denn, der Drache entscheidet sich dafür; in diesem Fall schafft er einen Durchgang15 feetvon  Breite und10 feet  Höhe. Der Zauber „Erde bewegen“, der auf einen Bereich gewirkt wird, in dem sich ein erdgleitender Höhlendrache befindet, schleudert den Drachen zurück30 feet  und betäubt die Kreatur für eine Runde, sofern sie keinen Konstitutionsrettungswurf besteht."
+      "text": "An adult cave dragon glides through stone, dirt, or any sort of earth except metal as easily as a fish glides through water. Its burrowing produces no ripple or other sign of its presence and leaves no tunnel or hole unless the dragon chooses to do so; in that case, it creates a passageway 15 feet wide by 10 feet high. The spell move earth cast on an area containing an earth-gliding cave dragon flings the dragon back 30 feet and stuns the creature for one round unless it succeeds on a Constitution saving throw."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the dragon fails a saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Drachen ist Charisma (ZauberrettungswurfDC 18). Er kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\nBeliebig oft: Magie entdecken, Mit den Toten sprechen\n\nJe 3 Mal pro Tag: Verschleierung, Gegenzauber, Dunkelheit, Spinnennetz\n\nJe 1 Mal pro Tag: Magie bannen, Person festhalten"
+      "name": "Innate Spellcasting",
+      "text": "The dragon's innate spellcasting ability is Charisma (spell save DC 18). It can innately cast the following spells, requiring no material components:\n\nAt will: detect magic, speak with dead\n\n3/day each: blur, counterspell, darkness, web\n\n1/day each: dispel magic, hold person"
     },
     {
-      "name": "Die Höhle des Drachen",
-      "text": "Bei einer Initiativzahl von 20 (bei Gleichstand verliert der Drache) führt der Drache eine Lair-Aktion mit einem der folgenden Effekte aus; der Drache kann denselben Effekt nicht in zwei aufeinanderfolgenden Runden einsetzen:\n\n- Die Decke stürzt über einer Kreatur ein, die der Drache in120 feet  Reichweite sehen kann. Die Kreatur erleidet 10 (3d6) Bludgeoning-Schaden, wird zu Boden geworfen und ist bewegungsunfähig (durch herabfallende Trümmer); der Schaden wird halbiert und die Kreatur ist nicht bewegungsunfähig, wenn sie einen erfolgreichenDC 15  Geschicklichkeits-Rettungswurf schafft. Die Kreatur wird befreit, wenn sie oder ein benachbarter Verbündeter eine Aktion nutzt, um einen erfolgreichenDC 15  Stärke- (Leichtathletik-)Check zu schaffen.\n\n- Ein zehn Fuß breiter und zehn Fuß langer Riss öffnet sich an einer vom Drachen gewählten Stelle im Höhlenboden. Jede Kreatur, die diesen Bereich einnimmt, muss einen erfolgreichenDC 15  Geschicklichkeits-Rettungswurf bestehen oder stürzt 20 feethinab und erleidet 7 (2d6) Bludgeoning-Schaden sowie 7 (3d4) Piercing-Schaden durch die scharfkantigen Steine am Boden.\n\n- Der Drache beschwört einen Insektenschwarm, als hätte er den Zauber „Insektenplage“ gewirkt, und füllt damit eine Kugel mit90 feeteinem Radius von 20 Fuß um den Drachen herum. Kreaturen, die sich in dem betroffenen Bereich befinden oder ihn betreten, erleiden 22 (4d10) Stichschaden oder die Hälfte des Schadens bei einem erfolgreichenDC 18  Konstitutions-Rettungswurf. Der Schwarm hält bis zur Initiativzahl 50 cm der nächsten Runde an."
+      "name": "Cave Dragon's Lair",
+      "text": "On initiative count 20 (losing initiative ties), the dragon takes a lair action for one of the following effects; the dragon can't use the same effect two rounds in a row:\n\n- The ceiling collapses above one creature that the dragon can see within 120 feet of it. The creature takes 10 (3d6) bludgeoning damage and is knocked prone and restrained (by fallen debris); damage is halved and the creature is not restrained if it makes a successful DC 15 Dexterity saving throw. The creature is freed when it or an adjacent ally uses an action to make a successful DC 15 Strength (Athletics) check.\n\n- A ten foot-wide, ten foot-long crack opens in the cavern floor where the dragon wishes. Any creature occupying that space must make a successful DC 15 Dexterity saving throw or fall 20 feet, taking 7 (2d6) bludgeoning damage plus 7 (3d4) piercing damage from the jagged stones at the bottom.\n\n- The dragon summons a swarm of insects as if it had cast insect plague, filling a 20-foot radius sphere within 90 feet of the dragon. Creatures that are in the affected space or that enter it take 22 (4d10) piercing damage, or half damage with a successful DC 18 Constitution saving throw. The swarm lasts until initiative count 20 on the next round."
     },
     {
-      "name": "Regionale Auswirkungen",
-      "text": "Die Region, in der sich die Höhle eines legendären Höhlendrachen befindet, wird durch die Magie des Drachen verzerrt, was einen oder mehrere der folgenden Effekte hervorruft:\n\n- Giftige und geruchlose Gase füllen plötzlich Gänge und Höhlen und verziehen sich ebenso schnell wieder, und zwar im Umkreis von sechs Meilen um die Höhle des Drachen.\n\n- Sturzfluten verwandeln Tunnel in Todesfallen, während Erdstöße im Umkreis von sechs Meilen um die Höhle Risse im Gestein verursachen. An der Oberfläche laufen Teiche aus, und längst ausgetrocknete Bachbetten treten über ihre Ufer und führen Hochwasser.\n\n- Schädlingsschwärme im Umkreis von einer Meile um die Höhle nehmen sowohl an Größe als auch an Zahl zu, während sie versuchen, dem endlosen und wahllosen Hunger des Drachen zu entkommen.\n\nStirbt der Drache, klingen diese Effekte im Laufe von1d10  Tagen ab."
+      "name": "Regional Effects",
+      "text": "The region containing a legendary cave dragon's lair is warped by the dragon's magic, which creates one or more of the following effects:\n\n- Poisonous and odorless gases suddenly fill passages and caverns, and just as quickly disperse, within six miles of the dragon's lair.\n\n- Flash flooding turns tunnels into death traps as tremors create fissures in the stone within six miles of the lair. On the surface, ponds drain away, and long-dry creek beds break their banks in flood.\n\n- Swarms of vermin within one mile of the lair increase in both size and number as they try to escape the dragon's endless and undiscriminating hunger.\n\nIf the dragon dies, these effects fade over the course of 1d10 days."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache kann seine „Furchteinflößende Präsenz“ einsetzen. Anschließend führt er drei Angriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 zum Treffen, Reichweite15 ft: , ein Ziel. Treffer: 18 (3d6 + 8) plus 3 (1d6) Giftschaden."
+      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft., one target. Hit: 18 (3d6 + 8) plus 3 (1d6) poison damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 15 (2d6 + 8) Schnittschaden."
+      "text": "Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 15 (2d6 + 8) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 zum Treffen, Reichweite15 ft: , ein Ziel. Treffer: 17 (2d8 + 8) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft., one target. Hit: 17 (2d8 + 8) bludgeoning damage."
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jede Kreatur, die sich120 feetin der Nähe des Drachen befindet und ihn wahrnimmt, muss einenDC 18Weisheits-Rettungswurf bestehen oder wird für 1 Minute in Angst versetzt. Eine Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt auf sich selbst bei einem Erfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen die „Furchteinflößende Präsenz“ des Drachen."
+      "text": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 18 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours."
     },
     {
-      "name": "Giftatem (Aufladezeit 5-6)",
+      "name": "Poison Breath (Recharge 5-6)",
       "type": "special",
-      "text": "Der Drache speit eine 18 Meter breite Wolke aus schwarzem Giftgas aus. Jedes Ziel in diesem Bereich erleidet 56 (16d6) Giftschaden und wird vergiftet, sofern es sich um eine Kreatur handelt; ein erfolgreicher DC 18Rettungswurf auf Konstitution halbiert den Schaden und hebt den Zustand „Vergiftet“ auf. Der Zustand „Vergiftet“ hält so lange an, bis das Ziel eine lange oder kurze Rast einlegt oder durch „Geringe Wiederherstellung“ oder vergleichbare Magie geheilt wird."
+      "text": "The dragon exhales a cone of black poison gas in a 60-foot cone. Each target in that area takes 56 (16d6) poison damage and is poisoned if it is a creature; a successful DC 18 Constitution saving throw reduces damage by half and negates the poisoned condition. The poisoned condition lasts until the target takes a long or short rest or it's removed with lesser restoration or comparable magic."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +12, Wis +6, Cha +10",
+  "senses": "blindsight 120 ft., passive Perception 20",
+  "damage_immunities": [
+    "acid, poison, thunder"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "speed_note": "40 ft., climb 40 ft., Earth Glide",
+  "reactions": [
+    {
+      "name": "Ruff Spikes",
+      "text": "When a creature tries to enter a space adjacent to a cave dragon, the dragon flares its many feelers and spikes. The creature cannot enter a space adjacent to the dragon unless it makes a successful DC 18 Dexterity saving throw. If the saving throw fails, the creature can keep moving but only into spaces that aren't within 5 feet of the dragon and takes 10 (3d6) piercing damage from spikes."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "The dragon can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Reset Ruff Spikes",
+      "text": "The dragon can use its ruff spikes as a reaction again before its next turn."
+    },
+    {
+      "name": "Tail",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Swift Bite (Costs 2 Actions)",
+      "text": "The dragon makes two bite attacks."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/adult-cave-dragon",
+  "aliases": [
+    "Erwachsener Höhlendrache"
+  ]
 }

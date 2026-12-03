@@ -1,0 +1,172 @@
+{
+  "id": "evoker-mage-warcraft",
+  "type": "subclass",
+  "name": "Evoker (Mage, Warcraft)",
+  "original_name": "Evoker",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/wow",
+  "source_urls": [
+    "https://www.dndbeyond.com/sources/dnd/wow",
+    "https://5e.tools/data/class/class-mage.json"
+  ],
+  "source_page": 39,
+  "summary": "Mage specialization using the Evoker feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Mage specialization using the Evoker feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Evoker"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Evocation Savant"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Potent Cantrip"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Sculpt Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Empowered Evocation"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Overchannel"
+    }
+  ],
+  "class": "Mage",
+  "class_id": "mage",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Evoker",
+        "Evocation Savant",
+        "Potent Cantrip"
+      ],
+      "feature_details": [
+        {
+          "name": "Evoker"
+        },
+        {
+          "name": "Evocation Savant"
+        },
+        {
+          "name": "Potent Cantrip"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Sculpt Spells"
+      ],
+      "feature_details": [
+        {
+          "name": "Sculpt Spells"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Empowered Evocation"
+      ],
+      "feature_details": [
+        {
+          "name": "Empowered Evocation"
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Overchannel"
+      ],
+      "feature_details": [
+        {
+          "name": "Overchannel",
+          "dice": [
+            "2d12",
+            "1d12"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "choices": [
+          "level=0;1;2|class=Wizard|school=V"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 5,
+        "choices": [
+          "level=0;1;2;3|class=Wizard|school=V"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 7,
+        "choices": [
+          "level=0;1;2;3;4|class=Wizard|school=V"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 9,
+        "choices": [
+          "level=0;1;2;3;4;5|class=Wizard|school=V"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 11,
+        "choices": [
+          "level=0;1;2;3;4;5;6|class=Wizard|school=V"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 13,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7|class=Wizard|school=V"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 15,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8|class=Wizard|school=V"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 17,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8;9|class=Wizard|school=V"
+        ]
+      }
+    ]
+  }
+}

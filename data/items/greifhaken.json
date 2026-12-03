@@ -1,17 +1,17 @@
 {
   "id": "greifhaken",
   "type": "item",
-  "name": "Greifhaken",
+  "name": "Grappling Hook (Variant)",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Werkzeugladen",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Tool Shop",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,12 +40,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Als Aktion kann der Greifhaken an eine Kante oder ähnliches in bis zu 15 m Entfernung geworfen werden. Er greift zu, wenn ein SG-13 Akrobati-Wurf bestanden wird. Wenn du vorher ein Seil daran befestigt hast, kannst du daran hochklettern.",
+  "text": "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it.",
   "tags": [
-    "nützlich",
-    "aktion",
-    "klettern",
-    "bewegung",
-    "werkzeug"
+    "adventuring-gear",
+    "utility",
+    "action",
+    "Climbing",
+    "Movement",
+    "tool"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 225,
+  "aliases": [
+    "Greifhaken"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "ability": "dex",
+      "skill": "acrobatics",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

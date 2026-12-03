@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 152,
-    "formula": ""
+    "formula": "16d8 + 80"
   },
   "speed": {
+    "walk": 30,
     "swim": 40
   },
   "abilities": {
@@ -92,5 +93,41 @@
       "text": "The River King magically creates a swirling vortex of water centered on a point he can see within 60 feet. The vortex fills a cylinder with a 10-foot radius and 15 feet high. Creatures in the area must make a successful DC 16 Strength saving throw or take 11 (2d10) bludgeoning damage and be restrained and unable to breathe. On a successful save, the creature is pushed to the edge of the area. A restrained creature can escape from the whirlpool by using an action to make a successful DC 16 Strength check. A creature that's in the whirlpool at the end of its turn takes 11 (2d10) bludgeoning damage in addition to any effects from being unable to breathe. Creatures with a swim speed have advantage on the saving throw and the Strength check to escape. The whirlpool lasts for 1 minute or until the River King uses this ability again."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +10, Wis +6",
+  "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "lightning"
+  ],
+  "condition_immunities": [
+    "exhaustion"
+  ],
+  "damage_resistances": [
+    "fire, cold, thunder; bludgeoning, piercing, and slashing damage from weapons that aren't cold iron"
+  ],
+  "reactions": [
+    {
+      "name": "Blade Current",
+      "text": "When a creature within the River King's melee reach stands up from prone, the River King can make a longsword attack on that creature with advantage."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "The River King can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The River King regains spent legendary actions at the start of his turn."
+    },
+    {
+      "name": "Longsword",
+      "text": "The River King makes a longsword attack."
+    },
+    {
+      "name": "Flow",
+      "text": "The River King moves half his speed without provoking opportunity attacks."
+    },
+    {
+      "name": "Ripple (2 Actions)",
+      "text": "The River King magically ripples like sunlight on the surface of water. Until the start of his next turn, all attacks against him have disadvantage."
+    }
+  ]
 }

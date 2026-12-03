@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 119,
-    "formula": ""
+    "formula": "14d8 + 56"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -71,5 +73,20 @@
       "text": "The guardian makes four\nflail attacks against a single target with disadvantage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor, shield",
+  "saving_throws": "Wis +9, Cha +7",
+  "senses": "darkvision 120ft., passive Perception 19",
+  "condition_immunities": [
+    "charmed, exhausted, frightened"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "reactions": [
+    {
+      "name": "Shield Wall (2/Day)",
+      "text": "The guardian raises its shield and\nprojects an ethereal barrier of energy against a ranged\nspell or weapon attack that it can see. That attack deals\nno damage. This ability does not work on spells of 5th\nlevel or higher."
+    }
+  ]
 }

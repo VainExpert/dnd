@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 14,
@@ -55,5 +57,16 @@
       "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature\nthat is prone, incapacitated, or restrained. Hit: 5 (1d6 + 2) necrotic\ndamage. Additionally, the target’s hit point maximum is reduced by\nan amount equal to the damage taken, and the chupacabra regains\nhit points equal to that amount. The reduction lasts until the target\nfinishes a long rest. The target dies if this effect reduces its hit point\nmaximum to 0."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 13",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "reactions": [
+    {
+      "name": "Pin",
+      "text": "If a creature within 5 feet of the chupacabra stands up, the\nchupacabra can use its reaction to make a bite attack."
+    }
+  ]
 }

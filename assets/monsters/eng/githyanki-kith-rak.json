@@ -15,9 +15,11 @@
   "ac": 18,
   "hp": {
     "average": 180,
-    "formula": ""
+    "formula": "24d8 + 72"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 16,
@@ -48,6 +50,27 @@
       "text": "As a bonus action, the githyanki can magically end the charmed and frightened conditions on itself and each creature of its choice that it can see within 30 feet of it."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The githyanki makes three greatsword attacks."
+    },
+    {
+      "name": "Greatsword",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage plus 17 (5d6) psychic damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 205,
+  "ac_note": "plate",
+  "saving_throws": "Con +7, Int +7, Wis +6",
+  "senses": "passive Perception 16",
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "The githyanki adds 4 to its AC against one melee attack that would hit it. To do so, the githyanki must see the attacker and be wielding a melee weapon."
+    }
+  ]
 }

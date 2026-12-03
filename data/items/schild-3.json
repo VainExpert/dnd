@@ -1,23 +1,23 @@
 {
   "id": "schild-3",
   "type": "item",
-  "name": "Schild, +3",
+  "name": "+3 Shield (*)",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "sehr selten",
+  "rarity": "very rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "shield",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,15 +37,40 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "ac",
+      "value": 3,
+      "condition": {
+        "while_equipped": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diesen Schild hältst, erhältst du einen +3 Bonus auf deine RK. Dieser Bonus des Schildes wirkt zusätzlich zu seinem normalen Bonus auf die RK.",
+  "text": "While holding this Shield, you have a +3 bonus to Armor Class, in addition to the Shield's normal bonus to AC.",
   "tags": [
-    "abwehr",
-    "schild",
-    "magisch",
-    "bonus"
+    "armor",
+    "equippable",
+    "slot-shield",
+    "defense",
+    "shield",
+    "magic",
+    "Bonuses"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 303,
+  "aliases": [
+    "Schild, +3"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "armor",
+    "equippable",
+    "slot-shield"
   ]
 }

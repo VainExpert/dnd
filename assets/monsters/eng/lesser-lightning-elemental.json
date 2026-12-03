@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
   "speed": {
+    "walk": 0,
     "fly": 50
   },
   "abilities": {
@@ -68,5 +69,15 @@
       "text": "The lightning elemental\ndischarges 3 globes of electricity that hover in its space for 1 minute.\nWhenever a creature enters or starts its turn within 5 feet of the\nelemental, one of the globes discharges. The target must make a DC 14\nDexterity saving throw, taking 7 (1d6 + 4) lightning damage on a failed\nsaving throw, or half as much damage on a successful one. As each globe\ndischarges, it disappears."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "lightning, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "acid, fire; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

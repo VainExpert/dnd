@@ -1,6 +1,6 @@
 {
   "name": "Berstuc",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 18,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d10 + 75"
   },
   "speed": {
+    "walk": 40,
     "burrow": 20
   },
   "abilities": {
@@ -35,7 +36,7 @@
   "languages": [
     "Abyssal",
     "Common",
-    "Sylvan; telepathy 36 m."
+    "Sylvan; telepathy 120 ft."
   ],
   "challenge": {
     "cr": "11",
@@ -44,34 +45,47 @@
   },
   "traits": [
     {
-      "name": "Scheingestalt",
-      "text": "Im Hinblick auf Zauber und magische Effekte, die übernatürliche Wesen aufspüren, gilt der Berstuc als Feenwesen. Tiere und Pflanzen fühlen sich in der Nähe des Berstucs wohl und greifen ihn nicht an, es sei denn, sie werden dazu aufgefordert oder provoziert."
+      "name": "False Presence",
+      "text": "The berstuc counts as a fey for purposes of spells and magical effects that detect otherworldly creatures. Beasts and plants are comfortable around the berstuc and will not attack it unless ordered to or provoked."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Berstuc hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The berstuc has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Gewundener Pfad",
-      "text": "Der Berstuc hinterlässt keine Spuren in der Natur und lässt sich weder durch Fertigkeitsproben noch auf andere natürliche Weise aufspüren. Wesen, die ihm folgen, können ihre eigenen Spuren nicht mehr zurückverfolgen und verirren sich nach einer Stunde Reise hoffnungslos. Wesen, die von einem Berstuc in die Irre geführt wurden, haben 24 Stunden lang Nachteil bei Versuchen, ihren Standort zu bestimmen oder sich zu orientieren."
+      "name": "Twisted Path",
+      "text": "The berstuc leaves no path through natural terrain and can't be tracked with skill checks or other natural means. Creatures that travel with it can't retrace their own trails, and they become hopelessly lost after 1 hour of travel. Creatures led astray by a berstuc have disadvantage on attempts to discern their location or to navigate for 24 hours."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Berstuc führt drei Slam-Angriffe aus und absorbiert einmal."
+      "text": "The berstuc makes three slam attacks and Absorbs once."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +10 auf den Trefferwurf, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d8 + 5) Bludgeoning-Schaden und das Ziel wird festgehalten (Befreiungswurf DC 16)."
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage and the target is grappled (escape DC 16)."
     },
     {
-      "name": "Aufnehmen",
+      "name": "Absorb",
       "type": "special",
-      "text": "Der Berstuc zieht eine mittelgroße oder kleinere Kreatur, die er im Griff hat, in seinen Körper hinein. Eine absorbierte Kreatur befindet sich nicht mehr im Griff, ist jedoch geblendet und bewegungsunfähig, hat vollständige Deckung vor Angriffen und anderen Effekten von außerhalb des Berstucs und erleidet zu Beginn jedes Zuges des Berstucs 14 (2d8 + 5) Durchbohrungsschaden plus 27 (5d10) Giftschaden. Der Berstuc kann jeweils nur eine absorbierte Kreatur in sich aufnehmen. Wenn der Berstuc in einem einzigen Zug 20 oder mehr Schaden von einer Kreatur in seinem Inneren erleidet, muss er einenDC 17  Konstitutionsrettungswurf bestehen oder die absorbierte Kreatur ausstoßen, die innerhalb5 feetvon  vom Berstuc liegend zu Boden fällt. Wenn der Berstuc stirbt, ist eine absorbierte Kreatur nicht mehr gefesselt und kann mit5 feet  Bewegungspunkten aus der Leiche entkommen, wobei sie liegend herauskommt."
+      "text": "The berstuc draws a Medium or smaller creature it has grappled into its body. An absorbed creature is no longer grappled but is blinded and restrained, has total cover from attacks and other effects from outside the berstuc, and takes 14 (2d8 + 5) piercing damage plus 27 (5d10) poison damage at the start of each of the berstuc's turns. The berstuc can hold one absorbed creature at a time. If the berstuc takes 20 damage or more on a single turn from a creature inside it, the berstuc must succeed on a DC 17 Constitution saving throw or expel the absorbed creature, which falls prone within 5 feet of the berstuc. If the berstuc dies, an absorbed creature is no longer restrained and can escape from the corpse by using 5 feet of movement, exiting prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +10, Wis +6, Cha +8",
+  "senses": "darkvision 120 ft., passive Perception 12",
+  "damage_immunities": [
+    "lightning, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "acid, fire; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/berstuc"
 }

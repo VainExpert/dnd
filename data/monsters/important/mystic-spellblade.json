@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "14d8 + 42"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 10,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -52,17 +55,61 @@
     {
       "name": "Spectral Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit,\nreach 5ft., one target. Hit: 8 (1d8 + 4) force damage."
+      "text": "Melee Weapon Attack: +7 to hit,\nreach 5ft., one target. Hit: 8 (1d8 + 4) force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spectral Flail",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach\n5ft., one target. Hit: 8 (1d8 + 4) force damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach\n5ft., one target. Hit: 8 (1d8 + 4) force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spiritual Suppression (Recharge 5-6)",
       "type": "special",
-      "text": "The spellblade\nsummons a set of ethereal bindings to subdue a target\nwithin 90 feet. The target must succeed on a DC 14\nStrength saving throw or become restrained for 1\nminute. The target can repeat this saving throw at the\nend of their turn, ending the effect on a success."
+      "text": "The spellblade\nsummons a set of ethereal bindings to subdue a target\nwithin 90 feet. The target must succeed on a DC 14\nStrength saving throw or become restrained for 1\nminute. The target can repeat this saving throw at the\nend of their turn, ending the effect on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Relentless Assault (1/Day)",
@@ -70,5 +117,14 @@
       "text": "The spellblade summons 5\nnew spectral longswords at its side. One at a time it\ngrabs hold of these blades. When the spellblade grabs a\nnew longsword, it may teleport up to 120 feet into\nan unoccupied space and attack a creature within 5\nfeet. It makes a separate attack roll for each\nlongsword attack. Hit or miss, after each attack the\nspectral weapon fades away. When all of the swords\nhave been expended, the spellblade teleports back to its original\nlocation."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate",
+  "saving_throws": "Str +5, Int +7",
+  "senses": "passive Perception 11",
+  "reactions": [
+    {
+      "name": "Spiritual Barrier",
+      "text": "The spellblade adds 3 to the result of\nany spell saving throw by boosting its fortitude with\nspiritual energy."
+    }
+  ]
 }

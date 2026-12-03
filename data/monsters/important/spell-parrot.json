@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 3,
-    "formula": ""
+    "formula": "2d4 - 2"
   },
   "speed": {
+    "walk": 10,
     "fly": 50
   },
   "abilities": {
@@ -48,8 +49,26 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1\npiercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1\npiercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 13"
 }

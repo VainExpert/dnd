@@ -1,6 +1,6 @@
 {
-  "name": "Akyishigal, der Dämonenfürst der Kakerlaken",
-  "size": "Groß",
+  "name": "Akyishigal, Demon Lord Of Cockroaches",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 18,
   "hp": {
     "average": 138,
-    "formula": ""
+    "formula": "12d10 + 72"
   },
   "speed": {
+    "walk": 40,
     "burrow": 20,
     "climb": 40,
     "fly": 40
@@ -40,7 +41,7 @@
     "Common",
     "Draconic",
     "Elvish",
-    "Infernal; telepathy 18 m."
+    "Infernal; telepathy 60 ft."
   ],
   "challenge": {
     "cr": "12",
@@ -49,34 +50,68 @@
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Akyishigals angeborene Zauberfähigkeit ist Charisma (ZauberrettungswurfDC 19, +11 auf Treffer bei Zauberangriffen). Es kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\nBeliebig oft: Böses und Gutes erkennen, Magischer Kreis, Teleportation\n\n3/Tag: Magie bannen, Insektenplage (6. Stufe), Gestaltwandlung (nur Ungeziefer)\n\n1/Tag: Ansteckung (immer Schmutzfieber)"
+      "name": "Innate Spellcasting",
+      "text": "Akyishigal's innate spellcasting ability is Charisma (spell save DC 19, +11 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: detect evil and good, magic circle, teleport\n\n3/day: dispel magic, insect plague (6th level), shapechange (vermin only)\n\n1/day: contagion (always filth fever)"
     },
     {
-      "name": "Magieresistenz",
-      "text": "Akyishigal hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "Akyishigal has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Dämon beschwören (1/Tag)",
-      "text": "Akyishigal kann einen Chasme-Dämon beschwören. Der Chasme erscheint an einer freien Stelle in60 feetder Nähe von Akyishigal, handelt als Verbündeter von Akyishigal und kann keine weiteren Dämonen beschwören. Er bleibt 1 Minute lang bestehen, bis er oder sein Beschwörer stirbt oder bis sein Beschwörer ihn als Aktion entlässt."
+      "name": "Summon Demon (1/Day)",
+      "text": "Akyishigal can summon a chasme demon. The chasme appears in an unoccupied space within 60 feet of Akyishigal, acts as an ally of Akyishigal, and can't summon other demons. It remains for 1 minute, until it or its summoner dies, or until its summoner dismisses it as an action."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Akyishigal führt vier Klauenangriffe aus."
+      "text": "Akyishigal makes four claw attacks."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffer, Reichweite10 ft: , ein Ziel. Treffer: 16 (2d10 + 5) Schnittschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) slashing damage."
     },
     {
-      "name": "Mantel der Schwärme (Aufladezeit 5-6)",
+      "name": "Cloak of Swarms (Recharge 5-6)",
       "type": "special",
-      "text": "Akyishigal kann aus seinem Mund, seinen Augen und den Rissen in seiner Haut eine Wolke aus fliegenden, stechenden Insekten ausstoßen. Diese Wolke umgibt ihn in einem Umkreis von 1,5 m. Solange der Schutzschild aktiv ist, werden alle Angriffe gegen ihn mit Nachteil ausgeführt, und Akyishigal kann in alle Richtungen sehen (durch die Augen der Insekten). Jedes Lebewesen, das seinen Zug innerhalb5 feetvon  von Akyishigal beginnt, erleidet 11 (2d10) Durchbohrungsschaden plus 10 (3d6) Giftschaden oder die Hälfte des Giftschadens bei einem erfolgreichenDC 17  Konstitutionsrettungswurf. Bei einem misslungenen Rettungswurf ist der Charakter zudem 1 Stunde lang vergiftet. Der Schwarm hält 5 Runden lang an; er löst sich sofort auf, wenn Akyishigal 30 oder mehr Schaden durch einen Nicht-Waffenangriff erleidet, gegen den er keine Resistenz besitzt. Solange ein Charakter durch den Mantel der Schwärme vergiftet ist, verströmt er einen Gestank nach Verwesung. Alle unkontrollierten Schädlinge greifen diesen Charakter sofort an, sobald sie ihn sehen, und bevorzugen ihn gegenüber anderen Zielen."
+      "text": "Akyishigal can emit a cloud of flying, stinging insects from his mouth, his eyes, and the tears in his skin. This cloud surrounds him to a depth of 5 feet. When the cloak is active, all attacks against him are made with disadvantage, and Akyishigal can see in all directions (through the insects' eyes). Any living creature that starts its turn within 5 feet of Akyishigal takes 11 (2d10) piercing damage plus 10 (3d6) poison damage, or half as much poison damage with a successful DC 17 Constitution saving throw. If the saving throw fails, the character is also poisoned for 1 hour. The swarm lasts for 5 rounds; it dissipates instantly if Akyishigal takes 30 or more damage from a nonweapon attack that he doesn't have resistance to. While poisoned by the Cloak of Swarms, a character emits a stench of decomposition. All uncontrolled vermin attack that character on sight and in preference to other targets."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Dex +7, Con +10, Wis +6, Cha +11",
+  "senses": "darkvision 120 ft., truesight 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "cold, lightning, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "acid, fire; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Akyishigal can take 2 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. Akyishigal regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Teleport",
+      "text": "Akyishigal may teleport within line of sight."
+    },
+    {
+      "name": "Skitter",
+      "text": "Akyishigal combines an attack with a move up to 20 feet as if using a withdraw action, and is not subject to attacks of opportunity."
+    },
+    {
+      "name": "Spellcasting (Costs 2 Actions)",
+      "text": "Akyishigal casts insect plague from its innate spellcasting ability."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/akyishigal-demon-lord-of-cockroaches",
+  "aliases": [
+    "Akyishigal, der Dämonenfürst der Kakerlaken"
+  ]
 }

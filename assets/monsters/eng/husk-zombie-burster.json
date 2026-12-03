@@ -14,9 +14,11 @@
   "ac": 10,
   "hp": {
     "average": 37,
-    "formula": ""
+    "formula": "5d8 + 15"
   },
-  "speed": {},
+  "speed": {
+    "walk": 35
+  },
   "abilities": {
     "str": 16,
     "dex": 10,
@@ -61,5 +63,13 @@
       "text": "The zombie explodes and is destroyed. Each creature within 5 feet of it must make a DC 12 Constitution saving throw, taking 14 (4d6) poison damage on a failed save, or half as much damage on a successful one. A humanoid creature killed by this damage rises as a husk zombie after 1 minute."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Con +5, Wis +0",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

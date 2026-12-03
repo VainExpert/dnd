@@ -1,6 +1,6 @@
 {
   "name": "Bastian Thermandar",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "fire genasi"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 12,
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d8+24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 14,
@@ -36,24 +38,31 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Bastians angeborene Zauberfähigkeit ist Konstitution (ZauberrettungswurfDC 13, +5 auf Treffer bei Zauberangriffen). Er kann von Natur aus die folgenden Zauber wirken:\n\n* Beliebig oft: Feuer erzeugen\n\n* 1/Tag: Brennende Hände"
+      "name": "Innate Spellcasting",
+      "text": "Bastian's innate spellcasting ability is Constitution (spell save DC 13, +5 to hit with spell attacks). He can innately cast the following spells:\n\n* At will: <i>produce flame</i>\n\n* 1/day: <i>burning hands</i>"
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Bastian ist ein Zauberwirker der Stufe 9. Seine Zauberfertigkeit ist Charisma (ZauberrettungswurfDC 15, +7 auf Treffer bei Zauberangriffen). Bastian beherrscht die folgenden Zauberer-Zauber:\n\n* Cantrips (beliebig oft): Feuerblitz, Magische Hand, Botschaft, Kleiner Zauber, Schockgriff\n\n* 1. Stufe (4 Zauberplätze): Magierrüstung, Magischer Pfeil, Schild\n\n* 2. Stufe (3 Zauberplätze): Nebelschritt, Versengender Strahl\n\n* 3. Stufe (3 Zauberplätze): Gegenzauber, Feuerball\n\n* 4. Stufe (3 Plätze): Dimensionspforte, Feuerwand\n\n* 5. Stufe (1 Platz): Monster fesseln"
+      "name": "Spellcasting",
+      "text": "Bastian is a 9th-level spellcaster. His spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). Bastian knows the following sorcerer spells:\n\n* Cantrips (at will): <i>fire bolt, mage hand, message, prestidigitation, shocking grasp</i>\n\n* 1st level (4 slots): <i>mage armor, magic missile, shield</i>\n\n* 2nd level (3 slots): <i>misty step, scorching ray</i>\n\n* 3rd level (3 slots): <i>counterspell, fireball</i>\n\n* 4th level (3 slots): <i>dimension door, wall of fire</i>\n\n* 5th level (1 slot): <i>hold monster</i>"
     }
   ],
   "actions": [
     {
-      "name": "Dolch",
+      "name": "Dagger",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +5 auf den Trefferwurf, Reichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 4 (1d4 + 2) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "15 with mage armor",
+  "senses": "darkvision 60 ft.",
+  "damage_resistances": [
+    "fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bastian-thermandar"
 }

@@ -15,9 +15,11 @@
   "ac": 19,
   "hp": {
     "average": 312,
-    "formula": ""
+    "formula": "25d10 + 175"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 26,
     "dex": 18,
@@ -45,7 +47,8 @@
   ],
   "challenge": {
     "cr": "22",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 41000
   },
   "traits": [
     {
@@ -90,5 +93,82 @@
       "text": "Kostchtchie summons 1d12 dretches, 1d6 glabrezus,\n1d6 hezrous, 1 marilith, or 1 balor. The summoned demon appears in an\nunoccupied space within 60 feet of Kostchtchie, but can’t summon other\ndemons. It remains for 1 minute, until it or Kostchtchie is slain, or until\nKostchtchie takes an action to dismiss it."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +15, Dex +11, Con +14, Wis +10",
+  "senses": "truesight 120 ft., passive Perception 20",
+  "damage_immunities": [
+    "cold, lightning, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "acid, fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Cold Burst",
+      "text": "Kostchtchie causes a burst of cold to coalesce around it.\nCreatures within 10 feet of it must make a DC 20 Constitution saving\nthrow. On a failed saving throw, the targets take 13 (3d8) cold damage, or\nhalf as much damage on a successful one."
+    },
+    {
+      "name": "Sunder (Costs 2 Actions)",
+      "text": "Kostchtchie slams Gorynya on the ground.\nThe area within 15 feet becomes difficult terrain. Each creature that is\nconcentrating must make a DC 23 Constitution saving throw. On a failed\nsave, the creature’s concentration is broken. In addition, all creatures\nmust make a DC 23 Dexterity saving throw or fall prone. Kostchtchie is\nimmune to these effects."
+    },
+    {
+      "name": "Freeze (Costs 3 Actions)",
+      "text": "Kostchtchie chooses one target it can see\nwithin 120 feet to make a DC 20 Constitution saving throw. On a failed\nsaving throw, the creature takes 22 (4d10) cold damage and is restrained.\nAt the start of its next turn, the target must repeat the saving throw. On\na failed saving throw, it is fully encased in ice and is petrified. On a\nsuccessful saving throw, the creature suffers no other effect."
+    }
+  ],
+  "legendary_actions_intro": "Kostchtchie can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. Kostchtchie regains spent legendary\nactions at the start of its turn.",
+  "lair_actions": [
+    {
+      "name": "Rage",
+      "text": "Kostchtchie chooses any number of creatures within its lair\nto make a DC 20 Wisdom saving throw; Kostchtchie must be aware of\nintruders within its lair, but he does not need to see the targets. Until\ninitiative 20 a creature who fails the saving throw is filled with blinding\nrage and uses its actions and movement to attack the nearest creature that\nit can see."
+    },
+    {
+      "name": "Corpse Cleanup",
+      "text": "Kostchtchie destroys any corpse within its lair; its\ndoes not need to see it in order to destroy it. That creature is incapable of\nbeing brought back from the dead absent a true resurrection or wish spell."
+    },
+    {
+      "name": "Curse",
+      "text": "Kostchtchie chooses one creature that it can see within 60 feet\nto make a DC 20 Constitution saving throw. On a failed saving throw,\nthe creature is cursed; the curse ends early if removed with magic such\nas remove curse. While cursed, the creature is vulnerable to cold damage."
+    }
+  ],
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), Kostchtchie can take a\nlair action to cause one of the following effects; Kostchtchie can’t use the\nsame effect two rounds in a row:",
+  "regional_effects": [
+    {
+      "name": "Cold",
+      "text": "The area within 6 miles of Kostchtchie’s lair is unnaturally cold,\neven if that would not make sense; during the day the temperature hovers\naround freezing, while at night the temperature plummets to below 0\ndegrees Fahrenheit."
+    },
+    {
+      "name": "Ire",
+      "text": "The various beasts and creatures that inhabit the area around the\nlair are more inclined to be hostile, filled with wrath, even attacking other\ncreatures who would not normally be their prey.\n\nIf Kostchtchie dies, these effects fade over the course of 1d10 days.\n\n# Gorynya\n\n<i>Weapon (warhammer), artifact (requires attunement)</i>\n\nGorynya is an overly large warhammer, wrought of black iron,\ncovered in frost. It stands almost 4 feet tall from rounded pommel\nto the head, which bears a spike at its top and two blunt, unfinished\nfaces. It is remarkably devoid of ornamentation but bears what\nappears to be centuries’ worth of chips, nicks, and dried blood."
+    },
+    {
+      "name": "Attunement",
+      "text": "Gorynya cannot be attuned to as long as\nKostchtchie, the Demon Lord of Wrath, is on the same plane of\nexistence as Gorynya. For you to attune to the weapon, you must\nfirst slay an ally of like alignment in a fit of blind rage and remain\nunremorseful for doing so."
+    },
+    {
+      "name": "Oversized",
+      "text": "Gorynya is much larger than a normal warhammer.\nYou can only wield Gorynya two-handed if your Strength score is\n18 or higher. To wield Gorynya one-handed, your Strength score\nmust be 22 or higher."
+    },
+    {
+      "name": "Magic Weapon",
+      "text": "You have a +3 bonus to attack and damage rolls\nmade with Gorynya. Gorynya also functions as a mace of terror\nand a staff of frost."
+    },
+    {
+      "name": "Overwhelming",
+      "text": "You deal an additional 4d10 force damage when\nyou hit with Gorynya, and your target must succeed on a Strength\nsaving throw or be knocked prone. The DC for this saving throw is\n8 + your Strength modifier + your proficiency bonus."
+    },
+    {
+      "name": "Cold Bones",
+      "text": "You have resistance to cold damage while you are\nattuned to Gorynya, and rime and frost coat every visible surface\nwithin 10 feet of you."
+    },
+    {
+      "name": "Destroying Gorynya",
+      "text": "In order to destroy Gorynya, you must first\nbeg forgiveness from all those you have slain with the weapon, and\nthey must forgive you for the acts you committed while attuned to\nthe weapon. If that is done, then Gorynya shatters into rubble forever."
+    }
+  ],
+  "regional_effects_intro": "The region containing Kostchtchie’s lair is warped by his magic,\ncreating one or more of the following effects:"
 }

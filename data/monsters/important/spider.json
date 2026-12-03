@@ -1,5 +1,9 @@
 {
   "name": "Spider",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 369,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -31,6 +40,7 @@
     "Stealth": 4
   },
   "languages": [],
+  "senses": "Darkvision 30 ft.; Passive Perception 10",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -39,23 +49,48 @@
   "traits": [
     {
       "name": "Spider Climb",
-      "text": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
-    },
-    {
-      "name": "Web Sense",
-      "text": "While in contact with a web, the spider knows the exact location of any other creature in contact with the same web."
+      "text": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     },
     {
       "name": "Web Walker",
-      "text": "The spider ignores movement restrictions caused by webbing."
+      "text": "The spider ignores movement restrictions caused by webs, and the spider knows the location of any other creature in contact with the same web."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 1 piercing damage, and the target must succeed on a DC 9 Constitution saving throw or take 2 (1d4) poison damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Piercing damage plus 2 (1d4) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Swamp",
+    "Underdark",
+    "Urban"
+  ]
 }

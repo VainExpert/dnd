@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 120,
-    "formula": ""
+    "formula": "16d6 + 64"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 20,
@@ -81,5 +83,17 @@
       "text": "Bone collectives create a reddish liquid, which they smear on their fangs. The freakish red mouths on the tiny skeletons are disturbing, and the toxin is deadly. A bitten creature must succeed on a DC 15 Constitution saving throw or become poisoned and take 1d6 Charisma damage. A poisoned creature repeats the saving throw every four hours, taking another 1d6 Charisma damage for each failure, until it has made two consecutive successful saves or survived for 24 hours. If the creature survives, the effect ends and the creature can heal normally. Lost Charisma can be regained with a lesser restoration spell or comparable magic."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8",
+  "senses": "darkvision 120 ft., passive Perception 13",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't silvered"
+  ]
 }

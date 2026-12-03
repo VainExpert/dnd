@@ -1,25 +1,25 @@
 {
   "id": "racheschwert",
   "type": "item",
-  "name": "Racheschwert",
+  "name": "Sword of Vengeance",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schwarzmarkt",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Black Market",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "",
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,17 +39,65 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_attack",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese beliebige magische Waffe mit einer geschmiedeten Klinge gibt einen +1 Bonus auf Angriffs- und Schadenswürfe. Fluch: Die Waffe ist verflucht von einem Rachegeist. Die Einstimmung gibt den Fluch auf dich weiter. Verflucht möchtest du dich nicht von der Waffe trennen und du hast NAchteil auf Angriffswürfe mit jeder anderen Waffe. Auch muss eine SG-15 WIS-Resttungswurf gemacht werden, wenn du Schaden nimmst. Bei Fehlschlag musst du die dich schadende Kreatur angreifen bis du oder sie auf 0 TP fällt oder du die Kreatur nicht mehr erreichen kannst. Der Fluch kann in normalen Art und Weisen gebrochen werden oder der Geist mit dem Zauebr Verbannung vertrieben, danach ist die Waffe eine normale +1-Waffe.",
+  "text": "You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.\n\nCurse. This weapon is cursed and possessed by a vengeful spirit. Becoming attuned to it extends the curse to you. As long as you remain cursed, you are unwilling to part with the weapon, keeping it on your person at all times. While attuned to this weapon, you have Disadvantage on attack rolls made with weapons other than this one.\n\nIn addition, while the weapon is on your person, you must succeed on a DC 15 Wisdom saving throw whenever you take damage from another creature in combat. On a failed save, you must attack the creature that damaged you until you drop to 0 Hit Points or it does or until you can't reach the creature to make a melee attack against it.\n\nYou can break the curse in the usual ways. Alternatively, casting Banishment on the weapon forces the vengeful spirit to leave it. The weapon then becomes a +1 Weapon with no other properties.",
   "tags": [
-    "magisch",
-    "waffe",
-    "bonus",
-    "schmied",
-    "kampf",
-    "verflucht"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "save-wis",
+    "magic",
+    "Bonuses",
+    "blacksmith",
+    "combat",
+    "Damned"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 314,
+  "aliases": [
+    "Racheschwert"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "save-wis"
   ]
 }

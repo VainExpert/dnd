@@ -1,13 +1,13 @@
 {
   "id": "magicitem-stab-der-bezauberung",
   "type": "item",
-  "name": "Stab der Bezauberung",
+  "name": "Staff of Charming",
   "rules_version": "2024",
-  "source": "a-z.html",
-  "item_category": "staff",
-  "rarity": "selten",
+  "source": "XDMG",
+  "item_category": "weapon",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "erfordert Einstimmung durch einen Barden, Druiden, Hexenmeister, Kleriker, Magier oder Zauberer",
+  "attunement_text": "requires attunement by a bard, cleric, druid, sorcerer, warlock, or wizard",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,17 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +44,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diesen Stab hältst, kannst du als Aktion eine seiner zehn Ladungen verbrauchen, um mit ihm Befehl , Person bezaubern  oder Sprachen verstehen  zu wirken. Verwende dafür deinen Zauberrettungswurf-SG. Der Stab kann auch als magischer Kampfstab verwendet werden. Wenn du den Stab hältst und bei einem Rettungswurf gegen Verzauberungsmagie scheiterst, die nur dich zum Ziel hat, kannst du deinen gescheiterten Rettungswurf in einen Erfolg umwandeln. Diese Eigenschaft des Stabs kann erst im nächsten Morgengrauen wiederverwendet werden. Wenn du einen Rettungswurf gegen Verzauberungsmagie, die nur dich als Ziel hat, mit oder ohne die Hilfe des Stabs bestehst, kannst du als Reaktion eine Ladung des Stabs verbrauchen, um den Zauber umzukehren und gegen seinen Zauberwirker zu verwenden, als hättest du den Zauber gewirkt. Der Stab erhält täglich im Morgengrauen 1W8+2 verbrauchte Ladungen zurück. Wenn du die letzte Ladung verbraucht hast, würfle mit einem W20. Bei einer 1 wird der Stab zu einem nichtmagischen Kampfstab.",
-  "tags": []
+  "text": "This staff has 10 charges. While holding the staff, you can use any of its properties:\n\n- Cast Spell. You can expend 1 of the staff's charges to cast Charm Person, Command, or Comprehend Languages from it using your spell save DC.\n- Reflect Enchantment. If you succeed on a saving throw against an Enchantment spell that targets only you, you can take a Reaction to expend 1 charge from the staff and turn the spell back on its caster as if you had cast the spell.\n- Resist Enchantment. If you fail a saving throw against an Enchantment spell that targets only you, you can turn your failed save into a successful one. You can't use this property of the staff again until the next dawn.\n\nRegaining Charges. The staff regains 1d8 + 2 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff crumbles to dust and is destroyed.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 307,
+  "aliases": [
+    "Stab der Bezauberung"
+  ]
 }

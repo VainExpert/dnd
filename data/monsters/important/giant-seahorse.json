@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 26,
-    "formula": ""
+    "formula": "4d10 + 4"
   },
   "speed": {
+    "walk": 0,
     "swim": 30
   },
   "abilities": {
@@ -46,13 +47,50 @@
     {
       "name": "Tail Slap",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7\n(1d8 + 3) bludgeoning damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7\n(1d8 + 3) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Head Butt",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit:\n7 (1d8 + 3) bludgeoning damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit:\n7 (1d8 + 3) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 11"
 }

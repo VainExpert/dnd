@@ -1,0 +1,303 @@
+{
+  "id": "vestige-patron",
+  "type": "subclass",
+  "name": "Vestige Patron",
+  "original_name": "Vestige Patron",
+  "rules_version": "2024",
+  "source": "Arcana Unleashed",
+  "source_id": "AU",
+  "source_url": "https://dnd2024.wikidot.com/warlock:vestige-patron",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/warlock:vestige-patron",
+    "https://5e.tools/data/class/class-warlock.json"
+  ],
+  "source_page": 13,
+  "summary": "Bind a fragment of a forgotten being and call on its companion and supernatural powers.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Bind a fragment of a forgotten being and call on its companion and supernatural powers."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Vestige Patron"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Vestige Companion"
+    },
+    {
+      "type": "paragraph",
+      "text": "Manifest a Celestial, Fiend, or Undead companion. Use its dedicated stat block."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Vestige Spells"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose a Cleric domain from the allowed list to determine which spells are always prepared."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Vestige Power"
+    },
+    {
+      "type": "paragraph",
+      "text": "The companion recovers its Divine Power on a short or long rest or when you use Magical Cunning."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Vestige Recovery"
+    },
+    {
+      "type": "paragraph",
+      "text": "When your companion would reach zero HP, react and spend a pact slot to keep it going."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Semblance of Life"
+    },
+    {
+      "type": "paragraph",
+      "text": "Give your companion a stronger temporary form based on its creature type."
+    }
+  ],
+  "class": "Warlock",
+  "class_id": "hexenmeister",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Vestige Patron",
+        "Vestige Companion",
+        "Vestige Spells"
+      ],
+      "feature_details": [
+        {
+          "name": "Vestige Patron"
+        },
+        {
+          "name": "Vestige Companion",
+          "conditions": [
+            "incapacitated"
+          ],
+          "text": "Manifest a Celestial, Fiend, or Undead companion. Use its dedicated stat block."
+        },
+        {
+          "name": "Vestige Spells",
+          "spells": [
+            "guiding bolt",
+            "magic weapon",
+            "shield of faith",
+            "spiritual weapon"
+          ],
+          "text": "Choose a Cleric domain from the allowed list to determine which spells are always prepared."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Vestige Power"
+      ],
+      "feature_details": [
+        {
+          "name": "Vestige Power",
+          "text": "The companion recovers its Divine Power on a short or long rest or when you use Magical Cunning."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Vestige Recovery"
+      ],
+      "feature_details": [
+        {
+          "name": "Vestige Recovery",
+          "text": "When your companion would reach zero HP, react and spend a pact slot to keep it going."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Semblance of Life"
+      ],
+      "feature_details": [
+        {
+          "name": "Semblance of Life",
+          "spells": [
+            "summon celestial",
+            "summon fiend",
+            "summon undead"
+          ],
+          "text": "Give your companion a stronger temporary form based on its creature type."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Life Domain",
+        "spells": [
+          "aid",
+          "bless",
+          "cure wounds",
+          "lesser restoration"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Life Domain",
+        "spells": [
+          "mass healing word",
+          "revivify"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "Life Domain",
+        "spells": [
+          "aura of life",
+          "death ward"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Life Domain",
+        "spells": [
+          "greater restoration",
+          "mass cure wounds"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Light Domain",
+        "spells": [
+          "burning hands",
+          "faerie fire",
+          "scorching ray",
+          "see invisibility"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Light Domain",
+        "spells": [
+          "daylight",
+          "fireball"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "Light Domain",
+        "spells": [
+          "arcane eye",
+          "wall of fire"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Light Domain",
+        "spells": [
+          "flame strike",
+          "scrying"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Trickery Domain",
+        "spells": [
+          "charm person",
+          "disguise self",
+          "invisibility",
+          "pass without trace"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Trickery Domain",
+        "spells": [
+          "hypnotic pattern",
+          "nondetection"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "Trickery Domain",
+        "spells": [
+          "confusion",
+          "dimension door"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Trickery Domain",
+        "spells": [
+          "dominate person",
+          "modify memory"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "War Domain",
+        "spells": [
+          "guiding bolt",
+          "magic weapon",
+          "shield of faith",
+          "spiritual weapon"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "War Domain",
+        "spells": [
+          "crusader's mantle",
+          "spirit guardians"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "option": "War Domain",
+        "spells": [
+          "fire shield",
+          "freedom of movement"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "War Domain",
+        "spells": [
+          "hold monster",
+          "steel wind strike"
+        ]
+      }
+    ]
+  }
+}

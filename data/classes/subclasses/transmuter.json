@@ -1,0 +1,282 @@
+{
+  "id": "transmuter",
+  "type": "subclass",
+  "name": "Transmuter",
+  "original_name": "Transmuter",
+  "rules_version": "2024",
+  "source": "Arcana Unleashed",
+  "source_id": "AU",
+  "source_url": "https://dnd2024.wikidot.com/wizard:transmuter",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/wizard:transmuter",
+    "https://5e.tools/data/class/class-wizard.json"
+  ],
+  "source_page": 19,
+  "summary": "Alter creatures and objects, and customize a transmuter's stone for practical and combat effects.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Alter creatures and objects, and customize a transmuter's stone for practical and combat effects."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Transmuter"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Transmutation Savant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add two Transmutation Wizard spells of level 2 or lower to your spellbook at no cost."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Transmuter's Stone"
+    },
+    {
+      "type": "paragraph",
+      "text": "Make a Tiny stone after a long rest that serves as a spellcasting focus and grants a selected benefit."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Wondrous Alteration"
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep Alter Self prepared and cast it once per long rest without a slot."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Empowered Transmutation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Improve qualifying Transmutation spells that do not make an attack or require a save."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Potent Stone"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose up to two benefits when you make your transmuter's stone."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Shape-Shifter"
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep Polymorph prepared and cast it once per long rest without a slot."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Master Transmuter"
+    },
+    {
+      "type": "paragraph",
+      "text": "Expend the stone's stored magic as a Magic action for a powerful transmutation effect."
+    }
+  ],
+  "class": "Wizard",
+  "class_id": "magier",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Transmuter",
+        "Transmutation Savant",
+        "Transmuter's Stone",
+        "Wondrous Alteration"
+      ],
+      "feature_details": [
+        {
+          "name": "Transmuter"
+        },
+        {
+          "name": "Transmutation Savant",
+          "text": "Add two Transmutation Wizard spells of level 2 or lower to your spellbook at no cost."
+        },
+        {
+          "name": "Transmuter's Stone",
+          "saving_throw_abilities": [
+            "con"
+          ],
+          "text": "Make a Tiny stone after a long rest that serves as a spellcasting focus and grants a selected benefit."
+        },
+        {
+          "name": "Wondrous Alteration",
+          "dice": [
+            "2d6"
+          ],
+          "spells": [
+            "alter self"
+          ],
+          "saving_throw_abilities": [
+            "con"
+          ],
+          "text": "Keep Alter Self prepared and cast it once per long rest without a slot."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Empowered Transmutation"
+      ],
+      "feature_details": [
+        {
+          "name": "Empowered Transmutation",
+          "spells": [
+            "fly",
+            "magic weapon"
+          ],
+          "text": "Improve qualifying Transmutation spells that do not make an attack or require a save."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Potent Stone",
+        "Shape-Shifter"
+      ],
+      "feature_details": [
+        {
+          "name": "Potent Stone",
+          "saving_throw_abilities": [
+            "str"
+          ],
+          "text": "Choose up to two benefits when you make your transmuter's stone."
+        },
+        {
+          "name": "Shape-Shifter",
+          "spells": [
+            "polymorph"
+          ],
+          "text": "Keep Polymorph prepared and cast it once per long rest without a slot."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Master Transmuter"
+      ],
+      "feature_details": [
+        {
+          "name": "Master Transmuter",
+          "dice": [
+            "3d10"
+          ],
+          "spells": [
+            "raise dead"
+          ],
+          "conditions": [
+            "poisoned",
+            "petrified",
+            "exhaustion"
+          ],
+          "text": "Expend the stone's stored magic as a Magic action for a powerful transmutation effect."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "choices": [
+          "level=0;1;2|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 5,
+        "choices": [
+          "level=0;1;2;3|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 7,
+        "choices": [
+          "level=0;1;2;3;4|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 9,
+        "choices": [
+          "level=0;1;2;3;4;5|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 11,
+        "choices": [
+          "level=0;1;2;3;4;5;6|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 13,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 15,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 17,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8;9|class=Wizard|school=T"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "alter self"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 10,
+        "spells": [
+          "polymorph"
+        ]
+      },
+      {
+        "method": "innate",
+        "level": 3,
+        "spells": [
+          "alter self"
+        ]
+      },
+      {
+        "method": "innate",
+        "level": 10,
+        "spells": [
+          "polymorph"
+        ]
+      }
+    ]
+  }
+}

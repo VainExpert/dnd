@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 115,
-    "formula": ""
+    "formula": "10d10 + 60"
   },
   "speed": {
+    "walk": 20,
     "swim": 30
   },
   "abilities": {
@@ -41,7 +42,15 @@
   "traits": [
     {
       "name": "Corrupting Touch",
-      "text": "When a corrupting ooze scores a critical hit or starts its turn with a foe grappled, it can dissolve one leather, metal, or wood item of its choosing in the possession of the target creature. A mundane item is destroyed automatically; a magical item is destroyed if its owner fails to make a successful DC 16 Dexterity saving throw."
+      "text": "When a corrupting ooze scores a critical hit or starts its turn with a foe grappled, it can dissolve one leather, metal, or wood item of its choosing in the possession of the target creature. A mundane item is destroyed automatically; a magical item is destroyed if its owner fails to make a successful DC 16 Dexterity saving throw.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Strong Swimmer",
@@ -52,8 +61,50 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) bludgeoning damage plus 3 (1d6) acid damage, and the target is grappled (escape DC 13)."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) bludgeoning damage plus 3 (1d6) acid damage, and the target is grappled (escape DC 13).",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+3",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "acid",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft., tremorsense 60 ft., passive Perception 5",
+  "damage_immunities": [
+    "acid, fire, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "slashing, bludgeoning"
+  ]
 }

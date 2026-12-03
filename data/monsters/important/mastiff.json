@@ -1,5 +1,9 @@
 {
   "name": "Mastiff",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 365,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 5,
-    "formula": ""
+    "formula": "1d8 + 1"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 13,
     "dex": 14,
@@ -26,26 +36,43 @@
     "cha": 7
   },
   "skills": {
-    "Perception": 3
+    "Perception": 5
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Keen Hearing and Smell",
-      "text": "The mastiff has advantage on Wisdom (Perception) checks that rely on hearing or smell."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone."
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Piercing damage. If the target is a Medium or smaller creature, it has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Hill",
+    "Urban"
+  ]
 }

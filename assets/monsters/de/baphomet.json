@@ -1,6 +1,6 @@
 {
   "name": "Baphomet",
-  "size": "Riesig",
+  "size": "Huge",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,15 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 22,
   "hp": {
     "average": 275,
-    "formula": ""
+    "formula": "19d12 + 152"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 30,
     "dex": 14,
@@ -32,42 +34,93 @@
   },
   "languages": [
     "all",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "23",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 50000
   },
   "traits": [
     {
-      "name": "Last",
-      "text": "Wenn sich Baphomet mindestens10 feet  geradeaus auf ein Ziel zubewegt und es dann im selben Zug mit einem Hornstoß-Angriff trifft, erleidet das Ziel zusätzlich 16 (3d10) Durchschlagschaden. Handelt es sich bei dem Ziel um eine Kreatur, muss sie einenDC 25  Stärke-Rettungswurf bestehen oder wird bis zu10 feet  Weit weg gestoßen und zu Boden geworfen."
+      "name": "Charge",
+      "text": "If Baphomet moves at least 10 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 16 (3d10) piercing damage. If the target is a creature, it must succeed on a DC 25 Strength saving throw or be pushed up to 10 feet away and knocked prone."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Baphomets Zauberfertigkeit ist Charisma (ZauberrettungswurfDC 18). Er kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\n* Beliebig oft: E Magie erkennenE \n\n* Jeweils 3/Tag: E Magie bannen, Bestie beherrschen, Jägerzeichen, Labyrinth, SteinwandE \n\n* 1/Tag: E TeleportierenE"
+      "name": "Innate Spellcasting",
+      "text": "Baphomet's spellcasting ability is Charisma (spell save DC 18). He can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect magic</i>\n\n* 3/day each: <i>dispel magic, dominate beast, hunter's mark, maze, wall of stone</i>\n\n* 1/day: <i>teleport</i>"
     },
     {
-      "name": "Labyrinthische Erinnerung",
-      "text": "Baphomet kann sich jeden Weg, den er zurückgelegt hat, genau ins Gedächtnis rufen, und er ist immun gegen den Labyrinthzauber."
+      "name": "Labyrinthine Recall",
+      "text": "Baphomet can perfectly recall any path he has traveled, and he is immune to the maze spell."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn Baphomet einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If Baphomet fails a saving throw, he can choose to succeed instead."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Baphomet hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "Baphomet has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Baphomets Waffenangriffe sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "Baphomet's weapon attacks are magical."
     },
     {
-      "name": "Leichtsinnig",
-      "text": "Zu Beginn seines Zuges erhält Baphomet bei allen Angriffswürfen mit Nahkampfwaffen in diesem Zug einen Vorteil, doch Angriffswürfe gegen ihn haben bis zum Beginn seines nächsten Zuges einen Vorteil."
+      "name": "Reckless",
+      "text": "At the start of his turn, Baphomet can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against him have advantage until the start of his next turn."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "Baphomet makes three attacks: one with Heartcleaver, one with his bite, and one with his gore attack."
+    },
+    {
+      "name": "Heartcleaver",
+      "type": "special",
+      "text": "Melee Weapon Attack: +17 to hit, reach 15 ft., one target. Hit: 21 (2d10 + 10) slashing damage."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +17 to hit, reach 10 ft., one target. Hit: 19 (2d8 + 10) piercing damage."
+    },
+    {
+      "name": "Gore",
+      "type": "special",
+      "text": "Melee Weapon Attack: +17 to hit, reach 10 ft., one target. Hit: 17 (2d6 + 10) piercing damage."
+    },
+    {
+      "name": "Frightful Presence",
+      "type": "special",
+      "text": "Each creature of Baphomet's choice within 120 feet of him and aware of him must succeed on a DC 18 Wisdom saving throw or become frightened for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. These later saves have disadvantage if Baphomet is within line of sight of the creature.\nIf a creature succeeds on any of these saves or the effect ends on it, the creature is immune to Baphomet's Frightful Presence for the next 24 hours."
+    }
+  ],
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +9, Con +15, Wis +14",
+  "senses": "truesight 120 ft., passive Perception 24",
+  "damage_immunities": [
+    "poison; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Heartcleaver Attack",
+      "text": "Baphomet makes a melee attack with Heartcleaver."
+    },
+    {
+      "name": "Charge (Costs 2 Actions)",
+      "text": "Baphomet moves up to his speed, then makes a gore attack."
+    }
+  ],
+  "legendary_actions_intro": "Baphomet can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. Baphomet regains spent legendary actions at the start of his turn.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/baphomet"
 }

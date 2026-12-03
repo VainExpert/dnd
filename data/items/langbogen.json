@@ -1,22 +1,22 @@
 {
   "id": "langbogen",
   "type": "item",
-  "name": "Langbogen",
+  "name": "Longbow",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Schreiner"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "ammunition",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "weapon",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 1,
@@ -24,9 +24,21 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "heavy",
+      "two-handed"
+    ],
+    "range": "150/600",
+    "mastery": [
+      "Slow"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -42,16 +54,35 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "stich",
-    "krieg",
-    "fernkampf",
-    "reichweite",
-    "2hände",
-    "schwer",
-    "langsam",
-    "munition"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "ammunition",
+    "heavy",
+    "two-handed",
+    "damage-piercing",
+    "adventuring",
+    "combat",
+    "piercing",
+    "martial",
+    "ranged",
+    "Range",
+    "2 hands",
+    "Slow"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Langbogen"
+  ],
+  "hands_required": 2,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "two-handed",
+    "damage-piercing"
   ]
 }

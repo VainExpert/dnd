@@ -1,5 +1,9 @@
 {
   "name": "Spined Devil",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 296,
   "size": "Small",
   "type": {
     "type": "fiend",
@@ -13,11 +17,16 @@
   },
   "alignment": "lawful evil",
   "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 22,
-    "formula": ""
+    "average": 45,
+    "formula": "10d6 + 10"
   },
   "speed": {
+    "walk": 20,
     "fly": 40
   },
   "abilities": {
@@ -30,9 +39,9 @@
   },
   "skills": {},
   "languages": [
-    "Infernal",
-    "telepathy 120 ft."
+    "Infernal; telepathy 120 ft."
   ],
+  "senses": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 12",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -40,43 +49,39 @@
   },
   "traits": [
     {
-      "name": "Devil's Sight",
-      "text": "Magical darkness doesn't impede the devil's darkvision."
-    },
-    {
       "name": "Flyby",
-      "text": "The devil doesn't provoke an opportunity attack when it flies out of an enemy's reach."
-    },
-    {
-      "name": "Limited Spines",
-      "text": "The devil has twelve tail spines. Used spines regrow by the time the devil finishes a long rest."
+      "text": "The devil doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     },
     {
       "name": "Magic Resistance",
-      "text": "The devil has advantage on saving throws against spells and other magical effects."
+      "text": "The devil has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The devil makes two attacks: one with its bite and one with its fork or two with its tail spines."
+      "text": "The devil makes two attacks, using Infernal Fork and Tail Spine in any combination."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 5 (2d4) slashing damage."
-    },
-    {
-      "name": "Fork",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) piercing damage."
+      "name": "Infernal Fork",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage plus 3 (1d6) Fire damage."
     },
     {
       "name": "Tail Spine",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 20/80 ft ., one target. Hit: 4 (1d4 + 2) piercing damage plus 3 (1d6) fire damage."
+      "text": "Ranged Attack Roll: +4, range 20/80 ft. Hit: 4 (1d4 + 2) Piercing damage plus 3 (1d6) Fire damage."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Nine Hells"
+  ]
 }

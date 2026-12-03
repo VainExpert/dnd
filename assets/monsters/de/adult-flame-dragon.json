@@ -1,6 +1,6 @@
 {
-  "name": "Erwachsener Flammendrache",
-  "size": "Riesig",
+  "name": "Adult Flame Dragon",
+  "size": "Huge",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 19,
   "hp": {
     "average": 212,
-    "formula": ""
+    "formula": "17d12 + 102"
   },
   "speed": {
+    "walk": 40,
     "climb": 40,
     "fly": 80
   },
@@ -50,50 +51,78 @@
   },
   "traits": [
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the dragon fails a saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Das Feuer in Person",
-      "text": "Jeglicher vom Drachen verursachte Feuerschaden ignoriert Feuerresistenz, jedoch nicht Feuerimmunität."
+      "name": "Fire Incarnate",
+      "text": "All fire damage dealt by the dragon ignores fire resistance but not fire immunity."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache kann seine „Furchteinflößende Präsenz“ einsetzen. Anschließend führt er einen Bissangriff und zwei Klauenangriffe aus."
+      "text": "The dragon can use its Frightful Presence. It then makes one bite attack and two claw attacks."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 15 (2d10 + 4) Durchdringungsschaden plus 7 (2d6) Feuerschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 7 (2d6) fire damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 11 (2d6 + 4) Schnittschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite15 ft: , ein Ziel. Treffer: 13 (2d8 + 4) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 15 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage."
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jede Kreatur, die sich in120 feetder Nähe des Drachen befindet und ihn wahrnimmt, muss einenDC 18Weisheits-Rettungswurf bestehen, sonst wird sie für 1 Minute in Angst versetzt. Eine verängstigte Kreatur wiederholt den Rettungswurf am Ende jedes ihrer Züge; bei Erfolg endet der Effekt für sie. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen die „Furchterregende Präsenz“ des Drachen."
+      "text": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 18 Wisdom saving throw or become frightened for 1 minute. A frightened creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours."
     },
     {
-      "name": "Feueratem (Aufladezeit 5-6)",
+      "name": "Fire Breath (Recharge 5-6)",
       "type": "special",
-      "text": "Der Drache speit Feuer in einem 60-Fuß-Kegel. Jede Kreatur in diesem Bereich erleidet 63 (18d6) Feuerschaden oder nur die Hälfte des Schadens bei einem erfolgreichenDC 19Geschicklichkeits-Rettungswurf. Jede Kreatur in diesem Bereich muss zudem einenDC 18Weisheits-Rettungswurf bestehen, sonst gerät sie für 1 Minute in Raserei. Eine tobende Kreatur muss die nächstgelegene lebende Kreatur angreifen oder einen Gegenstand zerschlagen, der kleiner ist als sie selbst, wenn sie mit einer einzigen Bewegung keine Kreatur erreichen kann. Eine tobende Kreatur wiederholt den Rettungswurf am Ende jedes ihrer Züge und beendet den Effekt auf sich selbst bei Erfolg."
+      "text": "The dragon exhales fire in a 60-foot cone. Each creature in that area takes 63 (18d6) fire damage, or half damage with a successful DC 19 Dexterity saving throw. Each creature in that area must also succeed on a DC 18 Wisdom saving throw or go on a rampage for 1 minute. A rampaging creature must attack the nearest living creature or smash some object smaller than itself if no creature can be reached with a single move. A rampaging creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success."
     },
     {
-      "name": "Wandelnde Flammen",
+      "name": "Shifting Flames",
       "type": "special",
-      "text": "Der Drache verwandelt sich auf magische Weise in eine Kreatur, die immun gegen Feuerschaden ist und deren Größe und Herausforderungsgrad nicht höher sind als seine eigenen, oder zurück in seine wahre Gestalt. Er kehrt zu seiner wahren Gestalt zurück, wenn er stirbt. Jegliche Ausrüstung, die er trägt oder bei sich hat, wird von der neuen Gestalt absorbiert oder von ihr getragen (nach Wahl des Drachen). In seiner neuen Gestalt behält der Drache seine Gesinnung, seine Trefferpunkte, seine Trefferwürfel, seine Sprachfähigkeit, seine Fertigkeiten, seine legendäre Resistenz, seine Höhlenaktionen sowie seine Intelligenz-, Weisheits- und Charismawerte sowie diese Aktion bei. Seine Werte und Fähigkeiten werden ansonsten durch die der neuen Gestalt ersetzt, mit Ausnahme etwaiger Klassenmerkmale oder legendärer Aktionen dieser Gestalt."
+      "text": "The dragon magically polymorphs into a creature that has immunity to fire damage and a size and challenge rating no higher than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the dragon's choice). In a new form, the dragon retains its alignment, hit points, Hit Dice, ability to speak, proficiencies, Legendary Resistance, lair actions, and Intelligence, Wisdom, and Charisma scores, as well as this action. Its statistics and capabilities are otherwise replaced by those of the new form, except any class features or legendary actions of that form."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +11, Wis +7, Cha +10",
+  "senses": ", passive Perception 22",
+  "damage_immunities": [
+    "fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The dragon can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 17 Dexterity saving throw or take 11 (2d6 + 4) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/adult-flame-dragon",
+  "aliases": [
+    "Erwachsener Flammendrache"
+  ]
 }

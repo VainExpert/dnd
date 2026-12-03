@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 110,
-    "formula": ""
+    "formula": "11d10 + 55"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 20,
     "dex": 9,
@@ -66,5 +68,13 @@
       "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 27 (5d8 + 5) bludgeoning damage and the target must make a successful DC 17 Constitution saving throw or gain one level of exhaustion."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, poison, psychic; bludgeoning, piercing, and slashing from nonmagical weapons that aren't adamantine"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ]
 }

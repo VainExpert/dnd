@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 127,
-    "formula": ""
+    "formula": "17d8 + 51"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 10,
@@ -41,6 +43,34 @@
       "text": "The myrmidon's weapon attacks are magical."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The myrmidon makes two maul attacks."
+    },
+    {
+      "name": "Maul",
+      "type": "special",
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
+    },
+    {
+      "name": "Thunderous Strike (Recharge 6)",
+      "type": "special",
+      "text": "The myrmidon makes one maul attack. On a hit, the target takes an extra 16 (3d10) thunder damage, and the target must succeed on a DC 14 Strength saving throw or be knocked prone."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 202,
+  "ac_note": "plate",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "paralyzed, petrified, poisoned, prone"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

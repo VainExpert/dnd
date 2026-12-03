@@ -1,27 +1,27 @@
 {
   "id": "laute-der-geschichten",
   "type": "item",
-  "name": "Laute der Geschichten",
+  "name": "Lute of Tales",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schwarzmarkt",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Black Market",
+    "Apothecary",
     "Alchemist",
-    "Schneider",
-    "Juwelier",
-    "Reittierhändler",
-    "Feine Künste"
+    "Tailor",
+    "Jeweler",
+    "Mount Dealer",
+    "Fine Arts"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "adventuring-gear",
-  "rarity": "ungewöhnlich",
+  "item_category": "instrument",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "durch einen Barde",
+  "attunement_text": "by a bard",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -29,7 +29,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -45,18 +45,45 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese magische Laute gehört zur Bardenakademie der Geschichten. Man muss eingestimmt sein um das Instrument zu spielen. Eine Kreatur, die nicht eingestimmt ist, und das Intrument spielt, muss eienen SG-15 WIS-Rettugnswaurf bestehen oder nimmt 2W4 Psychischen Schaden. Wenn das Instrument gespielt wird, kann einer der folgenden Zauber gewirkt werden: Fliegen Schweben Unsichtbarkeit Schutz vor Gut und Böse Tierfreundschaft Schutz vor Energie (nur Feuerschaden) Schutz vor Gift Das Instrument kann nur einmal pro Tag gespielt werden. Du verwendest deinen eigenen Zauberangriff-Modifkator und Zauberrettung-SG beim Wirken.",
+  "text": "This magical sound belongs to the Bard Academy of Stories, and you have to be tuned to play the instrument, and a creature that's not tuned and plays the intrument must make a DC 15 Wisdom saving throw or take 2d4 Psychic damage. When the instrument is played, one of the following spells can be cast: Flying Floating Invisibility Protection from Good and Evil Animal Friendship Protection from Energy (Fire Damage only) Protection from Poison The instrument can only be played once a day. You use your own Spell Attack Modifier and spell save DC when casting.",
   "tags": [
     "instrument",
-    "bardeninstrument",
-    "magisch",
-    "zauber",
-    "fliegen",
-    "unischtbarkeit",
-    "schweben",
-    "schutz vor gut und böse",
-    "tierfreundschaft",
-    "schutz vor energie",
-    "schutz vor gift"
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "consumable",
+    "save-wis",
+    "Instrument",
+    "barbecue instrument",
+    "magic",
+    "Magic",
+    "Flying",
+    "Unhelpfulness",
+    "levitate",
+    "protection from evil and good",
+    "animal friendship",
+    "Protection from energy",
+    "protection from poison"
+  ],
+  "aliases": [
+    "Laute der Geschichten"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 2,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "instrument",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "consumable",
+    "save-wis"
   ]
 }

@@ -1,23 +1,23 @@
 {
   "id": "ruestung-3",
   "type": "item",
-  "name": "Rüstung, +3",
+  "name": "+3 Armor",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "legendär",
+  "rarity": "legendary",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,15 +37,38 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "ac",
+      "value": 3,
+      "condition": {
+        "while_equipped": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Sie kann jede mögliche Rüstung sein. Wenn du diese Rüstung trägst, erhältst du einen +3 Bonus auf deine RK.",
+  "text": "You have a +3 bonus to AC while wearing this armor.",
   "tags": [
-    "magisch",
-    "rüstung",
-    "abwehr",
-    "bonus"
+    "armor",
+    "equippable",
+    "slot-armor",
+    "magic",
+    "defense",
+    "Bonuses"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 230,
+  "aliases": [
+    "Rüstung, +3"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor"
   ]
 }

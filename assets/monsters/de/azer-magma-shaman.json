@@ -1,6 +1,6 @@
 {
-  "name": "Azer, der Magma-Schamane",
-  "size": "Mittelgroß",
+  "name": "Azer Magma Shaman",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,15 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 13,
   "hp": {
     "average": 55,
-    "formula": ""
+    "formula": "10d8 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 10,
@@ -36,29 +38,42 @@
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Azers\nist Charisma (ZauberrettungswurfDC 13). Er kann\nvon Natur aus die folgenden Zauber wirken, ohne dass\nKomponenten erforderlich sind:\n\n* Beliebig oft: Heilen, Flamme erzeugen, Sprachen verstehen, Erde formen\n\n* Je 2/Tag: Wunden heilen (nur Elementare), Schild, Aganazzars Brandbrand\n\n* Je 1/Tag: Feuerball, Fähigkeit verstärken, Unsichtbarkeit"
+      "name": "Innate Spellcasting",
+      "text": "The azer’s innate spellcasting\nability is Charisma (spell save DC 13). It can\ninnately cast the following spells, requiring no\ncomponents:\n\n* At will: <i>mending, produce flame, comprehend languages, mold earth</i>\n\n* 2/day each: <i>cure wounds (elementals only), shield, aganazzar’s scorcher</i>\n\n* 1/day each: <i>fireball, enhance ability, invisibility</i>"
     },
     {
-      "name": "Beheizte Waffen",
-      "text": "Wenn der Azer mit einer metallenen\nNahkampfwaffe trifft, verursacht er zusätzlich 3 (1d6) Feuerschaden\n(im Angriff enthalten)."
+      "name": "Heated Weapons",
+      "text": "When the azer hits with a metal\nmelee weapon, it deals an extra 3 (1d6) fire damage\n(included in the attacks)."
     },
     {
-      "name": "Beleuchtung",
-      "text": "Der Azer strahlt helles Licht in einem Umkreis von 3 Metern\naus und zusätzlich schwaches Licht. Diese\nFunktion ist 10 feetnicht aktiv, solange der Azer unsichtbar ist."
+      "name": "Illumination",
+      "text": "The azer sheds bright light in a 10-foot\nradius and dim light for an additional 10 feet. This\nfeature does not activate while the azer is invisible."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Azer führt zwei Angriffe mit seinem\nKriegshammer aus."
+      "text": "The azer makes two attacks with its\nwarhammer."
     },
     {
       "name": "Warhammer",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite\n1,5 m: 1, ein Ziel. Treffer: 6 (1d8 + 2) Bludgeoning-Schaden\noder 7 (1d10 + 2) Bludgeoning-Schaden, wenn\ndie Waffe für einen Nahkampfangriff mit beiden Händen eingesetzt wird, plus 3\n(1d6) Feuerschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach\n5ft., one target. Hit: 6 (1d8 + 2) bludgeoning\ndamage, or 7 (1d10 + 2) bludgeoning damage if\nused with two hands to make a melee attack, plus 3\n(1d6) fire damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Cha +5, Con +3",
+  "senses": "passive Perception 10",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/azer-magma-shaman",
+  "aliases": [
+    "Azer, der Magma-Schamane"
+  ]
 }

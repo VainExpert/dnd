@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 175,
-    "formula": ""
+    "formula": "14d12 + 84"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 16,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -76,5 +79,11 @@
       "text": "The maiden slams the head of her\nscythe into the ground and attempts to freeze\neverything within 60 feet. Creatures caught in this area\nmust make on a DC 16 Constitution saving throw or\ntake 33 (6d10) cold damage and be paralyzed for 1\nminute as they are frozen on a failed save, or half as\nmuch damage and not paralyzed on a successful one. A\nparalyzed creature can repeat the saving throw at the\nend of each of its turns, ending the paralyzed condition\non itself on a success. Any exposed liquids in the area\nare frozen and all fire is snuffed out as well."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Con +10, Int +6",
+  "senses": "darkvision 120 ft., passive Perception 14",
+  "damage_immunities": [
+    "cold"
+  ]
 }

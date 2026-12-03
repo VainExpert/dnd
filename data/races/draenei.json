@@ -1,0 +1,434 @@
+{
+  "id": "draenei",
+  "type": "race",
+  "name": "Draenei",
+  "original_name": "Draenei",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/species:draenei",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/species:draenei",
+    "https://5e.tools/data/races.json"
+  ],
+  "source_page": 72,
+  "category": "Species",
+  "group": "Warcraft",
+  "summary": "Choose a member of one of four Eredar lineages, each with its own resistance and magic.",
+  "size": [
+    "Medium"
+  ],
+  "creature_type": "Humanoid",
+  "speed": {
+    "walk": 30
+  },
+  "darkvision_ft": 60,
+  "senses": [
+    "Darkvision 60 ft."
+  ],
+  "traits": [
+    {
+      "name": "Darkvision",
+      "text": "See in darkness out to 60 feet."
+    },
+    {
+      "name": "Eredar Lineage",
+      "text": "Choose Draenei, Krokul, Lightforged, or Man'ari heritage for a distinct resistance and spell progression.",
+      "spells": [
+        "spare the dying",
+        "healing word",
+        "prayer of healing",
+        "poison spray",
+        "ray of sickness",
+        "hold person",
+        "sacred flame",
+        "guiding bolt",
+        "aid",
+        "fire bolt",
+        "hellish rebuke",
+        "darkness"
+      ]
+    },
+    {
+      "name": "Heroic Presence",
+      "text": "Your supernatural presence can support a nearby ally."
+    }
+  ],
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Choose a member of one of four Eredar lineages, each with its own resistance and magic."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Darkvision"
+    },
+    {
+      "type": "paragraph",
+      "text": "See in darkness out to 60 feet."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Eredar Lineage"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose Draenei, Krokul, Lightforged, or Man'ari heritage for a distinct resistance and spell progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Heroic Presence"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your supernatural presence can support a nearby ally."
+    }
+  ],
+  "spell_grants": [
+    {
+      "method": "known",
+      "level": 1,
+      "option": "Draenei",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "spare the dying"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 3,
+      "option": "Draenei",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "healing word"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 5,
+      "option": "Draenei",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "prayer of healing"
+      ]
+    },
+    {
+      "method": "known",
+      "level": 1,
+      "option": "Krokul",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "poison spray"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 3,
+      "option": "Krokul",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "ray of sickness"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 5,
+      "option": "Krokul",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "hold person"
+      ]
+    },
+    {
+      "method": "known",
+      "level": 1,
+      "option": "Lightforged",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "sacred flame"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 3,
+      "option": "Lightforged",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "guiding bolt"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 5,
+      "option": "Lightforged",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "aid"
+      ]
+    },
+    {
+      "method": "known",
+      "level": 1,
+      "option": "Man'ari",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "fire bolt"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 3,
+      "option": "Man'ari",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "hellish rebuke"
+      ]
+    },
+    {
+      "method": "prepared",
+      "level": 5,
+      "option": "Man'ari",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "darkness"
+      ]
+    }
+  ],
+  "damage_resistances": [],
+  "choice_sets": [
+    {
+      "id": "lineage",
+      "type": "lineage",
+      "choose": 1,
+      "options": [
+        {
+          "name": "Draenei Lineage",
+          "spell_grants": [
+            {
+              "method": "known",
+              "level": 1,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "spare the dying"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 3,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "healing word"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 5,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "prayer of healing"
+              ]
+            }
+          ],
+          "damage_resistances": [
+            "necrotic"
+          ]
+        },
+        {
+          "name": "Krokul Lineage",
+          "spell_grants": [
+            {
+              "method": "known",
+              "level": 1,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "poison spray"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 3,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "ray of sickness"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 5,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "hold person"
+              ]
+            }
+          ],
+          "damage_resistances": [
+            "poison"
+          ]
+        },
+        {
+          "name": "Lightforged Lineage",
+          "spell_grants": [
+            {
+              "method": "known",
+              "level": 1,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "sacred flame"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 3,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "guiding bolt"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 5,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "aid"
+              ]
+            }
+          ],
+          "damage_resistances": [
+            "radiant"
+          ]
+        },
+        {
+          "name": "Man'ari Lineage",
+          "spell_grants": [
+            {
+              "method": "known",
+              "level": 1,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "fire bolt"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 3,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "hellish rebuke"
+              ]
+            },
+            {
+              "method": "prepared",
+              "level": 5,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "darkness"
+              ]
+            }
+          ],
+          "damage_resistances": [
+            "fire"
+          ]
+        }
+      ]
+    }
+  ]
+}

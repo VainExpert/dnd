@@ -1,0 +1,238 @@
+{
+  "id": "arcana-domain",
+  "type": "subclass",
+  "name": "Arcana Domain",
+  "original_name": "Arcana Domain",
+  "rules_version": "2024",
+  "source": "Arcana Unleashed",
+  "source_id": "AU",
+  "source_url": "https://dnd2024.wikidot.com/cleric:arcana-domain",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/cleric:arcana-domain",
+    "https://5e.tools/data/class/class-cleric.json"
+  ],
+  "source_page": 8,
+  "summary": "Use divine magic to study arcane spells, counter hostile effects, and add powerful wizard magic to your repertoire.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Use divine magic to study arcane spells, counter hostile effects, and add powerful wizard magic to your repertoire."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Arcana Domain"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Arcana Domain Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Modify Magic"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spend Channel Divinity to strengthen an ally with temporary HP or hinder a target's next save against your spell."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Fortifying Spell"
+    },
+    {
+      "type": "paragraph",
+      "text": "One target receives temporary HP equal to 2d8 plus your Cleric level."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Tenacious Spell"
+    },
+    {
+      "type": "paragraph",
+      "text": "After a creature saves against your spell, subtract 1d6 from its first save against the spell on its next turn."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Student of Arcana"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Dispelling Recovery"
+    },
+    {
+      "type": "paragraph",
+      "text": "Follow qualifying magical healing or condition removal with Dispel Magic."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 17: Magical Mastery"
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep one Wizard spell of each level from 6 through 9 prepared."
+    }
+  ],
+  "class": "Cleric",
+  "class_id": "kleriker",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Arcana Domain",
+        "Arcana Domain Spells",
+        "Modify Magic",
+        "Fortifying Spell",
+        "Tenacious Spell",
+        "Student of Arcana"
+      ],
+      "feature_details": [
+        {
+          "name": "Arcana Domain"
+        },
+        {
+          "name": "Arcana Domain Spells",
+          "spells": [
+            "detect magic",
+            "magic missile",
+            "magic weapon",
+            "nystul's magic aura",
+            "counterspell",
+            "dispel magic",
+            "arcane eye",
+            "leomund's secret chest",
+            "bigby's hand",
+            "teleportation circle"
+          ]
+        },
+        {
+          "name": "Modify Magic",
+          "text": "Spend Channel Divinity to strengthen an ally with temporary HP or hinder a target's next save against your spell."
+        },
+        {
+          "name": "Fortifying Spell",
+          "dice": [
+            "2d8"
+          ],
+          "text": "One target receives temporary HP equal to 2d8 plus your Cleric level."
+        },
+        {
+          "name": "Tenacious Spell",
+          "dice": [
+            "1d6"
+          ],
+          "text": "After a creature saves against your spell, subtract 1d6 from its first save against the spell on its next turn."
+        },
+        {
+          "name": "Student of Arcana"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Dispelling Recovery"
+      ],
+      "feature_details": [
+        {
+          "name": "Dispelling Recovery",
+          "spells": [
+            "dispel magic"
+          ],
+          "text": "Follow qualifying magical healing or condition removal with Dispel Magic."
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Magical Mastery"
+      ],
+      "feature_details": [
+        {
+          "name": "Magical Mastery",
+          "text": "Keep one Wizard spell of each level from 6 through 9 prepared."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "abilities": [
+          "wis"
+        ],
+        "choices": [
+          "level=0|class=Wizard"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "detect magic",
+          "magic missile",
+          "magic weapon",
+          "nystul's magic aura"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "counterspell",
+          "dispel magic"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "arcane eye",
+          "leomund's secret chest"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "bigby's hand",
+          "teleportation circle"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "abilities": [
+          "wis"
+        ],
+        "choices": [
+          "level=6|class=Wizard",
+          "level=7|class=Wizard",
+          "level=8|class=Wizard",
+          "level=9|class=Wizard"
+        ]
+      }
+    ]
+  }
+}

@@ -40,6 +40,42 @@ test("every indexed collection has unique canonical IDs; image catalogs have uni
   }
 });
 
+test("the revised character catalogs include the audited releases and resolve each subclass to its parent", () => {
+  const classes = entries("data/classes").map(({ record }) => record);
+  const subclasses = entries("data/classes/subclasses").map(({ record }) => record);
+  const species = entries("data/races").map(({ record }) => record);
+  const classById = new Map(classes.map(record => [record.id, record]));
+  const subclassById = new Map(subclasses.map(record => [record.id, record]));
+  for (const [source, minimum] of [["XPHB", 12], ["EFA", 1], ["WoW", 13]]) {
+    assert(classes.filter(record => record.source_id === source).length >= minimum, source);
+  }
+  for (const [source, minimum] of [["XPHB", 48], ["EFA", 5], ["FRHoF", 8], ["RHW", 7], ["AU", 8], ["WoW", 37], ["DDBDrops", 1]]) {
+    assert(subclasses.filter(record => record.source_id === source).length >= minimum, source);
+  }
+  for (const [source, minimum] of [["XPHB", 10], ["EFA", 5], ["LFL", 7], ["RHW", 4], ["WoW", 17], ["ABH", 1], ["DDBDrops", 2]]) {
+    assert(species.filter(record => record.source_id === source).length >= minimum, source);
+  }
+  for (const record of classes.filter(record => record.rules_version === "2024")) {
+    assert([6, 8, 10, 12].includes(record.hit_die), record.id);
+    assert.deepEqual(record.levels.map(row => row.level), Array.from({ length: 20 }, (_, index) => index + 1), record.id);
+    assert(record.subclasses.length, record.id);
+    if (record.base_class_id) assert(classById.has(record.base_class_id), record.id);
+    for (const ref of record.subclasses) {
+      assert.equal(subclassById.get(ref.id)?.class_id, record.id, ref.id);
+      assert.equal(ref.file, `subclasses/${ref.id}.json`);
+    }
+  }
+  for (const record of subclasses.filter(record => record.rules_version === "2024")) {
+    assert(classById.get(record.class_id)?.subclasses.some(ref => ref.id === record.id), record.id);
+    assert(record.levels.length && record.levels.every(row => row.features.length), record.id);
+    assert(record.source_urls?.includes(record.source_url), record.id);
+  }
+  assert.equal(classById.get("moench").levels[1].focus_points, 2);
+  assert.deepEqual(classById.get("hexenmeister").levels[2].spell_slots, { 2: 2 });
+  assert.deepEqual(species.find(record => record.id === "dracthyr").size, ["Medium"]);
+  assert.equal(species.find(record => record.id === "dhampir-ravenloft").speed.climb, 35);
+});
+
 test("all canonical IDs, merged aliases and filename links resolve to the intended record", () => {
   for (const collection of ["items", "classes", "races", "feats"]) {
     const rows = entries(`data/${collection}`);
@@ -63,11 +99,11 @@ test("all canonical IDs, merged aliases and filename links resolve to the intend
 
 test("copy errors now open distinct existing item payloads", () => {
   const expected = [
-    ["hoopak", "Hoopak", 25, ""], ["schleuder", "Schleuder", 1, ""],
-    ["verbrannte-othurendaempfe", "Verbrannte Othurendämpfe", 500, "3W6"], ["niedertracht", "Niedertracht", 250, "blind"],
-    ["wyvern-gift", "Wyvern-Gift", 1200, "7W6"], ["schlangengift", "Schlangengift", 200, "3W6"],
-    ["zauberstab-des-feuerwerks", "Zauberstab des Feuerwerks", 50, "7 Ladungen"],
-    ["zauberstab-des-dirigierens", "Zauberstab des Dirigierens", 50, "3 Ladungen"]
+    ["hoopak", "Hoopak", 25, "Special"], ["schleuder", "Sling", 1, ""],
+    ["verbrannte-othurendaempfe", "Burnt Othur Fumes", 500, "3d6"], ["niedertracht", "Malice", 250, "Blinded"],
+    ["wyvern-gift", "Wyvern Poison", 1200, "7d6"], ["schlangengift", "Serpent Venom", 200, "3d6"],
+    ["zauberstab-des-feuerwerks", "Wand of Fireworks", 50, "7 charges"],
+    ["zauberstab-des-dirigierens", "Wand of Conducting", 50, "3 charges"]
   ];
   for (const [id, name, price, text] of expected) {
     const raw = read(`data/items/${id}.json`);
@@ -81,7 +117,7 @@ test("copy errors now open distinct existing item payloads", () => {
 test("publication keeps aliases and excludes merged duplicate files; duplicate IDs stop publication", () => {
   const policy = read("publication/manifest.json");
   const plan = planPublication();
-  for (const collection of ["items", "classes", "races", "feats"]) {
+  for (const collection of ["items", "classes", "classes/subclasses", "races", "feats"]) {
     const directory = `data/${collection}`;
     const publicIndex = JSON.parse(plan.files.get(`${directory}/index.json`).content);
     assert.deepEqual(publicIndex, read(`${directory}/index.json`));
@@ -92,6 +128,10 @@ test("publication keeps aliases and excludes merged duplicate files; duplicate I
   }
   assert(!plan.files.has("data/classes/waldlaufer.json"));
   assert(!plan.files.has("data/races/drachenbluetig.json"));
+  const archer = JSON.parse(plan.files.get("data/classes/subclasses/arcane-archer.json").content);
+  assert(archer.levels.some(row => row.level === 10 && row.features.includes("Ever-Ready Shot")));
+  const dragonborn = JSON.parse(plan.files.get("data/races/drachenbluetige.json").content);
+  assert(dragonborn.choice_sets.some(choice => choice.options?.length === 10));
   policy.collections.find(entry => entry.directory === "data/items").files.push("hoopak.json");
   assert.throws(() => planPublication(projectRoot, policy), /Duplicate publication path|duplicate canonical ID/);
 });
@@ -102,7 +142,10 @@ test("actual public detail-page scripts render every repaired item and merged al
   const cases = [
     ...["hoopak", "schleuder", "niedertracht", "verbrannte-othurendaempfe", "schlangengift", "wyvern-gift", "zauberstab-des-dirigierens", "zauberstab-des-feuerwerks"].map(id => ({
       page: "pages/items/item.html", query: `id=${id}`, record: read(`data/items/${id}.json`)
-    }))
+    })),
+    { page: "pages/charakteroptionen/option.html", query: "type=class&id=kaempfer", record: read("data/classes/kaempfer.json") },
+    { page: "pages/charakteroptionen/option.html", query: "type=subclass&id=arcane-archer", record: read("data/classes/subclasses/arcane-archer.json") },
+    { page: "pages/charakteroptionen/option.html", query: "type=race&id=dracthyr", record: read("data/races/dracthyr.json") }
   ];
   for (const [collection, kind] of [["items", "item"], ["classes", "class"], ["races", "race"], ["feats", "feat"]]) {
     for (const { record } of entries(`data/${collection}`)) {

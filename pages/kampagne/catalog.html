@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSON-Katalog</title>
+  <link rel="stylesheet" href="../../styles.css?v=codex-20261008">
+  <script src="../../theme.js?v=codex-20261008"></script>
+  <style>
+    .catalog-page{width:min(100%,1120px);margin:0 auto}
+    .catalog-layout{display:grid;grid-template-columns:minmax(210px,270px) minmax(0,1fr);gap:14px;align-items:start}
+    .catalog-panel{display:grid;gap:12px;padding:14px}
+    .catalog-panel h2,.catalog-panel p{margin:0}
+    .catalog-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+    .catalog-field{display:grid;gap:4px;min-width:0}
+    .catalog-field .select{width:100%;min-width:0;box-sizing:border-box}
+    .catalog-records{width:100%;min-height:220px}
+    .catalog-records option{padding:5px 8px}
+    #catalogJson{width:100%;min-height:360px;resize:vertical;box-sizing:border-box;font:14px/1.5 Consolas,monospace;white-space:pre}
+    #catalogStatus{min-height:1.5em}
+    @media(max-width:720px){.catalog-layout{grid-template-columns:1fr}.catalog-records{min-height:145px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="title">JSON-Katalog</div><div class="subtitle" id="catalogCampaign"></div></div>
+    <a class="home-btn" id="catalogBack" href="campaign.html">Zur Kampagne</a>
+  </header>
+  <main class="main">
+    <div class="content catalog-page">
+      <p id="catalogStatus" role="status">Katalog wird geladen …</p>
+      <div id="catalogLayout" class="catalog-layout" hidden>
+        <section class="mini-box catalog-panel" aria-label="Katalog durchsuchen">
+          <label class="catalog-field">Sammlung
+            <select id="catalogGroup" class="select">
+              <option value="monsters">Monster</option>
+              <option value="npcs">NSC</option>
+              <option value="items">Gegenstände</option>
+            </select>
+          </label>
+          <label class="catalog-field">Einträge suchen
+            <input id="catalogSearch" type="search" class="select" autocomplete="off">
+          </label>
+          <label class="catalog-field">Einträge
+            <select id="catalogRecords" class="select catalog-records" size="11"></select>
+          </label>
+          <div class="catalog-row">
+            <button type="button" class="select" id="newCatalogRecord">Neu</button>
+            <button type="button" class="select" id="importCatalogRecord">JSON importieren</button>
+            <input type="file" id="catalogFile" accept=".json,application/json" hidden>
+          </div>
+        </section>
+        <section class="mini-box catalog-panel" id="catalogEditor" hidden>
+          <h2 id="catalogEditorTitle">Datensatz bearbeiten</h2>
+          <form id="catalogForm" class="catalog-panel" style="padding:0">
+            <label class="catalog-field">Katalog-ID
+              <input id="catalogId" class="select" required maxlength="64" pattern="[a-z0-9][a-z0-9\-]{0,63}" placeholder="z. B. silberner-ring" autocomplete="off">
+            </label>
+            <label class="catalog-field">JSON-Datensatz
+              <textarea id="catalogJson" class="select" required spellcheck="false" wrap="off"></textarea>
+            </label>
+            <div class="catalog-row">
+              <button type="submit" class="select">Speichern</button>
+              <button type="button" class="select" id="formatCatalogRecord">Formatieren</button>
+              <button type="button" class="select" id="downloadCatalogRecord">JSON herunterladen</button>
+              <button type="button" class="select" id="reloadCatalogRecord" hidden>Neu laden</button>
+              <a class="select" id="previewCatalogRecord" hidden>Gespeicherte Vorschau</a>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="../../campaign-catalog.js"></script>
+</body>
+</html>

@@ -1,5 +1,9 @@
 {
   "name": "Flameskull",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 120,
   "size": "Tiny",
   "type": {
     "type": "undead",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral evil",
   "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 40,
-    "formula": ""
+    "formula": "9d4 + 18"
   },
   "speed": {
+    "walk": 5,
     "fly": 40
   },
   "abilities": {
@@ -32,41 +41,86 @@
     "Perception": 2
   },
   "languages": [
-    "Common"
+    "Common plus two other languages"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
   "traits": [
     {
       "name": "Illumination",
-      "text": "The flameskull sheds either dim light in a 15- foot radius, or bright light in a 15-foot radius and dim light for an additional 15 ft.. It can switch between the options as an action."
+      "text": "The flameskull sheds Bright Light in a 15-foot radius and Dim Light for an additional 15 feet."
     },
     {
       "name": "Magic Resistance",
-      "text": "The flameskull has advantage on saving throws against spells and other magical effects."
+      "text": "The flameskull has Advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Rejuvenation",
-      "text": "If the flameskull is destroyed, it regains all its hit points in 1 hour unless holy water is sprinkled on its remains or a dispel magic or remove curse spell is cast on them."
-    },
-    {
-      "name": "Spellcasting",
-      "text": "The flameskull is a 5th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks). It requires no somatic or material components to cast its spells. The flameskull has the following wizard spells prepared:\n\n* Cantrips (at will): <i>mage hand</i>\n\n* 1st level (3 slots): <i>magic missile, shield</i>\n\n* 2nd level (2 slots): <i>blur, flaming sphere</i>\n\n* 3rd level (1 slot): <i>fireball</i>"
+      "name": "Undead Restoration",
+      "text": "If the flameskull is destroyed, it regains all its Hit Points in 1 hour unless Holy Water is sprinkled on its remains or the Dispel Evil and Good spell is cast on them."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The flameskull uses Fire Ray twice."
+      "text": "The flameskull makes two Fire Ray attacks."
     },
     {
       "name": "Fire Ray",
-      "type": "special",
-      "text": "Ranged Spell Attack: +5 to hit, range 30 ft., one target. Hit: 10 (3d6) fire damage."
+      "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 60 ft. Hit: 13 (3d6 + 3) Fire damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "3d6+3",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The flameskull casts one of the following spells, requiring no Somatic or Material components and using Intelligence as the spellcasting ability (spell save DC 13):\n\nAt Will: Mage Hand\n\n1/Day: Fireball\n\n2/Day: Magic Missile (level 2 version)",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 40 ft. (hover)",
+  "damage_immunities": [
+    "fire",
+    "necrotic",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "poisoned",
+    "prone"
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

@@ -1,6 +1,10 @@
 {
-  "name": "Der bärtige Teufel",
-  "size": "Mittelgroß",
+  "name": "Bearded Devil",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 33,
+  "size": "Medium",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,26 +15,32 @@
       "devil"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 13,
-  "hp": {
-    "average": 52,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 58,
+    "formula": "9d8 + 18"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 15,
     "con": 15,
     "int": 9,
     "wis": 11,
-    "cha": 11
+    "cha": 14
   },
   "skills": {},
   "languages": [
-    "Infernal",
-    "telepathy 36 m."
+    "Infernal; telepathy 120 ft."
   ],
+  "senses": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 10",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -38,34 +48,47 @@
   },
   "traits": [
     {
-      "name": "Teufelsblick",
-      "text": "Magische Dunkelheit beeinträchtigt die Dunkelheitssicht des Teufels nicht."
-    },
-    {
-      "name": "Magieresistenz",
-      "text": "Der Teufel hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
-    },
-    {
-      "name": "Unerschütterlich",
-      "text": "Der Teufel lässt sich nicht erschrecken, solange er ein verbündetes Wesen in30 feetseiner Nähe sieht."
+      "name": "Magic Resistance",
+      "text": "The devil has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Teufel greift zweimal an: einmal mit seinem Bart und einmal mit seiner Gleve."
+      "name": "Multiattack",
+      "text": "The devil makes one Beard attack and one Infernal Glaive attack."
     },
     {
-      "name": "Bart",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer, Reichweite:1,5 m 0 m, eine Kreatur. Treffer: 6 (1d8 + 2) Durchbohrungsschaden; außerdem muss das Ziel einenDC 12Konstitutions-Rettungswurf bestehen oder wird für 1 Minute vergiftet. Solange das Ziel auf diese Weise vergiftet ist, kann es keine Trefferpunkte zurückgewinnen. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt bei Erfolg auf sich selbst beenden."
+      "name": "Beard",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage, and the target has the Poisoned condition until the start of the devil's next turn. Until this poison ends, the target can't regain Hit Points."
     },
     {
-      "name": "Lanze",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite 3 m., ein Ziel. Treffer: 8 (1d10 + 3) Schnittschaden. Handelt es sich bei dem Ziel um eine Kreatur, die kein Untoter oder Konstrukt ist, muss es einenDC 12  Konstitutionsrettungswurf bestehen oder verliert zu Beginn jedes seiner Züge 5 (1d10) Trefferpunkte aufgrund einer höllischen Wunde. Jedes Mal, wenn der Teufel das verwundete Ziel mit diesem Angriff trifft, erhöht sich der durch die Wunde verursachte Schaden um 5 (1d10). Jede Kreatur kann eine Aktion ausführen, um die Wunde durch einen erfolgreichenDC 12  Weisheits- (Medizin-)Wurf zu stillen. Die Wunde schließt sich auch, wenn das Ziel magische Heilung erhält."
+      "name": "Infernal Glaive",
+      "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 8 (1d10 + 3) Slashing damage. If the target is a creature and doesn't already have an infernal wound, it is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target receives an infernal wound. While wounded, the target loses 5 (1d10) Hit Points at the start of each of its turns. The wound closes after 1 minute, after a spell restores Hit Points to the target, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 12 Wisdom (Medicine) check."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 5,
+    "con": 4,
+    "cha": 4
+  },
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "frightened",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Nine Hells"
+  ],
+  "treasure": [
+    "Armaments"
+  ],
+  "aliases": [
+    "Der bärtige Teufel"
+  ]
 }

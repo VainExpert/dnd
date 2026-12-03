@@ -1,35 +1,46 @@
 {
   "name": "Tribal Warrior",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 320,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1/8",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
-  "ac": 12,
-  "hp": {
-    "average": 11,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 13,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 9,
+    "formula": "2d8"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 11,
-    "con": 12,
+    "con": 11,
     "int": 8,
     "wis": 11,
     "cha": 8
   },
   "skills": {},
   "languages": [
-    "any one language"
+    "Common"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,15 +49,49 @@
   "traits": [
     {
       "name": "Pack Tactics",
-      "text": "The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The warrior has Advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
       "name": "Spear",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack."
+      "text": "Melee or Ranged Attack Roll: +3, reach 5 ft. or range 20/60 ft. Hit: 4 (1d6 + 1) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Warrior Infantry",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Chain Shirt",
+    "Spear"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments"
+  ],
+  "aliases": [
+    "Warrior Infantry"
+  ]
 }

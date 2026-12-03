@@ -14,9 +14,11 @@
   "ac": 11,
   "hp": {
     "average": 16,
-    "formula": ""
+    "formula": "3d4 + 9"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5
+  },
   "abilities": {
     "str": 1,
     "dex": 12,
@@ -48,8 +50,45 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature.\nHit: 3 (1d4 + 1) piercing damage and the wizard’s shackle attaches\nto the target. While it is attached, any time the target attempts to cast a\ncantrip or spell, it takes 10 (3d6) psychic damage and must make a DC 10\nConstitution saving throw. On a failed saving throw, the target fails to cast\nthe spell and if a spell slot was used, it is wasted.\n\nThe wizard’s shackle can be removed as an action by the target or\nanother creature. If a creature or creature to which the wizard’s shackle is\nattached attempts to remove the wizard’s shackle, the attached target must\nsucceed on a DC 13 Constitution saving throw. On a failed saving throw,\nthe target is unconscious for 1 minute."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature.\nHit: 3 (1d4 + 1) piercing damage and the wizard’s shackle attaches\nto the target. While it is attached, any time the target attempts to cast a\ncantrip or spell, it takes 10 (3d6) psychic damage and must make a DC 10\nConstitution saving throw. On a failed saving throw, the target fails to cast\nthe spell and if a spell slot was used, it is wasted.\n\nThe wizard’s shackle can be removed as an action by the target or\nanother creature. If a creature or creature to which the wizard’s shackle is\nattached attempts to remove the wizard’s shackle, the attached target must\nsucceed on a DC 13 Constitution saving throw. On a failed saving throw,\nthe target is unconscious for 1 minute.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 10,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "psychic",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 30 ft., passive Perception 10"
 }

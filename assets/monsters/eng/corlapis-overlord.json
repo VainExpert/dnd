@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 136,
-    "formula": ""
+    "formula": "16d8 + 64"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 12,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2700
   },
   "traits": [
     {
@@ -80,5 +83,29 @@
       "text": "The overlord uses spare stone\nand rubble in the area to restore health to its allies. Up\nto four other corlapis the overlord can see regain 22\n(4d8 + 4) hit points."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +7, Con +7, Cha +4",
+  "senses": "darkvision 90ft., tremorsense 30 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Punch",
+      "text": "The overlord makes a stone gauntlet attack."
+    },
+    {
+      "name": "Stone Cover",
+      "text": "The overlord summons a 5-foot wide, 5-\nfoot tall, 3-inch thick wall of stone in an unoccupied\nspace within 10 feet. This wall has AC 15 and 30 hit\npoints and persists until it is destroyed."
+    },
+    {
+      "name": "Giant Boulder (3 actions)",
+      "text": "The overlord summons a 15-\nfoot diameter boulder 30 feet in the air at a point it can\nsee within 120 feet. The boulder immediately falls to\nthe ground and any creature in the area of impact must\nsucceed on a DC 14 Dexterity saving throw or take 36\n(8d8) bludgeoning damage and become restrained,\npinned beneath the boulder. The restrained creature\ncan use an action to make a DC 14 Strength or\nDexterity saving throw (creature's choice). On a\nsuccess, the creature is no longer restrained. A creature\nthat passed the initial saving throw moves to a location\nadjacent to the boulder and takes no damage."
+    }
+  ],
+  "legendary_actions_intro": "The overlord can take 2 legendary actions, choosing\nfrom the options below. Only one legendary action can\nbe used at a time and only at the end of another\ncreature’s turn. The overlord regains spent legendary\nactions at the start of its turn."
 }

@@ -1,6 +1,10 @@
 {
-  "name": "Schau es dir an",
-  "size": "Groß",
+  "name": "Barlgura",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 31,
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +15,18 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 15,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 68,
-    "formula": ""
+    "average": 85,
+    "formula": "10d10 + 30"
   },
   "speed": {
+    "walk": 40,
     "climb": 40
   },
   "abilities": {
@@ -33,48 +42,66 @@
     "Stealth": 5
   },
   "languages": [
-    "Abyssal",
-    "telepathy 36 m."
+    "Abyssal; telepathy 120 ft."
   ],
+  "senses": "Blindsight 30 ft.; Darkvision 120 ft.; Passive Perception 15",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die Zauberkompetenz des Barlgura ist Weisheit (ZauberrettungswurfDC 13). Der Barlgura kann von Natur aus die folgenden Zauber wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\n* Je 1/Tag: Verwickeln, Phantasmatische Kraft\n\n* Je 2/Tag: Selbsttäuschung, Unsichtbarkeit (nur auf sich selbst)"
-    },
-    {
-      "name": "Leichtsinnig",
-      "text": "Zu Beginn seines Zuges kann die Barlgura bei allen Nahkampf-Angriffswürfen, die sie in diesem Zug ausführt, einen Vorteil erhalten, doch Angriffe gegen sie haben bis zum Beginn ihres nächsten Zuges einen Vorteil."
-    },
-    {
-      "name": "Sprunglauf",
-      "text": "Der Weitsprung des Barlgura beträgt bis zu40 feet  und sein Hochsprung bis zu ,6 m wenn er Anlauf nimmt."
+      "name": "Demonic Restoration",
+      "text": "If the barlgura dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Barlgura führt drei Angriffe aus: einen mit seinem Biss und zwei mit seinen Fäusten."
+      "name": "Multiattack",
+      "text": "The barlgura makes one Tormenting Bite attack and two Thrash attacks."
     },
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 11 (2d6 + 4) Durchdringungsschaden."
+      "name": "Tormenting Bite",
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 11 (2d6 + 4) Piercing damage plus 13 (2d12) Psychic damage."
     },
     {
-      "name": "Fist",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 9 (1d10 + 4) Bludgeoning-Schaden."
+      "name": "Thrash",
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
     },
     {
-      "name": "Variante: Dämon beschwören (1/Tag)",
-      "type": "special",
-      "text": "Der Dämon wählt aus, was er beschwören möchte, und versucht, eine magische Beschwörung durchzuführen.\n\nEin Barlgura hat eine Chance von 30 Prozent, einen weiteren Barlgura zu beschwören.\n\nEin beschworener Dämon erscheint auf einem freien Feld in60 feetder Nähe seines Beschwörers, handelt als Verbündeter seines Beschwörers und kann keine anderen Dämonen beschwören. Er bleibt 1 Minute lang bestehen, bis er oder sein Beschwörer stirbt oder bis sein Beschwörer ihn als Aktion entlässt."
+      "name": "Spellcasting",
+      "text": "The barlgura casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 13):\n\n2/Day Each: Disguise Self, Invisibility (self only)\n\n1/Day Each: Entangle, Phantasmal Killer (level 6 version)"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 5,
+    "con": 6
+  },
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Leap",
+      "text": "The barlgura jumps up to 40 feet by spending 10 feet of movement."
+    }
+  ],
+  "habitat": [
+    "Planar, Abyss"
+  ],
+  "treasure": [
+    "Any"
+  ],
+  "aliases": [
+    "Schau es dir an"
+  ]
 }

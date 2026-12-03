@@ -1,23 +1,23 @@
 {
   "id": "waffe-2",
   "type": "item",
-  "name": "Waffe, +2",
+  "name": "+2 Weapon",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,15 +37,49 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_attack",
+      "value": 2,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 2,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Kann eine beliebige Waffe sein. Du erhältst einen +2 Bonus auf alle Angriffs- und Schadenswürfe, die du mit dieser magischen Waffe ausführst.",
+  "text": "You have a +2 bonus to attack and damage rolls made with this magic weapon.",
   "tags": [
-    "magisch",
-    "waffe",
-    "kampf",
-    "bonus"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "magic",
+    "combat",
+    "Bonuses"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 324,
+  "aliases": [
+    "Waffe, +2"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

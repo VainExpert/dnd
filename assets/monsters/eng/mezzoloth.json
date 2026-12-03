@@ -1,5 +1,9 @@
 {
   "name": "Mezzoloth",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 211,
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -13,71 +17,88 @@
   },
   "alignment": "neutral evil",
   "ac": 18,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 11,
     "con": 16,
     "int": 7,
-    "wis": 10,
-    "cha": 11
+    "wis": 14,
+    "cha": 10
   },
   "skills": {
-    "Perception": 3
+    "Perception": 5
   },
   "languages": [
     "Abyssal",
-    "Infernal",
-    "telepathy 60 ft."
+    "Infernal; telepathy 60 ft."
   ],
+  "senses": "Blindsight 60 ft.; Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The mezzoloth's innate spellcasting ability is Charisma (spell save DC 11). The mezzoloth can innately cast the following spells, requiring no material components:\n\n* 2/day each: <i>darkness, dispel magic</i>\n\n* 1/day: <i>cloudkill</i>"
+      "name": "Fiendish Restoration",
+      "text": "If the mezzoloth dies outside Gehenna, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in Gehenna."
     },
     {
       "name": "Magic Resistance",
-      "text": "The mezzoloth has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The mezzoloth's weapon attacks are magical."
+      "text": "The mezzoloth has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The mezzoloth makes two attacks: one with its claws and one with its trident."
+      "text": "The mezzoloth makes two attacks, using Claws or Mercurial Trident in any combination."
     },
     {
       "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (2d4 + 4) slashing damage."
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 9 (2d4 + 4) Slashing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from two of four claws, and it has the Restrained condition until the grapple ends."
     },
     {
-      "name": "Trident",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 7 (1d6 + 4) piercing damage, or 8 (1d8 + 4) piercing damage when held with two claws and used to make a melee attack."
+      "name": "Mercurial Trident",
+      "text": "Melee or Ranged Attack Roll: +7, reach 5 ft. or range 20/60 ft. Hit: 8 (1d8 + 4) Piercing damage plus 10 (3d6) Force damage. Hit or Miss: The trident magically returns to the mezzoloth's claw immediately after a ranged attack."
     },
     {
-      "name": "Teleport",
-      "type": "special",
-      "text": "The mezzoloth magically teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see."
-    },
-    {
-      "name": "Variant: Summon Yugoloth (1/Day)",
-      "type": "special",
-      "text": "The yugoloth attempts a magical summoning.\n\nA mezzoloth has a 30 percent chance of summoning one mezzoloth.\n\nA summoned yugoloth appears in an unoccupied space within 60 feet of its summoner, does as it pleases, and can't summon other yugoloths. The summoned yugoloth remains for 1 minute, until it or its summoner dies, or until its summoner takes a bonus action to dismiss it."
+      "name": "Spellcasting",
+      "text": "The mezzoloth casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 13):\n\n1/Day Each: Cloudkill, Darkness, Dispel Magic"
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "acid",
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Teleport (Recharge 5–6)",
+      "text": "The mezzoloth teleports up to 60 feet to an unoccupied space it can see. It can teleport one creature it is grappling to an unoccupied space within 5 feet of its destination space."
+    }
+  ],
+  "habitat": [
+    "Planar, Gehenna"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d8+24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -37,16 +39,39 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material components:\n\n* At will: <i>alter self, false life, levitate </i>(self only)<i>, mage armor </i>(self only)<i>, silent image</i>\n\n* 1/day each: <i>feeblemind, finger of death, plane shift</i>"
+      "text": "The warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material components:\n\n* At will: <i>alter self, false life, levitate </i>(self only)<i>, mage armor </i>(self only)<i>, silent image</i>\n\n* 1/day each: <i>Befuddlement, finger of death, plane shift</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The warlock is a l7th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:\n\n* Cantrips (at will): <i>eldritch blast, fire bolt, friends, mage hand, minor illusion, prestidigitation, shocking grasp</i>\n\n* 1st-5th level (4 5th-level slots): <i>banishment, burning hands, flame strike, hellish rebuke, magic circle, scorching ray, scrying, stinking cloud, suggestion, wall of fire</i>"
+      "text": "The warlock is a l7th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:\n\n* Cantrips (at will): <i>eldritch blast, fire bolt, friends, mage hand, minor illusion, prestidigitation, shocking grasp</i>\n\n* 1st-5th level (4 5th-level slots): <i>banishment, burning hands, flame strike, hellish rebuke, magic circle, scorching ray, scrying, stinking cloud, suggestion, wall of fire</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Dark One's Own Luck (Recharges after a Short or Long Rest)",
@@ -57,8 +82,39 @@
     {
       "name": "Mace",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage plus 10 (3d6) fire damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage plus 10 (3d6) fire damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "15 with mage armor",
+  "saving_throws": "Wis +4, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_resistances": [
+    "slashing damage from nonmagical attacks not made with silvered weapons"
+  ]
 }

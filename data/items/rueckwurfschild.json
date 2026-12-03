@@ -1,23 +1,23 @@
 {
   "id": "rueckwurfschild",
   "type": "item",
-  "name": "Rückwurfschild",
+  "name": "Returning Shield",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "armor",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "shield",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 350,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,18 +37,43 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "ac",
+      "value": 1,
+      "condition": {
+        "while_equipped": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Das Schild gibt einen +1 Bonus auf deine Rüstungsklasse, wenn es getragen wird. Das Schild hat 4 LAdungen. Wenn es getragen wird und eine Große oder kleinere Kreatur dich aus maximal 1,5 m trifft, kannst du als Reaktion eine Ladung des Schildes verwenden und den Angreifer 4,5 m gerade wegstoßen. Das Schild bekommt 1W4 Ladungen am Morgen zurück..",
+  "text": "The shield gives a +1 bonus to your armor class when it's worn. The shield has 4 charges. If it's worn and a large or smaller creature hits you from a maximum of 1.5 meters, you can use a charge of the shield in response and push the attacker away 4.5 meters straight. 1d4 Charges back in the morning.",
   "tags": [
-    "magisch",
-    "abwehr",
-    "schild",
-    "bonus",
-    "reaktion",
-    "ladungen",
-    "stoßen"
+    "armor",
+    "equippable",
+    "slot-shield",
+    "consumable",
+    "magic",
+    "defense",
+    "shield",
+    "Bonuses",
+    "reaction",
+    "Loads",
+    "Collision"
+  ],
+  "aliases": [
+    "Rückwurfschild"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "armor",
+    "equippable",
+    "slot-shield",
+    "consumable"
   ]
 }

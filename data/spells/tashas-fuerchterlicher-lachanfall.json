@@ -1,18 +1,83 @@
 {
   "id": "tashas-fuerchterlicher-lachanfall",
-  "name": "Tashas Fürchterlicher Lachanfall",
+  "name": "Tasha's Hideous Laughter",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (kleines Törtchen und eine Feder)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a tart and a feather)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Hexenmeister",
-    "Magier"
+    "Bard",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Eine Kreatur deiner Wahl in Reichweite, das du sehen kannst, muss einen WIS-Rettungswurf machen.\nBei Fehlschlag: Das Ziel fällt hin und wird kampfunfähig. Es lacht unkontrolliert und kann nicht von selbst aufstehen.\nAm Ende jeder seiner Züge und immer, wenn sie Schaden nimmt, macht sie einen neuen WIS-Rettungswurf. Das Ziel hat einen Vorteil, wenn der neue Rettungswurf durch Schaden ausgelöst wurde. Bei Erfolg endet der Zauber.\n\nAuf höheren Level gewirkt: pro Level 1 weitere Kreatur wählbar"
+  "text": "One creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the Prone and Incapacitated conditions for the duration. During that time, it laughs uncontrollably if it's capable of laughter, and it can't end the Prone condition on itself.\n\nAt the end of each of its turns and each time it takes damage, it makes another Wisdom saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 331,
+  "aliases": [
+    "Tashas Fürchterlicher Lachanfall"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "prone",
+      "operation": "apply",
+      "text": "On a failed save, it has the Prone and Incapacitated conditions for the duration.",
+      "inferred_from_text": true
+    },
+    {
+      "kind": "condition",
+      "condition": "prone",
+      "operation": "remove",
+      "text": "During that time, it laughs uncontrollably if it's capable of laughter, and it can't end the Prone condition on itself.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-prone",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-prone",
+    "scaling"
+  ]
 }

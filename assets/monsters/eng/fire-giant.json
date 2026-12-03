@@ -1,5 +1,9 @@
 {
   "name": "Fire Giant",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 119,
   "size": "Huge",
   "type": {
     "type": "giant",
@@ -12,11 +16,17 @@
   },
   "alignment": "lawful evil",
   "ac": 18,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 162,
-    "formula": ""
+    "formula": "13d12 + 78"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 25,
     "dex": 9,
@@ -32,36 +42,40 @@
   "languages": [
     "Giant"
   ],
+  "senses": "Passive Perception 16",
   "challenge": {
     "cr": "9",
+    "xp": 5000,
     "proficiency_bonus": 4
   },
-  "traits": [
-    {
-      "name": "Siege Monster",
-      "text": "The giant deals double damage to objects and structures."
-    },
-    {
-      "name": "Tackle",
-      "text": "When the giant enters any enemy's space for the first time on a turn, the enemy must succeed on a DC 19 Strength saving throw or be knocked prone."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The giant makes two greatsword attacks."
+      "text": "The giant makes two attacks, using Flame Sword or Hammer Throw in any combination."
     },
     {
-      "name": "Greatsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 28 (6d6 + 7) slashing damage."
+      "name": "Flame Sword",
+      "text": "Melee Attack Roll: +11, reach 10 ft. Hit: 21 (4d6 + 7) Slashing damage plus 10 (3d6) Fire damage."
     },
     {
-      "name": "Rock",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +11 to hit, range 60/240 ft., one target. Hit: 29 (4d10 + 7) bludgeoning damage."
+      "name": "Hammer Throw",
+      "text": "Ranged Attack Roll: +11, range 60/240 ft. Hit: 23 (3d10 + 7) Bludgeoning damage plus 4 (1d8) Fire damage, and the target is pushed up to 15 feet straight away from the giant and has Disadvantage on the next attack roll it makes before the end of its next turn."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 3,
+    "con": 10,
+    "cha": 5
+  },
+  "damage_immunities": [
+    "fire"
+  ],
+  "habitat": [
+    "Mountain",
+    "Underdark"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

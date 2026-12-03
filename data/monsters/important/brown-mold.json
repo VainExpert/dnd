@@ -14,9 +14,11 @@
   "ac": 5,
   "hp": {
     "average": 5,
-    "formula": ""
+    "formula": "1d6 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 0
+  },
   "abilities": {
     "str": 1,
     "dex": 1,
@@ -45,15 +47,61 @@
     },
     {
       "name": "Cold Spores",
-      "text": "When a creature moves to within 5 feet of the mold for the first time or starts its turn there, it must make a DC 12 Constitution saving throw, taking 22 (4d10) cold damage on a failed save, or half as much on a successful one."
+      "text": "When a creature moves to within 5 feet of the mold for the first time or starts its turn there, it must make a DC 12 Constitution saving throw, taking 22 (4d10) cold damage on a failed save, or half as much on a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "4d10",
+          "average": 22,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Spore Burst",
       "type": "special",
-      "text": "The brown mold releases spores that burst out in a\ncloud that fills a 15-foot cube centered on it, and the cloud lingers for 1\nminute. Any creature that ends its turn in the cloud must make a DC 13\nConstitution saving throw, taking 36 (8d8) necrotic damage on a failed\nsave, or half as much damage on a successful one. Additionally, the\ntarget’s hit point maximum is reduced by an amount equal to the damage\ntaken. This reduction lasts until the target finishes a long rest. The target\ndies if this effect reduces its hit point maximum to 0."
+      "text": "The brown mold releases spores that burst out in a\ncloud that fills a 15-foot cube centered on it, and the cloud lingers for 1\nminute. Any creature that ends its turn in the cloud must make a DC 13\nConstitution saving throw, taking 36 (8d8) necrotic damage on a failed\nsave, or half as much damage on a successful one. Additionally, the\ntarget’s hit point maximum is reduced by an amount equal to the damage\ntaken. This reduction lasts until the target finishes a long rest. The target\ndies if this effect reduces its hit point maximum to 0.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "8d8",
+          "average": 36,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 10",
+  "damage_immunities": [
+    "fire, poison; piercing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, poisoned, stunned"
+  ],
+  "damage_vulnerabilities": [
+    "cold, bludgeoning"
+  ]
 }

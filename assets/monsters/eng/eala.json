@@ -14,10 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 40,
-    "formula": ""
+    "formula": "9d6 + 9"
   },
   "speed": {
-    "walk": 60
+    "walk": 10,
+    "fly": 60
   },
   "abilities": {
     "str": 10,
@@ -54,5 +55,18 @@
       "text": "The eala breathes fire in a 20-foot cone. Every creature in the area must make a DC 11 Dexterity saving throw, taking 10 (3d6) fire damage on a failed save or half as much on a successful one. The eala's fire breath ignites flammable objects and melts soft metals in the area that aren't being worn or carried."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural",
+  "saving_throws": "Dex +5",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "fire"
+  ],
+  "speed_note": "10 ft., fly, 60 ft.",
+  "reactions": [
+    {
+      "name": "Swan Song",
+      "text": "When the eala is reduced to 0 hit points, it can use its last breath sing a plaintive and beautiful melody. Creatures within 20 feet that can hear the eala must succeed on a DC 13 Charisma saving throw or be incapacitated for 1 round. A creature incapacitated in this way has its speed reduced to 0."
+    }
+  ]
 }

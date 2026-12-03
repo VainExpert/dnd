@@ -15,9 +15,11 @@
   "ac": 20,
   "hp": {
     "average": 95,
-    "formula": ""
+    "formula": "10d10 + 40"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 19,
     "dex": 8,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -64,5 +67,14 @@
       "text": "Melee Weapon Attack: +6 to hit,\nreach 10 ft., one target. Hit: 13 (2d8 + 4) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Str +6, Wis +3",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "reactions": [
+    {
+      "name": "Horde Protector",
+      "text": "When a creature within 5 feet\nof the orc is attacked by a creature the orc can\nsee and the orc is wielding a shield, the orc can\nimpose disadvantage on that attack roll."
+    }
+  ]
 }

@@ -1,74 +1,156 @@
 {
-  "name": "Attentäter",
-  "size": "Mittelgroß",
+  "name": "Assassin",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 22,
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr8",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any non-good alignment",
-  "ac": 15,
-  "hp": {
-    "average": 78,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 16,
+  "initiative": {
+    "bonus": 10,
+    "score": 20
   },
-  "speed": {},
+  "hp": {
+    "average": 97,
+    "formula": "15d8 + 30"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
-    "dex": 16,
+    "dex": 18,
     "con": 14,
-    "int": 13,
+    "int": 16,
     "wis": 11,
     "cha": 10
   },
   "skills": {
-    "Acrobatics": 6,
-    "Deception": 3,
-    "Perception": 3,
-    "Stealth": 9
+    "Acrobatics": 7,
+    "Perception": 6,
+    "Stealth": 10
   },
   "languages": [
-    "Thieves' cant plus any two languages"
+    "Common",
+    "Thieves' cant"
   ],
+  "senses": "Passive Perception 16",
   "challenge": {
     "cr": "8",
+    "xp": 3900,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "ermorden",
-      "text": "In seinem ersten Zug hat der Assassine einen Vorteil bei Angriffswürfen gegen jede Kreatur, die noch keinen Zug ausgeführt hat. Jeder Treffer, den der Assassine gegen eine überraschte Kreatur erzielt, ist ein kritischer Treffer."
-    },
-    {
-      "name": "Flucht",
-      "text": "Wenn der Assassine einem Effekt ausgesetzt ist, der ihm erlaubt, einen Geschicklichkeits-Rettungswurf durchzuführen, um nur den halben Schaden zu erleiden, erleidet er stattdessen keinen Schaden, wenn der Rettungswurf gelingt, und nur den halben Schaden, wenn er fehlschlägt."
-    },
-    {
-      "name": "Überraschungsangriff (1/Runde)",
-      "text": "Der Attentäter verursacht 13 (4d6) zusätzlichen Schaden, wenn er ein Ziel mit einem Waffenangriff trifft und beim Angriffswurf einen Vorteil hat, oder wenn sich das Ziel in einer Entfernung 5 ftvon . zu einem Verbündeten des Attentäters befindet, der nicht handlungsunfähig ist, und der Attentäter beim Angriffswurf keinen Nachteil hat."
+      "name": "Evasion",
+      "text": "If the assassin is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the assassin instead takes no damage if it succeeds on the save and only half damage if it fails. It can't use this trait if it has the Incapacitated condition."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Attentäter führt zwei Angriffe mit dem Kurzschwert aus."
+      "name": "Multiattack",
+      "text": "The assassin makes three attacks, using Shortsword or Light Crossbow in any combination."
     },
     {
-      "name": "Kurzschwert",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf den Treffer, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d6 + 3) Durchdringungsschaden; das Ziel muss einenDC 15Konstitutions-Rettungswurf durchführen und erleidet bei einem misslungenen Rettungswurf 24 (7d6) Giftschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens."
+      "name": "Shortsword",
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 7 (1d6 + 4) Piercing damage plus 17 (5d6) Poison damage, and the target has the Poisoned condition until the start of the assassin's next turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "5d6",
+          "average": 17,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Leichte Armbrust",
-      "type": "special",
-      "text": "Fernkampfangriff: +6 auf den Treffer, Reichweite80/320  Fuß, ein Ziel. Treffer: 7 (1d8 + 3) Durchdringungsschaden; das Ziel muss einenDC 15  Konstitutions-Rettungswurf durchführen und erleidet bei einem misslungenen Rettungswurf 24 (7d6) Giftschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens."
+      "name": "Light Crossbow",
+      "text": "Ranged Attack Roll: +7, range 80/320 ft. Hit: 8 (1d8 + 4) Piercing damage plus 21 (6d6) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "6d6",
+          "average": 21,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "saving_throws": {
+    "dex": 7,
+    "int": 6
+  },
+  "damage_resistances": [
+    "poison"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Cunning Action",
+      "text": "The assassin takes the Dash, Disengage, or Hide action."
+    }
+  ],
+  "gear": [
+    "Light Crossbow",
+    "Shortsword",
+    "Studded Leather Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Implements",
+    "Individual"
+  ],
+  "aliases": [
+    "Attentäter"
+  ]
 }

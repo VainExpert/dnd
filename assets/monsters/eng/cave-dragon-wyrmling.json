@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
   "speed": {
+    "walk": 30,
     "burrow": 20,
     "fly": 20
   },
@@ -62,5 +63,14 @@
       "text": "The dragon exhales a cone of black poison gas in a 15-foot cone. Each creature in that area must make a DC 13 Constitution saving throw, taking 14 (4d6) poison damage on a failed save and the target is poisoned if it is a creature. The poisoned condition lasts until the target takes a long or short rest or removes the condition with lesser restoration. If the save is successful, the target takes half the damage and does not become poisoned."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +3, Con +5, Cha +3",
+  "senses": "blindsight 120 ft., passive Perception 12",
+  "damage_immunities": [
+    "acid, poison, thunder"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

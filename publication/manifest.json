@@ -4,6 +4,12 @@
   "staticFiles": [
     "index.html",
     "app.js",
+    "campaign-client.js",
+    "campaign-map.js",
+    "character-sheet.js",
+    "character-sheet-controls.js",
+    "campaign-workspace.js",
+    "campaign-catalog.js",
     "lib.js",
     "nav.js",
     "theme.js",
@@ -20,6 +26,9 @@
     "pages/items/items.html",
     "pages/items/vendors.html",
     "pages/kampagne/calendar.html",
+    "pages/kampagne/campaign.html",
+    "pages/kampagne/catalog.html",
+    "pages/kampagne/workspace.html",
     "pages/kampagne/quests.html",
     "pages/maps.html",
     "pages/spieler/pc.html",
@@ -853,7 +862,94 @@
           },
           "modifiers": {
             "items": {
-              "scalar": true
+              "scalar": true,
+              "properties": {
+                "modifier_type": {
+                  "scalar": true
+                },
+                "target": {
+                  "scalar": true
+                },
+                "value": {
+                  "scalar": true
+                },
+                "formula": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "condition": {
+                  "properties": {
+                    "while_equipped": {
+                      "scalar": true
+                    },
+                    "while_attuned": {
+                      "scalar": true
+                    },
+                    "wearing_armor": {
+                      "scalar": true
+                    },
+                    "spellcasting_class": {
+                      "scalar": true
+                    },
+                    "ranged_weapon": {
+                      "scalar": true
+                    },
+                    "own_weapon": {
+                      "scalar": true
+                    },
+                    "single_melee_weapon": {
+                      "scalar": true
+                    },
+                    "thrown_attack": {
+                      "scalar": true
+                    },
+                    "bow_attack": {
+                      "scalar": true
+                    },
+                    "relevant_topic": {
+                      "scalar": true
+                    },
+                    "using_ammunition": {
+                      "scalar": true
+                    },
+                    "using_item": {
+                      "scalar": true
+                    },
+                    "unarmed_attack": {
+                      "scalar": true
+                    },
+                    "while_carried": {
+                      "scalar": true
+                    },
+                    "activity": {
+                      "scalar": true
+                    },
+                    "wielding_shield": {
+                      "scalar": true
+                    },
+                    "minimum_level": {
+                      "scalar": true
+                    },
+                    "class_ids": {
+                      "items": {
+                        "scalar": true
+                      }
+                    },
+                    "species_ids": {
+                      "items": {
+                        "scalar": true
+                      }
+                    },
+                    "has_condition_ids": {
+                      "items": {
+                        "scalar": true
+                      }
+                    }
+                  }
+                }
+              }
             }
           },
           "granted_action_ids": {
@@ -898,6 +994,51 @@
             "items": {
               "scalar": true
             }
+          },
+          "rolls": {
+            "items": {
+              "properties": {
+                "kind": {
+                  "scalar": true
+                },
+                "ability": {
+                  "scalar": true
+                },
+                "dc": {
+                  "scalar": true
+                },
+                "dc_source": {
+                  "scalar": true
+                },
+                "attack_type": {
+                  "scalar": true
+                },
+                "range": {
+                  "scalar": true
+                },
+                "bonus": {
+                  "scalar": true
+                },
+                "bonus_source": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "spell_name": {
+                  "scalar": true
+                },
+                "label": {
+                  "scalar": true
+                },
+                "skill": {
+                  "scalar": true
+                }
+              }
+            }
+          },
+          "hands_required": {
+            "scalar": true
           }
         }
       }
@@ -1172,6 +1313,196 @@
           },
           "public_text": {
             "scalar": true
+          },
+          "rolls": {
+            "items": {
+              "properties": {
+                "kind": {
+                  "scalar": true
+                },
+                "ability": {
+                  "scalar": true
+                },
+                "dc": {
+                  "scalar": true
+                },
+                "dc_source": {
+                  "scalar": true
+                },
+                "attack_type": {
+                  "scalar": true
+                },
+                "range": {
+                  "scalar": true
+                },
+                "bonus": {
+                  "scalar": true
+                },
+                "bonus_source": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "label": {
+                  "scalar": true
+                },
+                "skill": {
+                  "scalar": true
+                }
+              }
+            }
+          },
+          "tags": {
+            "items": {
+              "scalar": true
+            }
+          },
+          "damage": {
+            "items": {
+              "properties": {
+                "type": {
+                  "scalar": true
+                },
+                "amount": {
+                  "scalar": true
+                },
+                "dice": {
+                  "scalar": true
+                },
+                "add_ability_modifier": {
+                  "scalar": true
+                },
+                "timing": {
+                  "scalar": true
+                },
+                "on_success": {
+                  "scalar": true
+                },
+                "text": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "type_choices": {
+                  "items": {
+                    "scalar": true
+                  }
+                }
+              }
+            }
+          },
+          "healing": {
+            "items": {
+              "properties": {
+                "amount": {
+                  "scalar": true
+                },
+                "dice": {
+                  "scalar": true
+                },
+                "add_ability_modifier": {
+                  "scalar": true
+                },
+                "text": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                }
+              }
+            }
+          },
+          "effects": {
+            "items": {
+              "properties": {
+                "kind": {
+                  "scalar": true
+                },
+                "condition": {
+                  "scalar": true
+                },
+                "operation": {
+                  "scalar": true
+                },
+                "damage_type": {
+                  "scalar": true
+                },
+                "amount": {
+                  "scalar": true
+                },
+                "dice": {
+                  "scalar": true
+                },
+                "text": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "targets": {
+                  "items": {
+                    "scalar": true
+                  }
+                }
+              }
+            }
+          },
+          "scaling": {
+            "items": {
+              "properties": {
+                "basis": {
+                  "scalar": true
+                },
+                "target": {
+                  "scalar": true
+                },
+                "damage_type": {
+                  "scalar": true
+                },
+                "base_level": {
+                  "scalar": true
+                },
+                "text": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "verification_required": {
+                  "scalar": true
+                },
+                "per_level": {
+                  "properties": {
+                    "amount": {
+                      "scalar": true
+                    },
+                    "dice": {
+                      "scalar": true
+                    },
+                    "unit": {
+                      "scalar": true
+                    }
+                  }
+                },
+                "thresholds": {
+                  "items": {
+                    "properties": {
+                      "level": {
+                        "scalar": true
+                      },
+                      "dice": {
+                        "scalar": true
+                      },
+                      "amount": {
+                        "scalar": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }
@@ -1423,6 +1754,57 @@
                     "scalar": true
                   },
                   "Nachforschungen": {
+                    "scalar": true
+                  },
+                  "Acrobatics": {
+                    "scalar": true
+                  },
+                  "Animal Handling": {
+                    "scalar": true
+                  },
+                  "Arcana": {
+                    "scalar": true
+                  },
+                  "Athletics": {
+                    "scalar": true
+                  },
+                  "Deception": {
+                    "scalar": true
+                  },
+                  "History": {
+                    "scalar": true
+                  },
+                  "Insight": {
+                    "scalar": true
+                  },
+                  "Intimidation": {
+                    "scalar": true
+                  },
+                  "Investigation": {
+                    "scalar": true
+                  },
+                  "Medicine": {
+                    "scalar": true
+                  },
+                  "Nature": {
+                    "scalar": true
+                  },
+                  "Perception": {
+                    "scalar": true
+                  },
+                  "Performance": {
+                    "scalar": true
+                  },
+                  "Persuasion": {
+                    "scalar": true
+                  },
+                  "Sleight of Hand": {
+                    "scalar": true
+                  },
+                  "Stealth": {
+                    "scalar": true
+                  },
+                  "Survival": {
                     "scalar": true
                   }
                 }
@@ -3318,11 +3700,28 @@
         "artificer.json",
         "barbar.json",
         "barde.json",
+        "death-knight.json",
+        "demon-hunter.json",
         "druide.json",
+        "druide-warcraft.json",
+        "evoker.json",
+        "hexenmeister.json",
+        "hexenmeister-warcraft.json",
+        "hunter.json",
+        "kaempfer.json",
         "kleriker.json",
+        "mage.json",
+        "magier.json",
+        "moench.json",
+        "moench-warcraft.json",
         "paladin.json",
+        "paladin-warcraft.json",
+        "priest.json",
         "schurke.json",
+        "schurke-warcraft.json",
+        "shaman.json",
         "waldlaeufer.json",
+        "warrior.json",
         "zauberer.json"
       ],
       "schema": {
@@ -3502,13 +3901,42 @@
               },
               "choices": {
                 "items": {}
+              },
+              "c": {
+                "items": {
+                  "scalar": true
+                }
               }
             }
           },
           "multiclass_requirements": {
             "properties": {
               "minimum_abilities": {
-                "properties": {}
+                "properties": {
+                  "str": {
+                    "scalar": true
+                  },
+                  "dex": {
+                    "scalar": true
+                  },
+                  "con": {
+                    "scalar": true
+                  },
+                  "int": {
+                    "scalar": true
+                  },
+                  "wis": {
+                    "scalar": true
+                  },
+                  "cha": {
+                    "scalar": true
+                  }
+                }
+              },
+              "minimum_ability_options": {
+                "items": {
+                  "scalar": true
+                }
               }
             }
           },
@@ -3595,6 +4023,30 @@
                 },
                 "zauberpunkte": {
                   "scalar": true
+                },
+                "second_wind": {
+                  "scalar": true
+                },
+                "weapon_mastery": {
+                  "scalar": true
+                },
+                "focus_points": {
+                  "scalar": true
+                },
+                "martial_arts_die": {
+                  "scalar": true
+                },
+                "unarmored_movement_bonus": {
+                  "scalar": true
+                },
+                "eldritch_invocations": {
+                  "scalar": true
+                },
+                "pact_slots": {
+                  "scalar": true
+                },
+                "pact_slot_level": {
+                  "scalar": true
                 }
               }
             }
@@ -3635,6 +4087,22 @@
             "items": {
               "scalar": true
             }
+          },
+          "source_id": {
+            "scalar": true
+          },
+          "source_urls": {
+            "items": {
+              "scalar": true
+            }
+          },
+          "base_class_id": {
+            "scalar": true
+          },
+          "primary_ability_options": {
+            "items": {
+              "scalar": true
+            }
           }
         }
       }
@@ -3643,18 +4111,119 @@
       "directory": "data/classes/subclasses",
       "files": [
         "aberrante-zauberei.json",
+        "abschworer.json",
+        "alchemist.json",
+        "arcana-domain.json",
+        "arcane-archer.json",
+        "archfey-patron.json",
+        "arkaner-trickster.json",
         "artillerist.json",
+        "assassin-rogue-warcraft.json",
+        "attentater.json",
+        "banneret.json",
+        "battle-master-warrior-warcraft.json",
+        "beast-master-hunter-warcraft.json",
+        "bestienmeister.json",
+        "champion.json",
+        "champion-warrior-warcraft.json",
+        "circle-of-the-land-druid-warcraft.json",
+        "circle-of-the-moon-druid-warcraft.json",
+        "circle-of-the-stars-druid-warcraft.json",
+        "college-of-spirits.json",
+        "college-of-valor.json",
+        "conjurer.json",
+        "demon-hunter-demon-hunter-warcraft.json",
         "dieb.json",
+        "discipline-domain.json",
+        "discipline-domain-priest-warcraft.json",
+        "draconic-sorcery-evoker-warcraft.json",
         "drakonische-zauberei.json",
+        "dusternispirscher.json",
+        "eid-der-alten.json",
+        "eid-der-edlen-geister.json",
         "eid-der-herrlichkeit.json",
+        "eid-der-hingabe.json",
         "eid-der-rache.json",
+        "enchanter.json",
+        "evoker.json",
+        "evoker-mage-warcraft.json",
         "feenwanderer.json",
+        "fiend-patron-warlock-warcraft.json",
+        "grave-domain.json",
+        "great-old-one-patron-warlock-warcraft.json",
+        "grossartiger-alter-gonner.json",
+        "himmlischer-schutzpatron.json",
+        "hochschule-des-mondes.json",
+        "hochschule-fur-glamour.json",
+        "hochschule-fur-tanz.json",
         "hochschule-fur-uberlieferungen.json",
+        "hollow-warden.json",
+        "hunter-hunter-warcraft.json",
+        "illusionist.json",
+        "jager.json",
         "kampfmeister.json",
+        "kartograph.json",
+        "klingensanger.json",
+        "kreis-der-sterne.json",
         "kreis-des-landes.json",
+        "kreis-des-meeres.json",
+        "kreis-des-mondes.json",
+        "krieger-der-barmherzigkeit.json",
+        "krieger-der-elemente.json",
+        "krieger-der-offenen-hand.json",
+        "krieger-des-schattens.json",
+        "kriegsdomane.json",
         "lebensbereich.json",
+        "lichtdomane.json",
+        "life-domain-priest-warcraft.json",
+        "necromancer.json",
+        "oath-of-devotion-paladin-warcraft.json",
+        "oath-of-the-ebon-blade.json",
+        "oath-of-the-holy.json",
+        "oath-of-the-holy-paladin-warcraft.json",
+        "oath-of-vengeance-paladin-warcraft.json",
+        "path-of-the-berserker-shaman-warcraft.json",
+        "path-of-the-elements.json",
+        "path-of-the-elements-shaman-warcraft.json",
+        "path-of-the-spiritual-guardian.json",
+        "path-of-the-spiritual-guardian-shaman-warcraft.json",
+        "path-of-the-world-tree-shaman-warcraft.json",
         "pfad-des-berserkers.json",
-        "pfad-des-wilden-herzens.json"
+        "pfad-des-weltenbaums.json",
+        "pfad-des-wilden-herzens.json",
+        "pfad-des-zeloten.json",
+        "phantom.json",
+        "psi-krieger.json",
+        "reanimator.json",
+        "schlacht-smith.json",
+        "seelenmesser.json",
+        "shadow-domain.json",
+        "shadow-domain-priest-warcraft.json",
+        "shadow-sorcery.json",
+        "sorrow-knight.json",
+        "soulknife-rogue-warcraft.json",
+        "spross-der-drei.json",
+        "swashbuckler.json",
+        "swashbuckler-rogue-warcraft.json",
+        "teufelspatron.json",
+        "transmuter.json",
+        "trickery-domane.json",
+        "uhrwerk-zauberei.json",
+        "undead-patron.json",
+        "unheimlicher-ritter.json",
+        "vestige-patron.json",
+        "waffenmeister.json",
+        "wahrsager.json",
+        "war-domain-priest-warcraft.json",
+        "warrior-of-mercy-monk-warcraft.json",
+        "warrior-of-mystic-brews.json",
+        "warrior-of-mystic-brews-monk-warcraft.json",
+        "warrior-of-the-mystic-arts.json",
+        "warrior-of-the-open-hand-monk-warcraft.json",
+        "wilde-zauberei.json",
+        "winterwanderer.json",
+        "wissensbereich.json",
+        "zauberfeuerzauberei.json"
       ],
       "schema": {
         "properties": {
@@ -3754,17 +4323,107 @@
           },
           "spellcasting_overrides": {
             "properties": {
-              "ability": {},
+              "ability": {
+                "scalar": true
+              },
               "extra_spell_ids": {
-                "items": {}
+                "items": {
+                  "scalar": true
+                }
+              },
+              "spell_grants": {
+                "items": {
+                  "properties": {
+                    "method": {
+                      "scalar": true
+                    },
+                    "level": {
+                      "scalar": true
+                    },
+                    "option": {
+                      "scalar": true
+                    },
+                    "abilities": {
+                      "items": {
+                        "scalar": true
+                      }
+                    },
+                    "spells": {
+                      "items": {
+                        "scalar": true
+                      }
+                    },
+                    "choices": {
+                      "items": {
+                        "scalar": true
+                      }
+                    }
+                  }
+                }
               }
             }
           },
           "levels": {
-            "items": {}
+            "items": {
+              "properties": {
+                "level": {
+                  "scalar": true
+                },
+                "features": {
+                  "items": {
+                    "scalar": true
+                  }
+                },
+                "feature_details": {
+                  "items": {
+                    "properties": {
+                      "name": {
+                        "scalar": true
+                      },
+                      "dice": {
+                        "items": {
+                          "scalar": true
+                        }
+                      },
+                      "spells": {
+                        "items": {
+                          "scalar": true
+                        }
+                      },
+                      "conditions": {
+                        "items": {
+                          "scalar": true
+                        }
+                      },
+                      "saving_throw_abilities": {
+                        "items": {
+                          "scalar": true
+                        }
+                      },
+                      "text": {
+                        "scalar": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
           },
           "public_text": {
             "scalar": true
+          },
+          "source_id": {
+            "scalar": true
+          },
+          "source_urls": {
+            "items": {
+              "scalar": true
+            }
+          },
+          "aliases": {
+            "items": {
+              "scalar": true
+            }
           }
         }
       }
@@ -4366,6 +5025,88 @@
                 },
                 "inferred": {
                   "scalar": true
+                },
+                "modifier_type": {
+                  "scalar": true
+                },
+                "target": {
+                  "scalar": true
+                },
+                "formula": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "condition": {
+                  "properties": {
+                    "while_equipped": {
+                      "scalar": true
+                    },
+                    "while_attuned": {
+                      "scalar": true
+                    },
+                    "wearing_armor": {
+                      "scalar": true
+                    },
+                    "spellcasting_class": {
+                      "scalar": true
+                    },
+                    "ranged_weapon": {
+                      "scalar": true
+                    },
+                    "own_weapon": {
+                      "scalar": true
+                    },
+                    "single_melee_weapon": {
+                      "scalar": true
+                    },
+                    "thrown_attack": {
+                      "scalar": true
+                    },
+                    "bow_attack": {
+                      "scalar": true
+                    },
+                    "relevant_topic": {
+                      "scalar": true
+                    },
+                    "using_ammunition": {
+                      "scalar": true
+                    },
+                    "using_item": {
+                      "scalar": true
+                    },
+                    "unarmed_attack": {
+                      "scalar": true
+                    },
+                    "while_carried": {
+                      "scalar": true
+                    },
+                    "activity": {
+                      "scalar": true
+                    },
+                    "wielding_shield": {
+                      "scalar": true
+                    },
+                    "minimum_level": {
+                      "scalar": true
+                    },
+                    "class_ids": {
+                      "items": {
+                        "scalar": true
+                      }
+                    },
+                    "species_ids": {
+                      "items": {
+                        "scalar": true
+                      }
+                    },
+                    "has_condition_ids": {
+                      "items": {
+                        "scalar": true
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -4454,6 +5195,45 @@
             "items": {
               "scalar": true
             }
+          },
+          "rolls": {
+            "items": {
+              "properties": {
+                "kind": {
+                  "scalar": true
+                },
+                "ability": {
+                  "scalar": true
+                },
+                "dc": {
+                  "scalar": true
+                },
+                "dc_source": {
+                  "scalar": true
+                },
+                "attack_type": {
+                  "scalar": true
+                },
+                "range": {
+                  "scalar": true
+                },
+                "bonus": {
+                  "scalar": true
+                },
+                "bonus_source": {
+                  "scalar": true
+                },
+                "inferred_from_text": {
+                  "scalar": true
+                },
+                "label": {
+                  "scalar": true
+                },
+                "skill": {
+                  "scalar": true
+                }
+              }
+            }
           }
         }
       }
@@ -4462,28 +5242,53 @@
       "directory": "data/races",
       "files": [
         "aasimar.json",
+        "bariaur.json",
         "boggart.json",
         "dhampir.json",
+        "dhampir-ravenloft.json",
         "drachenbluetige.json",
+        "dracthyr.json",
+        "draenei.json",
+        "duskling.json",
+        "dwarf-warcraft.json",
+        "earthen.json",
         "elf.json",
+        "elf-lorwyn-shadowmoor.json",
+        "elf-warcraft.json",
         "fee.json",
         "flammenkind.json",
+        "forsaken.json",
         "genasi.json",
         "gnom.json",
+        "gnome-warcraft.json",
+        "goblin.json",
         "goliath.json",
         "halb-elf.json",
         "halb-ork.json",
         "halbling.json",
+        "haranir.json",
+        "hexblood.json",
+        "human-warcraft.json",
         "kalashtar.json",
         "khoravar.json",
+        "kithkin.json",
         "kriegsgeschmiedeter.json",
         "lorwyn-wechselbalg.json",
+        "lupin.json",
+        "mechagnome.json",
         "mensch.json",
+        "orc-warcraft.json",
         "ork.json",
+        "pandaren.json",
+        "reborn.json",
         "reifkind.json",
+        "tauren.json",
         "tiefling.json",
+        "troll.json",
+        "vulpera.json",
         "wandler.json",
         "wechselbalg.json",
+        "worgen.json",
         "zwerg.json"
       ],
       "schema": {
@@ -4589,10 +5394,18 @@
               "walk": {
                 "scalar": true
               },
-              "fly": {},
-              "swim": {},
-              "climb": {},
-              "burrow": {}
+              "fly": {
+                "scalar": true
+              },
+              "swim": {
+                "scalar": true
+              },
+              "climb": {
+                "scalar": true
+              },
+              "burrow": {
+                "scalar": true
+              }
             }
           },
           "languages": {
@@ -4609,6 +5422,26 @@
                 },
                 "text": {
                   "scalar": true
+                },
+                "dice": {
+                  "items": {
+                    "scalar": true
+                  }
+                },
+                "spells": {
+                  "items": {
+                    "scalar": true
+                  }
+                },
+                "conditions": {
+                  "items": {
+                    "scalar": true
+                  }
+                },
+                "saving_throw_abilities": {
+                  "items": {
+                    "scalar": true
+                  }
                 }
               }
             }
@@ -4638,6 +5471,53 @@
                 },
                 "source": {
                   "scalar": true
+                },
+                "options": {
+                  "items": {
+                    "properties": {
+                      "name": {
+                        "scalar": true
+                      },
+                      "darkvision_ft": {
+                        "scalar": true
+                      },
+                      "spell_grants": {
+                        "items": {
+                          "properties": {
+                            "method": {
+                              "scalar": true
+                            },
+                            "level": {
+                              "scalar": true
+                            },
+                            "option": {
+                              "scalar": true
+                            },
+                            "abilities": {
+                              "items": {
+                                "scalar": true
+                              }
+                            },
+                            "spells": {
+                              "items": {
+                                "scalar": true
+                              }
+                            },
+                            "choices": {
+                              "items": {
+                                "scalar": true
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "damage_resistances": {
+                        "items": {
+                          "scalar": true
+                        }
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -4646,6 +5526,57 @@
             "scalar": true
           },
           "aliases": {
+            "items": {
+              "scalar": true
+            }
+          },
+          "source_id": {
+            "scalar": true
+          },
+          "source_urls": {
+            "items": {
+              "scalar": true
+            }
+          },
+          "darkvision_ft": {
+            "scalar": true
+          },
+          "spell_grants": {
+            "items": {
+              "properties": {
+                "method": {
+                  "scalar": true
+                },
+                "level": {
+                  "scalar": true
+                },
+                "option": {
+                  "scalar": true
+                },
+                "abilities": {
+                  "items": {
+                    "scalar": true
+                  }
+                },
+                "spells": {
+                  "items": {
+                    "scalar": true
+                  }
+                },
+                "choices": {
+                  "items": {
+                    "scalar": true
+                  }
+                }
+              }
+            }
+          },
+          "damage_resistances": {
+            "items": {
+              "scalar": true
+            }
+          },
+          "skill_proficiencies": {
             "items": {
               "scalar": true
             }
@@ -5437,12 +6368,43 @@
             "scalar": true
           },
           "tags": {
-            "items": {}
+            "items": {
+              "scalar": true
+            }
           },
           "size": {
             "scalar": true
           },
           "blurb": {
+            "scalar": true
+          },
+          "grid_size": {
+            "properties": {
+              "columns": {
+                "scalar": true
+              },
+              "rows": {
+                "scalar": true
+              }
+            }
+          },
+          "grid_size_source": {
+            "scalar": true
+          },
+          "image_size": {
+            "properties": {
+              "width": {
+                "scalar": true
+              },
+              "height": {
+                "scalar": true
+              }
+            }
+          },
+          "source_url": {
+            "scalar": true
+          },
+          "credit": {
             "scalar": true
           }
         }
@@ -7056,6 +8018,22 @@
           },
           "gender": {
             "scalar": true
+          },
+          "size": {
+            "scalar": true
+          },
+          "size_source": {
+            "scalar": true
+          },
+          "image_size": {
+            "properties": {
+              "width": {
+                "scalar": true
+              },
+              "height": {
+                "scalar": true
+              }
+            }
           },
           "tags": {
             "items": {

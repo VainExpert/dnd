@@ -1,22 +1,32 @@
 {
   "name": "Centaur",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 67,
   "size": "Large",
   "type": {
-    "type": "monstrosity",
+    "type": "fey",
     "tags": [
       "large",
-      "monstrosity",
+      "fey",
       "cr2",
       "monster-manual"
     ]
   },
   "alignment": "neutral good",
-  "ac": 12,
+  "ac": 16,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d10 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 18,
     "dex": 14,
@@ -27,45 +37,108 @@
   },
   "skills": {
     "Athletics": 6,
-    "Perception": 3,
-    "Survival": 3
+    "Perception": 3
   },
   "languages": [
     "Elvish",
     "Sylvan"
   ],
+  "senses": "Passive Perception 13",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Charge",
-      "text": "If the centaur moves at least 30 ft. straight toward a target and then hits it with a pike attack on the same turn, the target takes an extra 10 (3d6) piercing damage."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The centaur makes two attacks: one with its pike and one with its hooves or two with its longbow."
+      "text": "The centaur makes two attacks, using Pike or Longbow in any combination."
     },
     {
       "name": "Pike",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 9 (1d10 + 4) piercing damage."
-    },
-    {
-      "name": "Hooves",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+      "text": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Centaur Trooper",
+  "bonus_actions": [
+    {
+      "name": "Trampling Charge (Recharge 5–6)",
+      "text": "The centaur moves up to its Speed without provoking Opportunity Attacks and can move through the spaces of Medium or smaller creatures. Each creature whose space the centaur enters is targeted once by the following effect. Strength Saving Throw: DC 14. Failure: 7 (1d6 + 4) Bludgeoning damage, and the target has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "gear": [
+    "Breastplate",
+    "Longbow",
+    "Pike"
+  ],
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Planar, Feywild"
+  ],
+  "treasure": [
+    "Armaments",
+    "Individual"
+  ],
+  "aliases": [
+    "Centaur Trooper"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "14d10 + 28"
   },
   "speed": {
+    "walk": 30,
     "burrow": 20
   },
   "abilities": {
@@ -70,5 +71,13 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one creature. Hit: 16 (2d10 + 5) piercing damage plus 13 (3d8) poison damage, or half as much poison damage with a successful DC 13 Constitution saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., tremorsense 60 ft., passive Perception 14",
+  "reactions": [
+    {
+      "name": "Trapdoor Ambush",
+      "text": "When a creature walks over a sand spider's hidden burrow, the spider can use its reaction to attack that creature with two impaling leg attacks. The creature is considered a surprised target for both attacks. If one or both attacks hit and the target is a Medium or smaller creature, then the sand spider and the target engage in a Strength contest. If the creature wins, it can immediately move 5 feet away from the sand spider. If the contest results in a tie, the creature is grappled (escape DC 15). If the sand spider wins, the creature is grappled and dragged by the sand spider 30 feet into its lair. If the creature is still grappled at the start of the sand spider's next turn, it becomes restrained instead. The restrained creature can escape by using an action to make a successful DC 15 Strength (Athletics) check."
+    }
+  ]
 }

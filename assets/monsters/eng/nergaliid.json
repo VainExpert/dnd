@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 42,
-    "formula": ""
+    "formula": "4d10 + 20"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 12,
@@ -67,5 +69,16 @@
       "text": "The nergaliid magically draws the life from a humanoid it can see within 40 feet of it. The target must make a DC 15 Wisdom saving throw. An incapacitated target fails the save automatically. On a failed save, the creature takes 10 (3d6) psychic damage, and the nergaliid gains temporary hit points equal to the damage taken. On a successful save, the target takes half as much damage, and the nergaliid doesn’t gain temporary hit points. If this damage kills the target, its body rises at the end of the nergaliid’s current turn as a husk zombie."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 12",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered"
+  ]
 }

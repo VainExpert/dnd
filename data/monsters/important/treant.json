@@ -1,5 +1,9 @@
 {
   "name": "Treant",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 308,
   "size": "Huge",
   "type": {
     "type": "plant",
@@ -12,11 +16,17 @@
   },
   "alignment": "chaotic good",
   "ac": 16,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 138,
-    "formula": ""
+    "formula": "12d12 + 60"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 23,
     "dex": 8,
@@ -32,15 +42,13 @@
     "Elvish",
     "Sylvan"
   ],
+  "senses": "Passive Perception 13",
   "challenge": {
     "cr": "9",
+    "xp": 5000,
     "proficiency_bonus": 4
   },
   "traits": [
-    {
-      "name": "False Appearance",
-      "text": "While the treant remains motionless, it is indistinguishable from a normal tree."
-    },
     {
       "name": "Siege Monster",
       "text": "The treant deals double damage to objects and structures."
@@ -49,24 +57,65 @@
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The treant makes two slam attacks."
+      "text": "The treant makes two Slam attacks."
     },
     {
       "name": "Slam",
-      "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 16 (3d6 + 6) bludgeoning damage."
+      "text": "Melee Attack Roll: +10, reach 5 ft. Hit: 16 (3d6 + 6) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d6+6",
+          "average": 16,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Rock",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +10 to hit, range 60/180 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage."
+      "name": "Hail of Bark",
+      "text": "Ranged Attack Roll: +10, range 180 ft. Hit: 28 (4d10 + 6) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "4d10+6",
+          "average": 28,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Animate Trees (1/Day)",
-      "type": "special",
-      "text": "The treant magically animates one or two trees it can see within 60 feet of it. These trees have the same statistics as a treant, except they have Intelligence and Charisma scores of 1, they can't speak, and they have only the Slam action option. An animated tree acts as an ally of the treant. The tree remains animate for 1 day or until it dies; until the treant dies or is more than 120 feet from the tree; or until the treant takes a bonus action to turn it back into an inanimate tree. The tree then takes root if possible."
+      "text": "The treant magically animates up to two trees it can see within 60 feet of itself. Each tree uses the Treant stat block, except it has Intelligence and Charisma scores of 1, it can't speak, and it lacks this action. The tree takes its turn immediately after the treant on the same Initiative count, and it obeys the treant. A tree remains animate for 1 day or until it dies, the treant dies, or it is more than 120 feet from the treant. The tree then takes root if possible."
     }
   ],
-  "source": "creature"
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing"
+  ],
+  "habitat": [
+    "Forest"
+  ]
 }

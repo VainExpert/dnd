@@ -1,6 +1,6 @@
 {
-  "name": "Amethyst-Drachenjunges",
-  "size": "Mittelgroß",
+  "name": "Amethyst Dragon Wyrmling",
+  "size": "Medium",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "strongholds-and-followers"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 17,
   "hp": {
     "average": 36,
-    "formula": ""
+    "formula": "8d8"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -42,16 +43,33 @@
   },
   "traits": [
     {
-      "name": "Feedback-Aura",
-      "text": "Jedes Mal, wenn der Drache\nSchaden erleidet, müssen alle 30 feetKreaturen in seinem Umkreis\neinenDC 12Intelligenz-Rettungswurf bestehen, sonst erleiden sie\n3 (1d6) psychischen Schaden."
+      "name": "Feedback Aura",
+      "text": "Each time the dragon takes\ndamage, all creatures within 30 feet must succeed\non a DC 12 Intelligence saving throw or else take\n3 (1d6) psychic damage."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffer, Reichweite:1,5 m .,\nein Ziel. Treffer: 7 (1d10 + 2) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 7 (1d10 + 2) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +4, Int +4, Wis +3, Cha +3",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 15",
+  "damage_vulnerabilities": [
+    "psychic"
+  ],
+  "speed_note": "30 ft., fly 60 ft. (hover)",
+  "psionics": [
+    {
+      "name": "Charges",
+      "text": "8 | ***Recharge:*** 1d4 | ***Fracture:*** 7"
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/amethyst-dragon-wyrmling",
+  "aliases": [
+    "Amethyst-Drachenjunges"
+  ]
 }

@@ -1,17 +1,75 @@
 {
   "id": "angst-machen",
-  "name": "Angst machen",
+  "name": "Cause Fear",
   "level": 1,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "60 feet",
   "components": "V",
-  "duration": "Konzentration, bis zu 1 min",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Hexenmeister",
-    "Magier"
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du weckst Todesangst in einer Kreatur, die du in Reichweite siehst (Konstrukte und Untote sind immun).\nDas Ziel muss einen WIS-Rettungswurf machen.\nBei Fehlschlag: verängstigt vor dir, bis der Zauber endet. Am Ende jedes seiner Züge kann es den Rettungswurf wiederholen und den Effekt bei Erfolg beenden.\n\nAuf höheren Level gewirkt: Pro -Level über 1 ein zusätzliches Ziel (die Ziele müssen beim Wirken höchstens 9 m voneinander entfernt sein)."
+  "text": "You awaken the sense of mortality in one creature you can see within range. A construct or an undead is immune to this effect. The target must succeed on a Wisdom saving throw or become frightened of you until the spell ends. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 151,
+  "aliases": [
+    "Angst machen"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "frightened",
+      "operation": "apply",
+      "text": "The target must succeed on a Wisdom saving throw or become frightened of you until the spell ends.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-frightened",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-frightened",
+    "scaling"
+  ]
 }

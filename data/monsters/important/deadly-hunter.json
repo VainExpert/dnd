@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 91,
-    "formula": ""
+    "formula": "14d8 + 28"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 18,
@@ -36,12 +38,21 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
       "name": "Vital Strikes",
-      "text": "When the hunter hits a creature with a\nweapon attack, the creature takes an extra 4 (1d8)\ndamage if it is below its hit point maximum."
+      "text": "When the hunter hits a creature with a\nweapon attack, the creature takes an extra 4 (1d8)\ndamage if it is below its hit point maximum.",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -53,17 +64,61 @@
     {
       "name": "Shortsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach\n5ft., one target. Hit: 7 (1d6 + 4) piercing damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach\n5ft., one target. Hit: 7 (1d6 + 4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +9 to hit, range\n150/600 ft., one target. Hit: 8 (1d8 + 4) piercing\ndamage."
+      "text": "Ranged Weapon Attack: +9 to hit, range\n150/600 ft., one target. Hit: 8 (1d8 + 4) piercing\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Rain of Arrows (Recharge 5-6)",
       "type": "special",
-      "text": "The hunter fires a\nmagical arrow at a point within 150 feet. When the\narrow reaches its destination, it explodes into\nhundreds of individual arrows that rain down and\ncoat the battlefield in a 30 foot cone directly\nbeneath the initial arrow’s location. Each creature in\nthis area must make a DC 14 Dexterity saving\nthrow, taking 27 (6d8) piercing damage on a failed\nsave, or half as much damage on a successful one."
+      "text": "The hunter fires a\nmagical arrow at a point within 150 feet. When the\narrow reaches its destination, it explodes into\nhundreds of individual arrows that rain down and\ncoat the battlefield in a 30 foot cone directly\nbeneath the initial arrow’s location. Each creature in\nthis area must make a DC 14 Dexterity saving\nthrow, taking 27 (6d8) piercing damage on a failed\nsave, or half as much damage on a successful one.",
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "6d8",
+          "average": 27,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hunt Them Down (1/Day)",
@@ -71,5 +126,18 @@
       "text": "All creatures within 300\nfeet of the hunter come under the effects of the\n<i>hunter’s mark</i> spell for the next 24 hours. After the\nhunter uses this ability, it makes a longbow attack\nagainst each enemy it can see within 150 feet,\nmaking a separate attack roll for each attack."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "saving_throws": "Dex +7, Wis +6",
+  "senses": "passive Perception 16",
+  "bonus_actions": [
+    {
+      "name": "One With Nature",
+      "text": "While outdoors, the hunter can\ntake the Hide action as a bonus action on each of\nits turns."
+    },
+    {
+      "name": "Strike From The Shadows",
+      "text": "When the hunter starts its\nturn with no one aware of its presence, if the\nhunter takes the Attack action this turn it may make\none additional attack with its longbow or\nshortsword as a bonus action."
+    }
+  ]
 }

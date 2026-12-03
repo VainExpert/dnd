@@ -1,20 +1,20 @@
 {
   "id": "oel",
   "type": "item",
-  "name": "Öl",
+  "name": "Oil",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Juwelier",
-    "Taverne",
-    "Abenteurerladen"
+    "Jeweler",
+    "Tavern",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "wondrous-item",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 1,
-    "currency": "SM"
+    "currency": "sp"
   },
   "weapon": null,
   "armor": null,
@@ -43,13 +43,36 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Kann als Brennstoff genutzt werden oder über jemanden gegossen werden. Brennstoff: für Lampen und Laternen, brennt für 6 h (muss nicht durchgängig sein). Auf Boden gießen: Kann ein 1,5 m Quadrat bedecken, angezündet brennt es für 2 Runden (12 s) und macht 5 Feuerschaden an jeder Kreatur, die reingeht oder seine Runde darin beendet. Über Kreatur gießen: Als Angriff kann eine bis 6 m entfernte Kreatur getroffen werden. Das Ziel muss einen DEX-Rettungswurf (SG 8 + DEX-Modifikator + Übungsbonus) machen oder wird übergossen. Wenn das Ziel innerhalb 1 min nach Übergießen Feuerschaden nimmt, bekommt sie zusätzlich 5 Feuerschaden vom brennenden Öl.",
+  "text": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.\n\nDousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil.\n\nDousing a Space. You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn.\n\nFuel. Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn't need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours.",
   "tags": [
-    "abenteuer",
-    "kampf",
-    "licht",
-    "nützlich",
-    "konsumiert",
-    "brennstoff"
+    "wondrous-item",
+    "consumable",
+    "save-dex",
+    "adventuring",
+    "combat",
+    "light",
+    "utility",
+    "Consumed",
+    "Fuel"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 227,
+  "aliases": [
+    "Öl"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 8,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "consumable",
+    "save-dex"
   ]
 }

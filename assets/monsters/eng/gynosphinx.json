@@ -1,22 +1,31 @@
 {
   "name": "Gynosphinx",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 293,
   "size": "Large",
   "type": {
-    "type": "monstrosity",
+    "type": "celestial",
     "tags": [
       "large",
-      "monstrosity",
+      "celestial",
       "cr11",
       "monster-manual"
     ]
   },
   "alignment": "lawful neutral",
   "ac": 17,
+  "initiative": {
+    "bonus": 10,
+    "score": 20
+  },
   "hp": {
-    "average": 136,
-    "formula": ""
+    "average": 170,
+    "formula": "20d10 + 60"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -31,41 +40,82 @@
     "Arcana": 12,
     "History": 12,
     "Perception": 8,
-    "Religion": 8
+    "Religion": 12
   },
   "languages": [
-    "Common",
-    "Sphinx"
+    "Celestial",
+    "Common"
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 18",
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "xp": 7200,
+    "proficiency_bonus": 4,
+    "xp_in_lair": 8400
   },
   "traits": [
     {
       "name": "Inscrutable",
-      "text": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage."
+      "text": "No magic can observe the sphinx remotely or detect its thoughts without its permission. Wisdom (Insight) checks made to ascertain its intentions or sincerity are made with Disadvantage."
     },
     {
-      "name": "Magic Weapons",
-      "text": "The sphinx's weapon attacks are magical."
-    },
-    {
-      "name": "Spellcasting",
-      "text": "The sphinx is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It requires no material components to cast its spells. The sphinx has the following wizard spells prepared:\n\n* Cantrips (at will): <i>mage hand, minor illusion, prestidigitation</i>\n\n* 1st level (4 slots): <i>detect magic, identify, shield</i>\n\n* 2nd level (3 slots): <i>darkness, locate object, suggestion</i>\n\n* 3rd level (3 slots): <i>dispel magic, remove curse, tongues</i>\n\n* 4th level (3 slots): <i>banishment, greater invisibility</i>\n\n* 5th level (1 slot): <i>legend lore</i>"
+      "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+      "text": "If the sphinx fails a saving throw, it can choose to succeed instead."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The sphinx makes two claw attacks."
+      "text": "The sphinx makes three Claw attacks."
     },
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage."
+      "text": "Melee Attack Roll: +8, reach 5 ft. Hit: 14 (3d6 + 4) Slashing damage."
+    },
+    {
+      "name": "Mind-Rending Roar (Recharge 5–6)",
+      "text": "Wisdom Saving Throw: DC 16, each enemy in a 300-foot Emanation originating from the sphinx. Failure: 35 (10d6) Psychic damage, and the target has the Incapacitated condition until the start of the sphinx's next turn."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The sphinx casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 16):\n\nAt Will: Detect Magic, Identify, Mage Hand, Minor Illusion, Prestidigitation\n\n1/Day Each: Dispel Magic, Legend Lore, Locate Object, Plane Shift, Remove Curse, Tongues"
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Sphinx of Lore",
+  "damage_resistances": [
+    "necrotic",
+    "radiant"
+  ],
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Arcane Prowl",
+      "text": "The sphinx can teleport up to 30 feet to an unoccupied space it can see, and it makes one Claw attack."
+    },
+    {
+      "name": "Weight of Years",
+      "text": "Constitution Saving Throw: DC 16, one creature the sphinx can see within 120 feet. Failure: The target gains 1 Exhaustion level. While the target has any Exhaustion levels, it appears 3d10 years older. Failure or Success: The sphinx can't take this action again until the start of its next turn."
+    }
+  ],
+  "legendary_actions_per_round": 3,
+  "legendary_actions_in_lair": 4,
+  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "habitat": [
+    "Desert",
+    "Planar, Upper"
+  ],
+  "treasure": [
+    "Arcana"
+  ],
+  "regional_effects": [
+    "The region containing a sphinx of lore's or sphinx of valor's lair is altered by its presence, creating the following effects:",
+    "Distant Sight. While in its lair, the sphinx can cast Clairvoyance, requiring no spell components and using the same spellcasting ability as its Spellcasting action. When cast this way, the spell's range is 1 mile.\nInfusion of Knowledge. Whenever the sphinx or one of its allies takes a Study action while within 1 mile of the lair, it adds 1d6 to any ability check it makes for that action.",
+    "If the sphinx dies or moves its lair elsewhere, these effects end immediately."
+  ]
 }

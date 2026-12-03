@@ -1,6 +1,6 @@
 {
-  "name": "Ausgewachsener Seadrache",
-  "size": "Riesig",
+  "name": "Adult Sea Dragon",
+  "size": "Huge",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 19,
   "hp": {
     "average": 225,
-    "formula": ""
+    "formula": "18d12 + 108"
   },
   "speed": {
+    "walk": 40,
     "fly": 80,
     "swim": 60
   },
@@ -43,49 +44,189 @@
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Drache kann Luft und Wasser ausatmen."
+      "name": "Amphibious",
+      "text": "The dragon can breathe air and water."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the dragon fails a saving throw, it can choose to succeed instead."
     },
     {
       "name": "Siege Monster",
-      "text": "Der Drache fügt Objekten und Gebäuden doppelten Schaden zu."
+      "text": "The dragon deals double damage to objects and structures."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache kann seine „Furchteinflößende Präsenz“ einsetzen. Anschließend führt er drei Angriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 18 (2d10 + 7) Durchdringungsschaden plus 5 (1d10) Kälteschaden."
+      "text": "Melee Weapon Attack: +12 to hit, reach 10 ft., one target. Hit: 18 (2d10 + 7) piercing damage plus 5 (1d10) cold damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d10+7",
+          "average": 18,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "1d10",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d6 + 7) Schnittschaden."
+      "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 14 (2d6 + 7) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+7",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 auf Treffer, Reichweite15 ft: , ein Ziel. Treffer: 16 (2d8 + 7) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +12 to hit, reach 15 ft., one target. Hit: 16 (2d8 + 7) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+7",
+          "average": 16,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jede Kreatur, die sich in120 feetder Nähe des Drachen befindet und ihn wahrnimmt, muss einenDC 17Weisheits-Rettungswurf bestehen, sonst wird sie für 1 Minute in Angst versetzt. Eine Kreatur wiederholt den Rettungswurf am Ende jedes ihrer Züge; bei Erfolg endet der Effekt für sie. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen die „Furchteinflößende Präsenz“ des Drachen."
+      "text": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Gezeitenatem (Aufladen 5-6)",
+      "name": "Tidal Breath (Recharge 5-6)",
       "type": "special",
-      "text": "Der Drache speit eine vernichtende Welle eiskalten Meerwassers in einem 18 Meter breiten Kegel aus. Jede Kreatur in diesem Bereich muss einenDC 19Geschicklichkeits-Rettungswurf durchführen. Bei einem Fehlschlag erleidet das Ziel 33 (6d10) Schlagschaden und 33 (6d10) Kälteschaden, wird vom Drachen weggestoßen30 feetund zu Boden geworfen. Bei einem erfolgreichen Rettungswurf erleidet die Kreatur nur die Hälfte des Schadens und wird weder weggestoßen noch zu Boden geworfen."
+      "text": "The dragon exhales a crushing wave of frigid seawater in a 60-foot cone. Each creature in that area must make a DC 19 Dexterity saving throw. On a failure, the target takes 33 (6d10) bludgeoning damage and 33 (6d10) cold damage, and is pushed 30 feet away from the dragon and knocked prone. On a successful save the creature takes half as much damage and isn't pushed or knocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "6d10",
+          "average": 33,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "6d10",
+          "average": 33,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +5, Con +11, Wis +7, Cha +9",
+  "senses": ", passive Perception 22",
+  "damage_immunities": [
+    "cold"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The dragon can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 20 Dexterity saving throw or take 14 (2d6 + 7) bludgeoning damage and be knocked prone. The dragon can then move up to half its flying speed, or half its swim speed if in the water.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 20,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+7",
+          "average": 14,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/adult-sea-dragon",
+  "aliases": [
+    "Ausgewachsener Seadrache"
+  ]
 }

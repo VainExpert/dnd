@@ -1,20 +1,88 @@
 {
   "id": "saeurespritzer",
-  "name": "Säurespritzer",
+  "name": "Acid Splash",
   "level": 0,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Druide",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du schleuderst eine Blase aus Säure.\nWähle 1 oder 2 Kreaturen, die sich innerhalb von 1,5 m voneinander befinden, in Reichweite.\nDas Ziel muss einen DEX-Rettungswurf bestehen oder erleidet 1W6 Säureschaden.\n\nAuf höheren Level: Schaden steigt um je 1W6 auf Level 5, 11 und 17."
+  "text": "You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 239,
+  "aliases": [
+    "Säurespritzer"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "acid",
+      "dice": "1d6",
+      "timing": "failed-save",
+      "text": "Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d6"
+        },
+        {
+          "level": 11,
+          "dice": "3d6"
+        },
+        {
+          "level": 17,
+          "dice": "4d6"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-acid",
+    "scaling",
+    "area",
+    "area-sphere"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-acid",
+    "scaling",
+    "area",
+    "area-sphere"
+  ]
 }

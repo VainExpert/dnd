@@ -1,6 +1,6 @@
 {
-  "name": "Albino-Höhlenspinne",
-  "size": "Winzig",
+  "name": "Albino Cave Spider",
+  "size": "Tiny",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 15,
   "hp": {
     "average": 2,
-    "formula": ""
+    "formula": "1d4"
   },
   "speed": {
+    "walk": 20,
     "climb": 10
   },
   "abilities": {
@@ -41,24 +42,61 @@
   },
   "traits": [
     {
-      "name": "Spinnenklettern",
-      "text": "Die Spinne kann schwierige Oberflächen erklimmen, auch kopfüber\nan Decken, ohne dafür eine Fertigkeitsprobe ablegen zu müssen."
+      "name": "Spider Climb",
+      "text": "The spider can climb difficult surfaces, including upside\ndown on ceilings, without needing to make an ability check."
     },
     {
       "name": "Web Sense",
-      "text": "Solange sie mit einem Spinnennetz in Kontakt steht, weiß die Spinne genau,\nwo sich jedes andere Lebewesen befindet, das mit demselben Netz in Kontakt steht."
+      "text": "While in contact with a web, the spider knows the exact\nlocation of any other creature in contact with the same web."
     },
     {
       "name": "Web Walker",
-      "text": "Die Spinne ignoriert Bewegungsbeschränkungen, die durch\nSpinnweben verursacht werden."
+      "text": "The spider ignores movement restrictions caused by\nwebbing."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf den Trefferwurf, Reichweite5 ft: , ein Ziel. Treffer: 4 (1d4 + 2) Durchdringungsschaden; das Ziel muss einenDC 13  Konstitutions-\nRettungswurf versuchen und erleidet bei einem Fehlschlag 2 (1d4) Giftschaden. Wenn das Ziel\nseinen Rettungswurf um 5 oder mehr verfehlt, ist es 1 Stunde lang vergiftet."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage, and the target must attempt a DC 13 Constitution\nsaving throw taking 2 (1d4) poison damage on a failure. If the target\nmisses its saving throw by 5 or more, it is poisoned for 1 hour.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., tremorsense 60 ft., passive Perception 14",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/albino-cave-spider",
+  "aliases": [
+    "Albino-Höhlenspinne"
+  ]
 }

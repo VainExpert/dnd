@@ -1,17 +1,73 @@
 {
   "id": "tashas-gedanken-peitsche",
-  "name": "Tashas Gedanken Peitsche",
+  "name": "Tasha's Mind Whip",
   "level": 2,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "27 m",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "90 feet",
   "components": "V",
-  "duration": "1 Runde (6 s)",
+  "duration": "1 round",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du schlägst psychisch auf eine Kreatur, die du, in Reichweite, sehen kannst, ein.\nDas Ziel muss einen INT-Rettungswurf machen.\nBei Fehlschlag: 3W6 psychischer Schaden und es kann bis zum Ende seines nächsten Zuges keine Reaktion machen. Außerdem muss es sich in seinem nächsten Zug entscheiden ob es sich bewegt, eine Aktion macht oder eine Bonus Aktion macht (1 der 3).\nBei Erfolg: die Hälfte des Schadens und keine weiteren Effekte.\n\nAuf höheren Level gewirkt: pro Level 1 weitere Kreatur. Die Ziele müssen in 9 m zueinander sein."
+  "text": "You psychically lash out at one creature you can see within range. The target must make an Intelligence saving throw. On a failed save, the target takes 3d6 psychic damage, and it can't take a reaction until the end of its next turn. Moreover, on its next turn, it must choose whether it gets a move, an action, or a bonus action; it gets only one of the three. On a successful save, the target takes half as much damage and suffers none of the spell's other effects.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd. The creatures must be within 30 feet of each other when you target them.",
+  "source": "TCE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-tce.json",
+  "source_page_number": 115,
+  "aliases": [
+    "Tashas Gedanken Peitsche"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "int",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "psychic",
+      "dice": "3d6",
+      "timing": "failed-save",
+      "text": "On a failed save, the target takes 3d6 psychic damage, and it can't take a reaction until the end of its next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 2,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd. The creatures must be within 30 feet of each other when you target them.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-int",
+    "damage",
+    "damage-psychic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-int",
+    "damage",
+    "damage-psychic",
+    "scaling"
+  ]
 }

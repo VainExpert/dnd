@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 94,
-    "formula": ""
+    "formula": "9d12 + 36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 10,
@@ -60,5 +62,16 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 15 ft., one target. Hit: 18 (3d8 + 5) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "impaired sight 30 ft., passive Perception 12",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "reactions": [
+    {
+      "name": "Quick Step",
+      "text": "A hulking whelp can move 20 feet as a reaction when it is attacked. No opportunity attacks are triggered by this move."
+    }
+  ]
 }

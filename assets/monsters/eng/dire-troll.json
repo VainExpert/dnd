@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 172,
-    "formula": ""
+    "formula": "15d12 + 75"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 22,
     "dex": 15,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -45,6 +48,37 @@
       "text": "The troll regains 10 hit points at the start of its turn. If the troll takes acid or fire damage, it regains only 5 hit points at the start of its next turn. The troll dies only if it is hit by an attack that deals 10 or more acid or fire damage while the troll has 0 hit points."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The troll makes five attacks: one with its bite and four with its claws."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 10 (1d8 + 6) piercing damage plus 5 (1d10) poison damage."
+    },
+    {
+      "name": "Claws",
+      "type": "special",
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 16 (3d6 + 6) slashing damage."
+    },
+    {
+      "name": "Whirlwind of Claws (Recharge 5-6)",
+      "type": "special",
+      "text": "Each creature within 10 feet of the troll must make a DC 19 Dexterity saving throw, taking 44 (8d10) slashing damage on a failed save, or half as much damage on a successful one."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 243,
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +5, Cha +2",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "condition_immunities": [
+    "frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

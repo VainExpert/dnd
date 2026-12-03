@@ -1,19 +1,84 @@
 {
   "id": "befall",
-  "name": "Befall",
+  "name": "Infestation",
   "level": 0,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (eine lebende Fliege)",
-  "duration": "Unmittelbar",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a living flea)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Eine Wolke aus Fliegen, Milben und anderen Parasiten erscheint auf einer Kreatur in Reichweite, die du sehen kannst.\nDas Ziel muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 1W6 Giftschaden und es bewegt sich 1,5 m in eine zufällige Richtung (1W4: 1-Norden, 2-Süden, 3-Osten, 4-Westen), wenn es sich bewegen kann und der Weg frei ist. Die Bewegung provoziert keine Gelegenheitsangriffe."
+  "text": "You cause a cloud of mites, fleas, and other parasites to appear momentarily on one creature you can see within range. The target must succeed on a Constitution saving throw, or it takes 1d6 poison damage and moves 5 feet in a random direction if it can move and its speed is at least 5 feet. Roll a d4 for the direction: 1, north; 2, south; 3, east; or 4, west. This movement doesn't provoke opportunity attacks, and if the direction rolled is blocked, the target doesn't move.\n\nThe spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 158,
+  "aliases": [
+    "Befall"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "poison",
+      "dice": "1d6",
+      "text": "The target must succeed on a Constitution saving throw, or it takes 1d6 poison damage and moves 5 feet in a random direction if it can move and its speed is at least 5 feet.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d6"
+        },
+        {
+          "level": 11,
+          "dice": "3d6"
+        },
+        {
+          "level": 17,
+          "dice": "4d6"
+        }
+      ],
+      "target": "damage",
+      "text": "The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-conjuration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-poison",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-conjuration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-poison",
+    "scaling"
+  ]
 }

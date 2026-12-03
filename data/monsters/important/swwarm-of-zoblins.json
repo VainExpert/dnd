@@ -15,9 +15,11 @@
   "ac": 9,
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "12d6 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 6,
@@ -46,7 +48,15 @@
     },
     {
       "name": "Plagued",
-      "text": "When the swarm hits with an attack, it\ndeals an extra 10 (3d6) necrotic damage (included\nin the attack)."
+      "text": "When the swarm hits with an attack, it\ndeals an extra 10 (3d6) necrotic damage (included\nin the attack).",
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -58,13 +68,68 @@
     {
       "name": "Gnaw and Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit,\nreach 0 ft., one target in the swarm’s space. Hit: 11\n(2d6 + 4) piercing damage plus 10 (3d6) necrotic\ndamage, and the target must succeed a DC 12\nConstitution saving throw or become poisoned\nuntil the end of their next turn."
+      "text": "Melee Weapon Attack: +6 to hit,\nreach 0 ft., one target in the swarm’s space. Hit: 11\n(2d6 + 4) piercing damage plus 10 (3d6) necrotic\ndamage, and the target must succeed a DC 12\nConstitution saving throw or become poisoned\nuntil the end of their next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Pull Under",
       "type": "special",
-      "text": "The swarm attempts to envelope a\ncreature within its space. The target must succeed\non a DC 12 Strength saving throw or be knocked\nprone and considered grappled (escape DC 12) as\nthey are pinned to the ground under a sea of\nzombies. This ability can only be used if the swarm\nis above half of its maximum hit points."
+      "text": "The swarm attempts to envelope a\ncreature within its space. The target must succeed\non a DC 12 Strength saving throw or be knocked\nprone and considered grappled (escape DC 12) as\nthey are pinned to the ground under a sea of\nzombies. This ability can only be used if the swarm\nis above half of its maximum hit points.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 12,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned, charmed, frightened, paralyzed, petrified, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, slashing"
+  ]
 }

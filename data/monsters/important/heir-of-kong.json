@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 47,
-    "formula": ""
+    "formula": "5d10 + 20"
   },
   "speed": {
+    "walk": 40,
     "climb": 40
   },
   "abilities": {
@@ -54,18 +55,72 @@
     {
       "name": "Fist",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 12 (2d6 + 5) bludgeoning damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 12 (2d6 + 5) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Rock",
       "type": "special",
-      "text": "Ranged Weapon Attack: +7 to hit, range\n30/60 ft., one target. Hit: 12 (2d6 + 5) bludgeoning\ndamage."
+      "text": "Ranged Weapon Attack: +7 to hit, range\n30/60 ft., one target. Hit: 12 (2d6 + 5) bludgeoning\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Psychic Blast (Recharge 6)",
       "type": "special",
-      "text": "The heir emits a violent\nwave of psychic energy in a 30-foot cone. Each\ncreature in the area must succeed on a DC 12\nIntelligence saving throw or take 7 (2d6) psychic\ndamage and become stunned until the end of the\nheir's next turn."
+      "text": "The heir emits a violent\nwave of psychic energy in a 30-foot cone. Each\ncreature in the area must succeed on a DC 12\nIntelligence saving throw or take 7 (2d6) psychic\ndamage and become stunned until the end of the\nheir's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 14"
 }

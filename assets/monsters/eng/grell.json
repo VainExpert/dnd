@@ -1,5 +1,9 @@
 {
   "name": "Grell",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 157,
   "size": "Medium",
   "type": {
     "type": "aberration",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral evil",
   "ac": 12,
+  "initiative": {
+    "bonus": 6,
+    "score": 16
+  },
   "hp": {
     "average": 55,
-    "formula": ""
+    "formula": "10d8 + 10"
   },
   "speed": {
+    "walk": 10,
     "fly": 30
   },
   "abilities": {
@@ -32,30 +41,43 @@
     "Stealth": 6
   },
   "languages": [
-    "Grell"
+    "Deep Speech"
   ],
+  "senses": "Blindsight 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [],
+  "traits": [
+    {
+      "name": "Abduct",
+      "text": "The grell needn't spend extra movement to move a creature it is grappling."
+    }
+  ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The grell makes two attacks: one with its tentacles and one with its beak."
-    },
-    {
-      "name": "Tentacles",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 10 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. The poisoned target is paralyzed, and it can repeat the saving throw at the end of each of its turns, ending the effect on a success.\n\nThe target is also grappled (escape DC 15). If the target is Medium or smaller, it is also restrained until this grapple ends. While grappling the target, the grell has advantage on attack rolls against it and can 't use this attack against other targets. When the grell moves, any Medium or smaller target it is grappling moves with it."
+      "text": "The grell makes one Beak attack and one Paralyzing Tentacles attack."
     },
     {
       "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (2d4 + 2) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 11 (2d8 + 2) Piercing damage."
+    },
+    {
+      "name": "Paralyzing Tentacles",
+      "text": "Melee Attack Roll: +4, reach 10 ft. Hit: 7 (1d10 + 2) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12) from two of ten tentacles. The target is also subjected to the following effect. Constitution Saving Throw: DC 11. Failure: The target has the Poisoned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While Poisoned, the target has the Paralyzed condition."
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "damage_immunities": [
+    "lightning"
+  ],
+  "condition_immunities": [
+    "blinded",
+    "prone"
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

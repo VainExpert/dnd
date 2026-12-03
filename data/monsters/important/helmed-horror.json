@@ -1,5 +1,9 @@
 {
   "name": "Helmed Horror",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 166,
   "size": "Medium",
   "type": {
     "type": "construct",
@@ -10,13 +14,18 @@
       "monster-manual"
     ]
   },
-  "alignment": "unaligned",
+  "alignment": "neutral",
   "ac": 20,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
-    "average": 60,
-    "formula": ""
+    "average": 67,
+    "formula": "9d8 + 27"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -31,33 +40,82 @@
     "Perception": 4
   },
   "languages": [
-    "understands the languages of its creator but can't speak"
+    "understands Common plus one other language but can't speak"
   ],
+  "senses": "Blindsight 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
   "traits": [
     {
       "name": "Magic Resistance",
-      "text": "The helmed horror has advantage on saving throws against spells and other magical effects."
+      "text": "The helmed horror has Advantage on saving throws against spells and other magical effects."
     },
     {
       "name": "Spell Immunity",
-      "text": "The helmed horror is immune to three spells chosen by its creator. Typical immunities include fireball, heat metal, and lightning bolt."
+      "text": "The helmed horror is immune to three spells chosen by its creator. Typical choices include Heat Metal, Lightning Bolt, and Magic Missile."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The helmed horror makes two longsword attacks."
+      "text": "The helmed horror makes two Arcane Sword attacks."
     },
     {
-      "name": "Longsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands."
+      "name": "Arcane Sword",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (1d8 + 4) Slashing damage plus 5 (1d10) Force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "force",
+          "dice": "1d10",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "damage_immunities": [
+    "necrotic",
+    "poison"
+  ],
+  "condition_immunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "stunned"
+  ],
+  "gear": [
+    "Shield"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

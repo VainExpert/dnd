@@ -15,9 +15,11 @@
   "ac": 11,
   "hp": {
     "average": 55,
-    "formula": ""
+    "formula": "10d6 + 20"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 12,
@@ -41,7 +43,15 @@
   "traits": [
     {
       "name": "Slamming Charge",
-      "text": "If the goblin moves at least 15\nfeet straight toward a creature and then hits it with\na battleaxe attack on the same turn, that target\nmust succeed on a DC 13 Strength saving throw or\nbe knocked prone."
+      "text": "If the goblin moves at least 15\nfeet straight toward a creature and then hits it with\na battleaxe attack on the same turn, that target\nmust succeed on a DC 13 Strength saving throw or\nbe knocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Relentless Bloodlust",
@@ -57,13 +67,58 @@
     {
       "name": "Battleaxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or\n8 (1d10 +3) slashing damage if used with two\nhands."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or\n8 (1d10 +3) slashing damage if used with two\nhands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Handaxe",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to\nhit, range 20/60 ft., one target. Hit: 7 (1d6 + 3)\nslashing damage."
+      "text": "Melee or Ranged Weapon Attack: +5 to\nhit, range 20/60 ft., one target. Hit: 7 (1d6 + 3)\nslashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60ft., passive Perception 9"
 }

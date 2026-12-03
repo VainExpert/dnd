@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d10 + 75"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -91,5 +92,21 @@
       "text": "The dragon exhales star fire in a 30- foot cone. Each creature in that area must make a DC 17 Dexterity saving throw, taking 28 (8d6) fire damage and 28 (8d6) radiant damage on a failed save, or half as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +4, Con +9, Wis +4, Cha +8",
+  "senses": ", passive Perception 18",
+  "damage_immunities": [
+    "cold"
+  ],
+  "condition_immunities": [
+    "charmed, frightened"
+  ],
+  "speed_note": "40 ft., fly 80 ft. (hover)",
+  "reactions": [
+    {
+      "name": "Void Twist",
+      "text": "When the dragon is hit by a ranged attack it can create a small rift in space to increase its AC by 4 against that attack. If the attack misses because of this increase the dragon can choose a creature within 30 feet to become the new target for that attack. Use the original attack roll to determine if the attack hits the new target."
+    }
+  ]
 }

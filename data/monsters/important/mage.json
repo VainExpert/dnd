@@ -1,23 +1,34 @@
 {
   "name": "Mage",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 199,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr6",
       "monster-manual",
-      "any race"
+      "wizard"
     ]
   },
-  "alignment": "any alignment",
-  "ac": 12,
-  "hp": {
-    "average": 40,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 15,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 81,
+    "formula": "18d8"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 14,
@@ -28,27 +39,87 @@
   },
   "skills": {
     "Arcana": 6,
-    "History": 6
+    "History": 6,
+    "Perception": 4
   },
   "languages": [
-    "any four languages"
+    "Common plus three other languages"
   ],
+  "senses": "Passive Perception 14",
   "challenge": {
     "cr": "6",
+    "xp": 2300,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Spellcasting",
-      "text": "The mage is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). The mage has the following wizard spells prepared:\n\n* Cantrips (at will): <i>fire bolt, light, mage hand, prestidigitation</i>\n\n* 1st level (4 slots): <i>detect magic, mage armor, magic missile, shield</i>\n\n* 2nd level (3 slots): <i>misty step, suggestion</i>\n\n* 3rd level (3 slots): <i>counterspell, fireball, fly</i>\n\n* 4th level (3 slots): <i>greater invisibility, ice storm</i>\n\n* 5th level (1 slot): <i>cone of cold</i>"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Dagger",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+      "name": "Multiattack",
+      "text": "The mage makes three Arcane Burst attacks."
+    },
+    {
+      "name": "Arcane Burst",
+      "text": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 120 ft. Hit: 16 (3d8 + 3) Force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "3d8+3",
+          "average": 16,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The mage casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 14):\n\nAt Will: Detect Magic, Light, Mage Armor (included in AC), Mage Hand, Prestidigitation\n\n2/Day Each: Fireball (level 4 version), Invisibility\n\n1/Day Each: Cone of Cold, Fly",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "saving_throws": {
+    "int": 6,
+    "wis": 4
+  },
+  "bonus_actions": [
+    {
+      "name": "Misty Step (3/Day)",
+      "text": "The mage casts Misty Step, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Protective Magic (3/Day)",
+      "text": "The mage casts Counterspell or Shield in response to the spell's trigger, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "gear": [
+    "Wand"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Arcana",
+    "Individual"
+  ]
 }

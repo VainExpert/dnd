@@ -1,5 +1,9 @@
 {
   "name": "Reef Shark",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 368,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,14 +16,21 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5,
+    "swim": 30
+  },
   "abilities": {
     "str": 14,
-    "dex": 13,
+    "dex": 15,
     "con": 13,
     "int": 1,
     "wis": 10,
@@ -29,6 +40,7 @@
     "Perception": 2
   },
   "languages": [],
+  "senses": "Blindsight 30 ft.; Passive Perception 12",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -37,7 +49,7 @@
   "traits": [
     {
       "name": "Pack Tactics",
-      "text": "The shark has advantage on an attack roll against a creature if at least one of the shark's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The shark has Advantage on an attack roll against a creature if at least one of the shark's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     },
     {
       "name": "Water Breathing",
@@ -47,9 +59,28 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d4+2",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underwater"
+  ]
 }

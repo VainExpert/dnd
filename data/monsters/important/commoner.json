@@ -1,23 +1,33 @@
 {
   "name": "Commoner",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 77,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr0",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
+  "alignment": "neutral",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 4,
-    "formula": ""
+    "formula": "1d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 10,
@@ -28,20 +38,55 @@
   },
   "skills": {},
   "languages": [
-    "any one language (usually Common)"
+    "Common"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [],
+  "traits": [
+    {
+      "name": "Training",
+      "text": "The commoner has proficiency in one skill of the DM's choice and has Advantage whenever it makes an ability check using that skill."
+    }
+  ],
   "actions": [
     {
       "name": "Club",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Club"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Individual"
+  ]
 }

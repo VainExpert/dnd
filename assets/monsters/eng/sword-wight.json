@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "12d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 12,
@@ -34,7 +36,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -76,5 +79,22 @@
       "text": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one\ntarget. Hit: 5 (1d8 + 1) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chainmail",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "fire, necrotic; bludgeoning, piercing, and slashing from nonmagical weapons that aren’t silvered"
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "The sword wight adds 2 to its AC against one melee attack\nthat would hit it. To do so, the sword wight must see the attacker and be\nwielding a melee weapon."
+    }
+  ]
 }

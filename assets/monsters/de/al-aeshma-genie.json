@@ -1,6 +1,6 @@
 {
   "name": "Al-Aeshma Genie",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
   "hp": {
     "average": 172,
-    "formula": ""
+    "formula": "15d10 + 90"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -40,46 +41,54 @@
   },
   "traits": [
     {
-      "name": "Luft-Hass",
-      "text": "Der al-Aeshma hat einen Vorteil bei Angriffswürfen gegen Gegner in der Luft."
+      "name": "Air Hatred",
+      "text": "The al-Aeshma has advantage on attack rolls against airborne opponents."
     },
     {
-      "name": "Gebunden",
-      "text": "Der al-Aeshma muss stets mit dem Boden verbunden sein. Selbst in gasförmiger Gestalt oder als Sandsturm muss ein Teil von ihm immer den Boden berühren. Die maximale Flughöhe des al-Aeshma beträgt 15 m. Berührt er den Boden nicht, verliert er seine Immunitäten und ist fortan anfällig für Blitz und Donner."
+      "name": "Bound",
+      "text": "The al-Aeshma must always be anchored to the earth. Even in gaseous form or sandstorm form, part of it must always touch the ground. The al-Aeshma's maximum altitude while flying is 50 ft. If it is not touching, it loses its immunities and gains vulnerability to lightning and thunder."
     },
     {
-      "name": "Der Untergang der Elemente",
-      "text": "Wenn ein al-Aeshma stirbt, löst sich sein Körper in einen wirbelnden Sprühnebel aus grobem Sand auf und hinterlässt die Ausrüstung, die er trug oder bei sich hatte."
+      "name": "Elemental Demise",
+      "text": "When an al-Aeshma dies, its body disintegrates into a swirling spray of coarse sand, leaving behind equipment it was wearing or carrying."
     },
     {
-      "name": "Ungünstiger Wind",
-      "text": "Als Bonusaktion kann der al-Aeshma, solange er sich in gasförmiger Gestalt befindet, seinen Platz mit einem erstickenden Geruch verpesten. Wenn sich der al-Aeshma in gasförmiger Gestalt durch den Platz einer anderen Kreatur bewegt, muss diese einenDC 18Konstitutions-Rettungswurf bestehen oder ist bis zum Ende ihres nächsten Zuges handlungsunfähig. „Ill Wind“ hält so lange an, bis der al-Aeshma seine gasförmige Gestalt verlässt oder sich entscheidet, die Fähigkeit als Bonusaktion zu beenden."
+      "name": "Ill Wind",
+      "text": "As a bonus action when in gaseous form, the al.Aeshma can befoul its space with a choking scent. When the al-Aeshma moves through another creature's space in gaseous form, the creature must succeed on a DC 18 Constitution saving throw or be incapacitated until the end of its next turn. Ill Wind lasts until the al-Aeshma leaves gaseous form or chooses to end the ability as a bonus action."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des al-Aeshma ist Charisma (ZauberrettungswurfDC 17). Er kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\nBeliebig oft: Böses und Gutes erkennen, Magie erkennen, Donnerwelle\n\nJe 3/Tag: Nahrung und Wasser zerstören (wie „Nahrung und Wasser erschaffen“, macht jedoch Essen und Trinken ungenießbar), Sprachen, Windgang\n\nJe 1/Tag: Schöpfung, Gasform, Insektenplage, Unsichtbarkeit, Großes Abbild"
+      "name": "Innate Spellcasting",
+      "text": "The al-Aeshma's innate spellcasting ability is Charisma (spell save DC 17). It can innately cast the following spells, requiring no material components:\n\nAt will: detect evil and good, detect magic, thunderwave\n\n3/day each: destroy food and water (as create food and water, but makes food and drink unpalatable), tongues, wind walk\n\n1/day each: creation, gaseous form, insect plague, invisibility, major image"
     },
     {
       "name": "Regeneration",
-      "text": "Der Al-Aeshma erhält zu Beginn seines Zuges 10 Trefferpunkte zurück. Erleidet er Feuer- oder Strahlungsschaden, wirkt diese Eigenschaft zu Beginn seines nächsten Zuges nicht. Der Al-Aeshma stirbt nur, wenn er seinen Zug mit 0 Trefferpunkten beginnt und sich nicht regeneriert."
+      "text": "The al-Aeshma regains 10 hit points at the start of its turn. If it takes fire or radiant damage, this trait doesn't function at the start of its next turn. The al.Aeshma dies only if it starts its turn at 0 hit points and doesn't regenerate."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der al-Aeshma führt drei Krummschwertangriffe aus."
+      "text": "The al-Aeshma makes three scimitar attacks."
     },
     {
-      "name": "Krumsäbel",
+      "name": "Scimitar",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 12 (2d6 + 5) Schnittschaden plus 3 (1d6) nekrotischer Schaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage, plus 3 (1d6) necrotic damage."
     },
     {
-      "name": "Staubteufel",
+      "name": "Dust Devil",
       "type": "special",
-      "text": "Ein Zylinder aus Sand mit einem Radius von 1,5 Metern und einer Höhe von 9 Metern entsteht auf magische Weise an einer Stelle, die der Al-Aeshma innerhalb120 feeteiner Reichweite von 9 Metern sehen kann. Der Staubteufel hält so lange an, wie der Al-Aeshma seine Konzentration aufrechterhält (wie bei einem Zauber). Jede Kreatur außer dem al-Aeshma, die den Staubteufel betritt, muss einenDC 18  Stärke-Rettungswurf bestehen oder wird von ihm festgehalten; beliebig viele Kreaturen können auf diese Weise festgehalten werden. Zu Beginn des Zuges einer festgehaltenen Kreatur erleidet diese 7 (2d6) Schnittschaden plus 7 (2d6) nekrotischen Schaden. Der al-Aeshma kann den Staubteufel als Aktion um bis60 feet zu  bewegen; festgehaltene Kreaturen bewegen sich mit ihm. Der Staubteufel endet, wenn der Al-Aeshma ihn aus den Augen verliert. Eine Kreatur kann ihre Aktion nutzen, um eine vom Staubteufel festgehaltene Kreatur, einschließlich sich selbst, durch einenDC 18  Stärke-Check zu befreien. Bei einem erfolgreichen Check bewegt sie sich auf das nächstgelegene Feld außerhalb des Staubteufels."
+      "text": "A 5-foot-radius, 30-foot-tall cylinder of sand magically forms on a point the al-Aeshma can see within 120 feet of it. The dust devil lasts as long as the al-Aeshma maintains concentration (as if a spell). Any creature but the al-Aeshma that enters the dust devil must succeed on a DC 18 Strength saving throw or be restrained by it; any number of creatures may be restrained this way. At the start of a restrained creature's turn, it takes 7 (2d6) slashing damage plus 7 (2d6) necrotic damage. The al-Aeshma can move the dust devil up to 60 feet as an action; restrained creatures move with it. The dust devil ends if the al-Aeshma loses sight of it. A creature can use its action to free a creature restrained by the dust devil, including itself, by making a DC 18 Strength check. If the check succeeds, it moves to the nearest space outside the dust devil."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Wis +7, Cha +9",
+  "senses": "darkvision 120 ft., passive Perception 13",
+  "damage_immunities": [
+    "lightning, thunder"
+  ],
+  "speed_note": "30 ft., fly 90 ft. (hover)",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/al-aeshma-genie"
 }

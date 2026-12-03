@@ -1,6 +1,6 @@
 {
-  "name": "Abyssal-Larve",
-  "size": "Mittelgroß",
+  "name": "Abyssal Larva",
+  "size": "Medium",
   "type": {
     "type": "fiend",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 12,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 10,
     "dex": 13,
@@ -39,21 +41,35 @@
   },
   "traits": [
     {
-      "name": "Gequälter Geist",
-      "text": "Die Gedanken einer Abyssal-Larve lassen sich nicht lesen. Wenn eine\nKreatur versucht, die Gedanken einer Abyssal-Larve zu lesen, erleidet sie 7 (2d6) psychischen\nSchaden und muss einenDC 12  Weisheits-Rettungswurf bestehen. Bei einem misslungenen\nRettungswurf ist die Kreatur 1 Minute lang vergiftet. Während sie vergiftet ist,\nkann die Kreatur keine Reaktionen ausführen und nutzt ihre Aktion, um in eine zufällige\nRichtung zu sprinten, selbst wenn dies sie in gefährliche Gebiete führt."
+      "name": "Tortured Mind",
+      "text": "The mind of an Abyssal larva cannot be read. If a\ncreature attempts to read an Abyssal larva’s mind, it takes 7 (2d6) psychic\ndamage and must succeed on a DC 12 Wisdom saving throw. On a failed\nsaving throw, the creature is poisoned for 1 minute. While poisoned, the\ncreature cannot take reactions and uses their action to Dash in a random\ndirection, even if that leads them into dangerous areas."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (2d4 + 1) Durchdringungsschaden plus 5 (2d4) Säureschaden."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) piercing damage plus 5 (2d4) acid damage."
     },
     {
-      "name": "Maden-Spray",
+      "name": "Maggot Spray",
       "type": "special",
-      "text": "Fernkampf-Zauberangriff: +3 auf den Treffer, Reichweite 3 m., ein Ziel.\nTreffer: 1 Giftschaden; das Ziel muss einenDC 12Geschicklichkeits-\nRettungswurf bestehen oder wird für 1 Minute vergiftet. Eine vergiftete Kreatur kann\nam Ende jedes ihrer Züge einenDC 12Konstitutions-Rettungswurf durchführen, wodurch\nder Vergiftungs-Effekt bei Erfolg beendet wird."
+      "text": "Ranged Spell Attack: +3 to hit, range 10 ft., one target.\nHit: 1 poison damage and the target must succeed a DC 12 Dexterity\nsaving throw or be poisoned for 1 minute. A poisoned creature can make\na DC 12 Constitution saving throw at the end of each of its turns, ending\nthe poisoned effect on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed, frightened"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/abyssal-larva",
+  "aliases": [
+    "Abyssal-Larve"
+  ]
 }

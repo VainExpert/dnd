@@ -1,6 +1,6 @@
 {
-  "name": "Pater Yaga",
-  "size": "Mittelgroß",
+  "name": "Baba Yaga",
+  "size": "Medium",
   "type": {
     "type": "fey",
     "tags": [
@@ -10,13 +10,14 @@
       "homebrew"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 20,
   "hp": {
     "average": 153,
-    "formula": ""
+    "formula": "18d8 + 72"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -40,42 +41,62 @@
   ],
   "challenge": {
     "cr": "15",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 13000
   },
   "traits": [
     {
-      "name": "Perfekte Mimikry",
-      "text": "Baba Yaga kann Tier- und\nmenschliche Stimmen mit unfehlbarer Genauigkeit nachahmen. Ein Wesen,\ndas ihre Nachahmung hört, kann durch einen erfolgreichen\nDC 20Weisheit (Einsicht)-Probe erkennen, dass es sich um eine Imitation handelt."
+      "name": "Flying Mortar and Pestle",
+      "text": "Baba Yaga travels in her flying\nmortar and pestle, which grants her a flying speed of\n60 ft."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Baba Yaga hat einen Vorteil bei Rettungswürfen\ngegen Zaubersprüche und andere magische Effekte."
+      "name": "Perfect Mimicry",
+      "text": "Baba Yaga can mimic animal and\nhumanoid voices with an unerring quality. A creature\nthat hears her mimicry can tell they are an imitation\nwith a successful DC 20 Wisdom (Insight) check."
     },
     {
-      "name": "Die beste Freundin einer Hexe",
-      "text": "Baba Yagas Hütte dient ihr sowohl als\nBegleiterin als auch als ihr ganz eigener Hexenzirkel. Neben der\nVerteidigung ihrer Herrin und der Befolgung all ihrer Befehle\nfungiert die Hütte als Baba Yagas Kraftquelle. Befindet sie sich\nin60 feetder Nähe der Hütte, erhält Baba Yaga Zugang zu\nder unten aufgeführten Eigenschaft „Gemeinsames Zaubern“. Sollte die Hütte\n0 Trefferpunkte erreichen, steht Baba Yagas „Gemeinsames Zaubern“\nihr nicht mehr zur Verfügung."
+      "name": "Magic Resistance",
+      "text": "Baba Yaga has advantage on saving\nthrows against spells and other magical effects."
     },
     {
-      "name": "Gemeinsames Zaubern",
-      "text": "Solange Baba Yaga und ihre Hütte\nsich in60 feetunmittelbarer Nähe zueinander befinden, können beide die\nfolgenden Zauber wirken, müssen sich jedoch die Zauberslots\nuntereinander aufteilen. Für das Wirken dieser Zauber gilt Baba Yaga als\nZauberwirkerin der Stufe 18. Ihre Zauberfertigkeit ist\nCharisma (Zauberrettungswurf DC 18, +10 auf Treffer bei Zauberangriffen\n). Sie beherrscht die folgenden Zauber, für die keine\nmateriellen Komponenten erforderlich sind:\n\n* Cantrips (nach Belieben): Druidenkunst, Kleine Illusion, Widerstand, Shillelagh\n\n* 1. Stufe (4 Plätze): Verstricken, Mit Tieren sprechen, Strahl der Krankheit\n\n* 2. Stufe (3 Plätze): Flammende Kugel, Mondstrahl, Stachelwachstum\n\n* 3. Stufe (3 Plätze): Blitzruf, Magie bannen, Pflanzenwachstum\n\n* 4. Stufe (3 Plätze): Verwüstung, Halluzinatorisches Gelände, Steinhaut\n\n* 5. Stufe (3 Plätze): Antilebenshülle, Geas, Hellsehen\n\n* 6. Stufe (1 Platz): Dornwand\n\n* 7. Stufe (1 Platz): Finger des Todes\n\n* 8. Stufe (1 Platz): Monster beherrschen\n\n* 9. Stufe (1 Platz): Gestaltwandlung"
+      "name": "A Witch's Best Friend",
+      "text": "Baba Yaga's Hut acts as both a\ncompanion and her very own coven. In addition to\ndefending its master and obeying her every command,\nthe hut acts as Baba Yaga’s source of power. When\nwithin 60 feet of the hut, Baba Yaga gains her access to\nthe Shared Spellcasting trait below. Should the hut\nreach 0 hit points, Baba Yaga's Shared Spellcasting is\nno longer available to her."
+    },
+    {
+      "name": "Shared Spellcasting",
+      "text": "While Baba Yaga and her Hut are\nwithin 60 feet of one another, they can each cast the\nfollowing spells but must share the spell slots among\nthemselves. For casting these spells, Baba Yaga is an\n18th-level spellcaster. Her spellcasting ability is\nCharisma (spell save DC 18, +10 to hit with spell\nattacks). She knows the following spells, requiring no\nmaterial components:\n\n* Cantrips (at will): <i>druid craft, minor illusion, resistance, shillelagh</i>\n\n* 1st level (4 slots): <i>entangle, speak with animals, ray of sickness</i>\n\n* 2nd level (3 slots): <i>flaming sphere, moonbeam, spike growth</i>\n\n* 3rd level (3 slots): <i>call lightning, dispel magic, plant growth</i>\n\n* 4th level (3 slots): <i>blight, hallucinatory terrain, stoneskin</i>\n\n* 5th level (3 slots): <i>antilife shell, gease, scrying</i>\n\n* 6th level (1 slot): <i>wall of thorns</i>\n\n* 7th level (1 slot): <i>finger of death</i>\n\n* 8th level (1 slot): <i>dominate monster</i>\n\n* 9th level (1 slot): <i>shapechange</i>"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Baba Yaga führt zwei Angriffe mit ihren\nKrallen aus."
+      "text": "Baba Yaga makes two attacks with her\nclaws."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffen, Reichweite5 ft: , ein\nZiel. Bei Treffer: 1d6+1Schnitt- und4d8Säureschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\ntarget. Hit 1d6+1 slashing damage and 4d8 acid\ndamage."
     },
     {
-      "name": "Hexengebräu (Aufladen 5-6)",
+      "name": "Witch's Brew (Recharge 5-6)",
       "type": "special",
-      "text": "Baba Yaga holt einen Zaubertrank\naus ihrem Mörser und wirft ihn auf einen Punkt\ninnerhalb eines Radius60 feet\nvon 30 Fuß um sie herum. Jedes Wesen innerhalb dieses Radius\nmuss einenDC 18\nKonstitutions-Rettungswurf durchführen und erleidet 56 (16d6\n) Giftschaden\noder bei einem erfolgreichen Rettungswurf nur die Hälfte dieses Schadens."
+      "text": "Baba Yaga pulls a potion\nout of her mortar and pestle and throws it to a point\nwithin 60 feet of her. Each creature within a 30-foot\nradius of where the potion lands must make a DC 18\nConstitution saving throw, taking 56 (16d6) poison\ndamage, or half as much damage on a successful save."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Wis +8, Cha +10",
+  "senses": "darkvision 60 ft., passive Perception 18",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/baba-yaga",
+  "aliases": [
+    "Pater Yaga"
+  ]
 }

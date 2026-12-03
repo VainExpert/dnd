@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 192,
-    "formula": ""
+    "formula": "16d8+64"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 14,
@@ -32,7 +34,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
@@ -50,6 +53,10 @@
     {
       "name": "Vengeful Tracker",
       "text": "Vladimir knows the distance to and direction of any creature against which it seeks revenge, even if the creature and Vladimir are on different planes of existence. If the creature being tracked by Vladimir dies, Vladimir knows."
+    },
+    {
+      "name": "Special Equipment",
+      "text": "Vladimir wields a +2 greatsword with a hilt sculpted to resemble silver dragon wings and a pommel shaped like a silver dragon's head clutching a black opal between its teeth. "
     }
   ],
   "actions": [
@@ -74,5 +81,18 @@
       "text": "Vladimir targets one creature he can see within 30 feet of him and against which he has sworn vengeance. The target must make a DC 15 Wisdom saving throw. On a failure, the target is paralyzed until Vladimir deals damage to it, or until the end of Vladimir's next turn. When the paralysis ends, the target is frightened of Vladimir for 1 minute. The frightened target can repeat the saving throw at the end of each of its turns, with disadvantage if it can see Vladimir, ending the frightened condition on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "source_page_number": 241,
+  "ac_note": "half plate",
+  "saving_throws": "Str +7, Con +7, Wis +6, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned, stunned"
+  ],
+  "damage_resistances": [
+    "necrotic, psychic"
+  ]
 }

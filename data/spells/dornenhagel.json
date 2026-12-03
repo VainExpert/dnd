@@ -1,16 +1,73 @@
 {
   "id": "dornenhagel",
-  "name": "Dornenhagel",
+  "name": "Hail of Thorns",
   "level": 1,
-  "school": "Beschwörungsmagie",
-  "casting_time": "1 Bonus Aktion, direkt nach Fernkampfwaffen-Treffer",
-  "range": "Selbst",
+  "school": "Conjuration",
+  "casting_time": "1 Bonus Action, which you take immediately after hitting a creature with a Ranged weapon",
+  "range": "Self",
   "components": "V",
-  "duration": "Unmittelbar",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Waldläufer"
+    "Ranger"
   ],
-  "text": "Wenn du ein Ziel triffst, bricht ein Dornenregen aus deiner Fernkampfwaffe oder Munition hervor.\nDas Ziel und jede Kreatur im Umkreis von 1,5 m muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 1W10 Stichschaden, sonst die Hälfte.\n\nAuf höheren Level gewirkt: +1W10 Stichschaden pro Level."
+  "text": "As you hit the creature, this spell creates a rain of thorns that sprouts from your Ranged weapon or ammunition. The target of the attack and each creature within 5 feet of it make a Dexterity saving throw, taking 1d10 Piercing damage on a failed save or half as much damage on a successful one.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 283,
+  "aliases": [
+    "Dornenhagel"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "piercing",
+      "dice": "1d10",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "The target of the attack and each creature within 5 feet of it make a Dexterity saving throw, taking 1d10 Piercing damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d10"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-piercing",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-piercing",
+    "scaling"
+  ]
 }

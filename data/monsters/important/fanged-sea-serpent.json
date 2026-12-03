@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 93,
-    "formula": ""
+    "formula": "11d10 + 33"
   },
   "speed": {
+    "walk": 0,
     "swim": 40
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -49,13 +51,60 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10\n(1d12 + 4) piercing damage plus 7 (2d6) poison damage, and the target is\ngrappled (escape DC 15). Until this grapple ends, the target is restrained\nand the sea serpent cannot grapple another target. While the fanged serpent\nhas a creature grappled in its bite, it cannot bite a different creature, and\nhas advantage on bite attacks against the grappled creature."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10\n(1d12 + 4) piercing damage plus 7 (2d6) poison damage, and the target is\ngrappled (escape DC 15). Until this grapple ends, the target is restrained\nand the sea serpent cannot grapple another target. While the fanged serpent\nhas a creature grappled in its bite, it cannot bite a different creature, and\nhas advantage on bite attacks against the grappled creature.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d12+4",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Roll",
       "type": "special",
-      "text": "One target that the fanged serpent has grappled takes 21 (6d6)\nslashing damage as the fanged serpent rolls quickly. After this damage is\ndealt, the target is no longer grappled."
+      "text": "One target that the fanged serpent has grappled takes 21 (6d6)\nslashing damage as the fanged serpent rolls quickly. After this damage is\ndealt, the target is no longer grappled.",
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "6d6",
+          "average": 21,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned, prone"
+  ]
 }

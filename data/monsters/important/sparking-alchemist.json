@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -37,7 +39,21 @@
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The alchemist is a 3rd-level spellcaster. His\nspellcasting ability is Intelligence (spell save DC 13, +5\nto hit with spell attacks). He has the following Wizard\nspells prepared:\n\n* Cantrips (at will): <i>mage hand, shocking grasp</i>\n\n* 1st level (4 slots): <i>chromatic orb, magic missile, witch bolt</i>\n\n* 2nd level (3 slots): <i>mirror image, shatter</i>"
+      "text": "The alchemist is a 3rd-level spellcaster. His\nspellcasting ability is Intelligence (spell save DC 13, +5\nto hit with spell attacks). He has the following Wizard\nspells prepared:\n\n* Cantrips (at will): <i>mage hand, shocking grasp</i>\n\n* 1st level (4 slots): <i>chromatic orb, magic missile, witch bolt</i>\n\n* 2nd level (3 slots): <i>mirror image, shatter</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -49,8 +65,37 @@
     {
       "name": "Sparking Strike",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach\n5ft., one target. Hit: 2 (1d4) bludgeoning damage plus\n3 (1d6) lightning damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach\n5ft., one target. Hit: 2 (1d4) bludgeoning damage plus\n3 (1d6) lightning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "lightning",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 11",
+  "damage_immunities": [
+    "lightning"
+  ]
 }

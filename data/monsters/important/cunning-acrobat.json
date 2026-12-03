@@ -15,9 +15,10 @@
   "ac": 15,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d8 + 4"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -54,7 +55,15 @@
     },
     {
       "name": "Sneak Attack (1/Turn)",
-      "text": "The acrobat deals an extra 7\n(2d6) damage when it hits a target with a weapon\nattack and has advantage on the attack roll, or when\nthe target is within 5 feet of an ally of the acrobat\nthat isn't incapacitated and the acrobat doesn't\nhave disadvantage on the attack roll."
+      "text": "The acrobat deals an extra 7\n(2d6) damage when it hits a target with a weapon\nattack and has advantage on the attack roll, or when\nthe target is within 5 feet of an ally of the acrobat\nthat isn't incapacitated and the acrobat doesn't\nhave disadvantage on the attack roll.",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -66,13 +75,52 @@
     {
       "name": "Shortsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach\n5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach\n5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Dagger",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 2\n(1d4) piercing damage."
+      "text": "Melee or Ranged Weapon Attack: +5 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 2\n(1d4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "saving_throws": "Dex +5, Int +4",
+  "senses": "passive Perception 13"
 }

@@ -1,5 +1,9 @@
 {
   "name": "Flumph",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 122,
   "size": "Small",
   "type": {
     "type": "aberration",
@@ -12,11 +16,16 @@
   },
   "alignment": "lawful good",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "2d6"
   },
   "speed": {
+    "walk": 5,
     "fly": 30
   },
   "abilities": {
@@ -33,9 +42,9 @@
     "Religion": 4
   },
   "languages": [
-    "understands Undercommon but can't speak",
-    "telepathy 60 ft."
+    "understands Undercommon but can't speak; telepathy 60 ft."
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -44,28 +53,69 @@
   "traits": [
     {
       "name": "Advanced Telepathy",
-      "text": "The flumph can perceive the content of any telepathic communication used within 60 feet of it, and it can't be surprised by creatures with any form of telepathy."
+      "text": "The flumph perceives the content of any telepathic communication within 60 feet of it."
     },
     {
       "name": "Prone Deficiency",
-      "text": "If the flumph is knocked prone, roll a die. On an odd result, the flumph lands upside-down and is incapacitated. At the end of each of its turns, the flumph can make a DC 10 Dexterity saving throw, righting itself and ending the incapacitated condition if it succeeds."
+      "text": "If the flumph receives the Prone condition, roll a die. On an odd number, it has the Incapacitated condition. At the end of each of its turns, the flumph makes a DC 10 Dexterity saving throw, ending the Incapacitated condition on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 10,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Telepathic Shroud",
-      "text": "The flumph is immune to any effect that would sense its emotions or read its thoughts, as well as all divination spells."
+      "text": "The flumph's thoughts can't be read by any means, and magic can't detect its location or observe it remotely."
     }
   ],
   "actions": [
     {
-      "name": "Tendrils",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage plus 2 (1d4) acid damage. At the end of each of its turns, the target must make a DC 10 Constitution saving throw, taking 2 (1d4) acid damage on a failure or ending the recurring acid damage on a success. A lesser restoration spell cast on the target also ends the recurring acid damage."
+      "name": "Tentacle",
+      "text": "Melee Attack Roll: +4, reach 5 feet. Hit: 4 (1d4 + 2) Acid damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Stench Spray (1/Day)",
-      "type": "special",
-      "text": "Each creature in a 15-foot cone originating from the flumph must succeed on a DC 10 Dexterity saving throw or be coated in a foul-smelling liquid. A coated creature exudes a horrible stench for 1d4 hours. The coated creature is poisoned as long as the stench lasts, and other creatures are poisoned while with in 5 feet of the coated creature. A creature can remove the stench on itself by using a short rest to bathe in water, alcohol, or vinegar."
+      "text": "Dexterity Saving Throw: DC 10, one creature the flumph can see within 15 feet. Failure: The target is coated in a foul-smelling liquid, exudes a stench for 1d4 hours, and has the Poisoned condition while the stench lasts. Other creatures have the Poisoned condition while in a 5-foot Emanation originating from the coated target. The target can remove the stench on itself if it bathes during a Short or Long Rest.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "damage_vulnerabilities": [
+    "psychic"
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

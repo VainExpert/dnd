@@ -488,7 +488,7 @@ export function escapeHtml(s){
     .replaceAll("'","&#39;");
 }
 
-const IS_LOCAL = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+const IS_LOCAL = ["localhost", "127.0.0.1"].includes(globalThis.location?.hostname);
 const FETCH_CACHE = IS_LOCAL ? "no-cache" : "force-cache"; // ✅ fast on Pages, fresh on local dev
 const JSON_REQUESTS = new Map();
 const COLLECTION_REQUESTS = new Map();
@@ -718,6 +718,302 @@ export function rollTableEntry(rawTable, { random = Math.random } = {}){
 }
 
 export function mod(score){ return Math.floor((Number(score) - 10) / 2); }
+
+const ROLL_ABILITIES = {
+  str: ["strength", "stärke", "staerke"], dex: ["dexterity", "geschicklichkeit"],
+  con: ["constitution", "konstitution"], int: ["intelligence", "intelligenz"],
+  wis: ["wisdom", "weisheit"], cha: ["charisma"]
+};
+const ABILITY_PATTERN = Object.entries(ROLL_ABILITIES).flatMap(([key, names]) => [...names, key]).join("|");
+const SAVE_PATTERN = `(${ABILITY_PATTERN})(?:\\s+saving throw|\\s*[-–]?\\s*(?:s-?)?rettungswurf)`;
+const ROLL_TARGETS = {
+  "armor class": "ac", "ac": "ac", "rüstungsklasse": "ac", "rk": "ac",
+  "saving throws": "saving_throws", "rettungswürfe": "saving_throws", "rettungswuerfe": "saving_throws",
+  "spell attack rolls": "spell_attack", "spell attack": "spell_attack", "zauberangriffswürfe": "spell_attack",
+  "spell save dc": "spell_save_dc", "spell save dcs": "spell_save_dc", "zauberrettungswurf-sg": "spell_save_dc",
+  "initiative": "initiative", "initiative rolls": "initiative", "initiativewürfe": "initiative"
+};
+
+export function rollAbility(value) {
+  const name = String(value ?? "").trim().toLowerCase();
+  return Object.keys(ROLL_ABILITIES).find(key => key === name || ROLL_ABILITIES[key].includes(name));
+}
+
+const SKILL_KEYS = {
+  akrobatik: "acrobatics", "arkane-kunde": "arcana", athletik: "athletics", auftreten: "performance",
+  einschuchtern: "intimidation", einschuechtern: "intimidation", fingerfertigkeit: "sleight-of-hand", geschichte: "history",
+  heimlichkeit: "stealth", heilkunde: "medicine", medizin: "medicine", "mit-tieren-umgehen": "animal-handling",
+  menschenkenntnis: "insight", "motiv-erkennen": "insight", nachforschung: "investigation", nachforschungen: "investigation",
+  naturkunde: "nature", tauschen: "deception", tauschung: "deception",
+  taeuschung: "deception", uberlebenskunst: "survival", ueberlebenskunst: "survival", uberzeugen: "persuasion",
+  ueberzeugen: "persuasion", wahrnehmung: "perception"
+};
+
+export function rollSkill(value) {
+  const key = slugify(value);
+  return Object.hasOwn(SKILL_KEYS, key) ? SKILL_KEYS[key] : key;
+}
+
+function rulesText(record) {
+  const description = record.description;
+  const text = record.text || (typeof description === "string" ? description : description?.text || description?.html) || record.html ||
+    (Array.isArray(record.entries) ? record.entries.map(entry => entry?.text).filter(Boolean).join("\n") : "");
+  return repairText(text).replace(/<[^>]*>/g, " ").replace(/&nbsp;|\u00a0/g, " ").replace(/[‘’]/g, "'").replace(/−/g, "-");
+}
+
+export function creatureRuleText(record) {
+  const text = record.text || (typeof record.value === "string" ? record.value : "");
+  return rulesText({ ...record, text })
+    .replace(/\[\[roll:([^|\]]+)(?:\|([^\]]+))?\]\]/gi, (_, formula, label) => /\b\d+[dw]\d+/i.test(label ?? "") ? label : formula)
+    .replace(/[*_]+/g, "");
+}
+
+export function extractRolls(record, source) {
+  if (Array.isArray(record.rolls) && record.rolls.length) return record.rolls;
+  const text = source === "creature" ? creatureRuleText(record) : rulesText(record);
+  const rolls = new Map();
+  const add = entry => rolls.set(JSON.stringify(entry), entry);
+  const fixed = new Set();
+  const dcPattern = "(?:DC|SG)\\s*[:=]?\\s*([1-9]\\d?)\\b";
+  for (const [pattern, reverse] of [
+    [`\\b${dcPattern}\\s+${SAVE_PATTERN}\\b`, true],
+    [`\\b${SAVE_PATTERN}\\s*(?::|\\(|,|mit)?\\s*${dcPattern}`, false],
+    [`\\b(?:Rettungswurf|Saving Throw)\\s*(?:auf|gegen|:)\\s*(${ABILITY_PATTERN})\\s*[:(,]?\\s*${dcPattern}`, false]
+  ]) {
+    for (const match of text.matchAll(new RegExp(pattern, "gi"))) {
+      const ability = rollAbility(match[reverse ? 2 : 1]);
+      const dc = Number(match[reverse ? 1 : 2]);
+      add({ kind: "save", ability, dc });
+      fixed.add(ability);
+    }
+  }
+  if (source === "spell") {
+    const casterSave = `(?:must (?:make|succeed on)|(?:then |also )?makes?|can make|to make|(?:fails?|succeeds? on)|on a failed|bezw[äi]ltigt|muss)\\s+(?:an?\\s+|einen?\\s+)?${SAVE_PATTERN}\\b`;
+    for (const match of text.matchAll(new RegExp(casterSave, "gi"))) {
+      const ability = rollAbility(match[1]);
+      if (!fixed.has(ability)) add({ kind: "save", ability, dc_source: "caster" });
+    }
+    for (const [, range] of text.matchAll(/\bmake\s+(?:a|one|two|three|four)\s+(melee|ranged)\s+spell attacks?\b/gi)) {
+      add({ kind: "attack", attack_type: "spell", range: range.toLowerCase(), bonus_source: "caster" });
+    }
+    for (const [, range] of text.matchAll(/\b(fern|nah)kampf[- ]?zauberangriff\b/gi)) {
+      add({ kind: "attack", attack_type: "spell", range: range.toLowerCase() === "fern" ? "ranged" : "melee", bonus_source: "caster" });
+    }
+  }
+  if (source === "item") {
+    for (const [, spellName, dc] of text.matchAll(/\b(?:cast (?:the )?|(?:gain|gains|has) the effect of (?:the )?)([\p{L}][\p{L}\d' -]{1,65}?)(?: spell)?\s*\((?:spell )?save DC ([1-9]\d?)\)/giu)) {
+      add({ kind: "save", spell_name: spellName.trim(), dc: Number(dc) });
+    }
+    const toolAbility = text.match(new RegExp(`\\bAbility:\\s*(${ABILITY_PATTERN})\\b`, "i"));
+    for (const [, actions] of text.matchAll(/^\s*[-*]?\s*Utilize:\s*([^\n]+)/gim)) {
+      for (const [, task, dc] of actions.matchAll(/(?:^|,\s*|\bor\s+)([^()]{2,100}?)\s*\((?:DC|SG)\s+([1-9]\d?)\)/gi)) {
+        add({ kind: "check", label: task.trim().replace(/^or\s+/i, ""), ability: rollAbility(toolAbility?.[1]), dc: Number(dc) });
+      }
+    }
+  }
+  const checkPattern = new RegExp(`\\b${dcPattern}\\s+(${ABILITY_PATTERN})(?:\\s*\\(([^()]{2,32})\\))?\\s+check\\b`, "gi");
+  for (const [, dc, ability, skill] of text.matchAll(checkPattern)) {
+    add({ kind: "check", ability: rollAbility(ability), ...(skill ? { skill: rollSkill(skill) } : {}), dc: Number(dc) });
+  }
+  if (source === "creature") {
+    for (const [, range, type, sign, bonus, condition] of text.matchAll(/\b(melee(?:\s+or\s+ranged)?|ranged)\s+(?:(weapon|spell)\s+)?attack(?:\s+roll)?\s*:\s*([+-])\s*(\d+)\b(?:\s*\(((?:with|has)\s+(?:dis)?advantage[^)]*)\))?/gi)) {
+      const canonical = range.toLowerCase().replace(/\s+/g, " ");
+      add({ kind: "attack", attack_type: type?.toLowerCase() || "other", range: canonical === "melee or ranged" ? "both" : canonical,
+        bonus: Number(sign + bonus), ...(condition ? { condition } : {}) });
+    }
+    for (const [, range, type, sign, bonus] of text.matchAll(/\b(fern|nah)kampf(waffen|zauber)?angriff(?:swurf)?\s*:\s*([+-])\s*(\d+)\b/gi)) {
+      add({ kind: "attack", attack_type: { waffen: "weapon", zauber: "spell" }[type?.toLowerCase()] ?? "other",
+        range: range.toLowerCase() === "fern" ? "ranged" : "melee", bonus: Number(sign + bonus) });
+    }
+    for (const [, dc] of text.matchAll(/\bspell save DC\s+([1-9]\d?)\b/gi)) {
+      add({ kind: "save", dc: Number(dc), label: "Spellcasting" });
+    }
+    for (const [, toHit, bonus] of text.matchAll(/([+-]\d+)\s+to hit with spell attacks\b|\bspell attack bonus[: ]+([+-]\d+)\b/gi)) {
+      add({ kind: "attack", attack_type: "spell", bonus: Number(toHit ?? bonus) });
+    }
+    for (const [, dc] of text.matchAll(/\bescape DC\s+([1-9]\d?)\b/gi)) {
+      add({ kind: "check", label: "Escape", dc: Number(dc) });
+    }
+  }
+  return [...rolls.values()];
+}
+
+function modifierTargets(text, equipment) {
+  const phrase = text.trim().toLowerCase().replace(/^the /, "");
+  if (equipment && /^attack(?: rolls)? and damage rolls made with this (?:magic )?(?:weapon|sword|blade)$/.test(phrase)) {
+    return [{ target: "weapon_attack", own_weapon: true }, { target: "weapon_damage", own_weapon: true }];
+  }
+  if (equipment && /^attack(?: rolls)? and damage rolls (?:made )?with your unarmed strikes$/.test(phrase)) {
+    return [{ target: "weapon_attack", unarmed_attack: true }, { target: "weapon_damage", unarmed_attack: true }];
+  }
+  const scopedSpell = phrase.match(/^spell attack rolls and to the saving throw dcs of your ([a-z ]+) spells$/);
+  if (scopedSpell) return ["spell_attack", "spell_save_dc"].map(target => ({ target, spellcasting_class: scopedSpell[1] }));
+  if (/^attack rolls you make with ranged weapons$/.test(phrase)) return [{ target: "weapon_attack", ranged_weapon: true }];
+  const parts = phrase.split(/\s+(?:and|und)\s+|,\s*/).filter(Boolean).map(part => part.replace(/^(?:to |the |and |und )+/g, ""));
+  const targets = parts.map(part => {
+    if (Object.hasOwn(ROLL_TARGETS, part)) return ROLL_TARGETS[part];
+    const save = part.match(new RegExp(`^${SAVE_PATTERN}s?$`, "i"));
+    const skill = part.match(new RegExp(`^(${ABILITY_PATTERN})\\s*\\(([^()]{2,32})\\)\\s+checks?$`, "i"));
+    if (skill) return `skill_${rollSkill(skill[2])}`;
+    return save ? `saving_throw_${rollAbility(save[1])}` : null;
+  });
+  return targets.every(Boolean) ? targets.map(target => ({ target })) : [];
+}
+
+export function extractRollModifiers(record, source) {
+  const existing = Array.isArray(record.modifiers) ? record.modifiers : [];
+  const text = rulesText(record);
+  const equipment = source === "item";
+  const modifiers = [];
+  const add = (targets, value, condition = {}, formula) => {
+    for (const { target, ...scope } of targets) {
+      const candidate = { modifier_type: "bonus", target, ...(formula ? { formula } : { value }), condition: { ...condition, ...scope } };
+      const same = modifier => modifier?.target === target && (formula ? modifier.formula === formula : modifier.value === value)
+        && JSON.stringify(modifier.condition || {}) === JSON.stringify(candidate.condition);
+      if (!existing.some(same) && !modifiers.some(same)) modifiers.push(candidate);
+    }
+  };
+  const activation = equipment ? { while_equipped: true, ...(record.requires_attunement === true || record.attunement === true ? { while_attuned: true } : {}) } : {};
+  if (equipment) {
+    const weaponTargets = ["weapon_attack", "weapon_damage"].map(target => ({ target }));
+    const ammo = text.match(/\b(\+\d+) bonus to attack and damage rolls made with this piece of magic ammunition\b/i);
+    const infused = text.match(/\bThis magic weapon grants a (\+\d+) bonus to attack and damage rolls made with it( when it's used to make a ranged attack)?\b/i);
+    const shield = text.match(/\bThe shield gives a (\+\d+) bonus to your armor class when it's worn\b/i);
+    const climbing = text.match(/\bgain a (\+\d+) bonus to Strength \(Athletics\) checks made to climb or swim\b/i);
+    const navigation = text.match(/\bgain a (\+\d+) bonus to Wisdom \(Survival\) checks you make to find your way in the place represented on it\b/i);
+    const ram = text.match(/\bWhen doing so, you gain a (\+\d+) bonus to the Strength check\b/i);
+    const stone = text.match(/\bcarry this polished agate with you, you will receive a (\+\d+) bonus on attribute and rescue throws\b/i);
+    const specific = text.match(/\ball throws made in connection with this object have a (\+\d+) bonus\b/i);
+    const axe = text.match(/\baxe feels very sticky, it gives a (\+\d+) bonus to attack and damage throws\b/i);
+    if (ammo) add(weaponTargets, Number(ammo[1]), { using_ammunition: true });
+    if (infused) add(weaponTargets, Number(infused[1]), { ...activation, own_weapon: true, ...(infused[2] ? { ranged_weapon: true } : {}) });
+    if (axe) add(weaponTargets, Number(axe[1]), { ...activation, own_weapon: true });
+    if (shield) add([{ target: "ac" }], Number(shield[1]), activation);
+    if (climbing) add([{ target: "skill_athletics" }], Number(climbing[1]), { ...activation, activity: "climb-or-swim" });
+    if (navigation) add([{ target: "skill_survival" }], Number(navigation[1]), { using_item: true, activity: "navigation" });
+    if (ram && /\b(?:ram|ramming)\b/i.test(record.name || "")) add([{ target: "ability_check_str" }], Number(ram[1]), { using_item: true });
+    if (stone) add([{ target: "ability_checks" }, { target: "saving_throws" }], Number(stone[1]), { while_carried: true, ...(activation.while_attuned ? { while_attuned: true } : {}) });
+    if (specific) add([{ target: "item_rolls" }], Number(specific[1]), { using_item: true });
+  }
+  for (const sentence of text.split(/[.!?\n]+/).map(line => line.trim())) {
+    const dueling = !equipment && sentence.match(/^When you're holding a Melee weapon in one hand and no other weapons, you gain a (\+\d+) bonus to damage rolls with that weapon$/i);
+    const thrown = !equipment && sentence.match(/^When you hit with a ranged attack roll using a weapon that has the Thrown property, you gain a (\+\d+) bonus to the damage roll$/i);
+    const bracers = equipment && sentence.match(/^While wearing these bracers, you have proficiency with the Longbow and Shortbow, and you gain a (\+\d+) bonus to damage rolls made with such weapons$/i);
+    const book = equipment && sentence.match(/^Using a book on a relevant topic grants a (\+\d+) bonus to the applicable Arcana, History, Nature, or Religion check$/i);
+    if (dueling || thrown || bracers || book) {
+      if (dueling) add([{ target: "weapon_damage" }], Number(dueling[1]), { single_melee_weapon: true });
+      if (thrown) add([{ target: "weapon_damage" }], Number(thrown[1]), { thrown_attack: true });
+      if (bracers) add([{ target: "weapon_damage" }], Number(bracers[1]), { ...activation, bow_attack: true });
+      if (book) add(["arcana", "history", "nature", "religion"].map(skill => ({ target: `skill_${skill}` })), Number(book[1]), { relevant_topic: true });
+      continue;
+    }
+    const armor = !equipment && sentence.match(/^While you're wearing Light, Medium, or Heavy armor, you gain a (\+[1-9]\d?) bonus to Armor Class$/i);
+    if (armor) {
+      add([{ target: "ac" }], Number(armor[1]), { wearing_armor: true });
+      continue;
+    }
+    const flat = sentence.match(/^(?:(?<prefix>While (?:you(?:'re| are) )?(?:wearing|holding|wielding) [^,]+),\s*)?You (?:have|gain) (?:a )?(?<value>\+[1-9]\d?) bonus to (?<targets>.+)$/i);
+    const german = sentence.match(/^Du (?:erhältst|hast|bekommst) (?:einen )?Bonus von (?<value>\+[1-9]\d?) auf (?<targets>.+)$/i);
+    if (!flat && !german) continue;
+    const { prefix, value, targets } = (flat ?? german).groups;
+    if (prefix && !equipment && !/\barmor\b/i.test(prefix)) continue;
+    const subject = targets.replace(/,?\s+(?:in addition to the shield's normal bonus to ac|while (?:you (?:wear|hold|wield) (?:this \w+|it)|wearing (?:this \w+|it)|holding (?:this \w+|it)))$/i, "");
+    const condition = !equipment && prefix ? { wearing_armor: true } : activation;
+    add(modifierTargets(subject, equipment), Number(value), condition);
+  }
+  if (!equipment && /when you roll initiative, you can add your proficiency bonus to the roll\b/i.test(text)) {
+    add([{ target: "initiative" }], null, {}, "proficiency_bonus");
+  }
+  return [...existing, ...modifiers];
+}
+
+function optionalNumber(value) {
+  if (typeof value !== "number" && (typeof value !== "string" || !/^[+-]?\d+$/.test(value.trim()))) return null;
+  const number = Number(value);
+  return Number.isSafeInteger(number) ? number : null;
+}
+
+export function characterRollStats(raw, equipment = [], features = [], casting = null) {
+  const character = raw.character ?? raw;
+  const spellcasting = casting ?? character.spellcasting ?? {};
+  const combat = character.combat ?? {};
+  const level = optionalNumber(raw.level ?? character.identity?.class?.level) ??
+    (Array.isArray(raw.class_levels) ? raw.class_levels : []).reduce((total, entry) => total + (optionalNumber(entry.level) ?? 0), 0);
+  const proficiency = optionalNumber(character.proficiency_bonus ?? character.proficiency?.bonus) ??
+    (level > 0 ? 2 + Math.floor((level - 1) / 4) : null);
+  const scores = character.ability_scores ?? raw.abilities ?? raw.abilities_base ?? {};
+  const saveProficiencies = character.proficiencies?.saving_throws ?? raw.saving_throw_proficiency_ids ?? [];
+  const trained = new Set((Array.isArray(saveProficiencies) ? saveProficiencies : []).map(rollAbility).filter(Boolean));
+  const spellClass = String(spellcasting.spellcasting_class ?? (casting === null ? character.identity?.class?.name ?? raw.class : "") ?? "").toLowerCase();
+  const uniqueGear = new Map();
+  for (const entry of equipment) {
+    const item = entry.item;
+    if (!item) continue;
+    const key = item.id ?? item.name;
+    const prior = uniqueGear.get(key);
+    uniqueGear.set(key, { item, equipped: entry.equipped || prior?.equipped, attuned: entry.attuned || prior?.attuned });
+  }
+  const wearingArmor = [...uniqueGear.values()].some(entry => entry.equipped && (entry.item.equip_slot === "armor" || (entry.item.armor &&
+    !/shield|schild/i.test([entry.item.armor.category, entry.item.armor.type, entry.item.name].join(" ")))));
+  const sources = [...uniqueGear.values()].map(entry => ({ ...entry, carried: true, modifiers: extractRollModifiers(entry.item, "item") }))
+    .concat(features.map(item => ({ item, modifiers: extractRollModifiers(item, "feature") })));
+
+  function bonus(target, context = {}) {
+    let total = 0;
+    const formulas = new Set();
+    for (const { item, equipped, attuned, carried, modifiers } of sources) {
+      for (const modifier of modifiers) {
+        if (modifier?.modifier_type !== "bonus" || modifier.target !== target) continue;
+        const c = modifier.condition || {};
+        if ((c.while_equipped && !equipped) || (c.while_attuned && !attuned) || (c.while_carried && !carried) || (c.wearing_armor && !wearingArmor) ||
+            (c.spellcasting_class && c.spellcasting_class !== spellClass) || (c.ranged_weapon && !context.rangedWeapon) ||
+            (c.own_weapon && (!context.itemId || context.itemId !== item.id)) || (c.bow_attack && !context.bowAttack) ||
+            (c.thrown_attack && !context.thrownAttack) || (c.single_melee_weapon && !context.singleMeleeWeapon) || (c.unarmed_attack && !context.unarmedAttack)) continue;
+        if (carried && !c.while_carried && !equipped && !attuned) continue;
+        if (Object.entries(c).some(([key, value]) => (Array.isArray(value) ? value.length : value) &&
+          !["while_equipped", "while_attuned", "while_carried", "wearing_armor", "spellcasting_class", "ranged_weapon", "own_weapon", "bow_attack", "thrown_attack", "single_melee_weapon", "unarmed_attack"].includes(key))) continue;
+        if (modifier.formula === "proficiency_bonus" && proficiency !== null && !formulas.has(modifier.formula)) {
+          total += proficiency;
+          formulas.add(modifier.formula);
+        } else if (!modifier.formula) total += optionalNumber(modifier.value) ?? 0;
+      }
+    }
+    return total;
+  }
+
+  const abilityMods = {};
+  const saves = {};
+  const skills = {};
+  for (const ability of Object.keys(ROLL_ABILITIES)) {
+    const entry = scores[ability] ?? scores[ability.toUpperCase()];
+    const score = optionalNumber(entry?.score ?? entry);
+    const adjustment = score === null ? optionalNumber(entry?.mod) : mod(score);
+    abilityMods[ability] = adjustment;
+    const baseSave = optionalNumber(entry?.save) ?? (adjustment === null || (trained.has(ability) && proficiency === null)
+      ? null : adjustment + (trained.has(ability) ? proficiency : 0));
+    if (baseSave !== null) saves[ability] = baseSave + bonus("saving_throws") + bonus(`saving_throw_${ability}`);
+  }
+  for (const [skill, entry] of Object.entries(character.skills ?? {})) {
+    const base = optionalNumber(entry?.bonus ?? entry?.total ?? entry);
+    if (base === null) continue;
+    const id = rollSkill(skill);
+    if (id) skills[id] = { label: skill, bonus: base + bonus("ability_checks") + bonus(`skill_${id}`) };
+  }
+  const castingAbility = rollAbility(spellcasting.spellcasting_ability ?? spellcasting.ability);
+  const castingModifier = abilityMods[castingAbility] ?? optionalNumber(spellcasting.spellcasting_ability_mod);
+  const computedBonus = castingModifier !== null && proficiency !== null ? castingModifier + proficiency : null;
+  const attack = optionalNumber(spellcasting.spell_attack_bonus ?? spellcasting.derived_spell_attack_bonus) ?? computedBonus;
+  const dc = optionalNumber(spellcasting.spell_save_dc ?? spellcasting.derived_spell_save_dc) ?? (computedBonus === null ? null : 8 + computedBonus);
+  const initiative = optionalNumber(combat.initiative?.bonus ?? combat.initiative ?? raw.initiative) ?? abilityMods.dex;
+  const armor = optionalNumber(combat.armor_class ?? raw.ac);
+  return {
+    proficiency, level, abilityMods, saves, skills, bonus, castingModifier,
+    initiative: initiative === null ? null : initiative + bonus("ability_checks") + bonus("initiative"),
+    armor: armor === null ? null : armor + bonus("ac"),
+    spellAttack: attack === null ? null : attack + bonus("spell_attack"),
+    spellSaveDc: dc === null ? null : dc + bonus("spell_save_dc")
+  };
+}
 
 export function fmtSigned(n){
   n = Number(n);
@@ -1283,6 +1579,12 @@ function normalizeMonsterSize(size){
   });
 }
 
+export function monsterSizeLabels(monster){
+  const options = monster?.size_options;
+  const sizes = Array.isArray(options) && options.length ? options : [monster?.size];
+  return [...new Set(sizes.map(normalizeMonsterSize).filter(Boolean))];
+}
+
 function normalizeMonsterType(type){
   return mapValue(repairText(type ?? "").trim(), {
     aberration: "Aberration",
@@ -1402,18 +1704,35 @@ function parseAbilitiesFromAttributesArray(arr){
   return ab;
 }
 
+export const creatureActionGroups = ["traits", "actions", "bonus_actions", "reactions", "legendary_actions", "lair_actions", "mythic_actions"];
+
+function creatureActionFields(record) {
+  const fields = {};
+  for (const key of creatureActionGroups) {
+    const list = record[key] ?? record[key.replaceAll("_", "-")];
+    if (Array.isArray(list)) {
+      fields[key] = list.map(entry => entry && typeof entry === "object"
+        ? { ...entry, text: entry.text ?? entry.value ?? entry.type ?? "" }
+        : entry);
+    }
+  }
+  return fields;
+}
+
 export function normalizeMonster(raw){
   if (!raw || typeof raw !== "object") return raw;
   raw = deepRepair(raw);
+  const rawType = raw.type_data ?? raw.type;
 
   // If it already looks like the site schema, keep it.
   if (raw.abilities && raw.hp && raw.speed && raw.ac != null) {
     return {
       ...raw,
+      ...creatureActionFields(raw),
       size: normalizeMonsterSize(raw.size),
-      type: raw.type && typeof raw.type === "object"
-        ? { ...raw.type, type: normalizeMonsterType(raw.type.type) }
-        : { type: normalizeMonsterType(raw.type), tags: [] },
+      type: rawType && typeof rawType === "object"
+        ? { ...rawType, type: normalizeMonsterType(rawType.type) }
+        : { type: normalizeMonsterType(rawType), tags: [] },
       alignment: normalizeMonsterAlignment(raw.alignment),
       challenge: normalizeMonsterChallenge(raw.challenge ?? raw.challenge_rating),
       xp: raw.xp ?? raw.challenge?.xp ?? ""
@@ -1443,9 +1762,9 @@ export function normalizeMonster(raw){
   const abilities = parseAbilitiesFromAttributesArray(raw.attributes);
 
   const size = normalizeMonsterSize(raw.size);
-  const type = raw.type && typeof raw.type === "object"
-    ? { ...raw.type, type: normalizeMonsterType(raw.type.type) }
-    : { type: normalizeMonsterType(raw.type ?? raw.creature_type), tags: [] };
+  const type = rawType && typeof rawType === "object"
+    ? { ...rawType, type: normalizeMonsterType(rawType.type) }
+    : { type: normalizeMonsterType(rawType ?? raw.creature_type), tags: [] };
   const alignment = normalizeMonsterAlignment(raw.alignment);
 
   const saving_throws = Array.isArray(raw["saving-throws"]) ? raw["saving-throws"].join(", ") : (raw.saving_throws ?? "");
@@ -1462,18 +1781,6 @@ export function normalizeMonster(raw){
 
   const challenge = normalizeMonsterChallenge(raw.challenge ?? raw.challenge_rating);
   if (challenge.proficiency_bonus == null) challenge.proficiency_bonus = proficiencyBonusFromCR(challenge.cr);
-
-  const traits = Array.isArray(raw.traits)
-    ? raw.traits.map(t => ({ name: t.name, text: t.text ?? t.value ?? "" }))
-    : (raw.traits ?? []);
-
-  const actions = Array.isArray(raw.actions)
-    ? raw.actions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" }))
-    : (raw.actions ?? []);
-
-  const legendary_actions = Array.isArray(raw["legendary-actions"])
-    ? raw["legendary-actions"].map(a => ({ name: a.name, text: a.text ?? a.value ?? "" }))
-    : (raw.legendary_actions ?? []);
 
   return {
     ...raw,
@@ -1492,9 +1799,7 @@ export function normalizeMonster(raw){
     languages,
     challenge,
     xp: raw.xp ?? raw.challenge?.xp ?? "",
-    traits,
-    actions,
-    legendary_actions,
+    ...creatureActionFields(raw),
   };
 }
 
@@ -1604,11 +1909,12 @@ export function normalizeNpc(raw){
       },
       xp: raw.xp ?? "",
       notes: raw.notes || "",
-      traits: Array.isArray(raw.traits) ? raw.traits.map(t => ({ name: t.name, text: t.text ?? t.value ?? "" })) : [],
-      actions: Array.isArray(raw.actions) ? raw.actions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
-      bonus_actions: Array.isArray(raw.bonus_actions) ? raw.bonus_actions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
-      reactions: Array.isArray(raw.reactions) ? raw.reactions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
-      legendary_actions: Array.isArray(raw.legendary_actions) ? raw.legendary_actions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
+      traits: [],
+      actions: [],
+      bonus_actions: [],
+      reactions: [],
+      legendary_actions: [],
+      ...creatureActionFields(raw),
       spellcasting: Array.isArray(raw.spellcasting) ? raw.spellcasting : []
     };
   }
@@ -1772,6 +2078,38 @@ export function renderRollExpressionHtml(expr, label = null){
   return href
     ? `<a href="${href}" target="dnd-dice" rel="noopener">${escapeHtml(display)}</a>`
     : escapeHtml(display);
+}
+
+export function renderRuleRolls(record, source) {
+  const names = { str: "Stärke", dex: "Geschicklichkeit", con: "Konstitution", int: "Intelligenz", wis: "Weisheit", cha: "Charisma" };
+  const parts = extractRolls(record, source).map(roll => {
+    if (roll.kind === "check" && Number.isSafeInteger(roll.dc)) {
+      const subject = roll.label || (roll.skill ? roll.skill.replaceAll("-", " ") : names[rollAbility(roll.ability)]);
+      return escapeHtml([subject, `Attributsprobe · SG ${roll.dc}`].filter(Boolean).join(" · "));
+    }
+    if (roll.kind === "save" && (rollAbility(roll.ability) || Number.isSafeInteger(roll.dc))) {
+      const dc = Number.isSafeInteger(roll.dc) ? `SG ${roll.dc}` : roll.dc_source === "caster" ? "SG des Zaubernden" : "";
+      const ability = names[rollAbility(roll.ability)];
+      return escapeHtml([roll.spell_name ?? roll.label, ability ? `${ability}-Rettungswurf` : "Rettungswurf", dc].filter(Boolean).join(" · "));
+    }
+    if (roll.kind === "attack") {
+      const label = roll.attack_type === "spell" ? "Zauberangriff" : "Angriff";
+      return Number.isSafeInteger(roll.bonus) ? renderRollExpressionHtml(`1d20${fmtSigned(roll.bonus)}`, `${label} ${fmtSigned(roll.bonus)}`) : escapeHtml(label);
+    }
+    return "";
+  }).filter(Boolean);
+  if (source === "creature" && Array.isArray(record.damage)) {
+    const timings = { "on-hit": "Treffer", "on-miss": "Fehlschlag", "failed-save": "Rettungswurf misslungen", "successful-save": "Rettungswurf gelungen" };
+    for (const damage of record.damage) {
+      const value = damage.dice || (Number.isSafeInteger(damage.amount) ? String(damage.amount) : "");
+      if (!value) continue;
+      const type = damage.type_choices?.join(" / ") || (damage.type === "ability-score" ? damage.ability : damage.type === "varies" ? "" : damage.type);
+      const label = [value, type, damage.type === "ability-score" ? "Attributsschaden" : "Schaden", timings[damage.timing],
+        damage.on_success === "half" ? "halbiert bei Erfolg" : "", damage.alternative ? "alternativ" : ""].filter(Boolean).join(" ");
+      parts.push(damage.dice ? renderRollExpressionHtml(damage.dice, label) : escapeHtml(label));
+    }
+  }
+  return parts.length ? `<span class="muted">${parts.join(" · ")}</span>` : "";
 }
 
 function normalizeInlineKind(kind){

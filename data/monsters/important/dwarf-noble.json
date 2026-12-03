@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 9,
-    "formula": ""
+    "formula": "2d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 12,
@@ -45,6 +47,36 @@
       "text": "The dwarf has advantage on saving throws against poison and has resistance to poison damage"
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Rapier",
+      "type": "special",
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 999,
+  "ac_note": "breastplate",
+  "senses": "darkvision, passive Perception 12",
+  "damage_resistances": [
+    "poison"
+  ]
 }

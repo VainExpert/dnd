@@ -1,0 +1,170 @@
+{
+  "id": "fiend-patron-warlock-warcraft",
+  "type": "subclass",
+  "name": "Fiend Patron (Warlock, Warcraft)",
+  "original_name": "Fiend Patron",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/warlock:fiend-patron",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/warlock:fiend-patron",
+    "https://5e.tools/data/class/class-warlock.json"
+  ],
+  "source_page": 64,
+  "summary": "Warlock specialization using the Fiend Patron feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Warlock specialization using the Fiend Patron feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Fiend Patron"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Fiend Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Dark One's Blessing"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Dark One's Own Luck"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Fiendish Resilience"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Hurl Through Hell"
+    }
+  ],
+  "class": "Warlock (Warcraft)",
+  "class_id": "hexenmeister-warcraft",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Fiend Patron",
+        "Fiend Spells",
+        "Dark One's Blessing"
+      ],
+      "feature_details": [
+        {
+          "name": "Fiend Patron"
+        },
+        {
+          "name": "Fiend Spells",
+          "spells": [
+            "burning hands",
+            "command",
+            "scorching ray",
+            "suggestion",
+            "fireball",
+            "stinking cloud",
+            "fire shield",
+            "wall of fire",
+            "geas",
+            "insect plague"
+          ]
+        },
+        {
+          "name": "Dark One's Blessing"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Dark One's Own Luck"
+      ],
+      "feature_details": [
+        {
+          "name": "Dark One's Own Luck",
+          "dice": [
+            "1d10"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Fiendish Resilience"
+      ],
+      "feature_details": [
+        {
+          "name": "Fiendish Resilience"
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Hurl Through Hell"
+      ],
+      "feature_details": [
+        {
+          "name": "Hurl Through Hell",
+          "dice": [
+            "8d10"
+          ],
+          "conditions": [
+            "incapacitated"
+          ],
+          "saving_throw_abilities": [
+            "cha"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "burning hands",
+          "command",
+          "scorching ray",
+          "suggestion"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "fireball",
+          "stinking cloud"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "spells": [
+          "fire shield",
+          "wall of fire"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "geas",
+          "insect plague"
+        ]
+      }
+    ]
+  }
+}

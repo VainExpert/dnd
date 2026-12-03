@@ -1,6 +1,6 @@
 {
   "name": "Aerisi Kalinoth",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "elf"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 13,
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "12d8+12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 16,
@@ -38,32 +40,39 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
-      "name": "Die Abstammung der Fey",
-      "text": "Aerisi hat einen Vorteil bei Rettungswürfen gegen Verzauberung, und Magie kann sie nicht in Schlaf versetzen."
+      "name": "Fey Ancestry",
+      "text": "Aerisi has advantage on saving throws against being charmed, and magic can't put her to sleep."
     },
     {
-      "name": "Eine vernichtende Niederlage",
-      "text": "Wenn Aerisis Lebenspunkte auf 0 sinken, verschwindet ihr Körper in einem heulenden Wirbelwind, der sich schnell und harmlos auflöst. Alles, was sie trägt oder bei sich hat, bleibt zurück."
+      "name": "Howling Defeat",
+      "text": "When Aerisi drops to 0 hit points, her body disappears in a howling whirlwind that disperses quickly and harmlessly. Anything she is wearing or carrying is left behind."
     },
     {
-      "name": "Legendärer Widerstand (2/Tag)",
-      "text": "Wenn Aerisi einen Rettungswurf verpatzt, kann sie sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (2/Day)",
+      "text": "If Aerisi fails a saving throw, she can choose to succeed instead."
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Aerisi ist eine Zauberin der Stufe 12. Ihre Zauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 14, +6 auf Treffer bei Zauberangriffen). Aerisi hat die folgenden Zauber vorbereitet:\n\n* Cantrips (beliebig oft): Windstoß, Magische Hand, Botschaft, Kleiner Zauber, Froststrahl, Schockgriff\n\n* 1. Stufe (4 Plätze): Person bezaubern, Federfall, Magierrüstung, Donnerwelle\n\n* 2. Stufe (3 Plätze): Staubteufel, Windstoß, Unsichtbarkeit\n\n* 3. Stufe (3 Plätze): Fliegen, Gasform, Blitzschlag\n\n* 4. Stufe (3 Plätze): E Eissturm, SturmkugelE \n\n* 5. Stufe (2 Plätze): E Wolkenkill, ScheinE  (täglich wirkbar)\n\n* 6. Stufe (1 Platz): E KettenblitzE"
+      "name": "Spellcasting",
+      "text": "Aerisi is a 12th-level spellcaster. Her spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). Aerisi has the following wizard spells prepared:\n\n* Cantrips (at will): <i>gust, mage hand, message, prestidigitation, ray of frost, shocking grasp</i>\n\n* 1st level (4 slots): <i>charm person, feather fall, mage armor, thunderwave</i>\n\n* 2nd level (3 slots): <i>dust devil, gust of wind, invisibility</i>\n\n* 3rd level (3 slots): <i>fly, gaseous form, lightning bolt</i>\n\n* 4th level (3 slots): <i>ice storm, storm sphere</i>\n\n* 5th level (2 slots): <i>cloudkill, seeming</i> (cast each day)\n\n* 6th level (1 slot): <i>chain lightning</i>"
     }
   ],
   "actions": [
     {
-      "name": "Windfahne",
+      "name": "Windvane",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfwaffenangriff: +9 auf den Trefferwurf, Reichweite 1,5 m. oder Reichweite 6 m18 m/., ein Ziel. Treffer: 9 (1d6 + 6) Durchschlagschaden oder 10 (1d8 + 6) Durchschlagschaden, wenn die Waffe im Zweihandgriff für einen Nahkampfangriff eingesetzt wird, plus 3 (1d6) Blitzschaden."
+      "text": "Melee or Ranged Weapon Attack: +9 to hit, reach 5 ft. or range 20 ft./60 ft., one target. Hit: 9 (1d6 + 6) piercing damage, or 10 (1d8 + 6) piercing damage if used with two hands to make a melee attack, plus 3 (1d6) lightning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "16 with mage armor",
+  "senses": "darkvision 60 ft.",
+  "damage_resistances": [
+    "lightning"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aerisi-kalinoth"
 }

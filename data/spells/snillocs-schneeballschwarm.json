@@ -1,17 +1,77 @@
 {
   "id": "snillocs-schneeballschwarm",
-  "name": "Snillocs Schneeballschwarm",
+  "name": "Snilloc's Snowball Swarm",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "27 m (1,5 m Sphäre)",
-  "components": "V, G, M (Stück Eis oder ein kleiner weißer Steinsplitter)",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "90 feet",
+  "components": "V, S, M (a piece of ice or a small white rock chip)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Ein Wirbel magischer Schneebälle bricht von einem Punkt deiner Wahl in Reichweite aus los.\nJede Kreatur in einem 1,5 m Umkreis von dort muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 3W6 Kälteschaden, sonst die Hälfte\n\nAuf höheren Level gewirkt: pro Level 1W6 mehr Schaden"
+  "text": "A flurry of magic snowballs erupts from a point you choose within range. Each creature in a 5-foot-radius sphere centered on that point must make a Dexterity saving throw. A creature takes 3d6 cold damage on a failed save, or half as much damage on a successful one.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 165,
+  "aliases": [
+    "Snillocs Schneeballschwarm"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "cold",
+      "dice": "3d6",
+      "on_success": "half",
+      "text": "A creature takes 3d6 cold damage on a failed save, or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 2,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-cold",
+    "scaling",
+    "area",
+    "area-sphere"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-cold",
+    "scaling",
+    "area",
+    "area-sphere"
+  ]
 }

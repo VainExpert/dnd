@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 178,
-    "formula": ""
+    "formula": "17d10 + 85"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -85,5 +87,14 @@
       "text": "The reaper extends its\nscythe and launches a black halo at two creatures it can\nsee within 120 feet. These creatures must succeed on\na DC 18 Dexterity saving throw or become restrained.\nA restrained creature takes 18 (4d8) necrotic damage\nat the start of its turn and can make a DC 18 Strength\nsaving throw at the end of each of its turns, ending the\neffect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +9, Wis +9, Cha +8",
+  "senses": "darkvision 120ft., passive Perception 19",
+  "condition_immunities": [
+    "charmed, exhausted, frightened"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

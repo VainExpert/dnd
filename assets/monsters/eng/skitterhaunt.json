@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 95,
-    "formula": ""
+    "formula": "10d10 + 40"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 11,
@@ -66,5 +68,13 @@
       "text": "The skitterhaunt spits acid in a line 30 feet long and 5 feet wide. Each creature in that line takes 18 (4d8) acid damage, or half damage with a successful DC 14 Dexterity saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 8",
+  "damage_immunities": [
+    "acid"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, prone"
+  ]
 }

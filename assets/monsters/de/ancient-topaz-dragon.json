@@ -1,6 +1,6 @@
 {
-  "name": "Der uralte Topas-Drache",
-  "size": "Gigantisch",
+  "name": "Ancient Topaz Dragon",
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "strongholds-and-followers"
     ]
   },
-  "alignment": "neutral gut",
+  "alignment": "neutral good",
   "ac": 22,
   "hp": {
     "average": 231,
-    "formula": ""
+    "formula": "22d20"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -36,43 +37,84 @@
   "languages": [
     "Common",
     "Draconic",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "20",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 25000
   },
   "traits": [
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache\neinen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the dragon fails\na saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Aura der Erhebung",
-      "text": "Alle Verbündeten innerhalb des Bereichs30 feeterhalten einen Bonus von +6 auf\nIntelligenz-Proben und Rettungswürfe."
+      "name": "Uplift Aura",
+      "text": "All allies within 30 feet gain +6 on\nIntelligence checks and saving throws."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache führt drei Angriffe aus: einen\nmit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon makes three attacks: one\nwith its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 zum Treffen, Reichweite:4,5 m .,\nein Ziel. Treffer: 16 (2d10 + 5) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 15 ft.,\none target. Hit: 16 (2d10 + 5) piercing damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite10 ft: .,\nein Ziel. Treffer: 12 (2d6 + 5) Schnittschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft.,\none target. Hit: 12 (2d6 + 5) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer; Reichweite20 ft: .,\nein Ziel. Treffer: 14 (2d8 + 5) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +11 to hit; reach 20 ft.,\none target. Hit: 14 (2d8 + 5) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +13, Int +12, Wis +9, Cha +11",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 25",
+  "damage_immunities": [
+    "fire, lightning"
+  ],
+  "damage_resistances": [
+    "bludgeoning, slashing, and piercing from nonmagical attacks"
+  ],
+  "damage_vulnerabilities": [
+    "psychic"
+  ],
+  "speed_note": "40 ft., fly 80 ft. (hover)",
+  "psionics": [
+    {
+      "name": "Charges",
+      "text": "22 | ***Recharge:*** 1d10 | ***Fracture:*** 23"
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) Check."
+    },
+    {
+      "name": "Psionics",
+      "text": "The dragon uses a psionic ability."
+    },
+    {
+      "name": "Psionic Shift (Costs 2 Actions)",
+      "text": "The dragon\nreleases a wave of telekinetic energy from its mind.\nEvery creature within 15 feet must make a DC 24\nIntelligence saving throw or take 13 (2d6 + 6) force\ndamage and be knocked prone. The dragon then\ncan move up to half its movement speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing\nfrom the options below. Only one legendary action\noption can be used at a time and only at the end of\nanother creature’s turn. The dragon regains spent\nlegendary actions at the start of its turn.",
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the\ndragon takes a lair action to cause one of the\nfollowing effects. The dragon can’t use the same\neffect two rounds in a row.\n\n* The dragon manifests <i>another world</i> at no\ncost. It affects up to four creatures.\n\n* The dragon remembers a 5th-level spell it\nonce researched, and casts it. Its spellcasting\nability is Intelligence, and the save DC to resist\nits spells is 21.\n\n* The dragon remembers <i>counterspell</i> and can\ncast it as a reaction within the next minute.\nThe dragon’s spellcasting ability is Intelligence.",
+  "regional_effects_intro": "Intelligent creatures who sleep within 12 miles of\na topaz dragon’s lair dream of ancient lore they\nnever studied, and in these dreams they hold\nconversations with sages speaking languages the\ndreamer does not know, but in the dream can\nspeak and understand.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-topaz-dragon",
+  "aliases": [
+    "Der uralte Topas-Drache"
+  ]
 }

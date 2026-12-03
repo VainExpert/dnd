@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d10 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 12,
@@ -37,7 +39,15 @@
   "traits": [
     {
       "name": "Frozen Flesh",
-      "text": "A creature that touches the alchemist\nor hits it with a melee attack while within 5 feet of\nit takes 4 (1d8) cold damage."
+      "text": "A creature that touches the alchemist\nor hits it with a melee attack while within 5 feet of\nit takes 4 (1d8) cold damage.",
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -49,8 +59,38 @@
     {
       "name": "Freezing Strike",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit,\nreach 5ft., one target. Hit: 5 (1d4 + 3) bludgeoning\ndamage plus 5 (2d4) cold damage and the target's\nmovement speed is reduced by 10 on its next turn.\nIf the alchemist hits the same target with both of\nits freezing strike attacks in a single round, the\ntarget is restrained until the end of their next turn\ninstead."
+      "text": "Melee Weapon Attack: +5 to hit,\nreach 5ft., one target. Hit: 5 (1d4 + 3) bludgeoning\ndamage plus 5 (2d4) cold damage and the target's\nmovement speed is reduced by 10 on its next turn.\nIf the alchemist hits the same target with both of\nits freezing strike attacks in a single round, the\ntarget is restrained until the end of their next turn\ninstead.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 11",
+  "damage_immunities": [
+    "cold"
+  ]
 }

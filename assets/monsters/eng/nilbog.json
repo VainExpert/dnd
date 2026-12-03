@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "2d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 14,
@@ -64,5 +66,13 @@
       "text": "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6+2) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "reactions": [
+    {
+      "name": "Reversal of Fortune",
+      "text": "In response to another creature dealing damage to the nilbog, the nilbog reduces the damage to 0 and regains 1d6 hit points."
+    }
+  ]
 }

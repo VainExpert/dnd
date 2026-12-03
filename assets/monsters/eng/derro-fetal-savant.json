@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 2,
-    "formula": ""
+    "formula": "4d4 - 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5
+  },
   "abilities": {
     "str": 1,
     "dex": 1,
@@ -62,5 +64,15 @@
       "text": "As an action, the fetal savant can attempt to take control of a creature it can see within 90 feet, forcing an exchange of souls as a magic jar spell, using its own body as the container. The fetal savant can use this power at will, but it can exchange souls with only one other creature at a time. The victim resists the attack with a successful DC 13 Charisma saving throw. A creature that successfully saves is immune to the same fetal savant's soul exchange for 24 hours. If the saving throw fails, the fetal savant takes control of the target's body and ferociously attacks nearby opponents, eyes blazing with otherworldly light. As an action, the fetal savant can shift from its host body back to its own, if it is within range, returning the victim's soul to its own body. If the host body or fetal savant is brought to 0 hit points within 90 feet of each other, the two souls return to their original bodies and the creature at 0 hit points is dying; it must make death saving throws until it dies, stabilizes, or regains hit points, as usual. If the host body or fetal savant is slain while they are more than 90 feet apart, their souls cannot return to their bodies and they are both slain. While trapped in the fetal savant's withered body, the victim is effectively paralyzed and helpless."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "cage",
+  "saving_throws": "Wis +3, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed, frightened"
+  ],
+  "speed_note": "5 ft. (0 in cage)"
 }

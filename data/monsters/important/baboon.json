@@ -1,6 +1,10 @@
 {
-  "name": "Pavian",
-  "size": "Klein",
+  "name": "Baboon",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 349,
+  "size": "Small",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +14,18 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 3,
-    "formula": ""
+    "formula": "1d6"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 11",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -36,16 +46,39 @@
   },
   "traits": [
     {
-      "name": "Taktiken im Rudel",
-      "text": "Der Pavian hat einen Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens einer seiner Verbündeten in einer Entfernung von 1,5 m[Entfernung] von der Kreatur befindet und dieser Verbündete nicht handlungsunfähig ist."
+      "name": "Pack Tactics",
+      "text": "The baboon has Advantage on an attack roll against a creature if at least one of the baboon's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +1 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 1 (1d4 - 1) Durchdringungsschaden."
+      "name": "Bite",
+      "text": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 (1d4 - 1) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 1,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4-1",
+          "average": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Hill"
+  ],
+  "aliases": [
+    "Pavian"
+  ]
 }

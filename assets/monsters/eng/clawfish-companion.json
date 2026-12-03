@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "",
+    "note": "7 + seven times caregiver’s level (number of d8 Hit Dice equal to their caregiver’s level)"
   },
   "speed": {
+    "walk": 30,
     "climb": 30,
     "swim": 40
   },
@@ -29,13 +31,16 @@
     "wis": 10,
     "cha": 5
   },
-  "skills": {},
+  "skills": {
+    "Perception": "+0 plus PB",
+    "Stealth": "+1 plus PB"
+  },
   "languages": [
     "--"
   ],
   "challenge": {
     "cr": "—",
-    "proficiency_bonus": 2
+    "proficiency_bonus": null
   },
   "traits": [
     {
@@ -65,5 +70,15 @@
       "text": "Each creature within\n10 feet of the clawfish must make a DC 10 plus PB Dexterity\nsaving throw, taking PBd8 lightning damage on a failed save,\nor half as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plus PB (natural armor)",
+  "saving_throws": "Str +3 plus PB, Dex +1 plus PB",
+  "senses": "passive Perception 10 plus PB",
+  "reactions": [
+    {
+      "name": "Lightning Retaliation (Recharges after a Short or Long Rest)",
+      "text": "When the clawfish or their caregiver is attacked by a\ncreature the clawfish can see within 5 feet of them, the clawfish\nshocks the attacker. The attacker must make a DC 10 plus PB\nDexterity saving throw, taking PBd6 lightning damage on a\nfailed save, or half as much damage on a successful one."
+    }
+  ],
+  "proficiency_bonus_note": "Equals the caregiver's bonus."
 }

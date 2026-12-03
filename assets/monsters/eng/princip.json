@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 82,
-    "formula": ""
+    "formula": "11d8 + 33"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 16,
     "dex": 15,
@@ -32,7 +34,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -69,5 +72,17 @@
       "text": "The Princip selects an ally. A golden\ncrown appears over the ally’s head. While the crown\nremains, the ally cannot be compelled to act in a\nmanner contrary to their will and may choose one\nability score to raise to 24. Each time the ally takes\ndamage while the crown is on them, they must make\na Constitution saving throw or lose the crown. The\nDC equals 10 or half the damage taken, whichever\nnumber is higher."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +6, Cha +6",
+  "senses": "truesight 60 ft., passive Perception 19",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "radiant; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

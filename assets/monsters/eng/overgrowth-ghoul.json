@@ -15,9 +15,11 @@
   "ac": 9,
   "hp": {
     "average": 17,
-    "formula": ""
+    "formula": "3d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 9,
@@ -53,5 +55,12 @@
       "text": "Melee Weapon\nAttack: +4 to hit, reach 10 ft., one target. Hit: 6\n(1d8 + 2) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8+18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 15,
@@ -51,7 +53,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The orc is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The orc has the following cleric spells prepared:\n\n* Cantrips (at will): <i>guidance, mending, resistance, thaumaturgy</i>\n\n* 1st level (4 slots): <i>bane, cure wounds, guiding bolt</i>\n\n* 2nd level (3 slots): <i>augury, warding bond</i>\n\n* 3rd level (2 slots): <i>bestow curse, create food and water</i>"
+      "text": "The orc is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The orc has the following cleric spells prepared:\n\n* Cantrips (at will): <i>guidance, mending, resistance, thaumaturgy</i>\n\n* 1st level (4 slots): <i>bane, cure wounds, guiding bolt</i>\n\n* 2nd level (3 slots): <i>augury, warding bond</i>\n\n* 3rd level (2 slots): <i>bestow curse, create food and water</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -63,8 +79,28 @@
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide armor",
+  "senses": "darkvision 60 ft., passive Perception 12"
 }

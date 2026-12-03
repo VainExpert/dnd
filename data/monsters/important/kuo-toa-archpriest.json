@@ -1,23 +1,31 @@
 {
   "name": "Kuo-Toa Archpriest",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 191,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "aberration",
     "tags": [
       "medium",
-      "humanoid",
+      "aberration",
       "cr6",
-      "monster-manual",
-      "kuo-toa"
+      "monster-manual"
     ]
   },
   "alignment": "neutral evil",
   "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 97,
-    "formula": ""
+    "average": 105,
+    "formula": "14d8 + 42"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -30,13 +38,15 @@
   },
   "skills": {
     "Perception": 9,
-    "Religion": 6
+    "Religion": 4
   },
   "languages": [
     "Undercommon"
   ],
+  "senses": "Darkvision 120 ft.; Truesight 30 ft.; Passive Perception 19",
   "challenge": {
     "cr": "6",
+    "xp": 2300,
     "proficiency_bonus": 3
   },
   "traits": [
@@ -45,38 +55,62 @@
       "text": "The kuo-toa can breathe air and water."
     },
     {
-      "name": "Otherwordly Perception",
-      "text": "The kuo-toa can sense the presence of any creature within 30 feet of it that is invisible or on the Ethereal Plane. It can pinpoint such a creature that is moving."
-    },
-    {
-      "name": "Slippery",
-      "text": "The kuo-toa has advantage on ability checks and saving throws made to escape a grapple."
-    },
-    {
       "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kuo-toa has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
-    },
-    {
-      "name": "Spellcasting",
-      "text": "The kuo-toa is a 10th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 14, +6 to hit with spell attacks). The kuo-toa has the following cleric spells prepared:\n\n* Cantrips (at will): <i>guidance, sacred flame, thaumaturgy</i>\n\n* 1st level (4 slots): <i>detect magic, sanctuary, shield of faith</i>\n\n* 2nd level (3 slots): <i>hold person, spiritual weapon</i>\n\n* 3rd level (3 slots): <i>spirit guardians, tongues</i>\n\n* 4th level (3 slots): <i>control water, divination</i>\n\n* 5th level (2 slots): <i>mass cure wounds, scrying</i>"
+      "text": "While in sunlight, the kuo-toa has Disadvantage on ability checks and attack rolls."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The kuo-toa makes two melee attacks."
+      "text": "The kuo-toa makes three Strange Scepter attacks."
     },
     {
-      "name": "Scepter",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage plus 14 (4d6) lightning damage."
+      "name": "Strange Scepter",
+      "text": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 120 ft. Hit: 20 (5d6 + 3) Lightning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "lightning",
+          "dice": "5d6+3",
+          "average": 20,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Unarmed Strike",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage."
+      "name": "Spellcasting",
+      "text": "The kuo-toa casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 14):\n\nAt Will: Detect Magic, Thaumaturgy\n\n1/Day Each: Destructive Wave, Divination, Hold Monster (level 6 version), Scrying, Tongues",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Kuo-toa Archpriest",
+  "bonus_actions": [
+    {
+      "name": "Shield of Faith (2/Day)",
+      "text": "The kuo-toa casts Shield of Faith, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Coastal",
+    "Underdark"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

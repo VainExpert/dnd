@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "10d10 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 19,
     "dex": 10,
@@ -34,7 +36,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -58,5 +61,13 @@
       "text": "The minotaur\nsmashes its totem on the ground, causing a\nshockwave to ripple forth in a 15-foot cone. Each\ncreature in this area must make a DC 14 Dexterity\nsaving throw, taking 11 (2d10) bludgeoning\ndamage and 11 (2d10) thunder damage on a failed\nsaving throw, or half as much damage on a\nsuccessful one. Creatures that fail this saving throw\nby 5 or more also fall prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60ft., passive Perception 17",
+  "reactions": [
+    {
+      "name": "Totemic Armor",
+      "text": "The minotaur stands strong and\ncalls upon its inner strength to toughen its flesh\nfrom incoming attacks. When an enemy hits the\nminotaur with an attack that it can see, the\nminotaur can use its reaction to halve the damage\nof that attack."
+    }
+  ]
 }

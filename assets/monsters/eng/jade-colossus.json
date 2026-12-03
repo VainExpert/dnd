@@ -14,9 +14,11 @@
   "ac": 19,
   "hp": {
     "average": 595,
-    "formula": ""
+    "formula": "34d20 + 238"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 29,
     "dex": 10,
@@ -31,7 +33,8 @@
   ],
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 18000
   },
   "traits": [
     {
@@ -73,5 +76,13 @@
       "text": "Once per round as a bonus action, the Jade\nGuardian can fire a ray to a range of 200 feet. Genies hit by this ray\nmust make a successful DC 18 Constitution saving throw or take\n17 (7d4) points of Constitution damage. On a successful save, the\ngenie takes half damage. Other creatures are affected as follows:\nLawful creatures suffer two levels of exhaustion. Non-lawful\ncreatures take 28 (8d6) force damage and are stunned for 1 minute.\nShould the Ruby Star of Law ever be claimed as a magic item,\ntreat it as a minor artifact that allows use of the energy ray ability\nindicated above up to 3/day, save that it requires a standard action\nto activate."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, poison, psychic; bludgeoning, piercing, and slashing from nonmagical weapons that aren’t adamantine"
+  ],
+  "condition_immunities": [
+    "\"charmed, exhaustion, frightened,"
+  ]
 }

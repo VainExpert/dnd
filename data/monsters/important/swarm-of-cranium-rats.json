@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 36,
-    "formula": ""
+    "formula": "8d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 14,
@@ -31,7 +33,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -40,7 +43,15 @@
     },
     {
       "name": "Innate Spellcasting (Psionics)",
-      "text": "The swarm's innate spellcasting ability is Intelligence (spell save DC 13). As long as it has more than half of its hit points, it can innately cast the following spells, requiring no components::\n\n* At will: command, comprehend languages, detect thoughts\n\n* 1/day each: confusion, dominate monster"
+      "text": "The swarm's innate spellcasting ability is Intelligence (spell save DC 13). As long as it has more than half of its hit points, it can innately cast the following spells, requiring no components::\n\n* At will: command, comprehend languages, detect thoughts\n\n* 1/day each: confusion, dominate monster",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Swarm",
@@ -55,8 +66,41 @@
     {
       "name": "Bites",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 0 ft., one target in the swarm's space. Hit: 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half of its hit points or fewer."
+      "text": "Melee Weapon Attack: +5 to hit, reach 0 ft., one target in the swarm's space. Hit: 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half of its hit points or fewer.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 30 ft., passive Perception 10",
+  "condition_immunities": [
+    "charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, slashing"
+  ]
 }

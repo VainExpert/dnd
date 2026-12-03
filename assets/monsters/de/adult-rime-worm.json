@@ -1,6 +1,6 @@
 {
-  "name": "Ausgewachsener Rime-Wurm",
-  "size": "Groß",
+  "name": "Adult Rime Worm",
+  "size": "Large",
   "type": {
     "type": "elemental",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "10d10 + 50"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -38,35 +39,46 @@
   },
   "traits": [
     {
-      "name": "Geboren aus Rime",
-      "text": "Ein Rime-Wurm kann sowohl an der Luft als auch im Wasser atmen."
+      "name": "Born of Rime",
+      "text": "A rime worm can breathe air or water with equal ease."
     },
     {
-      "name": "Umgeben von Eis und Tod",
-      "text": "Ein Raureifwurm ist von einer Aura kalter, nekrotischer Magie umgeben. Zu Beginn des Zuges des Raureifwurms erleiden Gegner5 feet in seinem Wirkungsbereich 2 (1d4) Kälteschaden plus 2 (1d4) nekrotischen Schaden. Wenn zwei oder mehr Gegner in einem einzigen Zug Schaden durch die Aura erleiden, lädt sich der „Schwarze-Eis-Sprühstoß“ des Raureifwurms sofort wieder auf."
+      "name": "Ringed by Ice and Death",
+      "text": "A rime worm is surrounded by an aura of cold, necrotic magic. At the start of the rime worm's turn, enemies within 5 feet take 2 (1d4) cold damage plus 2 (1d4) necrotic damage. If two or more enemies take damage from the aura on a single turn, the rime worm's black ice spray recharges immediately."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Raureifwurm führt zwei Rankenangriffe aus."
+      "text": "The rime worm makes two tendril attacks."
     },
     {
-      "name": "Ranke",
+      "name": "Tendril",
       "type": "special",
-      "text": "Nahkampfwaffenangriff. +8 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 8 (1d6 + 5) Schnittschaden. Wenn beide Rankenangriffe in einem Zug dasselbe Ziel treffen, wird dieses Ziel festgehalten (Befreiung:DC 15 ). Der Raureifwurm kann jeweils nur eine Kreatur festhalten und seine Ranken- oder Verschlingungsangriffe nicht gegen ein anderes Ziel einsetzen, solange er eine Kreatur festhält."
+      "text": "Melee Weapon Attack. +8 to hit, reach 10 ft., one target. Hit: 8 (1d6 + 5) slashing damage. If both tendril attacks hit the same target in a single turn, that target is grappled (escape DC 15). The rime worm can grapple one creature at a time, and it can't use its tendril or devour attacks against a different target while it has a creature grappled."
     },
     {
-      "name": "Verschlingen",
+      "name": "Devour",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 18 (2d12 + 5) Schnittschaden. Wenn das Ziel vom Raureifwurm festgehalten wurde, erleidet es zusätzlich 13 (2d12) Kälteschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 18 (2d12 + 5) slashing damage. If the target was grappled by the rime worm, it takes an additional 13 (2d12) cold damage."
     },
     {
-      "name": "Schwarz-Eis-Spray (Nachfüllpackung 5-6)",
+      "name": "Black Ice Spray (Recharge 5-6)",
       "type": "special",
-      "text": "Der Raureifwurm versprüht Eissplitter in einer langen und5 feetbreiten30 feet Linie. Alle Kreaturen in dieser Linie erleiden 26 (4d12) nekrotischen Schaden und werden geblendet; ein erfolgreicher DC 15Rettungswurf auf Konstitution verhindert die Blendung. Eine geblendete Kreatur wiederholt den Rettungswurf am Ende ihres Zuges und beendet den Effekt auf sich selbst bei einem erfolgreichen Rettungswurf."
+      "text": "The rime worm sprays slivers of ice in a line 30 feet long and 5 feet wide. All creatures in the line take 26 (4d12) necrotic damage and are blinded; a successful DC 15 Constitution saving throw prevents the blindness. A blinded creature repeats the saving throw at the end of its turn, ending the effect on itself with a successful save."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +8, Con +8",
+  "senses": "darkvision 200 ft., passive Perception 12",
+  "damage_immunities": [
+    "cold, necrotic"
+  ],
+  "speed_note": "30 ft., swim 30 ft, burrow (snow, ice) 30 ft.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/adult-rime-worm",
+  "aliases": [
+    "Ausgewachsener Rime-Wurm"
+  ]
 }

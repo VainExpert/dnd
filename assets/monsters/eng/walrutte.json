@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 92,
-    "formula": ""
+    "formula": "8d10 + 48"
   },
   "speed": {
+    "walk": 20,
     "swim": 50
   },
   "abilities": {
@@ -33,7 +34,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -75,5 +77,13 @@
       "text": "If the walrutte jumps at least 15 feet as\npart of its movement, it can then use this action to land\nupright in a space that contains one or more other\ncreatures. Each of those creatures must succeed on a\nDC 15 Strength or Dexterity saving throw (target's\nchoice) or be knocked prone and take 14 (3d6 + 4)\nbludgeoning damage plus 14 (4d6) cold damage. On a\nsuccessful save, the creature takes only half the\ndamage, isn't knocked prone, and is pushed 5 feet out\nof the walrutte's space into an unoccupied space of the\ncreature's choice. If no unoccupied space is within\nrange, the creature instead falls prone in the walrutte's\nspace."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "condition_immunities": [
+    "prone"
+  ],
+  "damage_resistances": [
+    "cold"
+  ]
 }

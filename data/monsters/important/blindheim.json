@@ -1,6 +1,6 @@
 {
   "name": "Blindheim",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "aberration",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 13,
   "hp": {
     "average": 17,
-    "formula": ""
+    "formula": "5d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -36,16 +38,45 @@
   },
   "traits": [
     {
-      "name": "Augenblitze",
-      "text": "Wenn die Augen eines Blindheims geöffnet sind, strahlt es einen 30-\nFuß-breiten Lichtkegel aus. In diesem Licht kann es normal sehen und\nfunktioniert auch in Bereichen magischer Dunkelheit normal. Eine Kreatur, die ein\nBlindheim ansieht, während dessen Augenstrahlen „eingeschaltet“ sind, muss einenDC\n12  Konstitutions-Rettungswurf bestehen oder wird für 1 Stunde geblendet. Eine geblendete\nKreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen,\nwodurch der Effekt bei Erfolg beendet wird."
+      "name": "Eye Beams",
+      "text": "When a blindheim’s eyes are open, it emits a 30-\nfoot cone of light. It can see normally in this light and functions\nnormally in areas of magical darkness. A creature looking at a\nblindheim when its eye beams are “on” must succeed on a DC\n12 Constitution saving throw or be blinded for 1 hour. A blinded\ncreature can repeat the saving throw at the end of each of its turns,\nending the effect on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d8 + 2) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blindheim"
 }

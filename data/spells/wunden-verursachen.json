@@ -1,16 +1,73 @@
 {
   "id": "wunden-verursachen",
-  "name": "Wunden verursachen",
+  "name": "Inflict Wounds",
   "level": 1,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Kleriker"
+    "Cleric"
   ],
-  "text": "Mache einen Nahkampf-Zauberangriff gegen eine Kreatur, die du erreichen kannst.\nBei Treffer: 3W10 nekrotischer Schaden\n\nAuf höheren Level wirken: pro Level 1W10 mehr Schaden"
+  "text": "A creature you touch makes a Constitution saving throw, taking 2d10 Necrotic damage on a failed save or half as much damage on a successful one.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 288,
+  "aliases": [
+    "Wunden verursachen"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "necrotic",
+      "dice": "2d10",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "A creature you touch makes a Constitution saving throw, taking 2d10 Necrotic damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d10"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ]
 }

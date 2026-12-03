@@ -1,6 +1,10 @@
 {
-  "name": "eins",
-  "size": "Winzig",
+  "name": "Bat",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 349,
+  "size": "Tiny",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +14,18 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
   "speed": {
+    "walk": 5,
     "fly": 30
   },
   "abilities": {
@@ -29,27 +38,43 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 11",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Echolokation",
-      "text": "Die Fledermaus kann ihr Blindsicht nicht nutzen, solange sie betäubt ist."
-    },
-    {
-      "name": "Scharfes Gehör",
-      "text": "Die Fledermaus hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf das Gehör beruhen."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +0 zum Treffer, Reichweite5 ft: , eine Kreatur. Treffer: 1 Durchdringungsschaden."
+      "name": "Bite",
+      "text": "Melee Attack Roll: +4 to hit, reach 5 ft. Hit: 1 Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Mountain",
+    "Underdark",
+    "Urban"
+  ],
+  "aliases": [
+    "eins"
+  ]
 }

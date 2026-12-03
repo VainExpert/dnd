@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 117,
-    "formula": ""
+    "formula": "18d8+36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 10,
@@ -65,5 +67,17 @@
       "text": "Melee Weapon Attack: +3 to hit, reach 5 ft, one target. Hit: 3 (1d6) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate",
+  "saving_throws": "Int +5, Wis +8, Cha +5",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "reactions": [
+    {
+      "name": "Esoteric Vengeance",
+      "text": "As a reaction when struck by a melee attack, the emerald order cult leader can expend a spell slot to do 10 (3d6) necrotic damage to the attacker. If the emerald order cult leader expends a spell slot of 2nd level or higher, the damage increases by 1d6 for each level above 1st."
+    }
+  ]
 }

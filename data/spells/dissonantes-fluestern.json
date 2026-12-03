@@ -1,16 +1,72 @@
 {
   "id": "dissonantes-fluestern",
-  "name": "Dissonantes Flüstern",
+  "name": "Dissonant Whispers",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "60 feet",
   "components": "V",
-  "duration": "Unmittelbar",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde"
+    "Bard"
   ],
-  "text": "Du flüsterst eine missklingende Melodie, die nur eine Kreatur deiner Wahl in Reichweite hören kann.\nDas Ziel muss einen WIS-Rettungswurf machen.\nBei Fehlschlag: 3W6 psychischen Schaden und es muss sich mit einer Reaktion, sofern verfügbar, so weit von dir weg bewegen wie es seine Bewegungsgeschwindigkeit erlaubt. Die Kreatur bewegt sich nicht in offensichtlich gefährliches Gelände.\nBei Erfolg: Die Hälfte des Schadens und es entfernt sich nicht von dir. Taube Kreaturen sind automatisch erfolgreich.\n\nAuf höheren Level gewirkt: pro Level 1W6 mehr Schaden"
+  "text": "One creature of your choice that you can see within range hears a discordant melody in its mind. The target makes a Wisdom saving throw. On a failed save, it takes 3d6 Psychic damage and must immediately use its Reaction, if available, to move as far away from you as it can, using the safest route. On a successful save, the target takes half as much damage only.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 264,
+  "aliases": [
+    "Dissonantes Flüstern"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "psychic",
+      "dice": "3d6",
+      "timing": "failed-save",
+      "text": "On a failed save, it takes 3d6 Psychic damage and must immediately use its Reaction, if available, to move as far away from you as it can, using the safest route.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "damage",
+    "damage-psychic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "damage",
+    "damage-psychic",
+    "scaling"
+  ]
 }

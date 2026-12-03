@@ -15,9 +15,11 @@
   "ac": 17,
   "hp": {
     "average": 262,
-    "formula": ""
+    "formula": "35d8 + 105"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 18,
@@ -38,7 +40,8 @@
   ],
   "challenge": {
     "cr": "20",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 25000
   },
   "traits": [
     {
@@ -66,6 +69,49 @@
       "text": "While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The matron mother makes two demon staff attacks or three tentacle rod attacks."
+    },
+    {
+      "name": "Demon Staff",
+      "type": "special",
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage if used with two hands, plus 14 (4d6) psychic damage. In addition, the target must succeed on a DC19 Wisdom saving throw or become frightened of the drow for 1 minute. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+    },
+    {
+      "name": "Tentacle Rod",
+      "type": "special",
+      "text": "Melee Weapon Attack: +9 to hit, reach 15 ft., one target. Hit: 3 (1d6) bludgeoning damage. If the target is hit three times by the rod on one turn, the target must succeed on a DC 15 Constitution saving throw or suffer the following effects for 1 minute: the target's speed is halved, it has disadvantage on Dexterity saving throws, and it can't use reactions. Moreover, on each of its turns, it can take either an action or a bonus action, but not both. At the end of each of its turns, it can repeat the saving throw, ending the effect on itself on a success."
+    },
+    {
+      "name": "Summon Servant (1/Day)",
+      "type": "special",
+      "text": "The drow magically summons a retriever or a yochlol. The summoned creature appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other demons. It remains for 10 minutes, until it or its summoner dies, or until its summoner dismisses it as an action."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 186,
+  "ac_note": "half plate",
+  "saving_throws": "Con +9, Wis +11, Cha +12",
+  "senses": "darkvision 120 ft., passive Perception 21",
+  "condition_immunities": [
+    "charmed, frightened, poisoned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Demon Staff",
+      "text": "The drow makes one attack with her demon staff."
+    },
+    {
+      "name": "Compel Demon (Costs 2 Actions)",
+      "text": "An allied demon within 30 feet of the drow uses its reaction to make one attack against a target of the drow's choice that she can see."
+    },
+    {
+      "name": "Cast a Spell (Costs 1-3 Actions)",
+      "text": "The drow expends a spell slot to cast a 1st-, 2nd-, or 3rd-level spell that she has prepared. Doing so costs 1 legendary action per level of the spell."
+    }
+  ],
+  "legendary_actions_intro": "The drow can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The drow regains spent legendary actions at the start of her turn."
 }

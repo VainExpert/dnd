@@ -1,25 +1,25 @@
 {
   "id": "dornenschild",
   "type": "item",
-  "name": "Dornenschild",
+  "name": "Thorny Shield",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "armor",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "shield",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 350,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -43,13 +43,38 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Ein mit Dornen besetztes, magisches Schild, das die folgenden Eigenschaften hat: Schildschlag: Als Angriff kannst du das Schild auf einen Gegner in 1,5 m Abstand zu dir schlagen. Rechne deinen Übungsbonus und deinen STR-Modifikator zum Angriffswurf dazu. Bei einem Treffer macht das Schild 2W6 + STR-Modifikator Stichschaden. Dornensalve: Als Magie Aktion können Dornen in einem 9 m Kegel vom Schild aus herausbrechen. Jede Kreatur im Kegel muss einen SG-13 DEX-Rettugnswurf machen. Sie nhemen 3W6 Stichschaden oder die Hälfte bei einem Erfolg. Diese Eigenschaft kann nur einmal pro Tag verwendet werden.",
+  "text": "This thorn-covered magic shield has the following properties.\n\nShield Bash. You can make an attack with the shield against a target within 1.5 m of you. Add your Proficiency Bonus and Strength modifier to the attack roll. On a hit, the shield deals 2d6 + your Strength modifier Piercing damage.\n\nThorn Volley. As a Magic action, you can unleash thorns from the shield in a 9 m cone. Each creature in the cone makes a DC 13 Dexterity saving throw, taking 3d6 Piercing damage on a failed save or half as much on a successful one. You can use this property once per day.",
   "tags": [
-    "schild",
-    "magisch",
-    "waffe",
-    "abwehr",
-    "angriffe",
-    "dornen"
+    "armor",
+    "equippable",
+    "slot-shield",
+    "attunement",
+    "save-dex",
+    "shield",
+    "magic",
+    "weapon",
+    "defense",
+    "Attacks",
+    "Thorns"
+  ],
+  "aliases": [
+    "Dornenschild"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "armor",
+    "equippable",
+    "slot-shield",
+    "attunement",
+    "save-dex"
   ]
 }

@@ -1,19 +1,19 @@
 {
   "id": "handschellen",
   "type": "item",
-  "name": "Handschellen",
+  "name": "Manacles",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schwarzmarkt",
-    "Werkzeugladen",
-    "Juwelier",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Black Market",
+    "Tool Shop",
+    "Jeweler",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "wondrous-item",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -26,7 +26,7 @@
   },
   "price": {
     "amount": 2,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -42,11 +42,52 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Mit einer Aktion kann einen unwillentliche kleine bis mittlere Kreatur in 1,5 m Abstand zu dir, die gegriffen, kampfunfähig oder restrained ist, mit einem Fingerfertigkeit-Wurf (SG 13) gefesselt werden. Während die Kreatur gefesselt ist, hat sie Nachteil auf Angriffswürfe und sie ist restrained, falls die Handschellen an einem Haken oder einer Kette befestigt sind. Den Handschellen zu entkommen braucht, als Aktion, einen Fingerfertigkeit-Wurf (SG 20). Um die Handschellen zu brechen braucht es einen Athletik-Wurf (SG 25) als Aktion. Alle Handschellen kommen mit einem Schlüssel. Ohne den Schlüssel braucht es Diebeswerkzeug und einen Fingerfertigkeit-Wurf (SG 15).",
+  "text": "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place. Escaping the Manacles requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action.\n\nEach set of Manacles comes with a key. Without the key, a creature can use Thieves' Tools to pick the Manacles' lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
   "tags": [
-    "abenteuer",
-    "schmied",
-    "fesseln",
-    "nützlich"
+    "wondrous-item",
+    "adventuring",
+    "blacksmith",
+    "enthrall",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 226,
+  "aliases": [
+    "Handschellen"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "ability": "dex",
+      "skill": "sleight-of-hand",
+      "dc": 13,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "ability": "dex",
+      "skill": "sleight-of-hand",
+      "dc": 20,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "ability": "str",
+      "skill": "athletics",
+      "dc": 25,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "ability": "dex",
+      "skill": "sleight-of-hand",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item"
   ]
 }

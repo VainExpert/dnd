@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 170,
-    "formula": ""
+    "formula": "20d10 + 60"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
@@ -86,5 +88,27 @@
       "text": "The dread bringer extends a\nbony claw and places a random mark on the chest of an\nunmarked creature within 120 feet. This mark persists\nfor 3 turns. The varieties of marks are as follows:\n* ***Seal of Sovereignty.*** - The target is marked with a\nglowing yellow seal. When the seal is placed, a small\nyellow orb of light spawns 30 feet away from that\ncreature. On initiative count 20 (losing initiative\nties) the orb moves 20 feet closer to the marked\ncreature and that creature is filled with a looming\nsense of dread. If the orb reaches the creature before\nthe mark expires, that creature must make a DC 17\nWisdom saving throw, taking 45 (10d8) psychic\ndamage on a failed save and becoming a puppet of\nthe dread bringer. On that creature's next turn, the\ndread bringer controls all of its actions. On a\nsuccess, this deals half that much psychic damage\nand the creature is not controlled.\n* ***Seal of Stagnation.*** - The target is marked with a\nglowing blue seal. That creature's feet seem to fuse\nwith the floor itself and even the slightest attempt to\nmove them sends jolts of pain up its body. The\ncreature takes 5 (1d10) psychic damage for every 5\nfeet it moves while affected by this seal.\n* ***Seal of Solidarity.*** - The target is marked with a glowing\nred seal. The creature sees all of its allies become\noutlined in a faint red light and a fear of those\ncreatures sets in. If the marked creature ends its turn\nwithin 15 feet of any allied creature, the seal\ndetonates. When this happens, each creature within\n15 feet of the seal's marked target (including the\nmarked creature) must make a DC 17 Dexterity\nsaving throw, taking 28 (8d6) fire damage on a failed\nsaving throw, or half as much damage on a\nsuccessful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +7, Int +9, Str +7",
+  "senses": "passive Perception 12",
+  "damage_immunities": [
+    "psychic"
+  ],
+  "speed_note": "40 ft., fly 40 ft. (hover)",
+  "legendary_actions": [
+    {
+      "name": "Claw",
+      "text": "The dread bringer makes one claw attack."
+    },
+    {
+      "name": "Teleport",
+      "text": "The dread bringer magically teleports, along\nwith any equipment it is wearing or carrying, up to 60\nfeet to an unoccupied space it can see."
+    },
+    {
+      "name": "Mental Anguish (Costs 2 Actions)",
+      "text": "Target creature within\n60 feet must succeed on a DC 17 Intelligence saving\nthrow or lose concentration on any spells it is\nmaintaining."
+    }
+  ],
+  "legendary_actions_intro": "The dread bringer can take 3 legendary actions,\nchoosing from the options below. Only one legendary\naction can be used at a time and only at the end of\nanother creature’s turn. The dread bringer regains\nspent legendary actions at the start of its turn."
 }

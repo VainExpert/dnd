@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d10 + 75"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -87,5 +88,31 @@
       "text": "The hive-queen implants an egg into an incapacitated creature within 5 feet of her that is neither undead nor a construct. Until the egg hatches or is removed, the creature is poisoned, paralyzed, and does not need to eat or drink. The egg hatches in 1d6 weeks, and the larval tosculi kills the host creature. The implanted egg can be removed with a successful DC 20 Wisdom (Medicine) check or by a spell or magical effect that cures disease."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +12, Con +10, Wis +8, Cha +9",
+  "senses": "darkvision 60 ft., passive Perception 18",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, poisoned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The hive-queen can take 3 legendary actions, choosing from the options below",
+      "text": "Only one option can be used at a time and only at the end of another creature's turn. The hive.queen regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Flight",
+      "text": "The hive-queen flies up to half its flying speed."
+    },
+    {
+      "name": "Stinger Attack",
+      "text": "The hive-queen makes one stinger attack."
+    },
+    {
+      "name": "Glitter Dust (Costs 2 Actions)",
+      "text": "The hive-queen uses Glitter Dust."
+    }
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 9,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "3d8 + 9"
   },
   "speed": {
+    "walk": 20,
     "swim": 30
   },
   "abilities": {
@@ -68,5 +69,23 @@
       "text": "A nihilethic zombie can sacrifice itself to heal a nihileth within 30 feet of it. All of its remaining hit points transfer to the nihileth in the form of healing. The nihilethic zombie is reduced to 0 hit points and it doesn't make an Undead Fortitude saving throw. A nihileth cannot be healed above its maximum hit points in this manner."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +0",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_immunities": [
+    "cold, necrotic, poison; bludgeoning, piercing and slashing from nonmagical weapons (only when in ethereal form)"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "reactions": [
+    {
+      "name": "Void Body",
+      "text": "The nihilethic zombie can reduce the damage it takes from a single source by 1d12 points. This reduction cannot be applied to radiant damage."
+    }
+  ]
 }

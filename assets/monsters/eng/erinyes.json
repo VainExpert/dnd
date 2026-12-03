@@ -1,5 +1,9 @@
 {
   "name": "Erinyes",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 114,
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -13,11 +17,16 @@
   },
   "alignment": "lawful evil",
   "ac": 18,
+  "initiative": {
+    "bonus": 7,
+    "score": 17
+  },
   "hp": {
-    "average": 153,
-    "formula": ""
+    "average": 178,
+    "formula": "21d8 + 84"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -28,46 +37,72 @@
     "wis": 14,
     "cha": 18
   },
-  "skills": {},
+  "skills": {
+    "Perception": 6,
+    "Persuasion": 8
+  },
   "languages": [
-    "Infernal",
-    "telepathy 120 ft."
+    "Infernal; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 16",
   "challenge": {
     "cr": "12",
+    "xp": 8400,
     "proficiency_bonus": 4
   },
   "traits": [
     {
-      "name": "Hellish Weapons",
-      "text": "The erinyes's weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks)."
+      "name": "Diabolical Restoration",
+      "text": "If the erinyes dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
     },
     {
       "name": "Magic Resistance",
-      "text": "The erinyes has advantage on saving throws against spells and other magical effects."
+      "text": "The erinyes has Advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Magic Rope",
+      "text": "The erinyes has a magic rope. While bearing it, the erinyes can use the Entangling Rope action. The rope has AC 20, HP 90, and Immunity to Poison and Psychic damage. The rope turns to dust if reduced to 0 Hit Points, if it is 5+ feet away from the erinyes for 1 hour or more, or if the erinyes dies. If the rope is damaged or destroyed, the erinyes can fully restore it when finishing a Short or Long Rest."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The erinyes makes three attacks"
+      "text": "The erinyes makes three Withering Sword attacks and can use Entangling Rope."
     },
     {
-      "name": "Longsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 13 (3d8) poison damage."
+      "name": "Withering Sword",
+      "text": "Melee Attack Roll: +8, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage plus 11 (2d10) Necrotic damage."
     },
     {
-      "name": "Longbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +7 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 13 (3d8) poison damage, and the target must succeed on a DC 14 Constitution saving throw or be poisoned. The poison lasts until it is removed by the lesser restoration spell or similar magic."
-    },
-    {
-      "name": "Variant: Rope of Entanglement",
-      "type": "special",
-      "text": "Some erinyes carry a rope of entanglement (detailed in the Dungeon Master's Guide). When such an erinyes uses its Multiattack, the erinyes can use the rope in place of two of the attacks."
+      "name": "Entangling Rope (Requires Magic Rope)",
+      "text": "Strength Saving Throw: DC 16, one creature the erinyes can see within 120 feet. Failure: 14 (4d6) Force damage, and the target has the Restrained condition until the rope is destroyed, the erinyes uses a Bonus Action to release the target, or the erinyes uses Entangling Rope again."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 7,
+    "con": 8,
+    "cha": 8
+  },
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "Trigger: The erinyes is hit by a melee attack roll while holding a weapon. Response: The erinyes adds 4 to its AC against that attack, possibly causing it to miss."
+    }
+  ],
+  "habitat": [
+    "Planar, Nine Hells"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

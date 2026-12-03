@@ -1,78 +1,86 @@
 {
   "name": "Lizardfolk",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 270,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1/2",
-      "monster-manual",
-      "lizardfolk"
+      "monster-manual"
     ]
   },
   "alignment": "neutral",
-  "ac": 15,
+  "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 22,
-    "formula": ""
+    "average": 16,
+    "formula": "3d8 + 3"
   },
   "speed": {
-    "swim": 30
+    "walk": 30
   },
   "abilities": {
-    "str": 15,
-    "dex": 10,
-    "con": 13,
-    "int": 7,
-    "wis": 12,
-    "cha": 7
+    "str": 11,
+    "dex": 14,
+    "con": 12,
+    "int": 11,
+    "wis": 13,
+    "cha": 11
   },
   "skills": {
-    "Perception": 3,
-    "Stealth": 4,
+    "Nature": 4,
+    "Perception": 5,
+    "Stealth": 6,
     "Survival": 5
   },
   "languages": [
-    "Draconic"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 15",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Hold Breath",
-      "text": "The lizardfolk can hold its breath for 15 minutes."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The lizardfolk makes two melee attacks, each one with a different weapon."
+      "text": "The scout makes two attacks, using Shortsword and Longbow in any combination."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "name": "Shortsword",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage."
     },
     {
-      "name": "Heavy Club",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage."
-    },
-    {
-      "name": "Javelin",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
-    },
-    {
-      "name": "Spiked Shield",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "name": "Longbow",
+      "text": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Scout",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Leather Armor",
+    "Longbow",
+    "Shortsword"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Implements",
+    "Individual"
+  ]
 }

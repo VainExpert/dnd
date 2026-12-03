@@ -1,16 +1,84 @@
 {
   "id": "donnerndes-niederstrecken",
-  "name": "Donnerndes Niederstrecken",
+  "name": "Thunderous Smite",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Selbst",
+  "school": "Evocation",
+  "casting_time": "1 Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike",
+  "range": "Self",
   "components": "V",
-  "duration": "Konzentration, bis zu 1 min",
-  "concentration": true,
+  "duration": "Instantaneous",
+  "concentration": false,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "Dein nächster Waffenangriff-Treffer, während der Wirkungsdauer des Zaubers, fügt zusätzlich 2W6 Schallschaden zu.\nDein Ziel muss außerdem einen STR-Rettungswurf bestehen, um nicht 3 m von dir weggestoßen zu werden und hinzufallen."
+  "text": "Your strike rings with thunder that is audible within 300 feet of you, and the target takes an extra 2d6 Thunder damage from the attack. Additionally, if the target is a creature, it must succeed on a Strength saving throw or be pushed 10 feet away from you and have the Prone condition.\n\nUsing a Higher-Level Spell Slot. The damage increases by 2d6 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 334,
+  "aliases": [
+    "Donnerndes Niederstrecken"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "thunder",
+      "dice": "2d6",
+      "text": "Your strike rings with thunder that is audible within 300 feet of you, and the target takes an extra 2d6 Thunder damage from the attack.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "prone",
+      "operation": "apply",
+      "text": "Additionally, if the target is a creature, it must succeed on a Strength saving throw or be pushed 10 feet away from you and have the Prone condition.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "2d6"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 2d6 for each spell slot level above 1.",
+      "inferred_from_text": true,
+      "verification_required": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-thunder",
+    "condition",
+    "condition-prone",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-thunder",
+    "condition",
+    "condition-prone",
+    "scaling"
+  ]
 }

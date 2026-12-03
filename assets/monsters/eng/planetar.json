@@ -1,5 +1,9 @@
 {
   "name": "Planetar",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 245,
   "size": "Large",
   "type": {
     "type": "celestial",
@@ -7,16 +11,22 @@
       "large",
       "celestial",
       "cr16",
-      "monster-manual"
+      "monster-manual",
+      "angel"
     ]
   },
   "alignment": "lawful good",
   "ac": 19,
+  "initiative": {
+    "bonus": 10,
+    "score": 20
+  },
   "hp": {
-    "average": 200,
-    "formula": ""
+    "average": 262,
+    "formula": "21d10 + 147"
   },
   "speed": {
+    "walk": 40,
     "fly": 120
   },
   "abilities": {
@@ -31,47 +41,71 @@
     "Perception": 11
   },
   "languages": [
-    "all",
-    "telepathy 120 ft."
+    "all; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 21",
   "challenge": {
     "cr": "16",
+    "xp": 15000,
     "proficiency_bonus": 5
   },
   "traits": [
-    {
-      "name": "Angelic Weapons",
-      "text": "The planetar's weapon attacks are magical. When the planetar hits with any weapon, the weapon deals an extra 5d8 radiant damage (included in the attack)."
-    },
     {
       "name": "Divine Awareness",
       "text": "The planetar knows if it hears a lie."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The planetar's spellcasting ability is Charisma (spell save DC 20). The planetar can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect evil and good, invisibility </i>(self only)\n\n* 3/day each: <i>blade barrier, dispel evil and good, flame strike, raise dead</i>\n\n* 1/day each: <i>commune, control weather, insect plague</i>"
+      "name": "Exalted Restoration",
+      "text": "If the planetar dies outside Mount Celestia, its body disappears, and it gains a new body instantly, reviving with all its Hit Points somewhere in Mount Celestia."
     },
     {
       "name": "Magic Resistance",
-      "text": "The planetar has advantage on saving throws against spells and other magical effects."
+      "text": "The planetar has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The planetar makes two melee attacks."
+      "text": "The planetar makes three Radiant Sword attacks or uses Holy Burst twice."
     },
     {
-      "name": "Greatsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 21 (4d6 + 7) slashing damage plus 22 (5d8) radiant damage."
+      "name": "Radiant Sword",
+      "text": "Melee Attack Roll: +12, reach 10 ft. Hit: 14 (2d6 + 7) Slashing damage plus 18 (4d8) Radiant damage."
     },
     {
-      "name": "Healing Touch (4/Day)",
-      "type": "special",
-      "text": "The planetar touches another creature. The target magically regains 30 (6d8 + 3) hit points and is freed from any curse, disease, poison, blindness, or deafness."
+      "name": "Holy Burst",
+      "text": "Dexterity Saving Throw: DC 20, each enemy in a 20-foot-radius Sphere centered on a point the planetar can see within 120 feet. Failure: 24 (7d6) Radiant damage. Success: Half damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The planetar casts one of the following spells, requiring no Material components and using Charisma as spellcasting ability (spell save DC 20):\n\nAt Will: Detect Evil and Good\n\n1/Day Each: Commune, Control Weather, Dispel Evil and Good, Raise Dead"
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 120 ft. (hover)",
+  "saving_throws": {
+    "str": 12,
+    "con": 12,
+    "wis": 11,
+    "cha": 12
+  },
+  "damage_resistances": [
+    "radiant"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "exhaustion",
+    "frightened"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Divine Aid (2/Day)",
+      "text": "The planetar casts Cure Wounds, Invisibility, Lesser Restoration, or Remove Curse, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Planar, Upper"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

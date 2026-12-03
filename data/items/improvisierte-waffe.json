@@ -1,21 +1,21 @@
 {
   "id": "improvisierte-waffe",
   "type": "item",
-  "name": "Improvisierte Waffe",
+  "name": "Improvised Weapon",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 1,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 1,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,17 +41,28 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "hieb",
-    "stich",
-    "wucht",
-    "einfach",
-    "nahkampf",
-    "geworfen",
-    "reichweite",
-    "fernkampf",
-    "spezial"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "adventuring",
+    "combat",
+    "slashing",
+    "piercing",
+    "bludgeoning",
+    "simple",
+    "melee",
+    "Disposaled",
+    "Range",
+    "ranged",
+    "Special"
+  ],
+  "aliases": [
+    "Improvisierte Waffe"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

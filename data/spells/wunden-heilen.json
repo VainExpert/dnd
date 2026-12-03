@@ -1,21 +1,68 @@
 {
   "id": "wunden-heilen",
-  "name": "Wunden heilen",
+  "name": "Cure Wounds",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Abjuration",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Kleriker",
-    "Druide",
+    "Bard",
+    "Cleric",
+    "Druid",
     "Paladin",
-    "Waldläufer"
+    "Ranger"
   ],
-  "text": "Eine Kreatur, die du berührst, gewinnt 1W8 + dein Zauberfähigkeit-Modifikator an TP zurück.\nDer Zauber hat keine Auswirkungen auf Untote oder Konstrukte.\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Heilung."
+  "text": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.\n\nUsing a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 259,
+  "aliases": [
+    "Wunden heilen"
+  ],
+  "damage": [],
+  "healing": [
+    {
+      "dice": "2d8",
+      "add_ability_modifier": true,
+      "text": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.",
+      "inferred_from_text": true
+    }
+  ],
+  "effects": [
+    {
+      "kind": "healing",
+      "text": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "healing",
+      "per_level": {
+        "dice": "2d8"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "healing",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "healing",
+    "scaling"
+  ]
 }

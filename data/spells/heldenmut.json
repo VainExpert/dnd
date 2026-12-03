@@ -1,17 +1,63 @@
 {
   "id": "heldenmut",
-  "name": "Heldenmut",
+  "name": "Heroism",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
+    "Bard",
     "Paladin"
   ],
-  "text": "Du berührst eine willige Kreatur.\nFür die Wirkungsdauer kann das Ziel nicht verängstigt werden und erhält zu Beginn jedes seiner Züge temporäre TP in Höhe deines Zauberfähigkeit-Modifikators.\nBei Ende des Zaubers verliert das Ziel alle übrigen temporären TP.\n\nAuf höheren Level gewirkt: pro Level 1 zusätzliche Kreatur"
+  "text": "A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 285,
+  "aliases": [
+    "Heldenmut"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "frightened",
+      "operation": "immunity",
+      "text": "Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "condition",
+    "condition-frightened",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "condition",
+    "condition-frightened",
+    "scaling"
+  ]
 }

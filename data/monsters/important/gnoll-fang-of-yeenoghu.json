@@ -1,23 +1,32 @@
 {
   "name": "Gnoll Fang of Yeenoghu",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 141,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "fiend",
     "tags": [
       "medium",
-      "humanoid",
+      "fiend",
       "cr4",
-      "monster-manual",
-      "gnoll"
+      "monster-manual"
     ]
   },
   "alignment": "chaotic evil",
   "ac": 14,
-  "hp": {
-    "average": 65,
-    "formula": ""
+  "initiative": {
+    "bonus": 4,
+    "score": 14
   },
-  "speed": {},
+  "hp": {
+    "average": 71,
+    "formula": "11d8 + 22"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 15,
@@ -31,32 +40,89 @@
     "Abyssal",
     "Gnoll"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Rampage",
-      "text": "When the gnoll reduces a creature to 0 hit points with a melee attack on its turn, the gnoll can take a bonus action to move up to half its speed and make a bite attack."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The gnoll makes three attacks: one with its bite and two with its claws."
+      "text": "The gnoll makes one Bite attack and two Bone Flail attacks."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (1d6 + 3) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or take 7 (2d6) poison damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage plus 7 (2d6) Poison damage, and the target has the Poisoned condition until the start of the gnoll's next turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage."
+      "name": "Bone Flail",
+      "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 7 (1d8 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 4,
+    "wis": 2,
+    "cha": 3
+  },
+  "bonus_actions": [
+    {
+      "name": "Rampage (2/Day)",
+      "text": "Immediately after dealing damage to a creature that is already Bloodied, the gnoll moves up to half its Speed, and it makes one Bite attack."
+    }
+  ],
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill"
+  ],
+  "treasure": [
+    "Armaments",
+    "Individual"
+  ]
 }

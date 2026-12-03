@@ -1,19 +1,85 @@
 {
   "id": "schwertexplosion",
-  "name": "Schwertexplosion",
+  "name": "Sword Burst",
   "level": 0,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "1,5 m",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "Self (5-foot-radius)",
   "components": "V",
-  "duration": "Unmittelbar",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du erschaffst für einen Augenblick einen Kreis gespenstischer Klingen, die um dich herumfliegen.\nJede Kreatur in Reichweite, außer dir, muss einen DEX-Rettungswurf schaffen, um nicht 1W6 Energieschaden zu erleiden.\n\nAuf höheren Level: Schaden steigt um je 1W6 auf Level 5, 11 und 17."
+  "text": "You create a momentary circle of spectral blades that sweep around you. All other creatures within 5 feet of you must succeed on a Dexterity saving throw or take 1d6 force damage.\n\nThis spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+  "source": "TCE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-tce.json",
+  "source_page_number": 115,
+  "aliases": [
+    "Schwertexplosion"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "1d6",
+      "timing": "failed-save",
+      "text": "All other creatures within 5 feet of you must succeed on a Dexterity saving throw or take 1d6 force damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d6"
+        },
+        {
+          "level": 11,
+          "dice": "3d6"
+        },
+        {
+          "level": 17,
+          "dice": "4d6"
+        }
+      ],
+      "target": "damage",
+      "text": "This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-force",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-force",
+    "scaling"
+  ]
 }

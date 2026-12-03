@@ -3,19 +3,19 @@
   "type": "item",
   "name": "Pike",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 9,
@@ -23,9 +23,20 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d10",
+    "damage_type": "piercing",
+    "properties": [
+      "heavy",
+      "reach",
+      "two-handed"
+    ],
+    "mastery": [
+      "Push"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,15 +52,31 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "stich",
-    "krieg",
-    "nahkampf",
-    "schwer",
-    "lang",
-    "2hände",
-    "stoßen"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "heavy",
+    "reach",
+    "two-handed",
+    "damage-piercing",
+    "adventuring",
+    "combat",
+    "piercing",
+    "martial",
+    "melee",
+    "long",
+    "2 hands",
+    "Collision"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "hands_required": 2,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "reach",
+    "two-handed",
+    "damage-piercing"
   ]
 }

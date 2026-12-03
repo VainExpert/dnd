@@ -1,22 +1,22 @@
 {
   "id": "beschlagene-lederruestung",
-  "type": "Rüstung",
-  "name": "Beschlagene Lederrüstung",
+  "type": "Armor",
+  "name": "Studded Leather Armor",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Lederer"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Leatherworker"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "Rüstung",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "armor",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 6.5,
@@ -24,14 +24,14 @@
   },
   "price": {
     "amount": 45,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": {
     "base": 12,
     "dex_bonus": true,
     "stealth_disadvantage": false,
-    "type": "leicht"
+    "type": "light"
   },
   "charges": {
     "max": null,
@@ -45,11 +45,26 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Rüstung aus gegerbtem Leder, verstärkt mit Metallbeschlägen.",
+  "text": "Tanned leather armour reinforced with metal fittings.",
   "tags": [
-    "abenteuer",
-    "rüstung",
-    "abwehr",
-    "leicht"
+    "armor",
+    "equippable",
+    "slot-armor",
+    "armor-light",
+    "adventuring",
+    "defense",
+    "light"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 219,
+  "aliases": [
+    "Beschlagene Lederrüstung"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor",
+    "armor-light"
   ]
 }

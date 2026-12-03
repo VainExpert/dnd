@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 112,
-    "formula": ""
+    "formula": "15d10 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 16,
@@ -44,20 +46,77 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The hound's innate spellcasting ability is Wisdom (spell save DC 13). It can innately cast the following spells, requiring no material components:\n\nAt will: dimension door"
+      "text": "The hound's innate spellcasting ability is Wisdom (spell save DC 13). It can innately cast the following spells, requiring no material components:\n\nAt will: dimension door",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 21 (3d10 + 5) piercing damage, and the target must succeed on a DC 15 Strength saving throw or be knocked prone."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 21 (3d10 + 5) piercing damage, and the target must succeed on a DC 15 Strength saving throw or be knocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d10+5",
+          "average": 21,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Frost Breath (Recharge 5-6)",
       "type": "special",
-      "text": "The hound exhales a 15-foot cone of frost. Those in the area of effect take 44 (8d10) cold damage, or half damage with a successful DC 13 Dexterity saving throw."
+      "text": "The hound exhales a 15-foot cone of frost. Those in the area of effect take 44 (8d10) cold damage, or half damage with a successful DC 13 Dexterity saving throw.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "8d10",
+          "average": 44,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +5, Wis +5",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "cold"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ]
 }

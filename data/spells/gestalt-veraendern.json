@@ -1,18 +1,58 @@
 {
   "id": "gestalt-veraendern",
-  "name": "Gestalt verändern",
+  "name": "Alter Self",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "Selbst",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 h",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "Self",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 hour",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du nimmst eine andere Gestalt an. Einer der folgende Effekte hält für die Wirkungsdauer. Du kannst einen Effekt beenden und mit einem anderen ersetzen.\nAquatische Anpassung: Kiemen und Schwimmhäute wachsen an dir und du kannst unter Wasser atmen und deine Schwimmgeschwindigkeit entspricht deiner Laufgeschwindigkeit.\nAussehen ändern: Größe, Gewicht, Gesichtszüge, Stimmklang, Haarlänge / -farbe oder andere Merkmale bis zur Spezies veränderbar, aber nicht deine Größen-Klasse oder Grundform.\nNatürliche Waffen: Klauen, Fangzähne, Stacheln, Hörner oder andere natürliche Waffen deiner Wahl wachsen dir. Deine waffenlosen Angriffe verursachen 1W6 Schaden, Typ je nach Waffe die du gewählt hast. Du bist geübt in waffenlosen Angriffen und die Waffe ist magisch und hat +1 Bonus auf alle Angriffs- und Schadenswürfe mit ihr."
+  "text": "You alter your physical form. Choose one of the following options. Its effects last for the duration, during which you can take a Magic action to replace the option you chose with a different one.\n\nAquatic Adaptation. You sprout gills and grow webs between your fingers. You can breathe underwater and gain a Swim Speed equal to your Speed.\n\nChange Appearance. You alter your appearance. You decide what you look like, including your height, weight, facial features, sound of your voice, hair length, coloration, and other distinguishing characteristics. You can make yourself appear as a member of another species, though none of your statistics change. You can't appear as a creature of a different size, and your basic shape stays the same; if you're bipedal, you can't use this spell to become quadrupedal, for instance. For the duration, you can take a Magic action to change your appearance in this way again.\n\nNatural Weapons. You grow claws (Slashing), fangs (Piercing), horns (Piercing), or hooves (Bludgeoning). When you use your Unarmed Strike to deal damage with that new growth, it deals 1d6 damage of the type in parentheses instead of dealing the normal damage for your Unarmed Strike, and you use your spellcasting ability modifier for the attack and damage rolls rather than using Strength.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 239,
+  "aliases": [
+    "Gestalt verändern"
+  ],
+  "damage": [
+    {
+      "type": "varies",
+      "dice": "1d6",
+      "text": "When you use your Unarmed Strike to deal damage with that new growth, it deals 1d6 damage of the type in parentheses instead of dealing the normal damage for your Unarmed Strike, and you use your spellcasting ability modifier for the attack and damage rolls rather than using Strength.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "movement",
+      "text": "You can breathe underwater and gain a Swim Speed equal to your Speed.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-varies",
+    "movement"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-varies",
+    "movement"
+  ]
 }

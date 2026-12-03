@@ -1,23 +1,23 @@
 {
   "id": "wurfspeer-des-blitzes",
   "type": "item",
-  "name": "Wurfspeer des Blitzes",
+  "name": "Javelin of Lightning",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "ungewöhnlich",
-  "requires_attunement": true,
-  "attunement_text": "Wurfspeer",
+  "rarity": "uncommon",
+  "requires_attunement": false,
+  "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,9 +25,19 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "thrown"
+    ],
+    "range": "30/120",
+    "mastery": [
+      "Slow"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,17 +51,44 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Wurfspeer ist eine magische Waffe. Wenn du ihn wirfst und dabei sein Befehlswort aussprichst, verwandelt er sich in einen 1,5 m breiten Blitz in Form einer Linie, die sich von dir bis zu einem Ziel im Abstand von bis zu 36 m erstreckt. Jede Kreatur im Bereich der Linie außer dir und dem Ziel muss einen SG-13 DEX-Rettungswurf bestehen. Scheitert der Wurf, erleidet die Kreatur 4W6 Blitzschaden, anderenfalls die Hälfte. Der Blitz wird wieder zu einem Wurfspeer, wenn er das Ziel erreicht. Führe einen Fernkampfwaffenangriff gegen das Ziel aus. Bei einem Treffer erleidet das Ziel Schaden durch den Wurfspeer und 4W6 Blitzschaden. Die Eigenschaft des Wurfspeers kann erst im nächsten Morgengrauen wiederverwendet werden. In der Zwischenzeit kann der Wurfspeer jedoch weiter als magische Waffe verwendet werden.",
+  "text": "Each time you make an attack roll with this magic weapon and hit, you can have it deal Lightning damage instead of Piercing damage.\n\nLightning Bolt. When you throw this weapon at a target no farther than 120 feet from you, you can forgo making a ranged attack roll and instead turn the weapon into a bolt of lightning. This bolt forms a 5-foot-wide Line between you and the target. The target and each other creature in the Line (excluding you) makes a DC 13 Dexterity saving throw, taking 4d6 Lightning damage on a failed save or half as much damage on a successful one. Immediately after dealing this damage, the weapon reappears in your hand. This property can't be used again until the next dawn.",
   "tags": [
-    "magisch",
-    "waffe",
-    "wurfspeer",
-    "blitz",
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "thrown",
+    "damage-piercing",
+    "save-dex",
+    "magic",
+    "javelin",
+    "lightning",
     "dex",
-    "aktion",
-    "kampf",
-    "geworfen",
-    "reichweite",
-    "befehlswort"
+    "action",
+    "combat",
+    "Disposaled",
+    "Range",
+    "Command word"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 275,
+  "aliases": [
+    "Wurfspeer des Blitzes"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "thrown",
+    "damage-piercing",
+    "save-dex"
   ]
 }

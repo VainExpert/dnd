@@ -1,18 +1,59 @@
 {
   "id": "gedanken-wahrnehmen",
-  "name": "Gedanken wahrnehmen",
+  "name": "Detect Thoughts",
   "level": 2,
-  "school": "Erkenntnismagie",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (9 m Sphäre)",
-  "components": "V, G, M (Stück Kupfer)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Divination",
+  "casting_time": "1 Action",
+  "range": "Self",
+  "components": "V, S, M (1 Copper Piece)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Wenn du den Zauber wirkst und in jedem folgenden Zug auch, kannst du dich auf eine Kreatur im Abstand von bis zu 9 m, das du sehen kannst, konzentrieren. Kreaturen, die nicht sprechen können oder einen INT-Wert kleiner als 3 haben, sind nicht betroffen.\nDu erfährst zunächst oberflächliche Gedanken. Bei tieferem Eindringen muss das Ziel einen WIS-Rettungswurf machen. Bei Fehlschlag erhältst du Einsicht in Motive, Emotionen, sowie übergeordnete Gedanken (etwas, was das Ziel beschäftigt). Bei Erfolg endet der Zauber.\nIn jedem Fall weiß das Ziel, dass du in die Gedanken eindringst.\nDein aktuelles Ziel kann einen INT-Wurf gegen dich machen, bei Erfolg endet der Zauber.\nAntworten auf verbale Fragen formen natürlich als Gedanken.\nWenn du den Zauber wirkst, kannst du im Umkreis von 9 m nach Gedanken von anderen Kreaturen suchen. Blockiert von 60 cm Stein, 5 cm Metall oder dünnes Blei. Wenn Kreaturen aufgespürt werden, kannst du deren Gedanken, wie oben, lesen."
+  "text": "You activate one of the effects below. Until the spell ends, you can activate either effect as a Magic action on your later turns.\n\nSense Thoughts. You sense the presence of thoughts within 30 feet of yourself that belong to creatures that know languages or are telepathic. You don't read the thoughts, but you know that a thinking creature is present.\n\nThe spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.\n\nRead Thoughts. Target one creature you can see within 30 feet of yourself or one creature within 30 feet of yourself that you detected with the Sense Thoughts option. You learn what is most on the target's mind right now. If the target doesn't know any languages and isn't telepathic, you learn nothing.\n\nAs a Magic action on your next turn, you can try to probe deeper into the target's mind. If you probe deeper, the target makes a Wisdom saving throw. On a failed save, you discern the target's reasoning, emotions, and something that looms large in its mind (such as a worry, love, or hate). On a successful save, the spell ends. Either way, the target knows that you are probing into its mind, and until you shift your attention away from the target's mind, the target can take an action on its turn to make an Intelligence (Arcana) check against your spell save DC, ending the spell on a success.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 262,
+  "aliases": [
+    "Gedanken wahrnehmen"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "detection",
+      "text": "You sense the presence of thoughts within 30 feet of yourself that belong to creatures that know languages or are telepathic.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-divination",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "detection"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-divination",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "detection"
+  ]
 }

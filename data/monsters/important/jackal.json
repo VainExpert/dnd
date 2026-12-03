@@ -1,5 +1,9 @@
 {
   "name": "Jackal",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 364,
   "size": "Small",
   "type": {
     "type": "beast",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 3,
-    "formula": ""
+    "formula": "1d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 8,
     "dex": 15,
@@ -26,30 +36,43 @@
     "cha": 6
   },
   "skills": {
-    "Perception": 3
+    "Perception": 5,
+    "Stealth": 4
   },
   "languages": [],
+  "senses": "Darkvision 90 ft.; Passive Perception 15",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Keen Hearing and Smell",
-      "text": "The jackal has advantage on Wisdom (Perception) checks that rely on hearing or smell."
-    },
-    {
-      "name": "Pack Tactics",
-      "text": "The jackal has advantage on an attack roll against a creature if at least one of the jackal's allies is within 5 ft. of the creature and the ally isn't incapacitated."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) piercing damage."
+      "text": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 (1d4 - 1) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 1,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4-1",
+          "average": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert",
+    "Grassland"
+  ]
 }

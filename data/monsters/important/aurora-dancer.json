@@ -1,6 +1,6 @@
 {
-  "name": "Aurora-Tänzerin",
-  "size": "Mittelgroß",
+  "name": "Aurora Dancer",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "homebrew"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 19,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 35
+  },
   "abilities": {
     "str": 14,
     "dex": 18,
@@ -34,34 +36,100 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
-      "name": "Blizzard-Stalker",
-      "text": "Das Seh- und Hörvermögen des Tänzers wird\ndurch widrige Wetterbedingungen wie Wind, Schnee\nund Nebel nicht beeinträchtigt, und er erhält einen Vorteil bei allen Geschicklichkeits- (Verbergen-)\nProben, die er unter solchen Bedingungen ausführt."
+      "name": "Blizzard Stalker",
+      "text": "The dancer's vision and hearing are\nunimpeded by inclement weather such as wind, snow,\nand fog, and it has advantage on all Dexterity (Stealth)\nchecks it makes in such conditions."
     },
     {
-      "name": "Reaktiv",
-      "text": "Der Tänzer kann in jedem Zug eines Kampfes\neine Reaktion ausführen."
+      "name": "Reactive",
+      "text": "The dancer can take an take one reaction on\nevery turn in a combat."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Tänzer führt drei Angriffe mit seinem\nKrummsäbel aus."
+      "text": "The dancer makes three attacks with its\nscimitar."
     },
     {
-      "name": "Gefrorener Krummsäbel",
+      "name": "Frozen Scimitar",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 auf Treffer, Reichweite\n1,5 m, ein Ziel. Treffer: 7 (1d6 + 4) Schnittschaden plus 4 (1d8) Kälteschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach\n5 ft., one target. Hit: 7 (1d6 + 4) slashing damage plus 4 (1d8) cold damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Schneidender Wind",
+      "name": "Cutting Wind",
       "type": "special",
-      "text": "Der Tänzer schwingt seine Klinge in einem weiten\nhorizontalen Bogen und schlägt auf jede Kreatur in einem Umkreis von 15 Fuß\num5 feetden Tänzer herum ein. Jede Kreatur in diesem\nBereich muss einenDC 15Geschicklichkeits-Rettungswurf bestehen\noder erleidet 7 (2d6) Schnittschaden plus 10 (3d6) Kälteschaden\n."
+      "text": "The dancer swings its blade in a wide\nhorizontal arc, slicing out at each creature in a 15-foot\nsquare within 5 feet of the dancer. Each creature in the\narea must succeed on a DC 15 Dexterity saving throw\nor take 7 (2d6) slashing damage plus 10 (3d6) cold\ndamage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "mithral half plate, shield",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "cold, necrotic, poison"
+  ],
+  "damage_resistances": [
+    "acid, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ],
+  "reactions": [
+    {
+      "name": "Blade Dance",
+      "text": "When a creature the dancer can see moves\nwhile within 10 feet of it, the dancer can move up to\n15 feet in a straight line to an unoccupied space it can\nsee. Opportunity attacks triggered by this movement\ndue to the dancer leaving another creature's reach are\nmade with disadvantage."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aurora-dancer",
+  "aliases": [
+    "Aurora-Tänzerin"
+  ]
 }

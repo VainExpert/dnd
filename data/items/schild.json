@@ -1,24 +1,24 @@
 {
   "id": "schild",
   "type": "item",
-  "name": "Schild",
+  "name": "Shield",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Schneider",
-    "Schreiner",
-    "Reittierhändler"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Tailor",
+    "Carpenter",
+    "Mount Dealer"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "armor",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "shield",
   "stackable": true,
   "weight": {
     "value": 3,
@@ -26,14 +26,14 @@
   },
   "price": {
     "amount": 10,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": {
     "base": 2,
     "dex_bonus": false,
     "stealth_disadvantage": false,
-    "type": "schild"
+    "type": "shield"
   },
   "charges": {
     "max": null,
@@ -47,13 +47,28 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Ein Schild muss mit einer Bonus Aktion gehalten oder weggesteckt werden. Du brauchst Übung mit einem Schild um vom Schutz zu profitieren.",
+  "text": "A sign must be held or put away with a bonus action, and you need practice with a sign to benefit from protection.",
   "tags": [
-    "abenteuer",
-    "rüstung",
-    "abwehr",
-    "schild",
-    "schmied",
-    "schreiner"
+    "armor",
+    "equippable",
+    "slot-shield",
+    "armor-shield",
+    "adventuring",
+    "defense",
+    "shield",
+    "blacksmith",
+    "carpenter"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 219,
+  "aliases": [
+    "Schild"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-shield",
+    "armor-shield"
   ]
 }

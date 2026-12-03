@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 40,
-    "formula": ""
+    "formula": "9d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 14,
@@ -35,20 +37,78 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The enchanter is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). The enchanter has the following wizard spells prepared:\n\n* Cantrips (at will): <i>friends, mage hand, mending, message</i>\n\n* 1st level (4 slots): <i>charm person\\*, mage armor, magic missile</i>\n\n* 2nd level (3 slots): <i>hold person\\*, invisibility, suggestion* </i>\n\n* 3rd level (3 slots): <i>fireball, haste, tongues</i>\n\n* 4th level (3 slots): <i>dominate beast\\*, stoneskin</i>\n\n* 5th level (2 slots): <i>hold monster* </i>\n\n*Enchantment spell of 1st level or higher"
+      "text": "The enchanter is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). The enchanter has the following wizard spells prepared:\n\n* Cantrips (at will): <i>friends, mage hand, mending, message</i>\n\n* 1st level (4 slots): <i>charm person\\*, mage armor, magic missile</i>\n\n* 2nd level (3 slots): <i>hold person\\*, invisibility, suggestion* </i>\n\n* 3rd level (3 slots): <i>fireball, haste, tongues</i>\n\n* 4th level (3 slots): <i>dominate beast\\*, stoneskin</i>\n\n* 5th level (2 slots): <i>hold monster* </i>\n\n*Enchantment spell of 1st level or higher",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Quarterstaff",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d6-1) bludgeoning damage, or 3 (1d8-1) bludgeoning damage if used with two hands."
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d6-1) bludgeoning damage, or 3 (1d8-1) bludgeoning damage if used with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6-1",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d8-1",
+          "average": 3,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "15 with mage armor",
+  "saving_throws": "Int +6, Wis +4",
+  "reactions": [
+    {
+      "name": "Instinctive Charm (Recharges after the Enchanter Casts an Enchantment Spell of 1st level or Higher)",
+      "text": "The enchanter tries to magically divert an attack made against it, provided that the attacker is within 30 feet of it and visible to it. The enchanter must decide to do so before the attack hits or misses.\n\nThe attacker must make a DC 14 Wisdom saving throw. On a failed save, the attacker targets the creature closest to it, other than the enchanter or itself. If multiple creatures are closest, the attacker chooses which one to target.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "senses": "passive Perception 11"
 }

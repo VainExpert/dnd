@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 97,
-    "formula": ""
+    "formula": "13d8 + 39"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 18,
@@ -39,7 +41,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
@@ -73,6 +76,11 @@
   ],
   "actions": [
     {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The Count makes three attacks with\nhis rapier or longbow in any combination."
+    },
+    {
       "name": "Rapier",
       "type": "special",
       "text": "Melee Weapon Attack: +7 to hit, reach 5\nft., one target. Hit: 8 (1d8 + 4) piercing damage."
@@ -83,5 +91,14 @@
       "text": "Ranged Weapon Attack: +7 to hit,\nrange 150/600 ft., one target. Hit: 11 (2d6 + 4)\npiercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "saving_throws": "Dex +7, Con +6",
+  "senses": "passive Perception 16",
+  "reactions": [
+    {
+      "name": "Now You Don’t… (Recharge 4–6)",
+      "text": "As a reaction,\nif an enemy the Count can see makes a successful\nmelee or ranged attack roll against him, he\ncasts misty step."
+    }
+  ]
 }

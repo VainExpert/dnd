@@ -1,6 +1,6 @@
 {
   "name": "Abyssal Harvester",
-  "size": "Gigantisch",
+  "size": "Gargantuan",
   "type": {
     "type": "aberration",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
   "hp": {
     "average": 370,
-    "formula": ""
+    "formula": "20d20+160"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 27,
     "dex": 10,
@@ -33,55 +35,68 @@
   ],
   "challenge": {
     "cr": "20",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 25000
   },
   "traits": [
     {
-      "name": "Weitreichend (3/Tag)",
-      "text": "Ein Abyssal-Erntearbeiter kann auf seiner Abyssal-Ebene verbleiben\nund bis zu vier seiner Tentakel durch die Dimensionen hindurch in die\nÄtherische Ebene, die Astralebene, die materiellen Ebenen oder die Neun Höllen ausstrecken.\nAlle seine Tentakel müssen in dieselbe Ebene ausgestreckt werden und erscheinen\ninnerhalb desselben 20-Fuß-Quadrats. Während er diese Fähigkeit nutzt, setzt er seine Sinnesorgane\nan seinen Tentakeln ein, um seine Umgebung zu sehen, zu hören, zu riechen und zu fühlen. Er\nkann während der Nutzung dieser Fähigkeit normal angreifen, sich jedoch nicht von seiner\naktuellen Position wegbewegen. Er kann seine Tentakel als Aktion zurückziehen und sie\nin seinem nächsten Zug wieder in dieselbe Ebene (oder eine andere Ebene) ausstrecken.\nDer Verdrängungseffekt eines Zaubers „Böses oder Gutes bannen“ bewirkt, dass ein Abyssal\nHarvester einen einzelnen Tentakel zurückzieht, wenn er seinen Charisma-Rettungswurf\nverfehlt. Es kann denselben Tentakel einen Tag lang nicht wieder in dieselbe Ebene einführen.\nEin „Verbannung“-Zauber zwingt einen Abyssal Harvester dazu, alle seine\nTentakel zurückzuziehen, wenn er seinen Weisheits-Rettungswurf verfehlt. Er kann keine Tentakel,\ndie verbannt wurden, einen Tag lang wieder in dieselbe Ebene einführen."
+      "name": "Far Reaching (3/day)",
+      "text": "An Abyssal harvester can remain on its Abyssal plane\nand inject up to four of its tentacles across the dimensions and into the\nEthereal Plane, Astral Plane, material planes, or Nine Hells.\nAll of its tentacles must be injected into the same plane, and all appear\nwithin the same 20-foot square. While using this ability, it uses sensory\norgans on its tentacles to see, hear, smell, and feel its surroundings. It\ncan attack normally while using this ability, but it cannot move from its\ncurrent location. It can withdraw its tentacles as an action and reinject\nthem into the same plane (or a different plane) on its next turn.\nThe dismissal effect of a dispel evil or good spell causes an Abyssal\nharvester to withdraw a single tentacle if it fails its Charisma saving\nthrow. It cannot reinject that same tentacle into the same plane for one day.\nA banishment spell forces an Abyssal harvester to withdraw all of its\ntentacles if it fails its Wisdom saving throw. It cannot reinject any tentacles\nthat were banished into the same plane for one day."
     },
     {
-      "name": "Ernte",
-      "text": "Ein Ziel, das 4 Runden hintereinander festgehalten wurde,\nmuss einenDC 18Weisheits-Rettungswurf bestehen oder wird durch ein\nunsichtbares Ebenenportal (das sich um die Tentakel des Abyssal Harvester bildet)\nin dieselbe Ebene gezogen, in der sich der Abyssal Harvester gerade befindet. Ein\nGegner, der in dieselbe Ebene wie der Harvester gezogen wird, ist bei seiner Ankunft weiterhin festgehalten. Diese Fähigkeit kann nur eingesetzt werden, wenn sich der Abyssal Harvester\nauf seiner Abyssalebene befindet und seine Tentakel in die Ätherische Ebene, die Astralebene,\neine materielle Ebene oder die Neun Höllen ausstreckt."
+      "name": "Harvest",
+      "text": "A target that has been grappled for 4 consecutive rounds\nmust succeed on a DC 18 Wisdom saving throw or be drawn through an\ninvisible planar gate (created around the Abyssal harvester’s tentacles)\ninto the same plane where the Abyssal harvester currently resides. An\nopponent drawn into the same plane with the harvester is still grappled\nupon arrival. This ability can only be used when the Abyssal harvester is\non its Abyssal Plane and injects its tentacles into the Ethereal Plane, Astral\nPlane, a material plane, or the Nine Hells."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die Zauberfähigkeit des Abyssal-Erntearbeiters ist\nWeisheit (ZauberrettungswurfDC 17).\nEr kann die folgenden Zauber von Natur aus wirken, ohne dass dafür\nmaterielle Komponenten erforderlich sind:\nBeliebig oft: Ebenenwechsel (wirkt nur in der Astralebene, dem Abyss, den Neun Höllen\noder der Materiellen Ebene)"
+      "name": "Innate Spellcasting",
+      "text": "The Abyssal harvester’s spellcasting ability is\nWisdom (spell save DC 17).\nIt can innately cast the following spells, requiring no material\ncomponents:\nAt will: plane shift (functions in Astral Plane, the Abyss, the Nine Hells,\nor the Material Plane only)"
     },
     {
-      "name": "Scharfes Gehör und Geruchssinn",
-      "text": "Der Abyssal-Erntearbeiter hat einen Vorteil bei\nWeisheits- (Wahrnehmungs-)Proben, die auf Gehör oder Geruch beruhen."
+      "name": "Keen Hearing and Smell",
+      "text": "The Abyssal harvester has advantage on\nWisdom (Perception) checks that rely on hearing or smell."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Angriffe des Abyssal-Erntearbeiters sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The Abyssal harvester’s attacks are magical."
     },
     {
-      "name": "Tentakel",
-      "text": "Ein Abyssal-Erntearbeiter hat 4 Tentakel, von denen jeder  lang 20\nfeetist, eine RK von 20, 30 Trefferpunkte, Widerstand gegen Säure-, Kälte- und Feuerschaden\n, Immunität gegen Gift- und psychischen Schaden sowie dieselben Sinne wie\nder Abyssal-Erntearbeiter. Ein abgetrennter Tentakel fügt dem Abyssal-Erntearbeiter\nkeinen Schaden zu. Ein Tentakel kann nicht durch bloße Kraftanstrengung abgebrochen werden. Ein\nTentakel wächst innerhalb einer Woche nach."
+      "name": "Tentacles",
+      "text": "An Abyssal harvester has 4 tentacles, each of which is 20\nfeet long, has an AC of 20, 30 hit points, resistance to acid, cold, and fire\ndamage, immunity to poison and psychic damage, and the same senses as\nthe Abyssal harvester. A severed tentacle deals no damage to the Abyssal\nharvester. A tentacle cannot be broken by mere feats of strengths. A\ntentacle regrows in 1 week."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Abyssal Harvester führt vier Tentakelangriffe aus."
+      "text": "The Abyssal harvester makes four tentacle attacks."
     },
     {
-      "name": "Tentakel",
+      "name": "Tentacles",
       "type": "special",
-      "text": "Der Abyssal-Erntearbeiter führt mit seinen Tentakeln einen Angriff durch\nund wählt dabei eine der folgenden Optionen:\nSchwächender Schlag. Nahkampf-Waffenangriff: +14 zum Treffen, Reichweite 6 m., ein\nZiel. Treffer: 29 (6d6 + 8)\nSchlagschaden, und die maximalen Trefferpunkte des Ziels werden\num denselben Wert verringert. Das Ziel stirbt, wenn dadurch seine maximalen Trefferpunkte\nauf 0 sinken. Andernfalls hält die Verringerung so lange an, bis das Ziel eine lange Rast beendet hat."
+      "text": "The Abyssal harvester makes an attack with its tentacles\nusing one of the following options:\nDebilitating Slam. Melee Weapon Attack: +14 to hit, reach 20 ft., one\ntarget. Hit: 29 (6d6 + 8)\nbludgeoning damage and the target’s maximum hit points are reduced\nby an equal amount. The target dies if this reduces its maximum hit points\nto 0. Otherwise, the reduction lasts until the target finishes a long rest."
     },
     {
-      "name": "Greifer",
+      "name": "Grapple",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +14 zum Treffen, Reichweite20 ft: , ein Ziel. Treffer:\n29 (6d6 + 8) Bludgeoning-Schaden und das Ziel wird festgehalten (Befreiung:DC\n22 ). Eine festgehaltene Kreatur ist gefesselt. Ein Abyssal Harvester kann\npro verbleibendem Tentakel eine Kreatur der Größe „Riesig“ oder kleiner festhalten."
+      "text": "Melee Weapon Attack: +14 to hit, reach 20 ft., one target. Hit:\n29 (6d6 + 8) bludgeoning damage and the target is grappled (escape DC\n22). A grappled creature is restrained. An Abyssal harvester can grapple\none creature of Huge size or smaller for each tentacle it has remaining."
     },
     {
-      "name": "Einschnüren",
+      "name": "Constrict",
       "type": "special",
-      "text": "Jedes Wesen, das der Abyssal-Erntearbeiter gepackt hat, erleidet zu Beginn seines Zuges 22\n(4d6 + 8) Schlagschaden."
+      "text": "Each creature the Abyssal harvester has grappled takes 22\n(4d6 + 8) bludgeoning damage at the start of the harvester’s turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft.",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned, prone"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/abyssal-harvester"
 }

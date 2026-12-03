@@ -1,39 +1,46 @@
 {
   "name": "Orog",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 37,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr2",
-      "monster-manual",
-      "orc"
+      "monster-manual"
     ]
   },
-  "alignment": "chaotic evil",
-  "ac": 18,
+  "alignment": "neutral",
+  "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 42,
-    "formula": ""
+    "average": 67,
+    "formula": "9d8 + 27"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
-    "str": 18,
+    "str": 16,
     "dex": 12,
-    "con": 18,
-    "int": 12,
+    "con": 17,
+    "int": 9,
     "wis": 11,
-    "cha": 12
+    "cha": 9
   },
-  "skills": {
-    "Intimidation": 5,
-    "Survival": 2
-  },
+  "skills": {},
   "languages": [
-    "Common",
-    "Orc"
+    "Common"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -41,26 +48,30 @@
   },
   "traits": [
     {
-      "name": "Aggressive",
-      "text": "As a bonus action, the orog can move up to its speed toward a hostile creature that it can see."
+      "name": "Bloodied Frenzy",
+      "text": "While Bloodied, the berserker has Advantage on attack rolls and saving throws."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "type": "special",
-      "text": "The orog makes two greataxe attacks."
-    },
-    {
       "name": "Greataxe",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage."
-    },
-    {
-      "name": "Javelin",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 7 (1d6 + 4) piercing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 9 (1d12 + 3) Slashing damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Berserker",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Greataxe",
+    "Hide Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments",
+    "Individual"
+  ]
 }

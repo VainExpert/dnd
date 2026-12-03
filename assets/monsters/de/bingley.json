@@ -1,6 +1,6 @@
 {
   "name": "Bingley",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,11 +11,11 @@
       "halfling, shapechanger"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 12,
   "hp": {
     "average": 49,
-    "formula": ""
+    "formula": "9d6 + 18"
   },
   "speed": {
     "walk": 35
@@ -43,43 +43,50 @@
   },
   "traits": [
     {
-      "name": "Tapfer",
-      "text": "Bingley hat einen Vorteil bei Rettungswürfen\ngegen das Erschrecken."
+      "name": "Brave",
+      "text": "Bingley has advantage on saving throws\nagainst being frightened."
     },
     {
-      "name": "Die Wendigkeit der Halblinge",
-      "text": "Bingley kann sich durch\nden Platz einer mittelgroßen oder größeren Kreatur bewegen.\nScharfes Gehör und Geruchssinn. Bingley hat einen Vorteil bei\nWeisheits- (Wahrnehmungs-)Proben, die auf Gehör oder\nGeruch beruhen."
+      "name": "Halfling Nimbleness",
+      "text": "Bingley can move through\nthe space of a Medium or larger creature.\nKeen Hearing and Smell. Bingley has advantage on\nWisdom (Perception) checks that rely on hearing or\nsmell."
     },
     {
-      "name": "Glück",
-      "text": "Wenn Bingley bei einem Angriffswurf, einer\nFertigkeitsprobe oder einem Rettungswurf eine 1 würfelt, darf er den Würfel erneut werfen und\nmuss das neue Ergebnis verwenden."
+      "name": "Lucky",
+      "text": "When Bingley rolls a 1 on an attack roll, ability\ncheck, or saving throw, he can reroll the die and\nmust use the new roll."
     },
     {
-      "name": "Gestaltwandler",
-      "text": "Bingley kann seine Aktion nutzen, um sich\nin einen wolfsähnlichen Humanoiden oder in einen Wolf zu verwandeln,\noder zurück in seine wahre Gestalt, die humanoid ist. Seine\nWerte, mit Ausnahme seiner RK, sind in jeder\nGestalt identisch. Ausrüstung, die er trägt oder bei sich hat, wird nicht\nverwandelt. Er kehrt in seine wahre Gestalt zurück, wenn er stirbt."
+      "name": "Shapechanger",
+      "text": "Bingley can use its action to polymorph\ninto a wolf-humanoid hybrid or into a wolf,\nor back into his true form, which is humanoid. His\nstatistics, other than its AC, are the same in each\nform. Any equipment he is wearing or carrying isn’t\ntransformed. It reverts to its true form if it dies."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff (nur in humanoider oder hybrider Form)",
+      "name": "Multiattack (Humanoid or Hybrid Form Only)",
       "type": "special",
-      "text": "Bingley führt zwei Angriffe aus: zwei mit seinem Speer (in humanoider\nGestalt) oder einen mit seinem Biss und einen mit seinen\nKlauen (in hybrider Gestalt)."
+      "text": "Bingley makes two attacks: two with his spear (humanoid\nform) or one with his bite and one with his\nclaws (hybrid form)."
     },
     {
-      "name": "Biss (nur Wolfs- oder Mischform)",
+      "name": "Bite (Wolf or Hybrid Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffe\nAngriff: +4 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d8 + 2) Durchdringungsschaden. Ist das Ziel ein Humanoid,\nmuss es einenDC 12  Konstitutions-Rettungswurf bestehen\noder wird mit Werwolf-Lykanthropie verflucht."
+      "text": "Melee Weapon\nAttack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage. If the target is a humanoid, it\nmust succeed on a DC 12 Constitution saving throw\nor be cursed with werewolf lycanthropy."
     },
     {
-      "name": "Klauen (nur in der Hybridform)",
+      "name": "Claws (Hybrid Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , eine Kreatur. Treffer: 7 (2d4 + 2)\nSchadensart: Schnitt."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (2d4 + 2)\nslashing damage."
     },
     {
-      "name": "Speer (nur in humanoider Gestalt)",
+      "name": "Spear (Humanoid Form Only)",
       "type": "special",
-      "text": "Nahkampf oder Fernkampf\nWaffenangriff: +4 zum Treffen, Reichweite5 ft\n[ ] oder20/60\n[ ] Fuß, eine Kreatur. Treffer: 5 (1d6 + 2\n) Durchbohrungsschaden,\noder 6 (1d8 + 2\n) Durchbohrungsschaden, wenn die Waffe mit beiden\nHänden für einen Nahkampfangriff eingesetzt wird."
+      "text": "Melee or Ranged\nWeapon Attack: +4 to hit, reach 5 ft. or range 20/60\nft., one creature. Hit: 5 (1d6 + 2) piercing damage,\nor 6 (1d8 + 2) piercing damage if used with two\nhands to make a melee attack."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "in humanoid form, 13 in wolf or hybrid form",
+  "senses": "passive Perception 14",
+  "damage_immunities": [
+    "Bludgeoning, Piercing, And Slashing From Nonmagical Attacks That Aren’t Silvered"
+  ],
+  "speed_note": "25 ft., 35 ft. in wolf form",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bingley"
 }

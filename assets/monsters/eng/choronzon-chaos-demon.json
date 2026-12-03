@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 324,
-    "formula": ""
+    "formula": "24d10 + 192"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 28,
     "dex": 15,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 18000
   },
   "traits": [
     {
@@ -88,5 +91,17 @@
       "text": "The demon chooses what to summon and attempts a\nmagical summoning.\nA choronzon has a 50% chance of summoning 1d8 vrocks, 1d6 hezrous,\n1d4 glabrezus, 1d3 nalfeshnees, 1d2 mariliths, or one goristro.\nA summoned demon appears in an unoccupied space within 60 feet of\nits summoner, acts as an ally of its summoner, and can’t summon other\ndemons. It remains for 1 minute, until it or its summoner dies, or until its\nsummoner dismisses it as an action."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +14, Cha +10",
+  "senses": "darkvision 120 ft., passive Perception 18",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

@@ -15,9 +15,11 @@
   "ac": 8,
   "hp": {
     "average": 10,
-    "formula": ""
+    "formula": "3d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 10,
     "dex": 5,
@@ -42,15 +44,48 @@
     },
     {
       "name": "Putrid",
-      "text": "A creature that touches the zoblin or hits it\nwith a melee attack while within 5 feet of it takes 1\nnecrotic damage."
+      "text": "A creature that touches the zoblin or hits it\nwith a melee attack while within 5 feet of it takes 1\nnecrotic damage.",
+      "damage": [
+        {
+          "type": "necrotic",
+          "amount": 1,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5ft.,\none target. Hit: 2 (1d4) slashing damage."
+      "text": "Melee Weapon Attack: +2 to hit, reach 5ft.,\none target. Hit: 2 (1d4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

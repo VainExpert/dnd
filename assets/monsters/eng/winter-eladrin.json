@@ -15,9 +15,11 @@
   "ac": 19,
   "hp": {
     "average": 127,
-    "formula": ""
+    "formula": "17d8 + 51"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 10,
@@ -55,6 +57,29 @@
       "text": "Any non-eladrin creature that starts its turn within 60 feet of the eladrin must make a DC 13 Wisdom saving throw. On a failed save, the creature is charmed for 1 minute. While charmed in this way, the creature has disadvantage on ability checks and saving throws. The charmed creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to any eladrin's Sorrowful Presence for the next 24 hours.\nWhenever the eladrin deals damage to the charmed creature, it can repeat the saving throw, ending the effect on itself on a success."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Longsword",
+      "type": "special",
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d8) slashing damage, or 5 (1d10) slashing damage if used with two hands."
+    },
+    {
+      "name": "Longbow",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 4 (1d8) piercing damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 197,
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "reactions": [
+    {
+      "name": "Frigid Rebuke",
+      "text": "When the eladrin takes damage from a creature the eladrin can see within 60 feet of it, the eladrin can force that creature to succesed on a DC 16 Constitution saving throw or take 11 (2d10) cold damage."
+    }
+  ]
 }

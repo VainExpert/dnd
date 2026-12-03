@@ -1,0 +1,179 @@
+{
+  "id": "grave-domain",
+  "type": "subclass",
+  "name": "Grave Domain",
+  "original_name": "Grave Domain",
+  "rules_version": "2024",
+  "source": "Ravenloft: The Horrors Within",
+  "source_id": "RHW",
+  "source_url": "https://dnd2024.wikidot.com/cleric:grave-domain",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/cleric:grave-domain",
+    "https://5e.tools/data/class/class-cleric.json"
+  ],
+  "source_page": 19,
+  "summary": "Help allies who have fallen to zero Hit Points and use the boundary between life and death to weaken enemies.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Help allies who have fallen to zero Hit Points and use the boundary between life and death to weaken enemies."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Grave Domain"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Grave Domain Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Circle of Mortality"
+    },
+    {
+      "type": "paragraph",
+      "text": "Deal extra necrotic damage to wounded foes and maximize qualifying healing dice when you help a creature at zero HP."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Path to the Grave"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use Channel Divinity to curse a creature in range and expose it to further harm."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Sentinel at Death's Door"
+    },
+    {
+      "type": "paragraph",
+      "text": "React to reduce damage when you or a nearby Bloodied ally is hit."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 17: Divine Reaper"
+    }
+  ],
+  "class": "Cleric",
+  "class_id": "kleriker",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Grave Domain",
+        "Grave Domain Spells",
+        "Circle of Mortality",
+        "Path to the Grave"
+      ],
+      "feature_details": [
+        {
+          "name": "Grave Domain"
+        },
+        {
+          "name": "Grave Domain Spells",
+          "spells": [
+            "detect evil and good",
+            "false life",
+            "gentle repose",
+            "ray of enfeeblement",
+            "spare the dying",
+            "revivify",
+            "vampiric touch",
+            "blight",
+            "death ward",
+            "dispel evil and good",
+            "raise dead"
+          ]
+        },
+        {
+          "name": "Circle of Mortality",
+          "dice": [
+            "1d4",
+            "1d6",
+            "2d4"
+          ],
+          "spells": [
+            "spare the dying"
+          ],
+          "text": "Deal extra necrotic damage to wounded foes and maximize qualifying healing dice when you help a creature at zero HP."
+        },
+        {
+          "name": "Path to the Grave",
+          "text": "Use Channel Divinity to curse a creature in range and expose it to further harm."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Sentinel at Death's Door"
+      ],
+      "feature_details": [
+        {
+          "name": "Sentinel at Death's Door",
+          "text": "React to reduce damage when you or a nearby Bloodied ally is hit."
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Divine Reaper"
+      ],
+      "feature_details": [
+        {
+          "name": "Divine Reaper",
+          "conditions": [
+            "incapacitated"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "detect evil and good",
+          "false life",
+          "gentle repose",
+          "ray of enfeeblement",
+          "spare the dying"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "revivify",
+          "vampiric touch"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "spells": [
+          "blight",
+          "death ward"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "dispel evil and good",
+          "raise dead"
+        ]
+      }
+    ]
+  }
+}

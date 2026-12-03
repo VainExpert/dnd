@@ -1,17 +1,48 @@
 {
   "id": "erwecken",
-  "name": "Erwecken",
+  "name": "Awaken",
   "level": 5,
-  "school": "Verwandlungsmagie",
-  "casting_time": "8 h",
-  "range": "Berührung",
-  "components": "V, G, M (Achat im Wert von mind. 1.000 GM)",
-  "duration": "Unmittelbar",
+  "school": "Transmutation",
+  "casting_time": "8 hours",
+  "range": "Touch",
+  "components": "V, S, M (an agate worth 1,000+ GP, which the spell consumes)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Druide"
+    "Bard",
+    "Druid"
   ],
-  "text": "Du zeichnest während der Wirkungszeit magische Pfade in den Achat und berührst anschließend ein höchstens riesiges Tier oder eine Pflanze.\nDas Ziel darf höchstens einen INT-Wert von 3 haben, es erhält einen INT-Wert von 10 und kann eine dir bekannte Sprache sprechen.\nEine Pflanze kann Wurzeln, Ranken und ähnliches bewegen und erhält Sinne wie ein Mensch.\nDas erweckte Ziel ist 30 Tage lang von dir bezaubert. Der Zauber endet, wenn du oder ein Begleiter ihm Schaden zufügen.\nDie Gesinnung nach Ende der Bezauberung ergibt sich aus der Behandlung, während das Ziel bezaubert war."
+  "text": "You spend the casting time tracing magical pathways within a precious gemstone, and then touch the target. The target must be either a Beast or Plant creature with an Intelligence of 3 or less or a natural plant that isn't a creature. The target gains an Intelligence of 10 and the ability to speak one language you know. If the target is a natural plant, it becomes a Plant creature and gains the ability to move its limbs, roots, vines, creepers, and so forth, and it gains senses similar to a human's. The DM chooses statistics appropriate for the awakened Plant, such as the statistics for the Awakened Shrub or Awakened Tree in the Monster Manual.\n\nThe awakened target has the Charmed condition for 30 days or until you or your allies deal damage to it. When that condition ends, the awakened creature chooses its attitude toward you.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 244,
+  "aliases": [
+    "Erwecken"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "charmed",
+      "operation": "apply",
+      "text": "The awakened target has the Charmed condition for 30 days or until you or your allies deal damage to it.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "condition",
+    "condition-charmed"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "condition",
+    "condition-charmed"
+  ]
 }

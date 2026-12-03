@@ -1,16 +1,80 @@
 {
   "id": "dornenwand",
-  "name": "Dornenwand",
+  "name": "Wall of Thorns",
   "level": 6,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G, M (Handvoll Dornen)",
-  "duration": "Konzentration, bis zu 10 min",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S, M (a handful of thorns)",
+  "duration": "Concentration, up to 10 minutes",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide"
+    "Druid"
   ],
-  "text": "Du erschaffst eine Wand aus dornigen Büschen.\nSie erscheint auf einer Oberfläche in Reichweite und bleibt für die Wirkungsdauer bestehen. Die Wand kann bis zu 18 m lang, 3 m hoch und 1,5 m dick sein, als Ring max. 6 m Durchmesser, 6 m hoch und 1,5 m dick. Die Wand blockiert Sichtlinien.\nJede Kreatur im Bereich der Wand bei Erscheinen muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 7W8 Stichschaden, sonst die Hälfte\nEine Kreatur kann die Dornen durchdringen muss aber pro 1,5 m in der Wand 3 m ihrer Geschwindigkeit aufbringen. Zudem muss eine Kreatur, die die Wand zum ersten Mal betritt oder den Zug darin beendet, einen DEX-Rettungswurf gegen den Schaden machen.\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Schaden"
+  "text": "You create a wall of tangled brush bristling with needle-sharp thorns. The wall appears within range on a solid surface and lasts for the duration. You choose to make the wall up to 60 feet long, 10 feet high, and 5 feet thick or a circle that has a 20-foot diameter and is up to 20 feet high and 5 feet thick. The wall blocks line of sight.\n\nWhen the wall appears, each creature in its area makes a Dexterity saving throw, taking 7d8 Piercing damage on a failed save or half as much damage on a successful one.\n\nA creature can move through the wall, albeit slowly and painfully. For every 1 foot a creature moves through the wall, it must spend 4 feet of movement. Furthermore, the first time a creature enters a space in the wall on a turn or ends its turn there, the creature makes a Dexterity saving throw, taking 7d8 Slashing damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn.\n\nUsing a Higher-Level Spell Slot. Both types of damage increase by 7d8 for each spell slot level above 6.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 339,
+  "aliases": [
+    "Dornenwand"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "piercing",
+      "dice": "7d8",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "When the wall appears, each creature in its area makes a Dexterity saving throw, taking 7d8 Piercing damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    },
+    {
+      "type": "slashing",
+      "dice": "7d8",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "Furthermore, the first time a creature enters a space in the wall on a turn or ends its turn there, the creature makes a Dexterity saving throw, taking 7d8 Slashing damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. Both types of damage increase by 7d8 for each spell slot level above 6.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-piercing",
+    "damage-slashing",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-piercing",
+    "damage-slashing",
+    "scaling"
+  ]
 }

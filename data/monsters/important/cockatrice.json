@@ -1,5 +1,9 @@
 {
   "name": "Cockatrice",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 75,
   "size": "Small",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 27,
-    "formula": ""
+    "average": 22,
+    "formula": "5d6 + 5"
   },
   "speed": {
+    "walk": 20,
     "fly": 40
   },
   "abilities": {
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 11",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -37,10 +47,38 @@
   "traits": [],
   "actions": [
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) piercing damage, and the target must succeed on a DC 11 Constitution saving throw against being magically petrified. On a failed save, the creature begins to turn to stone and is restrained. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is petrified for 24 hours."
+      "name": "Petrifying Bite",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Piercing damage. If the target is a creature, it is subjected to the following effect. Constitution Saving Throw: DC 11. Failure: The target has the Restrained condition. The target repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Failure: The target has the Petrified condition, instead of the Restrained condition, for 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 11,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "condition_immunities": [
+    "petrified"
+  ],
+  "habitat": [
+    "Grassland"
+  ]
 }

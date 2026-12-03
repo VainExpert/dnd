@@ -1,25 +1,36 @@
 {
   "name": "Priest",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 248,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr2",
       "monster-manual",
-      "any race"
+      "cleric"
     ]
   },
-  "alignment": "any alignment",
+  "alignment": "neutral",
   "ac": 13,
-  "hp": {
-    "average": 27,
-    "formula": ""
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 38,
+    "formula": "7d8 + 7"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
-    "str": 10,
+    "str": 16,
     "dex": 10,
     "con": 12,
     "int": 13,
@@ -28,33 +39,100 @@
   },
   "skills": {
     "Medicine": 7,
-    "Persuasion": 3,
-    "Religion": 4
+    "Perception": 5,
+    "Religion": 5
   },
   "languages": [
-    "any two languages"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 15",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
+  "traits": [],
+  "actions": [
     {
-      "name": "Divine Eminence",
-      "text": "As a bonus action, the priest can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If the priest expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st."
+      "name": "Multiattack",
+      "text": "The priest makes two attacks, using Mace or Radiant Flame in any combination."
+    },
+    {
+      "name": "Mace",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage plus 5 (2d4) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Radiant Flame",
+      "text": "Ranged Attack Roll: +5, range 60 ft. Hit: 11 (2d10) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "2d10",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The priest is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). The priest has the following cleric spells prepared:\n\n* Cantrips (at will): <i>light, sacred flame, thaumaturgy</i>\n\n* 1st level (4 slots): <i>cure wounds, guiding bolt, sanctuary</i>\n\n* 2nd level (3 slots): <i>lesser restoration, spiritual weapon</i>\n\n* 3rd level (2 slots): <i>dispel magic, spirit guardians</i>"
+      "text": "The priest casts one of the following spells, using Wisdom as the spellcasting ability:\n\nAt Will: Light, Thaumaturgy\n\n1/Day: Spirit Guardians"
     }
   ],
-  "actions": [
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "bonus_actions": [
     {
-      "name": "Mace",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage."
+      "name": "Divine Aid (3/Day)",
+      "text": "The priest casts Bless, Dispel Magic, Healing Word, or Lesser Restoration, using the same spellcasting ability as Spellcasting."
     }
   ],
-  "source": "creature"
+  "gear": [
+    "Chain Shirt",
+    "Holy Symbol",
+    "Mace"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Individual",
+    "Relics"
+  ]
 }

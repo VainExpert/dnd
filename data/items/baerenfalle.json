@@ -1,17 +1,17 @@
 {
   "id": "baerenfalle",
-  "type": "Gegenstand",
-  "name": "Bärenfalle",
+  "type": "Item",
+  "name": "Hunting Trap",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Reittierhändler",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Mount Dealer",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "Gegenstand",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,13 +40,41 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Die Falle kann mit einer Aktion, mit einer schweren Kette an ein unbewegliches Objekt fixiert, gesetzt werden. Die Falle schließt sich wenn eine Kreatur die Falle betritt. Die Kreatur muss einen DEX-Rettungswurf machen oder nimmt 1W4 Stichschaden und kann sich nicht bewegen bis zum Start seiner nächsten Runde. Danach ist die Bewegung durch die Kette limitiert (typisch 1 m). Eine Kreatur muss einen Athletik-Wurf (SG 13) machen um sich oder eine andere Kreatur zu befreien. Jeder Fehlschlag macht weitere 1 Stichschaden zur gefangenen Kreatur.",
+  "text": "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature.",
   "tags": [
-    "abenteuer",
-    "fessel",
-    "kampf",
-    "stich",
-    "nahkampf",
-    "nützlich"
+    "adventuring-gear",
+    "save-dex",
+    "adventuring",
+    "Crafts",
+    "combat",
+    "piercing",
+    "melee",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 226,
+  "aliases": [
+    "Bärenfalle"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 13,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "ability": "str",
+      "skill": "athletics",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear",
+    "save-dex"
   ]
 }

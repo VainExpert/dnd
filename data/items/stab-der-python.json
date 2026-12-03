@@ -1,24 +1,24 @@
 {
   "id": "stab-der-python",
   "type": "item",
-  "name": "Stab der Python",
+  "name": "Staff of the Python",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Schreiner",
-    "Juwelier"
+    "Carpenter",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "staff",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "durch einen Druide, Hexenmeister oder Kleriker",
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -26,9 +26,19 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -42,13 +52,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Du kannst als Aktion das Befehlswort dieses Stabs aussprechen und ihn im Abstand von bis zu 3 m von dir auf den Boden werfen. Der Stab wird zu einer Riesenwürgeschlange unter deiner Kontrolle, die ihre eigene Initiative würfelt. Wenn du eine Bonus Aktion verwendest, um das Befehlswort erneut auszusprechen, verwandelst du den Stab wieder in seine normale Gestalt zurück Er erscheint in dem Bereich, den vorher die Schlange besetzt hatte. Du kannst der Schlange in deinem Zug mentale Befehle erteilen, wenn sie sich im Abstand von bis zu 18 m von dir befindet und du nicht kampfunfähig bist. Du entscheidest über die Aktion der Schlange und ihre Bewegung in ihrem nächsten Zug. Alternativ kannst du einen allgemeinen Befehl erteilen und sie beispielsweise deine Feinde angreifen oder einen Ort bewachen lassen. Wenn die TP der Schlange auf 0 sinken, stirbt sie und verwandelt sich wieder in ihre Stabgestalt Der Stab zerbricht dann und wird zerstört. Wenn die Schlange wieder zu einem Stab wird, bevor sie all ihre TP verliert, erhält sie alle TP zurück.",
+  "text": "As a Magic action, you can throw this staff so that it lands in an unoccupied space within 10 feet of you, causing the staff to become a Giant Constrictor Snake in that space. The snake is under your control and shares your Initiative count, taking its turn immediately after yours.\n\nOn your turn, you can mentally command the snake (no action required) if it is within 60 feet of you and you don't have the Incapacitated condition. You decide what action the snake takes and where it moves during its turn, or you can issue it a general command, such as to attack your enemies or guard a location. Absent commands from you, the snake defends itself.\n\nAs a Bonus Action, you can command the snake to revert to staff form in its current space, and you can't use the staff's property again for 1 hour. If the snake is reduced to 0 Hit Points, it dies and reverts to its staff form; the staff then shatters and is destroyed. If the snake reverts to staff form before losing all its Hit Points, it regains all of them.",
   "tags": [
-    "magisch",
-    "stab",
-    "befehlswort",
-    "beschwörung",
-    "riesenwürgeschlange",
-    "aktion"
+    "staff",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "versatile",
+    "damage-bludgeoning",
+    "magic",
+    "Command word",
+    "conjuration",
+    "Giant snake",
+    "action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 311,
+  "aliases": [
+    "Stab der Python"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "versatile",
+    "damage-bludgeoning"
   ]
 }

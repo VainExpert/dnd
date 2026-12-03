@@ -1,18 +1,95 @@
 {
   "id": "eismesser",
-  "name": "Eismesser",
+  "name": "Ice Knife",
   "level": 1,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m (1,5 m Sphäre)",
-  "components": "G, M (Wassertropfen oder Stück Eis)",
-  "duration": "Unmittelbar",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "S, M (a drop of water or a piece of ice)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Zauberer",
-    "Magier"
+    "Druid",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du schleuderst einen Eissplitter gegen eine Kreatur in Reichweite.\nDu machst einen Fernkampf-Zauberangriff gegen das Ziel.\nBei Treffer: 1W10 Stichschaden\nDer Splitter explodiert, egal ob du getroffen hast, und lässt das Ziel und jede Kreatur in 1,5 m Radius vom Ziel aus einen DEX-Rettungswurf machen.\nBei Fehlschlag: 2W6 Kälteschaden\n\nAuf höheren Level gewirkt: pro Level 1W6 mehr Kälteschaden"
+  "text": "You create a shard of ice and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Piercing damage. Hit or miss, the shard then explodes. The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 2d6 Cold damage.\n\nUsing a Higher-Level Spell Slot. The Cold damage increases by 1d6 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 287,
+  "aliases": [
+    "Eismesser"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    },
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "piercing",
+      "dice": "1d10",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d10 Piercing damage.",
+      "inferred_from_text": true
+    },
+    {
+      "type": "cold",
+      "dice": "2d6",
+      "timing": "failed-save",
+      "text": "The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 2d6 Cold damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "damage_type": "cold",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The Cold damage increases by 1d6 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-piercing",
+    "damage-cold",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-piercing",
+    "damage-cold",
+    "scaling"
+  ]
 }

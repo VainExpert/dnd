@@ -1,19 +1,92 @@
 {
   "id": "fliegende-karten",
-  "name": "Fliegende Karten",
+  "name": "Spray of Cards",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (4,5 m Kegel)",
-  "components": "V, G, M (Karten-Blatt)",
-  "duration": "Unmittelbar",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "Self (15-foot Cone)",
+  "components": "V, S, M (a deck of cards)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du wirfst einen 4,5 m Kegel an spektralen Karten.\nJede Kreatur in dem Bereich muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 2W10 Energieschaden und es wird blind bis zum Ende seines nächsten Zuges.\nBei Erfolg: nur die Hälfte des Schadens und nicht blind.\n\nAuf höheren Level gewirkt: pro Level 1W10 mehr Energieschaden"
+  "text": "You spray a 15-foot cone of spectral cards. Each creature in that area must make a Dexterity saving throw. On a failed save, a creature takes 2d10 force damage and has the blinded condition until the end of its next turn. On a successful save, a creature takes half as much damage only.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 2d10 for each slot level above 2nd.",
+  "source": "BMT",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-bmt.json",
+  "source_page_number": 50,
+  "aliases": [
+    "Fliegende Karten"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "2d10",
+      "timing": "failed-save",
+      "text": "On a failed save, a creature takes 2d10 force damage and has the blinded condition until the end of its next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "blinded",
+      "operation": "apply",
+      "text": "On a failed save, a creature takes 2d10 force damage and has the blinded condition until the end of its next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "2d10"
+      },
+      "base_level": 2,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 2d10 for each slot level above 2nd.",
+      "inferred_from_text": true,
+      "verification_required": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-force",
+    "condition",
+    "condition-blinded",
+    "scaling",
+    "area",
+    "area-cone"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-force",
+    "condition",
+    "condition-blinded",
+    "scaling",
+    "area",
+    "area-cone"
+  ]
 }

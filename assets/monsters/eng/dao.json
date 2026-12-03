@@ -1,5 +1,9 @@
 {
   "name": "Dao",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 89,
   "size": "Large",
   "type": {
     "type": "elemental",
@@ -7,16 +11,22 @@
       "large",
       "elemental",
       "cr11",
-      "monster-manual"
+      "monster-manual",
+      "genie"
     ]
   },
-  "alignment": "neutral evil",
+  "alignment": "neutral",
   "ac": 18,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 187,
-    "formula": ""
+    "average": 200,
+    "formula": "16d10 + 112"
   },
   "speed": {
+    "walk": 30,
     "burrow": 30,
     "fly": 30
   },
@@ -26,14 +36,16 @@
     "con": 24,
     "int": 12,
     "wis": 13,
-    "cha": 14
+    "cha": 18
   },
   "skills": {},
   "languages": [
-    "Terran"
+    "Primordial (Terran)"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 11",
   "challenge": {
     "cr": "11",
+    "xp": 7200,
     "proficiency_bonus": 4
   },
   "traits": [
@@ -42,46 +54,49 @@
       "text": "The dao can burrow through nonmagical, unworked earth and stone. While doing so, the dao doesn't disturb the material it moves through."
     },
     {
-      "name": "Elemental Demise",
-      "text": "If the dao dies, its body disintegrates into crystalline powder, leaving behind only equipment the dao was wearing or carrying."
+      "name": "Elemental Restoration",
+      "text": "If the dao dies outside the Elemental Plane of Earth, its body dissolves into dirt, and it gains a new body in 1d4 days, reviving with all its Hit Points somewhere on the Plane of Earth."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The dao's innate spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* At will: detect evil and good, detect magic, stone shape</i>\n\n* 3/day each: <i>passwall, move earth, tongues</i>\n\n* 1/day each: <i>conjure elemental </i>(earth elemental only)<i>, gaseous form, invisibility, phantasmal killer, plane shift, wall of stone</i>"
-    },
-    {
-      "name": "Sure-Footed",
-      "text": "The dao has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
-    },
-    {
-      "name": "Variant: Genie Powers",
-      "text": "Genies have a variety of magical capabilities, including spells. A few have even greater powers that allow them to alter their appearance or the nature of reality."
-    },
-    {
-      "name": "Disguises",
-      "text": "Some genies can veil themselves in illusion to pass as other similarly shaped creatures. Such genies can innately cast the disguise self spell at will, often with a longer duration than is normal for that spell. Mightier genies can cast the true polymorph spell one to three times per day, possibly with a longer duration than normal. Such genies can change only their own shape, but a rare few can use the spell on other creatures and objects as well."
+      "name": "Magic Resistance",
+      "text": "The dao has Advantage on saving throws against spells and other magical effects."
     },
     {
       "name": "Wishes",
-      "text": "The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year). and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.\n\nTo be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the wish spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+      "text": "The dao has a 30 percent chance of knowing the Wish spell. If the dao knows it, the dao can cast it only on behalf of a non-genie creature who communicates a wish in a way the dao can understand. If the dao casts the spell for the creature, the dao suffers none of the spell's stress. Once the dao has cast it three times, the dao can't do so again for 365 days."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The Dao makes two fist attacks or two maul attacks."
+      "text": "The dao makes three Earthen Maul attacks or two Earth Burst attacks."
     },
     {
-      "name": "Fist",
-      "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 15 (2d8 + 6) bludgeoning damage."
+      "name": "Earthen Maul",
+      "text": "Melee Attack Roll: +10, reach 5 ft. Hit: 20 (4d6 + 6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
     },
     {
-      "name": "Maul",
-      "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 20 (4d6 + 6) bludgeoning damage. If the target is a Huge or smaller creature, it must succeed on a DC 18 Strength check or be knocked prone."
+      "name": "Earth Burst",
+      "text": "Ranged Attack Roll: +10, range 120 ft. Hit: 15 (2d8 + 6) Bludgeoning damage. Hit or Miss: Earth explodes from the target's space, creating the following effect. Dexterity Saving Throw: DC 16, each creature in a 10-foot Emanation originating from and including the target. Failure: 10 (3d6) Thunder damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The dao casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 16):\n\nAt Will: Detect Evil and Good, Detect Magic, Stone Shape\n\n1/Day Each: Gaseous Form, Invisibility, Move Earth, Passwall, Plane Shift, Tongues, Wall of Stone"
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "saving_throws": {
+    "dex": 5,
+    "wis": 5
+  },
+  "condition_immunities": [
+    "petrified"
+  ],
+  "habitat": [
+    "Planar, Earth",
+    "Underdark"
+  ],
+  "treasure": [
+    "Implements"
+  ]
 }

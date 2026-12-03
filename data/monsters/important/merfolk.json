@@ -1,23 +1,31 @@
 {
   "name": "Merfolk",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 209,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "elemental",
     "tags": [
       "medium",
-      "humanoid",
+      "elemental",
       "cr1/8",
-      "monster-manual",
-      "merfolk"
+      "monster-manual"
     ]
   },
   "alignment": "neutral",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
   "speed": {
+    "walk": 10,
     "swim": 40
   },
   "abilities": {
@@ -25,16 +33,15 @@
     "dex": 13,
     "con": 12,
     "int": 11,
-    "wis": 11,
+    "wis": 14,
     "cha": 12
   },
-  "skills": {
-    "Perception": 2
-  },
+  "skills": {},
   "languages": [
-    "Aquan",
-    "Common"
+    "Common",
+    "Primordial (Aquan)"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -48,10 +55,44 @@
   ],
   "actions": [
     {
-      "name": "Spear",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d6) piercing damage, or 4 (1d8) piercing damage if used with two hands to make a melee attack."
+      "name": "Ocean Spear",
+      "text": "Melee or Ranged Attack Roll: +2, reach 5 ft. or range 20/60 ft. Hit: 3 (1d6) Piercing damage plus 2 (1d4) Cold damage. If the target is a creature, its Speed decreases by 10 feet until the end of its next turn. Hit or Miss: The spear magically returns to the merfolk's hand immediately after a ranged attack.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Merfolk Skirmisher",
+  "habitat": [
+    "Coastal",
+    "Underwater"
+  ],
+  "treasure": [
+    "Individual"
+  ],
+  "aliases": [
+    "Merfolk Skirmisher"
+  ]
 }

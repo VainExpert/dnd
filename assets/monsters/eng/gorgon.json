@@ -1,22 +1,32 @@
 {
   "name": "Gorgon",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 148,
   "size": "Large",
   "type": {
-    "type": "monstrosity",
+    "type": "construct",
     "tags": [
       "large",
-      "monstrosity",
+      "construct",
       "cr5",
       "monster-manual"
     ]
   },
   "alignment": "unaligned",
   "ac": 19,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 114,
-    "formula": ""
+    "formula": "12d10 + 48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 20,
     "dex": 11,
@@ -26,35 +36,42 @@
     "cha": 7
   },
   "skills": {
-    "Perception": 4
+    "Perception": 7
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 17",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Trampling Charge",
-      "text": "If the gorgon moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 16 Strength saving throw or be knocked prone. If the target is prone, the gorgon can make one attack with its hooves against it as a bonus action."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Gore",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 18 (2d12 + 5) piercing damage."
+      "text": "Melee Attack Roll: +8, reach 5 ft. Hit: 18 (2d12 + 5) Piercing damage. If the target is a Large or smaller creature and the gorgon moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition."
     },
     {
-      "name": "Hooves",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 16 (2d10 + 5) bludgeoning damage."
-    },
-    {
-      "name": "Petrifying Breath (Recharge 5-6)",
-      "type": "special",
-      "text": "The gorgon exhales petrifying gas in a 30-foot cone. Each creature in that area must succeed on a DC 13 Constitution saving throw. On a failed save, a target begins to turn to stone and is restrained. The restrained target must repeat the saving throw at the end of its next turn. On a success, the effect ends on the target. On a failure, the target is petrified until freed by the greater restoration spell or other magic."
+      "name": "Petrifying Breath (Recharge 5–6)",
+      "text": "Constitution Saving Throw: DC 15, each creature in a 30-foot Cone. Failure: The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Failure: The target has the Petrified condition instead of the Restrained condition."
     }
   ],
-  "source": "creature"
+  "condition_immunities": [
+    "exhaustion",
+    "petrified"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Trample",
+      "text": "Dexterity Saving Throw: DC 16, one creature within 5 feet that has the Prone condition. Failure: 16 (2d10 + 5) Bludgeoning damage. Success: Half damage."
+    }
+  ],
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Hill"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

@@ -1,23 +1,33 @@
 {
   "name": "Gladiator",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 139,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr5",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
+  "alignment": "neutral",
   "ac": 16,
+  "initiative": {
+    "bonus": 5,
+    "score": 15
+  },
   "hp": {
     "average": 112,
-    "formula": ""
+    "formula": "15d8 + 45"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 15,
@@ -28,41 +38,58 @@
   },
   "skills": {
     "Athletics": 10,
-    "Intimidation": 5
+    "Performance": 5
   },
   "languages": [
-    "any one language (usually Common)"
+    "Common"
   ],
+  "senses": "Passive Perception 11",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Brave",
-      "text": "The gladiator has advantage on saving throws against being frightened."
-    },
-    {
-      "name": "Brute",
-      "text": "A melee weapon deals one extra die of its damage when the gladiator hits with it (included in the attack)."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The gladiator makes three melee attacks or two ranged attacks."
+      "text": "The gladiator makes three Spear attacks. It can replace one attack with a use of Shield Bash."
     },
     {
       "name": "Spear",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. and range 20/60 ft., one target. Hit: 11 (2d6 + 4) piercing damage, or 13 (2d8 + 4) piercing damage if used with two hands to make a melee attack."
+      "text": "Melee or Ranged Attack Roll: +7, reach 5 ft. or range 20/60 ft. Hit: 11 (2d6 + 4) Piercing damage."
     },
     {
       "name": "Shield Bash",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 9 (2d4 + 4) bludgeoning damage. If the target is a Medium or smaller creature, it must succeed on a DC 15 Strength saving throw or be knocked prone."
+      "text": "Strength Saving Throw: DC 15, one creature within 5 feet that the gladiator can see. Failure: 9 (2d4 + 4) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition."
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "saving_throws": {
+    "str": 7,
+    "dex": 5,
+    "con": 6,
+    "wis": 4
+  },
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "Trigger: The gladiator is hit by a melee attack roll while holding a weapon. Response: The gladiator adds 3 to its AC against that attack, possibly causing it to miss."
+    }
+  ],
+  "gear": [
+    "Shield",
+    "Spear ×3",
+    "Studded Leather Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments",
+    "Individual"
+  ]
 }

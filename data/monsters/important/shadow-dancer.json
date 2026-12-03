@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 71,
-    "formula": ""
+    "formula": "13d8 + 13"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 16,
@@ -48,6 +50,63 @@
       "text": "As a bonus action, the shadow dancer can teleport up to 30 feet to an unoccupied space it can see. Both the space it teleports from and the space it teleports to must be in dim light or darkness. The shadow dancer can use this ability between the weapon attacks of another action it takes."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The shadow dancer makes three spiked chain attacks."
+    },
+    {
+      "name": "Spiked Chain",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 10 (2d6 + 3) piercing damage, and the target must succeed on a DC 14 Dexterity saving throw or suffer one additional effect of the shadow dancer's choice:\n* The target is grappled (escape DC 14) if it is a Medium or smaller creature. Until the grapple ends, the target is restrained, and the shadow dancer can't grapple another target.\n* The target is knocked prone.\n* The target takes 22 (4d10) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "4d10",
+          "average": 22,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 225,
+  "ac_note": "studded leather",
+  "saving_throws": "Dex +6, Cha +4",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "condition_immunities": [
+    "charmed, exhaustion"
+  ],
+  "damage_resistances": [
+    "necrotic"
+  ]
 }

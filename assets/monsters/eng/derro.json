@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d6 + 3"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -48,6 +50,20 @@
       "text": "While in sunlight, the derro has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Hooked Spear",
+      "type": "special",
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) piercing damage. If the target is Medium or smaller, the derro can choose to deal no damage and knock it prone."
+    },
+    {
+      "name": "Light Crossbow",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 158,
+  "ac_note": "leather armor",
+  "senses": "darkvision 120 ft., passive Perception 7"
 }

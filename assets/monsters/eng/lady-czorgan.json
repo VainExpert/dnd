@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 97,
-    "formula": ""
+    "formula": "13d8 + 39"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 10,
@@ -32,7 +34,8 @@
   ],
   "challenge": {
     "cr": "12",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 8400
   },
   "traits": [
     {
@@ -65,5 +68,14 @@
       "text": "Lady Czorgan points\nat a location she can see within 60 feet of her and corruption explodes\nfrom the ground at that point. Each\ncreature in a 20-foot-radius sphere centered on\nthat point must make a DC 15 Constitution saving\nthrow. The corrupted ground spreads around\ncorners. A creature takes 52 (15d6) necrotic\ndamage on a failed save, or half as much damage\non a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "saving_throws": "Dex +5, Wis +6, Cha +7",
+  "senses": "darkvision 120 ft., passive Perception 11",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, frightened, poisoned"
+  ]
 }

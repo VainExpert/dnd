@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 14,
-    "formula": ""
+    "formula": "4d6"
   },
   "speed": {
+    "walk": 15,
     "fly": 30
   },
   "abilities": {
@@ -50,8 +51,33 @@
     {
       "name": "Sting",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5ft.,\none target. Hit: 1 piercing damage plus 4 (1d8)\npoison damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5ft.,\none target. Hit: 1 piercing damage plus 4 (1d8)\npoison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 10"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Azza Gremlin",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "fey",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "2d6"
   },
   "speed": {
+    "walk": 10,
     "fly": 40
   },
   "abilities": {
@@ -39,16 +40,28 @@
   },
   "traits": [
     {
-      "name": "Ansteckender Blitz",
-      "text": "Eine Kreatur, die den Azza-Gremlin berührt oder ihn mit einer Nahkampfangriff mit einer Metallwaffe trifft, wird von einem Blitz getroffen. Die Kreatur muss einenDC 10Konstitutions-Rettungswurf bestehen, sonst zieht sie 1 Minute lang Blitze an. Während dieser Zeit haben Angriffe, die Blitzschaden verursachen, Vorteil gegen diese Kreatur; die Kreatur hat Nachteil bei Rettungswürfen gegen Blitzschaden und Blitzeffekte; und wenn die Kreatur Blitzschaden erleidet, ist sie bis zum Ende ihres nächsten Zuges gelähmt. Eine betroffene Kreatur wiederholt den Rettungswurf am Ende jedes ihrer Züge und beendet den Effekt auf sich selbst bei einem Erfolg."
+      "name": "Contagious Lightning",
+      "text": "A creature that touches the azza gremlin or hits it with a melee attack using a metal weapon receives a discharge of lightning. The creature must succeed on a DC 10 Constitution saving throw or attract lightning for 1 minute. For the duration, attacks that cause lightning damage have advantage against this creature, the creature has disadvantage on saving throws against lightning damage and lightning effects, and if the creature takes lightning damage, it is paralyzed until the end of its next turn. An affected creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success."
     }
   ],
   "actions": [
     {
-      "name": "Blitzschlag",
+      "name": "Lightning Jolt",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampf-Zauberangriff: +6 auf den Trefferwurf, Reichweite 1,5 m. oder Reichweite 9 m., eine Kreatur. Treffer: 3 (1d6) Blitzschaden, und das Ziel wird von „Ansteckender Blitz“ getroffen."
+      "text": "Melee or Ranged Spell Attack: +6 to hit, reach 5 ft. or range 30 ft., one creature. Hit: 3 (1d6) lightning damage, and the target is affected by Contagious Lightning."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 120 ft., passive Perception 11",
+  "damage_immunities": [
+    "lightning, thunder"
+  ],
+  "speed_note": "10 ft., fly 40 ft. (hover)",
+  "reactions": [
+    {
+      "name": "Ride the Bolt",
+      "text": "The azza gremlin can travel instantly along any bolt of lightning. When it is within 5 feet of a lightning effect, the azza can teleport to any unoccupied space inside or within 5 feet of that lightning effect."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/azza-gremlin"
 }

@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 87,
-    "formula": ""
+    "formula": "25d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 7,
     "dex": 18,
@@ -71,5 +73,12 @@
       "text": "The firegeist may ignite a target when making a slam attack. The target must immediately succeed at a DC 13 Dexterity saving throw or catch fire, taking an additional 5 (1d10) fire damage at the beginning of its next turn. Until someone takes an action to douse the fire, the creature takes 5 (1d10) fire damage at the start of each of its turns."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ]
 }

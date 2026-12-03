@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 225,
-    "formula": ""
+    "formula": "18d12 + 108"
   },
   "speed": {
+    "walk": 0,
     "fly": 60
   },
   "abilities": {
@@ -63,5 +64,17 @@
       "text": "The slow storm exhales its electrical power in a 30-foot cone. Targets in the area of effect take 54 (12d8) lightning damage, 1d4 Dexterity loss, and suffer bone wrack. A successful DC 18 Constitution saving throw halves the Dexterity loss and prevents the bone wrack."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +9, Con +11",
+  "senses": "blindsight 30 ft., darkvision 120 ft., passive Perception 13",
+  "damage_immunities": [
+    "lightning"
+  ],
+  "condition_immunities": [
+    "prone"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire"
+  ],
+  "speed_note": "0 ft., fly 60 ft. (hover)"
 }

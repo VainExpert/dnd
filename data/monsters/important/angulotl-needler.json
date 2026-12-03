@@ -1,6 +1,6 @@
 {
-  "name": "Angulotl-Nadelvogel",
-  "size": "Klein",
+  "name": "Angulotl Needler",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,10 @@
   "ac": 14,
   "hp": {
     "average": 54,
-    "formula": ""
+    "formula": "12d6 + 12"
   },
   "speed": {
+    "walk": 20,
     "climb": 20,
     "swim": 30
   },
@@ -40,33 +41,119 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Needler kann sowohl an der Luft als auch unter Wasser atmen."
+      "name": "Amphibious",
+      "text": "The needler can breathe air and water."
     },
     {
-      "name": "Scharfschütze",
-      "text": "Wenn der Needler mit einem Fernkampfangriff\nverfehlt, während er versteckt ist, bleibt er versteckt. Wenn der\nNeedler zudem einen Fernkampfangriff mit Vorteil ausführt und\ntrifft, verursacht der Angriff zusätzlich 3 (1d6) Schaden."
+      "name": "Sniper",
+      "text": "If the needler misses with a ranged weapon attack\nwhile they are hidden, they remain hidden. Additionally, if the\nneedler makes a ranged weapon attack with advantage and\nhits, the attack deals an extra 3 (1d6) damage.",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "1d6",
+          "average": 3,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "giftig",
-      "text": "Wenn eine Kreatur den Needler mit einem Nahkampfangriff trifft,\nwährend sie sich5 feetin seiner Nähe befindet, oder den Needler berührt,\nerleidet diese Kreatur 2 (1d4) Giftschaden."
+      "name": "Toxiferous",
+      "text": "When a creature hits the needler with a melee\nattack while within 5 feet of them or touches the needler,\nthat creature takes 2 (1d4) poison damage.",
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "1d4",
+          "average": 2,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Giftiges Kurzschwert",
+      "name": "Poison Shortsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite\n1,5 m, ein Ziel. Treffer: 7 (1d6 + 4) Durchdringungsschaden plus 7 (2d6)\nGiftschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach\n5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 7 (2d6)\npoison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Blasrohr",
+      "name": "Blowgun",
       "type": "special",
-      "text": "Fernkampfangriff: +6 auf den Treffer, Reichweite25/100  Fuß,\nein Ziel. Treffer: 1 Durchdringungsschaden, und das Ziel muss\neinenDC 15  Konstitutions-Rettungswurf bestehen oder wird\nfür 1 Minute vergiftet (der Rettungswurf endet am Ende des Zuges). Solange das Ziel auf diese Weise\nvergiftet ist, erleidet es zu Beginn\njedes seiner Züge 14 (4d6) Giftschaden."
+      "text": "Ranged Weapon Attack: +6 to hit, range 25/100 ft.,\none target. Hit: 1 piercing damage, and the target must succeed\non a DC 15 Constitution saving throw or be poisoned\nfor 1 minute (save ends at end of turn). While poisoned in this\nway, the target takes 14 (4d6) poison damage at the start of\neach of their turns.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 15,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "4d6",
+          "average": 14,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +6",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "poison"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Hop and Hide",
+      "text": "The needler jumps a number of feet up\nto their walking speed, then takes the Hide action."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/angulotl-needler",
+  "aliases": [
+    "Angulotl-Nadelvogel"
+  ]
 }

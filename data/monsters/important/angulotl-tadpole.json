@@ -1,6 +1,6 @@
 {
-  "name": "Angulotl-Kaulquappe",
-  "size": "Klein",
+  "name": "Angulotl Tadpole",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -18,6 +18,7 @@
     "formula": ""
   },
   "speed": {
+    "walk": 30,
     "climb": 30,
     "swim": 30
   },
@@ -40,28 +41,60 @@
   },
   "traits": [
     {
-      "name": "Säureausbruch",
-      "text": "Wenn die Lebenspunkte des Kaulquappchens auf 0 sinken,\nplatzt sein Körper und verspritzt Säure in die Umgebung. Jede Kreatur\nim Umkreis5 feetvon  um das Kaulquappchen erleidet 1 Säureschaden."
+      "name": "Acid Burst",
+      "text": "When the tadpole is reduced to 0 hit points,\ntheir body pops, spraying acid around them. Each creature\nwithin 5 feet of the tadpole takes 1 acid damage.",
+      "damage": [
+        {
+          "type": "acid",
+          "amount": 1,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Amphibisch",
-      "text": "Das Kaulquappe kann sowohl an der Luft als auch im Wasser atmen."
+      "name": "Amphibious",
+      "text": "The tadpole can breathe air and water."
     },
     {
-      "name": "Handlanger",
-      "text": "Erleidet das Kaulquappe Schaden durch einen Angriff oder als\nFolge eines misslungenen Rettungswurfs, sinken seine Trefferpunkte auf\n0. Erleidet das Kaulquappe Schaden durch einen anderen Effekt, stirbt es,\nwenn der Schaden seinem maximalen Trefferpunktwert entspricht oder diesen übersteigt;\nansonsten erleidet es keinen Schaden."
+      "name": "Minion",
+      "text": "If the tadpole takes damage from an attack or as the\nresult of a failed saving throw, their hit points are reduced to\n0. If the tadpole takes damage from another effect, they die\nif the damage equals or exceeds their hit point maximum;\notherwise they take no damage."
     },
     {
-      "name": "Giftige Haut",
-      "text": "Wenn eine Kreatur ihren Zug in der Nähe5 feet \nvon drei oder mehr Kaulquappen beginnt, muss sie einen\nKonstitutions-Rettungswurf bestehen, sonst ist sie bis zum Beginn\nihres nächsten Zuges vergiftet. Die Schwierigkeitsklasse für diesen Rettungswurf beträgt 10 plus\ndie Anzahl der Kaulquappen in5 feetder Nähe der Kreatur."
+      "name": "Noxious Skin",
+      "text": "When a creature starts their turn within 5 feet\nof three or more tadpoles, that creature must succeed on a\nConstitution saving throw or be poisoned until the start of\ntheir next turn. The DC for this saving throw equals 10 plus\nthe number of tadpoles within 5 feet of the creature."
     }
   ],
   "actions": [
     {
-      "name": "Biss (Gruppenangriff)",
+      "name": "Bite (Group Attack)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite\n1,5 m, ein Ziel. Treffer: 1 Durchschlagschaden."
+      "text": "Melee Weapon Attack: +3 to hit, reach\n5 ft., one target. Hit: 1 piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/angulotl-tadpole",
+  "aliases": [
+    "Angulotl-Kaulquappe"
+  ]
 }

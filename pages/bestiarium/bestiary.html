@@ -77,7 +77,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, mod, fmtSigned, normalizeMonster, renderRichText, renderRollExpressionHtml, renderEntityArtwork, setupCatalog } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, loadIndex, loadMany, mod, fmtSigned, normalizeMonster, monsterSizeLabels, renderRichText, renderRollExpressionHtml, renderEntityArtwork, setupCatalog } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -147,7 +147,7 @@
       const cr = m.challenge?.cr ?? "—";
       const pb = m.challenge?.proficiency_bonus != null ? fmtSigned(m.challenge.proficiency_bonus) : "—";
       const speed = formatSpeed(m.speed);
-      const typeLine = `${m.size ?? "—"} ${m.type?.type ?? "—"}, ${m.alignment ?? "—"}`;
+      const typeLine = `${monsterSizeLabels(m).join(" oder ") || "—"} ${m.type?.type ?? "—"}, ${m.alignment ?? "—"}`;
 
       const traits = (m.traits || []).slice(0, 2)
         .map(t => `<div class="mini"><b>${renderRichText(t.name, { inlineOnly: true })}:</b> ${renderRichText(t.text, { inlineOnly: true })}</div>`).join("");
@@ -262,7 +262,7 @@
 
       if (q && !hay.includes(q)) return false;
       if (cr && (m.challenge?.cr ?? "") !== cr) return false;
-      if (size && (m.size ?? "") !== size) return false;
+      if (size && !monsterSizeLabels(m).includes(size)) return false;
       if (type && (m.type?.type ?? "") !== type) return false;
       return true;
     }
@@ -287,7 +287,7 @@
         select.append(option);
       }
     }
-    fillOptions(sizeEl, monsters.map(m => m.size), (a, b) => sizeRank(a) - sizeRank(b) || alphabetical(a, b));
+    fillOptions(sizeEl, monsters.flatMap(monsterSizeLabels), (a, b) => sizeRank(a) - sizeRank(b) || alphabetical(a, b));
     fillOptions(typeEl, monsters.map(m => m.type?.type));
     fillOptions(crEl, monsters.map(m => m.challenge?.cr), (a, b) => challengeValue(a) - challengeValue(b) || alphabetical(a, b));
     if (window.DND_PUBLICATION) crEl.hidden = true;

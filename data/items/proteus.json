@@ -3,20 +3,20 @@
   "type": "item",
   "name": "Proteus",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Werkzeugladen",
-    "Juwelier"
+    "Tool Shop",
+    "Jeweler"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "wand",
-  "rarity": "selten",
+  "item_category": "adventuring-gear",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -29,7 +29,7 @@
   },
   "price": {
     "amount": 600,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,18 +41,34 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "item_rolls",
+      "value": 1,
+      "condition": {
+        "using_item": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Gegenstand kann sich in jedes Werkzeug und jede Waffe verwandeln. Er braucht dafür eine Aktion. Um die Verwandlung durchzuführen muss das innenliegende Bewusstsein names Proteus erfolgreich überzeugt werden. Proteus macht sehr ungern Schaden und hat eine pazifistische neutrale Persönlichkeit. Alle Würfe, die im Zusammenhang mit diesem Gegenstand gemacht werden, haben einen +1 Bonus.",
+  "text": "This object can turn into any tool or weapon, and it takes action to do so, and in order to make the transformation, the inner consciousness called Proteus must be successfully convinced, Proteus is very reluctant to harm and has a pacifist neutral personality, and all throws made in connection with this object have a +1 bonus.",
   "tags": [
-    "magisch",
-    "waffe",
-    "verwandeln",
-    "werkzeug",
-    "überzeugen",
-    "bonus",
-    "aktion"
+    "adventuring-gear",
+    "magic",
+    "weapon",
+    "transformed into",
+    "tool",
+    "persuasion",
+    "Bonuses",
+    "action"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

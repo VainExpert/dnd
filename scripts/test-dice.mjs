@@ -5,6 +5,8 @@ import { test } from "node:test";
 import { JSDOM } from "jsdom";
 import { TABLE_FILES, TABLE_DATA_BY_FILE } from "../data/tables/tables-data.js";
 import { projectRoot, renderDetailPage } from "./page-test-utils.mjs";
+import { extractRolls } from "../lib.js";
+import { creatureDamage, itemFields, spellFields } from "./catalog-fields.mjs";
 
 const source = fs.readFileSync(path.join(projectRoot, "lib.js"), "utf8");
 const exports = [...source.matchAll(/^export (?:async )?function (\w+)/gm)].map(match => match[1]);
@@ -29,6 +31,84 @@ function faces(sides, values){
   };
 }
 const sumTable = { dice: "2d6", ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [i + 2, `sum ${i + 2}`])) };
+
+test("rule extraction distinguishes saving throws, spell attacks, and ability checks", () => {
+  assert.deepEqual(extractRolls({ text: "Melee Weapon Attack: +5 to hit. Strength Saving Throw: DC 14. DC 16 Dexterity (Acrobatics) check to escape. SG 12 Konstitutionsrettungswurf." }, "creature"), [
+    { kind: "save", ability: "con", dc: 12 }, { kind: "save", ability: "str", dc: 14 },
+    { kind: "check", ability: "dex", skill: "acrobatics", dc: 16 },
+    { kind: "attack", attack_type: "weapon", range: "melee", bonus: 5 }
+  ]);
+  assert.deepEqual(extractRolls({ text: "Make a ranged spell attack. An unwilling creature that succeeds on a Constitution saving throw is unaffected." }, "spell"), [
+    { kind: "save", ability: "con", dc_source: "caster" }, { kind: "attack", attack_type: "spell", range: "ranged", bonus_source: "caster" }
+  ]);
+  assert.deepEqual(extractRolls({ text: "Spend one charge to cast Charm Person (save DC 13)." }, "item"), [
+    { kind: "save", spell_name: "Charm Person", dc: 13 }
+  ]);
+  assert.deepEqual(extractRolls({ text: "Gain the effect of the Detect Thoughts spell (save DC 13)." }, "item"), [
+    { kind: "save", spell_name: "Detect Thoughts", dc: 13 }
+  ]);
+  const fire = JSON.parse(fs.readFileSync(path.join(projectRoot, "data/spells/feuerpfeil.json"), "utf8"));
+  assert.equal(fire.rolls.find(roll => roll.kind === "attack").bonus_source, "caster");
+});
+
+test("catalog fields keep hand requirements, separate spell damage, and preserve scaling conditions", () => {
+  const record = (group, id) => JSON.parse(fs.readFileSync(path.join(projectRoot, `data/${group}/${id}.json`), "utf8"));
+  const cloak = itemFields(record("items", "umhang-des-schutzes"));
+  assert.equal(cloak.slot, "cloak");
+  assert.equal(cloak.hands, 0);
+  const longbow = itemFields(record("items", "langbogen"));
+  assert.equal(longbow.category, "weapon");
+  assert.equal(longbow.hands, 2);
+  assert.equal(itemFields(record("items", "abenteurerpaket")).slot, null);
+  const fire = spellFields(record("spells", "feuerpfeil"));
+  assert.equal(fire.damage[0].dice, "1d10");
+  assert.deepEqual(fire.scaling[0].thresholds.map(({ level, dice }) => [level, dice]), [[5, "2d10"], [11, "3d10"], [17, "4d10"]]);
+  const knife = spellFields(record("spells", "eismesser"));
+  assert.deepEqual(knife.damage.map(({ type, timing }) => [type, timing]), [["piercing", "on-hit"], ["cold", "failed-save"]]);
+  assert.equal(knife.scaling[0].damage_type, "cold");
+  assert.equal(knife.scaling[0].per_level.dice, "1d6");
+  assert.equal(spellFields(record("spells", "brennende-haende")).scaling[0].per_level.dice, "1d6");
+  const blade = spellFields(record("spells", "flammenklinge"));
+  assert.deepEqual([blade.damage[0].dice, blade.damage[0].add_ability_modifier], ["3d6", true]);
+  assert.equal(spellFields(record("spells", "dolchwolke")).scaling[0].verification_required, true);
+  assert.equal(spellFields(record("spells", "segnen")).effects[0].dice, "1d4");
+});
+
+test("creature extraction distinguishes alternative damage and effects on a successful save", () => {
+  const attack = { value: "Melee or Ranged Weapon Attack: +5 to\nhit. Hit: 5 (1d6 + 2) piercing damage, or 6 (1d8 + 2) piercing damage with two hands." };
+  assert.deepEqual(extractRolls(attack, "creature"), [{ kind: "attack", attack_type: "weapon", range: "both", bonus: 5 }]);
+  assert.deepEqual(creatureDamage(attack).map(({ dice, timing, alternative }) => [dice, timing, alternative]),
+    [["1d6+2", "on-hit", undefined], ["1d8+2", "on-hit", true]]);
+  const cold = creatureDamage({ text: "Each target makes a Dexterity saving throw. A target takes 9 (2d8) cold damage on a failed save or half as much on a successful one." })[0];
+  assert.deepEqual([cold.timing, cold.on_success], ["failed-save", "half"]);
+  const dragon = JSON.parse(fs.readFileSync(path.join(projectRoot, "data/monsters/important/adult-silver-dragon.json"), "utf8"));
+  const breath = dragon.actions.find(action => action.name.startsWith("Cold Breath"));
+  assert.equal(breath.rolls[0].dc, 20);
+  assert.deepEqual(breath.damage[0], { type: "cold", dice: "12d8", average: 54, timing: "failed-save", on_success: "half", inferred_from_text: true });
+  const spellcasting = dragon.actions.find(action => action.name === "Spellcasting");
+  assert.equal(spellcasting.rolls.find(roll => roll.kind === "save").dc, 19);
+  assert.equal(spellcasting.rolls.find(roll => roll.kind === "attack").bonus, 11);
+});
+
+test("GM monster and legacy NPC pages show roll links while player views show summaries", async t => {
+  for (const [page, id, action, roll, dc] of [
+    ["monster", "adult-silver-dragon", "Cold Breath", "12d8 cold Schaden", "SG 20"],
+    ["npc", "doppel", "Light Crossbow", "3d6 poison Schaden", "SG 14"]
+  ]) {
+    const render = async view => {
+      const { dom, warnings } = await renderDetailPage(`pages/bestiarium/${page}.html`, `id=${id}&view=${view}`);
+      t.after(() => dom.window.close());
+      assert.deepEqual(warnings, []);
+      return dom.window.document;
+    };
+    const gm = await render("gm");
+    const detail = [...gm.querySelectorAll(".mini")].find(node => node.querySelector("b")?.textContent.includes(action));
+    assert(detail?.textContent.includes(dc));
+    assert([...detail.querySelectorAll("a")].some(link => link.textContent.includes(roll)));
+    const player = await render("player");
+    assert(!player.getElementById("view").textContent.includes(action));
+  }
+});
 
 test("2d6 tables draw two independent dice and have the exact 36-outcome distribution", t => {
   const lib = library(t);

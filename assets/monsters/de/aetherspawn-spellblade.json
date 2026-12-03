@@ -1,6 +1,6 @@
 {
-  "name": "Äthergeborene Zauberklinge",
-  "size": "Mittelgroß",
+  "name": "Aetherspawn Spellblade",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,14 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "7d8 + 14"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -38,30 +39,49 @@
   },
   "traits": [
     {
-      "name": "Elementare Einstimmung",
-      "text": "Die Zauberklinge ist mit\nentweder arkaner, Eis-, Feuer- oder Blitzenergie erfüllt. Die\nAngriffe der Zauberklinge verursachen zusätzlichen Schaden, der von\ndiesem Element abhängt (im Angriff enthalten), sie verfügt über\nWiderstände gegen das entsprechende Element und kann\nzweimal pro Tag einen entsprechenden Elementarzauber wirken,\nohne dass dafür materielle Komponenten benötigt werden. Die\nZauberfähigkeit des Zauberklingenträgers ist Intelligenz (ZauberrettungswurfDC 13, +5 Bonus auf Treffer).\n\n* Arkan – Bonus auf Kraftschaden und Widerstand gegen Kraftschaden; kann Magischer Pfeil wirken\n* Eis – Bonus auf Kälteschaden und Widerstand gegen Kälteschaden; kann Eismesser wirken\n* Feuer – Bonus auf Feuerschaden und Widerstand gegen Feuerschaden; kann Brennende Hände wirken\n* Blitz – Bonus auf Blitzschaden und Widerstand gegen Blitzschaden; kann Hexenblitz wirken"
+      "name": "Elemental Attunement",
+      "text": "The spellblade is infused with\neither arcane, ice, fire, or lightning energy. The\nspellblade's attacks deal extra damage based upon\nthis element (included in the attack), it has\nresistances to the corresponding element, and can\ncast a corresponding elemental spell twice per day\nrequiring no material components. The spellblade's\nspellcasting ability is Intelligence (spell save DC 13, +5 bonus to hit).\n\n* Arcane – bonus force damage and resistance to force damage; can cast <i>magic missile</i>\n* Ice - bonus cold damage and resistance to cold damage; can cast <i>ice knife</i>\n* Fire – bonus fire damage and resistance to fire damage; can cast <i>burning hands</i>\n* Lightning – bonus lightning damage and resistance to lightning damage; can cast <i>witch bolt</i>"
     },
     {
-      "name": "Es kommt zu überhöhten Preisen",
-      "text": "Wenn die Zauberklinge dasselbe\nZiel in einem einzigen\nZug mit beiden Ätherklingen-Angriffen trifft, explodiert das Ziel unter Freisetzung elementarer Energie. Diese\nKreatur erleidet zusätzlich 7 (2d6) Schaden einer Art,\ndie der Elementar-Einstimmung des Wächters entspricht."
+      "name": "Overcharging Strikes",
+      "text": "If the spellblade hits the same\ntarget with both of its aether blade attacks in a single\nturn, the target detonates with elemental energy. That\ncreature takes an additional 7 (2d6) damage of a type\ncorresponding to the guardian's Elemental Attunement."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Zauberklinge führt zwei Nahkampfangriffe aus."
+      "text": "The spellblade makes two melee attacks."
     },
     {
-      "name": "Ätherklingen",
+      "name": "Aether Blades",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5\nft: , ein Ziel. Treffer: 6 (1d6 + 3) Schnittschaden plus 3\n(1d6) Schaden der Art, die der\nElementar-Einstimmung der Zauberklinge entspricht."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 6 (1d6 + 3) slashing damage plus 3\n(1d6) damage of the type corresponding to the\nspellblade's Elemental Attunement."
     },
     {
-      "name": "Elementarsplitter",
+      "name": "Elemental Shards",
       "type": "special",
-      "text": "Fernkampfangriff: +5 auf den Trefferwurf,\nReichweite30/90  Fuß, ein Ziel. Treffer: 5 (1d4 + 3) Durchdringungsschaden\nplus 3 (1d6) Schaden der Art,\ndie der Elementar-Einstimmung\ndes Zauberklingenträgers entspricht."
+      "text": "Ranged Weapon Attack: +5 to hit,\nrange 30/90 ft., one target. Hit: 5 (1d4 + 3) piercing\ndamage plus 3 (1d6) damage of the type\ncorresponding to the spellblade's Elemental\nAttunement."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 12",
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, slashing damage from nonmagical weapons; see Elemental Attunement"
+  ],
+  "speed_note": "30 ft., fly 30 ft. (hover)",
+  "reactions": [
+    {
+      "name": "Deflecting Blades",
+      "text": "The spellblade raises its aether blades\nin an attempt to deflect a single target ranged spell or\nweapon attack that would hit it. The spellblade adds 2\nto its AC against that attack. To do so, the spellblade\nmust be able to see the attack."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aetherspawn-spellblade",
+  "aliases": [
+    "Äthergeborene Zauberklinge"
+  ]
 }

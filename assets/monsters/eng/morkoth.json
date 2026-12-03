@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 130,
-    "formula": ""
+    "formula": "20d8+40"
   },
   "speed": {
+    "walk": 25,
     "swim": 50
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
@@ -72,5 +74,17 @@
       "text": "The morkoth projects a 30-foot cone of magical energy. Each creature in that area must make a DC 17 Wisdom saving throw. On a failed save, the creature is charmed by the morkoth for 1 minute. While charmed in this way, the target tries to get as close to the morkoth as possible, using its actions to Dash until it is within 5 feet of the morkoth. A charmed target can repeat the saving throw at the end of each of its turns and whenever it takes damage, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature has advantage on saving throws against the morkoth's Hypnosis for 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Int +9, Wis +6",
+  "senses": "blindsight 30 ft., darkvision 120 ft., passive Perception 20",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "reactions": [
+    {
+      "name": "Spell Reflection",
+      "text": "If the morkoth makes a successful saving throw against a spell, or a spell attack misses it, the morkoth can choose another creature (including the spellcaster) it can see within 120 feet of it. The spell targets the chosen creature instead of the morkoth. If the spell forced a saving throw, the chosen creature makes its own save. If the spell was an attack, the attack roll is rerolled against the chosen creature."
+    }
+  ]
 }

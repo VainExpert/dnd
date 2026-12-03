@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "5d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 14,
@@ -44,15 +46,49 @@
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The mage is a 4th-level spellcaster that uses Intelligence as its spellcasting ability (spell save DC 13; +5 to hit with spell attacks). The mage knows the following spells from the wizard's spell list:\n\n* Cantrips (at will): <i>light, mage hand, shocking grasp</i>\n\n* 1st Level (4 slots): <i>charm person, magic missile</i>\n\n* 2nd Level (3 slots): <i>hold person, misty step</i>"
+      "text": "The mage is a 4th-level spellcaster that uses Intelligence as its spellcasting ability (spell save DC 13; +5 to hit with spell attacks). The mage knows the following spells from the wizard's spell list:\n\n* Cantrips (at will): <i>light, mage hand, shocking grasp</i>\n\n* 1st Level (4 slots): <i>charm person, magic missile</i>\n\n* 2nd Level (3 slots): <i>hold person, misty step</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Quarterstaff",
       "type": "special",
-      "text": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target.  Hit: 3 (1d8-1) bludgeoning damage."
+      "text": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target.  Hit: 3 (1d8-1) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 1,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8-1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Int +5, Wis +3",
+  "senses": "passive Perception 11"
 }

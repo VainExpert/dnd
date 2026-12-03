@@ -14,9 +14,11 @@
   "ac": 5,
   "hp": {
     "average": 217,
-    "formula": ""
+    "formula": "14d20+70"
   },
-  "speed": {},
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 18,
     "dex": 1,
@@ -31,7 +33,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -62,5 +65,15 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 22 (4d8 + 4) bludgeoning damage plus 9 (2d8) acid damage. If the target is wearing nonmagical metal armor, its armor is partly corroded and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, poisoned, prone"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire"
+  ]
 }

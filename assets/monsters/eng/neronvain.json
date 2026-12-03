@@ -15,9 +15,11 @@
   "ac": 17,
   "hp": {
     "average": 117,
-    "formula": ""
+    "formula": "18d8+36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 17,
@@ -38,7 +40,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -73,5 +76,13 @@
       "text": "Poison gas fills a 20-foot-radius sphere centered on a point Neronvain can see within 50 feet of him. The gas spreads around corners and remains until the start of Neronvain's next turn. Each creature that starts its turn in the gas must succeed on a DC 16 Constitution saving throw or be poisoned for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. >>>"
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Con +6, Wis +5",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, poisoned"
+  ]
 }

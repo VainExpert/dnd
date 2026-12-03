@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 9,
-    "formula": ""
+    "formula": "2d8"
   },
   "speed": {
+    "walk": 0,
     "fly": 30
   },
   "abilities": {
@@ -45,7 +46,14 @@
     },
     {
       "name": "Shadow Evolution",
-      "text": "Shrouds instantly become shadows once they cause a total of 12 damage. Any damage they've suffered is subtracted from the shadow's total hit points or abilities."
+      "text": "Shrouds instantly become shadows once they cause a total of 12 damage. Any damage they've suffered is subtracted from the shadow's total hit points or abilities.",
+      "damage": [
+        {
+          "type": "varies",
+          "amount": 12,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shroud Stealth",
@@ -60,8 +68,41 @@
     {
       "name": "Strength Drain",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) necrotic damage, and the target's Strength score is reduced by one-half that amount. The target dies if this reduces its Strength to 0. Otherwise, the reduction lasts until the target finishes a short or long rest. If a non-evil humanoid dies from this attack, a new shadow rises from the corpse 1d4 hours later."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) necrotic damage, and the target's Strength score is reduced by one-half that amount. The target dies if this reduces its Strength to 0. Otherwise, the reduction lasts until the target finishes a short or long rest. If a non-evil humanoid dies from this attack, a new shadow rises from the corpse 1d4 hours later.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "1d4+1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ],
+  "damage_vulnerabilities": [
+    "radiant"
+  ],
+  "speed_note": "0 ft., fly 30 ft. (hover)"
 }

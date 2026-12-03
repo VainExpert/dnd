@@ -1,42 +1,51 @@
 {
   "name": "Giant Owl",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 358,
   "size": "Large",
   "type": {
-    "type": "beast",
+    "type": "celestial",
     "tags": [
       "large",
-      "beast",
+      "celestial",
       "cr1/4",
       "monster-manual"
     ]
   },
   "alignment": "neutral",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 19,
-    "formula": ""
+    "formula": "3d10 + 3"
   },
   "speed": {
+    "walk": 5,
     "fly": 60
   },
   "abilities": {
     "str": 13,
     "dex": 15,
     "con": 12,
-    "int": 8,
-    "wis": 13,
+    "int": 10,
+    "wis": 14,
     "cha": 10
   },
   "skills": {
-    "Perception": 5,
-    "Stealth": 4
+    "Perception": 6,
+    "Stealth": 6
   },
   "languages": [
-    "Giant Owl",
-    "understands Common",
+    "Celestial; understands Common",
     "Elvish",
-    "and Sylvan but can't speak"
+    "and Sylvan but can't speak them"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 16",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -45,19 +54,29 @@
   "traits": [
     {
       "name": "Flyby",
-      "text": "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
-    },
-    {
-      "name": "Keen Hearing and Sight",
-      "text": "The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+      "text": "The owl doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
   "actions": [
     {
       "name": "Talons",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (1d10 + 2) Slashing damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The owl casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability:\n\nAt Will: Detect Evil and Good, Detect Magic\n\n1/Day: Clairvoyance"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "wis": 4
+  },
+  "damage_resistances": [
+    "necrotic",
+    "radiant"
+  ],
+  "habitat": [
+    "Arctic",
+    "Forest",
+    "Hill"
+  ]
 }

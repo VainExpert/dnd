@@ -1,5 +1,9 @@
 {
   "name": "Mud Mephit",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 207,
   "size": "Small",
   "type": {
     "type": "elemental",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral evil",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 27,
-    "formula": ""
+    "average": 13,
+    "formula": "3d6 + 3"
   },
   "speed": {
+    "walk": 20,
     "fly": 20,
     "swim": 20
   },
@@ -32,9 +41,9 @@
     "Stealth": 3
   },
   "languages": [
-    "Aquan",
-    "Terran"
+    "Primordial (Aquan, Terran)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -43,29 +52,27 @@
   "traits": [
     {
       "name": "Death Burst",
-      "text": "When the mephit dies, it explodes in a burst of sticky mud. Each Medium or smaller creature within 5 ft. of it must succeed on a DC 11 Dexterity saving throw or be restrained until the end of the creature's next turn."
-    },
-    {
-      "name": "False Appearance",
-      "text": "While the mephit remains motionless, it is indistinguishable from an ordinary mound of mud."
+      "text": "The mephit explodes when it dies. Dexterity Saving Throw: DC 11, each creature in a 5-foot Emanation originating from the mephit. Failure: The target has the Restrained condition until the end of its next turn."
     }
   ],
   "actions": [
     {
-      "name": "Fists",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) bludgeoning damage."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Bludgeoning damage."
     },
     {
       "name": "Mud Breath (Recharge 6)",
-      "type": "special",
-      "text": "The mephit belches viscid mud onto one creature within 5 ft. of it. If the target is Medium or smaller, it must succeed on a DC 11 Dexterity saving throw or be restrained for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
-    },
-    {
-      "name": "Variant: Summon Mephits (1/Day)",
-      "type": "special",
-      "text": "The mephit has a 25 percent chance of summoning 1d4 mephits of its kind. A summoned mephit appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other mephits. It remains for 1 minute, until it or its summoner dies, or until its summoner dismisses it as an action."
+      "text": "Dexterity Saving Throw: DC 11, one creature the mephit can see within 15 feet. Failure: The target has the Restrained condition until the end of the mephit's next turn."
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Elemental"
+  ]
 }

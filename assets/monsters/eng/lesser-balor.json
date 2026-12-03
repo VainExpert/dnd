@@ -15,9 +15,10 @@
   "ac": 18,
   "hp": {
     "average": 123,
-    "formula": ""
+    "formula": "13d10 + 52"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -35,7 +36,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -72,5 +74,17 @@
       "text": "Melee Weapon Attack: +9 to hit, reach 30\nft., one target. Hit: 12 (2d6 + 5) slashing damage\nplus 7 (2d6) fire damage, and the target must\nsucceed on a DC 16 Strength saving throw or be\npulled up to 15 feet toward the lesser balor."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Con +8, Wis +6, Cha +8",
+  "senses": "truesight 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

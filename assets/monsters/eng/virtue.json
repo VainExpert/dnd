@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 97,
-    "formula": ""
+    "formula": "13d8 + 39"
   },
   "speed": {
+    "walk": 0,
     "fly": 40
   },
   "abilities": {
@@ -34,7 +35,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
@@ -53,5 +55,18 @@
       "text": "At the start of each of its turns, the Virtue\nchooses a chorus below and sings it. Only creatures who can hear the Virtue are affected by\nits chorus. It can only sing one chorus at a time.\nAny damage it takes forces it to make a Constitution saving throw to maintain the chorus. The\nDC equals 10 or half the damage taken, whichever\nnumber is higher.\n\n* ***Chorus of Succor.*** While the Virtue sings, each ally\nmay choose one condition they’re suffering from at\nthe start of their turn and end it.\n\n* ***Chorus of Inspiration.*** While the Virtue sings, each\nally may add a d6 to the result of any attack roll\nor saving throw, once per round. The ally can wait\nuntil after they roll the d20 before deciding to use\nthe inspiration die, but must decide before the GM\nsays whether the roll succeeds or fails.\n\n* ***Chorus of Retribution.*** While the Virtue sings, any\nenemy who deals damage to one of the Virtue’s\nallies immediately takes 5 thunder damage.\n\n* ***Chorus of Damnation.*** While the Virtue sings, any\nextraplanar evil creatures have disadvantage on\nsaving throws against spells that would send them\nto another plane."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Int +6, Wis +6, Cha +8",
+  "senses": "truesight 60 ft., passive Perception 19",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "radiant; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "speed_note": "0 ft., fly 40 ft. (hover)"
 }

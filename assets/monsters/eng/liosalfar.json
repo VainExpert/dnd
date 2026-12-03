@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 110,
-    "formula": ""
+    "formula": "20d10"
   },
-  "speed": {},
+  "speed": {
+    "fly": 60
+  },
   "abilities": {
     "str": 10,
     "dex": 25,
@@ -80,5 +82,17 @@
       "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 26 (4d12) radiant damage, and the target must succeed on a DC 15 Wisdom saving throw or become stunned for 1 round."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +10, Con +3, Int +7, Wis +7, Cha +4",
+  "senses": "blindsight 120 ft., truesight 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "poison, psychic, radiant"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, exhaustion (see Lightform special ability), grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "fly 60 ft. (hover)"
 }

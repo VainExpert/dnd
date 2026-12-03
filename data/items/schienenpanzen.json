@@ -1,23 +1,23 @@
 {
   "id": "schienenpanzer",
   "type": "item",
-  "name": "Schienenpanzer",
+  "name": "Splint Armor",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Lederer",
-    "Schneider"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Leatherworker",
+    "Tailor"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "armor",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 30,
@@ -25,14 +25,14 @@
   },
   "price": {
     "amount": 200,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": {
     "base": 17,
     "dex_bonus": false,
     "stealth_disadvantage": true,
-    "type": "schwer",
+    "type": "heavy",
     "str_requirement": 15
   },
   "charges": {
@@ -47,13 +47,28 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Der Schienenpanzer besteht aus engen vertiklen Metallstreifen auif Leder über Stoff. Ein flexibles Kettenhemd schützt die Gelenke.",
+  "text": "The rail armor consists of narrow vertical metal strips of leather over fabric, and a flexible chain shirt protects the joints.",
   "tags": [
-    "abenteuer",
-    "rüstung",
-    "abwehr",
-    "schwer",
-    "heimlichkeit_nachteil",
-    "schmied"
+    "armor",
+    "equippable",
+    "slot-armor",
+    "armor-heavy",
+    "adventuring",
+    "defense",
+    "heavy",
+    "stealth disadvantage",
+    "blacksmith"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 219,
+  "aliases": [
+    "Schienenpanzer"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor",
+    "armor-heavy"
   ]
 }

@@ -1,23 +1,23 @@
 {
   "id": "verzauberte-waffe-0",
   "type": "item",
-  "name": "Verzauberte Waffe, Level 0",
+  "name": "Enchanted Weapon, Level 0",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "wand",
-  "rarity": "ungewöhnlich",
+  "item_category": "weapon",
+  "rarity": "uncommon",
   "requires_attunement": true,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,17 +41,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Es kann jede beliebige Waffe sein. In diese Waffe ist ein Zaubertrick (Hervorrufung, Erkenntnismagie, Beschwörung, Nekromantie oder Verwandlungsmagie) eingebunden. Die Waffe hat 6 Ladungen und bekommt 1W6 täglich am Morgen zurück. Wenn die Waffe getragen wird, kann eine Ladung verwendet werden um den eingebundenen Zauber zu wirken. Der Zauberangriffsbonus ist +5 und der Zauberrettung-SG ist 13.",
+  "text": "This item can be any kind of weapon. It has a cantrip (Evocation, Divination, Conjuration, Necromancy, or Transmutation) bound into it. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While carrying the weapon, you can expend 1 charge to cast the bound spell. The spell attack bonus is +5 and the spell save DC is 13.",
   "tags": [
-    "magisch",
-    "kampf",
-    "waffe",
-    "zauber",
-    "ladungen",
-    "hervorrufung",
-    "erkenntnismagie",
-    "beschwörung",
-    "nekromantie",
-    "verwandlungsmagie"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "consumable",
+    "magic",
+    "combat",
+    "Magic",
+    "Loads",
+    "evocation",
+    "divination",
+    "conjuration",
+    "necromancy",
+    "Transformation magic"
+  ],
+  "aliases": [
+    "Verzauberte Waffe, Level 0"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "consumable"
   ]
 }

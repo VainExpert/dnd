@@ -1,0 +1,202 @@
+{
+  "id": "oath-of-the-holy",
+  "type": "subclass",
+  "name": "Oath of the Holy",
+  "original_name": "Oath of the Holy",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/paladin:oath-of-the-holy",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/paladin:oath-of-the-holy",
+    "https://5e.tools/data/class/class-paladin.json"
+  ],
+  "source_page": 48,
+  "summary": "Channel the Light to heal, protect, and bolster allies.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Channel the Light to heal, protect, and bolster allies."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Oath of the Holy"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Oath of the Holy Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Beacon of Light"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mark an ally with Channel Divinity so healing another creature can also help the marked ally."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 7: Lightbringer's Aura"
+    },
+    {
+      "type": "paragraph",
+      "text": "Improve healing for a Bloodied ally inside your Aura of Protection."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 15: Infusion of Light"
+    },
+    {
+      "type": "paragraph",
+      "text": "Casting a spell that deals radiant damage refills part of Lay On Hands."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 20: Holy Deliverance"
+    },
+    {
+      "type": "paragraph",
+      "text": "Empower your aura with holy protection for up to 10 minutes."
+    }
+  ],
+  "class": "Paladin",
+  "class_id": "paladin",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Oath of the Holy",
+        "Oath of the Holy Spells",
+        "Beacon of Light"
+      ],
+      "feature_details": [
+        {
+          "name": "Oath of the Holy"
+        },
+        {
+          "name": "Oath of the Holy Spells",
+          "spells": [
+            "cure wounds",
+            "healing word",
+            "lesser restoration",
+            "prayer of healing",
+            "dispel magic",
+            "mass healing word",
+            "aura of life",
+            "death ward",
+            "greater restoration",
+            "mass cure wounds"
+          ]
+        },
+        {
+          "name": "Beacon of Light",
+          "text": "Mark an ally with Channel Divinity so healing another creature can also help the marked ally."
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Lightbringer's Aura"
+      ],
+      "feature_details": [
+        {
+          "name": "Lightbringer's Aura",
+          "dice": [
+            "1d6"
+          ],
+          "text": "Improve healing for a Bloodied ally inside your Aura of Protection."
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Infusion of Light"
+      ],
+      "feature_details": [
+        {
+          "name": "Infusion of Light",
+          "text": "Casting a spell that deals radiant damage refills part of Lay On Hands."
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "features": [
+        "Holy Deliverance"
+      ],
+      "feature_details": [
+        {
+          "name": "Holy Deliverance",
+          "text": "Empower your aura with holy protection for up to 10 minutes."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "cure wounds",
+          "healing word"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "lesser restoration",
+          "prayer of healing"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "dispel magic",
+          "mass healing word"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 13,
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "aura of life",
+          "death ward"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "greater restoration",
+          "mass cure wounds"
+        ]
+      }
+    ]
+  }
+}

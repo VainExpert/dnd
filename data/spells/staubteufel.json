@@ -1,18 +1,80 @@
 {
   "id": "staubteufel",
-  "name": "Staubteufel",
+  "name": "Dust Devil",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m (1,5 m Würfel)",
-  "components": "V, G, M (Prise Staub)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a pinch of dust)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Zauberer",
-    "Magier"
+    "Druid",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Wähle einen unbesetzten Ort mit einem 1,5 m Würfel Luft in Reichweite den du sehen kannst. Ein elementarer Staubteufel erscheint in dem Würfel und hält für die Wirkungsdauer des Zaubers an.\nJede Kreatur, die ihren Zug mit 1,5 m Abstand zu dem Staubteufel beendet muss einen STR-Rettungswurf machen.\nBei Fehlschlag: 1W8 Wuchtschaden und wird 3 m von Staubteufel weggeschleudert\nBei Erfolg: Halb so viel Schaden und nicht weggestoßen.\nAls Bonus Aktion kann sich der Staubteufel bis zu 9 m in eine beliebige Richtung bewegen. Staub, Kies, Sand und loser Schmutz wird dabei aufgesammelt und bildet eine Trümmerwolke mit 3 m Radius bis zum Beginn deines nächsten Zuges. Die Wolke verdunkelt das Gebiet stark.\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Schaden"
+  "text": "Choose an unoccupied 5-foot cube of air that you can see within range. An elemental force that resembles a dust devil appears in the cube and lasts for the spell's duration.\n\nAny creature that ends its turn within 5 feet of the dust devil must make a Strength saving throw. On a failed save, the creature takes 1d8 bludgeoning damage and is pushed 10 feet away from the dust devil. On a successful save, the creature takes half as much damage and isn't pushed.\n\nAs a bonus action, you can move the dust devil up to 30 feet in any direction. If the dust devil moves over sand, dust, loose dirt, or light gravel, it sucks up the material and forms a 10-foot-radius cloud of debris around itself that lasts until the start of your next turn. The cloud heavily obscures its area.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 154,
+  "aliases": [
+    "Staubteufel"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "bludgeoning",
+      "dice": "1d8",
+      "timing": "failed-save",
+      "text": "On a failed save, the creature takes 1d8 bludgeoning damage and is pushed 10 feet away from the dust devil.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d8"
+      },
+      "base_level": 2,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-bludgeoning",
+    "scaling",
+    "area",
+    "area-cube"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-bludgeoning",
+    "scaling",
+    "area",
+    "area-cube"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Ochre Jelly",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 230,
   "size": "Large",
   "type": {
     "type": "ooze",
@@ -12,12 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 8,
+  "initiative": {
+    "bonus": -2,
+    "score": 8
+  },
   "hp": {
-    "average": 45,
-    "formula": ""
+    "average": 52,
+    "formula": "7d10 + 14"
   },
   "speed": {
-    "climb": 10
+    "walk": 20,
+    "climb": 20
   },
   "abilities": {
     "str": 15,
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -37,19 +47,42 @@
   "traits": [
     {
       "name": "Amorphous",
-      "text": "The jelly can move through a space as narrow as 1 inch wide without squeezing."
+      "text": "The jelly can move through a space as narrow as 1 inch without expending extra movement to do so."
     },
     {
       "name": "Spider Climb",
-      "text": "The jelly can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      "text": "The jelly can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     }
   ],
   "actions": [
     {
       "name": "Pseudopod",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) bludgeoning damage plus 3 (1d6) acid damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 12 (3d6 + 2) Acid damage."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "acid"
+  ],
+  "damage_immunities": [
+    "lightning",
+    "slashing"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "grappled",
+    "prone",
+    "restrained"
+  ],
+  "reactions": [
+    {
+      "name": "Split",
+      "text": "Trigger: While the jelly is Large or Medium and has 10+ Hit Points, it becomes Bloodied or is subjected to Lightning or Slashing damage. Response: The jelly splits into two new Ochre Jellies. Each new jelly is one size smaller than the original jelly and acts on its Initiative. The original jelly's Hit Points are divided evenly between the new jellies (round down)."
+    }
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

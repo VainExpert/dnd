@@ -1,6 +1,6 @@
 {
   "name": "Azbara Jos",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "human"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 13,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8+12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 16,
@@ -41,32 +43,36 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
-      "name": "Sonderausstattung",
-      "text": "Azbara besitzt zwei Schriftrollen mit Magierrüstung."
+      "name": "Special Equipment",
+      "text": "Azbara has two scrolls of mage armor."
     },
     {
-      "name": "Potente Cantrips",
-      "text": "Wenn Azbara einen Beschwörungszauber wirkt und verfehlt oder das Ziel seinen Rettungswurf besteht, erleidet das Ziel dennoch die Hälfte des Schadens des Zaubers, unterliegt jedoch keinen weiteren Effekten."
+      "name": "Potent Cantrips",
+      "text": "When Azbara casts an evocation Cantrips and misses, or the target succeeds on its saving throw, the target still takes half the cantrip's damage but suffers no other effect."
     },
     {
-      "name": "Zauber formen",
-      "text": "Wenn Azbara einen Beschwörungszauber wirkt, der andere Kreaturen betrifft, die er sehen kann, kann er eine Anzahl von ihnen wählen, die 1 plus der Stufe des Zaubers entspricht, damit diese ihren Rettungswurf gegen den Zauber bestehen. Diese Kreaturen erleiden keinen Schaden, wenn sie normalerweise nur die Hälfte des durch den Zauber verursachten Schadens erleiden würden."
+      "name": "Sculpt Spells",
+      "text": "When Azbara casts an evocation spell that affects other creatures that he can see, he can choose a number of them equal to 1+the spell's level to succeed on their saving throws against the spell. Those creatures take no damage if they would normally take half damage from the spell."
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Azbara ist ein Zauberwirker der Stufe 6, der Intelligenz als seine Zauberfertigkeit nutzt (ZauberrettungswurfDC 13, +5 auf Treffer bei Zauberangriffen). Azbara hat die folgenden Zauber aus der Zauberliste des Zauberers vorbereitet:\n\n* Cantrips (beliebig oft): Magische Hand, Kleiner Zauber, Froststrahl, Schockgriff\n\n* 1. Stufe (4 Plätze): Nebelwolke, Magischer Geschoss, Schild, Donnerwelle\n\n* 2. Stufe (3 Plätze): Unsichtbarkeit, Nebelschritt, Versengender Strahl\n\n* 3. Stufe (3 Plätze): Gegenzauber, Magie bannen, Feuerball"
+      "name": "Spellcasting",
+      "text": "Azbara is a 6th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13, +5 to hit with spell attacks). Azbara has the following spells prepared from the wizard spell list:\n\n* Cantrips (at will): <i>mage hand, prestidigitation, ray of frost, shocking grasp</i>\n\n* 1st level (4 slots): <i>fog cloud, magic missile, shield, thunderwave</i>\n\n* 2nd level (3 slots): <i>invisibility, misty step, scorching ray</i>\n\n* 3rd level (3 slots): <i>counterspell, dispel magic, fireball</i>"
     }
   ],
   "actions": [
     {
-      "name": "Dolch",
+      "name": "Dagger",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +5 auf Treffer, Reichweite 1,5 m. oder Fernkampfreichweite 6 m18 m/., ein Ziel. Treffer: 5 (1d4 + 3) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or ranged 20 ft./60 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "16 with mage armor",
+  "saving_throws": "Int +5, Wis +3",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/azbara-jos"
 }

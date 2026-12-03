@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 37,
-    "formula": ""
+    "formula": "5d10 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 12,
@@ -41,7 +43,15 @@
     },
     {
       "name": "Poisonous Exterior",
-      "text": "The mushrooms that coat the\nmoose's body are poisonous and deadly to most\nother creatures. A creature that touches the moose\nor hits it with a melee attack while within 5 feet of\nit takes 5 (1d10) poison damage."
+      "text": "The mushrooms that coat the\nmoose's body are poisonous and deadly to most\nother creatures. A creature that touches the moose\nor hits it with a melee attack while within 5 feet of\nit takes 5 (1d10) poison damage.",
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "1d10",
+          "average": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Rapid Regrowth",
@@ -52,8 +62,41 @@
     {
       "name": "Ram",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft.,\none target. Hit: 11 (2d6 + 4) bludgeoning damage\nplus 7 (2d6) poison damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft.,\none target. Hit: 11 (2d6 + 4) bludgeoning damage\nplus 7 (2d6) poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 12",
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "poison"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 59,
-    "formula": ""
+    "formula": "7d10 + 21"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 19,
     "dex": 12,
@@ -36,6 +38,20 @@
     "proficiency_bonus": 2
   },
   "traits": [],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Fist",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (2d4 + 4) bludgeoning damage."
+    },
+    {
+      "name": "Bolt Launcher",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +3 to hit, range 120/480 ft., one target. Hit: 17 (3d10 + 1) piercing damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 220,
+  "ac_note": "hide armor",
+  "senses": "darkvision 60 ft., passive Perception 8"
 }

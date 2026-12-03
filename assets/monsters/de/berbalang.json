@@ -1,6 +1,6 @@
 {
   "name": "Berbalang",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "aberration",
     "tags": [
@@ -10,13 +10,14 @@
       "mordenkainens-tome-of-foes"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 14,
   "hp": {
     "average": 38,
-    "formula": ""
+    "formula": "11d8 - 11"
   },
   "speed": {
+    "walk": 30,
     "fly": 40
   },
   "abilities": {
@@ -45,14 +46,34 @@
   },
   "traits": [
     {
-      "name": "Spektrales Duplikat (lädt sich nach einer kurzen oder langen Ruhepause wieder auf)",
-      "text": "Als Bonusaktion erschafft der Berbalang ein spektrales Duplikat von sich selbst an einem freien Ort, den er innerhalb60 feetvon  von sich aus sehen kann. Solange das Duplikat existiert, ist der Berbalang bewusstlos. Ein Berbalang kann jeweils nur ein Duplikat haben. Das Duplikat verschwindet, wenn es oder der Berbalang auf 0 Trefferpunkte sinkt oder wenn der Berbalang es auflöst (keine Aktion erforderlich).\n\nDas Duplikat verfügt über dieselben Werte und dasselbe Wissen wie der Berbalang, und alles, was das Duplikat erlebt, ist dem Berbalang bekannt. Der gesamte durch die Angriffe des Duplikats verursachte Schaden ist psychischer Schaden."
+      "name": "Spectral Duplicate (Recharges after a Short or Long Rest)",
+      "text": "As a bonus action, the berbalang creates one spectral duplicate of itself in an unoccupied space it can see within 60 feet of it. While the duplicate exists, the berbalang is unconscious. A berbalang can have only one duplicate at a time. The duplicate disappears when it or the berbalang drops to 0 hit points or when the berbalang dismisses it (no action required).\n\nThe duplicate has the same statistics and knowledge as the berbalang, and everything experienced by the duplicate is known by the berbalang. All damage dealt by the duplicate's attacks is psychic damage."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Berbalang ist Intelligenz (ZauberrettungswurfDC 13). Der Berbalang kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Mit den Toten sprechen\n\n* 1/Tag: Ebenenwechsel (nur für sich selbst)"
+      "name": "Innate Spellcasting",
+      "text": "The berbalang's innate spellcasting ability is Intelligence (spell save DC 13). The berbalang can innately cast the following spells, requiring no material components:\n\n* At will: <i>speak with dead</i>\n\n* 1/day: <i>plane shift </i>(self only)"
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The berbalang makes two attacks: one with its bite and one with its claws."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage."
+    },
+    {
+      "name": "Claws",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage."
+    }
+  ],
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +5, Int +5",
+  "senses": "truesight 120 ft., passive Perception 12",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/berbalang"
 }

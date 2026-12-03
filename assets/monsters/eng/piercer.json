@@ -1,26 +1,35 @@
 {
   "name": "Piercer",
-  "size": "Large",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 240,
+  "size": "Medium",
   "type": {
-    "type": "monstrosity",
+    "type": "aberration",
     "tags": [
-      "large",
-      "monstrosity",
+      "medium",
+      "aberration",
       "cr1/2",
       "monster-manual"
     ]
   },
   "alignment": "unaligned",
   "ac": 15,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "3d8 + 9"
   },
   "speed": {
-    "climb": 5
+    "walk": 5,
+    "climb": 15
   },
   "abilities": {
-    "str": 10,
+    "str": 13,
     "dex": 13,
     "con": 16,
     "int": 1,
@@ -31,6 +40,7 @@
     "Stealth": 5
   },
   "languages": [],
+  "senses": "Blindsight 30 ft.; Darkvision 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -38,20 +48,24 @@
   },
   "traits": [
     {
-      "name": "False Appearance",
-      "text": "While the piercer remains motionless on the ceiling, it is indistinguishable from a normal stalactite."
-    },
-    {
       "name": "Spider Climb",
-      "text": "The piercer can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      "text": "The piercer can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     }
   ],
   "actions": [
     {
+      "name": "Bite",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage."
+    },
+    {
       "name": "Drop",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, one creature directly underneath the piercer. Hit: 3 (1d6) piercing damage per 10 feet fallen, up to 21 (6d6). Miss: The piercer takes half the normal falling damage for the distance fallen."
+      "text": "The piercer falls. Dexterity Saving Throw: DC 11, one creature directly underneath the piercer. Failure: 10 (3d6) Piercing damage. Failure or Success: The piercer reduces any damage it takes from the fall by 20."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Individual"
+  ]
 }

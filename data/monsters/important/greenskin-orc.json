@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 35
+  },
   "abilities": {
     "str": 15,
     "dex": 15,
@@ -50,13 +52,59 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target.\nHit: 6 (1d8 + 2) slashing damage or 7 (1d10 + 2) slashing damage when\nused with two hands."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target.\nHit: 6 (1d8 + 2) slashing damage or 7 (1d10 + 2) slashing damage when\nused with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+2",
+          "average": 7,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one\ntarget. Hit: 6 (1d8 + 2) piercing damage."
+      "text": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one\ntarget. Hit: 6 (1d8 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "senses": "darkvision 60 ft., passive Perception 12"
 }

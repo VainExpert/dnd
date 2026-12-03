@@ -1,5 +1,9 @@
 {
   "name": "Lion",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 364,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,24 +16,31 @@
   },
   "alignment": "unaligned",
   "ac": 12,
-  "hp": {
-    "average": 26,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 22,
+    "formula": "4d10"
+  },
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 17,
     "dex": 15,
-    "con": 13,
+    "con": 11,
     "int": 3,
     "wis": 12,
     "cha": 8
   },
   "skills": {
     "Perception": 3,
-    "Stealth": 6
+    "Stealth": 4
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -37,33 +48,58 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The lion has advantage on Wisdom (Perception) checks that rely on smell."
-    },
-    {
       "name": "Pack Tactics",
-      "text": "The lion has advantage on an attack roll against a creature if at least one of the lion's allies is within 5 ft. of the creature and the ally isn't incapacitated."
-    },
-    {
-      "name": "Pounce",
-      "text": "If the lion moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the lion can make one bite attack against it as a bonus action."
+      "text": "The lion has Advantage on an attack roll against a creature if at least one of the lion's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     },
     {
       "name": "Running Leap",
-      "text": "With a 10-foot running start, the lion can long jump up to 25 ft.."
+      "text": "With a 10-foot running start, the lion can Long Jump up to 25 feet."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage."
+      "name": "Multiattack",
+      "text": "The lion makes two Rend attacks. It can replace one attack with a use of Roar."
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Roar",
+      "text": "Wisdom Saving Throw: DC 11, one creature within 15 feet. Failure: The target has the Frightened condition until the start of the lion's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 11,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert",
+    "Grassland",
+    "Hill",
+    "Mountain"
+  ]
 }

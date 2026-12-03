@@ -1,13 +1,13 @@
 {
   "id": "magicitem-stab-der-insektenschwaerme",
   "type": "item",
-  "name": "Stab der Insektenschwärme",
+  "name": "Staff of Swarming Insects",
   "rules_version": "2024",
-  "source": "a-z.html",
-  "item_category": "staff",
-  "rarity": "selten",
+  "source": "XDMG",
+  "item_category": "weapon",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "erfordert Einstimmung durch einen Barden, Druiden, Hexenmeister, Kleriker, Magier oder Zauberer",
+  "attunement_text": "requires attunement by a bard, cleric, druid, sorcerer, warlock, or wizard",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,17 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +44,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Stab hat zehn Ladungen und erhält täglich im Morgengrauen 1W6+4 verbrauchte Ladungen zurück. Wenn du die letzte Ladung verbraucht hast, würfle mit einem W20. Bei einer 1 frisst ein Insektenschwarm den Stab auf und verschwindet dann. Zauber:  Wenn du den Stab hältst, kannst du als Aktion einige seiner Ladungen verbrauchen, um einen der folgenden Zauber mit ihm zu wirken, wobei du deinen Zauberrettungswurf-SG verwendest: Insektenplage  (fünf Ladungen) oder Rieseninsekt  (vier Ladungen). Insektenschwarm:  Wenn du den Stab hältst, kannst du eine Aktion verwenden und eine Ladung verbrauchen, um einen Schwarm harmloser fliegender Insekten erscheinen zu lassen, die sich im Radius von neun Metern um dich herum ausbreiten. Die Insekten verweilen zehn Minuten lang und bewirken, dass der Bereich für andere Kreaturen als dich komplett verschleiert ist. Der Schwarm bewegt sich mit dir, mit dir als seinem Mittelpunkt. Wind mit einer Geschwindigkeit von mindestens 16 Kilometern pro Stunde vertreibt den Schwarm und beendet den Effekt.",
-  "tags": []
+  "text": "This staff has 10 charges.\n\nInsect Cloud. While holding the staff, you can take a Magic action and expend 1 charge to cause a swarm of harmless flying insects to fill a 30-foot Emanation originating from you. The insects remain for 10 minutes, making the area Heavily Obscured for creatures other than you. A strong wind (like that created by Gust of Wind) disperses the swarm and ends the effect.\n\nSpells. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC and spell attack modifier. The table indicates how many charges you must expend to cast the spell.\n\nSpell | Charge Cost\nGiant Insect | 4\nInsect Plague | 5\n\nRegaining Charges. The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, a swarm of insects consumes and destroys the staff, then disperses.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 309,
+  "aliases": [
+    "Stab der Insektenschwärme"
+  ]
 }

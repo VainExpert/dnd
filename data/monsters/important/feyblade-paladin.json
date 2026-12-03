@@ -15,9 +15,11 @@
   "ac": 20,
   "hp": {
     "average": 86,
-    "formula": ""
+    "formula": "8d10 + 4d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 8,
@@ -37,7 +39,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -46,7 +49,20 @@
     },
     {
       "name": "Divine Smite",
-      "text": "When the paladin hits with a melee\nweapon attack, it can expend a spell slot to deal an\naddition 9 (2d8) radiant damage, in addition to the\nweapon's damage. This damage increases by 1d8\nradiant damage per spell slot level above 1st."
+      "text": "When the paladin hits with a melee\nweapon attack, it can expend a spell slot to deal an\naddition 9 (2d8) radiant damage, in addition to the\nweapon's damage. This damage increases by 1d8\nradiant damage per spell slot level above 1st.",
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "2d8",
+          "average": 9,
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "1d8",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Dueling Fighting Style",
@@ -58,11 +74,27 @@
     },
     {
       "name": "Pact Magic",
-      "text": "The paladin is a 9th-level spellcaster. Its\nspellcasting ability is Charisma (spell save DC 16, +8 to\nhit with spell attacks). It regains these expended\nspellslots when it finishes a short or long rest. The\npaladin has the following warlock spells prepared:\n\n* Cantrips (at will): <i>blade ward, eldritch blast, true strike</i>\n\n* 1st-2nd level (2 2nd-level slots): <i>calm emotions, darkness, faerie fire, phantasmal force, sleep</i>"
+      "text": "The paladin is a 9th-level spellcaster. Its\nspellcasting ability is Charisma (spell save DC 16, +8 to\nhit with spell attacks). It regains these expended\nspellslots when it finishes a short or long rest. The\npaladin has the following warlock spells prepared:\n\n* Cantrips (at will): <i>blade ward, eldritch blast, true strike</i>\n\n* 1st-2nd level (2 2nd-level slots): <i>calm emotions, darkness, faerie fire, phantasmal force, sleep</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 16,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The paladin is a 9th-level spellcaster. Its\nspellcasting ability is charisma (spell save DC 16, +8 to\nhit with spell attacks). The paladin has the following\npaladin spells prepared:\n\n* 1st level (4 slots): <i>bless, detect good and evil, ensnaring strike, speak with animals</i>\n\n* 2nd level (2 slots): <i>find steed, lesser restoration, magic weapon, moonbeam, misty step</i>"
+      "text": "The paladin is a 9th-level spellcaster. Its\nspellcasting ability is charisma (spell save DC 16, +8 to\nhit with spell attacks). The paladin has the following\npaladin spells prepared:\n\n* 1st level (4 slots): <i>bless, detect good and evil, ensnaring strike, speak with animals</i>\n\n* 2nd level (2 slots): <i>find steed, lesser restoration, magic weapon, moonbeam, misty step</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 16,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -74,8 +106,37 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 10 (1d8 + 6) slashing damage, or 9\n(1d10 + 4) slashing damage if used with two hands."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 10 (1d8 + 6) slashing damage, or 9\n(1d10 + 4) slashing damage if used with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Wis +4, Cha +8",
+  "senses": "passive Perception 10"
 }

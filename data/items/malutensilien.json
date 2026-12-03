@@ -1,21 +1,21 @@
 {
   "id": "malutensilien",
   "type": "item",
-  "name": "Malutensilien",
+  "name": "Painter's Supplies",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Werkzeugladen",
-    "Juwelier",
-    "Tempel",
-    "Feine Künste"
+    "Tool Shop",
+    "Jeweler",
+    "Temple",
+    "Fine Arts"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -28,7 +28,7 @@
   },
   "price": {
     "amount": 10,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -44,12 +44,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Pinsel, Farben, Leinwand etc. Nutzen: Male ein erkennbares Bild von jemandem, der gesehen wurde (SG 10). Fertigen: Druidischer Fokus, Heiliges Symbol",
+  "text": "- Ability: Wisdom\n- Utilize: Paint a recognizable image of something you've seen (DC 10)\n- Craft: Druidic Focus, Holy Symbol",
   "tags": [
-    "handwerk",
-    "werkzeug",
-    "nützlich",
-    "kunst",
-    "markieren"
+    "adventuring-gear",
+    "Handicraft",
+    "tool",
+    "utility",
+    "Art",
+    "Marking"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Malutensilien"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Paint a recognizable image of something you've seen",
+      "ability": "wis",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

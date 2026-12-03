@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 58,
-    "formula": ""
+    "formula": "6d8 + 31"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 16,
@@ -31,7 +33,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -48,13 +51,40 @@
     {
       "name": "Warhammer",
       "type": "special",
-      "text": "+5 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 3) bludgeoning damage."
+      "text": "+5 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 3) bludgeoning damage.",
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Bite",
       "type": "special",
-      "text": "+5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage."
+      "text": "+5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.",
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chain mail",
+  "saving_throws": "Dex +5",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ]
 }

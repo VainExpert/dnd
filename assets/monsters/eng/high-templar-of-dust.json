@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 189,
-    "formula": ""
+    "formula": "18d10 + 90"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 22,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -69,5 +72,17 @@
       "text": "The Templar hurls a ball of fire that\nexplodes at a point it can see within 60 feet.\nEach creature within a sphere of 10-foot radius\ncentered on that point must make a DC 15 Dexterity\nsaving throw. The sphere spreads around\ncorners. On a failed save, a creature takes 10\n(3d6) fire damage, or half as much damage on a\nsuccessful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Con +9, Wis +7, Cha +5",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "fire, lightning, cold, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

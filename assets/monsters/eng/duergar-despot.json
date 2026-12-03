@@ -15,9 +15,11 @@
   "ac": 21,
   "hp": {
     "average": 119,
-    "formula": ""
+    "formula": "14d8 + 56"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 20,
     "dex": 5,
@@ -54,6 +56,37 @@
       "text": "While in sunlight, the duergar despot has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The despot makes two iron fist attacks and two stomping foot attacks. It can replace up to four of these attacks with uses of its Flame Jet."
+    },
+    {
+      "name": "Iron Fist",
+      "type": "special",
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage. If the target is a Large or smaller creature, it must make a successful DC 17 Strength saving throw or be thrown up to 30 feet away in a straight line. The target is knocked prone and then takes 10 (3d6) bludgeoning damage."
+    },
+    {
+      "name": "Stomping Foot",
+      "type": "special",
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 9 (1d8 + 5) bludgeoning damage, or 18 (3d8 + 5) bludgeoning damage to a prone target."
+    },
+    {
+      "name": "Flame Jet",
+      "type": "special",
+      "text": "The duergar spews flames in a line 100 feet long and 5 feet wide. Each creature in the line must make a DC 16 Dexterity saving throw, taking 18 (4d8) fire damage on a failed save, or half as much damage on a successful one."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 188,
+  "ac_note": "natural armor",
+  "saving_throws": "Con +8, Wis +6",
+  "senses": "darkvision 120 ft., passive Perception 12",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ]
 }

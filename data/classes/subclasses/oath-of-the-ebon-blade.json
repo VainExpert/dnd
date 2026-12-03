@@ -1,0 +1,367 @@
+{
+  "id": "oath-of-the-ebon-blade",
+  "type": "subclass",
+  "name": "Oath of the Ebon Blade",
+  "original_name": "Oath of the Ebon Blade",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/wow",
+  "source_urls": [
+    "https://www.dndbeyond.com/sources/dnd/wow",
+    "https://5e.tools/data/class/class-deathknight.json"
+  ],
+  "source_page": 12,
+  "summary": "Runeforge your weapons and choose Blood, Frost, or Unholy powers for your death knight.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Runeforge your weapons and choose Blood, Frost, or Unholy powers for your death knight."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Oath of the Ebon Blade"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Oath of the Ebon Blade Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Runeforging"
+    },
+    {
+      "type": "paragraph",
+      "text": "Inscribe a melee weapon with a rune after a long rest. The rune determines your available powers."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Runic Power"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spend Channel Divinity after Rune Strike for an effect based on your rune."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 7: Aura of Deathly Endurance"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your Aura of Protection also grants cold, necrotic, and psychic resistance."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 15: Runic Mastery"
+    },
+    {
+      "type": "paragraph",
+      "text": "Invoke a special effect of your rune once per long rest."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 20: Aspect of the Horsemen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use a Bonus Action to gain the oath's strongest benefits for up to 10 minutes once per long rest."
+    }
+  ],
+  "class": "Death Knight",
+  "class_id": "death-knight",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Oath of the Ebon Blade",
+        "Oath of the Ebon Blade Spells",
+        "Runeforging",
+        "Runic Power"
+      ],
+      "feature_details": [
+        {
+          "name": "Oath of the Ebon Blade"
+        },
+        {
+          "name": "Oath of the Ebon Blade Spells",
+          "spells": [
+            "death grip",
+            "vampiric blood",
+            "chains of ice",
+            "scourge strike",
+            "death and decay",
+            "spiritual weapon",
+            "frostscythe",
+            "ray of enfeeblement",
+            "summon undead",
+            "leeching strike",
+            "remorseless winter",
+            "bestow curse",
+            "freedom of movement",
+            "evard's black tentacles",
+            "ice storm",
+            "blight",
+            "circle of power",
+            "bonestorm",
+            "cone of cold",
+            "contagion"
+          ]
+        },
+        {
+          "name": "Runeforging",
+          "dice": [
+            "1d4"
+          ],
+          "text": "Inscribe a melee weapon with a rune after a long rest. The rune determines your available powers."
+        },
+        {
+          "name": "Runic Power",
+          "dice": [
+            "2d6",
+            "1d6"
+          ],
+          "spells": [
+            "rune strike"
+          ],
+          "text": "Spend Channel Divinity after Rune Strike for an effect based on your rune."
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Aura of Deathly Endurance"
+      ],
+      "feature_details": [
+        {
+          "name": "Aura of Deathly Endurance",
+          "text": "Your Aura of Protection also grants cold, necrotic, and psychic resistance."
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Runic Mastery"
+      ],
+      "feature_details": [
+        {
+          "name": "Runic Mastery",
+          "dice": [
+            "8d6"
+          ],
+          "spells": [
+            "summon undead"
+          ],
+          "saving_throw_abilities": [
+            "dex"
+          ],
+          "text": "Invoke a special effect of your rune once per long rest."
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "features": [
+        "Aspect of the Horsemen"
+      ],
+      "feature_details": [
+        {
+          "name": "Aspect of the Horsemen",
+          "text": "Use a Bonus Action to gain the oath's strongest benefits for up to 10 minutes once per long rest."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Blood",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "death grip",
+          "vampiric blood"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Blood",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "death and decay",
+          "spiritual weapon"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Blood",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "summon undead",
+          "leeching strike"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 13,
+        "option": "Blood",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "freedom of movement",
+          "evard's black tentacles"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "option": "Blood",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "circle of power",
+          "bonestorm"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Frost",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "death grip",
+          "chains of ice"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Frost",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "death and decay",
+          "frostscythe"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Frost",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "summon undead",
+          "remorseless winter"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 13,
+        "option": "Frost",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "freedom of movement",
+          "ice storm"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "option": "Frost",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "circle of power",
+          "cone of cold"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "option": "Unholy",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "death grip",
+          "scourge strike"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "option": "Unholy",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "death and decay",
+          "ray of enfeeblement"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "option": "Unholy",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "summon undead",
+          "bestow curse"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 13,
+        "option": "Unholy",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "freedom of movement",
+          "blight"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "option": "Unholy",
+        "abilities": [
+          "cha"
+        ],
+        "spells": [
+          "circle of power",
+          "contagion"
+        ]
+      }
+    ]
+  }
+}

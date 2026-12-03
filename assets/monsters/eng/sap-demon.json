@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 67,
-    "formula": ""
+    "formula": "15d6 + 15"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -63,5 +64,16 @@
       "text": "The sap demon slides down the throat of a sleeping, helpless, or grappled living creature of Medium size or smaller. Once inside, the sap demon takes control of its host, as per the dominate monster spell (Wisdom DC 12 negates). While dominated, the host gains blindsight 90 feet. The host drips blood from its ears, nose, eyes, or from a wound that resembles the injury done to the sap demon's tree (1 damage/ hour). Damage inflicted on the host has no effect on the sap demon. If the host dies or is reduced to 0 hit points, the sap demon must leave the body within one hour."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural",
+  "senses": "blindsight 90 ft. (blind beyond this radius), passive Perception 12",
+  "damage_immunities": [
+    "bludgeoning; acid, lightning"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, prone"
+  ],
+  "damage_resistances": [
+    "piercing and slashing from nonmagical weapons"
+  ]
 }

@@ -1,25 +1,25 @@
 {
   "id": "mithrilruestung",
   "type": "item",
-  "name": "Mithrilrüstung",
+  "name": "Mithral Armor",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Lederer",
-    "Schneider"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Leatherworker",
+    "Tailor"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -43,14 +43,27 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Kann jede mittlere bis schwere Rüstungsart sein (außer Fell). Mithril ist ein leichtes, flexibles Metall. Mithrilkettenhemden oder -brustplatten können unter normalen Kleidungsstücken getragen werden. Rüstungen aus Mithril geben keinen Heimlichkeit-Nachteil und haben keine STR-Vorraussetzung.",
+  "text": "Mithral is a light, flexible metal. A mithral chain shirt or breastplate can be worn under normal clothes.\n\nIf the armor normally imposes disadvantage on Dexterity (Stealth) checks or has a Strength requirement, the mithral version of the armor doesn't.",
   "tags": [
-    "abenteuer",
-    "magisch",
-    "abwehr",
-    "schmied",
-    "rüstung",
-    "ungewöhnlich",
+    "armor",
+    "equippable",
+    "slot-armor",
+    "adventuring",
+    "magic",
+    "defense",
+    "blacksmith",
+    "uncommon",
     "mithril"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 279,
+  "aliases": [
+    "Mithrilrüstung"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor"
   ]
 }

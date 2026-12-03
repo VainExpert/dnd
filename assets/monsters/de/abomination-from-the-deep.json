@@ -1,6 +1,6 @@
 {
-  "name": "Das Ungeheuer aus der Tiefe",
-  "size": "Mittelgroß",
+  "name": "Abomination from the Deep",
+  "size": "Medium",
   "type": {
     "type": "aberration",
     "tags": [
@@ -10,13 +10,14 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 15,
   "hp": {
     "average": 120,
-    "formula": ""
+    "formula": "16d10 + 32"
   },
   "speed": {
+    "walk": 30,
     "swim": 60
   },
   "abilities": {
@@ -38,39 +39,46 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Das Ungeheuer kann sowohl an Land als auch im Wasser atmen."
+      "name": "Amphibious",
+      "text": "The abomination can breathe air and water."
     },
     {
-      "name": "Natürliche Tarnung",
-      "text": "Das Ungeheuer hat einen Vorteil\nbei Versteck-Proben in aquatischen Umgebungen."
+      "name": "Natural Camouflage",
+      "text": "The abomination has advantage\non stealth checks in aquatic environments."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das Ungeheuer führt drei Angriffe aus:\nzwei mit seinen Klauen und einen mit seinem Biss."
+      "text": "The abomination makes three attacks:\ntwo with its claws and one with its bite."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite:1,5 m .,\nein Ziel. Treffer: 8 (1d8 + 4) Schnittschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5ft.,\none target. Hit: 8 (1d8 + 4) slashing damage."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite 1,5 m.,\nein Ziel. Treffer: 13 (2d8 + 4) Durchdringungsschaden, und\ndas Ziel muss einenDC 14  Konstitutions-\nRettungswurf bestehen, um nicht gelähmt zu werden. Bei einem misslungenen\nRettungswurf beginnt der Körper der Kreatur zu tauben und sie ist\ngefesselt. Sie muss den Rettungswurf am\nEnde ihres nächsten Zuges wiederholen. Bei Erfolg endet der Effekt.\nBei einem Fehlschlag ist die Kreatur für 1 Stunde gelähmt."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5ft.,\none target. Hit: 13 (2d8 + 4) piercing damage, and\nthe target must succeed on a DC 14 Constitution\nsaving throw against being paralyzed. On a failed\nsave, the creature’s body begins to go numb and is\nrestrained. It must repeat the saving throw at the\nend of its next turn. On a success, the effect ends.\nOn a failure, the creature is paralyzed for 1 hour."
     },
     {
-      "name": "Verfaulter Wasserstrahl (Aufladen 5-6)",
+      "name": "Putrid Water Spray (Recharge 5-6)",
       "type": "special",
-      "text": "Das Monstrum\nspritzt in einem 9 Meter langen Bogen fauliges Wasser.\nJede Kreatur in diesem Bereich muss einenDC 14\nGeschicklichkeits-Rettungswurf durchführen und erleidet bei einem misslungenen\nRettungswurf 16 (3d10\n) nekrotischen\nSchaden und 16 (3d10\n) Giftschaden oder bei einem erfolgreichen\nRettungswurf die Hälfte dieses Schadens.\nDas Monstrum kann jede von\ndieser Fähigkeit betroffene Kreatur in5 miles\neinem Umkreis von  Meter für die nächsten 24\nStunden aufspüren."
+      "text": "The abomination\nunleashes a spray of foul water in a 30-foot line.\nEach creature in that area must make a DC 14\nDexterity saving throw, taking 16 (3d10) necrotic\ndamage and 16 (3d10) poison damage on a failed\nsave, or half as much damage on a successful one.\nThe abomination can track any creature affected by\nthis ability up to 5 miles away for the next 24\nhours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 14",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/abomination-from-the-deep",
+  "aliases": [
+    "Das Ungeheuer aus der Tiefe"
+  ]
 }

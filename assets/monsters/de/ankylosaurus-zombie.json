@@ -1,6 +1,6 @@
 {
-  "name": "Zombie-Ankylosaurus",
-  "size": "Riesig",
+  "name": "Ankylosaurus Zombie",
+  "size": "Huge",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tomb-of-annihilation"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 14,
   "hp": {
     "average": 68,
-    "formula": ""
+    "formula": "8d12 +16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 19,
     "dex": 9,
@@ -34,16 +36,28 @@
   },
   "traits": [
     {
-      "name": "Die Standhaftigkeit der Untoten",
-      "text": "Wenn der Schaden die Trefferpunkte des Zombies auf 0 reduziert, muss er einen Konstitutionsrettungswurf mit einer Schwierigkeitsklasse von 5 + dem erlittenen Schaden ausführen, es sei denn, es handelt sich um Strahlenschaden oder um einen kritischen Treffer. Bei Erfolg sinken die Trefferpunkte des Zombies stattdessen auf 1."
+      "name": "Undead fortitude",
+      "text": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
     }
   ],
   "actions": [
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf den Treffer, Reichweite10 ft: , ein Ziel. Treffer: 18 (4d6 +4) Bludgeoning-Schaden. Ist das Ziel eine Kreatur, muss sie einenDC 14Stärke-Rettungswurf bestehen oder wird zu Boden geworfen."
+      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 18 (4d6 +4) bludgeoning damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ankylosaurus-zombie",
+  "aliases": [
+    "Zombie-Ankylosaurus"
+  ]
 }

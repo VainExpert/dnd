@@ -1,6 +1,6 @@
 {
-  "name": "Drachen aus dem alten Verlies",
-  "size": "Gigantisch",
+  "name": "Ancient Dungeon Dragon",
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
@@ -15,9 +15,10 @@
   "ac": 19,
   "hp": {
     "average": 490,
-    "formula": ""
+    "formula": "28d20 + 196"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -41,71 +42,120 @@
   ],
   "challenge": {
     "cr": "21",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 33000
   },
   "traits": [
     {
-      "name": "Sonderausstattung",
-      "text": "Der Drache ist mit einer Kristallkugel verbunden, die\nirgendwo in seiner labyrinthartigen Höhle versteckt ist. Verliert ein Dungeon-Drache\nseine Kristallkugel, kann er innerhalb von 10 Tagen eine neue erschaffen."
+      "name": "Special Equipment",
+      "text": "The dragon is attuned to a crystal ball, which is\nhidden somewhere within its labyrinthine lair. If a dungeon dragon loses\nits crystal ball, it can create a new one over the course of 10 days."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Dungeon-Drachen\nist Charisma (Zauber-RettungswurfDC 19, +11 auf Treffer bei Zauberangriffen). Er kann\ndie folgenden Zauber wirken, für die keine materiellen Komponenten erforderlich sind.\n\n* Beliebig oft: Alarm, Arkanes Schloss, Magie entdecken, Gedanken entdecken, Fallen finden, Schutzglyphe, Identifizieren, Klopfen, Hellsehen, Stein formen, Steinwand\n\n* Jeweils 3/Tag: Magie bannen, halluzinatorisches Gelände, Kreatur orten, Objekt orten, Bild projizieren\n\n* 1/Tag: Den Weg finden, Labyrinth, arkane Fata Morgana, Durch die Wand gehen"
+      "name": "Innate Spellcasting",
+      "text": "The dungeon dragon’s innate spellcasting ability\nis Charisma (spell save DC 19, +11 to hit with spell attacks). It can cast\nthe following spells, requiring no material components.\n\n* At will: <i>alarm, arcane lock, detect magic, detect thoughts, find traps, glyph of warding, identify, knock, scrying, stone shape, wall of stone</i>\n\n* 3/day each: <i>dispel magic, hallucinatory terrain, locate creature, locate object, project image</i>\n\n* 1/day: <i>find the path, maze, mirage arcane, passwall</i>"
     },
     {
-      "name": "Labyrinthische Erinnerung",
-      "text": "Der Dungeon-Drache kann sich jeden Weg,\nden er zurückgelegt hat, genau ins Gedächtnis rufen."
+      "name": "Labyrinthine Recall",
+      "text": "The dungeon dragon can perfectly recall any path\nit has traveled."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er\nsich stattdessen für einen Erfolg entscheiden."
+      "name": "Legendary Resistance (3/day)",
+      "text": "If the dragon fails a saving throw, it can\nchoose to succeed instead."
     },
     {
-      "name": "Trap-Meister",
-      "text": "Der Dungeon-Drache hat einen Vorteil bei Rettungswürfen\ngegen die Auswirkungen von Fallen."
+      "name": "Trap Master",
+      "text": "The dungeon dragon has advantage on saving throws\nagainst the effects of traps."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache setzt seine „Furchteinflößende Präsenz“ ein und führt drei\nAngriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon uses its Frightful Presence and makes three\nattacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +15 auf Treffer, Reichweite15 ft: , ein Ziel. Treffer: 19\n(2d10 + 8) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +15 to hit, reach 15 ft., one target. Hit: 19\n(2d10 + 8) piercing damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +15 auf Treffer, Reichweite10 ft: ., ein Ziel. Treffer: 15\n(2d6 + 8) Schnittschaden."
+      "text": "Melee Weapon Attack: +15 to hit, reach 10 ft., one target. Hit: 15\n(2d6 + 8) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +15 auf Treffer, Reichweite20 ft: ., ein Ziel. Treffer: 17\n(2d8 + 8) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +15 to hit, reach 20 ft., one target. Hit: 17\n(2d8 + 8) bludgeoning damage."
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jede Kreatur nach Wahl des Drachen, die sich in\n120 feetseiner Nähe befindet und ihn wahrnimmt, muss einenDC 19  Weisheits-\nRettungswurf bestehen oder wird für 1 Minute verängstigt. Eine Kreatur kann den\nRettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt auf sich selbst bei\nErfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für\nsie endet, ist die Kreatur für die nächsten\n24 Stunden immun gegen die Furchterregende Präsenz des Drachen."
+      "text": "Each creature of the dragon’s choice that is within\n120 feet of the dragon and aware of it must succeed on a DC 19 Wisdom\nsaving throw or become frightened for 1 minute. A creature can repeat the\nsaving throw at the end of each of its turns, ending the effect on itself on\na success. If a creature’s saving throw is successful or the effect ends for\nit, the creature is immune to the dragon’s Frightful Presence for the next\n24 hours."
     },
     {
-      "name": "Form ändern",
+      "name": "Change Shape",
       "type": "special",
-      "text": "Der Drache verwandelt sich auf magische Weise in ein humanoides Wesen\noder eine Bestie, deren Herausforderungsgrad nicht höher ist als sein eigener, oder zurück\nin seine wahre Gestalt. Er kehrt zu seiner wahren Gestalt zurück, wenn er stirbt. Jegliche Ausrüstung,\ndie er trägt oder bei sich hat, wird von der neuen Gestalt absorbiert oder von ihr getragen (nach\nWahl des Drachen).\n\nIn seiner neuen Gestalt behält der Drache seine Gesinnung, Trefferpunkte, Trefferwürfel,\ndie Fähigkeit zu sprechen, Fertigkeiten, legendäre Resistenz, Höhlenaktionen sowie\nseine Intelligenz-, Weisheits- und Charismawerte und diese Aktion. Seine\nWerte und Fähigkeiten werden ansonsten durch die der neuen Gestalt ersetzt,\nmit Ausnahme der Klassenmerkmale oder legendären Aktionen dieser Gestalt."
+      "text": "The dragon magically polymorphs into a humanoid\nor beast that has a challenge rating no higher than its own, or back\ninto its true form. It reverts to its true form if it dies. Any equipment\nit is wearing or carrying is absorbed or borne by the new form (the\ndragon’s choice).\n\nIn a new form, the dragon retains its alignment, hit points, Hit Dice,\nability to speak, proficiencies, Legendary Resistance, lair actions, and\nIntelligence, Wisdom, and Charisma scores, as well as this action. Its\nstatistics and capabilities are otherwise replaced by those of the new form,\nexcept for class features or legendary actions of that form."
     },
     {
-      "name": "Verwirrungsatem (Aufladen 5–6)",
+      "name": "Confusion Breath (Recharge 5–6)",
       "type": "special",
-      "text": "Der Drache speit Gas in einem 90-Fuß-\nKegel, der sich um Ecken herum ausbreitet. Jede Kreatur in diesem Bereich muss einen\nDC 22Konstitutions-Rettungswurf bestehen. Bei einem misslungenen Rettungswurf ist die Kreatur\n1 Minute lang verwirrt. Während sie verwirrt ist, nutzt die Kreatur ihre Aktion, um\nin eine zufällige Richtung zu sprinten, selbst wenn diese Bewegung die Kreatur in\ngefährliche Bereiche führt. Eine verwirrte Kreatur kann den Rettungswurf am\nEnde jedes ihrer Züge wiederholen und beendet den Effekt bei einem Erfolg."
+      "text": "The dragon exhales gas in a 90-foot\ncone that spreads around corners. Each creature in that area must succeed\non a DC 22 Constitution saving throw. On a failed save, the creature is\nconfused for 1 minute. While confused, the creature uses its action to\nDash in a random direction, even if that movement takes the creature into\ndangerous areas. A confused creature can repeat the saving throw at the\nend of each of its turns, ending the effect on a success."
     },
     {
-      "name": "Dominieren",
+      "name": "Dominate",
       "type": "special",
-      "text": "Eine Kreatur, die der Drache in60 feetseiner Nähe sieht, muss\neinenDC 19Weisheits-Rettungswurf bestehen oder wird für 1 Stunde verzaubert.\nDie Kreatur hat Vorteil, wenn der Drache gegen sie kämpft. Solange die Kreatur\nverzaubert ist, besteht eine telepathische Verbindung zwischen ihr und dem\nDrachen, solange sich beide auf derselben Existenzebene befinden, und der Drache kann\nder Kreatur Befehle erteilen, solange sie bei Bewusstsein ist (keine Aktion\nerforderlich), denen sie nach besten Kräften zu folgen versucht.\n\nDer Drache kann eine Aktion aufwenden, um die vollständige und präzise Kontrolle\nüber das Ziel zu erlangen. Bis zum Ende des nächsten Zuges des Drachen führt die Kreatur\nnur die Aktionen aus, die der Drache ihr vorschreibt, und tut nichts,\nwas der Drache ihr nicht erlaubt. Darüber hinaus kann der Drache die Kreatur auch\ndazu veranlassen, eine Reaktion einzusetzen, doch dazu muss der Drache ebenfalls\neine Reaktion aufwenden.\n\nDie verzauberte Kreatur kann den Rettungswurf wiederholen, wann immer sie\nSchaden erleidet. Bei einem erfolgreichen Rettungswurf endet der Zauber."
+      "text": "One creature the dragon can see within 60 feet of it must\nsucceed on a DC 19 Wisdom saving throw or be charmed for 1 hour.\nThe creature has advantage if the dragon is fighting it. While the creature\nis charmed, the dragon has a telepathic link with it as long as it and the\ndragon are on the same plane of existence, and the dragon can issue\ncommands to the creature as long as it is conscious (no action\nrequired), which it does its best to obey.\n\nThe dragon can use an action to take total and precise control\nof the target. Until the end of the dragon’s next turn, the creature\ntakes only the actions the dragon dictates and doesn’t do anything\nthat the dragon does not allow it to. In addition, the dragon can also\ncause the creature to use a reaction, but this requires the dragon to use its\nreaction as well.\n\nThe charmed creature can repeat the saving throw whenever it takes\ndamage. If the saving throw succeeds, the spell ends."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +14, Wis +10, Cha +11",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 27",
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 23 Dexterity\nsaving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn.",
+  "lair_actions": [
+    {
+      "name": "Illusory Terrain",
+      "text": "The dungeon dragon uses illusions to subtly\nmanipulate creatures within its lair, as if it had cast the hallucinatory\nterrain, project image, or mirage arcane spell, targeting any location\nwithin its lair that it can see."
+    },
+    {
+      "name": "Changing Maze",
+      "text": "The dungeon dragon manipulates the stone of its\nlabyrinth as if it had cast the stone shape spell, targeting any location\nwithin its lair that it can see."
+    },
+    {
+      "name": "Stone Walls",
+      "text": "The dungeon dragon creates walls of stone as if it had cast\nthe wall of stone spell, targeting any location within its lair that it can see.\nWhen cast in this way, the dragon does not need to concentrate on the spell\nand its effects become permanent immediately."
+    }
+  ],
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the dragon takes a lair\naction to cause one of the following effects; the dragon can’t use the same\neffect two rounds in a row:",
+  "regional_effects": [
+    {
+      "name": "Minotaur Meeting",
+      "text": "Minotaurs are strangely drawn to the area\nsurrounding a dungeon dragon’s lair, often seeking to emulate the master\nof mazes."
+    },
+    {
+      "name": "Weather Alteration",
+      "text": "Once per day, the dungeon dragon can alter the\nweather in a 6-mile radius centered on its lair.\n\nIf the dragon dies these effects fade over 1d10 days."
+    }
+  ],
+  "regional_effects_intro": "The region containing the ancient dungeon dragon’s lair is changed by\nits presence, which creates one or more of the following effects:",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-dungeon-dragon",
+  "aliases": [
+    "Drachen aus dem alten Verlies"
+  ]
 }

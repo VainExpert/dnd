@@ -1,6 +1,6 @@
 {
-  "name": "Baba Yagas Hütte",
-  "size": "Gigantisch",
+  "name": "Baba Yaga's Hut",
+  "size": "Gargantuan",
   "type": {
     "type": "construct",
     "tags": [
@@ -10,13 +10,15 @@
       "homebrew"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 17,
   "hp": {
     "average": 154,
-    "formula": ""
+    "formula": "11d20 + 33"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 23,
     "dex": 9,
@@ -31,56 +33,72 @@
   ],
   "challenge": {
     "cr": "12",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 8400
   },
   "traits": [
     {
-      "name": "Schein",
-      "text": "Solange die Hütte stillsteht,\nist sie von einer gewöhnlichen (wenn auch grässlich\ngeschmückten) Hütte nicht zu unterscheiden."
+      "name": "False Appearance",
+      "text": "While the hut remains motionless, it\nis indistinguishable from an ordinary (albeit hideously\ndecorated) hut."
     },
     {
-      "name": "Unveränderliche Form",
-      "text": "Baba Yagas Hütte ist immun gegen alle\nZauber oder Effekte, die ihre Gestalt verändern würden."
+      "name": "Immutable Form",
+      "text": "Baba Yaga's Hut is immune to any\nspell or effect that would alter its form."
     },
     {
       "name": "Siege Monster",
-      "text": "Baba Yagas Hütte verursacht doppelten Schaden an\nObjekten und Gebäuden."
+      "text": "Baba Yaga's Hut deals double damage to\nobjects and structures."
     },
     {
-      "name": "Die beste Freundin einer Hexe",
-      "text": "Solange sie sich in der Nähe60 feetvon Baba\nYaga befindet, erhält die Hütte Zugang zu einer begrenzten Zauberspruchliste, wie\nunter „Gemeinsames Zaubern“ beschrieben."
+      "name": "A Witch's Best Friend",
+      "text": "While within 60 feet of Baba\nYaga, the hut gains access to a limited spell list, as\ndetailed under Shared Spellcasting."
     },
     {
-      "name": "Gemeinsames Zaubern",
-      "text": "Solange Baba Yaga und ihre Hütte\n60 feetnebeneinander stehen, können beide die\nfolgenden Zauber wirken, müssen sich jedoch die Zauberslots\nteilen. Für das Wirken dieser Zauber gilt die Hütte als Zauberwirker der Stufe 7.\nIhre Zauberfertigkeit ist Charisma\n(Zauber-Rettungswurf-SG beträgt 15, +7 auf Treffer bei Zauberangriffen). Die\nHütte beherrscht die folgenden Zauber, für die keine materiellen\nKomponenten benötigt werden:\n\n* Cantrips (beliebig oft): Druidenkunst, Kleine Illusion, Dornenpeitsche\n\n* 1. Stufe (4 Plätze): Verwickeln, Strahl der Krankheit\n\n* 2. Stufe (3 Plätze): Flammende Kugel, Mondstrahl\n\n* 3. Stufe (3 Plätze): Blitzruf, Pflanzenwachstum\n\n* 4. Stufe (1 Platz): Verwüstung"
+      "name": "Shared Spellcasting",
+      "text": "While Baba Yaga and her hut are\nwithin 60 feet of one another, they can each cast the\nfollowing spells but must share the spell slots among\nthemselves. For casting these spells, the hut is a 7thlevel\nspellcaster. Its spellcasting ability is Charisma\n(spell save DC is 15, +7 to hit with spell attacks). The\nhut knows the following spells, requiring no material\ncomponents:\n\n* Cantrips (at will): <i>druid craft, minor illusion, thorn whip</i>\n\n* 1st level (4 slots): <i>entangle, ray of sickness</i>\n\n* 2nd level (3 slots): <i>flaming sphere, moonbeam</i>\n\n* 3rd level (3 slots): <i>call lightning, plant growth</i>\n\n* 4th level (1 slot): <i>blight</i>"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Baba Yagas Hütte führt zwei Angriffe aus. Einen\nmit ihrem Tritt und einen mit ihrem klaffenden Rachen."
+      "text": "Baba Yaga's Hut makes two attacks. One\nwith its kick and one with its Gaping Maw."
     },
     {
       "name": "Kick",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffer, Reichweite5 ft: , ein\nZiel. Treffer: 39 (6d10+6) Bludgeoning-Schaden. Bei einem Treffer\nmüssen Ziele der Größe „Groß“ oder kleiner einenDC 15  Stärke-\nRettungswurf bestehen oder werden zu Boden geworfen."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one\ntarget. Hit 39 (6d10+6) bludgeoning damage. On a hit,\ntargets Large or smaller must make a DC 15 Strength\nsaving throw or be knocked prone."
     },
     {
-      "name": "Gähnende Schlucht",
+      "name": "Gaping Maw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5\nft: , ein Ziel. Verursacht 32 (6d12+6) Durchdringungsschaden. Bei einem\nTreffer werden Ziele der Größe „Groß“ oder kleiner festgehalten, während das Wesen\nversucht, das Ziel zu verschlingen."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5\nft., one target. Hit 32 (6d12+6) piercing damage. On a\nhit, targets Large or smaller are grappled as the hut\nattempts to eat the target."
     },
     {
-      "name": "Schwalbe",
+      "name": "Swallow",
       "type": "special",
-      "text": "Die Hütte führt einen Angriff mit dem „Gaping Maw“ gegen\nein großes oder kleineres Ziel aus, das sie im Griff hat. Trifft der Angriff,\nwird das Ziel verschluckt und der Griff endet. Das\nverschluckte Ziel hat vollständige Deckung gegen Angriffe und\nandere Effekte außerhalb der Hütte, während es ziellos in\neinem extradimensionalen Raum schwebt. Als Aktion am Ende\nihres Zuges kann eine verschluckte Kreatur einenDC 17 \nIntelligenz-Rettungswurf durchführen, um einen Weg zu finden,\naus der Hütte zu entkommen. Bei Erfolg wird die Kreatur an\neiner unbesetzten Stelle innerhalb5 feet  der Hütte ausgespuckt. Wenn die Hütte\nstirbt, spuckt sie alle verschluckten Kreaturen und Gegenstände aus."
+      "text": "The hut makes one gaping maw attack against\na Large or smaller target it is grappling. If the attack\nhits, the target is swallowed and the grapple ends. The\nswallowed target has total cover against attacks and\nother effects outside the hut as they float aimlessly in\nan extradimensional space. As an action at the end of\ntheir turn, a swallowed creature can make a DC 17\nIntelligence Saving Throw to find a means of escape\nfrom the hut. On a success, the creature is spit out in\nan unoccupied space within 5 feet of the hut. If the hut\ndies, it spits up all swallowed creatures and objects."
     },
     {
-      "name": "Mega Hop (Nachfüllpackung 5-6)",
+      "name": "Mega Hop (Recharge 5-6)",
       "type": "special",
-      "text": "Baba Yagas Hütte springt hoch\nin die Luft und landet an einer freien Stelle im120\nfeet\nUmkreis von  ihres ursprünglichen Standorts. Alle Kreaturen im Umkreis von 30\nFuß müssen einen Stärke-Rettungswurf durchführenDC 18\noder erleiden 51 (10d8+6\n) Blitzschaden und werden\nzu Boden geworfen. Bei einem erfolgreichen Rettungswurf erleidet eine Kreatur nur die Hälfte\ndes Schadens und wird nicht zu Boden geworfen."
+      "text": "Baba Yaga's Hut hops high\ninto the air, landing in an unoccupied space within 120\nfeet of its original location. All creatures within a 30-\nfoot radius must make a Strength saving throw DC 18\nor take 51 (10d8+6) thunder damage and be knocked\nprone. On a successful save, a creature takes half\ndamage and is not knocked prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Str +10, Con +6",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison, psychic"
+  ],
+  "condition_immunities": [
+    "charmed, exhausted, frightened, paralyzed, petrified, poisoned, prone"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/baba-yagas-hut",
+  "aliases": [
+    "Baba Yagas Hütte"
+  ]
 }

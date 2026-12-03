@@ -1,18 +1,52 @@
 {
   "id": "portal-sinn",
-  "name": "Portal-Sinn",
+  "name": "Warp Sense",
   "level": 2,
-  "school": "Erkenntnismagie",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (9 m Sphäre)",
-  "components": "V, G, M (ein Rasierklingenreben-Blatt)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Divination",
+  "casting_time": "1 Action",
+  "range": "Self",
+  "components": "V, S, M (a razorvine leaf)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Für die Wirkungsdauer spürst du die Anwesenheit von Portalen, auch inaktive, in einer 9 m Sphäre um dich herum.\nWenn du ein Portal findest, kannst du deine Aktion nutzen um das Portal zu studieren. Mache einen SG 15 Fähigkeitenwurf mit deinem Zauberfähigkeit-Modifikator.\nBei Erfolg: du kennst das Ziel des Portals und den Schlüssel, falls es einen braucht.\nBei Fehlschlag: du lernst nichts und kannst das Portal nicht studieren bis du den Zauber erneut wirkst.\nDer Zauber wird blockiert durch 30 cm Stein, 2,5 cm Metall, ein dünnes Bleiblech oder 1 m Holz oder Erde."
+  "text": "For the duration, you sense the presence of portals, even inactive ones, within 30 feet of yourself.\n\nIf you detect a portal in this way, you can use your action to study it. Make a DC 15 ability check using your spellcasting ability. On a successful check, you learn the destination plane of the portal and what portal key it requires, then the spell ends. On a failed check, you learn nothing and can't study that portal again using this spell until you cast it again.\n\nThe spell can penetrate most barriers but is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.",
+  "source": "SatO",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-sato.json",
+  "source_page_number": 12,
+  "aliases": [
+    "Portal-Sinn"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "detection",
+      "text": "For the duration, you sense the presence of portals, even inactive ones, within 30 feet of yourself.",
+      "inferred_from_text": true
+    },
+    {
+      "kind": "detection",
+      "text": "If you detect a portal in this way, you can use your action to study it.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-divination",
+    "concentration",
+    "detection"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-divination",
+    "concentration",
+    "detection"
+  ]
 }

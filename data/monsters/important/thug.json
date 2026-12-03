@@ -1,37 +1,46 @@
 {
   "name": "Thug",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 307,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1/2",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any non-good alignment",
-  "ac": 11,
+  "alignment": "neutral",
+  "ac": 12,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 32,
-    "formula": ""
+    "formula": "5d8 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
-    "dex": 11,
+    "dex": 12,
     "con": 14,
     "int": 10,
     "wis": 10,
     "cha": 11
   },
-  "skills": {
-    "Intimidation": 2
-  },
+  "skills": {},
   "languages": [
-    "any one language (usually Common)"
+    "Common"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -40,25 +49,69 @@
   "traits": [
     {
       "name": "Pack Tactics",
-      "text": "The thug has advantage on an attack roll against a creature if at least one of the thug's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The tough has Advantage on an attack roll against a creature if at least one of the tough's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "type": "special",
-      "text": "The thug makes two melee attacks."
-    },
-    {
       "name": "Mace",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) bludgeoning damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Heavy Crossbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage."
+      "text": "Ranged Attack Roll: +3, range 100/400 ft. Hit: 6 (1d10 + 1) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+1",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Tough",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Heavy Crossbow",
+    "Leather Armor",
+    "Mace"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

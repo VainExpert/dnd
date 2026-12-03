@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 127,
-    "formula": ""
+    "formula": "15d10 + 45"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -50,6 +51,27 @@
       "text": "Each creature that starts its turn within 10 feet of the corpse flower or one of its zombies must make a DC 14 Constitution saving throw, unless the creature is a construct or undead. On a failed save, the creature is incapacitated until the end of the turn. Creatures that are immune to poison damage or the poisoned condition automatically succeed on this saving throw. On a successful save, the creature is immune to the stench of all corpse flowers for 24 hours."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The corpse flower makes three tentacle attacks."
+    },
+    {
+      "name": "Tentacle",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 9 (2d6 + 2) bludgeoning damage, and the target must succeed on a DC 14 Constitution saving throw or take 14 (4d6) poison damage."
+    },
+    {
+      "name": "Harvest the Dead",
+      "type": "special",
+      "text": "The corpse flower grabs one unsecured dead humanoid within 10 feet of it and stuffs the corpse into itself, along with any equipment the corpse is wearing or carrying. The remains can be used with the Corpses trait."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 127,
+  "senses": "blindsight 120 ft. (blind beyond this radius), passive Perception 12",
+  "condition_immunities": [
+    "blinded, deafened"
+  ]
 }

@@ -1,21 +1,21 @@
 {
   "id": "handschuhe-des-schwimmens-und-kletterns",
   "type": "item",
-  "name": "Handschuhe des Schwimmens und Kletterns ",
+  "name": "Gloves of Swimming and Climbing",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schneider"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Tailor"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wondrous-item",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "",
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hands",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 200,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -35,16 +35,45 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "skill_athletics",
+      "value": 5,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "activity": "climb-or-swim"
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diese Handschuhe trägst, kosten dich Klettern und Schwimmen keine zusätzliche Bewegung, und du erhältst einen Bonus von +5 auf Athletik-Würfe, um zu klettern oder zu schwimmen.",
+  "text": "While wearing these gloves, climbing and swimming don't cost you extra movement, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim.",
   "tags": [
-    "handschuhe",
-    "magisch",
-    "schwimmen",
-    "klettern",
-    "bewegung"
+    "wondrous-item",
+    "equippable",
+    "slot-hands",
+    "attunement",
+    "Gloves",
+    "magic",
+    "Swim",
+    "Climbing",
+    "Movement"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 265,
+  "aliases": [
+    "Handschuhe des Schwimmens und Kletterns "
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "equippable",
+    "slot-hands",
+    "attunement"
   ]
 }

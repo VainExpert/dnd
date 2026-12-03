@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d6 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 16,
     "dex": 8,
@@ -60,5 +62,16 @@
       "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10\n(2d6 + 3) slashing damage plus 3 (1d6) fire damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "cold, fire; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ]
 }

@@ -1,20 +1,20 @@
 {
   "id": "zepter-des-pakthalters-3",
   "type": "item",
-  "name": "Zepter des Pakthalters, +3",
+  "name": "+3 Rod of the Pact Keeper",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "wand",
-  "rarity": "sehr selten",
+  "source": "XDMG",
+  "item_category": "rod",
+  "rarity": "very rare",
   "requires_attunement": true,
-  "attunement_text": "durch einen Hexenmeister",
+  "attunement_text": "requires attunement by a warlock",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -22,7 +22,7 @@
   },
   "price": {
     "amount": 1200,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -34,17 +34,57 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "spell_attack",
+      "value": 3,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "spellcasting_class": "warlock"
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "spell_save_dc",
+      "value": 3,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "spellcasting_class": "warlock"
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn dieses Zepter getragen wird, bekommst du einen +3 Bonus auf Zauberangriffswürfe und der Zauberrettung-SG für deine Hexenmeister-Zauber. Auch kannst du einmal pro Langer Rast mit einer Aktion einen Zauberplatz wiederherstellen.",
+  "text": "While holding this rod, you gain a +3 bonus to spell attack rolls and to the saving throw DCs of your Warlock spells.\n\nIn addition, you can regain one spell slot as a Magic action while holding the rod. You can't use this property again until you finish a Long Rest.",
   "tags": [
-    "magisch",
-    "zepter",
-    "bonus",
-    "hexenmeister",
-    "aktion",
-    "zauberplatz"
+    "rod",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "magic",
+    "Scepter",
+    "Bonuses",
+    "warlock",
+    "action",
+    "The Magic Place"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 301,
+  "aliases": [
+    "Zepter des Pakthalters, +3"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "rod",
+    "equippable",
+    "slot-hand",
+    "attunement"
   ]
 }

@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 255,
-    "formula": ""
+    "formula": "30d8 + 120"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 10,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -45,6 +48,23 @@
       "text": "If another creature deals damage to the Angry, the Angry's attack rolls have advantage until the end of its next turn, and the first time it hits with a hook attack on its next turn, the attack's target takes an extra 19 (3d12) psychic damage.\nOn its turn, the Angry has disadvantage on attack rolls if no other creature has dealt damage to it since the end of its last turn."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The Angry makes two hook attacks."
+    },
+    {
+      "name": "Hook",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 16 (2d12 + 3) piercing damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 231,
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing while in dim light or darkness"
+  ]
 }

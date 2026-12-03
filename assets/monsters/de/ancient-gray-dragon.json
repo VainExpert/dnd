@@ -1,6 +1,6 @@
 {
-  "name": "Uralter Grauer Drache",
-  "size": "Gigantisch",
+  "name": "Ancient Gray Dragon",
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 21,
   "hp": {
     "average": 455,
-    "formula": ""
+    "formula": "26d20 + 182"
   },
   "speed": {
+    "walk": 40,
     "fly": 80,
     "swim": 40
   },
@@ -41,49 +42,101 @@
   ],
   "challenge": {
     "cr": "21",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 33000
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Drache kann Luft und Wasser ausatmen."
+      "name": "Amphibious",
+      "text": "The dragon can breathe air and water."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt,\nkann er sich stattdessen für einen Erfolg entscheiden."
+      "name": "Legendary Resistance (3/day)",
+      "text": "If the dragon fails a saving throw, it\ncan choose to succeed instead."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache setzt seine „Furchteinflößende Präsenz“ ein und führt drei\nAngriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon uses its Frightful Presence and makes three\nattacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +16 auf Treffer, Reichweite15 ft: , ein Ziel. Treffer: 20\n(2d10 + 9) Durchschlagschaden plus 7 (2d6) Feuerschaden."
+      "text": "Melee Weapon Attack: +16 to hit, reach 15 ft., one target. Hit: 20\n(2d10 + 9) piercing damage plus 7 (2d6) fire damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +16 zum Treffen, Reichweite:3 m ., ein Ziel. Treffer: 16\n(2d6 + 9) Schnittschaden."
+      "text": "Melee Weapon Attack: +16 to hit, reach 10 ft., one target. Hit: 16\n(2d6 + 9) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +16 zum Treffen, Reichweite:6 m ., ein Ziel. Treffer: 18\n(2d8 + 9) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +16 to hit, reach 20 ft., one target. Hit: 18\n(2d8 + 9) bludgeoning damage."
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jede Kreatur nach Wahl des Drachen, die sich in\n120 feetseiner Nähe befindet und ihn wahrnimmt, muss einenDC 20  Weisheits-\nRettungswurf bestehen oder wird für 1 Minute verängstigt. Eine Kreatur kann den\nRettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt auf sich selbst bei\nErfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist und der Effekt für\nsie endet, ist die Kreatur für die nächsten\n24 Stunden immun gegen die Furchterregende Präsenz des Drachen."
+      "text": "Each creature of the dragon’s choice that is within\n120 feet of the dragon and aware of it must succeed on a DC 20 Wisdom\nsaving throw or become frightened for 1 minute. A creature can repeat the\nsaving throw at the end of each of its turns, ending the effect on itself on\na success. If a creature’s saving throw is successful of the effect ends for\nit, the creature is immune to the dragon’s Frightful Presence for the next\n24 hours."
     },
     {
-      "name": "Dampfatem (Aufladen 5–6)",
+      "name": "Steam Breath (Recharge 5–6)",
       "type": "special",
-      "text": "Der Drache speit Dampf in einem 27 Meter\nbreiten Kegel aus. Kreaturen in diesem Bereich müssen einenDC 22  Konstitutions-Rettungswurf durchführen.\nBei einem misslungenen Rettungswurf erleidet die Kreatur 80 (23d6) Feuerschaden, bei einem erfolgreichen Rettungswurf nur die Hälfte\ndieses Schadens. Sich unter Wasser zu befinden, gewährt keine\nResistenz gegen diesen Schaden."
+      "text": "The dragon exhales steam in a 90-foot\ncone. Creatures in the area must make a DC 22 Constitution saving throw.\nOn a failed saving throw, the creature takes 80 (23d6) fire damage, or half\nas much damage on a successful saving throw. Being underwater doesn’t\ngrant resistance to this damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +9, Con +14, Wis +11, Cha +11",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 28",
+  "damage_immunities": [
+    "fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 24 Dexterity\nsaving throw or take 16 (2d6 + 9) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn.",
+  "lair_actions": [
+    {
+      "name": "Dead Water",
+      "text": "A 30-foot cube of water the dragon can see within 120 feet\nof it stagnates and becomes unable to support life of any kind. Aquatic\ncreatures or creatures benefiting from spells such as waterbreathing\ncannot survive in the area and begin suffocating. The dragon can\nend this effect at any time."
+    },
+    {
+      "name": "Steam Cloud",
+      "text": "The dragon causes an area of water within 120\nfeet of it to superheat, creating a cloud of fog in a 60-foot radius\nsphere. The sphere spreads around corners and its area is heavily\nobscured. The fog cloud remains for 1 hour or until a wind of\nmoderate or greater speed (at least 10 miles per hour) disperses it."
+    },
+    {
+      "name": "Control Water",
+      "text": "The dragon can cause an area of water to act as if\nthe spell <i>control water</i> was cast on it. The dragon does not have to\nconcentrate on this effect, and it remains active for the duration or\nuntil the dragon dismisses it (no action required)."
+    }
+  ],
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the dragon takes a lair\naction to cause one of the following effects; the dragon can’t use the same\neffect two rounds in a row:",
+  "regional_effects": [
+    {
+      "name": "Obscuring Fog",
+      "text": "Twenty-foot areas of fog and steam dot the landscape\nwithin 6 miles of the lair. These areas are heavily obscured."
+    },
+    {
+      "name": "Heavy Tides",
+      "text": "Tides are supernaturally heavy and inundate coastal\nareas, causing massive flooding.\n\nIf the dragon dies, these effects fade over 1d10 days."
+    }
+  ],
+  "regional_effects_intro": "The region containing the ancient gray dragon’s lair is changed by its\npresence, which creates one or more of the following effects:",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-gray-dragon",
+  "aliases": [
+    "Uralter Grauer Drache"
+  ]
 }

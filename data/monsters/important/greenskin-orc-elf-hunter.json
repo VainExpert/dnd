@@ -15,9 +15,11 @@
   "ac": 17,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "14d8 + 42"
   },
-  "speed": {},
+  "speed": {
+    "walk": 35
+  },
   "abilities": {
     "str": 17,
     "dex": 20,
@@ -41,7 +43,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -54,7 +57,15 @@
     },
     {
       "name": "Forest Hunter",
-      "text": "When the elfhunter hits a creature with a weapon attack,\nthe creature takes an extra 3 (1d6) damage (included in the weapon damage)."
+      "text": "When the elfhunter hits a creature with a weapon attack,\nthe creature takes an extra 3 (1d6) damage (included in the weapon damage).",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "1d6",
+          "average": 3,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Land Stride",
@@ -62,7 +73,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The elfhunter is an 8th level spellcaster. Its spellcasting\nability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It has\nthe following ranger spells prepared:\n\n* 1st level (4 slots): <i>cure wounds, detect magic, jump, longstrider</i>\n\n* 2nd level (3 slots): <i>find traps, pass without trace, silence</i>"
+      "text": "The elfhunter is an 8th level spellcaster. Its spellcasting\nability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It has\nthe following ranger spells prepared:\n\n* 1st level (4 slots): <i>cure wounds, detect magic, jump, longstrider</i>\n\n* 2nd level (3 slots): <i>find traps, pass without trace, silence</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -74,13 +99,60 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit:\n11 (1d8 + 1d6 + 3) slashing damage or 12 (1d10 + 1d6 + 3) slashing damage when used\nwith two hands."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit:\n11 (1d8 + 1d6 + 3) slashing damage or 12 (1d10 + 1d6 + 3) slashing damage when used\nwith two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+1d6+3",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+1d6+3",
+          "average": 12,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +8 to hit, range 150/600 ft., one\ntarget. Hit: 13 (1d8 +1d6 + 5) piercing damage."
+      "text": "Ranged Weapon Attack: +8 to hit, range 150/600 ft., one\ntarget. Hit: 13 (1d8 +1d6 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+1d6+5",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "saving_throws": "Str +6, Dex +8",
+  "senses": "darkvision 60 ft., passive Perception 15"
 }

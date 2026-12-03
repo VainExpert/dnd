@@ -1,23 +1,23 @@
 {
   "id": "zauberstab-der-blumen",
   "type": "item",
-  "name": "Zauberstab der Blumen",
+  "name": "Wand of Flowers",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Schreiner"
+    "Carpenter"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "wand",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,13 +41,26 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Holzstab hat 10 Ladungen. Wenn der Stab gehalten wird, kann mit einer Aktion eine Ladung verwendet werden um eine Blume aus der Erde in einem Abstand von 1,5 m von dir wachsen zu lassen. Du bestimmst die Art der Blume. Sie ist nicht-magisch und hat alle Eigenschaften einer normalen Blume. Der Stab bekommt 1W6+4 Ladungen jeden Morgen zurück. Wenn die letzte Ladung verwendet wurde, muss ein W20 gewürfelt werden. Bei einer 1 verwandelt sich der Stab in Blumenblüten und ist verloren.",
+  "text": "This wooden rod has 10 charges. When the rod is held, one action can use a charge to grow a flower from the earth at a distance of 1.5 meters from you. You determine the type of flower. It's non-magical and has all the characteristics of a normal flower. 1d6+4 charges back every morning. If the last charge was used, a d20 In a 1, the stick turns into flower blossoms and is lost.",
   "tags": [
-    "magisch",
-    "zauberstab",
-    "blumen",
-    "beschwören",
-    "ladungen",
-    "aktion"
+    "wand",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "magic",
+    "Flowers",
+    "Invoke",
+    "Loads",
+    "action"
+  ],
+  "aliases": [
+    "Zauberstab der Blumen"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable"
   ]
 }

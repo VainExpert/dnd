@@ -1,25 +1,25 @@
 {
   "id": "ringpanzer",
   "type": "item",
-  "name": "Ringpanzer",
+  "name": "Ring Mail",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Lederer",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Leatherworker",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "armor",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 20,
@@ -27,14 +27,14 @@
   },
   "price": {
     "amount": 30,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": {
     "base": 14,
     "dex_bonus": false,
     "stealth_disadvantage": true,
-    "type": "schwer"
+    "type": "heavy"
   },
   "charges": {
     "max": null,
@@ -48,14 +48,29 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Der Ringpanzer besteth aus Leder mit eingearbeiteten Metallringen.",
+  "text": "The ring shell is made of leather with incorporated metal rings.",
   "tags": [
-    "abenteuer",
-    "rüstung",
-    "abwehr",
-    "schwer",
-    "heimlichkeit_nachteil",
-    "schmied",
-    "lederer"
+    "armor",
+    "equippable",
+    "slot-armor",
+    "armor-heavy",
+    "adventuring",
+    "defense",
+    "heavy",
+    "stealth disadvantage",
+    "blacksmith",
+    "leatherworker"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 219,
+  "aliases": [
+    "Ringpanzer"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor",
+    "armor-heavy"
   ]
 }

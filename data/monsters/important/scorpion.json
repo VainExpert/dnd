@@ -1,5 +1,9 @@
 {
   "name": "Scorpion",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 369,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
-  "speed": {},
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 2,
     "dex": 11,
@@ -27,6 +37,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 10 ft.; Passive Perception 9",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -36,9 +47,34 @@
   "actions": [
     {
       "name": "Sting",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one creature. Hit: 1 piercing damage, and the target must make a DC 9 Constitution saving throw, taking 4 (1d8) poison damage on a failed save, or half as much damage on a successful one."
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage plus 3 (1d6) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert"
+  ]
 }

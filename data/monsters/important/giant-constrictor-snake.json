@@ -1,5 +1,9 @@
 {
   "name": "Giant Constrictor Snake",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 355,
   "size": "Huge",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d12 + 8"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -31,6 +40,7 @@
     "Perception": 2
   },
   "languages": [],
+  "senses": "Blindsight 10 ft.; Passive Perception 12",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -39,15 +49,63 @@
   "traits": [],
   "actions": [
     {
+      "name": "Multiattack",
+      "text": "The snake makes one Bite attack and uses Constrict."
+    },
+    {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage."
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Constrict",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the snake can't constrict another target."
+      "text": "Strength Saving Throw: DC 14, one Large or smaller creature the snake can see within 10 feet. Failure: 13 (2d8 + 4) Bludgeoning damage, and the target has the Grappled condition (escape DC 14).",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+4",
+          "average": 13,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Swamp",
+    "Underwater"
+  ]
 }

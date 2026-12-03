@@ -1,23 +1,23 @@
 {
   "id": "magicitem-stab-der-heilung",
   "type": "item",
-  "name": "Stab der Heilung",
+  "name": "Staff of Healing",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Schreiner"
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "staff",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "durch Barde, Druide oder Kleriker",
+  "attunement_text": "requires attunement by a bard, cleric, or druid",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,9 +25,19 @@
   },
   "price": {
     "amount": 800,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": 10,
@@ -45,15 +55,34 @@
     "wunden-heilen"
   ],
   "effects": [],
-  "text": "Dieser Stab hat 10 Ladungen. Wenn du ihn hältst, kannst du als Aktion eine oder mehrere Ladungen verbrauchen, um einen der folgenden Zauber mit ihm zu wirken, wobei du deinen Zauberrettungswurf-SG und Zauberwirken-Attributsmodifikator verwendest: Massen-Wunden heilen (fünf Ladungen), Schwache Genesung (zwei Ladungen) oder Wunden heilen (eine Ladung pro Zaubergrad, bis höchstens dem 4. Grad), Der Stab erhält täglich im Morgengrauen 1W6+4 verbrauchte Ladungen zurück. Wenn du die letzte Ladung verbraucht hast, würfle mit einem W20. Bei einer 1 verschwindet der Stab mit einem Lichtblitz und ist für immer verloren.",
+  "text": "This staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spellcasting ability modifier. The table indicates how many charges you must expend to cast the spell.\n\nSpell | Charge Cost\nCure Wounds | 1 charge per spell level (maximum 4 for a level 4 spell)\nLesser Restoration | 2\nMass Cure Wounds | 5\n\nRegaining Charges. The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff vanishes in a flash of light, lost forever.",
   "tags": [
-    "magisch",
-    "stab",
-    "heilung",
-    "zauber",
-    "schwache genesung",
-    "wunden heilen",
-    "massen-wuden heilen",
-    "aktion"
+    "staff",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "versatile",
+    "damage-bludgeoning",
+    "magic",
+    "healing",
+    "Magic",
+    "lesser restoration",
+    "cure wounds",
+    "Healing the masses",
+    "action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 308,
+  "aliases": [
+    "Stab der Heilung"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "versatile",
+    "damage-bludgeoning"
   ]
 }

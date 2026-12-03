@@ -1,5 +1,9 @@
 {
   "name": "Clay Golem",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 72,
   "size": "Large",
   "type": {
     "type": "construct",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 14,
-  "hp": {
-    "average": 133,
-    "formula": ""
+  "initiative": {
+    "bonus": 3,
+    "score": 13
   },
-  "speed": {},
+  "hp": {
+    "average": 123,
+    "formula": "13d10 + 52"
+  },
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 20,
     "dex": 9,
@@ -27,50 +37,70 @@
   },
   "skills": {},
   "languages": [
-    "understands the languages of its creator but can't speak"
+    "Common plus one other language"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "9",
+    "xp": 5000,
     "proficiency_bonus": 4
   },
   "traits": [
     {
       "name": "Acid Absorption",
-      "text": "Whenever the golem is subjected to acid damage, it takes no damage and instead regains a number of hit points equal to the acid damage dealt."
+      "text": "Whenever the golem is subjected to Acid damage, it takes no damage and instead regains a number of Hit Points equal to the Acid damage dealt."
     },
     {
       "name": "Berserk",
-      "text": "Whenever the golem starts its turn with 60 hit points or fewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object, with preference for an object smaller than itself. Once the golem goes berserk, it continues to do so until it is destroyed or regains all its hit points."
+      "text": "Whenever the golem starts its turn Bloodied, roll 1d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object. Once the golem goes berserk, it continues to be berserk until it is destroyed or it is no longer Bloodied."
     },
     {
       "name": "Immutable Form",
-      "text": "The golem is immune to any spell or effect that would alter its form."
+      "text": "The golem can't shape-shift."
     },
     {
       "name": "Magic Resistance",
-      "text": "The golem has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The golem's weapon attacks are magical."
+      "text": "The golem has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The golem makes two slam attacks."
+      "text": "The golem makes two Slam attacks, or it makes three Slam attacks if it used Hasten this turn."
     },
     {
       "name": "Slam",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 16 (2d10 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the greater restoration spell or other magic."
-    },
-    {
-      "name": "Haste (Recharge 5-6)",
-      "type": "special",
-      "text": "Until the end of its next turn, the golem magically gains a +2 bonus to its AC, has advantage on Dexterity saving throws, and can use its slam attack as a bonus action."
+      "text": "Melee Attack Roll: +9, reach 5 ft. Hit: 10 (1d10 + 5) Bludgeoning damage plus 6 (1d12) Acid damage, and the target's Hit Point maximum decreases by an amount equal to the Acid damage taken."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "damage_immunities": [
+    "acid",
+    "poison",
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Hasten (Recharge 5–6)",
+      "text": "The golem takes the Dash and Disengage actions."
+    }
+  ],
+  "habitat": [
+    "Urban"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

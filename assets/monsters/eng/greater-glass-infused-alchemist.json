@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "10d8 + 20"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 8,
     "dex": 18,
@@ -65,5 +67,10 @@
       "text": "The alchemist holds\nout its hands and unleashes a blast of glass shards\nin a 15 foot cone. Each creature in that area must\nmake a DC 13 Dexterity saving throw, taking 22\n(4d10) slashing damage on a failed save, or have as\nmuch damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +6, Int +4",
+  "senses": "passive Perception 10",
+  "damage_vulnerabilities": [
+    "bludgeoning, thunder"
+  ]
 }

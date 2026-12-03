@@ -1,6 +1,10 @@
 {
-  "name": "Blutwurst",
-  "size": "Groß",
+  "name": "Black Pudding",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 42,
+  "size": "Large",
   "type": {
     "type": "ooze",
     "tags": [
@@ -10,13 +14,18 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 7,
+  "initiative": {
+    "bonus": -3,
+    "score": 7
+  },
   "hp": {
-    "average": 85,
-    "formula": ""
+    "average": 68,
+    "formula": "8d10 + 24"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -29,30 +38,83 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
   "traits": [
     {
-      "name": "Amorph",
-      "text": "Der Pudding kann sich durch einen Raum bewegen, der genauso schmal wie1 inchbreit ist, ohne sich dabei zusammenzudrücken."
+      "name": "Amorphous",
+      "text": "The pudding can move through a space as narrow as 1 inch without expending extra movement to do so."
     },
     {
-      "name": "Ätzende Form",
-      "text": "Ein Wesen, das den Pudding berührt oder ihn mit einem Nahkampfangriff trifft, während es sich5 feetin seiner Nähe befindet, erleidet 4 (1d8) Säureschaden. Jede nichtmagische Waffe aus Metall oder Holz, die den Pudding trifft, wird angegriffen. Nach dem Verursachen von Schaden erhält die Waffe einen permanenten und kumulativen Malus von -1 auf Schadenswürfe. Wenn der Malus auf -5 sinkt, wird die Waffe zerstört. Nichtmagische Munition aus Metall oder Holz, die den Pudding trifft, wird nach dem Verursachen von Schaden zerstört. Der Pudding kann sich in 1 Runde durch 2 Zoll dickes, nichtmagisches Holz oder Metall fressen."
+      "name": "Corrosive Form",
+      "text": "A creature that hits the pudding with a melee attack roll takes 4 (1d8) Acid damage. Nonmagical ammunition is destroyed immediately after hitting the pudding and dealing any damage. Any nonmagical weapon takes a cumulative -1 penalty to attack rolls immediately after dealing damage to the pudding and coming into contact with it. The weapon is destroyed if the penalty reaches -5. The penalty can be removed by casting the Mending spell on the weapon.\n\nIn 1 minute, the pudding can eat through 2 feet of nonmagical wood or metal.",
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Spinnenklettern",
-      "text": "Der Pudding kann schwierige Oberflächen erklimmen, sogar kopfüber an Decken, ohne eine Fertigkeitsprobe ablegen zu müssen."
+      "name": "Spider Climb",
+      "text": "The pudding can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     }
   ],
   "actions": [
     {
-      "name": "Pseudopod",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer, Reichweite5 ft: 0, ein Ziel. Treffer: 6 (1d6 + 3) Bludgeoning-Schaden plus 18 (4d8) Säureschaden. Außerdem wird die vom Ziel getragene nichtmagische Rüstung teilweise aufgelöst und erhält einen dauerhaften und kumulativen Malus von -1 auf ihren RK-Wert. Die Rüstung wird zerstört, wenn der Malus ihren RK-Wert auf 10 senkt."
+      "name": "Dissolving Pseudopod",
+      "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 17 (4d6 + 3) Acid damage. Nonmagical armor worn by the target takes a -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the Mending spell on the armor.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "4d6+3",
+          "average": 17,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "acid",
+    "cold",
+    "lightning",
+    "slashing"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "grappled",
+    "prone",
+    "restrained"
+  ],
+  "reactions": [
+    {
+      "name": "Split",
+      "text": "Trigger: While the pudding is Large or Medium and has 10+ Hit Points, it becomes Bloodied or is subjected to Lightning or Slashing damage. Response: The pudding splits into two new Black Puddings. Each new pudding is one size smaller than the original pudding and acts on its Initiative. The original pudding's Hit Points are divided evenly between the new puddings (round down)."
+    }
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "aliases": [
+    "Blutwurst"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 189,
-    "formula": ""
+    "formula": "18d10 + 90"
   },
   "speed": {
+    "walk": 40,
     "fly": 100
   },
   "abilities": {
@@ -97,5 +98,32 @@
       "text": "Ranged Spell Attack: +12 to hit, range 120 ft., one target. Hit: 65 (10d12) force damage, and the target must succeed on a DC 18 Constitution saving throw or be permanently blinded."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +10, Int +8, Wis +12, Cha +10",
+  "senses": "truesight 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "cold, fire; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, unconscious"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The drake can take 3 legendary actions, choosing from the options below",
+      "text": "Only one option can be used at a time and only at the end of another creature's turn. The drake regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Bite Attack",
+      "text": "The drake makes one bite attack."
+    },
+    {
+      "name": "Nova (Costs 2 Actions)",
+      "text": "The drake momentarily doubles the radius and intensity of its nimbus of stars. Every sighted creature within 20 feet of the drake must make a successful DC 18 Constitution saving throw or become blinded until the end of its next turn. Characters who are averting their eyes are immune to the nova."
+    },
+    {
+      "name": "Pale Sparks",
+      "text": "The drake casts faerie fire or moonbeam."
+    }
+  ]
 }

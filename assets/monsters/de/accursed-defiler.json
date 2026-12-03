@@ -1,6 +1,6 @@
 {
-  "name": "Verfluchter Schänder",
-  "size": "Mittelgroß",
+  "name": "Accursed Defiler",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 12,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 14,
@@ -40,30 +42,44 @@
   },
   "traits": [
     {
-      "name": "Verfluchtes Dasein",
-      "text": "Wenn seine Trefferpunkte in Wüstengebiet auf 0 sinken, löst sich der Körper des verfluchten Schänders in Sand und einen plötzlichen, trockenen Windhauch auf. Sofern er jedoch nicht an einem geheiligten Ort, durch Strahlungsschaden oder durch eine gesegnete Kreatur getötet wurde, bildet sich der verfluchte Schänder bei Sonnenuntergang1d100  Meilen entfernt in einer zufälligen Richtung wieder."
+      "name": "Cursed Existence",
+      "text": "When it drops to 0 hit points in desert terrain, the accursed defiler's body disintegrates into sand and a sudden parched breeze. However, unless it was killed in a hallowed location, with radiant damage, or by a blessed creature, the accursed defiler reforms at the next sundown 1d100 miles away in a random direction."
     },
     {
-      "name": "Sandhülle",
-      "text": "In einem Umkreis von 3 Metern um den verfluchten Schänder wirbelt ständig ein kleiner Sandsturm. Dieser Bereich ist für alle Wesen außer dem verfluchten Schänder leicht verdeckt. Proben auf Weisheit (Überleben), die durchgeführt werden, um Spuren eines verfluchten Schänders oder anderer Wesen zu verfolgen, die sich in seinem Sandschleier bewegten, werden mit Nachteil durchgeführt."
+      "name": "Sand Shroud",
+      "text": "A miniature sandstorm constantly whirls around the accursed defiler in a 10-foot radius. This area is lightly obscured to creatures other than an accursed defiler. Wisdom (Survival) checks made to follow tracks left by an accursed defiler or other creatures that were traveling in its sand shroud are made with disadvantage."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der verfluchte Schänder führt zwei Schlagangriffe aus."
+      "text": "The accursed defiler makes two slam attacks."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf den Treffer, Reichweite5 ft: 0, eine Kreatur. Treffer: 11 (2d6 + 4) Bludgeoning-Schaden. Wird eine Kreatur in derselben Runde zweimal von diesem Angriff getroffen (durch denselben oder verschiedene verfluchte Schänder), muss das Ziel einenDC 13Konstitutions-Rettungswurf bestehen oder erhält eine Stufe Erschöpfung."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 11 (2d6 + 4) bludgeoning damage. If a creature is hit by this attack twice in the same round (from the same or different accursed defilers), the target must make a DC 13 Constitution saving throw or gain one level of exhaustion."
     },
     {
-      "name": "Sandstreifen (Energie: 5-6)",
+      "name": "Sandslash (Recharge 5-6)",
       "type": "special",
-      "text": "Als Aktion verstärkt der verfluchte Schänder den Sandwirbel, der ihn umgibt. Alle Kreaturen im10 feetUmkreis des verfluchten Schänders erleiden 21 (6d6) Schnittschaden oder die Hälfte des Schadens bei einem erfolgreichenDC 14Geschicklichkeits-Rettungswurf."
+      "text": "As an action, the accursed defiler intensifies the vortex of sand that surrounds it. All creatures within 10 feet of the accursed defiler take 21 (6d6) slashing damage, or half damage with a successful DC 14 Dexterity saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/accursed-defiler",
+  "aliases": [
+    "Verfluchter Schänder"
+  ]
 }

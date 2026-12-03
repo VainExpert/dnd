@@ -14,9 +14,11 @@
   "ac": 11,
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 2,
     "dex": 13,
@@ -44,13 +46,39 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft.,\none target. Hit: 1 piercing damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft.,\none target. Hit: 1 piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Disorienting Pollen (1/Day)",
       "type": "special",
-      "text": "The squirrel unleashes a\nburst of pollen from the flowers that cover its body.\nEach non-floral creature within 10 feet of the\nsquirrel must make a DC 10 Constitution saving\nthrow.\n\nOn a failed saving throw, the creature takes 2 (1d4)\npoison damage and must roll a d8 at the start of its\nnext turn to determine what it does during that\nturn. On a 1 to 2, the creature sneezes\nuncontrollably and can move but can’t take an\naction or a bonus action. On a 3-4, the creature's\neyes water uncontrollably and it is considered\nblinded this turn. On a 5-8, the creature fights the\nadditional effects of the pollen and can act\nnormally."
+      "text": "The squirrel unleashes a\nburst of pollen from the flowers that cover its body.\nEach non-floral creature within 10 feet of the\nsquirrel must make a DC 10 Constitution saving\nthrow.\n\nOn a failed saving throw, the creature takes 2 (1d4)\npoison damage and must roll a d8 at the start of its\nnext turn to determine what it does during that\nturn. On a 1 to 2, the creature sneezes\nuncontrollably and can move but can’t take an\naction or a bonus action. On a 3-4, the creature's\neyes water uncontrollably and it is considered\nblinded this turn. On a 5-8, the creature fights the\nadditional effects of the pollen and can act\nnormally.",
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "1d4",
+          "average": 2,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 30ft., passive Perception 10"
 }

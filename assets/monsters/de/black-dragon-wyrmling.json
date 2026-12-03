@@ -1,22 +1,32 @@
 {
-  "name": "Schwarzer Drachenjunger",
-  "size": "Mittelgroß",
+  "name": "Black Dragon Wyrmling",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 38,
+  "size": "Medium",
   "type": {
     "type": "dragon",
     "tags": [
       "medium",
       "dragon",
       "cr2",
-      "monster-manual"
+      "monster-manual",
+      "chromatic"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 33,
-    "formula": ""
+    "formula": "6d8 + 6"
   },
   "speed": {
+    "walk": 30,
     "fly": 60,
     "swim": 30
   },
@@ -35,6 +45,7 @@
   "languages": [
     "Draconic"
   ],
+  "senses": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -42,21 +53,38 @@
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Drache kann Luft und Wasser ausatmen."
+      "name": "Amphibious",
+      "text": "The dragon can breathe air and water."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 7 (1d10 + 2) Durchdringungsschaden plus 2 (1d4) Säureschaden."
+      "name": "Multiattack",
+      "text": "The dragon makes two Rend attacks."
     },
     {
-      "name": "Säureatem (Aufladen 5-6)",
-      "type": "special",
-      "text": "Der Drache speit Säure in einem 4,5 Meter breiten Strahl5 feet aus. Jedes Wesen in diesem Strahl muss einenDC 11Geschicklichkeits-Rettungswurf durchführen; bei einem misslungenen Rettungswurf erleidet es 22 (Sd8) Säureschaden, bei einem erfolgreichen Rettungswurf nur die Hälfte dieses Schadens."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage plus 2 (1d4) Acid damage."
+    },
+    {
+      "name": "Acid Breath (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 11, each creature in a 15-foot-long, 5-foot-wide Line. Failure: 22 (5d8) Acid damage. Success: Half damage."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 4,
+    "wis": 2
+  },
+  "damage_immunities": [
+    "acid"
+  ],
+  "habitat": [
+    "Swamp"
+  ],
+  "treasure": [
+    "Relics"
+  ],
+  "aliases": [
+    "Schwarzer Drachenjunger"
+  ]
 }

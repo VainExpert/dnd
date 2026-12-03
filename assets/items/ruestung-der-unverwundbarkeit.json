@@ -1,13 +1,13 @@
 {
   "id": "magicitem-ruestung-der-unverwundbarkeit",
   "type": "item",
-  "name": "Rüstung der Unverwundbarkeit",
+  "name": "Armor of Invulnerability",
   "rules_version": "2024",
-  "source": "a-z.html",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "legendär",
+  "rarity": "legendary",
   "requires_attunement": true,
-  "attunement_text": "Ritterrüstung",
+  "attunement_text": "requires attunement",
   "consumable": false,
   "equippable": true,
   "equip_slot": "body",
@@ -21,7 +21,13 @@
     "currency": "gp"
   },
   "weapon": null,
-  "armor": null,
+  "armor": {
+    "base": 18,
+    "dex_bonus": false,
+    "stealth_disadvantage": true,
+    "type": "heavy",
+    "str_requirement": "15"
+  },
   "charges": {
     "max": null,
     "recharge": ""
@@ -34,6 +40,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diese Rüstung trägst, bist du gegen nichtmagischen Schaden resistent Außerdem kannst du dich als Aktion zehn Minuten lang - oder bis du die Rüstung nicht mehr trägst - gegen nichtmagischen Schaden immun machen. Sobald du diese besondere Aktion verwendet hast, kannst du sie bis zum nächsten Morgengrauen nicht mehr verwenden.",
-  "tags": []
+  "text": "You have Resistance to Bludgeoning, Piercing, and Slashing damage while you wear this armor.\n\nMetal Shell. You can take a Magic action to give yourself Immunity to Bludgeoning, Piercing, and Slashing damage for 10 minutes or until you are no longer wearing the armor. Once this property is used, it can't be used again until the next dawn.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 230,
+  "aliases": [
+    "Rüstung der Unverwundbarkeit"
+  ]
 }

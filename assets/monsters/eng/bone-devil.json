@@ -1,23 +1,32 @@
 {
   "name": "Bone Devil",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 52,
   "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
       "large",
       "fiend",
-      "cr12",
+      "cr9",
       "monster-manual",
       "devil"
     ]
   },
   "alignment": "lawful evil",
-  "ac": 19,
+  "ac": 16,
+  "initiative": {
+    "bonus": 7,
+    "score": 17
+  },
   "hp": {
-    "average": 142,
-    "formula": ""
+    "average": 161,
+    "formula": "17d10 + 68"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -33,39 +42,58 @@
     "Insight": 6
   },
   "languages": [
-    "Infernal",
-    "telepathy 120 ft."
+    "Infernal; telepathy 120 ft."
   ],
+  "senses": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 12",
   "challenge": {
-    "cr": "12",
+    "cr": "9",
+    "xp": 5000,
     "proficiency_bonus": 4
   },
   "traits": [
     {
-      "name": "Devil's Sight",
-      "text": "Magical darkness doesn't impede the devil's darkvision."
+      "name": "Diabolical Restoration",
+      "text": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
     },
     {
       "name": "Magic Resistance",
-      "text": "The devil has advantage on saving throws against spells and other magical effects."
+      "text": "The devil has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The devil makes three attacks: two with its claws and one with its sting."
+      "text": "The devil makes two Claw attacks and one Infernal Sting attack."
     },
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 8 (1d8 + 4) slashing damage."
+      "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 13 (2d8 + 4) Slashing damage."
     },
     {
-      "name": "Sting",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 13 (2d8 + 4) piercing damage plus 17 (5d6) poison damage, and the target must succeed on a DC 14 Constitution saving throw or become poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success ."
+      "name": "Infernal Sting",
+      "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 15 (2d10 + 4) Piercing damage plus 18 (4d8) Poison damage, and the target has the Poisoned condition until the start of the devil's next turn. While Poisoned, the target can't regain Hit Points."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 8,
+    "int": 5,
+    "wis": 6,
+    "cha": 7
+  },
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Nine Hells"
+  ],
+  "treasure": [
+    "Implements"
+  ]
 }

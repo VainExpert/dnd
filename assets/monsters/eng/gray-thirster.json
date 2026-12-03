@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 16,
@@ -64,5 +66,15 @@
       "text": "The gray thirster draws the moisture from a 20-foot radius area centered on itself. Nonmagical water and other liquids in this area turn to dust. Each creature that is neither undead nor a construct in the area must make a DC 13 Constitution saving throw, taking 9 (2d8) necrotic damage on a failure, and half damage on a success. Plants, oozes, and creatures with the Amphibious, Water Breathing, or Water Form traits have disadvantage on this saving throw. Liquids carried by a creature that makes a successful saving throw are not destroyed."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, necrotic"
+  ]
 }

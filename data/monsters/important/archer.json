@@ -1,6 +1,6 @@
 {
-  "name": "Bogenschütze",
-  "size": "Mittelgroß",
+  "name": "Archer",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8+30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 18,
@@ -40,26 +42,67 @@
   },
   "traits": [
     {
-      "name": "Das Auge des Bogenschützen",
-      "text": "Als Bonusaktion kann der Bogenschütze bei seinem nächsten Angriffs- oder Schadenswurf1d10 mit einem Langbogen oder Kurzbogen  hinzufügen."
+      "name": "Archer's Eye",
+      "text": "As a bonus action, the archer can add 1d10 to its next attack or damage roll with a longbow or shortbow."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Bogenschütze führt zwei Angriffe mit seinem Langbogen aus."
+      "text": "The archer makes two attacks with its longbow."
     },
     {
-      "name": "Kurzschwert",
+      "name": "Shortsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: ein Ziel. Treffer: 7 (1d6+4) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft. one target. Hit: 7 (1d6+4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Langbogen",
+      "name": "Longbow",
       "type": "special",
-      "text": "Fernkampfangriff: +6 auf Treffer, Reichweite150/600  Fuß, ein Ziel. Treffer: 8 (1d8+4) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +6 to hit, range 150/600 ft, one target. Hit: 8 (1d8+4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather armor",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/archer",
+  "aliases": [
+    "Bogenschütze"
+  ]
 }

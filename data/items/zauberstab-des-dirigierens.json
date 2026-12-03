@@ -1,21 +1,21 @@
 {
   "id": "zauberstab-des-dirigierens",
   "type": "item",
-  "name": "Zauberstab des Dirigierens",
+  "name": "Wand of Conducting",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schreiner"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wand",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,12 +39,27 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Der Zauberstab hat 3 Ladungen. Wenn er gehalten wird, kann mit einer Aktion eine Ladung verwendet werden um Orchestermusik zu erzeugen. Die Musik kann bis zu 36 m weit gehört werden und endet wenn der Stab nicht mehr bewegt wird. Der Zauberstab bekommt alle Ladungen am Morgen wieder. Wenn die letzte Ladung verwendet wurde, muss ein W20 gewürfelt werden. Bei einer 1 ertönt eine traurige Melodie und der Stab wird zu Staub.",
+  "text": "This wand has 3 charges. While holding it, you can take a Magic action to expend 1 charge and create orchestral music by waving it around. The music can be heard out to 120 feet and ends when you stop waving the wand.\n\nRegaining Charges. The wand regains all expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, a sad tuba sound plays as the wand crumbles into dust and is destroyed.",
   "tags": [
-    "magisch",
-    "zauberstab",
-    "ladungen",
-    "aktion",
+    "wand",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "magic",
+    "Loads",
+    "action",
     "illusion"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 319,
+  "aliases": [
+    "Zauberstab des Dirigierens"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable"
   ]
 }

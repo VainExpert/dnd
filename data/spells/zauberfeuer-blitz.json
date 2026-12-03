@@ -1,17 +1,69 @@
 {
   "id": "zauberfeuer-blitz",
-  "name": "Zauberfeuer-Blitz",
+  "name": "Spellfire Flare",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du entlädst einen gleißenden Feuerstoß.\nMache einen Fernkampf-Zauberangriff gegen ein Ziel in Reichweite; halbe oder Dreiviertel-Deckung gewährt dem Ziel keinen Vorteil gegen diesen Angriff.\nBei Treffer: 2W10 Strahlenschaden.\n\nAuf höheren Level gewirkt: +1 zusätzlicher Feuerstoß pro Level über 1. Du kannst die Stöße auf dasselbe oder verschiedene Ziele richten; für jeden eigener Angriffswurf."
+  "text": "You unleash a blast of brilliant fire. Make a ranged spell attack against a target within range; a target gains no benefit from Half Cover or Three-Quarters Cover for this attack roll. On a hit, the target takes 2d10 Radiant damage.\n\nUsing a Higher-Level Spell Slot. You create an additional blast for each spell slot level above 1. You can direct the blasts at the same target or at different ones. Make a separate attack roll for each blast.",
+  "source": "FRHoF",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-frhof.json",
+  "source_page_number": 146,
+  "aliases": [
+    "Zauberfeuer-Blitz"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "radiant",
+      "dice": "2d10",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 2d10 Radiant damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. You create an additional blast for each spell slot level above 1. You can direct the blasts at the same target or at different ones. Make a separate attack roll for each blast.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-radiant",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-radiant",
+    "scaling"
+  ]
 }

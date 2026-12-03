@@ -1,23 +1,31 @@
 {
   "name": "Sahuagin Priestess",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 265,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "fiend",
     "tags": [
       "medium",
-      "humanoid",
+      "fiend",
       "cr2",
-      "monster-manual",
-      "sahuagin"
+      "monster-manual"
     ]
   },
   "alignment": "lawful evil",
   "ac": 12,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 33,
-    "formula": ""
+    "average": 38,
+    "formula": "7d8 + 7"
   },
   "speed": {
+    "walk": 30,
     "swim": 40
   },
   "abilities": {
@@ -35,6 +43,7 @@
   "languages": [
     "Sahuagin"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 16",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -43,37 +52,76 @@
   "traits": [
     {
       "name": "Blood Frenzy",
-      "text": "The sahuagin has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+      "text": "The sahuagin has Advantage on attack rolls against any creature that doesn't have all its Hit Points."
     },
     {
       "name": "Limited Amphibiousness",
-      "text": "The sahuagin can breathe air and water, but it needs to be submerged at least once every 4 hours to avoid suffocating."
+      "text": "The sahuagin can breathe air and water, but it must be submerged at least once every 4 hours to avoid suffocating outside water."
     },
     {
       "name": "Shark Telepathy",
-      "text": "The sahuagin can magically command any shark within 120 feet of it, using a limited telepathy."
-    },
-    {
-      "name": "Spellcasting",
-      "text": "The sahuagin is a 6th-level spellcaster. Her spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). She has the following cleric spells prepared:\n\n* Cantrips (at will): <i>guidance, thaumaturgy</i>\n\n* 1st level (4 slots): <i>bless, detect magic, guiding bolt</i>\n\n* 2nd level (3 slots): <i>hold person, spiritual weapon </i>(trident)\n\n* 3rd level (3 slots): <i>mass healing word, tongues</i>"
+      "text": "The sahuagin can magically control sharks within 120 feet of itself, using a special telepathy."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The sahuagin makes two melee attacks: one with her bite and one with her claws."
+      "text": "The sahuagin makes two Spectral Jaws attacks."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+      "name": "Spectral Jaws",
+      "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 120 ft. Hit: 11 (2d8 + 2) Force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "2d8+2",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) slashing damage."
+      "name": "Spellcasting",
+      "text": "The sahuagin casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 12):\n\nAt Will: Thaumaturgy\n\n2/Day Each: Hold Person, Tongues",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Sahuagin Priest",
+  "damage_resistances": [
+    "acid",
+    "cold"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Fiendish Aid (2/Day)",
+      "text": "The sahuagin casts Bless or Healing Word, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Coastal",
+    "Underwater"
+  ],
+  "treasure": [
+    "Any"
+  ],
+  "aliases": [
+    "Sahuagin Priest"
+  ]
 }

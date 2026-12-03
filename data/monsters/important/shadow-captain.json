@@ -14,9 +14,11 @@
   "ac": 19,
   "hp": {
     "average": 156,
-    "formula": ""
+    "formula": "24d8 + 48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 14,
@@ -34,7 +36,8 @@
   ],
   "challenge": {
     "cr": "12",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 8400
   },
   "traits": [
     {
@@ -43,7 +46,15 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The shadow captain’s spellcasting\nability is Wisdom (spell save DC 15, +7 to hit with spell\nattacks). The shadow captain can innately cast the\nfollowing spells, requiring no material components:\n\n* At will: <i>alter self, resistance, sacred flame</i>\n\n* 3/day each: <i>bane, inflict wounds, shield of faith</i>\n\n* 1/day each: <i>animate dead, contagion</i>"
+      "text": "The shadow captain’s spellcasting\nability is Wisdom (spell save DC 15, +7 to hit with spell\nattacks). The shadow captain can innately cast the\nfollowing spells, requiring no material components:\n\n* At will: <i>alter self, resistance, sacred flame</i>\n\n* 3/day each: <i>bane, inflict wounds, shield of faith</i>\n\n* 1/day each: <i>animate dead, contagion</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Regeneration",
@@ -59,13 +70,74 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit:\n15 (2d10 + 4) slashing damage plus 22 (4d10) cold damage."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit:\n15 (2d10 + 4) slashing damage plus 22 (4d10) cold damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d10+4",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "4d10",
+          "average": 22,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Draining Touch",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\ntarget. Hit: 15 (3d8 + 2) cold damage. The target must succeed on a DC\n14 Constitution saving throw or its hit point maximum is reduced by an\namount equal to the damage taken. This reduction lasts until the target\nfinishes a long rest. The target dies if this effect reduces its hit point\nmaximum to 0."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\ntarget. Hit: 15 (3d8 + 2) cold damage. The target must succeed on a DC\n14 Constitution saving throw or its hit point maximum is reduced by an\namount equal to the damage taken. This reduction lasts until the target\nfinishes a long rest. The target dies if this effect reduces its hit point\nmaximum to 0.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "3d8+2",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "half plate, shield",
+  "saving_throws": "Str +8, Wis +7",
+  "senses": "darkvision 60 ft., passive Perception 21",
+  "damage_immunities": [
+    "cold, necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

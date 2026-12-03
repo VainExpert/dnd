@@ -1,6 +1,6 @@
 {
   "name": "Azer Berserker",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,15 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 15,
   "hp": {
     "average": 68,
-    "formula": ""
+    "formula": "8d10 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 10,
@@ -39,34 +41,43 @@
   },
   "traits": [
     {
-      "name": "Beheizter Körper",
-      "text": "Ein Wesen, das den Azer berührt oder\nihn mit einem Nahkampfangriff trifft, während es sich5 feetin seiner Nähe befindet,\nerleidet 5 (1d10) Feuerschaden."
+      "name": "Heated Body",
+      "text": "A creature that touches the azer or\nhits it with a melee attack while within 5 feet of it\ntakes 5 (1d10) fire damage."
     },
     {
-      "name": "Beheizte Waffen",
-      "text": "Wenn der Azer mit einer metallenen\nNahkampfwaffe trifft, verursacht er zusätzlich 4 (1d8) Feuerschaden\n(im Angriff enthalten)."
+      "name": "Heated Weapons",
+      "text": "When the azer hits with a metal\nmelee weapon, it deals an extra 4 (1d8) fire damage\n(included in the attack)."
     },
     {
-      "name": "Beleuchtung",
-      "text": "Der Azer strahlt helles Licht in einem Umkreis von 3 Metern\nund schwaches Licht in einem Umkreis von weiteren 3 m."
+      "name": "Illumination",
+      "text": "The azer sheds bright light in a 10-foot\nradius and dim light for an additional 10 feet."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Azer führt zwei Angriffe mit seinem\nKeulenhieb aus."
+      "text": "The azer makes two attacks with its\nmaul."
     },
     {
       "name": "Maul",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite 1,5 m.,\nein Ziel. Treffer: 10 (2d6 + 3) Bludgeoning-Schaden\nplus 4 (1d8) Feuerschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 10 (2d6 + 3) bludgeoning damage\nplus 4 (1d8) fire damage."
     },
     {
-      "name": "Amoklauf (1/Tag)",
+      "name": "Rampage (1/Day)",
       "type": "special",
-      "text": "Der Schaden durch erhitzte\nWaffen steigt in dieser Runde auf 9 (2d8) und der\nAzer greift sofort jede\nfeindliche Kreatur innerhalb 5 feetvon an, wobei er für jedes Ziel einen separaten\nAngriffswurf durchführt."
+      "text": "The damage from heated\nweapons increases to 9 (2d8) this round and the\nazer immediately makes an attack against each\nenemy creature within 5 feet, making a separate\nattack roll for each target."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/azer-berserker"
 }

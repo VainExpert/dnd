@@ -1,24 +1,24 @@
 {
   "id": "schaefer-stab",
   "type": "item",
-  "name": "Schäfer Stab",
+  "name": "Shepherd’s Staff",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Schreiner",
-    "Reittierhändler"
+    "Carpenter",
+    "Mount Dealer"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "wand",
-  "rarity": "ungewöhnlich",
+  "item_category": "staff",
+  "rarity": "uncommon",
   "requires_attunement": true,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -26,7 +26,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -42,10 +42,25 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn der Stab getragen wird, kann er einmal pro Tag verwendet werden um alle Nutztiere in einem 30 m Umkreis für 1 h zu kontrollieren. Tiere mit einem INt-Wert pber 3 können eine SG-13 WIS-Rettungswurf bestehen um der Kontrolle zu entgehen. Die Tiere sind vom Nutzer bezaubert und gehorchen allen Befehlen.",
+  "text": "If the rod is worn, it can be used once a day to inspect all farmed animals within a 30 m radius for 1 hour. Animals with an INt value pber 3 can pass a DC 13 WIS rescue throw to escape control. The animals are charmed by the user and obey all commands.",
   "tags": [
-    "magisch",
-    "zauberstab",
-    "kontrolle"
+    "staff",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "magic",
+    "wand",
+    "Control"
+  ],
+  "aliases": [
+    "Schäfer Stab"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "staff",
+    "equippable",
+    "slot-hand",
+    "attunement"
   ]
 }

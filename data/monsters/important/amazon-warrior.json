@@ -1,6 +1,6 @@
 {
-  "name": "Amazonas-Kriegerin",
-  "size": "Mittelgroß",
+  "name": "Amazon Warrior",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "human"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 18,
   "hp": {
     "average": 37,
-    "formula": ""
+    "formula": "5d8 + 15"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
@@ -41,39 +43,122 @@
   },
   "traits": [
     {
-      "name": "Großschreiben (1 Mal pro Runde)",
-      "text": "Wenn die Amazonin eine Kreatur,\ndie sie sehen kann, mit einem Nahkampfangriff trifft, kann sie\nihre Bonusaktion nutzen, um sofort einen weiteren\nNahkampfangriff gegen dieselbe Kreatur auszuführen. Dieser\nzusätzliche Angriff erfolgt unter Nachteil."
+      "name": "Capitalize (1/Turn)",
+      "text": "If the Amazon hits a creature\nthat she can see with a melee weapon attack, she can\nuse her bonus action to immediately make another\nmelee weapon attack against the same creature. This\nextra attack has disadvantage."
     },
     {
-      "name": "Angst vor Magie",
-      "text": "Wenn eine Kreatur einen Zauber wirkt oder einen anderen\nmagischen Effekt in30 feetder Nähe der Amazone einsetzt und die\nAmazone dies sehen kann, muss die Amazone einen\nWeisheits-Rettungswurf bestehen, dessen Schwierigkeitsgrad dem\nZauberrettungs-DC des Zauberers entspricht. Bei einem misslungenen Rettungswurf\nhat die Amazone 1 Minute lang Angst vor dem Zauberwirker.\nDie Amazone kann ihren Rettungswurf am\nEnde jedes ihrer Züge wiederholen und beendet den Angst-Effekt\nbei einem Erfolg. Wenn die Amazone ihren ersten\nRettungswurf besteht oder der Effekt für sie endet, wirkt diese Eigenschaft\n1 Stunde lang nicht."
+      "name": "Fear of Magic",
+      "text": "If a creature casts a spell or uses another\nmagical effect within 30 feet of the Amazon and the\nAmazon can see it, the Amazon must succeed on a\nWisdom saving throw with a DC equal to the\nspellcaster's spell save DC. On a failed saving throw,\nthe Amazon is frightened of the spellcaster for 1\nminute. The Amazon can repeat her saving throw at the\nend of each of her turns, ending the frightened effect\non a success. If the Amazon succeeds on her initial\nsaving throw or the effect ends for her, this trait does\nnot function for 1 hour."
     },
     {
-      "name": "Schlangenflüsterer",
-      "text": "Mithilfe von Lauten und Gesten kann der\nAmazon einfache Gedanken mit Schlangen\nund anderen Reptilien austauschen."
+      "name": "Serpent Whisperer",
+      "text": "Through sounds and gestures, the\nAmazon can communicate simple ideas with snakes\nand other serpents."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Amazone führt zwei Angriffe mit ihrem\nMacuahuitl aus."
+      "text": "The Amazon makes two attacks with her\nmacuahuitl."
     },
     {
       "name": "Macuahuitl",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite 1,5 m.,\nein Ziel. Treffer: 7 (1d8 + 3) Schlag- oder Schnittschaden\n(nach Wahl der Amazone) oder 8 (1d10 + 3)\nSchlag- oder Schnittschaden (nach Wahl der Amazone),\nwenn die Waffe mit beiden Händen geführt wird."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 7 (1d8 + 3) bludgeoning or slashing\ndamage (Amazon's choice), or 8 (1d10 + 3)\nbludgeoning or slashing damage (Amazon's choice)\nwhen wielded with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "varies",
+          "type_choices": [
+            "bludgeoning",
+            "slashing"
+          ],
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "varies",
+          "type_choices": [
+            "bludgeoning",
+            "slashing"
+          ],
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Speer",
+      "name": "Javelin",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfwaffenangriff: +5 auf den Trefferwurf,\nReichweite5 ft: … Fuß30/120, ein Ziel. Treffer: 6 (1d6 + 3) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +5 to hit,\nreach 5 ft., or range 30/120 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Schildschlag",
+      "name": "Shield Bash",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer, Reichweite5\nft: , ein Ziel. Treffer: 8 (2d4 + 3) Bludgeoning-Schaden. Wenn\ndas Ziel eine mittelgroße oder kleinere Kreatur ist, muss es\neinenDC 13Stärke-Rettungswurf bestehen oder wird\nzu Boden geworfen."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 8 (2d4 + 3) bludgeoning damage. If\nthe target is a Medium or smaller creature, it must\nsucceed on a DC 13 Strength saving throw or be\nknocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d4+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate, shield",
+  "saving_throws": "Str +5, Con +5",
+  "senses": "passive Perception 13",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/amazon-warrior",
+  "aliases": [
+    "Amazonas-Kriegerin"
+  ]
 }

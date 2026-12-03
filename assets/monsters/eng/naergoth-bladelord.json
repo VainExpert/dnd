@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 135,
-    "formula": ""
+    "formula": "18d8+54"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 12,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
@@ -65,5 +68,17 @@
       "text": "Ranged Weapon Attack: +5 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage plus 10 (3d6) necrotic damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "saving_throws": "Dex +5, Wis +4",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ]
 }

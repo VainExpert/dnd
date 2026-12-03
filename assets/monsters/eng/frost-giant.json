@@ -1,5 +1,9 @@
 {
   "name": "Frost Giant",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 124,
   "size": "Huge",
   "type": {
     "type": "giant",
@@ -12,11 +16,17 @@
   },
   "alignment": "neutral evil",
   "ac": 15,
-  "hp": {
-    "average": 138,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 149,
+    "formula": "13d12 + 65"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 23,
     "dex": 9,
@@ -32,32 +42,46 @@
   "languages": [
     "Giant"
   ],
+  "senses": "Passive Perception 13",
   "challenge": {
     "cr": "8",
+    "xp": 3900,
     "proficiency_bonus": 3
   },
   "traits": [],
   "actions": [
     {
-      "name": "Weighted Net",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, ranged 20/60 ft., one Small, Medium, or Large creature. Hit: The target is restrained until it escapes the net. Any creature can use its action to make a DC 17 Strength check to free itself or another creature in the net, ending the effect on a success. Dealing 15 slashing damage to the net (AC 12) destroys the net and frees the target."
-    },
-    {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The giant makes two greataxe attacks."
+      "text": "The giant makes two attacks, using Frost Axe or Great Bow in any combination."
     },
     {
-      "name": "Greataxe",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 25 (3d12 + 6) slashing damage."
+      "name": "Frost Axe",
+      "text": "Melee Attack Roll: +9, reach 10 ft. Hit: 19 (2d12 + 6) Slashing damage plus 9 (2d8) Cold damage."
     },
     {
-      "name": "Rock",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +9 to hit, range 60/240 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage."
+      "name": "Great Bow",
+      "text": "Ranged Attack Roll: +9, range 150/600 ft. Hit: 17 (2d10 + 6) Piercing damage plus 7 (2d6) Cold damage, and the target's Speed decreases by 10 feet until the end of its next turn."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 8,
+    "wis": 3,
+    "cha": 4
+  },
+  "damage_immunities": [
+    "cold"
+  ],
+  "bonus_actions": [
+    {
+      "name": "War Cry (Recharge 5–6)",
+      "text": "The giant or one creature of its choice that can see or hear it gains 16 (2d10 + 5) Temporary Hit Points and has Advantage on attack rolls until the start of the giant's next turn."
+    }
+  ],
+  "habitat": [
+    "Arctic",
+    "Mountain"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

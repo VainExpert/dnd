@@ -1,0 +1,210 @@
+{
+  "id": "conjurer",
+  "type": "subclass",
+  "name": "Conjurer",
+  "original_name": "Conjurer",
+  "rules_version": "2024",
+  "source": "Arcana Unleashed",
+  "source_id": "AU",
+  "source_url": "https://dnd2024.wikidot.com/wizard:conjurer",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/wizard:conjurer",
+    "https://5e.tools/data/class/class-wizard.json"
+  ],
+  "source_page": 15,
+  "summary": "Specialize in summoning creatures and swapping positions across the battlefield.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Specialize in summoning creatures and swapping positions across the battlefield."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Conjurer"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Benign Transposition"
+    },
+    {
+      "type": "paragraph",
+      "text": "Teleport up to 30 feet or swap with an eligible willing creature in that range."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Conjuration Savant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add two Conjuration Wizard spells of level 2 or lower to your spellbook at no cost."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Distant Transposition"
+    },
+    {
+      "type": "paragraph",
+      "text": "Extend your teleport to 60 feet. A spell slot of level 3 or higher can restore a use."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Durable Summons"
+    },
+    {
+      "type": "paragraph",
+      "text": "A creature created with a qualifying Conjuration spell slot gains temporary HP equal to twice your level."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Focused Conjuration"
+    },
+    {
+      "type": "paragraph",
+      "text": "Damage cannot interrupt your concentration on Conjuration spells."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Splintered Summons"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alter qualifying spirit-summoning spells to divide your conjuration."
+    }
+  ],
+  "class": "Wizard",
+  "class_id": "magier",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Conjurer",
+        "Benign Transposition",
+        "Conjuration Savant"
+      ],
+      "feature_details": [
+        {
+          "name": "Conjurer"
+        },
+        {
+          "name": "Benign Transposition",
+          "text": "Teleport up to 30 feet or swap with an eligible willing creature in that range."
+        },
+        {
+          "name": "Conjuration Savant",
+          "text": "Add two Conjuration Wizard spells of level 2 or lower to your spellbook at no cost."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Distant Transposition",
+        "Durable Summons"
+      ],
+      "feature_details": [
+        {
+          "name": "Distant Transposition",
+          "text": "Extend your teleport to 60 feet. A spell slot of level 3 or higher can restore a use."
+        },
+        {
+          "name": "Durable Summons",
+          "text": "A creature created with a qualifying Conjuration spell slot gains temporary HP equal to twice your level."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Focused Conjuration"
+      ],
+      "feature_details": [
+        {
+          "name": "Focused Conjuration",
+          "text": "Damage cannot interrupt your concentration on Conjuration spells."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Splintered Summons"
+      ],
+      "feature_details": [
+        {
+          "name": "Splintered Summons",
+          "spells": [
+            "summon aberration"
+          ],
+          "text": "Alter qualifying spirit-summoning spells to divide your conjuration."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "choices": [
+          "level=0;1;2|class=Wizard|school=C"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 5,
+        "choices": [
+          "level=0;1;2;3|class=Wizard|school=C"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 7,
+        "choices": [
+          "level=0;1;2;3;4|class=Wizard|school=C"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 9,
+        "choices": [
+          "level=0;1;2;3;4;5|class=Wizard|school=C"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 11,
+        "choices": [
+          "level=0;1;2;3;4;5;6|class=Wizard|school=C"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 13,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7|class=Wizard|school=C"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 15,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8|class=Wizard|school=C"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 17,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8;9|class=Wizard|school=C"
+        ]
+      }
+    ]
+  }
+}

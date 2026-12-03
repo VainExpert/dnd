@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "5d8 + 5"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 10,
@@ -64,5 +66,14 @@
       "text": "Ranged weapon attack: +3 to hit, range 5/15 ft., one creature. Hit: A large or smaller creature hit by a net is restrained until it is freed. A creature can use its action to make a DC 10 Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net also frees the creature."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chain mail",
+  "saving_throws": "Str +3, Con +3",
+  "senses": "passive Perception 12",
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "The Red Plume patrol adds 2 to its AC against one melee attack that would hit it. To do so, the Red Plume patrol must see the attacker and be wielding a melee weapon."
+    }
+  ]
 }

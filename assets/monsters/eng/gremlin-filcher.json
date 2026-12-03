@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "10d6 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 7,
     "dex": 17,
@@ -39,7 +41,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -76,5 +79,18 @@
       "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "saving_throws": "Dex +6, Int +5",
+  "senses": "passive Perception 15",
+  "bonus_actions": [
+    {
+      "name": "Cunning Action",
+      "text": "The gremlin filcher can take the Dash, Disengage, or\nHide actions."
+    },
+    {
+      "name": "Fast Hands",
+      "text": "The gremlin filcher can use a bonus action to use an object\nor to make a Dexterity (Sleight of Hand) check to pickpocket one object\non a target’s body which it is not holding. The target makes an opposed\nDexterity (Acrobatics) check if it is aware of the gremlin’s presence,\navoiding the attempt if the target wins. If the target is unaware of the\ngremlin, the filcher’s attempt to pickpocket the target succeeds."
+    }
+  ]
 }

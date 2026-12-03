@@ -1,71 +1,122 @@
 {
   "name": "Deep Gnome (Svirfneblin)",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 270,
   "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
       "small",
+      "medium",
       "humanoid",
       "cr1/2",
-      "monster-manual",
-      "gnome"
+      "monster-manual"
     ]
   },
-  "alignment": "neutral good",
-  "ac": 15,
+  "alignment": "neutral",
+  "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 16,
-    "formula": ""
+    "formula": "3d8 + 3"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
-    "str": 15,
+    "str": 11,
     "dex": 14,
-    "con": 14,
-    "int": 12,
-    "wis": 10,
-    "cha": 9
+    "con": 12,
+    "int": 11,
+    "wis": 13,
+    "cha": 11
   },
   "skills": {
-    "Investigation": 3,
-    "Perception": 2,
-    "Stealth": 4
+    "Nature": 4,
+    "Perception": 5,
+    "Stealth": 6,
+    "Survival": 5
   },
   "languages": [
-    "Gnomish",
-    "Terran",
-    "Undercommon"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 15",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Stone Camouflage",
-      "text": "The gnome has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
-    },
-    {
-      "name": "Gnome Cunning",
-      "text": "The gnome has advantage on Intelligence, Wisdom, and Charisma saving throws against magic."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The gnome's innate spellcasting ability is Intelligence (spell save DC 11). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>nondetection </i>(self only)\n\n* 1/day each: <i>blindness/deafness, blur, disguise self</i>"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "War Pick",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+      "name": "Multiattack",
+      "text": "The scout makes two attacks, using Shortsword and Longbow in any combination."
     },
     {
-      "name": "Poisoned Dart",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success"
+      "name": "Shortsword",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Longbow",
+      "text": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Scout",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Leather Armor",
+    "Longbow",
+    "Shortsword"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Implements",
+    "Individual"
+  ]
 }

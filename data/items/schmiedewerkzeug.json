@@ -1,20 +1,20 @@
 {
   "id": "schmiedewerkzeug",
   "type": "item",
-  "name": "Schmiedewerkzeug",
+  "name": "Smith's Tools",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Werkzeugladen",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Tool Shop",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 20,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -43,11 +43,31 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeug-Set zum Schmieden und Reparieren von Metall. Nutzen: Kann eine Tür oder einen Behälter aufbrehcen (SG 20). Fertigen: Langschwert, Kurzschwert, Handaxt, Großaxt, Metallkügelchen, Eimer, Krähenfüße, Kette, Brechstange, Enterhaken, Eisentopf, Schleuderkugeln, Eisennägel",
+  "text": "- Ability: Strength\n- Utilize: Pry open a door or container (DC 20)\n- Craft: Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets",
   "tags": [
-    "handwerk",
-    "werkzeug",
-    "nützlich",
-    "schmied"
+    "adventuring-gear",
+    "Handicraft",
+    "tool",
+    "utility",
+    "blacksmith"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Schmiedewerkzeug"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Pry open a door or container",
+      "ability": "str",
+      "dc": 20,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

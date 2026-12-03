@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "10d8 + 20"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 16,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
@@ -53,5 +56,10 @@
       "text": "Ranged weapon attack: +4 to hit, range 30/60 ft. Hit: 15\n(6d4) poison damage and the target must succeed on a DC 15 Constitution\nsaving throw or be dominated for 1 minute. A dominated creature obeys\nall commands telepathically delivered by the myconid’s spores. Each\ntime the target takes damage it is allowed another saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 13",
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, poisoned"
+  ]
 }

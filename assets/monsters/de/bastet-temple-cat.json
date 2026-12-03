@@ -1,6 +1,6 @@
 {
-  "name": "Bastet-Tempelkatze",
-  "size": "Klein",
+  "name": "Bastet Temple Cat",
+  "size": "Small",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 14,
   "hp": {
     "average": 40,
-    "formula": ""
+    "formula": "9d6 + 9"
   },
   "speed": {
+    "walk": 40,
     "climb": 30
   },
   "abilities": {
@@ -43,39 +44,44 @@
   },
   "traits": [
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Die Tempelkatze hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf dem Geruchssinn beruhen."
+      "name": "Keen Smell",
+      "text": "The temple cat has advantage on Wisdom (Perception) checks that rely on smell."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit der Tempelkatze ist Charisma (ZauberrettungswurfDC 14, +6 auf Treffer bei Zauberangriffen). Die Tempelkatze kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Führung\n\n* Je 3/Tag: Person bezaubern, Wunden heilen\n\n* 1/Tag: Fähigkeit verstärken (nur „Katzenanmut“)"
+      "name": "Innate Spellcasting",
+      "text": "The temple cat's innate spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). The temple cat can innately cast the following spells, requiring no material components:\n\n* At will: <i>guidance</i>\n\n* 3/day each: <i>charm person, cure wounds</i>\n\n* 1/day: <i>enhance ability</i> (only Cat's Grace)"
     },
     {
-      "name": "Priesterliches Schnurren",
-      "text": "Wenn ein Kleriker oder Paladin, der Bastet verehrt, eine Stunde lang Zauber vorbereitet, 5 feetwährend sich eine Bastet-Tempelkatze in seiner Nähe befindet, kann dieser Zauberwirker zwei Zauber der Stufe 1 und einen Zauber der Stufe 2 auswählen, die er wirken kann, und sie der Tempelkatze einprägen. Die Tempelkatze kann diese Zauber jeweils einmal pro Tag ohne verbale Komponente wirken. Diese Zauber werden so gewirkt, als wären sie Teil der Eigenschaft „Angeborene Zauberkraft“ der Tempelkatze."
+      "name": "Priestly Purr",
+      "text": "When a cleric or paladin who worships Bastet spends an hour preparing spells while a Bastet temple cat is within 5 feet, that spellcaster can choose two 1st-level spells and one 2nd-level spell that they are able to cast and imbue them into the temple cat. The temple cat can cast these spells 1/day each without a verbal component. These spells are cast as if they were included in the temple cat's Innate Spellcasting trait."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Tempelkatze führt einen Bissangriff und einen Kratzangriff aus."
+      "text": "The temple cat makes one bite attack and one claws attack."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , eine Kreatur. Treffer: 6 (1d4 + 4) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 6 (1d4 + 4) piercing damage."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 9 (2d4 + 4) Schnittschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (2d4 + 4) slashing damage."
     },
     {
-      "name": "Faszinierender Köder",
+      "name": "Fascinating Lure",
       "type": "special",
-      "text": "Die Tempelkatze schnurrt laut und wählt als Ziel ein humanoides Wesen,30 feetdas sie sehen kann und das sie hören kann. Das Ziel muss einenDC 14Weisheits-Rettungswurf bestehen, sonst wird es verzaubert. Solange es von der Tempelkatze verzaubert ist, muss sich das Ziel mit normaler Geschwindigkeit auf die Katze zubewegen und versuchen, sie zu streicheln oder hochzuheben. Ein verzaubertes Ziel wiederholt den Rettungswurf am Ende jedes seiner Züge und beendet den Effekt auf sich selbst bei Erfolg. Wenn der Rettungswurf einer Kreatur erfolgreich ist, ist die Kreatur für die nächsten 24 Stunden immun gegen den „Faszinierenden Lockruf“ der Tempelkatze. Die Tempelkatze hat Vorteil bei Angriffswürfen gegen jede Kreatur, die sie streichelt oder hält."
+      "text": "The temple cat purrs loudly, targeting a humanoid it can see within 30 feet that can hear the temple cat. The target must succeed on a DC 14 Wisdom saving throw or be charmed. While charmed by the temple cat, the target must move toward the cat at normal speed and try to pet it or pick it up. A charmed target repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful, the creature is immune to the temple cat's Fascinating Lure for the next 24 hours. The temple cat has advantage on attack rolls against any creature petting or holding it."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bastet-temple-cat",
+  "aliases": [
+    "Bastet-Tempelkatze"
+  ]
 }

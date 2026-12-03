@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 203,
-    "formula": ""
+    "formula": "14d20 + 56"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 24,
     "dex": 12,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -68,5 +71,19 @@
       "text": "Melee Weapon Attack: +11 to hit, reach 15 ft., one target. Hit: 25\n(4d8 + 7) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +11, Con +8, Wis +7, Cha +2",
+  "senses": "passive Perception 17",
+  "legendary_actions": [
+    {
+      "name": "Attack",
+      "text": "Gishath makes one stomp or tail attack."
+    },
+    {
+      "name": "Roar (Costs 2 Actions)",
+      "text": "Each creature that is within 120 feet of\nGishath and can hear it must succeed on a DC 19 Wisdom saving\nthrow or become frightened for 1 minute. A creature can repeat the\nsaving throw at the end of each of its turns, ending the effect on\nitself on a success. If a creature’s saving throw is successful or the\neffect ends for it, the creature is immune to Gishath’s Roar for the\nnext 24 hours."
+    }
+  ],
+  "legendary_actions_intro": "Gishath can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and\nonly at the end of another creature’s turn. Gishath regains spent\nlegendary actions at the start of its turn."
 }

@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 178,
-    "formula": ""
+    "formula": "17d10 + 85"
   },
-  "speed": {},
+  "speed": {
+    "walk": 60
+  },
   "abilities": {
     "str": 19,
     "dex": 18,
@@ -76,5 +78,22 @@
       "text": "The dullahan points at a creature marked by Deathly Doom within 40 feet than it can see. The creature must succeed at a DC 15 Constitution saving throw against this magic or immediately drop to 0 hit points. A creature that successfully saves is immune to this effect for 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "necrotic"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, exhaustion"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "reactions": [
+    {
+      "name": "Interposing Glare",
+      "text": "When the dullahan is hit by a melee attack it can move its severed head in front of the attacker's face. The attacker is affected by the dullahan's Baleful Glare immediately. If the creature is averting its eyes this turn, it must still make the save, but does so with advantage."
+    }
+  ]
 }

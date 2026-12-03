@@ -1,5 +1,9 @@
 {
   "name": "Dragon Turtle",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 103,
   "size": "Gargantuan",
   "type": {
     "type": "dragon",
@@ -12,12 +16,17 @@
   },
   "alignment": "neutral",
   "ac": 20,
+  "initiative": {
+    "bonus": 6,
+    "score": 16
+  },
   "hp": {
-    "average": 341,
-    "formula": ""
+    "average": 356,
+    "formula": "23d20 + 115"
   },
   "speed": {
-    "swim": 40
+    "walk": 20,
+    "swim": 50
   },
   "abilities": {
     "str": 25,
@@ -29,45 +38,112 @@
   },
   "skills": {},
   "languages": [
-    "Aquan",
-    "Draconic"
+    "Draconic",
+    "Primordial (Aquan)"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 11",
   "challenge": {
     "cr": "17",
+    "xp": 18000,
     "proficiency_bonus": 6
   },
   "traits": [
     {
       "name": "Amphibious",
-      "text": "The dragon turtle can breathe air and water."
+      "text": "The dragon can breathe air and water."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The dragon turtle makes three attacks: one with its bite and two with its claws. It can make one tail attack in place of its two claw attacks."
+      "text": "The dragon makes three Bite attacks. It can replace one attack with a Tail attack."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft., one target. Hit: 26 (3d12 + 7) piercing damage."
-    },
-    {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 16 (2d8 + 7) slashing damage."
+      "text": "Melee Attack Roll: +13, reach 15 ft. Hit: 23 (3d10 + 7) Piercing damage plus 7 (2d6) Fire damage. Being underwater doesn't grant Resistance to this Fire damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d10+7",
+          "average": 23,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Tail",
-      "type": "special",
-      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft., one target. Hit: 26 (3d12 + 7) bludgeoning damage. If the target is a creature, it must succeed on a DC 20 Strength saving throw or be pushed up to 10 feet away from the dragon turtle and knocked prone."
+      "text": "Melee Attack Roll: +13, reach 15 ft. Hit: 18 (2d10 + 7) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d10+7",
+          "average": 18,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Steam Breath (Recharge 5-6)",
-      "type": "special",
-      "text": "The dragon turtle exhales scalding steam in a 60-foot cone. Each creature in that area must make a DC 18 Constitution saving throw, taking 52 (15d6) fire damage on a failed save, or half as much damage on a successful one. Being underwater doesn't grant resistance against this damage."
+      "name": "Steam Breath (Recharge 5–6)",
+      "text": "Constitution Saving Throw: DC 19, each creature in a 60-foot Cone. Failure: 56 (16d6) Fire damage. Success: Half damage. Failure or Success: Being underwater doesn't grant Resistance to this Fire damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "16d6",
+          "average": 56,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 11,
+    "wis": 7
+  },
+  "damage_resistances": [
+    "fire"
+  ],
+  "habitat": [
+    "Coastal",
+    "Underwater"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Mule",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 365,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 14,
     "dex": 10,
@@ -27,6 +37,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -35,19 +46,39 @@
   "traits": [
     {
       "name": "Beast of Burden",
-      "text": "The mule is considered to be a Large animal for the purpose of determining its carrying capacity."
-    },
-    {
-      "name": "Sure-Footed",
-      "text": "The mule has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
+      "text": "The mule counts as one size larger for the purpose of determining its carrying capacity."
     }
   ],
   "actions": [
     {
       "name": "Hooves",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 4
+  },
+  "habitat": [
+    "Desert",
+    "Hill",
+    "Urban"
+  ]
 }

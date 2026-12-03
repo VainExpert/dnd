@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 14,
-    "formula": ""
+    "formula": "4d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -52,13 +54,57 @@
     {
       "name": "Sharpened Stalagmite",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to\nhit, reach 5ft., one target. Hit: 6 (1d8 + 2) piercing\ndamage."
+      "text": "Melee Weapon Attack: +4 to\nhit, reach 5ft., one target. Hit: 6 (1d8 + 2) piercing\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Javelin",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, range\n80/320 ft., one target. Hit: 5 (1d6 + 2) piercing\ndamage."
+      "text": "Melee Weapon Attack: +4 to hit, range\n80/320 ft., one target. Hit: 5 (1d6 + 2) piercing\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 12",
+  "bonus_actions": [
+    {
+      "name": "Nimble Escape",
+      "text": "The goblin can take the Disengage\nor Hide action as a bonus action on each of its\nturns."
+    }
+  ]
 }

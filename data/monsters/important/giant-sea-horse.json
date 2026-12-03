@@ -1,5 +1,9 @@
 {
   "name": "Giant Sea Horse",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 359,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -11,17 +15,22 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 13,
+  "ac": 14,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 16,
-    "formula": ""
+    "formula": "3d10"
   },
   "speed": {
+    "walk": 5,
     "swim": 40
   },
   "abilities": {
-    "str": 12,
-    "dex": 15,
+    "str": 15,
+    "dex": 12,
     "con": 11,
     "int": 2,
     "wis": 12,
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 11",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -36,20 +46,50 @@
   },
   "traits": [
     {
-      "name": "Charge",
-      "text": "If the sea horse moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) bludgeoning damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone."
-    },
-    {
       "name": "Water Breathing",
-      "text": "The sea horse can breathe only underwater."
+      "text": "The seahorse can breathe only underwater."
     }
   ],
   "actions": [
     {
       "name": "Ram",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2) Bludgeoning damage, or 11 (2d8 + 2) Bludgeoning damage if the seahorse moved 20+ feet straight toward the target immediately before the hit.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+2",
+          "average": 11,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Giant Seahorse",
+  "bonus_actions": [
+    {
+      "name": "Bubble Dash",
+      "text": "While underwater, the seahorse moves up to half its Swim Speed without provoking Opportunity Attacks."
+    }
+  ],
+  "habitat": [
+    "Underwater"
+  ]
 }

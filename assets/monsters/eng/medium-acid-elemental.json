@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 68,
-    "formula": ""
+    "formula": "8d8 + 32"
   },
   "speed": {
+    "walk": 20,
     "swim": 80
   },
   "abilities": {
@@ -35,7 +36,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -58,5 +60,15 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 9\n(1d8 + 5) bludgeoning damage plus 14 (4d6) acid damage. In addition,\nnonmagical armor worn by the target is partly dissolved and takes a\npermanent and cumulative –1 penalty to the AC it offers. The armor is\ndestroyed if the penalty reduces its AC to 10."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive perception 10",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

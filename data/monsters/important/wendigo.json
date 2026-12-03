@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 130,
-    "formula": ""
+    "formula": "20d8 + 40"
   },
-  "speed": {},
+  "speed": {
+    "walk": 35
+  },
   "abilities": {
     "str": 18,
     "dex": 15,
@@ -34,9 +36,18 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
+    {
+      "name": "Bloodied",
+      "text": ". When the Wendigo's hit points are reduced to half or fewer (65 HP) it becomes bloodied.  Its Strength increases to 22.  It gets access to Legendar Actions and regains its Legendary Resistance, if it has already used it."
+    },
+    {
+      "name": "Legendary Resistance (1/Day)",
+      "text": ". If the Wendigo fails a saving throw, it can choose to succeed instead."
+    },
     {
       "name": "Natural Hunter",
       "text": "The Wendigo has advantage on Stealth checks made while it is hunting."
@@ -51,13 +62,84 @@
     {
       "name": "Claw",
       "type": "special",
-      "text": "+7 to hit (+9 when bloodied), reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage; 13 (1d12 + 6) slashing damage when bloodied."
+      "text": "+7 to hit (+9 when bloodied), reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage; 13 (1d12 + 6) slashing damage when bloodied.",
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d12+4",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d12+6",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Bite",
       "type": "special",
-      "text": "+7 to hit (+9 when bloodied), reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage; 15 (2d8 + 6) piercing damage when bloodied.\n\nIf a target is bitten, it must make a DC 15 Constitution saving throw.  It takes 10 (3d6) necrotic damage on a failure, or half as much on a success."
+      "text": "+7 to hit (+9 when bloodied), reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage; 15 (2d8 + 6) piercing damage when bloodied.\n\nIf a target is bitten, it must make a DC 15 Constitution saving throw.  It takes 10 (3d6) necrotic damage on a failure, or half as much on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+4",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "2d8+6",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +7 (+9 when bloodied), Dex +5, Con +7",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "cold, poison"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions_bloodied": [
+    {
+      "name": "Move (costs one point)",
+      "text": "The Wendigo moves up to its speed."
+    },
+    {
+      "name": "Bite (costs two points)",
+      "text": "The Wendigo makes a bite attack."
+    },
+    {
+      "name": "Shriek (costs three points)",
+      "text": "The Wendigo screams.  Each creature that can hear it within a 30 ft. radius must make a DC 15 Wisdom saving throw.  On a failure, the creature becomes stunned for one minute.  The creature can remake the save at the end of each of its turns, ending the effect on a success.  If a creature succeeds on the save, it is immune to the Wendigo's shriek for the next hour."
+    }
+  ],
+  "legendary_actions_bloodied_intro": "The Wendigo can take 3 legendary actions, choosing from the options below.  Only one legendary action can be used at a time, and only at the end of another creature's turn.  The Wendigo regains all spent legendary actions at the start of its turn."
 }

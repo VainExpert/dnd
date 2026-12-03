@@ -1,20 +1,86 @@
 {
   "id": "erfrierung",
-  "name": "Erfrierung",
+  "name": "Frostbite",
   "level": 0,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier",
-    "Artificer"
+    "Artificer",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Ein betäubender Frost entsteht auf einer Kreatur in Reichweite, die du sehen kannst.\nDas Ziel muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 1W6 Kälteschaden und es hat Nachteil beim nächsten Waffenangriff vor Ende seines nächsten Zuges.\n\nAuf höheren Level: Schaden steigt um je 1W6 auf Level 5, 11 und 17."
+  "text": "You cause numbing frost to form on one creature that you can see within range. The target must make a Constitution saving throw. On a failed save, the target takes 1d6 cold damage, and it has disadvantage on the next weapon attack roll it makes before the end of its next turn.\n\nThe spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 156,
+  "aliases": [
+    "Erfrierung"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "cold",
+      "dice": "1d6",
+      "timing": "failed-save",
+      "text": "On a failed save, the target takes 1d6 cold damage, and it has disadvantage on the next weapon attack roll it makes before the end of its next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d6"
+        },
+        {
+          "level": 11,
+          "dice": "3d6"
+        },
+        {
+          "level": 17,
+          "dice": "4d6"
+        }
+      ],
+      "target": "damage",
+      "text": "The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-cold",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-cold",
+    "scaling"
+  ]
 }

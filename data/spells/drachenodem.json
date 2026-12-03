@@ -1,18 +1,81 @@
 {
   "id": "drachenodem",
-  "name": "Drachenodem",
+  "name": "Dragon's Breath",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Berührung (4,5 m Kegel)",
-  "components": "V, G, M (eine scharfe Chili)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action",
+  "range": "Touch",
+  "components": "V, S, M (a hot pepper)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du berührst eine willige Kreatur und wählst Säure, Kälte, Feuer, Blitz oder Gift.\nBis der Zauber endet kann das Ziel eine Magie Aktion machen um einen 4,5 m Kegel des gewählten Elements zu speien.\nJede Kreatur in dem Bereich muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 3W8 Schaden des gewählten Typs, sonst die Hälfte\n\nAuf höheren Level gewirkt: pro Level 1W6 mehr Schaden"
+  "text": "You touch one willing creature, and choose Acid, Cold, Fire, Lightning, or Poison. Until the spell ends, the target can take a Magic action to exhale a 15-foot Cone. Each creature in that area makes a Dexterity saving throw, taking 3d6 damage of the chosen type on a failed save or half as much damage on a successful one.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 266,
+  "aliases": [
+    "Drachenodem"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "varies",
+      "dice": "3d6",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "Each creature in that area makes a Dexterity saving throw, taking 3d6 damage of the chosen type on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-varies",
+    "scaling",
+    "area",
+    "area-cone"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-varies",
+    "scaling",
+    "area",
+    "area-cone"
+  ]
 }

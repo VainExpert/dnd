@@ -1,6 +1,6 @@
 {
-  "name": "Einhorn",
-  "size": "Groß",
+  "name": "Alicorn",
+  "size": "Large",
   "type": {
     "type": "celestial",
     "tags": [
@@ -10,13 +10,14 @@
       "strongholds-and-followers"
     ]
   },
-  "alignment": "gesetztreu-gut",
+  "alignment": "lawful good",
   "ac": 13,
   "hp": {
     "average": 76,
-    "formula": ""
+    "formula": "9d10 + 27"
   },
   "speed": {
+    "walk": 60,
     "fly": 90
   },
   "abilities": {
@@ -34,56 +35,84 @@
     "Celestial",
     "Elvish",
     "Sylvan",
-    "telepathy 18 m."
+    "telepathy 60 ft."
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
-      "name": "Last",
-      "text": "Wenn sich das Alicorn mindestens20 feet  geradlinig\nauf ein Ziel zubewegt und es dann im selben Zug\nmit einem Hornangriff trifft, erleidet das Ziel zusätzlich 9 (2d8)\ndurchdringenden Schaden. Handelt es sich bei dem Ziel um eine Kreatur,\nmuss sie einenDC 15  Stärke-Rettungswurf bestehen oder\nwird zu Boden geworfen."
+      "name": "Charge",
+      "text": "If the alicorn moves at least 20 feet straight\ntoward a target and then hits it with a horn attack\non the same turn, the target takes an extra 9 (2d8),\nUnit piercing damage. If the target is a creature, it\nmust succeed on a DC 15 Strength saving throw or\nbe knocked prone."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Alicorns\nist Charisma (ZauberrettungswurfDC 14). Es kann von Natur aus\ndie folgenden Zauber wirken, ohne dass dafür Komponenten benötigt werden:\n\n* Beliebig oft: Das Böse und das Gute erkennen, Druidenkunst, Spurlos verschwinden\n\n* Je 1/Tag: Gefühle beruhigen, Das Böse und das Gute vertreiben, Verstricken"
+      "name": "Innate Spellcasting",
+      "text": "The alicorn’s innate spellcasting\nability is Charisma (spell save DC 14). It can innately\ncast the following spells, requiring no components:\n\n* At will: <i>detect evil and good, druidcraft, pass without trace</i>\n\n* 1/day each: <i>calm emotions, dispel evil and good, entangle</i>"
     },
     {
-      "name": "Magieresistenz",
-      "text": "Das Alicorn hat einen Vorteil bei Rettungswürfen\ngegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The alicorn has advantage on saving\nthrows against spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Angriffe der Alicorn-Waffe\nsind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The alicorn’s weapon attacks\nare magical."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das Alicorn führt einen Angriff mit seinen\nHufen und einen Angriff mit seinem Horn aus."
+      "text": "The alicorn makes one attack with its\nhooves and one attack with its horn."
     },
     {
-      "name": "Hufe",
+      "name": "Hooves",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite:1,5 m .,\nein Ziel. Treffer: 11 (2d6 + 4) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 11 (2d6 + 4) bludgeoning damage."
     },
     {
       "name": "Horn",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite:1,5 m .,\nein Ziel. Treffer: 8 (1d8 + 4) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 8 (1d8 + 4) piercing damage."
     },
     {
-      "name": "Heilende Berührung (3/Tag)",
+      "name": "Healing Touch (3/Day)",
       "type": "special",
-      "text": "Das Alicorn berührt ein anderes\nWesen mit seinem Horn. Das Ziel erhält auf magische Weise\n11 (2d8 + 2) Trefferpunkte zurück. Außerdem beseitigt die Berührung\nalle Krankheiten und neutralisiert alle Gifte,\ndie das Ziel befallen haben."
+      "text": "The alicorn touches another\ncreature with its horn. The target magically restores\n11 (2d8 + 2) hit points. In addition, the touch\nremoves all diseases and neutralizes all poisons\nafflicting the target."
     },
     {
-      "name": "Teleportieren (1 Mal pro Tag)",
+      "name": "Teleport (1/Day)",
       "type": "special",
-      "text": "Das Alicorn teleportiert sich auf magische Weise\nzusammen mit bis zu drei willigen Wesen, die es\nin5 feetseiner Nähe sehen kann, sowie mit jeglicher Ausrüstung, die diese\ntragen oder bei sich haben, an einen Ort, den das Alicorn\nkennt, bis zu1 mile  entfernt."
+      "text": "The alicorn magically teleports\nitself and up to three willing creatures it can see\nwithin 5 feet of it, along with any equipment they\nare wearing or carrying, to a location the alicorn is\nfamiliar with, up to 1 mile away."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +6, Wis +6, Cha +6",
+  "senses": "truesight 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, paralyzed, poisoned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Hooves",
+      "text": "The alicorn makes one attack with\nits hooves."
+    },
+    {
+      "name": "Prismatic Barrier (Costs 2 Actions)",
+      "text": "The alicorn\ncreates a prismatic, magical field around itself or\nanother creature it can see within 60 feet of it. The\ntarget gains a +2 bonus to AC until the end of the\nalicorn’s next turn."
+    },
+    {
+      "name": "Heal Self (Costs 3 Actions)",
+      "text": "The alicorn magically\nrestores 11 (2d8 + 2) hit points."
+    }
+  ],
+  "legendary_actions_intro": "The alicorn can take 3 legendary actions, choosing\nfrom the options below. Only one legendary action\noption can be used at a time and only at the end of\nanother creature’s turn. The alicorn regains spent\nlegendary actions at the start of its turn.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alicorn",
+  "aliases": [
+    "Einhorn"
+  ]
 }

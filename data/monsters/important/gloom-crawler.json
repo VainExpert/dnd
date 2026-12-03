@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 136,
-    "formula": ""
+    "formula": "13d12 + 52"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -53,13 +55,56 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 16 (2d8 + 7) piercing damage."
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 16 (2d8 + 7) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+7",
+          "average": 16,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Tentacles",
       "type": "special",
-      "text": "Melee Weapon Attack: +11 to hit, reach 15 ft., one target.\nHit: 23 (3d10 + 7) bludgeoning damage, and the target is grappled (escape\nDC 19). At the beginning of the gloom crawler’s turns, it can choose to\npull a grappled creature 15 feet to its mouth or constrict its tentacles to\ndeal 10 (1d10 + 5) bludgeoning damage to the grappled target. The gloom\ncrawler can grapple up to three different targets."
+      "text": "Melee Weapon Attack: +11 to hit, reach 15 ft., one target.\nHit: 23 (3d10 + 7) bludgeoning damage, and the target is grappled (escape\nDC 19). At the beginning of the gloom crawler’s turns, it can choose to\npull a grappled creature 15 feet to its mouth or constrict its tentacles to\ndeal 10 (1d10 + 5) bludgeoning damage to the grappled target. The gloom\ncrawler can grapple up to three different targets.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d10+7",
+          "average": 23,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d10+5",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 19"
 }

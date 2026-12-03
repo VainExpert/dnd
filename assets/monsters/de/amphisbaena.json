@@ -1,6 +1,6 @@
 {
   "name": "Amphisbaena",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 15,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d10 + 16"
   },
   "speed": {
+    "walk": 20,
     "climb": 20,
     "swim": 30
   },
@@ -42,20 +43,23 @@
   "traits": [
     {
       "name": "Split",
-      "text": "Die Amphisbaena funktioniert auch dann normal, wenn sie\nin zwei Hälften geteilt wird. Erhält sie einen kritischen Treffer durch eine Hiebwaffe,\nwird die Kreatur in zwei Hälften geteilt und funktioniert fortan\nals zwei separate Kreaturen, von denen jede über die Hälfte der\naktuellen Trefferpunkte der ursprünglichen Amphisbaena verfügt. Die\ngeteilte Amphisbaena kann ihre beiden Hälften wieder vereinen, nachdem\nsie eine kurze oder lange Ruhepause absolviert hat. Wird eine der\ngeteilten Kreaturen getötet, kann die Amphisbaena\nden verlorenen Teil im Laufe von1d4 + 2Wochen\nnachwachsen lassen."
+      "text": "The amphisbaena functions normally even if cut\nin half. If dealt a critical hit with a slashing weapon,\nthe creature is cut in half and continues to function\nas two separate creatures, each with half of the\noriginal amphisbaena’s current hit points. The\nsplit amphisbaena can rejoin its two halves after\ncompleting a short or long rest. If one of the\nsplit creatures is slain, the amphisbaena can\nregrow the lost portion over the course of 1d4 + 2 weeks."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Amphisbaena führt mit jedem ihrer beiden Köpfe\neinen Bissangriff aus."
+      "text": "The amphisbaena makes one\nbite attack with each of its two heads."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer,\nReichweite5 ft: , ein Ziel. Treffer: 12 (2d8 + 3)\nDurchdringungsschaden, und das Ziel muss\neinenDC 13Konstitutions-Rettungswurf bestehen, sonst\nwird es für 1 Stunde vergiftet."
+      "text": "Melee Weapon Attack: +5 to hit,\nreach 5 ft., one target. Hit: 12 (2d8 + 3)\npiercing damage, and the target must succeed\non a DC 13 Constitution saving throw or\nbecome poisoned for 1 hour."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/amphisbaena"
 }

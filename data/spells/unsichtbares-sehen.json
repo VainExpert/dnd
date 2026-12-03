@@ -1,19 +1,50 @@
 {
   "id": "unsichtbares-sehen",
-  "name": "Unsichtbares Sehen",
+  "name": "See Invisibility",
   "level": 2,
-  "school": "Erkenntnismagie",
-  "casting_time": "1 Aktion",
-  "range": "Selbst",
-  "components": "V, G, M (Prise Tale und kleine Prise Silberpulver)",
-  "duration": "1 h",
+  "school": "Divination",
+  "casting_time": "1 Action",
+  "range": "Self",
+  "components": "V, S, M (a pinch of talc)",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Zauberer",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Für die Wirkungsdauer siehst du unsichtbare Kreaturen und Gegenstände.\nAußerdem kannst du in die Ätherebene blicken. Ätherische Wesen und Gegenstände erscheinen geisterhaft und durchscheinend."
+  "text": "For the duration, you see creatures and objects that have the Invisible condition as if they were visible, and you can see into the Ethereal Plane. Creatures and objects there appear ghostly.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 314,
+  "aliases": [
+    "Unsichtbares Sehen"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "invisible",
+      "operation": "apply",
+      "text": "For the duration, you see creatures and objects that have the Invisible condition as if they were visible, and you can see into the Ethereal Plane.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-divination",
+    "condition",
+    "condition-invisible"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-divination",
+    "condition",
+    "condition-invisible"
+  ]
 }

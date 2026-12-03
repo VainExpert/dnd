@@ -1,5 +1,9 @@
 {
   "name": "Triceratops",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 372,
   "size": "Huge",
   "type": {
     "type": "beast",
@@ -7,16 +11,23 @@
       "huge",
       "beast",
       "cr5",
-      "monster-manual"
+      "monster-manual",
+      "dinosaur"
     ]
   },
   "alignment": "unaligned",
-  "ac": 13,
-  "hp": {
-    "average": 95,
-    "formula": ""
+  "ac": 14,
+  "initiative": {
+    "bonus": -1,
+    "score": 9
   },
-  "speed": {},
+  "hp": {
+    "average": 114,
+    "formula": "12d12 + 36"
+  },
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 22,
     "dex": 9,
@@ -27,27 +38,24 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Trampling Charge",
-      "text": "If the triceratops moves at least 20 ft. straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the triceratops can make one stomp attack against it as a bonus action."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Gore",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 24 (4d8 + 6) piercing damage."
+      "name": "Multiattack",
+      "text": "The triceratops makes two Gore attacks."
     },
     {
-      "name": "Stomp",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one prone creature. Hit: 22 (3d10 + 6) bludgeoning damage"
+      "name": "Gore",
+      "text": "Melee Attack Roll: +9, reach 5 ft. Hit: 19 (2d12 + 6) Piercing damage. If the target is Huge or smaller and the triceratops moved 20+ feet straight toward it immediately before the hit, the target takes an extra 9 (2d8) Piercing damage and has the Prone condition."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Grassland"
+  ]
 }

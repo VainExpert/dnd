@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
   "speed": {
+    "walk": 0,
     "fly": 40
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -60,5 +62,21 @@
       "text": "The gravity elemental attempts to engulf one target it can see\nwithin 5 feet of it that is at least one size smaller than it. That target makes\na DC 14 Dexterity saving throw. On a successful saving throw, the target is\npushed 5 feet in a random direction. On a failed save, the gravity elemental\nenters that target’s space, and the target is grappled and restrained. While\nrestrained, a target has total cover from attacks coming from outside the\nelemental, and at the beginning of each of the elemental’s turns, a target\ntakes 19 (3d10 + 3) force damage. If this damage drops a target to 0 hit\npoints, it is rendered down to its constituent atoms and cannot be brought\nback to life by any magic short of true resurrection or wish.\nA grappled target can attempt to break free with a DC 14 Strength\nsaving throw at the end of each of its turns, ending the effect on a success\nand moving 5 feet in a random direction."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "reactions": [
+    {
+      "name": "Deflection",
+      "text": "The gravity elemental uses its reaction to deflect missile\nweapons that are at least one size smaller than it when it is hit with a\nranged weapon attack. The damage the elemental takes from the attack\nis reduced by 9 (1d6 + 6). If the damage is reduced to 0, the gravity\nelemental can destroy the missile entirely, or cause the missile to orbit\naround it, and the elemental can make a ranged attack with the weapon\nor piece of ammunition it just caught, as part of the same reaction. The\nelemental has a +6 to hit with the attack, which has a normal range of 20\nfeet and a long range of 60 feet."
+    }
+  ]
 }

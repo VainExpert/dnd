@@ -1,6 +1,6 @@
 {
   "name": "Armanite",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,15 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 16,
   "hp": {
     "average": 84,
-    "formula": ""
+    "formula": "8d10 + 40"
   },
-  "speed": {},
+  "speed": {
+    "walk": 60
+  },
   "abilities": {
     "str": 21,
     "dex": 18,
@@ -29,7 +31,7 @@
   "skills": {},
   "languages": [
     "Abyssal",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "7",
@@ -38,14 +40,52 @@
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der Armanit hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The armanite has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Armaniten sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The armanite's weapon attacks are magical."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The armanite makes three attacks: one with its hooves, one with its claws, and one with its serrated tail."
+    },
+    {
+      "name": "Hooves",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage."
+    },
+    {
+      "name": "Claws",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (2d4 + 5) slashing damage."
+    },
+    {
+      "name": "Serrated Tail",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) slashing damage."
+    },
+    {
+      "name": "Lightning Lance (Recharge 5-6)",
+      "type": "special",
+      "text": "The armanite looses a bolt of lightning in a line 60 feet long and 10 feet wide. Each creature in the line must make a DC 15 Dexterity saving throw, taking 27 (6d8) lightning damage on a failed save, or half as much damage on a successful one."
+    }
+  ],
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 11",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/armanite"
 }

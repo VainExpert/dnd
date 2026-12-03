@@ -1,5 +1,9 @@
 {
   "name": "Lemure",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 194,
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -12,12 +16,18 @@
     ]
   },
   "alignment": "lawful evil",
-  "ac": 7,
-  "hp": {
-    "average": 13,
-    "formula": ""
+  "ac": 9,
+  "initiative": {
+    "bonus": -3,
+    "score": 7
   },
-  "speed": {},
+  "hp": {
+    "average": 9,
+    "formula": "2d8"
+  },
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 10,
     "dex": 5,
@@ -28,8 +38,9 @@
   },
   "skills": {},
   "languages": [
-    "understands infernal but can't speak"
+    "understands Infernal but can't speak"
   ],
+  "senses": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 10",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -37,20 +48,29 @@
   },
   "traits": [
     {
-      "name": "Devil's Sight",
-      "text": "Magical darkness doesn't impede the lemure's darkvision."
-    },
-    {
-      "name": "Hellish Rejuvenation",
-      "text": "A lemure that dies in the Nine Hells comes back to life with all its hit points in 1d10 days unless it is killed by a good-aligned creature with a bless spell cast on that creature or its remains are sprinkled with holy water."
+      "name": "Hellish Restoration",
+      "text": "If the lemure dies in the Nine Hells, it revives with all its Hit Points in 1d10 days unless it is killed by a creature under the effects of a Bless spell or its remains are sprinkled with Holy Water."
     }
   ],
   "actions": [
     {
-      "name": "Fist",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage"
+      "name": "Vile Slime",
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Poison damage."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Nine Hells"
+  ]
 }

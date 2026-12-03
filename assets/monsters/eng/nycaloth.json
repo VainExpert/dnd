@@ -1,5 +1,9 @@
 {
   "name": "Nycaloth",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 229,
   "size": "Large",
   "type": {
     "type": "fiend",
@@ -13,11 +17,16 @@
   },
   "alignment": "neutral evil",
   "ac": 18,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
-    "average": 123,
-    "formula": ""
+    "average": 152,
+    "formula": "16d10 + 64"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -29,59 +38,61 @@
     "cha": 15
   },
   "skills": {
-    "Intimidation": 6,
     "Perception": 4,
     "Stealth": 4
   },
   "languages": [
     "Abyssal",
-    "Infernal",
-    "telepathy 60 ft."
+    "Infernal; telepathy 60 ft."
   ],
+  "senses": "Blindsight 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "9",
+    "xp": 5000,
     "proficiency_bonus": 4
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The nycaloth's innate spellcasting ability is Charisma. The nycaloth can innately cast the following spells, requiring no material components:\n\n* At will: <i>darkness, detect magic, dispel magic, invisibility </i>(self only)<i>, mirror image</i>"
+      "name": "Fiendish Restoration",
+      "text": "If the nycaloth dies outside Gehenna, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in Gehenna."
     },
     {
       "name": "Magic Resistance",
-      "text": "The nycaloth has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The nycaloth's weapon attacks are magical."
+      "text": "The nycaloth has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The nycaloth makes two melee attacks, or it makes one melee attack and teleports before or after the attack."
+      "text": "The nycaloth makes two Mercurial Axe attacks."
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage. If the target is a creature, it must succeed on a DC 16 Constitution saving throw or take 5 (2d4) slashing damage at the start of each of its turns due to a fiendish wound. Each time the nycaloth hits the wounded target with this attack, the damage dealt by the wound increases by 5 (2d4). Any creature can take an action to stanch the wound with a successful DC 13 Wisdom (Medicine) check. The wound also closes if the target receives magical healing."
-    },
-    {
-      "name": "Greataxe",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 18 (2d12 + 5) slashing damage."
-    },
-    {
-      "name": "Teleport",
-      "type": "special",
-      "text": "The nycaloth magically teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see."
-    },
-    {
-      "name": "Variant: Summon Yugoloth (1/Day)",
-      "type": "special",
-      "text": "The yugoloth chooses what to summon and attempts a magical summoning.\n\nA nycaloth has a 50 percent chance of summoning 1d4 mezzoloths or one nycaloth.\n\nA summoned yugoloth appears in an unoccupied space within 60 feet of its summoner, does as it pleases, and can't summon other yugoloths. The summoned yugoloth remains for 1 minute, until it or its summoner dies, or until its summoner takes a bonus action to dismiss it."
+      "name": "Mercurial Axe",
+      "text": "Melee or Ranged Attack Roll: +9, reach 10 ft. or range 30/90 ft. Hit: 18 (2d12 + 5) Slashing damage plus 10 (3d6) Force damage. Hit or Miss: The axe magically returns to the nycaloth's hand immediately after a ranged attack."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "acid",
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Shadowy Teleport",
+      "text": "The nycaloth has the Invisible condition for 1 minute, and it teleports up to 30 feet to an unoccupied space it can see. The condition ends early immediately after it deals damage."
+    }
+  ],
+  "habitat": [
+    "Planar, Gehenna"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

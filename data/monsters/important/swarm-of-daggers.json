@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "5d8"
   },
   "speed": {
+    "walk": 0,
     "fly": 50
   },
   "abilities": {
@@ -46,8 +47,42 @@
     {
       "name": "Dagger",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 0\nft., one target in the swarm’s space. Hit: 10 (4d4)\npiercing damage, or 5 (2d4) piercing damage if the\nswarm has half of its hit points or fewer."
+      "text": "Melee Weapon Attack: +3 to hit, reach 0\nft., one target in the swarm’s space. Hit: 10 (4d4)\npiercing damage, or 5 (2d4) piercing damage if the\nswarm has half of its hit points or fewer.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "4d4",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "Blindsight 60 ft. (blind beyond this radius), Passive Perception 8",
+  "damage_immunities": [
+    "Poison, Psychic"
+  ],
+  "condition_immunities": [
+    "Blinded, Charmed, Deafened, Frightened, Paralyzed, Petrified, Poisoned"
+  ]
 }

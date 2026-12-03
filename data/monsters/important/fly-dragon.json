@@ -14,9 +14,10 @@
   "ac": 20,
   "hp": {
     "average": 275,
-    "formula": ""
+    "formula": "29d4 + 203"
   },
   "speed": {
+    "walk": 5,
     "fly": 60
   },
   "abilities": {
@@ -41,7 +42,8 @@
   ],
   "challenge": {
     "cr": "18",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 20000
   },
   "traits": [
     {
@@ -54,7 +56,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The fly dragon is a 20th level spellcaster. Its spellcasting\nability is Charisma (spell save DC 18, +10 to hit with spell attacks). The\nfly dragon’s spells require no material components, and individual fly\ndragons know different sets of spells. A typical list is provided below:\n\n* Cantrips (at will): <i>fire bolt, mage hand, message, minor illusion, prestidigitation, shocking grasp</i>\n\n* 1st level (4/day): <i>detect magic</i>\n\n* 2nd level (3/day): <i>darkness, suggestion</i>\n\n* 3rd level (3/day): <i>haste</i>\n\n* 4th level (3/day): <i>confusion, greater invisibility, wall of fire</i>\n\n* 5th level (3/day): <i>hold monster, telekinesis</i>\n\n* 6th level (2/day): <i>chain lightning, globe of invulnerability</i>\n\n* 7th level (2/day): <i>plane shift, teleport</i>\n\n* 8th level (1/day): <i>dominate monster</i>\n\n* 9th level (1/day): <i>time stop</i>"
+      "text": "The fly dragon is a 20th level spellcaster. Its spellcasting\nability is Charisma (spell save DC 18, +10 to hit with spell attacks). The\nfly dragon’s spells require no material components, and individual fly\ndragons know different sets of spells. A typical list is provided below:\n\n* Cantrips (at will): <i>fire bolt, mage hand, message, minor illusion, prestidigitation, shocking grasp</i>\n\n* 1st level (4/day): <i>detect magic</i>\n\n* 2nd level (3/day): <i>darkness, suggestion</i>\n\n* 3rd level (3/day): <i>haste</i>\n\n* 4th level (3/day): <i>confusion, greater invisibility, wall of fire</i>\n\n* 5th level (3/day): <i>hold monster, telekinesis</i>\n\n* 6th level (2/day): <i>chain lightning, globe of invulnerability</i>\n\n* 7th level (2/day): <i>plane shift, teleport</i>\n\n* 8th level (1/day): <i>dominate monster</i>\n\n* 9th level (1/day): <i>time stop</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 18,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -66,23 +82,152 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +16 to hit, reach 5 ft., one target. Hit: 12\n(1d4 + 10) piercing damage plus 7 (2d6) fire damage."
+      "text": "Melee Weapon Attack: +16 to hit, reach 5 ft., one target. Hit: 12\n(1d4 + 10) piercing damage plus 7 (2d6) fire damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+10",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +16 to hit, reach 5 ft., one target. Hit: 13\n(1d6 + 10) slashing damage."
+      "text": "Melee Weapon Attack: +16 to hit, reach 5 ft., one target. Hit: 13\n(1d6 + 10) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+10",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Frightful Presence",
       "type": "special",
-      "text": "Each creature of the dragon’s choice that is within\n60 feet of the fly dragon and aware of it must succeed on a DC 19 Wisdom\nsaving throw or become Frightened for 1 minute. A creature can repeat\nthe saving throw at the end of each of its turns, ending the effect on itself\non a success. If a creature’s saving throw is successful or the effect ends\nfor it, the creature is immune to the fly dragon’s Frightful Presence for the\nnext 24 hours."
+      "text": "Each creature of the dragon’s choice that is within\n60 feet of the fly dragon and aware of it must succeed on a DC 19 Wisdom\nsaving throw or become Frightened for 1 minute. A creature can repeat\nthe saving throw at the end of each of its turns, ending the effect on itself\non a success. If a creature’s saving throw is successful or the effect ends\nfor it, the creature is immune to the fly dragon’s Frightful Presence for the\nnext 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Fire Breath (Recharge 5–6)",
       "type": "special",
-      "text": "The dragon exhales fire in a 40-foot cone.\nCreatures in the area must make a DC 19 Dexterity saving throw, taking\n63 (18d6) fire damage, or half as much damage on a successful one. Being\nunderwater doesn’t grant resistance to this damage."
+      "text": "The dragon exhales fire in a 40-foot cone.\nCreatures in the area must make a DC 19 Dexterity saving throw, taking\n63 (18d6) fire damage, or half as much damage on a successful one. Being\nunderwater doesn’t grant resistance to this damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "18d6",
+          "average": 63,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +16, Con +13, Wis +9",
+  "senses": "truesight 120 ft., passive Perception 19",
+  "legendary_actions": [
+    {
+      "name": "Move",
+      "text": "The fly dragon moves up to its speed without provoking\nopportunity attacks."
+    },
+    {
+      "name": "Cantrip",
+      "text": "The fly dragon casts a cantrip."
+    },
+    {
+      "name": "Detect",
+      "text": "The fly dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Cast a Spell (Costs 3 Actions)",
+      "text": "The fly dragon casts a spell from its list\nof prepared spells, using a spell slot as normal."
+    }
+  ],
+  "legendary_actions_intro": "The fly dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only at\nthe end of another creature’s turn. The fly dragon regains spent legendary\nactions at the start of its turn.",
+  "lair_actions": [
+    {
+      "name": "Searing Wind",
+      "text": "Super-heated air erupts from one or more passages the\nfly dragon can see, filling one or more entire chambers of no more than\na 20-foot radius total with a searing wind. Each creature in the area must\nmake a DC 16 Constitution save, taking 21 (6d6) fire damage on a failed\nsave, or half as much damage on a successful one.",
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "6d6",
+          "average": 21,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Unstable Footing",
+      "text": "A tremor shakes the lair in a 40-foot radius around\nthe fly dragon. Each creature other than the fly dragon in contact with the\nground, walls, or ceilings in that area must succeed on a DC 16 Dexterity\nsaving throw or be knocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Noxious Fumes",
+      "text": "Volcanic gases form a cloud in a 20-foot radius sphere\ncentered on a point the fly dragon can see within 120 feet of it. The sphere\nspreads around corners, and its area is lightly obscured. It lasts until the\ninitiative count 20 on the next round. Each creature that starts its turn\nin the cloud must succeed on a DC 16 Constitution saving throw or be\npoisoned until the end of its turn. While poisoned in this way, a creature\nis incapacitated.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "lair_actions_intro": "At an initiative of 20, losing to ties, a fly dragon defending its lair can\ntake a lair action to cause one of the following effects. The fly dragon can’t\nuse the same effect two rounds in a row."
 }

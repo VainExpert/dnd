@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 42,
-    "formula": ""
+    "formula": "12d4 + 12"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -55,7 +56,37 @@
     {
       "name": "Gore",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 1 piercing damage plus 14 (4d6) psychic damage and the target must make a successful DC 14 Wisdom saving throw or be charmed for 1 round. While charmed in this way, the creature regards one randomly determined ally as a foe."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 1 piercing damage plus 14 (4d6) psychic damage and the target must make a successful DC 14 Wisdom saving throw or be charmed for 1 round. While charmed in this way, the creature regards one randomly determined ally as a foe.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "psychic",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Divisive Chatter (recharge 5-6)",
@@ -63,5 +94,24 @@
       "text": "Up to six creatures within 30 feet that can hear the ratatosk must make DC 14 Charisma saving throws. On a failure, the creature is affected as if by a confusion spell for 1 minute. An affected creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Wis +4, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "reactions": [
+    {
+      "name": "Desperate Lies",
+      "text": "A creature that can hear the ratatosk must make a DC 14 Wisdom saving throw when it attacks the ratatosk. If the saving throw fails, the creature still attacks, but it must choose a different target creature. An ally must be chosen if no other enemies are within the attack's reach or range. If no other target is in the attack's range or reach, the attack is still made (and ammunition or a spell slot is expended, if appropriate) but it automatically misses and has no effect.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ]
 }

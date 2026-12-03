@@ -1,6 +1,6 @@
 {
-  "name": "Barbegazi (Eisgnom)",
-  "size": "Klein",
+  "name": "Barbegazi (Ice Gnome)",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,14 @@
       "gnome"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 12,
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d6 + 3"
   },
   "speed": {
+    "walk": 20,
     "burrow": 20
   },
   "abilities": {
@@ -42,25 +43,37 @@
   },
   "traits": [
     {
-      "name": "Spaziergang im Schnee",
-      "text": "Der Barbegazi kann sich auf vereisten oder verschneiten\nOberflächen fortbewegen und diese erklimmen, ohne eine Fertigkeitsprobe ablegen zu müssen. Außerdem verursacht\nschwieriges Gelände aus Eis oder Schnee keinen zusätzlichen Bewegungsaufwand."
+      "name": "Snow Walk",
+      "text": "The barbegazi can move across and climb icy or snowy\nsurfaces without needing to make an ability check. Additionally, difficult\nterrain composed of ice or snow doesn’t cost extra movement."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Barbegazi ist\nWeisheit (ZauberrettungswurfDC 10, +2 auf Treffer bei Zauberangriffen). Der Barbegazi\nkann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* 3/Tag: E FroststrahlE \n\n* 1/Tag: E Person fesselnE"
+      "name": "Innate Spellcasting",
+      "text": "The barbegazi’s innate spellcasting ability is\nWisdom (spell save DC 10, +2 to hit with spell attacks). The barbegazi\ncan innately cast the following spells, requiring no material components:\n\n* 3/day: <i>ray of frost</i>\n\n* 1/day: <i>hold person</i>"
     }
   ],
   "actions": [
     {
-      "name": "Kurzschwert",
+      "name": "Shortsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer:\n4 (1d6 + 1) Durchdringungsschaden plus 3 (1d6) Kälteschaden."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit:\n4 (1d6 + 1) piercing damage plus 3 (1d6) cold damage."
     },
     {
-      "name": "Dolch",
+      "name": "Dagger",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 3\n(1d4 + 1) Durchdringungsschaden plus 3 (1d6) Kälteschaden."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3\n(1d4 + 1) piercing damage plus 3 (1d6) cold damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "cold"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/barbegazi",
+  "aliases": [
+    "Barbegazi (Eisgnom)"
+  ]
 }

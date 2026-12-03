@@ -15,9 +15,10 @@
   "ac": 18,
   "hp": {
     "average": 187,
-    "formula": ""
+    "formula": "25d8 + 75"
   },
   "speed": {
+    "walk": 30,
     "fly": 40
   },
   "abilities": {
@@ -41,7 +42,8 @@
   ],
   "challenge": {
     "cr": "15",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 13000
   },
   "traits": [
     {
@@ -58,21 +60,38 @@
     },
     {
       "name": "Magic Weapons",
-      "text": "The abishai's weapon attacks are magical. Actions"
-    },
+      "text": "The abishai's weapon attacks are magical."
+    }
+  ],
+  "actions": [
     {
       "name": "Multiattack",
-      "text": "The abishai makes two attacks, one with its claws and one with its longsword, or it casts one spell from its Innate Spellcasting trait and makes one claw attack."
+      "text": "The abishai makes two attacks, one with its claws and one with its longsword, or it casts one spell from its Innate Spellcasting trait and makes one claw attack.",
+      "type": "special"
     },
     {
       "name": "Longsword",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands.",
+      "type": "special"
     },
     {
       "name": "Claws",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) piercing damage. If the target is a creature, it must succeed on a DC 16 Constitution saving throw or take 11 (2d10) poison damage and become poisoned for 1 minute. The poisoned target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) piercing damage. If the target is a creature, it must succeed on a DC 16 Constitution saving throw or take 11 (2d10) poison damage and become poisoned for 1 minute. The poisoned target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "type": "special"
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "source": "creature",
+  "source_page_number": 162,
+  "ac_note": "natural armor",
+  "saving_throws": "Int +8, Cha +9",
+  "senses": "darkvision 120 ft., passive Perception 16",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ]
 }

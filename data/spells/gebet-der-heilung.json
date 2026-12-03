@@ -1,17 +1,57 @@
 {
   "id": "gebet-der-heilung",
-  "name": "Gebet der Heilung",
+  "name": "Prayer of Healing",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "10 min",
-  "range": "9 m",
+  "school": "Abjuration",
+  "casting_time": "10 minutes",
+  "range": "30 feet",
   "components": "V",
-  "duration": "Unmittelbar",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Kleriker",
+    "Cleric",
     "Paladin"
   ],
-  "text": "Bis zu 6 Kreaturen deiner Wahl, die du in Reichweite sehen kannst, bekommen 2W8 + dein Zauberfähigkeit-Modifikator an TP zurück.\nDer Zauber hat keine Wirkung auf Untote oder Konstrukte.\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Heilung"
+  "text": "Up to five creatures of your choice who remain within range for the spell's entire casting gain the benefits of a Short Rest and also regain 2d8 Hit Points. A creature can't be affected by this spell again until that creature finishes a Long Rest.\n\nUsing a Higher-Level Spell Slot. The healing increases by 1d8 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 307,
+  "aliases": [
+    "Gebet der Heilung"
+  ],
+  "damage": [],
+  "healing": [
+    {
+      "dice": "2d8",
+      "text": "Up to five creatures of your choice who remain within range for the spell's entire casting gain the benefits of a Short Rest and also regain 2d8 Hit Points.",
+      "inferred_from_text": true
+    }
+  ],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "healing",
+      "per_level": {
+        "dice": "1d8"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The healing increases by 1d8 for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "healing",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "healing",
+    "scaling"
+  ]
 }

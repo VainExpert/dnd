@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 15,
@@ -61,5 +63,19 @@
       "text": "The burning ghat\nunleashes a burst of flames in a 20-foot\nsphere centered on itself. Creatures in\nthe area must make a DC 13 Dexterity\nsaving throw, taking 17 (5d6) fire damage\non a failed save, or half as much damage on a\nsuccessful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "damage_immunities": [
+    "fire"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed"
+  ],
+  "damage_resistances": [
+    "acid, lightning"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ]
 }

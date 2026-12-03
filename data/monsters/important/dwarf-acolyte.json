@@ -15,9 +15,11 @@
   "ac": 10,
   "hp": {
     "average": 9,
-    "formula": ""
+    "formula": "2d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 10,
@@ -45,9 +47,52 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The acolyte is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The acolyte has following cleric spells prepared:\n\n* Cantrips (at will): <i>light, sacred flame, thaumaturgy</i>\n\n* 1st level (3 slots): <i>bless, cure wounds, sanctuary</i>"
+      "text": "The acolyte is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The acolyte has following cleric spells prepared:\n\n* Cantrips (at will): <i>light, sacred flame, thaumaturgy</i>\n\n* 1st level (3 slots): <i>bless, cure wounds, sanctuary</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Club",
+      "type": "special",
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 999,
+  "senses": "darkvision, passive Perception 12",
+  "damage_resistances": [
+    "poison"
+  ]
 }

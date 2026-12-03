@@ -1,16 +1,16 @@
 {
   "id": "buch",
   "type": "item",
-  "name": "Buch",
+  "name": "Book",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Bücherladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Bookshop"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "wondrous-item",
-  "rarity": "variabel",
+  "item_category": "adventuring-gear",
+  "rarity": "varies",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -35,10 +35,57 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "skill_arcana",
+      "value": 5,
+      "condition": {
+        "relevant_topic": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "skill_history",
+      "value": 5,
+      "condition": {
+        "relevant_topic": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "skill_nature",
+      "value": 5,
+      "condition": {
+        "relevant_topic": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "skill_religion",
+      "value": 5,
+      "condition": {
+        "relevant_topic": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Je nach Seltenheit Geld und Gewicht variabel. Ein korrektes Buch über ein Thema gibt einen +5 Bonus auf Arkane-Kunde, Geschichte, Naturkunde oder Religion für Würfe zu dem entsprechenden Thema und der zugehörigen Fertigkeit.",
-  "tags": []
+  "text": "Using a book on a relevant topic grants a +5 bonus to the applicable Arcana, History, Nature, or Religion check.",
+  "tags": [
+    "adventuring-gear"
+  ],
+  "aliases": [
+    "Buch"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
+  ]
 }

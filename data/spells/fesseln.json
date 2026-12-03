@@ -1,17 +1,50 @@
 {
   "id": "fesseln",
-  "name": "Fesseln",
+  "name": "Enthrall",
   "level": 2,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Hexenmeister"
+    "Bard",
+    "Warlock"
   ],
-  "text": "Du sprichst eine ablenkende Folge von Worten.\nKreaturen deiner Wahl in Reichweite, die du sehen kannst und die dich hören können, müssen WIS-Rettungswürfe machen. Kreaturen, die nicht bezaubert werden können, bestehen den automatisch. Ziele, die gegen dich oder deine Gefährten kämpfen, haben bei dem Wurf einen Vorteil.\nBei Fehlschlag: Ziel ist bei Wahrnehmung-Würfen im Nachteil, um andere als dich wahrzunehmen.\nDer Effekt hält bis zum Ende des Zaubers oder bis das Ziel dich nicht hören kann. Der Zauber endet auch, wenn du kampfunfähig wirst oder nicht mehr sprechen kannst."
+  "text": "You weave a distracting string of words, causing creatures of your choice that you can see within range to make a Wisdom saving throw. Any creature you or your companions are fighting automatically succeeds on this save. On a failed save, a target has a -10 penalty to Wisdom (Perception) checks and Passive Perception until the spell ends.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 269,
+  "aliases": [
+    "Fesseln"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis"
+  ]
 }

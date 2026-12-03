@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 210,
-    "formula": ""
+    "formula": "20d10 + 100"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 22,
     "dex": 10,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "12",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 8400
   },
   "traits": [
     {
@@ -46,7 +49,16 @@
     },
     {
       "name": "Mimicry",
-      "text": "The living trap can mimic any sounds it has\nheard, including voices. A creature that hears the\nsounds can tell they are imitations with a successful DC\n17 Wisdom (Insight) check."
+      "text": "The living trap can mimic any sounds it has\nheard, including voices. A creature that hears the\nsounds can tell they are imitations with a successful DC\n17 Wisdom (Insight) check.",
+      "rolls": [
+        {
+          "kind": "check",
+          "ability": "wis",
+          "skill": "insight",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -58,8 +70,65 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one\ntarget. Hit: 19 (3d8 + 6) bludgeoning damage."
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one\ntarget. Hit: 19 (3d8 + 6) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d8+6",
+          "average": 19,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison, psychic; bludgeoning, piercing and slashing from nonmagical weapons that aren’t adamantine"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The living trap makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Slam Attack",
+      "text": "The living trap makes a slam attack."
+    },
+    {
+      "name": "Entangle (Costs 2 Actions)",
+      "text": "Each creature within 15 feet\nof the living trap must succeed on a DC 17 Dexterity\nsaving throw or it is grappled (Escape DC 16).",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 17,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "legendary_actions_intro": "The living trap can take 3 legendary actions, choosing\nfrom the options below. Only one legendary only can be\nused at a time and only at the end of another creature’s\nturn. The living trap regains spent legendary actions at\nthe start of its turn.",
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the living trap takes a lair action to cause one of the following effects; the living trap can’t use the same effect two rounds in a row:\n\n* Walls that the living trap can see within 120 feet sprout slashing blades. Any creature within 5 feet of such a wall must make a DC 17 Dexterity saving throw, taking 19 (3d8+6) slashing damage on a failed save, and half as much damage on a successful one.\n\n* A 40-foot-deep pit opens at a point the living trap chooses within 120 feet of it, occupying a 10-foot-radius area. Creatures standing over the pit when it appears must succeed on a DC 17 Dexterity saving throw to leap clear. The pit remains until the living trap dismisses it as an action, uses this lair action again, or dies. Any creatures inside the pit when it disappears are transported to the surface.\n\n* Magical darkness spreads from a point the living trap chooses within 60 feet of it, filling a 15-foot-radius sphere until the living trap dismisses it as an action, uses this lair action again, or dies. The darkness spreads around corners. A creature with darkvision can’t see through this darkness, and nonmagical light can’t illuminate it. If any of the effect’s area overlaps with an aura of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.",
+  "regional_effects_intro": "The region containing the living trap’s lair is warped by wild magic, which creates one or more of the following effects:\n\n* If a creature takes damage within one mile of the living trap’s lair, the living trap is immediately aware of its location.\n\n* Masonry and unattended objects within 1 mile of the lair appear cracked and old. Any damage dealt to break objects in this area is doubled.\n\n* When a creature within one mile of the living trap’s lair rolls a natural 1 on a spell attack, roll on the Wild Magic Surge table to create a magical effect (see chapter 3 of the Player’s Handbook).\n\nIf the living trap dies, the last two effects fade over the course of 3d10 days."
 }

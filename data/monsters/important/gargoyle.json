@@ -1,5 +1,9 @@
 {
   "name": "Gargoyle",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 128,
   "size": "Medium",
   "type": {
     "type": "elemental",
@@ -12,11 +16,16 @@
   },
   "alignment": "chaotic evil",
   "ac": 15,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 52,
-    "formula": ""
+    "average": 67,
+    "formula": "9d8 + 27"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -27,10 +36,13 @@
     "wis": 11,
     "cha": 7
   },
-  "skills": {},
+  "skills": {
+    "Stealth": 4
+  },
   "languages": [
-    "Terran"
+    "Primordial (Terran)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -38,26 +50,51 @@
   },
   "traits": [
     {
-      "name": "False Appearance",
-      "text": "While the gargoyle remains motion less, it is indistinguishable from an inanimate statue."
+      "name": "Flyby",
+      "text": "The gargoyle doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The gargoyle makes two attacks: one with its bite and one with its claws."
+      "text": "The gargoyle makes two Claw attacks."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
-    },
-    {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d4+2",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "petrified",
+    "poisoned"
+  ],
+  "habitat": [
+    "Underdark",
+    "Urban"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

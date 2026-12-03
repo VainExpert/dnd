@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 67,
-    "formula": ""
+    "formula": "9d10 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 18,
     "dex": 14,
@@ -32,7 +34,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -79,5 +82,27 @@
       "text": "The felidar magically teleports itself and up to three\nwilling creatures it can see within 5 feet of it, along with any equipment\nthey are wearing or carrying, to a location the felidar is familiar with, up\nto 1 mile away."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, paralyzed, poisoned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Claws",
+      "text": "The felidar makes one attack with its claws."
+    },
+    {
+      "name": "Shimmering Shield (Costs 2 Actions)",
+      "text": "The felidar creates a shimmering\nmagical field around itself or another creature it can see within 60 feet\nof it. The target gains a +2 bonus to AC until the end of the felidar’s\nnext turn."
+    },
+    {
+      "name": "Heal Self (Costs 3 Actions)",
+      "text": "The felidar magically regains 11 (2d8 + 2)\nhit points."
+    }
+  ],
+  "legendary_actions_intro": "The felidar can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The felidar regains spent legendary\nactions at the start of its turn."
 }

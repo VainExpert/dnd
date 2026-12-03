@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 32,
-    "formula": ""
+    "formula": "5d8+10"
   },
   "speed": {
+    "walk": 30,
     "climb": 30,
     "swim": 30
   },
@@ -50,7 +51,16 @@
     },
     {
       "name": "False Appearance",
-      "text": "While the slithering tracker remains motionless, it is indistinguishable from a puddle, unless an observer succeeds on a DC 18 Intelligence (Investigation) check."
+      "text": "While the slithering tracker remains motionless, it is indistinguishable from a puddle, unless an observer succeeds on a DC 18 Intelligence (Investigation) check.",
+      "rolls": [
+        {
+          "kind": "check",
+          "ability": "int",
+          "skill": "investigation",
+          "dc": 18,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Keen Tracker",
@@ -73,13 +83,63 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10+3) bludgeoning damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10+3) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Life Leech",
       "type": "special",
-      "text": "One Large or smaller creature that the slithering tracker can see within 5 feet of it must succeed on a DC 13 Dexterity saving throw or be grappled (escape DC 13). Until this grapple ends, the target is restrained and unable to breathe unless it can breathe water. In addition, the grappled target takes 16 (3d10) necrotic damage at the start of each of its turns. The slithering tracker can grapple only one target at a time."
+      "text": "One Large or smaller creature that the slithering tracker can see within 5 feet of it must succeed on a DC 13 Dexterity saving throw or be grappled (escape DC 13). Until this grapple ends, the target is restrained and unable to breathe unless it can breathe water. In addition, the grappled target takes 16 (3d10) necrotic damage at the start of each of its turns. The slithering tracker can grapple only one target at a time.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "3d10",
+          "average": 16,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 120 ft., passive Perception 12",
+  "condition_immunities": [
+    "blinded, deafened, exhaustion, grappled, paralyzed, petrified, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "damage_vulnerabilities": [
+    "cold, fire"
+  ]
 }

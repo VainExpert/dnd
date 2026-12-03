@@ -1,66 +1,91 @@
 {
   "name": "Gray Ooze (Psychic)",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 151,
   "size": "Medium",
   "type": {
     "type": "ooze",
     "tags": [
       "medium",
       "ooze",
-      "cr1/2",
+      "cr1",
       "monster-manual"
     ]
   },
   "alignment": "unaligned",
-  "ac": 8,
+  "ac": 9,
+  "initiative": {
+    "bonus": -1,
+    "score": 9
+  },
   "hp": {
-    "average": 22,
-    "formula": ""
+    "average": 37,
+    "formula": "5d8 + 15"
   },
   "speed": {
+    "walk": 10,
     "climb": 10
   },
   "abilities": {
     "str": 12,
-    "dex": 6,
+    "dex": 8,
     "con": 16,
-    "int": 6,
+    "int": 10,
     "wis": 6,
     "cha": 2
   },
   "skills": {
-    "Stealth": 2
+    "Stealth": 3
   },
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 8",
   "challenge": {
-    "cr": "1/2",
-    "xp": 100,
+    "cr": "1",
+    "xp": 200,
     "proficiency_bonus": 2
   },
   "traits": [
     {
       "name": "Amorphous",
-      "text": "The ooze can move through a space as narrow as 1 inch wide without squeezing."
-    },
-    {
-      "name": "Corrode Metal",
-      "text": "Any nonmagical weapon made of metal that hits the ooze corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal that hits the ooze is destroyed after dealing damage.\n\nThe ooze can eat through 2-inch-thick, nonmagical metal in 1 round."
-    },
-    {
-      "name": "False Appearance",
-      "text": "While the ooze remains motionless, it is indistinguishable from an oily pool or wet rock."
+      "text": "The ooze can move through a space as narrow as 1 inch without expending extra movement to do so."
     }
   ],
   "actions": [
     {
       "name": "Pseudopod",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage plus 7 (2d6) acid damage, and if the target is wearing nonmagical metal armor, its armor is partly corroded and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10."
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 11 (3d6 + 1) Acid damage, and the target has Disadvantage on Intelligence saving throws until the end of the ooze's next turn."
     },
     {
-      "name": "Psychic Crush (Recharge 5-6)",
-      "type": "special",
-      "text": "The ooze targets one creature that it can sense within 60 feet of it. The target must make a DC 10 Intelligence saving throw, taking 10 (3d6) psychic damage on a failed save, or half as much damage on a successful one."
+      "name": "Psychic Crush",
+      "text": "Intelligence Saving Throw: DC 10, one creature the ooze can see within 60 feet. Failure: 13 (3d8) Psychic damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Psychic Gray Ooze",
+  "damage_resistances": [
+    "acid",
+    "cold",
+    "fire",
+    "psychic"
+  ],
+  "condition_immunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "grappled",
+    "prone",
+    "restrained"
+  ],
+  "reactions": [
+    {
+      "name": "Mind Corrosion",
+      "text": "Trigger: The ooze fails a saving throw against a spell or another magical effect created by a creature. Response: The triggering creature takes 3 (1d6) Psychic damage."
+    }
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

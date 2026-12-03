@@ -1,17 +1,92 @@
 {
   "id": "sternenhauch",
-  "name": "Sternenhauch",
+  "name": "Starry Wisp",
   "level": 0,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Druide"
+    "Bard",
+    "Druid"
   ],
-  "text": "Du schleuderst einen Lichtfunken auf eine Kreatur oder einen Gegenstand in Reichweite.\nMache einen Fernkampf-Zauberangriff gegen das Ziel.\nBei Treffer: 1W8 Strahlenschaden. Bis zum Ende deines nächsten Zuges strahlt das Ziel gedimmtes Licht in einem 3 m Radius aus und kann nicht unsichtbar werden.\n\nAuf höheren Level: Schaden steigt um je 1W8 auf Level 5, 11 und 17."
+  "text": "You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.\n\nCantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 320,
+  "aliases": [
+    "Sternenhauch"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "radiant",
+      "dice": "1d8",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "light",
+      "text": "On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d8"
+        },
+        {
+          "level": 11,
+          "dice": "3d8"
+        },
+        {
+          "level": 17,
+          "dice": "4d8"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-radiant",
+    "light",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-radiant",
+    "light",
+    "scaling"
+  ]
 }

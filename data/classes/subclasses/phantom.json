@@ -1,0 +1,168 @@
+{
+  "id": "phantom",
+  "type": "subclass",
+  "name": "Phantom",
+  "original_name": "Phantom",
+  "rules_version": "2024",
+  "source": "Ravenloft: The Horrors Within",
+  "source_id": "RHW",
+  "source_url": "https://dnd2024.wikidot.com/rogue:phantom",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/rogue:phantom",
+    "https://5e.tools/data/class/class-rogue.json"
+  ],
+  "source_page": 21,
+  "summary": "Draw on the dead for skills and damage, collect tokens from departing spirits, and eventually become briefly ghostlike.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Draw on the dead for skills and damage, collect tokens from departing spirits, and eventually become briefly ghostlike."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Phantom"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Wails from the Grave"
+    },
+    {
+      "type": "paragraph",
+      "text": "When Sneak Attack hits, deal necrotic damage to a second target nearby using half your Sneak Attack dice."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Whispers of the Dead"
+    },
+    {
+      "type": "paragraph",
+      "text": "Borrow a skill or tool proficiency after a short or long rest."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 9: Tokens of the Departed"
+    },
+    {
+      "type": "paragraph",
+      "text": "Collect supernatural tokens from the dead and use them to fuel your features."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 9: Voice of Death"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cast Speak with Dead using Dexterity and no spell slot or components, recharging on a short or long rest."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 13: Ghost Walk"
+    },
+    {
+      "type": "paragraph",
+      "text": "Become spectral for up to 10 minutes as a Bonus Action."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 17: Death's Friend"
+    }
+  ],
+  "class": "Rogue",
+  "class_id": "schurke",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Phantom",
+        "Wails from the Grave",
+        "Whispers of the Dead"
+      ],
+      "feature_details": [
+        {
+          "name": "Phantom"
+        },
+        {
+          "name": "Wails from the Grave",
+          "text": "When Sneak Attack hits, deal necrotic damage to a second target nearby using half your Sneak Attack dice."
+        },
+        {
+          "name": "Whispers of the Dead",
+          "text": "Borrow a skill or tool proficiency after a short or long rest."
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "features": [
+        "Tokens of the Departed",
+        "Voice of Death"
+      ],
+      "feature_details": [
+        {
+          "name": "Tokens of the Departed",
+          "spells": [
+            "augury"
+          ],
+          "saving_throw_abilities": [
+            "con"
+          ],
+          "text": "Collect supernatural tokens from the dead and use them to fuel your features."
+        },
+        {
+          "name": "Voice of Death",
+          "spells": [
+            "speak with dead"
+          ],
+          "text": "Cast Speak with Dead using Dexterity and no spell slot or components, recharging on a short or long rest."
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "features": [
+        "Ghost Walk"
+      ],
+      "feature_details": [
+        {
+          "name": "Ghost Walk",
+          "dice": [
+            "1d10"
+          ],
+          "text": "Become spectral for up to 10 minutes as a Bonus Action."
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Death's Friend"
+      ],
+      "feature_details": [
+        {
+          "name": "Death's Friend"
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "innate",
+        "level": 9,
+        "abilities": [
+          "dex"
+        ],
+        "spells": [
+          "speak with dead"
+        ]
+      }
+    ]
+  }
+}

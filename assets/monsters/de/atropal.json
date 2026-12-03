@@ -1,6 +1,6 @@
 {
   "name": "Atropal",
-  "size": "Riesig",
+  "size": "Huge",
   "type": {
     "type": "undead",
     "tags": [
@@ -11,13 +11,14 @@
       "titan"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 7,
   "hp": {
     "average": 225,
-    "formula": ""
+    "formula": "18d12 +108"
   },
   "speed": {
+    "walk": 0,
     "fly": 50
   },
   "abilities": {
@@ -34,43 +35,72 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der Atropal hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The atropal has advantage on saving throws against spells and other ma gical effects."
     },
     {
-      "name": "Aura negativer Energie",
-      "text": "Kreaturen, die sich30 feetin Reichweite des Atropals befinden, können keine Trefferpunkte zurückgewinnen, und jede Kreatur, die ihren Zug in30 feetReichweite des Atropals beginnt, erleidet 10 (3d6) nekrotischen Schaden. Wird der Atropal von einem Vorpalschwert getroffen, kann der Träger die Nabelschnur des Atropals durchtrennen, anstatt Schaden zu verursachen. Wird seine Nabelschnur durchtrennt, verliert der Atropal diese Eigenschaft."
+      "name": "Negative Energy Aura",
+      "text": "Creatures within 30 feet of the atropal can't regain hit points, and any creature that starts its turn within 30 feet of the atropal takes 10 (3d6) necrotic damage. If the atropal is struck by a vorpal sword, the wielder can cut the at ropal's umbilical cord instead of dealing damage. If its umbilical cord is cut, the atropal loses this feature."
     },
     {
-      "name": "Aura der Wendewiderstand",
-      "text": "Der Atropal und alle anderen Untoten in30 feetseiner Nähe erhalten einen Vorteil bei Rettungswürfen gegen alle Effekte, die Untote verwandeln."
+      "name": "Turn Resistance Aura",
+      "text": "The atropal and any other undead creature within 30 feet of it has advantage on saving throws against any effect that turns undead."
     }
   ],
   "actions": [
     {
-      "name": "Berühren",
+      "name": "Touch",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 10 (3d6) nekrotischer Schaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 10 (3d6) necrotic damage."
     },
     {
-      "name": "Kälteray",
+      "name": "Ray of Cold",
       "type": "special",
-      "text": "Fernkampf-Zauberangriff: +12 auf Treffer, Reichweite120 ft: , ein Ziel. Treffer: 21 (6d6) Kälteschaden."
+      "text": "Ranged Spell Attack: +12 to hit , range 120 ft., one target. Hit: 21 (6d6) cold damage."
     },
     {
-      "name": "Lebensentzug",
+      "name": "Life Drain",
       "type": "special",
-      "text": "Der Atropal wählt eine Kreatur als Ziel, die er in120 feetseiner Nähe sehen kann. Das Ziel muss einenDC 19Konstitutions-Rettungswurf bestehen; bei einem misslungenen Rettungswurf erleidet es 36 (8d8) nekrotischen Schaden, bei einem erfolgreichen Rettungswurf nur die Hälfte dieses Schadens. Der Atropal erhält so viele Trefferpunkte zurück, wie die Hälfte des verursachten Schadens beträgt."
+      "text": "The atropal targets one creature it can see within 120 feet of it. The target must succeed on a DC 19 Constitution saving throw, taking 36 (8d8) necrotic damage on a failed save, or half as much damage on a successful one. The atropal regains a number of hit points equal to half the amount of damage dealt."
     },
     {
-      "name": "Geist beschwören (Aufladezeit 6)",
+      "name": "Summon Wraith (Recharge 6)",
       "type": "special",
-      "text": "Der Atropal beschwört einen Geist, der sich in einem unbesetzten Bereich innerhalb30 feetvon  um ihn herum materialisiert, den er sehen kann. Der Geist gehorcht den Befehlen seines Beschwörers und kann von keinem anderen Wesen kontrolliert werden. Der Geist verschwindet, sobald seine Trefferpunkte auf 0 sinken oder sein Beschwörer stirbt."
+      "text": "The atropal summons a wraith, which materializes within 30 feet of it in an unoccupied space it can see. The wraith obeys its summoner's commands and can't be controlled by any other creature. The wraith vanishes when it drops to 0 hit points or when its summoner dies."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Con +11, Wis +9",
+  "senses": "darkvision 120 ft., truesight 120 ft., passive Perception 14",
+  "damage_immunities": [
+    "cold, necrotic, bludgeoning, piercing, and slashing damage from nonmagical attacks"
+  ],
+  "condition_immunities": [
+    "exhaustion, frightened, paralyzed, poisoned, prone"
+  ],
+  "damage_vulnerabilities": [
+    "radiant"
+  ],
+  "speed_note": "0 ft., fly 50 ft. (hover)",
+  "legendary_actions": [
+    {
+      "name": "Touch",
+      "text": "The atropal makes a touch attack."
+    },
+    {
+      "name": "Ray of Cold (Costs 2 Actions)",
+      "text": "The atropal uses its Ray of Cold."
+    },
+    {
+      "name": "Wail (Costs 3 Actions)",
+      "text": "The atropal lets out a withering wail. Any creature within 120 feet of the atropal that can hear the wail must succeed on a DC 19 Constitution saving throw or gain 1 level of exhaustion."
+    }
+  ],
+  "legendary_actions_intro": "The atropal can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The atropal regains spent legendary actions at the start of its turn.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/atropal"
 }

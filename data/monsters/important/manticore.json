@@ -1,5 +1,9 @@
 {
   "name": "Manticore",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 202,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,16 @@
   },
   "alignment": "lawful evil",
   "ac": 14,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 68,
-    "formula": ""
+    "formula": "8d10 + 24"
   },
   "speed": {
+    "walk": 30,
     "fly": 50
   },
   "abilities": {
@@ -28,39 +37,74 @@
     "cha": 8
   },
   "skills": {},
-  "languages": [],
+  "languages": [
+    "Common"
+  ],
+  "senses": "Darkvision 60 ft.; Passive Perception 11",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Tail Spike Regrowth",
-      "text": "The manticore has twenty-four tail spikes. Used spikes regrow when the manticore finishes a long rest."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The manticore makes three attacks: one with its bite and two with its claws or three with its tail spikes."
+      "text": "The manticore makes three attacks, using Rend or Tail Spike in any combination."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage."
-    },
-    {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Tail Spike",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 100/200 ft., one target. Hit: 7 (1d8 + 3) piercing damage."
+      "text": "Ranged Attack Roll: +5, range 100/200 ft. Hit: 7 (1d8 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Arctic",
+    "Coastal",
+    "Grassland",
+    "Hill",
+    "Mountain"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

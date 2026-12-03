@@ -9,11 +9,11 @@
   "npc": true,
   "size": "Medium",
   "creature_type": "Humanoid",
-  "subtype": "Mensch",
-  "alignment": "neutral böse",
+  "subtype": "Human",
+  "alignment": "Neutral Evil",
   "armor_class": {
     "value": 16,
-    "note": "[[item:fellruestung]] und [[item:schild]]"
+    "note": "[[item:fellruestung]] and [[item:schild]]"
   },
   "hit_points": {
     "average": 132,
@@ -83,8 +83,8 @@
   "traits": [],
   "spellcasting": [
     {
-      "name": "Zauberei",
-      "text": "Maria ist ein Level 18 Zauberwirker. Ihre Zauberfähigkiet ist WIS (Zauberrettungs-SG 17. Zauberangriffsbonus +7). Sie hat die folgenden Zauber vorbereitet:",
+      "name": "Spellcasting",
+      "text": "Maria is a Level 18 spell caster. Her spellcasting ability is WIS (spell save DC 17, spell attack bonus +7). She has prepared the following spells:",
       "spells": {
         "cantrips_at_will": [
           "[[spell:druidenkunst]]",
@@ -154,58 +154,147 @@
         "level_7": 1,
         "level_8": 1,
         "level_9": 1
-      }
+      },
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 17,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Shillelagh ([[item:kampfstab|Stab]])",
-      "text": "*Nahkampfwaffenangriff:* +9, 1,5 m, 1 Ziel. *Treffer:* [[roll:1W8+5|9 (1W8 + 5)]] Hiebschaden."
+      "name": "Shillelagh ([[item:kampfstab|Staff]])",
+      "text": "*Melee Weapon Attack:* +9, 1.5 m, 1 target. *Hit:* [[roll:1W8+5|9 (1W8 + 5)]] bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+5",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Lauffeuer",
-      "text": "*Fernkampfzauberangriff:* +9, 36 m, 1 Ziel. *Treffer:* [[roll:6W6+5|23 (6W6 + 5)]] Feuerschaden, und das Ziel ist [[condition:blind]] bis zum Start von Maria's nächsten Zug."
+      "name": "Wildfire",
+      "text": "*Ranged Spell Attack:* +9, 36 m, 1 target. *Hit:* [[roll:6W6+5|23 (6W6 + 5)]] Fire damage, and the target is [[condition:blind]] until the start of Maria's next train.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "range": "ranged",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "6d6+5",
+          "average": 23,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Tiergestalt (2/Tag)",
-      "text": "Maria verwandelt sich in ein Tier oder ein Elementar mit bis zu HG 6 und kann bis zu 9 h in der Form bleiben. Ihre Ausrüstung schmilzt in ihre neue Form. Sie verwandelt sich zurück, wenn sie stirbt oder [[condition:bewusstlos]] wird. Maria kann sich auch mit einer Bonusaktion zurückverwandeln.\nIn dieser Form behält Maria ihre eigenen Werte und kann sprechen. Mur ihre RK, Bewegungsgeschwindigkeiten, STR und DEX werden ersetzt. Auch bekommt Maria alle speziellen Sinne, Übungen, Merkmale, Aktionen und Reaktionen (außer Klassenmerkmale, Legendäre und Umgebungsaktionen). Sie kann trotzdem Zauber mit verbalen und somatischen Komponeneten wirken.\nDie Angriffe der neuen Form gelten als magisch um Resistenzen und Immunitäten zu umgeben."
+      "name": "Animal shape (2/day)",
+      "text": "Mary transforms into an animal or elemental with up to HG6 and can stay in shape for up to 9 hours. Her equipment melts into her new form. She turns back when she dies or [[condition:bewusstlos]] Maria can also turn back with a bonus action.\nIn this form, Mary retains her own values and can speak. Mur replaces her RK, movement speeds, STR and DEX. Also, Maria gets all the special senses, exercises, traits, actions and reactions (except for class traits and legendary and environmental actions), but she can still cast spells with verbal and somatic components.\nThe attacks of the new form are considered magical to surround resistance and immunity."
     },
     {
-      "name": "Symbiotisches Wesen",
-      "text": "Als Aktion kann Maria ein *\"Tiergestalt\"* nutzen um ihre Sporen zu aktivieren. Sie bekommt 72 temporäre TP. Während dies aktiv ist, bekommt Maria die folgenden Eigenschaften:\n- Wenn Maria mit dem *\"Sporenkranz\"* Schaden macht, würfelt sie den Schadenswürfel zweimal.\n- Maria's Nahkampfwaffenangriffe machen [[roll:1W6|3 (1W6)]] Extra Giftschaden."
+      "name": "Symbiotic Entity",
+      "text": "As an action, Maria can use a *\"animal statue\"* to activate her spores. She gets 72 temporary TP. While this is active, Maria gets the following characteristics:\n- If Mary does damage with the *\"Spore Wreath\"*, she rolls the damage cube twice.\n- Make Maria's melee weapon attacks [[roll:1W6|3 (1W6)]] Extra poison damage.",
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "1d6",
+          "average": 3,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "bonus_actions": [],
   "reactions": [
     {
-      "name": "Sporenkranz",
-      "text": "Eine Kreatur, die du sehen kannst, die in 3 m Abstand von dir ihren Zug beginnt, muss einen SG 17 CON-Rettungswurf bestehen oder nimmt [[roll:1W10|5 (1W10)]] nekrotischen Schaden."
+      "name": "Spore Wreath",
+      "text": "A creature you can see that starts its turn within 3 m of you must succeed on a DC 17 Constitution saving throw or take [[roll:1W10|5 (1W10)]] necrotic damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "1d10",
+          "average": 5,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Pilzbefall (5/Tag)",
-      "text": "Ihre Sporen können kleine bis mittlere tote Tiere oder Humanoide in 3 m Abstand zu ihr in einen Zombie verwandeln. Es bekommt 1 TP und es stirbt nach 1 h. Es agiert direkt nach Maria und wird mental von ihr gesteuert."
+      "name": "Fungal Infestation (5/day)",
+      "text": "Her spores can turn small to medium dead animals or humanoids into a zombie at a distance of 3 meters from her. It gets 1 TP and it dies after 1 h. It acts directly after Maria and is mentally controlled by her."
     }
   ],
   "legendary_actions": [
     {
-      "name": "Angriffe und Zauber",
-      "text": "Maria greift mit ihrem *[[item:kampfstab|Stab]]* oder *Lauffeuer* an oder wirkt einen *Zauber*."
+      "name": "Attacks and Magic",
+      "text": "Mary is reaching out with her *[[item:kampfstab|Staff]]*or *run fire* or activate a magician*."
     },
     {
-      "name": "Nebelflucht",
-      "text": "Nachdem Maria Schaden genommen hat, kann sie direkt [[spell:nebelschritt]] wirken, um mehr Schaden zu entkommen."
+      "name": "Misty Escape",
+      "text": "After Maria has been harmed, she can [[spell:nebelschritt]] They work to escape more damage."
     },
     {
-      "name": "Sporen verteilen",
-      "text": "Während *\"Symbiotisches Wesen\"* aktiv ist, kann Maria Sporen bis zu 9 m weit werfen, wo sie für 1 min in einem 3 m Würfel schwebem. Immer wenn eine Kreatur in den Würfel läuft oder ihren Zug darin beginnt, nimmt sie *\"Sporenkranz\"* Schaden, außer sie schafft einen SG 17 CON-Rettungswurf. Eine Kreatur kann den Schaden nur einmal pro Zug bekommen."
+      "name": "Spreading Spores",
+      "text": "While *\"Symbiotic Entity\"* is active, Maria can throw spores up to 9 m where she floats for 1 min in a 3 m cube. Whenever a creature runs into the cube or begins its move in it, she takes damage to *\"Spore Wreath\"* unless she creates a DC 17 CON saving throw. A creature can only get the damage once per move.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "legendary_actions_per_round": 3,
-  "legendary_description": "Maria kann Legendäre Aktionen aus den unteren Optionen bis zur Hälfte ihrer Gegner pro Zug verwenden. Sie kann nur eine dieser Aktionen nehmen und nur am Ende des Zuges einer anderen Kreatur. Sie bekommt alle verwendeten Legendären Aktionen am Beginn ihres Zuges zurück.",
+  "legendary_description": "Maria can use Legendary Actions from the lower options up to half of her opponents per turn, she can take only one of these actions and only at the end of another creature's turn, and she gets all the Legendary Actions used back at the beginning of her turn.",
   "mythic_actions": [],
   "lair_actions": [],
   "regional_effects": [],
   "background": "",
-  "personality": "leicht belustigt, dunkler Humor, Nico Robin",
-  "inventory": ["[[item:kampfstab|Stab (Druidischer Fokus)]]", "[[item:fellruestung]]", "[[item:schild]]", "2 [[item:hoechster-heiltrank]]", "[[item:beutel|Geldbeutel mit 1500 GM]]"]
+  "personality": "Lightly Amused, Dark Humor by Nico Robin",
+  "inventory": [
+    "[[item:kampfstab|Staff (Druidic Focus)]]",
+    "[[item:fellruestung]]",
+    "[[item:schild]]",
+    "2 [[item:hoechster-heiltrank]]",
+    "[[item:beutel|Purse with 1500 GP]]"
+  ]
 }

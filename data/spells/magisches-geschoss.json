@@ -1,17 +1,55 @@
 {
   "id": "magisches-geschoss",
-  "name": "Magisches Geschoss",
+  "name": "Magic Missile",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du erschaffst 3 magische, leuchtende Wurfpfeile.\nJeder Pfeil trifft garantiert eine Kreatur in Reichweite, die du sehen kannst.\nSchaden pro Pfeil: 1W4 + 1 Energieschaden\nAlle Pfeile treffen gleichzeitig und du bestimmst, ob sie dieselbe Kreatur oder verschiedene treffen.\n\nAuf höheren Level gewirkt: pro Level 1 weiterer Pfeil"
+  "text": "You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.\n\nUsing a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 295,
+  "aliases": [
+    "Magisches Geschoss"
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "1d4+1",
+      "text": "A dart deals 1d4 + 1 Force damage to its target.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "damage",
+    "damage-force",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "damage",
+    "damage-force",
+    "scaling"
+  ]
 }

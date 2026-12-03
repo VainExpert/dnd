@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 44,
-    "formula": ""
+    "formula": "8d8 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 8,
@@ -56,5 +58,16 @@
       "text": "A putrid haunt can vomit forth the contents of its stomach onto a target within 5 feet. Along with the bile and mud from its stomach, this includes 2d6 undead leeches that attach to the target. A creature takes 1 necrotic damage per leech on it at the start of the creature's turn, and the putrid haunt gains the same number of temporary hit points. As an action, a creature can remove or destroy 1d3 leeches from itself or an adjacent ally."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning and piercing from nonmagical weapons"
+  ]
 }

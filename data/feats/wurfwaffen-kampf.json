@@ -1,7 +1,7 @@
 {
   "id": "wurfwaffen-kampf",
   "type": "feat",
-  "name": "Wurfwaffen-Kampf",
+  "name": "Thrown Weapon Fighting",
   "original_name": "Thrown Weapon Fighting",
   "rules_version": "2024",
   "source": "Player's Handbook",
@@ -12,26 +12,35 @@
     "spdx": "CC-BY-SA-3.0",
     "url": "https://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "translation_note": "Automatisch aus dem englischen Wikidot-Text ins Deutsche uebersetzt; Inhalte wurden auf den deutschen Text normalisiert.",
   "category": "Kampfstil-Talente",
   "group": "Kampfstil-Talente",
   "prerequisites": [
-    "Talent im Kampfstil"
+    "Fighting Style Feature"
   ],
-  "summary": "Voraussetzung: Talent im Kampfstil",
+  "summary": "When you hit with a ranged attack roll using a weapon that has the Thrown property, you gain a +2 bonus to the damage roll.",
   "entries": [
     {
       "type": "paragraph",
-      "text": "Voraussetzung: Talent im Kampfstil"
+      "text": "Prerequisite: Fighting Style Feature"
     },
     {
       "type": "paragraph",
-      "text": "Wenn Sie mit einem Fernangriffswurf mit einer Waffe treffen, die über die Eigenschaft „Geworfen“ verfügt, erhalten Sie einen Bonus von +2 auf den Schadenswurf."
+      "text": "When you hit with a ranged attack roll using a weapon that has the Thrown property, you gain a +2 bonus to the damage roll."
     }
   ],
-  "text": "Voraussetzung: Talent im Kampfstil\n\nWenn Sie mit einem Fernangriffswurf mit einer Waffe treffen, die über die Eigenschaft „Geworfen“ verfügt, erhalten Sie einen Bonus von +2 auf den Schadenswurf.",
+  "text": "Prerequisite: Fighting Style Feature\n\nWhen you hit with a ranged attack roll using a weapon that has the Thrown property, you gain a +2 bonus to the damage roll.",
   "tags": [],
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 2,
+      "condition": {
+        "thrown_attack": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "granted_feature_ids": [],
@@ -40,5 +49,8 @@
     "ability_choices": [],
     "spell_choices": [],
     "always_prepared": false
-  }
+  },
+  "aliases": [
+    "Wurfwaffen-Kampf"
+  ]
 }

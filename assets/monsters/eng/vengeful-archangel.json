@@ -14,9 +14,10 @@
   "ac": 20,
   "hp": {
     "average": 250,
-    "formula": ""
+    "formula": "20d10 + 140"
   },
   "speed": {
+    "walk": 30,
     "fly": 120
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "18",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 20000
   },
   "traits": [
     {
@@ -75,5 +77,29 @@
       "text": "The angel teleports high into the air,\nthen comes crashing down with tremendous force at a\npoint within 120 feet of its starting location. Each\ncreature within 30 feet of that point must make a DC\n20 Constitution saving throw. On a failed save, the\ncreature takes 55 (10d10) thunder damage and is\npushed 15 feet away from the archangel and knocked\nprone. On a successful save, the creature takes half as\nmuch damage and not pushed or knocked prone. This\narea becomes difficult terrain until repaired of the\ndamage caused by this attack. In addition, unsecured\nobjects that are completely within the area of effect of\nthis attack are automatically pushed 15 feet away and a\nthunderous boom rings out that is audible up to 1000\nfeet."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +13, Con +13, Wis +13",
+  "senses": "darkvision 120ft., passive Perception 23",
+  "condition_immunities": [
+    "charmed, exhausted, frightened"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Teleport",
+      "text": "The archangel magically teleports, along with\nany equipment it is wearing or carrying, up to 120 feet\nto an unoccupied space it can see."
+    },
+    {
+      "name": "Condemnation (Costs 2 Actions)",
+      "text": "The archangel extends\na hand and condemns a creature for its actions. Target\ncreature within 90 feet that can hear the archangel\nmust succeed on DC 20 Wisdom saving throw or\nbecome frightened of the archangel for 1 minute.\nWhile frightened by this effect, the creature must use\nits action to drop to its knees and confess its sins. A\nfrightened target can repeat the saving throw at the\nend of each of its turns, ending the effect on itself on a\nsuccess and becoming immune to the archangel's\nCondemnation for the next 24 hours."
+    },
+    {
+      "name": "Wall of Denial (Costs 3 Actions)",
+      "text": "The archangel\nsummons a barrier at a location it can see within 120\nfeet. This wall is 20 feet tall and 90 feet long and must\nfill unoccupied spaces. It is created of translucent,\nluminescent glass with AC 15 and 40 hit points per\n10-foot section. A creature that breaks a portion of this\nwall must succeed on a DC 15 Constitution saving\nthrow or become stunned until the end of its next turn."
+    }
+  ],
+  "legendary_actions_intro": "The archangel can take 3 legendary actions, choosing\nfrom the options below. Only one legendary action can\nbe used at a time and only at the end of another\ncreature’s turn. The archangel regains spent legendary\nactions at the start of its turn."
 }

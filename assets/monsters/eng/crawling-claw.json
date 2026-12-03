@@ -1,5 +1,9 @@
 {
   "name": "Crawling Claw",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 83,
   "size": "Tiny",
   "type": {
     "type": "undead",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral evil",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 2,
-    "formula": ""
+    "formula": "1d4"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -31,23 +40,31 @@
   "languages": [
     "understands Common but can't speak"
   ],
+  "senses": "Blindsight 30 ft.; Passive Perception 10",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Turn Immunity",
-      "text": "The claw is immune to effects that turn undead."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning or slashing damage (claw's choice) ."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 2 Necrotic damage."
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "necrotic",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "incapacitated",
+    "poisoned"
+  ],
+  "habitat": [
+    "Any"
+  ]
 }

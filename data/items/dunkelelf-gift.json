@@ -1,17 +1,17 @@
 {
   "id": "dunkelelf-gift",
   "type": "item",
-  "name": "Dunkelelf Gift",
+  "name": "Drow Poison",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schwarzmarkt",
-    "Schneider"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Black Market",
+    "Tailor"
   ],
-  "rules_version": "2024",
-  "source": "PHB'24",
+  "rules_version": "2014",
+  "source": "DMG",
   "item_category": "wondrous-item",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 200,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,12 +40,35 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Eine Kreatur die mit dem Gift in Kontakt kommt, muss einen CON-Rettungswurf schaffen oder wird für 1 h vergiftet. Wenn der Rettungswurf bei über 5 fehlschlägt, wird die Kreatur auch bewusstlos (während vergiftet). Sie wacht auf, wenn sie Schaden nimmt oder eine andere Kreatur sie wach schüttelt.",
+  "text": "This poison is typically made only by the drow, and only in a place far removed from sunlight. A creature subjected to this poison must succeed on a DC 13 Constitution saving throw or be poisoned for 1 hour. If the saving throw fails by 5 or more, the creature is also unconscious while poisoned in this way. The creature wakes up if it takes damage or if another creature takes an action to shake it awake.",
   "tags": [
-    "gift",
-    "schwarzmarkt",
-    "verletzung",
-    "konsumiert",
-    "nützlich"
+    "wondrous-item",
+    "consumable",
+    "save-con",
+    "poison",
+    "black market",
+    "Injury",
+    "Consumed",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 258,
+  "aliases": [
+    "Dunkelelf Gift"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "consumable",
+    "save-con"
   ]
 }

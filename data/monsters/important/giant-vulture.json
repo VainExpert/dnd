@@ -1,28 +1,37 @@
 {
   "name": "Giant Vulture",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 361,
   "size": "Large",
   "type": {
-    "type": "beast",
+    "type": "monstrosity",
     "tags": [
       "large",
-      "beast",
+      "monstrosity",
       "cr1",
       "monster-manual"
     ]
   },
   "alignment": "neutral evil",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 22,
-    "formula": ""
+    "average": 25,
+    "formula": "3d10 + 9"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
     "str": 15,
     "dex": 10,
-    "con": 15,
+    "con": 16,
     "int": 6,
     "wis": 12,
     "cha": 7
@@ -33,6 +42,7 @@
   "languages": [
     "understands Common but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -40,30 +50,40 @@
   },
   "traits": [
     {
-      "name": "Keen Sight and Smell",
-      "text": "The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell."
-    },
-    {
       "name": "Pack Tactics",
-      "text": "The vulture has advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The vulture has Advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "type": "special",
-      "text": "The vulture makes two attacks: one with its beak and one with its talons."
-    },
-    {
-      "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage."
-    },
-    {
-      "name": "Talons",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage."
+      "name": "Gouge",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2) Piercing damage, and the target has the Poisoned condition until the end of its next turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "necrotic"
+  ],
+  "habitat": [
+    "Desert",
+    "Grassland",
+    "Hill"
+  ]
 }

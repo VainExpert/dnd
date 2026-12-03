@@ -1,6 +1,6 @@
 {
-  "name": "Schwarzerde-Wächter",
-  "size": "Mittelgroß",
+  "name": "Black Earth Guard",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "human"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 18,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8+12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 11,
@@ -41,15 +43,26 @@
   "traits": [],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Wächter führt zwei Nahkampfangriffe aus."
+      "text": "The guard makes two melee attacks."
     },
     {
       "name": "Morningstar",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 7 (1d8 + 3) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "reactions": [
+    {
+      "name": "Unyielding",
+      "text": "When the guard is subjected to an effect that would move it, knock it prone, or both, it can use its reaction to be neither moved nor knocked prone."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/black-earth-guard",
+  "aliases": [
+    "Schwarzerde-Wächter"
+  ]
 }

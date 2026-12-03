@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d8 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 16,
     "dex": 13,
@@ -63,5 +65,13 @@
       "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit:\n8 (2d4 + 3) slashing damage. If the target is a creature other than an elf\nor undead, it must succeed on a DC 13 Constitution saving throw or be\nparalyzed for 1 minute. The target can repeat the saving throw at the end\nof each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, poisoned"
+  ]
 }

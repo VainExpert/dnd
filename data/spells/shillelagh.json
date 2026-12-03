@@ -2,15 +2,48 @@
   "id": "shillelagh",
   "name": "Shillelagh",
   "level": 0,
-  "school": "Beschwörung",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (Mistelzweig, Kleeblatt und Keule oder Stab)",
-  "duration": "1 min",
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action",
+  "range": "Self",
+  "components": "V, S, M (mistletoe)",
+  "duration": "1 minute",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide"
+    "Druid"
   ],
-  "text": "Das Holz der Keule oder des Stabs, den du hältst, wird von der Macht der Natur erfüllt.\nFür die Wirkungsdauer kannst du für Angriffs- und Schadenswürfe von Angriffen mit der Waffe deinen Zauberfähigkeit-Modifikator anstelle von deinem STR-Modifikator nutzen.\nDer Schadenswürfel der Waffe wird zu einem W8 und die Waffe wird magisch.\nDer Zauber endet, wenn er erneut gewirkt oder die Waffe losgelassen wird."
+  "text": "A Club or Quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a d8. If the attack deals damage, it can be Force damage or the weapon's normal damage type (your choice).\n\nThe spell ends early if you cast it again or if you let go of the weapon.\n\nCantrip Upgrade. The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 316,
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 17,
+          "dice": "2d6"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ]
 }

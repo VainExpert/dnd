@@ -1,6 +1,6 @@
 {
   "name": "Aquatic Strider",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "construct",
     "tags": [
@@ -10,13 +10,14 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 13,
   "hp": {
     "average": 51,
-    "formula": ""
+    "formula": "6d10 + 18"
   },
   "speed": {
+    "walk": 40,
     "swim": 30
   },
   "abilities": {
@@ -38,31 +39,95 @@
   },
   "traits": [
     {
-      "name": "Gestaltwandler",
-      "text": "Der Strider kann seine Bonusaktion nutzen, um\nseinen Körper in ein großes, flinkes, vierbeiniges\nKonstrukt zu verwandeln, das von Wasserströmen zusammengehalten wird, oder in\nein robustes, langsam bewegendes Kanonenkonstrukt. In der\nKanonenform erhöht sich die RK des Striders auf\n16 und seine Bewegungsgeschwindigkeit verringert sich auf 6 m. Der\nStrider zerfällt in seine Einzelteile, wenn er stirbt, unabhängig von seiner\naktuellen Form."
+      "name": "Shapeshifter",
+      "text": "The strider can use its bonus action to\ntransform its body into a tall, swift, four-legged\nconstruct held together by streams of water, or into\na tough, slow-moving, cannon construct. While in\nthe cannon form, the strider has its AC increased to\n16 and its movement speed reduced to 20 ft. The\nstrider falls to pieces when it dies, regardless of its\ncurrent form."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Strider führt zwei Angriffe mit seiner\n„Aufspießen“-Fähigkeit aus."
+      "text": "The strider makes two attacks with its\nimpale ability."
     },
     {
-      "name": "Aufspießen (nur in der Strider-Form)",
+      "name": "Impale (Strider Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5ft: , ein Ziel. Treffer: 7 (1d8 + 3)\nDurchdringender Schaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5ft., one target. Hit: 7 (1d8 + 3)\npiercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Wasserkugel (nur in Kanonenform)",
+      "name": "Water Orb (Cannon Form Only)",
       "type": "special",
-      "text": "Fernkampfwaffe\nAngriff: +5 auf Treffer, Reichweite30/90  Fuß, ein Ziel. Treffer:\n18 (4d8) Kälteschaden und die Bewegungsgeschwindigkeit des Ziels wird\nin seinem nächsten10 feet Zug um  verringert."
+      "text": "Ranged Weapon\nAttack: +5 to hit, range 30/90 ft., one target. Hit:\n18 (4d8) cold damage and the target’s speed is\nreduced by 10 feet on their next turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "4d8",
+          "average": 18,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Wasserkanone (nur in Kanonenform) (Aufladezeit 6)",
+      "name": "Aqua Cannon (Cannon Form Only) (Recharge 6)",
       "type": "special",
-      "text": "Der\nStrider entfesselt einen mächtigen Wasserstrahl aus\nseiner Kanone in einer 60-Fuß-Linie. Jede Kreatur in diesem\nBereich muss einenDC 12  Geschicklichkeits-Rettungswurf durchführen,\nerleidet 7 (2d6) Bludgeoning-Schaden und 7 (2d6)\nKälteschaden und wird bei einem misslungenen\n15 feetRettungswurf zurückgestoßen, oder die Hälfte des Schadens und wird bei einem\nerfolgreichen Rettungswurf nicht zurückgestoßen. Alle Kreaturen hinter dem ursprünglichen\nZiel, die von dieser Fähigkeit getroffen werden, haben einen Vorteil bei diesem\nRettungswurf."
+      "text": "The\nstrider unleashes a torrent of powerful water from\nits cannon in a 60-foot line. Any creature in this\narea must make a DC 12 Dexterity saving throw,\ntaking 7 (2d6) bludgeoning damage and 7 (2d6)\ncold damage and be pushed 15 feet on a failed\nsave, or half as much damage and not pushed on a\nsuccessful one. Any creatures behind the initial\ntarget hit by this ability have advantage on this\nsaving throw.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 10",
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aquatic-strider"
 }

@@ -1,18 +1,18 @@
 {
   "id": "giftmischerausruestung",
   "type": "item",
-  "name": "Giftmischerausrüstung",
+  "name": "Poisoner's Kit",
   "vendors": [
-    "Schwarzmarkt",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Werkzeugladen"
+    "Black Market",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Tool Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "armor",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,11 +41,33 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeug-Set zum Herstellen/Identifizieren von Giften. Nutzen: Aknn ein vergiftetes Objekt erkennen (SG 10). Fertigen: Einfaches Gift",
+  "text": "- Ability: Intelligence\n- Utilize: Detect a poisoned object (DC 10)\n- Craft: Basic Poison",
   "tags": [
-    "abenteuer",
-    "werkzeug",
-    "nützlich",
-    "gift"
+    "adventuring-gear",
+    "consumable",
+    "adventuring",
+    "tool",
+    "utility",
+    "poison"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Giftmischerausrüstung"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Detect a poisoned object",
+      "ability": "int",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear",
+    "consumable"
   ]
 }

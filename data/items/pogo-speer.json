@@ -1,26 +1,26 @@
 {
   "id": "pogo-speer",
   "type": "item",
-  "name": "Pogo-Speer",
+  "name": "Pogo Spear",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Schneider",
-    "Schreiner",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Tailor",
+    "Carpenter",
+    "Jeweler"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "weapon",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -28,7 +28,7 @@
   },
   "price": {
     "amount": 100,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -44,10 +44,21 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Speer ist mit einer robusten Federmechanik und Trittbügeln versehen. Eine Kreatur kann den Pogo-Speer als Waffe führen oder ihn „reiten“, um sprungartige Bewegungen auszuführen. Der Pogo-Speer gilt als Speer. Wenn du den Pogo-Speer in aufrechter Position betrittst (du hältst ihn mit mindestens einer Hand) und mindestens 3 m Anlauf hast, kannst du als Bonus Aktion einen Feder-Sprung ausführen. Du springst bis zu 6 m weit oder bis zu 3 m hoch. Bei jedem Feder-Sprung ist ein Akrobatik-Wurf nötig. Typische SG: SG 10: fester Boden, sichere Landung SG 13: uneben/vereist/nass, wenig Platz SG 15: über Kante, schmaler Vorsprung, unter Beschuss SG 18: starker Wind, instabile Fläche, sehr schmale Landung Bei misslungener Probe landest du unsauber und wählst: A) nächstes freies Feld, am Ende der Bewegung liegend B) gewünschter Ort, aber 1W4 Wuchtschaden und keine Reaktionen bis Zugende Bei einer natürlichen 1 kann die SL zusätzlich festlegen, dass du abgelenkt wirst oder den Speer fallen lässt. Wenn du dich im selben Zug durch den Feder-Sprung bewegt hast, verursacht dein nächster Angriff mit dem Pogo-Speer in diesem Zug zusätzlich 1W6 Stichschaden . In engen Räumen kann die SL Feder-Sprünge untersagen oder den SG um 2 erhöhen.",
+  "text": "This spear has a heavy spring and footrests. It functions as a Spear and can also be ridden to make spring jumps.\n\nSpring Jump. While standing upright on the spear and holding it with at least one hand, you can make a spring jump as a Bonus Action after moving at least 3 m to build momentum. You can jump up to 6 m horizontally or 3 m vertically. You must make an Acrobatics check each time. Typical DCs are 10 for firm ground and a safe landing, 13 for uneven, icy, or wet ground or limited space, 15 for clearing an edge, landing on a narrow ledge, or being under fire, and 18 for strong wind, unstable surfaces, or very narrow landings. On a failed check, choose to land Prone in the nearest open space or land at the desired spot, take 1d4 Bludgeoning damage, and lose your Reactions until the end of the turn. On a natural 1, the DM can also rule that you are distracted or drop the spear. Your next attack with the Pogo Spear on the turn you make a spring jump deals an extra 1d6 Piercing damage. In cramped spaces, the DM can forbid spring jumps or increase the DC by 2.",
   "tags": [
-    "magisch",
-    "waffe",
-    "speer"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "magic",
+    "spear"
+  ],
+  "aliases": [
+    "Pogo-Speer"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

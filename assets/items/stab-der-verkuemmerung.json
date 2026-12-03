@@ -1,13 +1,13 @@
 {
   "id": "magicitem-stab-der-verkuemmerung",
   "type": "item",
-  "name": "Stab der Verkümmerung",
+  "name": "Staff of Withering",
   "rules_version": "2024",
-  "source": "a-z.html",
-  "item_category": "staff",
-  "rarity": "selten",
+  "source": "XDMG",
+  "item_category": "weapon",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "erfordert Einstimmung durch einen Druiden, Hexenmeister oder Kleriker",
+  "attunement_text": "requires attunement by a cleric, druid, or warlock",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,17 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +44,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Stab hat drei Ladungen und erhält täglich im Morgengrauen 1W3 verbrauchte Ladungen zurück. Der Stab kann als magischer Kampfstab verwendet werden. Bei einem Treffer verursacht er Schaden wie ein normaler Kampfstab, und du kannst eine Ladung verbrauchen, um dem Ziel zusätzlich 2W10 nekrotischen Schaden zuzufügen. Außerdem muss das Ziel einen SG-15-Konstitutionsrettungswurf bestehen, oder es ist eine Stunde lang bei allen Attributs- oder Rettungswürfen, die Stärke oder Konstitution verwenden, im Nachteil.",
-  "tags": []
+  "text": "This staff has 3 charges and regains 1d3 expended charges daily at dawn.\n\nThe staff can be wielded as a magic Quarterstaff. On a hit, it deals damage as a normal Quarterstaff, and you can expend 1 charge to deal an extra 2d10 Necrotic damage to the target and force it to make a DC 15 Constitution saving throw. On a failed save, the target has Disadvantage for 1 hour on any ability check or saving throw that uses Strength or Constitution.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 312,
+  "aliases": [
+    "Stab der Verkümmerung"
+  ]
 }

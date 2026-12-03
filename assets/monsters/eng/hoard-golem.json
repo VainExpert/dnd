@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 161,
-    "formula": ""
+    "formula": "14d12 + 70"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 22,
     "dex": 15,
@@ -72,5 +74,14 @@
       "text": "The hoard golem transforms into a 20-foot radius whirlwind of the treasures of which it is composed. In this form, it has immunity to all slashing and piercing damage. As a whirlwind, it can enter other creatures' spaces and stop there. Every creature in a space the whirlwind occupies must make a DC 17 Dexterity saving throw. On a failure, a target takes 40 (6d10 + 7) bludgeoning damage and the whirlwind removes the most valuable visible item on the target, including wielded items, but not armor. If the saving throw is successful, the target takes half the bludgeoning damage and retains all possessions. The golem can remain in whirlwind form for up to 3 rounds, or it can transform back to its normal form on any of its turns as a bonus action."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +9",
+  "senses": "darkvision 120 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison, psychic; bludgeoning, piercing, and slashing from nonmagical weapons that aren't adamantine"
+  ],
+  "condition_immunities": [
+    "charmed, exhausted, frightened, paralyzed, petrified, poisoned"
+  ]
 }

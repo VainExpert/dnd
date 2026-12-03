@@ -1,6 +1,6 @@
 {
-  "name": "Säure-Elementar",
-  "size": "Groß",
+  "name": "Acid Elemental",
+  "size": "Large",
   "type": {
     "type": "elemental",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 94,
-    "formula": ""
+    "formula": "9d10 + 45"
   },
   "speed": {
+    "walk": 20,
     "swim": 80
   },
   "abilities": {
@@ -35,24 +36,40 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
-      "name": "Säure",
-      "text": "Eine Kreatur, die das Säureelementar berührt oder es mit einem Nahkampfangriff trifft,\nwährend sie sich5 feetin seiner Nähe befindet, erleidet 5 (2d4) Säureschaden. Jede nichtmagische\nWaffe aus Metall oder Holz, die das Säureelementar trifft, wird angegriffen.\nNach dem Verursachen von Schaden erhält die Waffe einen permanenten und kumulativen Malus von –1 auf Schadenswürfe. Wenn der Malus auf –5 sinkt, wird die Waffe zerstört. Nichtmagische Munition aus Metall oder Holz, die das Säureelementar trifft, wird nach dem Verursachen von Schaden zerstört. Das Säureelementar kann sich in 1 Runde durch 2 Zoll dickes, nichtmagisches Holz oder Metall fressen."
+      "name": "Acid",
+      "text": "A creature that touches the acid elemental or hits it with a melee\nattack while within 5 feet of it takes 5 (2d4) acid damage. Any nonmagical\nweapon made of metal or wood that hits the acid elemental corrodes.\nAfter dealing damage, the weapon takes a permanent and cumulative –1 penalty to damage rolls. If its penalty drops to –5, the weapon is destroyed. Nonmagical ammunition made of metal or wood that hits the acid elemental is destroyed after dealing damage. The acid elemental can eat through 2-inch-thick, nonmagical wood or metal in 1 round."
     },
     {
-      "name": "Dämpfe",
-      "text": "Kreaturen, die ihren Zug innerhalb5 feetder Reichweite des Säureelementars beginnen,\nmüssen einenDC 16Konstitutions-Rettungswurf bestehen oder sind\nbis zum Beginn ihres nächsten Zuges vergiftet. Bei einem erfolgreichen Rettungswurf\nist die Kreatur 24 Stunden lang immun gegen die Dämpfe des Elementars.\nAnfälligkeit gegenüber Wasser. Für jeden5 feetMeter, den sich das Elementar im\nWasser bewegt, oder für jeden Liter Wasser, der auf es spritzt, erleidet es 1 Feuerschaden."
+      "name": "Fumes",
+      "text": "Creatures who begin their turn within 5 feet of the acid\nelemental must succeed on a DC 16 Constitution saving throw or be\npoisoned until the start of their next turn. On a successful saving throw,\nthe creature is immune to the elemental’s fumes for 24 hours.\nVulnerability to Water. For every 5 feet that the elemental moves in\nwater, or for every gallon of water splashed on it, it takes 1 fire damage."
     }
   ],
   "actions": [
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5 ft: 0, ein Ziel. Treffer: 19\n(3d8 + 6) Bludgeoning-Schaden plus 21 (6d6) Säureschaden. Außerdem\nlöst sich die vom Ziel getragene nichtmagische Rüstung teilweise auf und erhält einen\ndauerhaften und kumulativen Malus von –1 auf ihre Rüstungsklasse. Die Rüstung wird\nzerstört, wenn der Malus ihre Rüstungsklasse auf 10 senkt."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 19\n(3d8 + 6) bludgeoning damage plus 21 (6d6) acid damage. In addition,\nnonmagical armor worn by the target is partly dissolved and takes a\npermanent and cumulative –1 penalty to the AC it offers. The armor is\ndestroyed if the penalty reduces its AC to 10."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/acid-elemental",
+  "aliases": [
+    "Säure-Elementar"
+  ]
 }

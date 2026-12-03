@@ -1,0 +1,195 @@
+{
+  "id": "shadow-domain",
+  "type": "subclass",
+  "name": "Shadow Domain",
+  "original_name": "Shadow Domain",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/cleric:shadow-domain",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/cleric:shadow-domain",
+    "https://5e.tools/data/class/class-cleric.json"
+  ],
+  "source_page": 53,
+  "summary": "Channel the Void, balancing divine spellcasting with psychic and shadow effects.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Channel the Void, balancing divine spellcasting with psychic and shadow effects."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Shadow Domain"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Shadow Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Shadowform"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spend Channel Divinity as a Bonus Action to adopt a magical shadow form."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Devouring Plague"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a creature within 30 feet fails a save, deal 1d10 necrotic damage and heal based on damage dealt."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Dispersion"
+    },
+    {
+      "type": "paragraph",
+      "text": "React to an incoming hit, resisting damage until the end of your next turn."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 17: Vampiric Embrace"
+    },
+    {
+      "type": "paragraph",
+      "text": "While in Shadowform, the d6 of extra spell damage also heals a creature you choose within 30 feet."
+    }
+  ],
+  "class": "Cleric",
+  "class_id": "kleriker",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Shadow Domain",
+        "Shadow Spells",
+        "Shadowform",
+        "Devouring Plague"
+      ],
+      "feature_details": [
+        {
+          "name": "Shadow Domain"
+        },
+        {
+          "name": "Shadow Spells",
+          "spells": [
+            "crown of madness",
+            "dissonant whispers",
+            "mind spike",
+            "shadow word: pain",
+            "summon undead",
+            "vampiric touch",
+            "evard's black tentacles",
+            "psychic horror",
+            "dominate person",
+            "void eruption"
+          ]
+        },
+        {
+          "name": "Shadowform",
+          "dice": [
+            "1d6"
+          ],
+          "conditions": [
+            "incapacitated"
+          ],
+          "text": "Spend Channel Divinity as a Bonus Action to adopt a magical shadow form."
+        },
+        {
+          "name": "Devouring Plague",
+          "dice": [
+            "1d10"
+          ],
+          "text": "When a creature within 30 feet fails a save, deal 1d10 necrotic damage and heal based on damage dealt."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Dispersion"
+      ],
+      "feature_details": [
+        {
+          "name": "Dispersion",
+          "text": "React to an incoming hit, resisting damage until the end of your next turn."
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Vampiric Embrace"
+      ],
+      "feature_details": [
+        {
+          "name": "Vampiric Embrace",
+          "dice": [
+            "1d6"
+          ],
+          "text": "While in Shadowform, the d6 of extra spell damage also heals a creature you choose within 30 feet."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "crown of madness",
+          "dissonant whispers",
+          "mind spike",
+          "shadow word: pain"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "summon undead",
+          "vampiric touch"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "evard's black tentacles",
+          "psychic horror"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "dominate person",
+          "void eruption"
+        ]
+      }
+    ]
+  }
+}

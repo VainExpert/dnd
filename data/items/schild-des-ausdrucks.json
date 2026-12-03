@@ -1,21 +1,21 @@
 {
   "id": "schild-des-ausdrucks",
   "type": "item",
-  "name": "Schild des Ausdrucks",
+  "name": "Shield of Expression",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "shield",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,10 +23,15 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
-  "armor": null,
+  "armor": {
+    "base": 2,
+    "dex_bonus": false,
+    "stealth_disadvantage": false,
+    "type": "shield"
+  },
   "charges": {
     "max": null,
     "recharge": ""
@@ -39,10 +44,27 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Das Schild hat ein Gesicht auf der Vorderseite. Wenn das Schild getragen wird, kann mit einer Bonus Aktion der Gesichtsausdruck verändert werden.",
+  "text": "The front of this Shield is shaped in the likeness of a face. While bearing the Shield, you can take a Bonus Action to alter the face's expression.",
   "tags": [
-    "abwehr",
-    "schild",
-    "bonus aktion"
+    "armor",
+    "equippable",
+    "slot-shield",
+    "armor-shield",
+    "defense",
+    "shield",
+    "bonus action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 303,
+  "aliases": [
+    "Schild des Ausdrucks"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "armor",
+    "equippable",
+    "slot-shield",
+    "armor-shield"
   ]
 }

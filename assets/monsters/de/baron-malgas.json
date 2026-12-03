@@ -1,6 +1,6 @@
 {
   "name": "Baron Malgas",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "aberration",
     "tags": [
@@ -10,13 +10,15 @@
       "strongholds-and-followers"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 20,
   "hp": {
     "average": 71,
-    "formula": ""
+    "formula": "11d8 + 22"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 13,
@@ -36,39 +38,50 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
-      "name": "Ständig im Wandel",
-      "text": "Die „Court of All Flesh“ sind\nWesen des reinen Chaos. Da ihr Geist aus purer\nUnordnung besteht, können sie weder in den Wahnsinn getrieben noch verzaubert werden,\nund jeder Versuch, ihr Verhalten magisch zu beeinflussen, schlägt fehl."
+      "name": "Everchanging Changers",
+      "text": "The Court of All Flesh are\nbeings of pure chaos. Because their minds are pure\ndisorder, they cannot be driven mad or charmed\nand any attempts to magically compel their behavior fails."
     },
     {
-      "name": "Formlose Gestalt",
-      "text": "Baron Malgas ist immun gegen jeden\nZauber oder jeden Effekt, der seine Gestalt verändern würde."
+      "name": "Formless Shape",
+      "text": "Baron Malgas is immune to any\nspell or effect that would alter his form."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Baron Malgas führt drei Angriffe\nmit seinem Flegel aus. Er kann anstelle eines\nFlegelangriffs „Fleisch schmelzen“ einsetzen."
+      "text": "Baron Malgas makes three attacks\nwith his flail. He can use Melt Flesh in place of one\nflail attack."
     },
     {
-      "name": "Schlegel",
+      "name": "Flail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffer, Reichweite 5 ft0,\nein Ziel. Treffer: 7 (1d8 + 3) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +6 to hit, range 5 ft.,\none target. Hit: 7 (1d8 + 3) bludgeoning damage."
     },
     {
-      "name": "Speer",
+      "name": "Javelin",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +6 auf den Trefferwurf,\nReichweite5 ft:  Fuß, 30/120ein Ziel. Treffer: 12\n(2d8 + 3) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +6 to hit,\nreach 5 ft. or range 30/120 ft., one target. Hit: 12\n(2d8 + 3) piercing damage."
     },
     {
-      "name": "Schmelzendes Fleisch",
+      "name": "Melt Flesh",
       "type": "special",
-      "text": "Baron Malgas wählt ein Ziel, das er\ninnerhalb 30 feetvon sehen kann. Das Ziel muss einen\nDC 13Weisheits-Rettungswurf bestehen oder mit ansehen, wie seine dominante Hand zu einem flüssigen, fleischigen Klumpen zerfließt. Es lässt\njede Waffe fallen, die es trug, kann keine\nWaffe in dieser Hand halten und keine Zauber wirken, die\nsomatische Komponenten erfordern. Am Ende jedes\nseiner Züge wiederholt das Ziel diesen Rettungswurf,\nwodurch der Effekt bei Erfolg beendet wird. Das Wirken von\n„Heilen“ auf die betroffene Hand beendet den Effekt ebenfalls.\nWenn das Ziel einen Rettungswurf besteht, ist die Kreatur für die nächsten 24 Stunden immun gegen Baron Malgas’ „Fleisch schmelzen“\n."
+      "text": "Baron Malgas chooses a target he can\nsee within 30 feet. The target must succeed on a\nDC 13 Wisdom saving throw or watch as their dominant hand melts into a runny, fleshy lump. It drops\nwhatever weapon it was carrying, cannot hold a\nweapon in that hand, and cannot cast spells that\nrequire somatic components. At the end of each\nof its turns, the target repeats this saving throw,\nending the effect on itself on a success. Casting\n<i>mending</i> on the affected hand also ends the effect.\nIf the target succeeds on a saving throw, the creature becomes immune to Baron Malgas’s Melt Flesh\nfor the next 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Str +6, Con +5",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "condition_immunities": [
+    "charmed, petrified"
+  ],
+  "damage_resistances": [
+    "psychic"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/baron-malgas"
 }

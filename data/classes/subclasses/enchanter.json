@@ -1,0 +1,226 @@
+{
+  "id": "enchanter",
+  "type": "subclass",
+  "name": "Enchanter",
+  "original_name": "Enchanter",
+  "rules_version": "2024",
+  "source": "Arcana Unleashed",
+  "source_id": "AU",
+  "source_url": "https://dnd2024.wikidot.com/wizard:enchanter",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/wizard:enchanter",
+    "https://5e.tools/data/class/class-wizard.json"
+  ],
+  "source_page": 16,
+  "summary": "Manipulate attention, spread enchantments to additional targets, and interfere with memories.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Manipulate attention, spread enchantments to additional targets, and interfere with memories."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Enchanter"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Enchanting Conversationalist"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gain Deception, Intimidation, or Persuasion proficiency."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Enchantment Savant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add two Enchantment Wizard spells of level 2 or lower to your spellbook at no cost."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Hypnotic Presence"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use a Magic action to enthrall a nearby creature that can see or hear you, subject to a saving throw."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Split Enchantment"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gain an additional target on eligible Enchantment spells."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Instinctive Charm"
+    },
+    {
+      "type": "paragraph",
+      "text": "React to an attacker within 30 feet and force a Wisdom save against your spell DC."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Alter Memories"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prevent a target from recalling your influence after certain Charms."
+    }
+  ],
+  "class": "Wizard",
+  "class_id": "magier",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Enchanter",
+        "Enchanting Conversationalist",
+        "Enchantment Savant",
+        "Hypnotic Presence"
+      ],
+      "feature_details": [
+        {
+          "name": "Enchanter"
+        },
+        {
+          "name": "Enchanting Conversationalist",
+          "text": "Gain Deception, Intimidation, or Persuasion proficiency."
+        },
+        {
+          "name": "Enchantment Savant",
+          "text": "Add two Enchantment Wizard spells of level 2 or lower to your spellbook at no cost."
+        },
+        {
+          "name": "Hypnotic Presence",
+          "conditions": [
+            "charmed",
+            "incapacitated"
+          ],
+          "saving_throw_abilities": [
+            "wis"
+          ],
+          "text": "Use a Magic action to enthrall a nearby creature that can see or hear you, subject to a saving throw."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Split Enchantment"
+      ],
+      "feature_details": [
+        {
+          "name": "Split Enchantment",
+          "spells": [
+            "charm person"
+          ],
+          "text": "Gain an additional target on eligible Enchantment spells."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Instinctive Charm"
+      ],
+      "feature_details": [
+        {
+          "name": "Instinctive Charm",
+          "saving_throw_abilities": [
+            "wis"
+          ],
+          "text": "React to an attacker within 30 feet and force a Wisdom save against your spell DC."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Alter Memories"
+      ],
+      "feature_details": [
+        {
+          "name": "Alter Memories",
+          "conditions": [
+            "charmed"
+          ],
+          "saving_throw_abilities": [
+            "int"
+          ],
+          "text": "Prevent a target from recalling your influence after certain Charms."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "choices": [
+          "level=0;1;2|class=Wizard|school=E"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 5,
+        "choices": [
+          "level=0;1;2;3|class=Wizard|school=E"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 7,
+        "choices": [
+          "level=0;1;2;3;4|class=Wizard|school=E"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 9,
+        "choices": [
+          "level=0;1;2;3;4;5|class=Wizard|school=E"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 11,
+        "choices": [
+          "level=0;1;2;3;4;5;6|class=Wizard|school=E"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 13,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7|class=Wizard|school=E"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 15,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8|class=Wizard|school=E"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 17,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8;9|class=Wizard|school=E"
+        ]
+      }
+    ]
+  }
+}

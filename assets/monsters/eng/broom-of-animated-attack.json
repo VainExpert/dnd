@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 17,
-    "formula": ""
+    "formula": "5d6"
   },
   "speed": {
+    "walk": 0,
     "fly": 50
   },
   "abilities": {
@@ -60,5 +61,21 @@
       "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4+3) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "source_page_number": 226,
+  "ac_note": "natural armor",
+  "senses": "blindsight 30 ft. (blind beyond this radius), passive Perception 7",
+  "damage_immunities": [
+    "poison, psychic"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned, prone"
+  ],
+  "speed_note": "0 ft., fly 50 ft. (hover)",
+  "reactions": [
+    {
+      "name": "Animated Attack",
+      "text": "If the broom is motionless and a creature grabs hold of it, the broom makes a Dexterity check contested by the creature's Strength check. If the broom wins the contest, it flies out of the creature's grasp and makes a melee attack against it with advantage on the attack roll."
+    }
+  ]
 }

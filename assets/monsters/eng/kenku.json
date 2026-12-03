@@ -1,23 +1,32 @@
 {
   "name": "Kenku",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 183,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "monstrosity",
     "tags": [
       "medium",
-      "humanoid",
+      "monstrosity",
       "cr1/4",
-      "monster-manual",
-      "kenku"
+      "monster-manual"
     ]
   },
-  "alignment": "chaotic neutral",
+  "alignment": "neutral",
   "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 16,
@@ -32,8 +41,10 @@
     "Stealth": 5
   },
   "languages": [
-    "understands Auran and Common but speaks only through the use of its Mimicry trait"
+    "Common",
+    "Primordial (Auran)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -41,25 +52,29 @@
   },
   "traits": [
     {
-      "name": "Ambusher",
-      "text": "In the first round of a combat, the kenku has advantage on attack rolls against any creature it surprised"
-    },
-    {
       "name": "Mimicry",
       "text": "The kenku can mimic any sounds it has heard, including voices. A creature that hears the sounds can tell they are imitations with a successful DC 14 Wisdom (Insight) check."
     }
   ],
   "actions": [
     {
-      "name": "Shortsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
-    },
-    {
-      "name": "Shortbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+      "name": "Shadow Blade",
+      "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 60 ft. Hit: 6 (1d6 + 3) Necrotic damage. Hit or Miss: The blade magically returns to the kenku's hand immediately after a ranged attack."
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Eldritch Lantern (Recharge 4–6)",
+      "text": "The kenku casts Faerie Fire, using Intelligence as the spellcasting ability (spell save DC 10)."
+    }
+  ],
+  "habitat": [
+    "Forest",
+    "Planar, Shadowfell",
+    "Urban"
+  ],
+  "treasure": [
+    "Implements",
+    "Individual"
+  ]
 }

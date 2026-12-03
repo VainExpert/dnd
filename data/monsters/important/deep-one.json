@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 91,
-    "formula": ""
+    "formula": "14d8 + 28"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -59,8 +60,26 @@
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack. +5 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) slashing damage."
+      "text": "Melee Weapon Attack. +5 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) slashing damage.",
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d8+3",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +5, Con +4, Cha +3",
+  "senses": "darkvision 120 ft., passive Perception 9",
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ]
 }

@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "11d8+11"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 11,
     "dex": 17,
@@ -54,13 +56,74 @@
     {
       "name": "Unarmed Strike",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8+3) bludgeoning damage. If the target is a creature, the adept can choose one of the following additional effects:\n\n* The target must succeed on a DC 13 Strength saving throw or drop one item it is holding (adept's choice).\n\n* The target must succeed on a DC 13 Dexterity saving throw or be knocked prone.\n\n* The target must succeed on a DC 13 Constitution saving throw or be stunned until the end ot'the adept's next turn."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8+3) bludgeoning damage. If the target is a creature, the adept can choose one of the following additional effects:\n\n* The target must succeed on a DC 13 Strength saving throw or drop one item it is holding (adept's choice).\n\n* The target must succeed on a DC 13 Dexterity saving throw or be knocked prone.\n\n* The target must succeed on a DC 13 Constitution saving throw or be stunned until the end ot'the adept's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Dart",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 20/60 ft, one target. Hit: 5 (1d4+3) piercing damage."
+      "text": "Ranged Weapon Attack: +5 to hit, range 20/60 ft, one target. Hit: 5 (1d4+3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "reactions": [
+    {
+      "name": "Deflect Missile",
+      "text": "In response to being hit by a ranged weapon attack, the adept deflects the missile. The damage it takes from the attack is reduced by 1d10+3. If the damage is reduced to 0, the adept catches the missile if it's small enough to hold in one hand and the adept has a hand free."
+    }
+  ],
+  "senses": "passive Perception 13"
 }

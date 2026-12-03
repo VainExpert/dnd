@@ -14,9 +14,10 @@
   "ac": 20,
   "hp": {
     "average": 204,
-    "formula": ""
+    "formula": "24d8 + 96"
   },
   "speed": {
+    "walk": 30,
     "burrow": 15
   },
   "abilities": {
@@ -93,5 +94,41 @@
       "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 9 (1d10 + 4) bludgeoning damage plus 17 (5d6) necrotic damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Wis +9",
+  "senses": "darkvision 120 ft., passive Perception 19",
+  "damage_immunities": [
+    "poison; bludgeoning, piercing, and slashing damage from nonmagical weapons."
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, necrotic"
+  ],
+  "reactions": [
+    {
+      "name": "Blood Armor",
+      "text": "When the emperor takes damage from a creature it can see within 60 feet, the attacker takes necrotic damage equal to half the damage it did to the emperor."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "The Emperor can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The Emperor regains spent legendary actions at the start of his turn."
+    },
+    {
+      "name": "Attack",
+      "text": "The emperor makes one claw or bite attack."
+    },
+    {
+      "name": "Cantrip",
+      "text": "The emperor casts a cantrip."
+    },
+    {
+      "name": "Font of Power (3 actions)",
+      "text": "Roll 1d8. The emperor regains a spell slot of that level or lower."
+    }
+  ]
 }

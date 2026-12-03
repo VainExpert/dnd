@@ -1,16 +1,80 @@
 {
   "id": "jims-magisches-geschoss",
-  "name": "Jims Magisches Geschoss",
+  "name": "Jim's Magic Missile",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G, M (1 GM, die als Steuer konsumiert wird)",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Magier"
+    "Wizard"
   ],
-  "text": "Du erschaffst 3 verdrehte, pfeifende Geschosse aus magischer Kraft. Jedes Geschoss kann eine Kreatur deiner Wahl in Reichweite anvisieren, die du sehen kannst.\nMache für jedes Geschoss einen Fernkampf-Zauberangriff.\nBei Treffer: 2W4 Kraftschaden.\nBei Krit: 5W4 statt der üblichen 4W4.\nBei einer natürlichen 1 auf einem der Angriffswürfe drehen alle Geschosse um und treffen dich: 1 Kraftschaden pro Geschoss.\n\nAuf höheren Level gewirkt: +1 Geschoss pro Slot-Level über 1; zusätzlich steigt die Steuer um +1 GM pro Slot-Level über 1 (zusätzlich konsumiert)."
+  "text": "Jim's magic missile is an ancient and powerful spell, as well as being the name of my band in Wizard Academy.\n\nAny apprentice wizard can cast a boring old magic missile. Sure, it always strikes its target. Yawn. Do away with the drudgery of your grandfather's magic with this improved version of the spell, as used by Jim Darkmagic!\n\nYou create three twisting, whistling, hypoallergenic, gluten-free darts of magical force. Each dart targets a creature of your choice that you can see within range. Make a ranged spell attack for each missile. On a hit, a missile deals 2d4 force damage to its target.\n\nIf the attack roll scores a critical hit, the target of that missile takes 5d4 force damage instead of you rolling damage twice for a critical hit. If the attack roll for any missile is a 1, all missiles miss their targets and blow up in your face, dealing 1 force damage per missile to you.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart, and the royalty component increases by 1 gp, for each slot level above 1st.",
+  "source": "AI",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-ai.json",
+  "source_page_number": 76,
+  "aliases": [
+    "Jims Magisches Geschoss"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "2d4",
+      "timing": "on-hit",
+      "text": "On a hit, a missile deals 2d4 force damage to its target.",
+      "inferred_from_text": true
+    },
+    {
+      "type": "force",
+      "dice": "5d4",
+      "text": "If the attack roll scores a critical hit, the target of that missile takes 5d4 force damage instead of you rolling damage twice for a critical hit.",
+      "inferred_from_text": true
+    },
+    {
+      "type": "force",
+      "amount": 1,
+      "text": "If the attack roll for any missile is a 1, all missiles miss their targets and blow up in your face, dealing 1 force damage per missile to you.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart, and the royalty component increases by 1 gp, for each slot level above 1st.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-force",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-force",
+    "scaling"
+  ]
 }

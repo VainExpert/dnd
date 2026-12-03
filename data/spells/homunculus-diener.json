@@ -1,16 +1,53 @@
 {
   "id": "homunculus-diener",
-  "name": "Homunculus Diener",
+  "name": "Homunculus Servant",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 h",
-  "range": "3 m",
-  "components": "V, G, M (Edelstein im Wert von mind. 100 GM)",
-  "duration": "Unmittelbar",
+  "school": "Conjuration",
+  "casting_time": "1 hour",
+  "range": "10 feet",
+  "components": "V, S, M (a gem worth 100+ GP)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": true,
   "classes": [
     "Artificer"
   ],
-  "text": "Du beschwörst einen besonderen Homunculus in eine freie Fläche in Reichweite. Er nutzt den Statblock „Homunculus Servant“ und ersetzt einen Homunculus, den du bereits durch diesen Zauber hast. Du bestimmst sein Aussehen.\nIm Kampf ist er dein Verbündeter, teilt deine Initiative und handelt direkt nach dir. Er gehorcht deinen Befehlen (keine Aktion nötig). Ohne Befehle weicht er aus und bewegt sich, um Gefahr zu vermeiden.\n\nAuf höheren Level gewirkt: Verwende das Level im Statblock."
+  "text": "You summon a special homunculus in an unoccupied space within range. This creature uses the Homunculus Servant stat block. If you already have a homunculus from this spell, the homunculus is replaced by the new one. You determine the homunculus's appearance, such as a mechanical-looking bird, winged vial, or miniature animate cauldron.\n\nCombat. The homunculus is an ally to you and your allies. In combat, it shares your Initiative count, but it takes its turn immediately after yours. It obeys your commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.\n\nUsing a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+  "source": "EFA",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-efa.json",
+  "source_page_number": 21,
+  "aliases": [
+    "Homunculus Diener"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "summon",
+      "text": "You summon a special homunculus in an unoccupied space within range.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "ritual",
+    "summon",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "ritual",
+    "summon",
+    "scaling"
+  ]
 }

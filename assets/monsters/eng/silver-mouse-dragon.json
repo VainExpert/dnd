@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "6d4 + 12"
   },
   "speed": {
+    "walk": 20,
     "burrow": 10
   },
   "abilities": {
@@ -57,6 +58,11 @@
   ],
   "actions": [
     {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The gold mouse dragon makes one bite attack and two\nclaw attacks."
+    },
+    {
       "name": "Bite",
       "type": "special",
       "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 2) piercing damage."
@@ -72,5 +78,12 @@
       "text": "The dragon exhales an icy blast in a 10-\nfoot cone. Each creature in that area must make a DC 12 Constitution\nsaving throw, taking 22 (5d8) cold damage on a failed saving throw, or\nhalf as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +4, Con +4, Wis +2, Cha +3",
+  "senses": "darkvision 30 ft., passive Perception 14",
+  "damage_immunities": [
+    "cold"
+  ],
+  "speed_note": "20 ft. climb 20 ft., burrow 10 ft."
 }

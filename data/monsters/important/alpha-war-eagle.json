@@ -1,6 +1,6 @@
 {
   "name": "Alpha War Eagle",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +10,14 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "neutral gut",
+  "alignment": "neutral good",
   "ac": 15,
   "hp": {
     "average": 120,
-    "formula": ""
+    "formula": "16d10 + 32"
   },
   "speed": {
+    "walk": 20,
     "fly": 80
   },
   "abilities": {
@@ -36,48 +37,122 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
-      "name": "Scharfer Blick",
-      "text": "Der Adler hat einen Vorteil bei Weisheits-\n(Wahrnehmungs-)Proben, die auf das Sehen beruhen."
+      "name": "Keen Sight",
+      "text": "The eagle has advantage on Wisdom\n(Perception) checks that rely on sight."
     },
     {
-      "name": "Vorbeiflug",
-      "text": "Der Adler löst keinen Gelegenheitsangriff aus,\nwenn er sich aus der Reichweite eines Gegners entfernt."
+      "name": "Flyby",
+      "text": "The eagle doesn't provoke an opportunity\nattack when it flies out of an enemy's reach."
     },
     {
-      "name": "Meister der Winde",
-      "text": "Der Adler hat die Luft\num seinen Körper herum vollkommen unter Kontrolle. Zu Beginn jedes seiner Züge\nkann der Adler einen der folgenden\nVorteile wählen, der bis zu seinem nächsten Zug anhält:\n* Fernkampfangriffe gegen den Adler erfolgen mit\nNachteil.\n* Der Bereich in einem20 foot  Radius um den\nAdler gilt für andere\nKreaturen als schwieriges Gelände.\n* Alle Kreaturen, die ihren Zug innerhalb20 feetvon  des\nAdlers beginnen oder diesen Bereich zum ersten Mal in einem\nZug betreten, müssen einenDC 15  Stärke-Rettungswurf\nbestehen oder werden direkt vom\nAdler 15 feetweggeschleudert und zu Boden geworfen."
+      "name": "Master of Winds",
+      "text": "The eagle has perfect control of the air\naround its body. At the beginning of each of its turns\nthe eagle can choose to gain one of the following\nbenefits until its next turn:\n* Ranged attacks against the eagle are made with\ndisadvantage.\n* The area in a 20 foot radius sphere centered on the\neagle is considered difficult terrain for other\ncreatures.\n* All creatures that start their turn within 20 feet of\nthe eagle or enters that area for the first time on a\nturn must succeed on a DC 15 Strength saving\nthrow or be pushed 15 feet directly away from the\neagle and knocked prone."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Adler führt drei Angriffe aus: einen mit seinem\nSchnabel und zwei mit seinen Krallen."
+      "text": "The eagle makes three attacks: one with its\nbeak and two with its talons."
     },
     {
-      "name": "Schnäbel",
+      "name": "Beak",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite:1,5 m ., ein\nZiel. Treffer: 12 (2d6 + 5) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5ft., one\ntarget. Hit: 12 (2d6 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Haus",
+      "name": "Talon",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite:1,5 m ., ein\nZiel. Treffer: 16 (2d10 + 5) Schnittschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5ft., one\ntarget. Hit: 16 (2d10 + 5) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d10+5",
+          "average": 16,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Verzauberte Feder (Aufladen 5-6)",
+      "name": "Enchanted Feather (Recharge 5-6)",
       "type": "special",
-      "text": "Der Adler schlägt mit den\nFlügeln und schleudert eine Federwolke, die bis zu\n90 feetdrei Ziele in einem Umkreis von  aufspürt. Die Ziele müssen\neinenDC 16Weisheits-Rettungswurf durchführen; bei einem misslungenen\nRettungswurf erleiden sie 27 (5d10) psychischen\nSchaden und sind bis zum Ende ihres\nnächsten Zuges gefesselt, bei einem erfolgreichen Rettungswurf erleiden sie nur die Hälfte des Schadens und\nsind nicht gefesselt."
+      "text": "The eagle flaps its\nwing and releases a cluster of feathers that seek out up\nto three targets within 90 feet. The targets must make\na DC 16 Wisdom save, taking 27 (5d10) psychic\ndamage and becoming restrained until the end of their\nnext turn on a failed save, or half as much damage and\nnot restrained on a successful one.",
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "5d10",
+          "average": 27,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Tornado erschaffen (1/Tag)",
+      "name": "Create Tornado (1/Day)",
       "type": "special",
-      "text": "Der Adler schlägt kraftvoll mit den Flügeln\nund beschwört an einem Punkt innerhalb eines Radius von 3 Metern 120 feeteinen 30 Meter\nhohen Tornado herauf. Dieser\nTornado bewegt sich 1 Minute lang auf einer geraden Linie, wobei30 feeter\neine Drehung vollführt. Der Bereich innerhalb des Tornados ist\nstark verdeckt. Der Tornado saugt alle mittelgroßen oder\nkleineren Gegenstände auf, die nicht an etwas befestigt sind und die\nvon niemandem getragen werden.\n\nEine Kreatur muss einenDC 16  Geschicklichkeits-Rettungswurf\ndurchführen, sobald sie in diesem Zug den Tornado betritt oder der\nTornado ihren Platz betritt, einschließlich des Zeitpunkts, an dem der\nTornado zum ersten Mal erscheint. Eine Kreatur erleidet 21 (6d6)\nSchlagschaden bei einem misslungenen Rettungswurf oder die Hälfte des\nSchadens bei einem erfolgreichen. Zusätzlich muss eine große oder\nkleinere Kreatur, die den Rettungswurf verfehlt, einen\nDC 16Stärke-Rettungswurf bestehen oder wird im\nTornado festgehalten, bis dieser sich auflöst. Wenn eine Kreatur ihren\nZug innerhalb des Tornados festgehalten beginnend, wird sie\nhöher in 10 feetdessen Inneres gezogen, es sei denn, eine Kreatur befindet sich\nan der Spitze.\n\nEine festgehaltene Kreatur bewegt sich mit dem Wirbelwind und\nfällt, wenn der Zauber endet, es sei denn, die Kreatur verfügt über\nMöglichkeiten, sich in der Luft zu halten. Eine festgehaltene Kreatur kann eine\nAktion verwenden, um einenDC 16  Stärke- oder Geschicklichkeits-Check durchzuführen. Bei\nErfolg ist die Kreatur nicht mehr vom\nTornado festgehalten und wird  x10 feet  weit in einer\nzufälligen Richtung3d6 von ihm weggeschleudert."
+      "text": "The eagle gives a powerful flap\nof its wings that conjures up a 10-foot-radius, 100-\nfoot-high tornado at a point within 120 feet. This\ntornado travels along a straight line, moving 30 feet a\nturn, for 1 minute. The area within the tornado is\nheavily obscured. The tornado sucks up any Medium or\nsmaller objects that aren’t secured to anything and that\naren’t worn or carried by anyone.\n\nA creature must make a DC 16 Dexterity saving throw\nthe first time on a turn that it enters the tornado or that\nthe tornado enters its space, including when the\ntornado first appears. A creature takes 21 (6d6)\nbludgeoning damage on a failed save, or half as much\ndamage on a successful one. In addition, a Large or\nsmaller creature that fails the save must succeed on a\nDC 16 Strength saving throw or become restrained in\nthe tornado until it disperses. When a creature starts its\nturn restrained within the tornado, the creature is\npulled 10 feet higher inside of it, unless a creature is at\nthe top.\n\nA restrained creature moves with the whirlwind and\nfalls when the spell ends, unless a creature has some\nmeans to stay aloft. A restrained creature can use an\naction to make a DC 16 Strength or Dexterity check. If\nsuccessful, the creature is no longer restrained by the\ntornado and is hurled 3d6 x 10 feet away from it in a\nrandom direction.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "6d6",
+          "average": 21,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +9, Wis +7",
+  "senses": "passive Perception 21",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alpha-war-eagle"
 }

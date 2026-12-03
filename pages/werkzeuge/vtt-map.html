@@ -36,6 +36,8 @@
     .vtt-note{ background:var(--obj-color,#f2c14e); color:#17140a; text-shadow:none; }
     .vtt-shape{ border:2px solid var(--obj-color,#61d394); background:color-mix(in srgb, var(--obj-color,#61d394) 20%, transparent); }
     .vtt-shape.circle{ border-radius:50%; }
+    .vtt-fog{ border:2px dashed #b3b4ba; background:rgba(4,6,12,.55); box-sizing:border-box; }
+    .vtt-fog.opaque{ border:0; background:#080b12; pointer-events:none; }
     .vtt-side{ display:grid; gap:10px; align-content:start; min-width:0; }
     .vtt-panel{ border:1px solid var(--rule-soft); background:var(--card-tint); border-radius:8px; padding:10px; display:grid; gap:8px; }
     .vtt-panel-title{ font-weight:800; font-size:13px; }
@@ -52,6 +54,11 @@
     .vtt-icon-choice img{ width:100%; height:100%; object-fit:cover; display:block; border-radius:6px; }
     .vtt-empty{ color:var(--muted); border:1px dashed var(--rule); border-radius:8px; padding:10px; font-size:12px; }
     .vtt-status{ color:var(--muted); font-size:12px; min-height:18px; }
+    .vtt-asset-dialog{ width:min(440px,calc(100% - 32px)); box-sizing:border-box; border:1px solid var(--rule); border-radius:12px; padding:16px; background:var(--panel); color:var(--text); }
+    .vtt-asset-dialog::backdrop{ background:rgba(5,7,11,.66); }
+    .vtt-asset-form{ display:grid; gap:12px; }
+    .vtt-asset-form h2{ margin:0; font-size:17px; }
+    .vtt-asset-form fieldset{ border:0; padding:0; margin:0; min-width:0; display:grid; gap:10px; }
     @media (max-width:1100px){ .vtt-shell{ grid-template-columns:1fr; } .vtt-main{ grid-template-rows:auto minmax(360px,65vh); } .vtt-side{ grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); } }
     @media (max-width:680px){ .vtt-toolbar{ align-items:stretch; } .vtt-select{ width:100%; } .vtt-props{ grid-template-columns:1fr; } .vtt-main{ grid-template-rows:auto minmax(330px,58vh); } }
   </style>
@@ -71,12 +78,21 @@
     <aside class="sidebar"></aside>
     <main class="main">
       <div class="content" style="max-width:1500px;">
+        <div id="sharedMap" class="vtt-toolbar" hidden>
+          <a href="../kampagne/campaign.html">Geteilte Kampagnen</a>
+          <a id="mapCombatLink">Kampfbegegnung</a>
+          <span id="sharedMapStatus" role="status">Karte wird geladen …</span>
+          <button id="undoMapMove" class="vtt-btn" type="button" hidden>Bewegung rückgängig machen</button>
+          <button id="retryMapSave" class="vtt-btn" type="button" hidden>Erneut speichern</button>
+          <button id="reloadSharedMap" class="vtt-btn" type="button" hidden>Seite neu laden</button>
+        </div>
         <div class="vtt-shell">
           <section class="vtt-main">
             <div class="vtt-tools">
               <div class="vtt-toolbar">
                 <select id="mapSelect" class="vtt-select" aria-label="Karte auswaehlen"></select>
                 <input id="mapSearch" class="vtt-input" type="search" placeholder="Karten suchen..." style="width:min(260px,100%);">
+                <button id="editMapLabels" class="vtt-btn" type="button" hidden>Karte bearbeiten</button>
                 <button id="playerViewBtn" class="vtt-btn" type="button">Spieleransicht</button>
                 <button id="exportMapBtn" class="vtt-btn" type="button">Export Karte</button>
                 <button id="exportAllBtn" class="vtt-btn" type="button">Export alle</button>
@@ -91,8 +107,9 @@
                 <button id="resetViewBtn" class="vtt-btn" type="button">Reset</button>
                 <label class="vtt-field">Grid <input id="gridToggle" type="checkbox"></label>
                 <label class="vtt-field">Snap <input id="snapToggle" type="checkbox"></label>
-                <label class="vtt-field">Gridgroesse <input id="gridSizeInput" class="vtt-input" type="number" min="10" max="240" value="70" style="width:84px;"></label>
+                <label class="vtt-field">Gridgroesse (px) <input id="gridSizeInput" class="vtt-input" type="number" min="1" max="240" step="0.001" value="70" style="width:84px;"></label>
                 <span id="status" class="vtt-status"></span>
+                <span id="assetLabelStatus" class="vtt-status" role="status" hidden></span>
               </div>
             </div>
 
@@ -127,7 +144,7 @@
               <div id="propsPanel"></div>
             </section>
 
-            <section class="vtt-panel">
+            <section class="vtt-panel" id="iconPicker">
               <div class="vtt-panel-title">Icon-Picker</div>
               <div class="vtt-icon-picker">
                 <input id="iconSearch" class="vtt-input" type="search" placeholder="Icons suchen...">
@@ -139,6 +156,10 @@
                   <option value="other">Sonstige</option>
                 </select>
                 <div id="iconResults" class="vtt-icon-results"></div>
+                <div class="vtt-row" id="iconLabelControls" hidden>
+                  <span id="selectedIconTitle"></span>
+                  <button id="editIconLabels" class="vtt-btn" type="button">Icon bearbeiten</button>
+                </div>
               </div>
             </section>
           </aside>
@@ -147,11 +168,34 @@
     </main>
   </div>
 
+  <dialog id="assetLabelDialog" class="vtt-asset-dialog" aria-labelledby="assetLabelHeading">
+    <form id="assetLabelForm" class="vtt-asset-form">
+      <h2 id="assetLabelHeading"></h2>
+      <fieldset id="assetLabelFields">
+        <label class="vtt-field">Titel
+          <input id="assetLabelTitle" class="vtt-input" required maxlength="160" autofocus>
+        </label>
+        <label class="vtt-field">Tags
+          <textarea id="assetLabelTags" class="vtt-textarea" rows="3" aria-describedby="assetLabelHint"></textarea>
+        </label>
+        <span id="assetLabelHint" class="vtt-status">Tags durch Kommas oder Zeilenumbrüche trennen.</span>
+        <div class="vtt-row">
+          <button class="vtt-btn" type="submit">Speichern</button>
+          <button id="cancelAssetLabels" class="vtt-btn" type="button">Abbrechen</button>
+        </div>
+      </fieldset>
+      <span id="assetLabelError" class="vtt-status" role="alert" hidden></span>
+    </form>
+  </dialog>
+
   <script type="module">
     import { escapeHtml, safeContentUrl } from "../../lib.js?v=codex-20261008";
+    import { campaignEndpoint, campaignError, campaignRequest } from "../../campaign-client.js";
+    import { activeFog, mapGridDimensions, matchesCatalogSearch, normalizeAssetLabels, visibleMapObject } from "../../campaign-map.js";
 
     const STORAGE_KEY = "dnd.vttMaps.v1";
     const MAP_USAGE_KEY = "dnd.mapUsageLog.v1";
+    const ASSET_LABELS_KEY = "dnd.vttAssetLabels.v1";
     const ACTIVE_SESSION_KEYS = ["dnd.sessionNotes.activeSessionId", "dnd.sessionNotes.activeId"];
     const tools = [
       ["select", "Auswahl"],
@@ -162,26 +206,39 @@
       ["note", "Notiz"],
       ["rect", "Rechteck"],
       ["circle", "Kreis"],
+      ["fog", "Nebel"],
       ["delete", "Loeschen"]
     ];
     const layerLabels = { tokens: "Tokens", markers: "Marker", notes: "Notizen", player: "Player", gm: "GM" };
     const layerByType = { token: "tokens", icon: "tokens", marker: "markers", text: "notes", note: "notes", shape: "markers" };
 
     const params = new URLSearchParams(location.search);
+    const campaignId = params.get("campaign");
     const initialMapId = params.get("map") || "";
-    let playerView = params.get("view") === "player";
+    const sharedEndpoint = campaignId ? campaignEndpoint(campaignId, "maps", initialMapId) : null;
+    const assetLabelsEndpoint = sharedEndpoint ? campaignEndpoint(campaignId, "asset-labels") : null;
+    let playerView = Boolean(sharedEndpoint) || params.get("view") === "player";
     let maps = [];
     let icons = [];
     let selectedIcon = null;
     let currentMap = null;
     let currentTool = playerView ? "pan" : "select";
     let selectedId = "";
-    let store = loadStore();
+    const store = sharedEndpoint ? { version: 1, maps: Object.create(null) } : loadStore();
     let view = { scale: 1, panX: 0, panY: 0 };
     let layerVisibility = { tokens: true, markers: true, notes: true, player: true, gm: true };
     let drag = null;
     let mapBase = { width: 1000, height: 700 };
     let gridSizeSource = "auto";
+    let sharedRevision;
+    let savedObjects = "[]";
+    let saving = false;
+    let saveConflict = false;
+    let canUndo = false;
+    let sharedCharacters = [];
+    const assetLabels = { map: new Map(), icon: new Map() };
+    let sharedLabelsReady = false;
+    let assetLabelTarget = null;
 
     const mapSelect = document.getElementById("mapSelect");
     const mapSearch = document.getElementById("mapSearch");
@@ -202,15 +259,131 @@
     const iconKind = document.getElementById("iconKind");
     const iconResults = document.getElementById("iconResults");
     const importFile = document.getElementById("importFile");
+    const sharedStatus = document.getElementById("sharedMapStatus");
+    const saveRetry = document.getElementById("retryMapSave");
+    const sharedReload = document.getElementById("reloadSharedMap");
+    const undoMove = document.getElementById("undoMapMove");
+    const editMapLabels = document.getElementById("editMapLabels");
+    const iconLabelControls = document.getElementById("iconLabelControls");
+    const selectedIconTitle = document.getElementById("selectedIconTitle");
+    const assetLabelDialog = document.getElementById("assetLabelDialog");
+    const assetLabelForm = document.getElementById("assetLabelForm");
+    const assetLabelFields = document.getElementById("assetLabelFields");
+    const assetLabelTitle = document.getElementById("assetLabelTitle");
+    const assetLabelTags = document.getElementById("assetLabelTags");
+    const assetLabelError = document.getElementById("assetLabelError");
+    const assetLabelStatus = document.getElementById("assetLabelStatus");
 
     function nowIso(){ return new Date().toISOString(); }
     function uid(prefix){ return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2,8)}`; }
     function clamp(n, min, max){ return Math.max(min, Math.min(max, n)); }
+    function coordinate(value){
+      const number = Number(value ?? 0.5);
+      return Number.isFinite(number) ? clamp(number, 0, 1) : 0.5;
+    }
     function getMapId(map){ return String(map?.id || map?.file || ""); }
-    function getMapName(map){ return String(map?.title || map?.name || map?.file || "Karte"); }
     function getIconId(icon){ return String(icon?.id || icon?.file || ""); }
+    function getMapName(map){ return labelsFor("map", map).title; }
+    function labelsFor(kind, asset){
+      const id = (kind === "map" ? getMapId : getIconId)(asset);
+      return assetLabels[kind].get(id) || {
+        kind, id, revision: 0,
+        title: String(asset?.title || asset?.name || asset?.file || (kind === "map" ? "Karte" : "Token")),
+        tags: Array.isArray(asset?.tags) ? asset.tags : []
+      };
+    }
+
+    function rememberAssetLabels(entry){
+      if (!entry || !["map", "icon"].includes(entry.kind) || typeof entry.id !== "string" ||
+          !Number.isSafeInteger(entry.revision) || entry.revision < 1) return false;
+      const labels = normalizeAssetLabels(entry.title, entry.tags);
+      const entries = assetLabels[entry.kind];
+      if (!labels || (entries.get(entry.id)?.revision ?? 0) >= entry.revision) return false;
+      entries.set(entry.id, { kind: entry.kind, id: entry.id, ...labels, revision: entry.revision });
+      return true;
+    }
+
+    function readLocalAssetLabels(){
+      try {
+        const rows = JSON.parse(localStorage.getItem(ASSET_LABELS_KEY) || "[]");
+        return Array.isArray(rows) ? rows : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function mayEditAssetLabels(){
+      return !playerView && (!sharedEndpoint || (sharedRevision !== undefined && sharedLabelsReady));
+    }
+
+    function showAssetMessage(element, message){
+      element.textContent = message;
+      element.hidden = !message;
+    }
+
+    function renderAssetLabelControls(){
+      editMapLabels.hidden = !currentMap || !mayEditAssetLabels();
+      iconLabelControls.hidden = !selectedIcon || !mayEditAssetLabels();
+      selectedIconTitle.textContent = selectedIcon ? labelsFor("icon", selectedIcon).title : "";
+    }
+
+    function openAssetEditor(kind, asset){
+      if (!asset || !mayEditAssetLabels()) return;
+      assetLabelTarget = labelsFor(kind, asset);
+      document.getElementById("assetLabelHeading").textContent = kind === "map" ? "Karte bearbeiten" : "Icon bearbeiten";
+      assetLabelTitle.value = assetLabelTarget.title;
+      assetLabelTags.value = assetLabelTarget.tags.join(", ");
+      showAssetMessage(assetLabelError, "");
+      showAssetMessage(assetLabelStatus, "");
+      assetLabelDialog.showModal();
+      assetLabelTitle.focus();
+    }
+
+    async function saveAssetEditor(event){
+      event.preventDefault();
+      if (!assetLabelTarget || !mayEditAssetLabels() || assetLabelFields.disabled) return;
+      const label = normalizeAssetLabels(assetLabelTitle.value, assetLabelTags.value.split(/[,\n]+/).map(tag => tag.trim()).filter(Boolean));
+      if (!label) {
+        showAssetMessage(assetLabelError, "Der Titel braucht 1–160 Zeichen. Bis zu 60 Tags mit je 1–48 Zeichen sind möglich.");
+        return;
+      }
+      const { kind, id, revision } = assetLabelTarget;
+      const body = { kind, id, revision, ...label };
+      assetLabelFields.disabled = true;
+      showAssetMessage(assetLabelError, "");
+      try {
+        let saved;
+        if (assetLabelsEndpoint) {
+          saved = await campaignRequest(assetLabelsEndpoint, { method: "PUT", body });
+        } else {
+          const rows = readLocalAssetLabels();
+          const sameAsset = row => row?.kind === kind && row.id === id;
+          if ((rows.find(sameAsset)?.revision ?? 0) !== revision) {
+            throw Object.assign(new Error(), { status: 409 });
+          }
+          saved = { ...body, revision: revision + 1 };
+          localStorage.setItem(ASSET_LABELS_KEY, JSON.stringify([...rows.filter(row => !sameAsset(row)), saved]));
+        }
+        rememberAssetLabels(saved);
+        renderMapSelect();
+        renderMapTitle();
+        renderIcons();
+        assetLabelDialog.close();
+        showAssetMessage(assetLabelStatus, assetLabelsEndpoint ? "Für diese Kampagne gespeichert." : "In diesem Browser gespeichert.");
+      } catch (error) {
+        const message = assetLabelsEndpoint || error.status === 409
+          ? campaignError(error) : "Die Änderungen konnten in diesem Browser nicht gespeichert werden.";
+        showAssetMessage(assetLabelError, message);
+      } finally {
+        assetLabelFields.disabled = false;
+      }
+    }
     function getActiveSessionId(){ return ACTIVE_SESSION_KEYS.map(k => localStorage.getItem(k)).find(Boolean) || ""; }
-    function mapUrl(id){ return `vtt-map.html?map=${encodeURIComponent(id)}`; }
+    function mapUrl(id){
+      const query = new URLSearchParams({ map: id });
+      if (campaignId) query.set("campaign", campaignId);
+      return `vtt-map.html?${query}`;
+    }
 
     function loadStore(){
       try{
@@ -227,7 +400,106 @@
         data.view = { ...view, grid: gridToggle.checked, snap: snapToggle.checked, gridSize: currentGridSize(), gridSizeSource };
         data.updatedAt = nowIso();
       }
+      if (sharedEndpoint) {
+        if (currentMap && sharedRevision !== undefined) void saveSharedMap();
+        return;
+      }
       localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+    }
+
+    async function saveSharedMap(){
+      if (saving || saveConflict || !currentMap) return;
+      let snapshot = JSON.stringify(getMapData().objects);
+      if (snapshot === savedObjects) return;
+      saving = true;
+      undoMove.disabled = true;
+      saveRetry.hidden = true;
+      sharedStatus.textContent = "Karte wird gespeichert …";
+      try {
+        while (snapshot !== savedObjects) {
+          const result = await campaignRequest(sharedEndpoint, {
+            method: "PUT", body: { objects: JSON.parse(snapshot), revision: sharedRevision }
+          });
+          sharedRevision = result.revision;
+          savedObjects = snapshot;
+          if (drag?.mode === "object") break;
+          snapshot = JSON.stringify(getMapData().objects);
+        }
+        sharedStatus.textContent = "Karte gespeichert.";
+      } catch (error) {
+        saveConflict = error.status === 409;
+        saveRetry.hidden = saveConflict;
+        sharedReload.hidden = !saveConflict;
+        sharedStatus.textContent = `Ungespeicherte Änderungen. ${campaignError(error)}`;
+      } finally {
+        saving = false;
+        renderUndo();
+      }
+    }
+
+    function renderUndo(){
+      undoMove.hidden = sharedRevision === undefined || playerView;
+      undoMove.disabled = !canUndo || saving || saveConflict;
+    }
+
+    function isEdited(){
+      return saving || drag || (sharedRevision !== undefined && JSON.stringify(getMapData().objects) !== savedObjects);
+    }
+
+    function adoptSharedMap(state){
+      sharedRevision = state.revision;
+      canUndo = Boolean(state.canUndo);
+      if (rememberAssetLabels(state.assetLabels)) {
+        renderMapTitle();
+        renderMapSelect();
+      }
+      const objects = state.objects.map(normalizeObject);
+      const next = JSON.stringify(sharedRevision === undefined ? state.objects : objects);
+      if (next !== savedObjects) {
+        getMapData().objects = objects;
+        savedObjects = next;
+        renderAll();
+      } else {
+        renderUndo();
+      }
+    }
+
+    async function refreshSharedView(){
+      let refresh = true;
+      try {
+        if (isEdited() || propsPanel.contains(document.activeElement)) return;
+        const revisionBefore = sharedRevision;
+        const state = await campaignRequest(sharedEndpoint);
+        if (!isEdited() && sharedRevision === revisionBefore && !propsPanel.contains(document.activeElement)) {
+          adoptSharedMap(state);
+        }
+      } catch (error) {
+        sharedStatus.textContent = campaignError(error);
+        if (error.status === 401 || error.status === 404) {
+          getMapData().objects = [];
+          renderAll();
+          refresh = false;
+        }
+      } finally {
+        if (refresh) setTimeout(refreshSharedView, 2000);
+      }
+    }
+
+    async function undoSharedMove(){
+      if (isEdited() || saveConflict || !canUndo) return;
+      saving = true;
+      renderUndo();
+      try {
+        adoptSharedMap(await campaignRequest(sharedEndpoint, {
+          method: "PATCH", body: { action: "undo", revision: sharedRevision }
+        }));
+        sharedStatus.textContent = "Bewegung rückgängig gemacht.";
+      } catch (error) {
+        sharedStatus.textContent = campaignError(error);
+      } finally {
+        saving = false;
+        renderUndo();
+      }
     }
 
     function getMapData(){
@@ -241,13 +513,13 @@
 
     function normalizeObject(obj){
       const ts = nowIso();
-      const type = ["token", "icon", "marker", "text", "shape", "note"].includes(obj.type) ? obj.type : "marker";
+      const type = ["token", "icon", "marker", "text", "shape", "note"].includes(obj.type) || (sharedEndpoint && obj.type === "fog") ? obj.type : "marker";
       return {
         id: String(obj.id || uid(type)),
         type,
         mapId: String(obj.mapId || getMapId(currentMap)),
-        x: clamp(Number(obj.x) || 0.5, 0, 1),
-        y: clamp(Number(obj.y) || 0.5, 0, 1),
+        x: coordinate(obj.x),
+        y: coordinate(obj.y),
         width: Number(obj.width) || undefined,
         height: Number(obj.height) || undefined,
         size: Number(obj.size) || (type === "text" ? 24 : type === "note" ? 36 : 48),
@@ -263,15 +535,17 @@
         layer: String(obj.layer || defaultLayer(type, obj.gmOnly)),
         order: Number(obj.order) || 0,
         createdAt: String(obj.createdAt || ts),
-        updatedAt: String(obj.updatedAt || ts)
+        updatedAt: String(obj.updatedAt || ts),
+        ...(sharedEndpoint ? { characterId: obj.characterId || undefined, canMove: obj.canMove, fogWidth: obj.fogWidth, fogHeight: obj.fogHeight } : {})
       };
     }
 
     function defaultLabel(type){
-      if (type === "token" || type === "icon") return selectedIcon?.title || "Token";
+      if (type === "token" || type === "icon") return labelsFor("icon", selectedIcon).title;
       if (type === "text") return "Text";
       if (type === "note") return "Notiz";
       if (type === "shape") return "Flaeche";
+      if (type === "fog") return "Nebel";
       return "Marker";
     }
 
@@ -287,37 +561,33 @@
       if (gmOnly) return "gm";
       if (type === "token" || type === "icon") return "tokens";
       if (type === "note" || type === "text") return "notes";
+      if (type === "fog") return "player";
       return "markers";
     }
 
     function setStatus(text){ statusEl.textContent = text || ""; }
 
-    function currentGridSize(){
-      return clamp(Number(gridSizeInput.value) || 70, 10, 240);
+    function renderMapTitle(){
+      if (!currentMap) return;
+      const title = getMapName(currentMap);
+      mapImg.alt = title;
+      setStatus(title);
     }
 
-    function readGridDimensions(map){
-      const size = map?.size;
-      if (size && typeof size === "object" && size.grid){
-        const w = Number(size.grid.w || size.grid.width || size.grid.cols || size.grid.columns);
-        const h = Number(size.grid.h || size.grid.height || size.grid.rows);
-        if (w > 0 && h > 0) return { w, h, source: "size.grid" };
-      }
-      const text = [size, map?.title, map?.file].filter(Boolean).join(" ");
-      const match = text.match(/(?:^|[^0-9])(\d{1,3})\s*[xX]\s*(\d{1,3})(?:[^0-9]|$)/);
-      if (!match) return null;
-      const w = Number(match[1]);
-      const h = Number(match[2]);
-      if (w > 0 && h > 0) return { w, h, source: "title/file" };
-      return null;
+    function currentGridSize(){
+      return clamp(Number(gridSizeInput.value) || 70, 1, 240);
+    }
+
+    function mapGridLabel(map){
+      const dims = mapGridDimensions(map);
+      return dims ? `${dims.columns}×${dims.rows}` : "";
     }
 
     function suggestedGridSize(){
-      const dims = readGridDimensions(currentMap);
+      const dims = mapGridDimensions(currentMap);
       if (!dims) return null;
-      const cellW = mapBase.width / dims.w;
-      const cellH = mapBase.height / dims.h;
-      return clamp(Math.round(Math.min(cellW, cellH)), 10, 240);
+      const cell = Math.min(mapBase.width / dims.columns, mapBase.height / dims.rows);
+      return clamp(Number(cell.toFixed(3)), 1, 240);
     }
 
     function applyMapGridSize(){
@@ -328,7 +598,7 @@
     }
 
     function logUsage(action, summary, map = currentMap){
-      if (!map) return;
+      if (!map || sharedEndpoint) return;
       let entries = [];
       try{
         const raw = JSON.parse(localStorage.getItem(MAP_USAGE_KEY) || "{}");
@@ -359,19 +629,61 @@
       } catch {
         icons = [];
       }
+      let shared;
+      if (sharedEndpoint) {
+        document.getElementById("sharedMap").hidden = false;
+        document.getElementById("mapCombatLink").href = `../kampagne/workspace.html?${new URLSearchParams({ campaign: campaignId, tab: "combat" })}`;
+        for (const id of ["mapSelect", "mapSearch", "playerViewBtn", "importBtn", "exportMapBtn", "exportAllBtn", "clearMapBtn"]) {
+          document.getElementById(id).hidden = true;
+        }
+        try {
+          shared = await campaignRequest(sharedEndpoint);
+          if (shared.revision !== undefined) {
+            sharedCharacters = (await campaignRequest(campaignEndpoint(campaignId))).characters;
+          }
+          maps = maps.filter(map => getMapId(map) === shared.id);
+          if (!maps.length) throw new Error("Map missing from current public build.");
+        } catch (error) {
+          sharedStatus.textContent = campaignError(error);
+          return;
+        }
+        sharedRevision = shared.revision;
+        playerView = sharedRevision === undefined || params.get("view") === "player";
+        currentTool = playerView ? "pan" : "select";
+        document.getElementById("playerViewBtn").hidden = sharedRevision === undefined;
+        document.getElementById("clearMapBtn").hidden = playerView;
+        if (sharedRevision !== undefined) {
+          try {
+            const labels = await campaignRequest(assetLabelsEndpoint);
+            labels.forEach(rememberAssetLabels);
+            sharedLabelsReady = true;
+          } catch {
+            showAssetMessage(assetLabelStatus, "Die Titel und Tags der Kampagne konnten nicht geladen werden.");
+          }
+        }
+        rememberAssetLabels(shared.assetLabels);
+      } else {
+        readLocalAssetLabels().forEach(rememberAssetLabels);
+      }
       renderMapSelect();
       renderTools();
       renderIcons();
       const first = maps.find(m => getMapId(m) === initialMapId) || maps[0] || null;
       if (first) selectMap(getMapId(first), true);
       else setStatus("Keine Karten gefunden.");
+      if (shared) {
+        adoptSharedMap(shared);
+        sharedStatus.textContent = sharedRevision === undefined ? "Geteilte Spieleransicht" : "Geteilte Karte";
+        setTimeout(refreshSharedView, 2000);
+      }
     }
 
     function renderMapSelect(){
-      const q = mapSearch.value.trim().toLowerCase();
-      const filtered = maps.filter(m => [getMapName(m), m.folder_title, m.folder, ...(m.tags || [])].join(" ").toLowerCase().includes(q));
-      mapSelect.innerHTML = filtered.map(m => `<option value="${escapeHtml(getMapId(m))}">${escapeHtml(getMapName(m))}</option>`).join("");
-      if (currentMap && filtered.some(m => getMapId(m) === getMapId(currentMap))) mapSelect.value = getMapId(currentMap);
+      const rows = maps.map(map => ({ map, labels: labelsFor("map", map), grid: mapGridLabel(map) }));
+      const filtered = rows.filter(({ map, labels, grid }) => matchesCatalogSearch(mapSearch.value,
+        [labels.title, grid, map.file, map.folder_title, ...labels.tags]));
+      mapSelect.innerHTML = filtered.map(({ map, labels, grid }) => `<option value="${escapeHtml(getMapId(map))}">${escapeHtml([labels.title, grid].filter(Boolean).join(" · "))}</option>`).join("");
+      if (currentMap && filtered.some(({ map }) => getMapId(map) === getMapId(currentMap))) mapSelect.value = getMapId(currentMap);
     }
 
     function selectMap(mapId, fromInitial = false){
@@ -387,22 +699,22 @@
       snapToggle.checked = !!data.view?.snap;
       gridSizeInput.value = data.view?.gridSize || 70;
       mapImg.src = `../../assets/maps/${next.file}`;
-      mapImg.alt = getMapName(next);
       mapSelect.value = getMapId(next);
       if (!fromInitial) history.replaceState(null, "", mapUrl(getMapId(next)) + (playerView ? "&view=player" : ""));
       logUsage("opened", `Karte geoeffnet: ${getMapName(next)}`, next);
-      setStatus(getMapName(next));
+      renderMapTitle();
       saveStore();
       renderAll();
     }
 
     function fitMap(){
-      const naturalW = mapImg.naturalWidth || 1200;
-      const naturalH = mapImg.naturalHeight || 800;
+      const naturalW = mapImg.naturalWidth || currentMap?.image_size?.width || 1200;
+      const naturalH = mapImg.naturalHeight || currentMap?.image_size?.height || 800;
       const wrapRect = mapWrap.getBoundingClientRect();
       const fit = Math.min((wrapRect.width - 32) / naturalW, (wrapRect.height - 32) / naturalH, 1);
-      mapBase.width = Math.max(240, Math.round(naturalW * Math.max(fit, 0.08)));
-      mapBase.height = Math.max(180, Math.round(naturalH * Math.max(fit, 0.08)));
+      const scale = Math.max(fit, 0.08, 240 / naturalW, 180 / naturalH);
+      mapBase.width = Math.round(naturalW * scale);
+      mapBase.height = Math.round(naturalH * scale);
       mapFrame.style.width = `${mapBase.width}px`;
       mapFrame.style.height = `${mapBase.height}px`;
       applyMapGridSize();
@@ -411,7 +723,8 @@
 
     function applyTransform(){
       mapContent.style.transform = `translate(calc(-50% + ${view.panX || 0}px), calc(-50% + ${view.panY || 0}px)) scale(${view.scale || 1})`;
-      gridEl.style.backgroundSize = `${Number(gridSizeInput.value) || 70}px ${Number(gridSizeInput.value) || 70}px`;
+      const cell = currentGridSize();
+      gridEl.style.backgroundSize = `${cell}px ${cell}px`;
     }
 
     function resetView(){
@@ -437,7 +750,7 @@
       let x = clamp((clientX - rect.left) / rect.width, 0, 1);
       let y = clamp((clientY - rect.top) / rect.height, 0, 1);
       if (snapToggle.checked){
-        const grid = Number(gridSizeInput.value) || 70;
+        const grid = currentGridSize();
         x = clamp(Math.round((x * mapBase.width) / grid) * grid / mapBase.width, 0, 1);
         y = clamp(Math.round((y * mapBase.height) / grid) * grid / mapBase.height, 0, 1);
       }
@@ -445,15 +758,24 @@
     }
 
     function renderTools(){
-      toolButtons.innerHTML = tools.map(([id, label]) => `<button class="vtt-btn ${id === currentTool ? "active" : ""}" type="button" data-tool="${id}">${label}</button>`).join("");
+      const availableTools = tools.filter(([id]) => {
+        if (id === "fog") return sharedEndpoint && !playerView;
+        return !sharedEndpoint || !playerView || id === "pan";
+      });
+      document.getElementById("iconPicker").hidden = Boolean(sharedEndpoint && playerView);
+      toolButtons.innerHTML = availableTools.map(([id, label]) => `<button class="vtt-btn ${id === currentTool ? "active" : ""}" type="button" data-tool="${id}">${label}</button>`).join("");
       toolButtons.querySelectorAll("[data-tool]").forEach(btn => btn.addEventListener("click", () => {
         currentTool = btn.dataset.tool;
         renderTools();
       }));
       document.getElementById("playerViewBtn").classList.toggle("active", playerView);
+      renderAssetLabelControls();
+      renderUndo();
     }
 
-    function passesView(obj){
+    function passesView(obj, fog){
+      if (sharedEndpoint && playerView && !visibleMapObject(obj, fog)) return false;
+      if (obj.type === "fog") return true;
       if (playerView && (obj.gmOnly || !obj.visibleToPlayers)) return false;
       if (!layerVisibility[layerByType[obj.type] || obj.layer || "markers"]) return false;
       if (!layerVisibility[obj.layer || "player"]) return false;
@@ -463,7 +785,8 @@
     function renderObjects(){
       const data = currentMap ? getMapData() : { objects: [] };
       const objects = data.objects.slice().sort((a,b) => (a.order || 0) - (b.order || 0));
-      objectsEl.innerHTML = objects.filter(passesView).map(objHtml).join("");
+      const fog = sharedEndpoint && playerView ? activeFog(objects) : [];
+      objectsEl.innerHTML = objects.filter(object => passesView(object, fog)).map(objHtml).join("");
       objectsEl.querySelectorAll("[data-object]").forEach(el => {
         el.addEventListener("pointerdown", onObjectPointerDown);
         el.addEventListener("click", e => {
@@ -475,6 +798,11 @@
     }
 
     function objHtml(obj){
+      if (obj.type === "fog") {
+        const style = `left:${obj.x * 100}%;top:${obj.y * 100}%;width:${obj.fogWidth * 100}%;height:${obj.fogHeight * 100}%;z-index:${playerView ? 1000200 : 101}`;
+        const selected = obj.id === selectedId ? " selected" : "";
+        return `<div class="vtt-object vtt-fog${playerView ? " opaque" : selected}" data-object="${escapeHtml(obj.id)}" style="${style}" title="${escapeHtml(obj.label)}"></div>`;
+      }
       const style = [
         `left:${obj.x * 100}%`,
         `top:${obj.y * 100}%`,
@@ -497,7 +825,8 @@
         return `<div class="vtt-object${selected}${locked}" data-object="${escapeHtml(obj.id)}" style="left:${obj.x * 100}%;top:${obj.y * 100}%;font-size:${obj.size}px;color:${escapeHtml(obj.color)};z-index:${100 + (obj.order || 0)}"><div class="vtt-label">${escapeHtml(obj.label || "Text")}</div></div>`;
       }
       if (obj.type === "note"){
-        return `<div class="vtt-object${selected}${locked}" data-object="${escapeHtml(obj.id)}" style="${style}" title="${escapeHtml(obj.notes || obj.label)}"><div class="vtt-note">${escapeHtml((obj.label || "Notiz").slice(0,18))}</div></div>`;
+        const title = sharedEndpoint && playerView ? obj.label : obj.notes || obj.label;
+        return `<div class="vtt-object${selected}${locked}" data-object="${escapeHtml(obj.id)}" style="${style}" title="${escapeHtml(title)}"><div class="vtt-note">${escapeHtml((obj.label || "Notiz").slice(0,18))}</div></div>`;
       }
       const shapeClass = obj.label === "Kreis" ? "circle" : "";
       return `<div class="vtt-object vtt-shape ${shapeClass}${selected}${locked}" data-object="${escapeHtml(obj.id)}" style="${style}" title="${escapeHtml(obj.label)}"></div>`;
@@ -505,11 +834,14 @@
 
     function renderList(){
       const data = currentMap ? getMapData() : { objects: [] };
-      const items = data.objects.slice().sort((a,b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
+      const fog = sharedEndpoint && playerView ? activeFog(data.objects) : [];
+      const items = (sharedEndpoint && playerView
+        ? data.objects.filter(object => object.type !== "fog" && passesView(object, fog)) : data.objects.slice())
+        .sort((a,b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
       objectList.innerHTML = items.length ? items.map(obj => `
         <button class="vtt-list-item ${obj.id === selectedId ? "active" : ""}" type="button" data-list-object="${escapeHtml(obj.id)}">
           <b>${escapeHtml(obj.label || obj.type)}</b>
-          <span>${escapeHtml(obj.type)} &bull; ${escapeHtml(layerLabels[obj.layer] || obj.layer || "")}${obj.gmOnly ? " &bull; GM" : ""}${obj.locked ? " &bull; locked" : ""}</span>
+          <span>${escapeHtml(obj.type)} &bull; ${escapeHtml(layerLabels[obj.layer] || obj.layer || "")}${obj.gmOnly ? " &bull; GM" : ""}${obj.locked ? " &bull; locked" : ""}${obj.canMove ? " &bull; bewegbar" : ""}</span>
         </button>
       `).join("") : `<div class="vtt-empty">Noch keine Objekte auf dieser Karte.</div>`;
       objectList.querySelectorAll("[data-list-object]").forEach(btn => btn.addEventListener("click", () => selectObject(btn.dataset.listObject)));
@@ -517,45 +849,59 @@
 
     function renderProps(){
       const obj = selectedObject();
+      if (sharedEndpoint && playerView) {
+        propsPanel.textContent = obj && passesView(obj, activeFog(getMapData().objects))
+          ? obj.label + (obj.canMove ? " · Ziehe den Token, um ihn zu bewegen." : "") : "";
+        return;
+      }
       if (!obj){
         propsPanel.innerHTML = `<div class="vtt-empty">Kein Objekt ausgewaehlt.</div>`;
         return;
       }
       propsPanel.innerHTML = `
         <div class="vtt-props">
-          <label class="vtt-field wide">Label<input class="vtt-input" data-prop="label" value="${escapeHtml(obj.label)}"></label>
+          <label class="vtt-field wide">Label<input class="vtt-input" data-prop="label" maxlength="240" value="${escapeHtml(obj.label)}"></label>
+          ${obj.type === "fog" ? `<label class="vtt-field">Breite in %<input class="vtt-input" type="number" min="1" max="100" data-prop-percent="fogWidth" value="${Math.round(obj.fogWidth * 100)}"></label>
+          <label class="vtt-field">Höhe in %<input class="vtt-input" type="number" min="1" max="100" data-prop-percent="fogHeight" value="${Math.round(obj.fogHeight * 100)}"></label>` : `
           <label class="vtt-field">Farbe<input class="vtt-input" type="color" data-prop="color" value="${escapeHtml(obj.color)}"></label>
           <label class="vtt-field">Groesse<input class="vtt-input" type="number" min="8" max="360" data-prop-num="size" value="${escapeHtml(obj.size)}"></label>
           <label class="vtt-field">Breite<input class="vtt-input" type="number" min="8" max="600" data-prop-num="width" value="${escapeHtml(obj.width || obj.size)}"></label>
           <label class="vtt-field">Hoehe<input class="vtt-input" type="number" min="8" max="600" data-prop-num="height" value="${escapeHtml(obj.height || obj.size)}"></label>
           <label class="vtt-field">Layer<select class="vtt-select" data-prop="layer">${Object.entries(layerLabels).map(([id,label]) => `<option value="${id}" ${obj.layer === id ? "selected" : ""}>${label}</option>`).join("")}</select></label>
-          <label class="vtt-field">Reihenfolge<input class="vtt-input" type="number" data-prop-num="order" value="${escapeHtml(obj.order)}"></label>
-          <label class="vtt-field">Spieler sichtbar<input type="checkbox" data-prop-check="visibleToPlayers" ${obj.visibleToPlayers ? "checked" : ""}></label>
+          <label class="vtt-field">Reihenfolge<input class="vtt-input" type="number" ${sharedEndpoint ? 'min="0" max="1000000"' : ""} data-prop-num="order" value="${escapeHtml(obj.order)}"></label>
+          ${sharedEndpoint && ["token", "icon"].includes(obj.type) ? `<label class="vtt-field wide">Spielercharakter<select class="vtt-select" data-prop="characterId">
+            <option value="">Keine Zuordnung</option>${sharedCharacters.map(character => `<option value="${escapeHtml(character.id)}"${obj.characterId === character.id ? " selected" : ""}>${escapeHtml(character.name)}</option>`).join("")}</select></label>` : ""}`}
+          <label class="vtt-field">${obj.type === "fog" ? "Bereich verdecken" : "Spieler sichtbar"}<input type="checkbox" data-prop-check="visibleToPlayers" ${obj.visibleToPlayers ? "checked" : ""}></label>
           <label class="vtt-field">GM-only<input type="checkbox" data-prop-check="gmOnly" ${obj.gmOnly ? "checked" : ""}></label>
           <label class="vtt-field">Gesperrt<input type="checkbox" data-prop-check="locked" ${obj.locked ? "checked" : ""}></label>
-          <label class="vtt-field wide">Notizen<textarea class="vtt-textarea" data-prop="notes">${escapeHtml(obj.notes)}</textarea></label>
+          <label class="vtt-field wide">${sharedEndpoint ? "Interne Notizen" : "Notizen"}<textarea class="vtt-textarea" data-prop="notes" maxlength="4000">${escapeHtml(obj.notes)}</textarea></label>
         </div>
         <div class="vtt-row" style="margin-top:8px;">
           <button class="vtt-btn" type="button" data-action="duplicate">Duplizieren</button>
           <button class="vtt-btn danger" type="button" data-action="delete">Loeschen</button>
         </div>
       `;
-      propsPanel.querySelectorAll("[data-prop]").forEach(el => el.addEventListener("input", () => updateSelected(el.dataset.prop, el.value)));
-      propsPanel.querySelectorAll("[data-prop-num]").forEach(el => el.addEventListener("input", () => updateSelected(el.dataset.propNum, Number(el.value) || 0)));
+      const editEvent = sharedEndpoint ? "change" : "input";
+      propsPanel.querySelectorAll("[data-prop]").forEach(el => el.addEventListener(editEvent, () => updateSelected(el.dataset.prop, el.value)));
+      propsPanel.querySelectorAll("[data-prop-num]").forEach(el => el.addEventListener(editEvent, () => {
+        if (sharedEndpoint && (!el.value || !el.validity.valid)) return;
+        updateSelected(el.dataset.propNum, Number(el.value) || 0);
+      }));
       propsPanel.querySelectorAll("[data-prop-check]").forEach(el => el.addEventListener("change", () => updateSelected(el.dataset.propCheck, el.checked)));
+      propsPanel.querySelectorAll("[data-prop-percent]").forEach(el => el.addEventListener("change", () => {
+        if (el.value && el.validity.valid) updateSelected(el.dataset.propPercent, Number(el.value) / 100);
+      }));
       propsPanel.querySelector("[data-action='duplicate']")?.addEventListener("click", duplicateSelected);
       propsPanel.querySelector("[data-action='delete']")?.addEventListener("click", () => deleteObject(obj.id));
     }
 
     function renderIcons(){
-      const q = iconSearch.value.trim().toLowerCase();
       const kind = iconKind.value;
-      const filtered = icons.filter(icon => {
-        const hay = [icon.title, icon.kind, icon.file, ...(icon.tags || [])].join(" ").toLowerCase();
-        return (!q || hay.includes(q)) && (!kind || icon.kind === kind);
-      }).slice(0, 80);
-      iconResults.innerHTML = filtered.length ? filtered.map(icon => `
-        <button class="vtt-icon-choice ${getIconId(icon) === getIconId(selectedIcon) ? "active" : ""}" type="button" data-icon="${escapeHtml(getIconId(icon))}" title="${escapeHtml(icon.title || icon.file)}">
+      const filtered = icons.filter(icon => !kind || icon.kind === kind).map(icon => ({ icon, labels: labelsFor("icon", icon) }))
+        .filter(({ icon, labels }) => matchesCatalogSearch(iconSearch.value, [labels.title, icon.kind, icon.size, icon.file, ...labels.tags]))
+        .slice(0, 80);
+      iconResults.innerHTML = filtered.length ? filtered.map(({ icon, labels }) => `
+        <button class="vtt-icon-choice ${getIconId(icon) === getIconId(selectedIcon) ? "active" : ""}" type="button" data-icon="${escapeHtml(getIconId(icon))}" title="${escapeHtml(labels.title)}" aria-label="${escapeHtml(labels.title)}">
           <img loading="lazy" decoding="async" src="../../assets/icons/${escapeHtml(icon.file)}" alt="">
         </button>
       `).join("") : `<div class="vtt-empty" style="grid-column:1/-1;">Keine Icons gefunden.</div>`;
@@ -563,6 +909,7 @@
         selectedIcon = icons.find(i => getIconId(i) === btn.dataset.icon) || null;
         renderIcons();
       }));
+      renderAssetLabelControls();
     }
 
     function renderAll(){
@@ -611,6 +958,9 @@
         label: type === "circle" ? "Kreis" : undefined,
         iconId: icon ? getIconId(icon) : "",
         imagePath: icon ? `../../assets/icons/${icon.file}` : "",
+        visibleToPlayers: !sharedEndpoint || type === "fog",
+        fogWidth: type === "fog" ? 0.25 : undefined,
+        fogHeight: type === "fog" ? 0.25 : undefined,
         size: type === "token" || type === "icon" ? gridSize : (type === "text" ? 22 : type === "note" ? gridSize : Math.round(gridSize * 0.8)),
         width: shapeKind ? gridSize * 2 : (type === "token" || type === "icon" ? gridSize : undefined),
         height: shapeKind ? gridSize * 2 : (type === "token" || type === "icon" ? gridSize : undefined),
@@ -636,7 +986,8 @@
     function duplicateSelected(){
       const obj = selectedObject();
       if (!obj || playerView) return;
-      const copy = normalizeObject({ ...obj, id: uid(obj.type), x: clamp(obj.x + 0.03, 0, 1), y: clamp(obj.y + 0.03, 0, 1), label: `${obj.label} Kopie`, createdAt: nowIso(), updatedAt: nowIso(), order: (obj.order || 0) + 1 });
+      const label = `${obj.label} Kopie`;
+      const copy = normalizeObject({ ...obj, id: uid(obj.type), x: clamp(obj.x + 0.03, 0, 1), y: clamp(obj.y + 0.03, 0, 1), label: sharedEndpoint ? label.slice(0, 240) : label, createdAt: nowIso(), updatedAt: nowIso(), order: (obj.order || 0) + 1 });
       getMapData().objects.push(copy);
       selectedId = copy.id;
       saveStore();
@@ -644,20 +995,21 @@
     }
 
     function onObjectPointerDown(e){
-      if (playerView) return;
+      if (drag || (sharedEndpoint && playerView && saving)) return;
       const obj = getMapData().objects.find(o => o.id === e.currentTarget.dataset.object);
-      if (!obj || obj.locked || currentTool === "delete") return;
+      if (!obj || obj.locked) return;
+      if (playerView ? !obj.canMove : currentTool !== "select") return;
       e.stopPropagation();
       e.preventDefault();
       selectObject(obj.id);
-      drag = { mode: "object", id: obj.id, pointerId: e.pointerId };
-      e.currentTarget.setPointerCapture(e.pointerId);
+      drag = { mode: "object", id: obj.id, pointerId: e.pointerId, x: obj.x, y: obj.y, updatedAt: obj.updatedAt };
+      mapWrap.setPointerCapture(e.pointerId);
     }
 
     function onMapPointerDown(e){
-      if (!currentMap) return;
+      if (!currentMap || drag) return;
       const point = clientToMap(e.clientX, e.clientY);
-      if (["token", "icon", "marker", "text", "note", "rect", "circle"].includes(currentTool)){
+      if (["token", "icon", "marker", "text", "note", "rect", "circle", "fog"].includes(currentTool)){
         addObject(currentTool === "icon" ? "token" : currentTool, point);
         return;
       }
@@ -669,7 +1021,7 @@
     }
 
     function onPointerMove(e){
-      if (!drag) return;
+      if (!drag || drag.pointerId !== e.pointerId) return;
       if (drag.mode === "pan"){
         view.panX = drag.panX + (e.clientX - drag.startX);
         view.panY = drag.panY + (e.clientY - drag.startY);
@@ -689,11 +1041,40 @@
       }
     }
 
-    function onPointerUp(){
-      if (!drag) return;
-      saveStore();
+    function onPointerUp(e){
+      if (!drag || drag.pointerId !== e.pointerId) return;
+      const completed = drag;
       drag = null;
+      if (completed.mode === "object" && e.type === "pointercancel") {
+        const object = getMapData().objects.find(row => row.id === completed.id);
+        if (object) Object.assign(object, { x: completed.x, y: completed.y, updatedAt: completed.updatedAt });
+        renderAll();
+        return;
+      }
+      if (completed.mode === "object" && sharedEndpoint && sharedRevision === undefined) {
+        void savePlayerMove(completed);
+        return;
+      }
+      saveStore();
       renderAll();
+    }
+
+    async function savePlayerMove(previous){
+      const object = getMapData().objects.find(row => row.id === previous.id);
+      if (!object || (object.x === previous.x && object.y === previous.y)) return;
+      const { id, x, y } = object;
+      saving = true;
+      try {
+        await campaignRequest(sharedEndpoint, { method: "PATCH", body: { action: "move", id, x, y, fromX: previous.x, fromY: previous.y } });
+        adoptSharedMap(await campaignRequest(sharedEndpoint));
+        sharedStatus.textContent = "Token bewegt.";
+      } catch (error) {
+        Object.assign(object, { x: previous.x, y: previous.y, updatedAt: previous.updatedAt });
+        sharedStatus.textContent = campaignError(error);
+      } finally {
+        saving = false;
+        renderAll();
+      }
     }
 
     function exportData(scope){
@@ -744,7 +1125,12 @@
     document.getElementById("zoomOutBtn").addEventListener("click", () => zoomBy(1 / 1.18));
     document.getElementById("resetViewBtn").addEventListener("click", resetView);
     document.getElementById("playerViewBtn").addEventListener("click", () => {
+      if (sharedEndpoint && sharedRevision === undefined) return;
       playerView = !playerView;
+      if (sharedEndpoint) {
+        currentTool = playerView ? "pan" : "select";
+        document.getElementById("clearMapBtn").hidden = playerView;
+      }
       const url = mapUrl(getMapId(currentMap)) + (playerView ? "&view=player" : "");
       history.replaceState(null, "", url);
       renderAll();
@@ -774,6 +1160,15 @@
     }));
     iconSearch.addEventListener("input", renderIcons);
     iconKind.addEventListener("change", renderIcons);
+    editMapLabels.addEventListener("click", () => openAssetEditor("map", currentMap));
+    document.getElementById("editIconLabels").addEventListener("click", () => openAssetEditor("icon", selectedIcon));
+    assetLabelForm.addEventListener("submit", saveAssetEditor);
+    document.getElementById("cancelAssetLabels").addEventListener("click", () => assetLabelDialog.close());
+    assetLabelDialog.addEventListener("cancel", event => { if (assetLabelFields.disabled) event.preventDefault(); });
+    assetLabelDialog.addEventListener("close", () => { assetLabelTarget = null; });
+    saveRetry.addEventListener("click", saveSharedMap);
+    undoMove.addEventListener("click", undoSharedMove);
+    sharedReload.addEventListener("click", () => location.reload());
 
     await loadData();
   </script>

@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 94,
-    "formula": ""
+    "formula": "9d12 + 36"
   },
   "speed": {
+    "walk": 10,
     "swim": 50
   },
   "abilities": {
@@ -38,12 +39,21 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
       "name": "Heat",
-      "text": "A creature who touches a scylla takes 7 (2d6) fire damage."
+      "text": "A creature who touches a scylla takes 7 (2d6) fire damage.",
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Multiple Heads",
@@ -67,13 +77,67 @@
     {
       "name": "Bites",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 23\n(4d8 + 5) piercing damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 23\n(4d8 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "4d8+5",
+          "average": 23,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Superheat Water (Recharge 5–6)",
       "type": "special",
-      "text": "The scylla uses one of the following\noptions.\n\n* <i>Scalding Blast.</i> The scylla releases a line of scalding water that is 60 feet\nlong and 5 feet wide. Creatures in the area must make a DC 16 Dexterity\nsaving throw, taking 35 (10d6) fire damage on a failed saving throw, or\nhalf as much damage on a successful saving throw.\n\n* <i>Boil Water.</i> The water surrounding a scylla in a radius of 10 feet rises\nto a boil. All creatures within the area must make a DC 16 Constitution\nsaving throw, taking 24 (7d6) fire damage on a failed saving throw, or\nhalf as much damage on a successful one. The area remains at a boil for 1\nminute, even if the scylla moves to another space."
+      "text": "The scylla uses one of the following\noptions.\n\n* <i>Scalding Blast.</i> The scylla releases a line of scalding water that is 60 feet\nlong and 5 feet wide. Creatures in the area must make a DC 16 Dexterity\nsaving throw, taking 35 (10d6) fire damage on a failed saving throw, or\nhalf as much damage on a successful saving throw.\n\n* <i>Boil Water.</i> The water surrounding a scylla in a radius of 10 feet rises\nto a boil. All creatures within the area must make a DC 16 Constitution\nsaving throw, taking 24 (7d6) fire damage on a failed saving throw, or\nhalf as much damage on a successful one. The area remains at a boil for 1\nminute, even if the scylla moves to another space.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "10d6",
+          "average": 35,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "7d6",
+          "average": 24,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 20",
+  "damage_immunities": [
+    "fire"
+  ]
 }

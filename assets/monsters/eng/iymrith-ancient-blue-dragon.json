@@ -14,9 +14,10 @@
   "ac": 22,
   "hp": {
     "average": 481,
-    "formula": ""
+    "formula": "26d20+208"
   },
   "speed": {
+    "walk": 40,
     "burrow": 40,
     "fly": 80
   },
@@ -40,7 +41,8 @@
   ],
   "challenge": {
     "cr": "23",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 50000
   },
   "traits": [
     {
@@ -85,5 +87,26 @@
       "text": "Iymrith magically polymorphs into a female storm giant or back into her true form. She reverts to her true form if she dies. Any equipment she is wearing or carrying is absorbed or borne by the new form (the dragon's choice).\n\nIn storm giant form, Iymrith retains her alignment, hit points, Hit Dice, ability to speak, proficiencies, Legendary Resistance, lair actions, and Intelligence, Wisdom, and Charisma scores, as well as this action. Her statistics are otherwise replaced by those of the new form."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +15, Wis +10, Cha +12",
+  "senses": "blindsight 60 ft., darkvision 120 ft.",
+  "damage_immunities": [
+    "lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each creature within 15 ft. of the dragon must succeed on a DC 24 Dexterity saving throw or take 16 (2d6 + 9) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "Iymrith can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time, and only at the end of another creature's turn. The iymrith, ancient blue dragon regains spent legendary actions at the start of its turn."
 }

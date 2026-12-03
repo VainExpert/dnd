@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 150,
-    "formula": ""
+    "formula": "20d10 + 40"
   },
   "speed": {
+    "walk": 50,
     "climb": 30,
     "fly": 100
   },
@@ -77,5 +78,14 @@
       "text": "A deep drake blasts forth a crackling 80-foot line of purple-black energy that wracks its victims with pain. This attack deals 35 (10d6) necrotic damage, or half damage with a successful DC 16 Dexterity saving throw. Targets that fail this saving throw must also succeed on a DC 16 Constitution saving throw or become stunned for 1d4 rounds."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +6",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 16",
+  "damage_immunities": [
+    "necrotic"
+  ],
+  "condition_immunities": [
+    "paralyzed, unconscious"
+  ]
 }

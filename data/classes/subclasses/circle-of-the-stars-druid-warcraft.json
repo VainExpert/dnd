@@ -1,0 +1,182 @@
+{
+  "id": "circle-of-the-stars-druid-warcraft",
+  "type": "subclass",
+  "name": "Circle of the Stars (Druid, Warcraft)",
+  "original_name": "Circle of the Stars",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/druid:circle-of-the-stars",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/druid:circle-of-the-stars",
+    "https://5e.tools/data/class/class-druid.json"
+  ],
+  "source_page": 23,
+  "summary": "Druid specialization using the Circle of the Stars feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Druid specialization using the Circle of the Stars feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Circle of the Stars"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Star Map"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Starry Form"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Archer"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Chalice"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Dragon"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Cosmic Omen"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Twinkling Constellations"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Full of Stars"
+    }
+  ],
+  "class": "Druid (Warcraft)",
+  "class_id": "druide-warcraft",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Circle of the Stars",
+        "Star Map",
+        "Starry Form",
+        "Archer",
+        "Chalice",
+        "Dragon"
+      ],
+      "feature_details": [
+        {
+          "name": "Circle of the Stars"
+        },
+        {
+          "name": "Star Map",
+          "dice": [
+            "1d6"
+          ],
+          "spells": [
+            "guidance",
+            "guiding bolt"
+          ]
+        },
+        {
+          "name": "Starry Form",
+          "conditions": [
+            "incapacitated"
+          ]
+        },
+        {
+          "name": "Archer",
+          "dice": [
+            "1d8"
+          ]
+        },
+        {
+          "name": "Chalice",
+          "dice": [
+            "1d8"
+          ]
+        },
+        {
+          "name": "Dragon",
+          "dice": [
+            "d20"
+          ],
+          "saving_throw_abilities": [
+            "con"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Cosmic Omen"
+      ],
+      "feature_details": [
+        {
+          "name": "Cosmic Omen",
+          "dice": [
+            "1d6"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Twinkling Constellations"
+      ],
+      "feature_details": [
+        {
+          "name": "Twinkling Constellations",
+          "dice": [
+            "1d8",
+            "2d8"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Full of Stars"
+      ],
+      "feature_details": [
+        {
+          "name": "Full of Stars"
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "spells": [
+          "guidance"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "guiding bolt"
+        ]
+      }
+    ]
+  }
+}

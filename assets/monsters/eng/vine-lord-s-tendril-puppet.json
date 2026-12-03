@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 34,
-    "formula": ""
+    "formula": "4d8 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 12,
@@ -68,5 +70,13 @@
       "text": "Ranged Weapon Attack: +5 to hit, range 20/60 ft., one target. Hit: 12 (2d8 + 3) piercing damage, and the thorn explodes in a 10-foot-radius sphere centered on the target. Every creature in the affected area other than the original target takes 4 (1d8) piercing damage, or half damage with a successful DC 13 Dexterity saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather armor",
+  "senses": "blindsight 30 ft. (blind beyond this radius), passive Perception 8",
+  "condition_immunities": [
+    "blinded, deafened"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Anubian",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 13,
   "hp": {
     "average": 44,
-    "formula": ""
+    "formula": "8d8 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 16,
@@ -38,34 +40,45 @@
   },
   "traits": [
     {
-      "name": "Sand-Tarnung",
-      "text": "Der Anubian erhält in sandigem Gelände einen zusätzlichen Bonus von +2 (+17,5 cm insgesamt) auf Verstecken"
+      "name": "Sand Stealth",
+      "text": "The anubian gains an additional +2 (+7 in total) to Stealth in sand terrain"
     },
     {
-      "name": "Sandstufe",
-      "text": "Anstatt sich zu bewegen, löst sich die humanoide Gestalt des Anubiers in losen Sand auf und formt sich sofort an einer anderen freien Stelle innerhalb des 10 feetGeländes neu. Diese Bewegung löst keine Gelegenheitsangriffe aus. Nachdem der Anubier diese Eigenschaft in Sandgelände genutzt hat, kann er sich im Rahmen dieser Bewegung verstecken, selbst wenn er direkt beobachtet wird. Anubier können unter Türen hindurch oder durch ähnliche Hindernisse hindurchschlüpfen, sofern die Lücke groß genug ist, dass Sand hindurchrieseln kann."
+      "name": "Sand Step",
+      "text": "Instead of moving, the anubian's humanoid form collapses into loose sand and immediately reforms at another unoccupied space within 10 feet. This movement doesn't provoke opportunity attacks. After using this trait in sand terrain, the anubian can Hide as part of this movement even if under direct observation. Anubians can sand step under doors or through similar obstacles, provided there's a gap large enough for sand to sift through."
     },
     {
-      "name": "Anfälligkeit gegenüber Wasser",
-      "text": "Für jede5 feetBewegung, die ein Anubian ausführt, während er Wasser berührt, oder für jeden Liter Wasser, der auf ihn spritzt, erleidet er 2 (1d4) Kälteschaden. Ein Anubian, der vollständig im Wasser eingetaucht ist, erleidet zu Beginn seines Zuges 10 (4d4) Kälteschaden."
+      "name": "Vulnerability to Water",
+      "text": "For every 5 feet the anubian moves while touching water or for every gallon of water splashed on it, it takes 2 (1d4) cold damage. An anubian completely immersed in water takes 10 (4d4) cold damage at the start of its turn."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Anubian führt zwei Klauenangriffe aus."
+      "text": "The anubian makes two claw attacks."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d6 + 3) Schnittschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
     },
     {
-      "name": "Haboob (1/Tag)",
+      "name": "Haboob (1/Day)",
       "type": "special",
-      "text": "Der Anubianer erzeugt einen Sandsturm in einem 30 Fuß hohen Zylinder, der sich bis auf eine Entfernung5 feetvon  von ihm erstreckt. Der Sturm bewegt sich mit dem Anubianer mit. Der Bereich ist stark verdeckt, und jede Kreatur außer einem Anubianer, die den Sandsturm betritt oder ihren Zug dort beendet, muss einen erfolgreichenDC 13  Stärke-Rettungswurf bestehen oder wird durch ihn bewegungsunfähig gemacht. Außerdem erleidet jede Kreatur außer einem Anubianer, die ihren Zug innerhalb des Sandsturms beendet, 3 (1d6) Schnittschaden. Der Anubianer kann den Haboob bis zu 10 Minuten lang aufrechterhalten, als würde er sich auf einen Zauber konzentrieren. Während er den Haboob aufrechterhält, verringert sich die Geschwindigkeit des Anubianers auf5 feet  und er kann keinen Sandschritt ausführen. Kreaturen, die durch den Sandsturm bewegungsbeeinträchtigt sind, bewegen sich mit dem Anubier mit. Eine Kreatur kann sich selbst oder eine benachbarte Kreatur aus dem Sandsturm befreien, indem sie ihre Aktion einsetzt und einenDC 13  Stärke-Check durchführt. Ein erfolgreicher Check beendet die Bewegungsbeeinträchtigung der Zielkreatur."
+      "text": "The anubian creates a sandstorm in a cylinder 30-feet high, that reaches to within 5 feet of it. The storm moves with the anubian. The area is heavily obscured, and each creature other than an anubian that enters the sandstorm or ends its turn there must make a successful DC 13 Strength saving throw or be restrained by it. Also, each creature other than an anubian that ends its turn inside the sandstorm takes 3 (1d6) slashing damage. The anubian can maintain the haboob for up to 10 minutes as if concentrating on a spell. While maintaining the haboob, the anubian's speed is reduced to 5 feet and it can't sand step. Creatures restrained by the sandstorm move with the anubian. A creature can free itself or an adjacent creature from the sandstorm by using its action and making a DC 13 Strength check. A successful check ends the restraint on the target creature."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., tremorsense 30 ft., passive Perception 11",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/anubian"
 }

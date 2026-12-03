@@ -1,21 +1,21 @@
 {
   "id": "ring-des-springens",
   "type": "item",
-  "name": "Ring des Springens",
+  "name": "Ring of Jumping",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "ring",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "",
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "ring",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 225,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,13 +41,28 @@
     "springen"
   ],
   "effects": [],
-  "text": "Wenn du diesen Ring trägst, kannst du mit ihm den Zauber Springen beliebig oft als Bonus Aktion wirken. Allerdings kannst du nur dich als Ziel bestimmen, wenn du das tust.",
+  "text": "While wearing this ring, you can cast Jump from it, but can target only yourself when you do so.",
   "tags": [
-    "magisch",
     "ring",
-    "schmuck",
-    "springen",
-    "zauber",
-    "bonus aktion"
+    "equippable",
+    "slot-ring",
+    "attunement",
+    "magic",
+    "jewelry",
+    "jump",
+    "Magic",
+    "bonus action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 293,
+  "aliases": [
+    "Ring des Springens"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-ring",
+    "attunement"
   ]
 }

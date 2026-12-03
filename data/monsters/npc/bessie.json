@@ -4,15 +4,15 @@
   "aliases": [],
   "source": "homebrew",
   "image": "",
-  "kind": "Verbündeter",
+  "kind": "Ally",
   "npc": true,
   "size": "Large",
-  "creature_type": "Drache",
+  "creature_type": "Dragon",
   "subtype": "",
   "alignment": "unaligned",
   "armor_class": {
     "value": 18,
-    "display": "Natürliche Rüstung"
+    "display": "Natural armament"
   },
   "hit_points": {
     "average": 80,
@@ -57,7 +57,7 @@
   "skills": {},
   "damage_resistances": [],
   "damage_immunities": [
-    "Feuer"
+    "fire"
   ],
   "damage_vulnerabilities": [],
   "special_damage_defenses": [],
@@ -70,7 +70,7 @@
   },
   "languages": {
     "speaks": [
-      "Drakonisch"
+      "Draconic"
     ],
     "understands": []
   },
@@ -87,14 +87,44 @@
   "actions": [
     {
       "name": "Bite",
-      "text": "*Nahkampfwaffenangriff:* +8, 1,5 m, 1 Ziel. *Treffer:* 1W6 + 5 piercing damage plus 2W6 fire damage."
+      "text": "*Melee Weapon Attack:* +8, 1.5 m, 1 target. *Hit:* 1d6 + 5 piercing damage plus 2d6 Fire damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+5",
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "2d6",
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "bonus_actions": [],
   "reactions": [
     {
       "name": "Infused Strikes",
-      "text": "When an allied creature within 9 m of Bessie that she can see hits a target with a weapon attack, Bessie infuses the strike with her essence, causing the target to take an extra 1W6 fire damage."
+      "text": "When an allied creature within 9 m of Bessie that she can see hits a target with a weapon attack, Bessie infuses the strike with her essence, causing the target to take an extra 1W6 fire damage.",
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "1d6",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "legendary_actions": [],

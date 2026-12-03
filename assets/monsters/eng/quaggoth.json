@@ -1,23 +1,31 @@
 {
   "name": "Quaggoth",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 251,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "monstrosity",
     "tags": [
       "medium",
-      "humanoid",
+      "monstrosity",
       "cr2",
-      "monster-manual",
-      "quaggoth"
+      "monster-manual"
     ]
   },
   "alignment": "chaotic neutral",
   "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -34,6 +42,7 @@
   "languages": [
     "Undercommon"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 11",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -41,21 +50,27 @@
   },
   "traits": [
     {
-      "name": "Wounded Fury",
-      "text": "While it has 10 hit points or fewer, the quaggoth has advantage on attack rolls. In addition, it deals an extra 7 (2d6) damage to any target it hits with a melee attack."
+      "name": "Bloodied Fury",
+      "text": "While Bloodied, the quaggoth has Advantage on attack rolls."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The quaggoth makes two claw attacks."
+      "text": "The quaggoth makes two Claw attacks."
     },
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Slashing damage, or 13 (3d6 + 3) Slashing damage if the quaggoth is Bloodied."
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

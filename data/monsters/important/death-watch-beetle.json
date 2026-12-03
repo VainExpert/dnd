@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 10,
@@ -31,20 +33,62 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12\n(2d6 + 5) piercing damage."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12\n(2d6 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Death Rattle (Recharge 5–6)",
       "type": "special",
-      "text": "The death watch beetle emits a clicking\nnoise with a resonance frequency that affects creatures within 30 feet of\nit. Creatures in this area must make a DC 13 Constitution saving throw,\ntaking 10 (3d6) thunder damage on a failed save, or half as much damage\non a successful one."
+      "text": "The death watch beetle emits a clicking\nnoise with a resonance frequency that affects creatures within 30 feet of\nit. Creatures in this area must make a DC 13 Constitution saving throw,\ntaking 10 (3d6) thunder damage on a failed save, or half as much damage\non a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "thunder",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "necrotic"
+  ]
 }

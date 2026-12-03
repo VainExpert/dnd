@@ -1,23 +1,23 @@
 {
   "id": "dunkelscherbenamulett",
   "type": "item",
-  "name": "Dunkelscherbenamulett",
+  "name": "Dark Shard Amulet",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Juwelier"
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "adventuring-gear",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": true,
-  "attunement_text": "durch einen Hexenmeister",
+  "attunement_text": "requires attunement by a warlock",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "neck",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 75,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,16 +41,42 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Der Träger aknn dieses Amulett als seinen arkanen Fokus verwenden und bekommt zusätzlich den folgenden Effekt: Unbekannter Zauber: Als Magie Aktion kannst du einen Hexenmeister-Zaubertrick wirken, den du nicht kennst und der die Zeit einer Aktion hat. Du musst einen SG-10 Arkane-Kunde-Wurf machen. Bei einem Erfolg wird der Zauebrtrick normal gewirkt, sonst schlägt es fehl un die Aktion ist aufgebraucht. Dieser Effekt kann nur einmal pro Langer Rast verwendet werden.",
+  "text": "This amulet is fashioned from a shard of resilient material originating from an otherworldly realm. While you are wearing it, you gain the following benefits.\n\nSpellcasting Focus. You can use the amulet as a Spellcasting Focus for your Warlock spells.\n\nUnknown Spell. As a Magic action, you can try to cast a cantrip that you don't know. The cantrip must be on the Warlock spell list and have a casting time of an action, and you make a DC 10 Intelligence (Arcana) check. On a successful check, you cast the spell. On a failed check, the spell fails, and the action used to cast it is wasted. In either case, you can't use this property again until you finish a Long Rest.",
   "tags": [
-    "magisch",
-    "hexenmeister",
-    "amulett",
-    "schmuck",
-    "arkaner fokus",
-    "zauber",
-    "zauebrtrick",
-    "aktion",
-    "lange rast"
+    "adventuring-gear",
+    "equippable",
+    "slot-neck",
+    "attunement",
+    "magic",
+    "warlock",
+    "Amulet",
+    "jewelry",
+    "arcane focus",
+    "Magic",
+    "Fennel",
+    "action",
+    "long rest"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 248,
+  "aliases": [
+    "Dunkelscherbenamulett"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "ability": "int",
+      "skill": "arcana",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear",
+    "equippable",
+    "slot-neck",
+    "attunement"
   ]
 }

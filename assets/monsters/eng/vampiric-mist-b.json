@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 30,
-    "formula": ""
+    "formula": "4d8 + 12"
   },
   "speed": {
+    "walk": 0,
     "fly": 30
   },
   "abilities": {
@@ -54,6 +55,25 @@
       "text": "The mist takes 10 radiant damage whenever it starts its turn in sunlight. While in sunlight, the mist has disadvantage on attack rolls and ability checks."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Life Drain",
+      "type": "special",
+      "text": "The mist touches one creature in its space. The target must succeed on a DC 13 Constitution saving throw (undead and constructs automatically succeed), or it takes 10 (2d6 + 3) necrotic damage, the mist regains 10 hit points, and the target's hit point maximum is reduced by an amount equal to the necrotic damage taken. This reduction lasts until the target finishes a long rest. The target dies if its hit point maximum is reduced to 0."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 246,
+  "saving_throws": "Wis +3",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, cold, lightning, necrotic, thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "speed_note": "0 ft., fly 30 ft. (hover)"
 }

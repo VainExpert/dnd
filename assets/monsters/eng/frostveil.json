@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 67,
-    "formula": ""
+    "formula": "9d8 + 27"
   },
-  "speed": {},
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 20,
     "dex": 20,
@@ -72,5 +74,19 @@
       "text": "In distress, frostveils release a puff of psychotropic spores in a 10-foot cloud around themselves. Creatures within the cloud of spores must succeed on a DC 13 Constitution saving throw against poison or suffer hallucinations, as per a confusion spell, for 1d3 rounds."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 100 ft., passive Perception 10",
+  "damage_immunities": [
+    "cold"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, frightened, prone"
+  ],
+  "damage_resistances": [
+    "bludgeoning and piercing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "speed_note": "10 ft., fly (varies; see Windborne ability)"
 }

@@ -1,16 +1,86 @@
 {
   "id": "wort-des-strahlens",
-  "name": "Wort des Strahlens",
+  "name": "Word of Radiance",
   "level": 0,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, M (Heiliges Symbol)",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "Self (5-foot Emanation)",
+  "components": "V, M (a sunburst token)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Kleriker"
+    "Cleric"
   ],
-  "text": "Du sprichst ein heiliges Wort und brennende Strahlen schießen aus dir heraus.\nJede Kreatur deiner Wahl, die du in Reichweite sehen kannst, muss einen CON-Rettungswurf schaffen oder erleidet 1W6 Strahlenschaden.\n\nAuf höheren Level: Schaden steigt um je 1W6 auf Level 5, 11 und 17."
+  "text": "Burning radiance erupts from you in a 5-foot Emanation. Each creature of your choice that you can see in it must succeed on a Constitution saving throw or take 1d6 Radiant damage.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 343,
+  "aliases": [
+    "Wort des Strahlens"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "radiant",
+      "dice": "1d6",
+      "timing": "failed-save",
+      "text": "Each creature of your choice that you can see in it must succeed on a Constitution saving throw or take 1d6 Radiant damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d6"
+        },
+        {
+          "level": 11,
+          "dice": "3d6"
+        },
+        {
+          "level": 17,
+          "dice": "4d6"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-radiant",
+    "scaling",
+    "area",
+    "area-emanation"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-radiant",
+    "scaling",
+    "area",
+    "area-emanation"
+  ]
 }

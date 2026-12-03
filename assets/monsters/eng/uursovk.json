@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d10 + 75"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 15,
@@ -32,7 +34,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -74,5 +77,14 @@
       "text": "Uursovk targets two adjacent creatures, who must each make a DC 16 Constitution\nsaving throw. If both fail, they meld into one gestalt\nentity, shedding any armor they were wearing. The\ngestalt entity is Medium and has hit points equal to\nthe sum of their hit points, has ability scores equal\nto the higher of each score, and inherits any conditions of the targets. The new entity is treated as an\nindividual in combat, but can take any action that\neither original target could take. At the end of each\nround, the two targets can make DC 16 Constitution saving throws to revert to their original forms\n(still sans armor), but both targets must succeed in\norder to end the effect. Otherwise, the effect ends\nafter 1 hour."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Con +9, Wis +6, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "condition_immunities": [
+    "charmed, petrified"
+  ],
+  "damage_resistances": [
+    "psychic"
+  ]
 }

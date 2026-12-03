@@ -1,13 +1,13 @@
 {
   "id": "magicitem-stab-des-feuers",
   "type": "item",
-  "name": "Stab des Feuers",
+  "name": "Staff of Fire",
   "rules_version": "2024",
-  "source": "a-z.html",
-  "item_category": "staff",
-  "rarity": "sehr selten",
+  "source": "XDMG",
+  "item_category": "weapon",
+  "rarity": "very rare",
   "requires_attunement": true,
-  "attunement_text": "erfordert Einstimmung durch einen Druiden, Hexenmeister, Magier oder Zauberer",
+  "attunement_text": "requires attunement by a druid, sorcerer, warlock, or wizard",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,17 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +44,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diesen Stab hältst, bist du gegen Feuerschaden resistent. Der Stab hat zehn Ladungen. Wenn du ihn hältst, kannst du als Aktion eine oder mehrere Ladungen verbrauchen, um einen der folgenden Zauber mit ihm zu wirken, wobei du deinen Zauberrettungswurf-SG verwendest: Brennende Hände  (eine Ladung), Feuerball  (drei Ladungen) oder Feuerwand  (vier Ladungen). Der Stab erhält täglich im Morgengrauen 1W6+4 verbrauchte Ladungen zurück. Wenn du die letzte Ladung verbraucht hast, würfle mit einem W20. Bei einer 1 wird der Stab schwarz, zerfällt zu Asche und ist damit zerstört.",
-  "tags": []
+  "text": "You have Resistance to Fire damage while you hold this staff.\n\nSpells. The staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.\n\nSpell | Charge Cost\nBurning Hands | 1\nFireball | 3\nWall of Fire | 4\n\nRegaining Charges. The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff crumbles into cinders and is destroyed.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 307,
+  "aliases": [
+    "Stab des Feuers"
+  ]
 }

@@ -1,23 +1,33 @@
 {
   "name": "Bandit",
-  "size": "Mittelgroß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 27,
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1/8",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any non-lawful alignment",
+  "alignment": "neutral",
   "ac": 12,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 12,
@@ -28,8 +38,10 @@
   },
   "skills": {},
   "languages": [
-    "any one language (usually Common)"
+    "Common",
+    "Thieves' cant"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,15 +50,63 @@
   "traits": [],
   "actions": [
     {
-      "name": "Krumsäbel",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 4 (1d6 + 1) Schnittschaden."
+      "name": "Scimitar",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Leichte Armbrust",
-      "type": "special",
-      "text": "Fernkampfangriff: +3 auf Treffer, Reichweite 24 m96 m/., ein Ziel. Treffer: 5 (1d8 + 1) Durchschlagschaden."
+      "name": "Light Crossbow",
+      "text": "Ranged Attack Roll: +3, range 80/320 ft. Hit: 5 (1d8 + 1) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Leather Armor",
+    "Light Crossbow",
+    "Scimitar"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

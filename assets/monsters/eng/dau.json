@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 49,
-    "formula": ""
+    "formula": "9d6 + 18"
   },
   "speed": {
+    "walk": 20,
     "fly": 60
   },
   "abilities": {
@@ -71,5 +72,13 @@
       "text": "After casting an illusion spell of an object, the dau temporarily transforms that illusion into a physical, nonmagical object. The temporary object lasts 10 minutes, after which it reverts to being an illusion (or vanishes, if the duration of the original illusion expires). During that time, the illusion has all the physical properties of the object it represents, but not magical properties. The dau must touch the illusion to trigger this transformation, and the object can be no larger than 5 cubic feet."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "speed_note": "20 ft., fly 60 ft. (hover)",
+  "reactions": [
+    {
+      "name": "Mirror Dodge (1/Day)",
+      "text": "When the dau would be hit by an attack or affected by a spell, the dau replaces itself with an illusory duplicate and teleports to any unoccupied space within 30 feet in sight. The dau isn't affected and the illusory duplicate is destroyed."
+    }
+  ]
 }

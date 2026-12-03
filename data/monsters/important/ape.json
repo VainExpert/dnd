@@ -1,6 +1,10 @@
 {
-  "name": "Hier",
-  "size": "Mittelgroß",
+  "name": "Ape",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 348,
+  "size": "Medium",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +14,18 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 19,
-    "formula": ""
+    "formula": "3d8 + 6"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -32,6 +41,7 @@
     "Perception": 3
   },
   "languages": [],
+  "senses": "Passive Perception 13",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -40,20 +50,58 @@
   "traits": [],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Affe führt zwei Faustangriffe aus."
+      "name": "Multiattack",
+      "text": "The ape makes two Fist attacks."
     },
     {
       "name": "Fist",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d6 + 3) Bludgeoning-Schaden."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Rock",
-      "type": "special",
-      "text": "Fernkampfangriff: +5 auf den Trefferwurf, Reichweite25/50  Fuß, ein Ziel. Treffer: 6 (1d6 + 3) Bludgeoning-Schaden."
+      "name": "Rock (Recharge 6)",
+      "text": "Ranged Attack Roll: +5, range 25/50 ft. Hit: 10 (2d6 + 3) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest"
+  ],
+  "aliases": [
+    "Hier"
+  ]
 }

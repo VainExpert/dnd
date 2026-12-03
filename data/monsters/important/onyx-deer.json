@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 76,
-    "formula": ""
+    "formula": "9d10 + 27"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 19,
     "dex": 15,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -54,23 +57,96 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage and the creature must make a DC 14\nConstitution saving throw. On a failed save, the creature magically begins\nto turn to onyx and is restrained. It must repeat the saving throw at the end\nof its next turn. On a success, the effect ends. On a failure, the creature is\npetrified in onyx until freed by a greater restoration spell or other magic."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage and the creature must make a DC 14\nConstitution saving throw. On a failed save, the creature magically begins\nto turn to onyx and is restrained. It must repeat the saving throw at the end\nof its next turn. On a success, the effect ends. On a failure, the creature is\npetrified in onyx until freed by a greater restoration spell or other magic.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Gore",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (1d10 + 4) piercing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (1d10 + 4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hooves",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Bellow (Recharge 5–6)",
       "type": "special",
-      "text": "The onyx deer unleashes a rumbling bellow.\nEach creature that is within 60 feet of the onyx deer and able to hear it\nmust succeed on a DC 14 Wisdom saving throw or be frightened for 1\nminute. The frightened creature can repeat the saving throw at the end of\neach of its turns, ending the effect on itself on a success."
+      "text": "The onyx deer unleashes a rumbling bellow.\nEach creature that is within 60 feet of the onyx deer and able to hear it\nmust succeed on a DC 14 Wisdom saving throw or be frightened for 1\nminute. The frightened creature can repeat the saving throw at the end of\neach of its turns, ending the effect on itself on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "condition_immunities": [
+    "petrified"
+  ]
 }

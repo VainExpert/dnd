@@ -1,18 +1,18 @@
 {
   "id": "zauberschriftrolle-3",
   "type": "item",
-  "name": "Zauberschriftrolle, Level 3",
+  "name": "Spell Scroll (3rd Level)",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Bücherladen"
+    "Bookshop"
   ],
-  "rules_version": "2024",
-  "source": "PHB'24",
+  "rules_version": "2014",
+  "source": "DMG",
   "item_category": "scroll",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,11 +41,33 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Eine Zauberschriftrolle trägt die Worte eines einzigen Zaubers in mystischen Zeichen. Wenn sich der Zauber in der Liste deiner Klasse befindet, kannst du die Schriftrolle lesen und den Zauber wirken, ohne Materialkomponenten zu benötigen. Anderenfalls ist die Schriftrolle für dich unleserlich. Wird der Zauber gewirkt, indem die Schriftrolle verlesen wird, so ist der normale Zeitaufwand zum Wirken erforderlich. Ist der Zauber gewirkt, verblassen die Zeichen auf der Schriftrolle, und diese zerfällt zu Staub. Wird das Wirken des Zaubers unterbrochen, bleibt die Schriftrolle erhalten. Wenn sich der Zauber in der Zauberliste deiner Klasse befindet, jedoch einen höheren Grad aufweist, als du normalerweise wirken kannst, musst du einen Attributswurf mit deinem Attribut zum Zauberwirken bestehen, um den Zauber erfolgreich zu wirken. Der SG ist gleich 10 + der Grad des Zaubers. Anderenfalls verschwindet er ohne weiteren Effekt von der Schriftrolle. Der Angriffsbonus für Angriffszauber ist +7 und der Rettungswurf-SG ist 15. Ein Magierzauber in einer Zauberschriftrolle kann wie Zauber aus Zauberbüchern kopiert werden. Wenn ein Zauber aus einer Zauberschriftrolle kopiert wird, muss der kopierende Charakter einen Intelligenzwurf (Arkane Kunde) bestehen, wobei der SG gleich 10 + der Zaubergrad ist. Bei einem Erfolg wird der Zauber erfolgreich kopiert. Unabhängig davon, ob der Wurf erfolgreich ist oder scheitert, wird die Zauberschriftrolle zerstört.",
+  "text": "A spell scroll bears the words of a single spell, written as a mystical cipher. If the spell is on your class's spell list, you can read the scroll and cast its spell without providing any material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the words on the scroll fade, and it crumbles to dust. If the casting is interrupted, the scroll is not lost.\n\nIf the spell is on your class's spell list but of a higher level than you can normally cast, you must make an ability check using your spellcasting ability to determine whether you cast it successfully. The DC is 13. On a failed check, the spell disappears from the scroll with no other effect.\n\nOnce the spell is cast, the words on the scroll fade, and the scroll itself crumbles to dust.\n\nA spell cast from this scroll has a save DC of 15 and an attack bonus of +7.\n\nA wizard spell on a spell scroll can be copied just as spells in spellbooks can be copied. When a spell is copied from a spell scroll, the copier must succeed on a DC 13 Intelligence (Arcana) check. If the check succeeds, the spell is successfully copied. Whether the check succeeds or fails, the spell scroll is destroyed.",
   "tags": [
-    "magisch",
-    "schriftrolle",
-    "zaubertrick",
-    "konsumiert"
+    "scroll",
+    "consumable",
+    "magic",
+    "Typewriter roll",
+    "cantrip",
+    "Consumed"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 202,
+  "aliases": [
+    "Zauberschriftrolle, Level 3"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "ability": "int",
+      "skill": "arcana",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "scroll",
+    "consumable"
   ]
 }

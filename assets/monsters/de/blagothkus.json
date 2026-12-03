@@ -1,6 +1,6 @@
 {
   "name": "Blagothkus",
-  "size": "Riesig",
+  "size": "Huge",
   "type": {
     "type": "giant",
     "tags": [
@@ -11,13 +11,15 @@
       "cloud giant"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 17,
   "hp": {
     "average": 138,
-    "formula": ""
+    "formula": "12d12+60"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 26,
     "dex": 13,
@@ -39,33 +41,37 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Blagothkus hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf dem Geruchssinn beruhen."
+      "name": "Keen Smell",
+      "text": "Blagothkus has advantage on Wisdom (Perception) checks that rely on smell."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Blagothkus kann von Natur aus die folgenden Zauber wirken (ZauberrettungswurfDC 15), ohne dass dafür materielle Komponenten erforderlich sind:\n\n* Jeweils 3 pro Tag: Nebelwolke, Schweben"
+      "name": "Innate Spellcasting",
+      "text": "Blagothkus can innately cast the following spells (spell save DC 15), requiring no material components:\n\n* 3/day each: <i>fog cloud, levitate</i>"
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Blagothkus ist ein Zauberwirker der Stufe 5, der Intelligenz als seine Zauberfertigkeit nutzt (ZauberrettungswurfDC 15, +7 auf Treffer bei Zauberangriffen). Blagothkus hat die folgenden Zauber aus der Zauberliste des Zauberers vorbereitet:\n\n* Cantrips (beliebig oft): Licht, Magische Hand, Kleiner Zauber\n\n* 1. Stufe (4 Plätze): Magie entdecken, Identifizieren, Magischer Pfeil, Schild\n\n* 2. Stufe (3 Plätze): Windstoß, Nebelschritt, Zerschmettern\n\n* 3. Stufe (2 Plätze): Fliegen, Blitzschlag"
+      "name": "Spellcasting",
+      "text": "Blagothkus is a 5th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 15, +7 to hit with spell attacks). Blagothkus has the following spells prepared from the wizard spell list:\n\n* Cantrips (at will): <i>light, mage hand, prestidigitation</i>\n\n* 1st level (4 slots): <i>detect magic, identify, magic missile, shield</i>\n\n* 2nd level (3 slots): <i>gust of wind, misty step, shatter</i>\n\n* 3rd level (2 slots): <i>fly, lightning bolt</i>"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Blagothkus greift zweimal mit seinem Morgenstern an."
+      "text": "Blagothkus attacks twice with his morningstar."
     },
     {
       "name": "Morningstar",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +10 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 21 (3d8 + 8) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "splint",
+  "saving_throws": "Con +9, Wis +6, Cha +6",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blagothkus"
 }

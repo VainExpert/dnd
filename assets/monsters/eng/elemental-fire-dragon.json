@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 445,
-    "formula": ""
+    "formula": "33d12 + 231"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "21",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 33000
   },
   "traits": [
     {
@@ -90,5 +92,35 @@
       "text": "The dragon breathes a 60-foot\ncone of elemental fire. Creatures in the area must make a DC 22 Dexterity\nsaving throw, taking 77 (22d6) fire damage on a failed saving throw, or\nhalf as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +12, Con +14, Wis +8, Cha +12",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 25",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 23 Dexterity\nsaving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed."
+    },
+    {
+      "name": "Rain of Fire (Costs 3 Actions)",
+      "text": "The elemental fire dragon beats\nits wings, casting fire out in a 100-foot sphere around itself. All\ncreatures within the area must make a DC 22 Dexterity saving throw,\ntaking 14 (4d6) fire damage on a failed saving throw, or half as much\ndamage on a successful one. Objects not held or worn are set alight\nand continue burning until extinguished."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn."
 }

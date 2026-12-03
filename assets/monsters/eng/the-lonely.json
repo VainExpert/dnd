@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 112,
-    "formula": ""
+    "formula": "15d8 + 45"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 12,
@@ -31,7 +33,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -43,6 +46,28 @@
       "text": "The Lonely has advantage on attack rolls while it is within 30 feet of at least two other creatures. It otherwise has disadvantage on attack rolls."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The Lonely makes one harpoon arm attack and uses Sorrowful Embrace."
+    },
+    {
+      "name": "Harpoon Arm",
+      "type": "special",
+      "text": "Melee Weapon Attack: +7 to hit, reach 60 ft., one target. Hit: 21 (4d8 + 3) piercing damage, and the target is grappled (escape DC 15) if it is a Large or smaller creature.\nThe Lonely has two harpoon arms and can grapple up to two creatures at once."
+    },
+    {
+      "name": "Sorrowful Embrace",
+      "type": "special",
+      "text": "Each creature grappled by the Lonely must make a DC 15 Wisdom saving throw. A creature takes 18 (4d8) psychic damage on a failed save, or half as much damage on a successful one. In either case, the Lonely pulls each creature grappled by it up to 30 feet straight toward it."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 232,
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing while in dim light or darkness"
+  ]
 }

@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 12,
@@ -38,19 +40,72 @@
   "traits": [
     {
       "name": "Runebound",
-      "text": "The soldier's body is coated in magical\nrunes granted by a runespeaker that provide it with\nadditional strength. The soldier gains one of the\nfollowing runic bonuses:\n* Rune of Fortitude – The soldier's AC is increased\nto 18. In addition, as long as the soldier has at\nleast 1 hit point, it regenerates 3 hit points at the\nstart of its turns.\n* Rune of Perception – The soldier has advantage\non Wisdom (Perception) checks and can see\ninvisible creatures.\n* Rune of Strength – The soldier's longsword\nattacks deal an additional 2 slashing damage and\nit has advantage on Strength-based checks and\nsaving throws."
+      "text": "The soldier's body is coated in magical\nrunes granted by a runespeaker that provide it with\nadditional strength. The soldier gains one of the\nfollowing runic bonuses:\n* Rune of Fortitude – The soldier's AC is increased\nto 18. In addition, as long as the soldier has at\nleast 1 hit point, it regenerates 3 hit points at the\nstart of its turns.\n* Rune of Perception – The soldier has advantage\non Wisdom (Perception) checks and can see\ninvisible creatures.\n* Rune of Strength – The soldier's longsword\nattacks deal an additional 2 slashing damage and\nit has advantage on Strength-based checks and\nsaving throws.",
+      "damage": [
+        {
+          "type": "slashing",
+          "amount": 2,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Runic Weapon",
-      "text": "The soldier's longsword is imbued\nwith powerful arcane runes, causing attacks with\nthat weapon to deal an additional 4 (1d8) force\ndamage (included in the attack)."
+      "text": "The soldier's longsword is imbued\nwith powerful arcane runes, causing attacks with\nthat weapon to deal an additional 4 (1d8) force\ndamage (included in the attack).",
+      "damage": [
+        {
+          "type": "force",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Runic Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit,\nreach 5 ft., one target. Hit: 6 (1d8 + 2) slashing\ndamage, or 7 (1d10 + 2) slashing damage if used\nwith two hands, plus 4 (1d8) force damage."
+      "text": "Melee Weapon Attack: +4 to hit,\nreach 5 ft., one target. Hit: 6 (1d8 + 2) slashing\ndamage, or 7 (1d10 + 2) slashing damage if used\nwith two hands, plus 4 (1d8) force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+2",
+          "average": 7,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        },
+        {
+          "type": "force",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chainmail",
+  "senses": "passive Perception 9",
+  "condition_immunities": [
+    "charmed"
+  ]
 }

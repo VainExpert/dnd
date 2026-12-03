@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 663,
-    "formula": ""
+    "formula": "34d20 + 306"
   },
   "speed": {
+    "walk": 20,
     "swim": 60
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "30",
-    "proficiency_bonus": 9
+    "proficiency_bonus": 9,
+    "xp": 155000
   },
   "traits": [
     {
@@ -66,28 +68,240 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +19 to hit, reach 20 ft., one target. Hit: 45\n(10d6 + 10) piercing damage and 28 (8d6) poison damage."
+      "text": "Melee Weapon Attack: +19 to hit, reach 20 ft., one target. Hit: 45\n(10d6 + 10) piercing damage and 28 (8d6) poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "10d6+10",
+          "average": 45,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "8d6",
+          "average": 28,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Ram",
       "type": "special",
-      "text": "Melee Weapon Attack: +19 to hit, reach 10 ft., one target. Hit: 65\n(10d10 + 10) bludgeoning damage."
+      "text": "Melee Weapon Attack: +19 to hit, reach 10 ft., one target. Hit: 65\n(10d10 + 10) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "10d10+10",
+          "average": 65,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Tail",
       "type": "special",
-      "text": "Melee Weapon Attack: +19 to hit, reach 30 ft., one target. Hit: 37\n(6d8 + 10) bludgeoning damage."
+      "text": "Melee Weapon Attack: +19 to hit, reach 30 ft., one target. Hit: 37\n(6d8 + 10) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "6d8+10",
+          "average": 37,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Frightful Presence",
       "type": "special",
-      "text": "Each creature of the sea serpent’s choice that is\nwithin 120 feet of the sea serpent and aware of it must succeed on a DC 23\nWisdom saving throw or become frightened for 1 minute. A creature can\nrepeat the saving throw at the end of each of its turns, ending the effect on\nitself on a success. If a creature’s saving throw is successful or the effect\nends for it, the creature is immune to the sea serpent’s Frightful Presence\nfor the next 24 hours."
+      "text": "Each creature of the sea serpent’s choice that is\nwithin 120 feet of the sea serpent and aware of it must succeed on a DC 23\nWisdom saving throw or become frightened for 1 minute. A creature can\nrepeat the saving throw at the end of each of its turns, ending the effect on\nitself on a success. If a creature’s saving throw is successful or the effect\nends for it, the creature is immune to the sea serpent’s Frightful Presence\nfor the next 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 23,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Capsize",
       "type": "special",
-      "text": "If the sea serpent moves at least 30 feet straight toward\na watercraft (boat, ship, ferry, etc.) and then hits it with a ram attack on\nthe same turn, there is a chance that it will capsize. All occupants of the\nwatercraft must make Dexterity saving throw when the craft is rammed (see\nbelow). To determine if the watercraft capsizes, consult the following table:\n* ***Small*** The craft is destroyed, all on board must\nmake a successful DC 23 Dexterity saving\nthrow to avoid being stunned. On a failed\nsave, passengers each take 65 (10d10 + 10)\nbludgeoning damage, are trapped in the\nwreckage, and are stunned for 1 minute, or\nhalf as much on a successful save and are\nthrown clear of the wreckage.\n* ***Medium*** The craft must make a generic DC 20\nsaving throw to avoid being destroyed.\nIf the craft fails the save by 5 or more, it\ncapsizes and all on board must make a DC\n18 Dexterity saving throw to avoid being\npulled under with the ship.\nIf the save is successful, the ship takes\n120 (20d10 + 10) damage and those\non board must make a successful DC\n17 Dexterity saving throw. On a failed\nsave, the passenger takes 48 (7d10 + 10)\nbludgeoning damage and is knocked\nprone (or overboard if they are near the\nship’s edge), or half as much without being\nknocked prone on a success.\n* ***Large*** The craft must make a generic DC 18\nsaving throw to avoid being capsized. If it\nfails the save by 5 or more, the ship capsizes\nand all on board must make a DC 16\nDexterity saving throw to avoid being pulled\nunder with the ship.\nIf the save is successful, the ship takes 103\n(17d10 + 10) damage and those on board\nmust make a DC 14 Dexterity saving throw.\nOn a failed save, the passenger takes 37\n(5d10 + 10) bludgeoning damage and is\nknocked prone (or overboard if they are\nnear the ship’s edge), or half as much\nwithout being knocked prone on a success.\n* ***Huge*** The craft must make a generic DC 16\nsaving throw to avoid being capsized. If it\nfails the save by 5 or more, the ship capsizes\nand all on board must make a DC 15\nDexterity saving throw to avoid being pulled\nunder with the ship.\nIf the save is successful, the ship takes 81\n(13d10 + 10) damage and those on board\nmust make a DC 12 Dexterity saving throw.\nOn a failed save, the passenger takes 26\n(3d10 + 10) bludgeoning damage and is\nknocked prone (or overboard if they are\nnear the ship’s edge), or half as much\nwithout being knocked prone on a success.\n* ***Gargantuan*** The craft must make a generic DC 14\nsaving throw to avoid being capsized. If it\nfails the save by 5 or more, the ship capsizes\nand all on board must make a DC 13\nDexterity saving throw to avoid being pulled\nunder with the ship.\nIf the save is successful, the ship takes 65\n(10d10 + 10) damage and those on board\nmust make a DC 10 Dexterity saving throw.\nOn a failed save, the passenger takes 15\n(1d10 + 10) bludgeoning damage and is\nknocked prone (or overboard if they are\nnear the ship’s edge), or half as much\nwithout being knocked prone on a success."
+      "text": "If the sea serpent moves at least 30 feet straight toward\na watercraft (boat, ship, ferry, etc.) and then hits it with a ram attack on\nthe same turn, there is a chance that it will capsize. All occupants of the\nwatercraft must make Dexterity saving throw when the craft is rammed (see\nbelow). To determine if the watercraft capsizes, consult the following table:\n* ***Small*** The craft is destroyed, all on board must\nmake a successful DC 23 Dexterity saving\nthrow to avoid being stunned. On a failed\nsave, passengers each take 65 (10d10 + 10)\nbludgeoning damage, are trapped in the\nwreckage, and are stunned for 1 minute, or\nhalf as much on a successful save and are\nthrown clear of the wreckage.\n* ***Medium*** The craft must make a generic DC 20\nsaving throw to avoid being destroyed.\nIf the craft fails the save by 5 or more, it\ncapsizes and all on board must make a DC\n18 Dexterity saving throw to avoid being\npulled under with the ship.\nIf the save is successful, the ship takes\n120 (20d10 + 10) damage and those\non board must make a successful DC\n17 Dexterity saving throw. On a failed\nsave, the passenger takes 48 (7d10 + 10)\nbludgeoning damage and is knocked\nprone (or overboard if they are near the\nship’s edge), or half as much without being\nknocked prone on a success.\n* ***Large*** The craft must make a generic DC 18\nsaving throw to avoid being capsized. If it\nfails the save by 5 or more, the ship capsizes\nand all on board must make a DC 16\nDexterity saving throw to avoid being pulled\nunder with the ship.\nIf the save is successful, the ship takes 103\n(17d10 + 10) damage and those on board\nmust make a DC 14 Dexterity saving throw.\nOn a failed save, the passenger takes 37\n(5d10 + 10) bludgeoning damage and is\nknocked prone (or overboard if they are\nnear the ship’s edge), or half as much\nwithout being knocked prone on a success.\n* ***Huge*** The craft must make a generic DC 16\nsaving throw to avoid being capsized. If it\nfails the save by 5 or more, the ship capsizes\nand all on board must make a DC 15\nDexterity saving throw to avoid being pulled\nunder with the ship.\nIf the save is successful, the ship takes 81\n(13d10 + 10) damage and those on board\nmust make a DC 12 Dexterity saving throw.\nOn a failed save, the passenger takes 26\n(3d10 + 10) bludgeoning damage and is\nknocked prone (or overboard if they are\nnear the ship’s edge), or half as much\nwithout being knocked prone on a success.\n* ***Gargantuan*** The craft must make a generic DC 14\nsaving throw to avoid being capsized. If it\nfails the save by 5 or more, the ship capsizes\nand all on board must make a DC 13\nDexterity saving throw to avoid being pulled\nunder with the ship.\nIf the save is successful, the ship takes 65\n(10d10 + 10) damage and those on board\nmust make a DC 10 Dexterity saving throw.\nOn a failed save, the passenger takes 15\n(1d10 + 10) bludgeoning damage and is\nknocked prone (or overboard if they are\nnear the ship’s edge), or half as much\nwithout being knocked prone on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 18,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 17,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 15,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 12,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "10d10+10",
+          "average": 65,
+          "timing": "successful-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "varies",
+          "dice": "20d10+10",
+          "average": 120,
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "7d10+10",
+          "average": 48,
+          "timing": "successful-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "varies",
+          "dice": "17d10+10",
+          "average": 103,
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "5d10+10",
+          "average": 37,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "varies",
+          "dice": "13d10+10",
+          "average": 81,
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "3d10+10",
+          "average": 26,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "varies",
+          "dice": "10d10+10",
+          "average": 65,
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d10+10",
+          "average": 15,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +19 Dex +9, Con +18, Wis +12",
+  "senses": "blindsight 120 ft., darkvision 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "cold, poison; bludgeoning, piercing, and slashing from nonmagical weapons."
+  ],
+  "condition_immunities": [
+    "frightened, paralyzed, poisoned, restrained"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The sea serpent makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The sea serpent makes a tail attack."
+    },
+    {
+      "name": "Breach (Costs 3 Actions)",
+      "text": "The sea serpent dives deep below the surface\nof the water then swims rapidly upward, propelling itself out of the water,\noften clearing the surface, before violently slamming into the surface with\ngreat force. Each creature within 60 feet of the sea serpent must succeed\non a DC 23 Dexterity saving or take 27 (5d10) bludgeoning damage and\nbe knocked prone.",
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "5d10",
+          "average": 27,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "legendary_actions_intro": "The sea serpent can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action can be used at a time and only at the end\nof another creature’s turn. The sea serpent regains spent legendary actions\nat the start of its turn."
 }

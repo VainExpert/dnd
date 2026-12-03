@@ -1,5 +1,9 @@
 {
   "name": "Displacer Beast",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 98,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,17 @@
   },
   "alignment": "lawful evil",
   "ac": 13,
-  "hp": {
-    "average": 85,
-    "formula": ""
+  "initiative": {
+    "bonus": 4,
+    "score": 14
   },
-  "speed": {},
+  "hp": {
+    "average": 76,
+    "formula": "9d10 + 27"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 15,
@@ -26,7 +36,10 @@
     "cha": 8
   },
   "skills": {},
-  "languages": [],
+  "languages": [
+    "understands Sylvan but can't speak"
+  ],
+  "senses": "Darkvision 60 ft.; Passive Perception 11",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -35,24 +48,64 @@
   "traits": [
     {
       "name": "Avoidance",
-      "text": "If the displacer beast is subjected to an effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails ."
+      "text": "If the displacer beast is subjected to an effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the save and half damage if it fails. It can't use this trait if it has the Incapacitated condition."
     },
     {
       "name": "Displacement",
-      "text": "The displacer beast projects a magical illusion that makes it appear to be standing near its actual location, causing attack rolls against it to have disadvantage. If it is hit by an attack, this trait is disrupted until the end of its next turn. This trait is also disrupted while the displacer beast is incapacitated or has a speed of 0."
+      "text": "Attack rolls against the displacer beast have Disadvantage, since it projects an illusion that makes it appear to be near its actual location. This trait is suppressed while the displacer beast has the Incapacitated condition."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The displacer beast makes two attacks with its tentacles."
+      "text": "The displacer beast makes one Rend attack and one Tentacle attack."
+    },
+    {
+      "name": "Rend",
+      "text": "Melee Attack Roll: +6, reach 5 feet. Hit: 9 (1d10 + 4) Slashing damage. If target is a Large or smaller creature, it has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Tentacle",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage plus 3 (1d6) piercing damage."
+      "text": "Melee Attack Roll: +6, reach 10 feet. Hit: 11 (2d6 + 4) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest"
+  ]
 }

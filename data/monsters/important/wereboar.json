@@ -1,22 +1,34 @@
 {
   "name": "Wereboar",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 325,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "monstrosity",
     "tags": [
+      "small",
       "medium",
-      "humanoid",
+      "monstrosity",
       "cr4",
-      "monster-manual"
+      "monster-manual",
+      "lycanthrope"
     ]
   },
-  "alignment": "shapechanger)",
-  "ac": 10,
-  "hp": {
-    "average": 78,
-    "formula": ""
+  "alignment": "neutral evil",
+  "ac": 15,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 97,
+    "formula": "15d8 + 30"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 10,
@@ -31,40 +43,117 @@
   "languages": [
     "Common (can't speak in boar form)"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Shapechanger",
-      "text": "The wereboar can use its action to polymorph into a boar-humanoid hybrid or into a boar, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
-    },
-    {
-      "name": "Charge (Boar or Hybrid Form Only)",
-      "text": "If the wereboar moves at least 15 feet straight toward a target and then hits it with its tusks on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
-    },
-    {
-      "name": "Relentless (Recharges after a Short or Long Rest)",
-      "text": "If the wereboar takes 14 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Multiattack (Humanoid or Hybrid Form Only)",
-      "type": "special",
-      "text": "The wereboar makes two attacks, only one of which can be with its tusks."
+      "name": "Multiattack",
+      "text": "The wereboar makes two attacks, using Javelin or Tusk in any combination. It can replace one attack with a Gore attack."
     },
     {
-      "name": "Maul (Humanoid or Hybrid Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage."
+      "name": "Gore (Boar or Hybrid Form Only)",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Wereboar under the DM's control and has 10 Hit Points. Success: The target is immune to this wereboar's curse for 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+3",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Tusks (Boar or Hybrid Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage. If the target is a humanoid, it must succeed on a DC 12 Constitution saving throw or be cursed with wereboar lycanthropy."
+      "name": "Javelin (Humanoid or Hybrid Form Only)",
+      "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 30/120 ft. Hit: 13 (3d6 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d6+3",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Tusk (Boar or Hybrid Form Only)",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Piercing damage. If the target is a Medium or smaller creature and the wereboar moved 20+ feet straight toward it immediately before the hit, the target takes an extra 7 (2d6) Piercing damage and has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "speed_note": "Walk 40 ft. (boar form only)",
+  "bonus_actions": [
+    {
+      "name": "Shape-Shift",
+      "text": "The wereboar shape-shifts into a Medium boar-humanoid hybrid or a Small boar, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed."
+    }
+  ],
+  "gear": [
+    "Javelin ×6"
+  ],
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Hill"
+  ],
+  "treasure": [
+    "Individual"
+  ]
 }

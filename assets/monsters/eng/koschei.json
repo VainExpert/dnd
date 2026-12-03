@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 135,
-    "formula": ""
+    "formula": "18d8 + 54"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 22,
     "dex": 12,
@@ -85,5 +87,35 @@
       "text": "Melee Spell Attack: +11 to hit, reach 5 ft., one target. Hit: 20 (4d6 + 6) necrotic damage. The target must succeed on a DC 19 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken from this attack, and Koschei regains an equal number of hit points. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Wis +7, Cha +11",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "necrotic; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened"
+  ],
+  "damage_resistances": [
+    "cold, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Koschei can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. Koschei regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Attack",
+      "text": "Koschei makes one attack with his longsword."
+    },
+    {
+      "name": "Teleport",
+      "text": "Koschei teleports to an unoccupied space he can see within 40 feet."
+    },
+    {
+      "name": "Drain (2 actions)",
+      "text": "Koschei makes one attack with Drain Life."
+    }
+  ]
 }

@@ -9,8 +9,8 @@ function privatePayloads(sourceRoot) {
     if (typeof value === "string") {
       // The tracked cursed items intentionally repeat their public introduction.
       // The curse suffix is the private payload, not that shared introduction.
-      const curse = value.match(/(?:^|\n)(Fluch:[\s\S]*)/i)?.[1];
-      for (const text of [value, ...(curse ? [curse] : value.split(/\r?\n/))]) {
+      const curse = value.match(/(?:^|\n)[ \t]*((?:Fluch:|Curse[.:])[\s\S]*)/i)?.[1];
+      for (const text of [value, ...(curse ? [curse, ...curse.split(/\r?\n/)] : value.split(/\r?\n/))]) {
         if (text.trim().length >= 40) payloads.add(text.trim());
       }
     } else if (value && typeof value === "object") Object.values(value).forEach(collect);

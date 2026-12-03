@@ -1,5 +1,9 @@
 {
   "name": "Satyr",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 268,
   "size": "Medium",
   "type": {
     "type": "fey",
@@ -11,12 +15,18 @@
     ]
   },
   "alignment": "chaotic neutral",
-  "ac": 14,
+  "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 31,
-    "formula": ""
+    "formula": "7d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 12,
     "dex": 16,
@@ -35,6 +45,7 @@
     "Elvish",
     "Sylvan"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -43,30 +54,59 @@
   "traits": [
     {
       "name": "Magic Resistance",
-      "text": "The satyr has advantage on saving throws against spells and other magical effects."
+      "text": "The satyr has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Ram",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) bludgeoning damage."
+      "name": "Hooves",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the satyr pushes the target up to 10 feet straight away from itself.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Shortsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1 d6 + 3) piercing damage."
-    },
-    {
-      "name": "Shortbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
-    },
-    {
-      "name": "Variant: Panpipes",
-      "type": "special",
-      "text": "Gentle Lullaby. The creature falls asleep and is unconscious for 1 minute. The effect ends if the creature takes damage or if someone takes an action to shake the creature awake."
+      "name": "Mockery",
+      "text": "Wisdom Saving Throw: DC 12, one creature the satyr can see within 90 feet. Failure: 5 (1d6 + 2) Psychic damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Planar, Feywild"
+  ],
+  "treasure": [
+    "Implements"
+  ]
 }

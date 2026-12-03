@@ -1,5 +1,9 @@
 {
   "name": "Pixie",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 244,
   "size": "Tiny",
   "type": {
     "type": "fey",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral good",
   "ac": 15,
+  "initiative": {
+    "bonus": 5,
+    "score": 15
+  },
   "hp": {
-    "average": 1,
-    "formula": ""
+    "average": 9,
+    "formula": "6d4 - 6"
   },
   "speed": {
+    "walk": 10,
     "fly": 30
   },
   "abilities": {
@@ -34,6 +43,7 @@
   "languages": [
     "Sylvan"
   ],
+  "senses": "Passive Perception 14",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -42,19 +52,49 @@
   "traits": [
     {
       "name": "Magic Resistance",
-      "text": "The pixie has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The pixie's innate spellcasting ability is Charisma (spell save DC 12). It can innately cast the following spells, requiring only its pixie dust as a component:\n\n* At will: <i>druidcraft</i>\n\n* 1/day each: <i>confusion, dancing lights, detect evil and good, detect thoughts, dispel magic, entangle, fly, phantasmal force, polymorph, sleep</i>"
+      "text": "The pixie has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Superior Invisibility",
-      "type": "special",
-      "text": "The pixie magically turns invisible until its concentration ends (as if concentrating on a spell). Any equipment the pixie wears or carries is invisible with it."
+      "name": "Faerie Dust",
+      "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 60 ft. Hit: 1 Radiant damage, and the target has the Charmed or Poisoned condition (pixie's choice) until the start of the pixie's next turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "radiant",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The pixie casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 12):\n\nAt Will: Dancing Lights, Druidcraft, Invisibility (self only)\n\n1/Day Each: Detect Thoughts, Fly, Sleep",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Planar, Feywild"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

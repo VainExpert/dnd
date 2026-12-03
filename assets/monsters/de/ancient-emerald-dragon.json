@@ -1,6 +1,6 @@
 {
-  "name": "Der uralte Smaragddrache",
-  "size": "Gigantisch",
+  "name": "Ancient Emerald Dragon",
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "strongholds-and-followers"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 22,
   "hp": {
     "average": 252,
-    "formula": ""
+    "formula": "24d20"
   },
   "speed": {
+    "walk": 40,
     "fly": 80,
     "swim": 40
   },
@@ -37,43 +38,84 @@
   "languages": [
     "Common",
     "Draconic",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "21",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 33000
   },
   "traits": [
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache\neinen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If the dragon fails\na saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Störungsaura",
-      "text": "Feinde im Inneren30 feetmüssen\nin jeder Runde einenDC 22Intelligenz-Rettungswurf\nausführen, um Zauber aufrechtzuerhalten, die Konzentration erfordern."
+      "name": "Interference Aura",
+      "text": "Enemies within 30 feet must\nmake a DC 22 Intelligence saving throw every\nround to maintain spells that require concentration."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache führt drei Angriffe aus: einen\nmit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon makes three attacks: one\nwith its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 zum Treffen, Reichweite:4,5 m .,\nein Ziel. Treffer: 16 (2d10 + 5) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +12 to hit, reach 15 ft.,\none target. Hit: 16 (2d10 + 5) piercing damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 zum Treffen, Reichweite:3 m .,\nein Ziel. Treffer: 12 (2d6 + 5) Schnittschaden."
+      "text": "Melee Weapon Attack: +12 to hit, reach 10 ft.,\none target. Hit: 12 (2d6 + 5) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 zum Treffen; Reichweite20 ft: .,\nein Ziel. Treffer: 14 (2d8 + 5) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +12 to hit; reach 20 ft.,\none target. Hit: 14 (2d8 + 5) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +14, Int +14, Wis +10, Cha +13",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 27",
+  "damage_immunities": [
+    "fire, lightning"
+  ],
+  "damage_resistances": [
+    "bludgeoning, slashing, and piercing from nonmagical attacks"
+  ],
+  "damage_vulnerabilities": [
+    "psychic"
+  ],
+  "speed_note": "40 ft., fly 80 ft. (hover), swim 40 ft.",
+  "psionics": [
+    {
+      "name": "Charges",
+      "text": "24 | ***Recharge:*** 1d10 | ***Fracture:*** 27"
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception)\nCheck."
+    },
+    {
+      "name": "Psionics",
+      "text": "The dragon uses a psionic ability."
+    },
+    {
+      "name": "Psionic Shift (Costs 2 Actions)",
+      "text": "The dragon\nreleases a wave of telekinetic energy from its mind.\nEvery creature within 15 feet must make a DC 24\nIntelligence saving throw or take 14 (2d6 + 7) force\ndamage and be knocked prone. The dragon then\ncan move up to half its movement speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing\nfrom the options below. Only one legendary action\noption can be used at a time and only at the end of\nanother creature’s turn. The dragon regains spent\nlegendary actions at the start of its turn.",
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the\ndragon takes a lair action to cause one of the\nfollowing effects. The dragon can’t use the same\neffect two rounds in a row.\n\n* The dragon summons a water elemental.\n\n* The dragon casts control water (save DC 22).\nIt does not require concentration to maintain.\n\n* The dragon casts thunderwave with DC 22.\nThe area is a 30-foot cube, and the damage\nis 4d8.",
+  "regional_effects_intro": "Intelligent creatures who sleep within 12 miles of an\nemerald dragon’s lair dream of unending depths,\ntidal waves, starfish and crustaceans, or a calm sea\nunder solid white sky with constellations under\nthe waters.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-emerald-dragon",
+  "aliases": [
+    "Der uralte Smaragddrache"
+  ]
 }

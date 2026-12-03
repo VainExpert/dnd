@@ -1,0 +1,193 @@
+{
+  "id": "great-old-one-patron-warlock-warcraft",
+  "type": "subclass",
+  "name": "Great Old One Patron (Warlock, Warcraft)",
+  "original_name": "Great Old One Patron",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/warlock:great-old-one-patron",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/warlock:great-old-one-patron",
+    "https://5e.tools/data/class/class-warlock.json"
+  ],
+  "source_page": 63,
+  "summary": "Warlock specialization using the Great Old One Patron feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Warlock specialization using the Great Old One Patron feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Great Old One Patron"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Great Old One Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Awakened Mind"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Psychic Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Clairvoyant Combatant"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Eldritch Hex"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Thought Shield"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Create Thrall"
+    }
+  ],
+  "class": "Warlock (Warcraft)",
+  "class_id": "hexenmeister-warcraft",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Great Old One Patron",
+        "Great Old One Spells",
+        "Awakened Mind",
+        "Psychic Spells"
+      ],
+      "feature_details": [
+        {
+          "name": "Great Old One Patron"
+        },
+        {
+          "name": "Great Old One Spells",
+          "spells": [
+            "detect thoughts",
+            "dissonant whispers",
+            "phantasmal force",
+            "tasha's hideous laughter",
+            "clairvoyance",
+            "hunger of hadar",
+            "confusion",
+            "summon aberration",
+            "modify memory",
+            "telekinesis"
+          ]
+        },
+        {
+          "name": "Awakened Mind"
+        },
+        {
+          "name": "Psychic Spells"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Clairvoyant Combatant"
+      ],
+      "feature_details": [
+        {
+          "name": "Clairvoyant Combatant",
+          "saving_throw_abilities": [
+            "wis"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Eldritch Hex",
+        "Thought Shield"
+      ],
+      "feature_details": [
+        {
+          "name": "Eldritch Hex",
+          "spells": [
+            "hex"
+          ]
+        },
+        {
+          "name": "Thought Shield"
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Create Thrall"
+      ],
+      "feature_details": [
+        {
+          "name": "Create Thrall",
+          "spells": [
+            "summon aberration",
+            "hex"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "detect thoughts",
+          "dissonant whispers",
+          "phantasmal force",
+          "tasha's hideous laughter"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "clairvoyance",
+          "hunger of hadar"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "spells": [
+          "confusion",
+          "summon aberration"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "modify memory",
+          "telekinesis"
+        ]
+      },
+      {
+        "method": "innate",
+        "level": 10,
+        "spells": [
+          "hex"
+        ]
+      }
+    ]
+  }
+}

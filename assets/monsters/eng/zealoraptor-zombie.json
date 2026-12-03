@@ -14,9 +14,11 @@
   "ac": 11,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d10 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 16,
     "dex": 10,
@@ -61,5 +63,13 @@
       "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 8 (1d10 + 3) slashing damage, and if\nthe target is a creature it must succeed on a DC 12\nConstitution saving throw or contract Sewer Plague\n(see \"Diseases\" in chapter 8 of the Dungeon\nMaster’s Guide)."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

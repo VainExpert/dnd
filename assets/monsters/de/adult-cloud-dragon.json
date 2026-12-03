@@ -1,6 +1,6 @@
 {
-  "name": "Erwachsener Wolkendrache",
-  "size": "Riesig",
+  "name": "Adult Cloud Dragon",
+  "size": "Huge",
   "type": {
     "type": "dragon",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 195,
-    "formula": ""
+    "formula": "17d12 + 85"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -44,54 +45,80 @@
   ],
   "challenge": {
     "cr": "15",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 13000
   },
   "traits": [
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt,\nkann er sich stattdessen für einen Erfolg entscheiden."
+      "name": "Legendary Resistance (3/day)",
+      "text": "If the dragon fails a saving throw,\nit can choose to succeed instead."
     },
     {
       "name": "Windborn",
-      "text": "Der Drache kann weder durch\nmagische noch durch nichtmagische Winde jeglicher Art bewegt oder zu Boden geworfen werden."
+      "text": "The dragon cannot be moved or knocked prone by\nmagical or nonmagical winds of any kind."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache setzt seine „Furchteinflößende Präsenz“ ein und führt drei\nAngriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon uses its Frightful Presence and makes three\nattacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite20 ft: , ein Ziel. Treffer: 17\n(2d10 + 6) Durchdringungsschaden plus 10 (3d6) Kälteschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 20 ft., one target. Hit: 17\n(2d10 + 6) piercing damage plus 10 (3d6) cold damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite10 ft: ., ein Ziel. Treffer: 20\n(4d6 + 6) Schnittschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 20\n(4d6 + 6) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 zum Treffen, Reichweite:6 m ., ein Ziel. Treffer: 15\n(2d8 + 6) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 20 ft., one target. Hit: 15\n(2d8 + 6) bludgeoning damage."
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jede Kreatur nach Wahl des Drachen, die sich in\n120 feetseiner Nähe befindet und ihn wahrnimmt, muss einenDC 16  Weisheits-\nRettungswurf bestehen oder wird für 1 Minute verängstigt. Eine Kreatur kann den\nRettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt auf sich selbst bei\nErfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für\nsie endet, ist die Kreatur für die nächsten\n24 Stunden immun gegen die Furchterregende Präsenz des Drachen."
+      "text": "Each creature of the dragon’s choice that is within\n120 feet of the dragon and aware of it must succeed on a DC 16 Wisdom\nsaving throw or become frightened for 1 minute. A creature can repeat the\nsaving throw at the end of each of its turns, ending the effect on itself on\na success. If a creature’s saving throw is successful or the effect ends for\nit, the creature is immune to the dragon’s Frightful Presence for the next\n24 hours."
     },
     {
-      "name": "Atemwaffen (Aufladezeit 5–6)",
+      "name": "Breath Weapons (Recharge 5–6)",
       "type": "special",
-      "text": "Der Drache setzt eine der folgenden\nAtemwaffen ein.\n\n* Wolkenatem. Der Drache stößt einen eisigen Luftstrom in Form eines 60-Fuß-Kegels aus, der\nsich um Ecken herum ausbreitet. Jede Kreatur in diesem Bereich muss einenDC 19\nKonstitutions-Rettungswurf durchführen und erleidet bei einem misslungenen\nRettungswurf 54 (12d8\n) Kälteschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens.\n\n* Windatem. Der Drache haucht orkanartige Winde in einer 60 Fuß\nlangen Linie aus, die 10 Fuß breit ist. Kreaturen in diesem Bereich müssen einenDC 19\nStärke-Rettungswurf durchführen und erleiden bei einem misslungenen\nRettungswurf 36 (8d8\n) Bludgeoning-Schaden und werden  direkt vom Drachen60 feet\nweg gestoßen.\nBei einem erfolgreichen Rettungswurf erleidet die Kreatur nur den halben Schaden und wird\nnicht weggeschleudert. Eine Kreatur, die weggeschleudert wird und auf eine feste Oberfläche trifft, erleidet\n1d6\nSchlagschaden pro10 feet\nzurückgelegter. Nichtmagische Flammen werden\nvollständig gelöscht, und magische Flammen, die durch einen Zauber der 4.\nStufe oder niedriger erzeugt wurden, werden sofort gebannt."
+      "text": "The dragon uses one of the following\nbreath weapons.\n\n* <i>Cloud Breath.</i> The dragon exhales an icy blast in a 60-foot cone that\nspreads around corners. Each creature in that area must make a DC 19\nConstitution saving throw, taking 54 (12d8) cold damage on a failed\nsaving throw, or half as much damage on a successful one.\n\n* <i>Wind Breath.</i> The dragon exhales gale-force winds in a 60-foot\nline that is 10-feet wide. Creatures in this area must make a DC 19\nStrength saving throw, taking 36 (8d8) bludgeoning damage on a failed\nsaving throw and are pushed 60 feet directly away from the dragon.\nOn a successful saving throw, the creature takes half damage and is\nnot pushed. A creature who is pushed and strikes a solid surface takes\n1d6 bludgeoning damage per 10 feet traveled. Nonmagical flames are\ncompletely extinguished, and magical flames created by a spell of 4th\nlevel or lower are immediately dispelled."
     },
     {
-      "name": "Cloud-Formular",
+      "name": "Cloud Form",
       "type": "special",
-      "text": "Der Wolkendrache verwandelt sich in eine riesige Nebelwolke\noder zurück in seine wahre Gestalt. In seiner Nebelgestalt kann der Drache keine\nAktionen ausführen, nicht sprechen und keine Gegenstände manipulieren. Er ist schwerelos, hat eine\nFluggeschwindigkeit von 6 m, kann schweben und den Raum einer feindlichen Kreatur\nbetreten und dort verweilen. Außerdem kann der Nebel, sofern Luft durch einen Raum strömen kann,\ndies tun, ohne sich zusammenzudrücken, und er kann nicht durch Wasser dringen. Er\nerhält Vorteil bei Rettungswürfen auf Stärke, Geschicklichkeit und Konstitution,\nist immun gegen jeglichen nichtmagischen Schaden und profitiert weiterhin von seiner\nEigenschaft „Windgeboren“."
+      "text": "The cloud dragon polymorphs into a Huge cloud of\nmist, or back into its true form. While in mist form, the dragon can’t\ntake any actions, speak, or manipulate objects. It is weightless, has a\nflying speed of 20 feet, can hover, and can enter a hostile creature’s\nspace and stop there. In addition, if air can pass through a space, the\nmist can do so without squeezing, and it can’t pass through water. It\nhas advantage on Strength, Dexterity, and Constitution saving throws,\nit is immune to all nonmagical damage, and still benefits from its\nWindborn feature."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +10, Wis +7, Cha +8",
+  "senses": "blindsight 120 ft., darkvision 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "cold, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 19 Dexterity\nsaving throw or take 13 (2d6 + 6) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/adult-cloud-dragon",
+  "aliases": [
+    "Erwachsener Wolkendrache"
+  ]
 }

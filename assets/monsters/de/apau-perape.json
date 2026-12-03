@@ -1,6 +1,6 @@
 {
-  "name": "Der Weg des Ohrs",
-  "size": "Groß",
+  "name": "Apau Perape",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 16,
   "hp": {
     "average": 95,
-    "formula": ""
+    "formula": "10d10 + 40"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -35,7 +36,7 @@
   "languages": [
     "Ape",
     "Infernal",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "6",
@@ -44,39 +45,58 @@
   },
   "traits": [
     {
-      "name": "Krankheitserregender Ichor",
-      "text": "Jedes Mal, wenn der Apau Perape Stich- oder Hiebschaden erleidet, spritzt ätzendes Blut aus der Wunde in Richtung des Angreifers. Dieser Spritzer bildet eine Linie10 feetvon  Länge und5 feet  Breite. Die erste Kreatur in dieser Linie muss einen erfolgreichenDC 15  Konstitutions-Rettungswurf gegen Krankheit bestehen oder wird mit Mechuitis Ichor-Krankheit infiziert. Die Kreatur ist vergiftet, bis die Krankheit geheilt ist. Alle 24 Stunden muss das Ziel den Konstitutions-Rettungswurf wiederholen oder seine maximalen Trefferpunkte um 5 verringern (2d4). Bei einem Erfolg ist die Krankheit geheilt. Das Ziel stirbt, wenn die Krankheit seine maximalen Trefferpunkte auf 0 reduziert. Diese Verringerung der maximalen Trefferpunkte des Ziels hält an, bis die Krankheit geheilt ist."
+      "name": "Diseased Ichor",
+      "text": "Every time the apau perape takes piercing or slashing damage, a spray of caustic blood spurts from the wound toward the attacker. This spray forms a line 10 feet long and 5 feet wide. The first creature in the line must make a successful DC 15 Constitution saving throw against disease or be infected by Mechuiti's Ichor disease. The creature is poisoned until the disease is cured. Every 24 hours that elapse, the target must repeat the Constitution saving throw or reduce its hit point maximum by 5 (2d4). The disease is cured on a success. The target dies if the disease reduces its hit point maximum to 0. This reduction to the target's hit point maximum lasts until the disease is cured."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Der Apau Perape ist ein geborener Zauberwirker. Seine Zauberwirksamkeit basiert auf Charisma (ZauberrettungswurfDC 13). Der Apau Perape kann von Natur aus die folgenden Zauber wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\n* Je 1/Tag: Angst, Feuerwand"
+      "name": "Innate Spellcasting",
+      "text": "The apau perape is an innate spellcaster. Its spellcasting ability is Charisma (spell save DC 13). The apau perape can innately cast the following spells, requiring no material components:\n\n* 1/day each: <i>fear, wall of fire</i>"
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Apau Perape hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The apau perape has advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Apau Perape führt einen Bissangriff und zwei Klauenangriffe aus."
+      "text": "The apau perape makes one bite attack and two claw attacks."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite5 ft: ., eine Kreatur. Treffer: 12 (2d6 + 5) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one creature. Hit: 12 (2d6 + 5) piercing damage."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d8 + 5) Schnittschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage."
     },
     {
-      "name": "Variante: Dämonenbeschwörung",
+      "name": "Variant: Demon Summoning",
       "type": "special",
-      "text": "Einige Apau Perapes verfügen über eine Aktionsoption, mit der sie andere Dämonen beschwören können.\n\nDämon beschwören (1/Tag): Der Apau Perape wählt aus, was er beschwören möchte, und unternimmt einen magischen Beschwörungsversuch.\n\nDer Apau Perape hat eine Chance von 50 Prozent, einen Apau Perape oder einen Riesenaffen zu beschwören."
+      "text": "Some apau perapes have an action option that allows them to summon other demons.\n\nSummon Demon (1/Day): The apau perape chooses what to summon and attempts a magical summoning\n\nThe apau perape has a 50 percent chance of summoning one apau perape or one giant ape."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +7, Wis +4",
+  "senses": "darkvision 120 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "fire, lightning, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/apau-perape",
+  "aliases": [
+    "Der Weg des Ohrs"
+  ]
 }

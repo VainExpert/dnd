@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 84,
-    "formula": ""
+    "formula": "13d4 + 52"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
@@ -50,5 +51,18 @@
       "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: The target must succeed on a DC 14 Charisma saving throw or become dominated by the spark, as the dominate person spell. The spark instantly enters the target's space and merges into the target's physical form. While inhabiting a creature, a spark takes no damage from physical attacks. The target creature receives a +4 bonus to its Dexterity and Charisma scores while it's inhabited. The speech and actions of an inhabited creature are noticeably jerky and erratic to any creature with passive Perception 14 or higher. Each time the spark uses innate spellcasting, the host can attempt another DC 14 Charisma saving throw. A successful save expels the spark, which appears in an unoccupied space within 5 feet of the former host. The inhabiting spark slowly burns out its host's nervous system. The inhabited creature must make a successful DC 15 Constitution saving throw at the end of each 24 hour-period or take 2d6 lightning damage and have its maximum hit points reduced by the same amount. The creature dies if this damage reduces its hit point maximum to 0. The reduction lasts until the inhabited creature completes a long rest after the spark is expelled."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "lightning"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "acid, fire, force, thunder; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "10 ft., fly 60 ft. (hover)"
 }

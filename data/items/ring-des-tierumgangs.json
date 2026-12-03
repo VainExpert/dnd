@@ -1,24 +1,24 @@
 {
   "id": "ring-des-tierumgangs",
   "type": "item",
-  "name": "Ring des Tierumgangs",
+  "name": "Ring of Animal Influence",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Juwelier",
-    "Reittierhändler"
+    "Jeweler",
+    "Mount Dealer"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "ring",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "ring",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -26,7 +26,7 @@
   },
   "price": {
     "amount": 450,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -46,17 +46,40 @@
     "tierfreundschaft"
   ],
   "effects": [],
-  "text": "Dieser Ring hat drei Ladungen und erhält täglich im Morgengrauen 1W3 verbrauchte Ladungen zurück. Wenn du diesen Ring trägst, kannst du als Aktion eine seiner Ladungen verbrauchen, um einen der folgenden Zauber zu wirken: Furcht (Rettungswurf-SG 13), nur Tiere mit einem INT-Wert von maximal 3 können als Ziel bestimmt werden Mit Tieren sprechen Tierfreundschaft (Rettungswurf-SG 13)",
+  "text": "This ring has 3 charges, and it regains 1d3 expended charges daily at dawn. While wearing the ring, you can expend 1 charge to cast one of the following spells (save DC 13) from it:\n\n- Animal Friendship\n- Fear (affects Beasts only)\n- Speak with Animals",
   "tags": [
-    "magisch",
     "ring",
-    "schmuck",
-    "zauber",
-    "tiere",
-    "ladungen",
-    "aktion",
-    "furcht",
-    "tierfreundschaft",
-    "mit tieren sprechen"
+    "equippable",
+    "slot-ring",
+    "consumable",
+    "magic",
+    "jewelry",
+    "Magic",
+    "Animals",
+    "Loads",
+    "action",
+    "fear",
+    "animal friendship",
+    "speak with animals"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 292,
+  "aliases": [
+    "Ring des Tierumgangs"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "spell_name": "one of the following spells",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-ring",
+    "consumable"
   ]
 }

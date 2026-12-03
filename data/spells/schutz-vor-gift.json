@@ -1,20 +1,67 @@
 {
   "id": "schutz-vor-gift",
-  "name": "Schutz vor Gift",
+  "name": "Protection from Poison",
   "level": 2,
-  "school": "Bannmagie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G",
-  "duration": "1 h",
+  "school": "Abjuration",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Kleriker",
-    "Druide",
+    "Cleric",
+    "Druid",
     "Paladin",
-    "Waldläufer"
+    "Ranger"
   ],
-  "text": "Du berührst eine Kreatur.\nIst es vergiftet, neutralisierst du das Gift, bei mehreren ein bekanntes oder ein zufälliges.\nFür die Wirkungsdauer ist das Ziel bei Rettungswürfen gegen Gift im Vorteil und gegen Giftschaden resistent."
+  "text": "You touch a creature and end the Poisoned condition on it. For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 310,
+  "aliases": [
+    "Schutz vor Gift"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "poisoned",
+      "operation": "remove",
+      "text": "You touch a creature and end the Poisoned condition on it.",
+      "inferred_from_text": true
+    },
+    {
+      "kind": "condition",
+      "condition": "poisoned",
+      "operation": "remove",
+      "text": "For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.",
+      "inferred_from_text": true
+    },
+    {
+      "kind": "damage-defense",
+      "operation": "resistance",
+      "damage_type": "poison",
+      "text": "For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "condition",
+    "condition-poisoned",
+    "damage-defense"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "condition",
+    "condition-poisoned",
+    "damage-defense"
+  ]
 }

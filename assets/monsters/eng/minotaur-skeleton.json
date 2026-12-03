@@ -1,5 +1,9 @@
 {
   "name": "Minotaur Skeleton",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 283,
   "size": "Large",
   "type": {
     "type": "undead",
@@ -12,11 +16,17 @@
   },
   "alignment": "lawful evil",
   "ac": 12,
-  "hp": {
-    "average": 67,
-    "formula": ""
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 45,
+    "formula": "6d10 + 12"
+  },
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 11,
@@ -29,28 +39,36 @@
   "languages": [
     "understands Abyssal but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Charge",
-      "text": "If the skeleton moves at least 10 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be pushed up to 10 feet away and knocked prone."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Greataxe",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) slashing damage."
+      "name": "Gore",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 11 (2d6 + 4) Piercing damage. If the target is a Large or smaller creature and the skeleton moved 20+ feet straight toward it immediately before the hit, the target takes an extra 9 (2d8) Piercing damage and has the Prone condition."
     },
     {
-      "name": "Gore",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 15 (2d10 + 4) Bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "damage_vulnerabilities": [
+    "bludgeoning"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Shadowfell",
+    "Underdark",
+    "Urban"
+  ]
 }

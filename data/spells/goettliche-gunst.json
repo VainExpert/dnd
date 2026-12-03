@@ -1,16 +1,46 @@
 {
   "id": "goettliche-gunst",
-  "name": "Göttliche Gunst",
+  "name": "Divine Favor",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Selbst",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
-  "concentration": true,
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action",
+  "range": "Self",
+  "components": "V, S",
+  "duration": "1 minute",
+  "concentration": false,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "Deine Waffen richten zusätzlich 1W4 Strahlenschaden für die Wirkungsdauer des Zaubers an."
+  "text": "Until the spell ends, your attacks with weapons deal an extra 1d4 Radiant damage on a hit.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 265,
+  "aliases": [
+    "Göttliche Gunst"
+  ],
+  "damage": [
+    {
+      "type": "radiant",
+      "dice": "1d4",
+      "text": "Until the spell ends, your attacks with weapons deal an extra 1d4 Radiant damage on a hit.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "damage",
+    "damage-radiant"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "damage",
+    "damage-radiant"
+  ]
 }

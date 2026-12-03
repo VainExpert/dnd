@@ -1,24 +1,24 @@
 {
   "id": "ritterruestung",
   "type": "item",
-  "name": "Ritterrüstung",
+  "name": "Plate Armor",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Schneider"
+    "Tailor"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "armor",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 32.5,
@@ -26,14 +26,14 @@
   },
   "price": {
     "amount": 1500,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": {
     "base": 18,
     "dex_bonus": false,
     "stealth_disadvantage": true,
-    "type": "schwer",
+    "type": "heavy",
     "str_requirement": 15
   },
   "charges": {
@@ -48,15 +48,30 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese schwere Rüstung besteht aus mehreren miteinander verbundenen Metallplatten, die den Körper des Trägers vollständig bedecken. Sie bietet einen hervorragenden Schutz gegen Angriffe, ist jedoch schwer und unhandlich. Das Tragen dieser Rüstung erfordert eine beträchtliche Stärke, um sich effektiv bewegen zu können.",
+  "text": "This heavy armor consists of several interconnected metal plates that completely cover the body of the wearer, provides excellent protection against attack, but is heavy and unwieldy, and wearing this armor requires considerable strength to move effectively.",
   "tags": [
-    "abenteuer",
-    "rüstung",
-    "abwehr",
-    "schwer",
-    "heimlichkeit_nachteil",
-    "teuer",
-    "selten",
-    "schmied"
+    "armor",
+    "equippable",
+    "slot-armor",
+    "armor-heavy",
+    "adventuring",
+    "defense",
+    "heavy",
+    "stealth disadvantage",
+    "Expensive",
+    "rare",
+    "blacksmith"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 219,
+  "aliases": [
+    "Ritterrüstung"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor",
+    "armor-heavy"
   ]
 }

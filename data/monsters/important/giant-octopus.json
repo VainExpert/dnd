@@ -1,5 +1,9 @@
 {
   "name": "Giant Octopus",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 358,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,18 +16,23 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 52,
-    "formula": ""
+    "average": 45,
+    "formula": "7d10 + 7"
   },
   "speed": {
+    "walk": 10,
     "swim": 60
   },
   "abilities": {
     "str": 17,
     "dex": 13,
     "con": 13,
-    "int": 4,
+    "int": 5,
     "wis": 10,
     "cha": 4
   },
@@ -32,6 +41,7 @@
     "Stealth": 5
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -39,29 +49,47 @@
   },
   "traits": [
     {
-      "name": "Hold Breath",
-      "text": "While out of water, the octopus can hold its breath for 1 hour."
-    },
-    {
-      "name": "Underwater Camouflage",
-      "text": "The octopus has advantage on Dexterity (Stealth) checks made while underwater."
-    },
-    {
       "name": "Water Breathing",
-      "text": "The octopus can breathe only underwater."
+      "text": "The octopus can breathe only underwater. It can hold its breath for 1 hour outside water."
     }
   ],
   "actions": [
     {
       "name": "Tentacles",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 15 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage. If the target is a creature, it is grappled (escape DC 16). Until this grapple ends, the target is restrained, and the octopus can't use its tentacles on another target."
-    },
-    {
-      "name": "Ink Cloud (Recharges after a Short or Long Rest)",
-      "type": "special",
-      "text": "A 20-foot-radius cloud of ink extends all around the octopus if it is underwater. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can use the Dash action as a bonus action."
+      "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from all eight tentacles. While Grappled, the target has the Restrained condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "reactions": [
+    {
+      "name": "Ink Cloud (1/Day)",
+      "text": "Trigger: The octopus takes damage while underwater. Response: The octopus releases ink that fills a 10-foot Cube centered on itself, and the octopus moves up to its Swim Speed. The Cube is Heavily Obscured for 1 minute or until a strong current or similar effect disperses the ink."
+    }
+  ],
+  "habitat": [
+    "Underwater"
+  ]
 }

@@ -1,22 +1,31 @@
 {
   "name": "Stirge",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 299,
   "size": "Tiny",
   "type": {
-    "type": "beast",
+    "type": "monstrosity",
     "tags": [
       "tiny",
-      "beast",
+      "monstrosity",
       "cr1/8",
       "monster-manual"
     ]
   },
   "alignment": "unaligned",
-  "ac": 14,
+  "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
-    "average": 2,
-    "formula": ""
+    "average": 5,
+    "formula": "2d4"
   },
   "speed": {
+    "walk": 10,
     "fly": 40
   },
   "abilities": {
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -37,10 +47,18 @@
   "traits": [],
   "actions": [
     {
-      "name": "Blood Drain",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 5 (1d4 + 3) piercing damage, and the stirge attaches to the target. While attached, the stirge doesn't attack. Instead, at the start of each of the stirge's turns, the target loses 5 (1d4 + 3) hit points due to blood loss.\n\nThe stirge can detach itself by spending 5 feet of its movement. It does so after it drains 10 hit points of blood from the target or the target dies. A creature, including the target, can use its action to detach the stirge."
+      "name": "Proboscis",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage, and the stirge attaches to the target. While attached, the stirge can't make Proboscis attacks, and the target takes 5 (2d4) Necrotic damage at the start of each of the stirge's turns.\n\nThe stirge can detach itself by spending 5 feet of its movement. The target or a creature within 5 feet of it can detach the stirge as an action."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Mountain",
+    "Swamp",
+    "Underdark",
+    "Urban"
+  ]
 }

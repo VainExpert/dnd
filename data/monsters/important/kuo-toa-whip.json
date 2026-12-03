@@ -1,23 +1,31 @@
 {
   "name": "Kuo-Toa Whip",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 190,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "aberration",
     "tags": [
       "medium",
-      "humanoid",
+      "aberration",
       "cr1",
-      "monster-manual",
-      "kuo-toa"
+      "monster-manual"
     ]
   },
   "alignment": "neutral evil",
   "ac": 11,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 65,
-    "formula": ""
+    "average": 45,
+    "formula": "7d8 + 14"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -30,11 +38,12 @@
   },
   "skills": {
     "Perception": 6,
-    "Religion": 4
+    "Religion": 3
   },
   "languages": [
     "Undercommon"
   ],
+  "senses": "Darkvision 120 ft.; Truesight 30 ft.; Passive Perception 16",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -46,38 +55,74 @@
       "text": "The kuo-toa can breathe air and water."
     },
     {
-      "name": "Otherwordly Perception",
-      "text": "The kuo-toa can sense the presence of any creature within 30 feet of it that is invisible or on the Ethereal Plane. It can pinpoint such a creature that is moving."
-    },
-    {
-      "name": "Slippery",
-      "text": "The kuo-toa has advantage on ability checks and saving throws made to escape a grapple."
-    },
-    {
       "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kuo-toa has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
-    },
-    {
-      "name": "Spellcasting",
-      "text": "The kuo-toa is a 2nd-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The kuo-toa has the following cleric spells prepared:\n\n* Cantrips (at will): <i>sacred flame, thaumaturgy</i>\n\n* 1st level (3 slots): <i>bane, shield of faith</i>"
+      "text": "While in sunlight, the kuo-toa has Disadvantage on ability checks and attack rolls."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "type": "special",
-      "text": "The kuo-toa makes two attacks: one with its bite and one with its pincer staff."
-    },
-    {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
-    },
-    {
       "name": "Pincer Staff",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 10 ft., one target. Hit: 5 (1d6 + 2) piercing damage. If the target is a Medium or smaller creature, it is grappled (escape DC 14). Until this grapple ends, the kuo-toa can't use its pincer staff on another target."
+      "text": "Melee Attack Roll: +4, reach 10 ft. Hit: 9 (2d6 + 2) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12). Until the grapple ends, the kuo-toa can't make Pincer Staff attacks.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Conjure Slimy Glob",
+      "text": "Ranged Attack Roll: +4, range 60 ft. Hit: 9 (3d4 + 2) Acid damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "3d4+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Kuo-toa Whip",
+  "bonus_actions": [
+    {
+      "name": "Shield of Faith (2/Day)",
+      "text": "The kuo-toa casts Shield of Faith, using Wisdom as the spellcasting ability."
+    }
+  ],
+  "habitat": [
+    "Coastal",
+    "Underdark"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

@@ -1,16 +1,91 @@
 {
   "id": "flammen-erzeugen",
-  "name": "Flammen erzeugen",
+  "name": "Produce Flame",
   "level": 0,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst",
-  "components": "V, G",
-  "duration": "10 min",
+  "school": "Conjuration",
+  "casting_time": "1 Bonus Action",
+  "range": "Self",
+  "components": "V, S",
+  "duration": "10 minutes",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide"
+    "Druid"
   ],
-  "text": "Eine flackernde Flamme erscheint in deiner Hand, bleibt für die Wirkungsdauer bestehen und schadet weder dir noch deiner Ausrüstung.\nSie gibt in einem 3 m Radius helles Licht und für weitere 3 m gedimmtes Licht ab.\nDer Zauber endet, wenn du ihn als Aktion beendest oder ihn erneut wirkst.\nDu kannst mit der Flamme angreifen, das beendet den Zauber. Du kannst die Flamme auf eine Kreatur in bis zu 9 m Abstand von dir schleudern.\nMache einen Fernkampf-Zauberangriff gegen das Ziel.\nBei Treffer: 1W8 Feuerschaden\n\nAuf höheren Level: Schaden steigt um je 1W8 auf Level 5, 11 und 17."
+  "text": "A flickering flame appears in your hand and remains there for the duration. While there, the flame emits no heat and ignites nothing, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The spell ends if you cast it again.\n\nUntil the spell ends, you can take a Magic action to hurl fire at a creature or an object within 60 feet of you. Make a ranged spell attack. On a hit, the target takes 1d8 Fire damage.\n\nCantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 308,
+  "aliases": [
+    "Flammen erzeugen"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "1d8",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d8 Fire damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "light",
+      "text": "While there, the flame emits no heat and ignites nothing, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d8"
+        },
+        {
+          "level": 11,
+          "dice": "3d8"
+        },
+        {
+          "level": 17,
+          "dice": "4d8"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-conjuration",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-fire",
+    "light",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-conjuration",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-fire",
+    "light",
+    "scaling"
+  ]
 }

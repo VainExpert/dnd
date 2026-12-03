@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 49,
-    "formula": ""
+    "formula": "9d8 + 9"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 13,
@@ -41,11 +43,27 @@
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The transposer’s\ninnate spellcasting ability is Charisma\n(spell save DC 11, +3 to hit with spell\nattacks). It can innately cast <i>alter self</i> at\nwill requiring no material components."
+      "text": "The transposer’s\ninnate spellcasting ability is Charisma\n(spell save DC 11, +3 to hit with spell\nattacks). It can innately cast <i>alter self</i> at\nwill requiring no material components.",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 11,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Transposition",
-      "text": "An opponent hit by a transposer’s slam attack must make\na DC 13 Constitution saving throw or become linked to the transposer.\nA transposer can have no more than 4 linked creatures at a time. While\nlinked, the transposer knows the exact location of the target as long as\nit is on the same plane of existence.\n\nWhile the transposer remains linked to a target, any damage the\ntransposer takes is halved, and each linked target takes an equal\namount. If a transposer’s linked target regain hit points, the\namount received by the target is halved, and the transposer\nregains an equal amount of hit points.\n\nA <i>remove curse</i> or <i>dispel magic</i> cast on the linked target can\nend the link. If <i>dispel magic</i> is cast on the transposer, one random link\nis severed. Otherwise the link lasts until the targert dies or the transposer\nchooses to end the link."
+      "text": "An opponent hit by a transposer’s slam attack must make\na DC 13 Constitution saving throw or become linked to the transposer.\nA transposer can have no more than 4 linked creatures at a time. While\nlinked, the transposer knows the exact location of the target as long as\nit is on the same plane of existence.\n\nWhile the transposer remains linked to a target, any damage the\ntransposer takes is halved, and each linked target takes an equal\namount. If a transposer’s linked target regain hit points, the\namount received by the target is halved, and the transposer\nregains an equal amount of hit points.\n\nA <i>remove curse</i> or <i>dispel magic</i> cast on the linked target can\nend the link. If <i>dispel magic</i> is cast on the transposer, one random link\nis severed. Otherwise the link lasts until the targert dies or the transposer\nchooses to end the link.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -57,8 +75,28 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9\n(2d6 + 2) bludgeoning damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9\n(2d6 + 2) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13"
 }

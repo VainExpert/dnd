@@ -1,19 +1,19 @@
 {
   "id": "trank-des-gifts",
   "type": "item",
-  "name": "Trank des Gifts",
+  "name": "Potion of Poison",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schwarzmarkt",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Black Market",
+    "Apothecary",
     "Alchemist",
-    "Juwelier"
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "potion",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -26,7 +26,7 @@
   },
   "price": {
     "amount": 200,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -42,14 +42,37 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieses Gebräu riecht, schmeckt und sieht aus wie ein Heiltrank oder ein anderer vorteilhafter Trank. Allerdings ist dieser Trank ein Gift, das durch Illusionsmagie maskiert wurde. Der Zauber Identifizieren enthüllt seine wahre Natur. Wenn du ihn trinkst, erleidest du 3W6 Giftschaden und musst einen SG-13 CON-Rettungswurf bestehen, oder du bist vergiftet. Solange du auf diese Weise vergiftet bist, erleidest du zu Beginn jedes deiner Züge 3W6 Giftschaden. Du kannst den Rettungswurf am Ende jedes deiner Züge wiederholen. Bei einem erfolgreichen Rettungswurf verringert sich der Giftschaden, den du in deinen weiteren Zügen erleidest, um 1W6. Das Gift verliert seine Wirkung, wenn der Schaden auf 0 reduziert wurde.",
+  "text": "This concoction looks, smells, and tastes like a Potion of Healing or another beneficial potion. However, it is actually poison masked by illusion magic. Identify reveals its true nature.\n\nIf you drink this potion, you take 4d6 Poison damage and must succeed on a DC 13 Constitution saving throw or have the Poisoned condition for 1 hour.",
   "tags": [
-    "magisch",
-    "konsumiert",
-    "trank",
-    "flüssigkeit",
+    "potion",
+    "consumable",
+    "save-con",
+    "magic",
+    "Consumed",
+    "Daughter",
+    "Liquid",
     "illusion",
-    "gift",
-    "schaden"
+    "poison",
+    "damage"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 288,
+  "aliases": [
+    "Trank des Gifts"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc": 13,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "potion",
+    "consumable",
+    "save-con"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Bard",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 44,
-    "formula": ""
+    "formula": "8d8+8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 14,
@@ -41,29 +43,90 @@
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Der Barde ist ein Zauberwirker der Stufe 4. Seine Zauberfertigkeit ist Charisma (ZauberrettungswurfDC 12, +4 auf Treffer bei Zauberangriffen). Er hat die folgenden Bardenzauber vorbereitet:\n\n* Cantrips (beliebig oft): Freunde, Magische Hand, Boshafte Verspottung\n\n* 1. Stufe (4 Plätze): Person bezaubern, Heilendes Wort, Heldentum, Schlaf, Donnerwelle\n\n* 2. Stufe (3 Plätze): Unsichtbarkeit, Zerschmettern"
+      "name": "Spellcasting",
+      "text": "The bard is a 4th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It has the following bard spells prepared:\n\n* Cantrips (at will): <i>friends, mage hand, vicious mockery</i>\n\n* 1st level (4 slots): <i>charm person, healing word, heroism, sleep, thunderwave</i>\n\n* 2nd level (3 slots): <i>invisibility, shatter</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Lied der Ruhe",
-      "text": "Der Barde kann während einer kurzen Rast ein Lied vortragen. Jeder Verbündete, der das Lied hört, erhält zusätzlich ld6 Trefferpunkte, wenn er am Ende dieser Rast Trefferwürfel einsetzt, um Trefferpunkte wiederherzustellen. Der Barde kann diesen Vorteil auch sich selbst gewähren."
+      "name": "Song of Rest",
+      "text": "The bard can perform a song while taking a short rest. Any ally who hears the song regains an extra ld6 hit points if it spends any Hit Dice to regain hit points at the end of that rest. The bard can confer this benefit on itself as well."
     },
     {
-      "name": "Provokation (2/Tag)",
-      "text": "Der Barde kann in seinem Zug eine Bonusaktion einsetzen, um eine Kreatur in30 feetseiner Nähe als Ziel zu wählen. Wenn das Ziel den Barden hören kann, muss es einenDC 12Charisma-Rettungswurf bestehen; andernfalls erleidet es bis zum Beginn des nächsten Zuges des Barden Nachteil bei Fähigkeitsproben, Angriffswürfen und Rettungswürfen."
+      "name": "Taunt (2/day)",
+      "text": "The bard can use a bonus action on its turn to target one creature within 30 feet of it. If the target can hear the bard, the target must succeed on a DC 12 Charisma saving throw or have disadvantage on ability checks, attack rolls, and saving throws until the start of the bard's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "cha",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Kurzschwert",
+      "name": "Shortsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 5 (1d6+2) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6+2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Kurzbogen",
+      "name": "Shortbow",
       "type": "special",
-      "text": "Fernkampfangriff: +4 auf Treffer, Reichweite80/320  Fuß, ein Ziel. Treffer: 5 (1d6+2) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one: target. Hit: 5 (1d6+2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chain shirt",
+  "saving_throws": "Dex +4, Wis +3",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bard"
 }

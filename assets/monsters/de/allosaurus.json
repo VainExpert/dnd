@@ -1,22 +1,33 @@
 {
   "name": "Allosaurus",
-  "size": "Groß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 348,
+  "size": "Large",
   "type": {
     "type": "beast",
     "tags": [
       "large",
       "beast",
       "cr2",
-      "monster-manual"
+      "monster-manual",
+      "dinosaur"
     ]
   },
-  "alignment": "ohne Gesinnung",
-  "ac": 15,
+  "alignment": "unaligned",
+  "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 51,
-    "formula": ""
+    "formula": "6d10 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 60
+  },
   "abilities": {
     "str": 19,
     "dex": 13,
@@ -29,28 +40,24 @@
     "Perception": 5
   },
   "languages": [],
+  "senses": "Passive Perception 15",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Heranstürzen",
-      "text": "Wenn sich der Allosaurus mindestens 30 ft10 Meter geradlinig auf eine Kreatur zubewegt und sie dann im selben Zug mit einem Klauenangriff trifft, muss das Ziel einenDC 13Stärke-Rettungswurf bestehen oder wird zu Boden geworfen. Befindet sich das Ziel am Boden, kann der Allosaurus als Bonusaktion einen Bissangriff gegen es ausführen."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 15 (2d10 + 4) Durchdringungsschaden."
+      "name": "Bite",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 15 (2d10 + 4) Piercing damage."
     },
     {
-      "name": "Klaue",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d8 + 4) Schnittschaden."
+      "name": "Claws",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (1d8 + 4) Slashing damage. If the target is a Large or smaller creature and the allosaurus moved 30+ feet straight toward it immediately before the hit, the target has the Prone condition, and the allosaurus can make one Bite attack against it."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Grassland"
+  ]
 }

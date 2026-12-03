@@ -1,16 +1,85 @@
 {
   "id": "fesselnder-schlag",
-  "name": "Fesselnder Schlag",
+  "name": "Ensnaring Strike",
   "level": 1,
-  "school": "Beschwörungsmagie",
-  "casting_time": "1 Bonus Aktion, direkt nach Waffen-Treffer",
-  "range": "Selbst",
+  "school": "Conjuration",
+  "casting_time": "1 Bonus Action, which you take immediately after hitting a creature with a weapon",
+  "range": "Self",
   "components": "V",
-  "duration": "Konzentration, bis zu 1 min",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Waldläufer"
+    "Ranger"
   ],
-  "text": "Wenn du ein Ziel triffst, erscheinen Ranken und das Ziel macht einen STR-Rettungswurf (Groß oder größer mit Vorteil).\nBei Fehlschlag: Ziel ist festgesetzt, bis der Zauber endet. Bei Erfolg: Zauber endet.\nSolange festgesetzt: Zu Beginn jedes seiner Züge 1W6 Stichschaden. Das Ziel oder eine Kreatur in Reichweite kann als Aktion einen Athletik-Check gegen deinen Zauberrettungswurf-SG machen; bei Erfolg endet der Zauber.\n\nAuf höheren Level gewirkt: +1W6 Stichschaden pro Level."
+  "text": "As you hit the target, grasping vines appear on it, and it makes a Strength saving throw. A Large or larger creature has Advantage on this save. On a failed save, the target has the Restrained condition until the spell ends. On a successful save, the vines shrivel away, and the spell ends.\n\nWhile Restrained, the target takes 1d6 Piercing damage at the start of each of its turns. The target or a creature within reach of it can take an action to make a Strength (Athletics) check against your spell save DC. On a success, the spell ends.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 268,
+  "aliases": [
+    "Fesselnder Schlag"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "piercing",
+      "dice": "1d6",
+      "text": "While Restrained, the target takes 1d6 Piercing damage at the start of each of its turns.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "restrained",
+      "operation": "apply",
+      "text": "On a failed save, the target has the Restrained condition until the spell ends.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-piercing",
+    "condition",
+    "condition-restrained",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "saving-throw",
+    "save-str",
+    "damage",
+    "damage-piercing",
+    "condition",
+    "condition-restrained",
+    "scaling"
+  ]
 }

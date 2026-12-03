@@ -1,6 +1,6 @@
 {
-  "name": "Schwarzer Wächter-Drake",
-  "size": "Mittelgroß",
+  "name": "Black Guard Drake",
+  "size": "Medium",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "volos-guide"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 14,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d8+21"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -40,26 +41,71 @@
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Wachdrachen kann sowohl an Land als auch unter Wasser atmen."
+      "name": "Amphibious",
+      "text": "The guard drake can breathe air and water."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Erpel greift zweimal an, einmal mit seinem Schnabel und einmal mit seinem Schwanz."
+      "text": "The drake attacks twice, once with its bite and once with its tail."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 7 (1d8+3) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8+3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d6+3) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6+3) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft.",
+  "damage_resistances": [
+    "acid"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/black-guard-drake",
+  "aliases": [
+    "Schwarzer Wächter-Drake"
+  ]
 }

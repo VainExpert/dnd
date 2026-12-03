@@ -1,6 +1,6 @@
 {
-  "name": "Arkanes Wesen",
-  "size": "Groß",
+  "name": "Arcane Entity",
+  "size": "Large",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,14 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 15,
   "hp": {
     "average": 135,
-    "formula": ""
+    "formula": "18d10 + 36"
   },
   "speed": {
+    "walk": 0,
     "fly": 40
   },
   "abilities": {
@@ -33,43 +34,55 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Die Kreatur hat einen Vorteil bei Rettungswürfen\ngegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The entity has advantage on saving\nthrows against spell and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffen dieses Wesens sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The entity’s weapons are magical."
     },
     {
-      "name": "Arkane Aura",
-      "text": "Das Wesen strahlt helles Licht in einem Radius von 4,5 Metern\naus und zusätzlich schwaches Licht. Alle\nmagischen Gegenstände, die sich in diesem15 feet Bereich befinden, werden\nzu gewöhnlichen Gegenständen. Dieser Effekt endet, wenn das Wesen stirbt oder\nwenn der Gegenstand aus der Aura entfernt wird. Gegner, die\nihren Zug im hellen Licht beenden, erleiden 5 (1d10) Kraftschaden."
+      "name": "Arcane Aura",
+      "text": "The entity sheds bright light in a 15-foot\nradius and dim light for an additional 15 feet. Any\nmagical items that are within this area become\nmundane. This effect wears off when the entity dies or\nwhen the item is taken out of the aura. Enemies that\nend their turn in the bright light take 5 (1d10) force\ndamage."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das Wesen führt zwei Angriffe mit seinen Klauen\noder zwei Angriffe mit seiner Peitsche aus."
+      "text": "The entity makes two attacks with its claws\nor two attacks with its whip."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5ft: , ein\nZiel. Treffer: 12 (2d8 + 3) Schnittschaden plus 9 (2d8)\nKraftschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5ft., one\ntarget. Hit: 12 (2d8 + 3) slashing damage plus 9 (2d8)\nforce damage."
     },
     {
-      "name": "Arkanpeitsche",
+      "name": "Arcane Whip",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite\n4,5 m, ein Ziel. Treffer: 7 (2d4 + 3) Schnittschaden plus\n13 (3d8) Kraftschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach\n15ft., one target. Hit: 7 (2d4 + 3) slashing damage plus\n13 (3d8) force damage."
     },
     {
-      "name": "Arkaner Sperrschuss (Aufladezeit 5-6)",
+      "name": "Arcane Barrage (Recharge 5-6)",
       "type": "special",
-      "text": "Das Wesen feuert 10\n(4d4) Raketen arkaner Kraft auf zufällig ausgewählte\nGegner in einem Umkreis von 36 m. Die Raketen treffen automatisch\nund verursachen jeweils 6 (1d4 + 4) Schaden."
+      "text": "The entity unleashes 10\n(4d4) missiles of arcane power at randomly selected\nenemies within 120 feet. The missiles automatically hit\nand deal 6 (1d4 + 4) damage each."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Int +7, Wis +4",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "0 ft., fly 40 ft. (hover)",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/arcane-entity",
+  "aliases": [
+    "Arkanes Wesen"
+  ]
 }

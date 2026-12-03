@@ -1,16 +1,73 @@
 {
   "id": "hoellischer-tadel",
-  "name": "Höllischer Tadel",
-  "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Reaktion, wenn Kreatur in 18 m Radius, die du sehen kannst, dir Schaden macht",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "name": "Hellish Rebuke",
+  "level": 1,
+  "school": "Evocation",
+  "casting_time": "1 Reaction, which you take in response to taking damage from a creature that you can see within 60 feet of yourself",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Hexenmeister"
+    "Warlock"
   ],
-  "text": "Du deutest mit deinem Finger und die Kreatur, die dich verletzt hat, wird für einen kurzen Moment in höllische Flammen gehüllt.\nSie muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 2W10 Feuerschaden, sonst die Hälfte\n\nAuf höheren Level gewirkt: pro Level 1W10 mehr Schaden"
+  "text": "The creature that damaged you is momentarily surrounded by green flames. It makes a Dexterity saving throw, taking 2d10 Fire damage on a failed save or half as much damage on a successful one.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 284,
+  "aliases": [
+    "Höllischer Tadel"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "2d10",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "It makes a Dexterity saving throw, taking 2d10 Fire damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d10"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling"
+  ]
 }

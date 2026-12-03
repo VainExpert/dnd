@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 225,
-    "formula": ""
+    "formula": "18d10 + 126"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 20,
     "dex": 18,
@@ -78,5 +80,26 @@
       "text": "The quelaunt telepathically assaults a target it can see within 60 ft.\nThe target must succeed on a DC 17 Wisdom saving throw or suffer 33 (6d10) psychic damage and\nbe stunned until the end of the target's next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Cha +11, Dex +9, Wis +9",
+  "senses": "darkvision 300 ft., passive Perception 19",
+  "damage_immunities": [
+    "cold, necrotic, poison, psychic"
+  ],
+  "condition_immunities": [
+    "exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "radiant"
+  ],
+  "reactions": [
+    {
+      "name": "Mist Form",
+      "text": "Upon taking damage from an attack, the quelaunt's body partially dissolves into smoke and mist\nbefore reforming again.  The quelaunt gains resistance to all damage from the triggering attack."
+    }
+  ]
 }

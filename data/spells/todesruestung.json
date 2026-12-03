@@ -1,17 +1,47 @@
 {
   "id": "todesruestung",
-  "name": "Todesrüstung",
+  "name": "Death Armor",
   "level": 2,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (Onyx im Wert von mind. 50 GM, den der Zauber konsumiert)",
-  "duration": "1 h",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S, M (an onyx worth 50+ GP, which the spell consumes)",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Für die Wirkungsdauer umgibt eine tintige Aura eine berührte Kreatur.\nDas Ziel hat Vorteil auf Todesrettungswürfe.\nAußerdem: 1x pro Runde, wenn eine Kreatur innerhalb von 1,5 m das Ziel mit einem Nahkampf-Angriffswurf trifft, erleidet der Angreifer 2W4 nekrotischen Schaden."
+  "text": "For the duration, an inky aura surrounds one creature you touch. The target has Advantage on Death Saving Throws, and once per turn, when a creature within 5 feet of the target hits it with a melee attack roll, the attacker takes 2d4 Necrotic damage.",
+  "source": "FRHoF",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-frhof.json",
+  "source_page_number": 143,
+  "aliases": [
+    "Todesrüstung"
+  ],
+  "damage": [
+    {
+      "type": "necrotic",
+      "dice": "2d4",
+      "text": "The target has Advantage on Death Saving Throws, and once per turn, when a creature within 5 feet of the target hits it with a melee attack roll, the attacker takes 2d4 Necrotic damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "damage",
+    "damage-necrotic"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "damage",
+    "damage-necrotic"
+  ]
 }

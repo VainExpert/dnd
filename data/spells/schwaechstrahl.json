@@ -1,17 +1,63 @@
 {
   "id": "schwaechstrahl",
-  "name": "Schwächstrahl",
+  "name": "Ray of Enfeeblement",
   "level": 2,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Hexenmeister",
-    "Magier"
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Ein entkräftender Energiestrahl trifft eine Kreatur in Reichweite.\nDas Ziel macht einen CON-Rettungswurf.\nBei Erfolg: Nachteil auf den nächsten Angriffswurf des Ziels bis zum Beginn deines nächsten Zuges.\nBei Fehlschlag: Für die Wirkungsdauer hat das Ziel Nachteil auf alle STR-basierten W20-Würfe, und es zieht 1W8 von allen Schadenswürfen ab. Am Ende jedes seiner Züge wiederholt es den Rettungswurf und beendet den Zauber bei Erfolg."
+  "text": "A beam of enervating energy shoots from you toward a creature within range. The target must make a Constitution saving throw. On a successful save, the target has Disadvantage on the next attack roll it makes until the start of your next turn.\n\nOn a failed save, the target has Disadvantage on Strength-based D20 Tests for the duration. During that time, it also subtracts 1d8 from all its damage rolls. The target repeats the save at the end of each of its turns, ending the spell on a success.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 311,
+  "aliases": [
+    "Schwächstrahl"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "roll-modifier",
+      "dice": "1d8",
+      "operation": "subtract",
+      "targets": [
+        "damage-roll"
+      ],
+      "text": "During that time, it also subtracts 1d8 from all its damage rolls.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "concentration",
+    "saving-throw",
+    "save-con",
+    "roll-modifier"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "concentration",
+    "saving-throw",
+    "save-con",
+    "roll-modifier"
+  ]
 }

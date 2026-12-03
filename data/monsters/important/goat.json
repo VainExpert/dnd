@@ -1,5 +1,9 @@
 {
   "name": "Goat",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 362,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,42 +16,75 @@
   },
   "alignment": "unaligned",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 4,
-    "formula": ""
+    "formula": "1d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40,
+    "climb": 30
+  },
   "abilities": {
-    "str": 12,
+    "str": 11,
     "dex": 10,
     "con": 11,
     "int": 2,
     "wis": 10,
     "cha": 5
   },
-  "skills": {},
+  "skills": {
+    "Perception": 2
+  },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "0",
     "xp": 10,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Charge",
-      "text": "If the goat moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2 (1d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 10 Strength saving throw or be knocked prone."
-    },
-    {
-      "name": "Sure-Footed",
-      "text": "The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Ram",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Bludgeoning damage, or 2 (1d4) Bludgeoning damage if the goat moved 20+ feet straight toward the target immediately before the hit.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 2
+  },
+  "habitat": [
+    "Grassland",
+    "Hill",
+    "Mountain",
+    "Urban"
+  ]
 }

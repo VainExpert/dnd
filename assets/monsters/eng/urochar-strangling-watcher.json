@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 256,
-    "formula": ""
+    "formula": "19d12 + 133"
   },
   "speed": {
+    "walk": 40,
     "climb": 20
   },
   "abilities": {
@@ -74,5 +75,35 @@
       "text": "The watcher can target one creature within 60 feet with its eerie gaze. The target must succeed on a DC 19 Wisdom saving throw or become paralyzed for 1 minute. The paralyzed target can repeat the saving throw at the end of each of its turns, ending the effect on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to the watcher's gaze for the next 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +13, Wis +9, Cha +11",
+  "senses": "truesight 120 ft., passive Perception 19",
+  "damage_immunities": [
+    "thunder"
+  ],
+  "condition_immunities": [
+    "frightened"
+  ],
+  "damage_resistances": [
+    "cold, lightning; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The urochar can take 3 legendary actions, choosing from the options below",
+      "text": "Only one option can be used at a time and only at the end of another creature's turn. The strangling watcher regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Crush Attack",
+      "text": "The urochar crushes one creature grappled by its tentacle. The target takes 25 (4d8 + 7) bludgeoning damage."
+    },
+    {
+      "name": "Tentacle Attack",
+      "text": "The watcher makes one tentacle attack."
+    },
+    {
+      "name": "Tentacle Leap (Costs 2 Actions)",
+      "text": "Using a tentacle, the urochar moves up to 20 feet to an unoccupied space adjacent to a wall, ceiling, floor, or other solid surface. This move doesn't trigger reactions. The urochar must have at least one tentacle free (not grappling a creature) to use this action. Grappled creatures move with the urochar."
+    }
+  ]
 }

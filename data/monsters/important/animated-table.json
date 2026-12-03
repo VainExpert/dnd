@@ -1,6 +1,6 @@
 {
-  "name": "Animierte Tabelle",
-  "size": "Groß",
+  "name": "Animated Table",
+  "size": "Large",
   "type": {
     "type": "construct",
     "tags": [
@@ -10,13 +10,15 @@
       "tales-from-the-yawning-portal"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 15,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d10+6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 8,
@@ -34,32 +36,78 @@
   },
   "traits": [
     {
-      "name": "Quelle",
-      "text": "Geschichten aus dem gähnenden Portal, Seite 230"
+      "name": "Source",
+      "text": "tales from the yawning portal,  page 230"
     },
     {
-      "name": "Künstliche Natur",
-      "text": "Ein animierter Tisch braucht weder Luft noch Essen, Trinken oder Schlaf."
+      "name": "Constructed Nature",
+      "text": "An animated table doesn't require air, food, drink, or sleep."
     },
     {
-      "name": "Anfälligkeit für Magie",
-      "text": "Der Tisch ist handlungsunfähig, solange er sich im Wirkungsbereich eines Antimagiefeldes befindet. Wird er von „Magie bannen“ getroffen, muss der Tisch einen Konstitutions-Rettungswurf gegen die Zauber-Rettungs-DC des Zaubernden bestehen, andernfalls fällt er für 1 Minute in Ohnmacht."
+      "name": "Antimagic Susceptibility",
+      "text": "The table is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the table must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
     },
     {
-      "name": "Schein",
-      "text": "Solange der Tisch stillsteht, ist er von einem normalen Tisch nicht zu unterscheiden."
+      "name": "False Appearance",
+      "text": "While the table remains motionless, it is indistinguishable from a normal table."
     },
     {
-      "name": "Last",
-      "text": "Wenn sich der Tisch mindestens20 feet  geradlinig auf ein Ziel zubewegt und es dann im selben Zug mit einem Rammangriff trifft, erleidet das Ziel zusätzlich 9 (2d8) Bludgeoning-Schaden. Handelt es sich bei dem Ziel um eine Kreatur, muss sie einenDC 15  Stärke-Rettungswurf bestehen, sonst wird sie zu Boden geworfen."
+      "name": "Charge",
+      "text": "If the table moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 9 (2d8) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8",
+          "average": 9,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Widder",
+      "name": "Ram",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 13 (2d8 + 4) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+4",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft. (blind beyond this radius)",
+  "damage_immunities": [
+    "poison, psychic"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/animated-table",
+  "aliases": [
+    "Animierte Tabelle"
+  ]
 }

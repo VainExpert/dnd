@@ -1,6 +1,6 @@
 {
   "name": "Archer Bush",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "plant",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 13,
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d6 + 36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 11,
     "dex": 15,
@@ -39,20 +41,41 @@
   "traits": [],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Stachelbusch führt zwei Angriffe mit seinen Dornen aus."
+      "text": "The archer bush makes two attacks with its thorns."
     },
     {
-      "name": "Dornen",
+      "name": "Thorns",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +4 auf den Trefferwurf, Reichweite [1,5 m…]. oder Reichweite\n20/60[…], ein Ziel. Treffer: 6 (1d8 + 2) Durchschlagschaden."
+      "text": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range\n20/60 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Blutsauger",
+      "name": "Bloodsuck",
       "type": "special",
-      "text": "Ein Wesen im 5 ftWirkungsbereich des Bogenschützenbuschs, das 0 Trefferpunkte hat,\nwird ausgeblutet. Das Wesen scheitert automatisch bei einem Rettungswurf gegen den Tod."
+      "text": "A creature within 5 ft. of the archer bush that has 0 hit\npoints is drained of blood. The creature automatically fails a death saving\nthrow."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "tremorsense 60 ft., passive Perception 10",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/archer-bush"
 }

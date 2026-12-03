@@ -1,5 +1,9 @@
 {
   "name": "Rat",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 367,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,11 +16,18 @@
   },
   "alignment": "unaligned",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20,
+    "climb": 20
+  },
   "abilities": {
     "str": 2,
     "dex": 11,
@@ -25,8 +36,11 @@
     "wis": 10,
     "cha": 4
   },
-  "skills": {},
+  "skills": {
+    "Perception": 2
+  },
   "languages": [],
+  "senses": "Darkvision 30 ft.; Passive Perception 12",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -34,16 +48,37 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The rat has advantage on Wisdom (Perception) checks that rely on smell."
+      "name": "Agile",
+      "text": "The rat doesn't provoke Opportunity Attacks when it moves out of an enemy's reach."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +0 to hit, reach 5 ft., one target. Hit: 1 piercing damage."
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Swamp",
+    "Underdark",
+    "Urban"
+  ]
 }

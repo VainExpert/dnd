@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 37,
-    "formula": ""
+    "formula": "6d8 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 11,
@@ -41,7 +43,16 @@
     },
     {
       "name": "Homunculus Cage",
-      "text": "The flail on the traveler's polearm flail\nis actually a small metal cage containing an angry\nhomunculus. While the traveler is grappled, restrained,\nor incapacitated, a creature can use its action to make a\nDC 14 Dexterity (Sleight of Hand) check to open the\ncage, releasing the homunculus. Once freed, the\nhomunculus doesn't attack when the traveler attacks\nwith the cage, and the homunculus becomes hostile to\nthe traveler."
+      "text": "The flail on the traveler's polearm flail\nis actually a small metal cage containing an angry\nhomunculus. While the traveler is grappled, restrained,\nor incapacitated, a creature can use its action to make a\nDC 14 Dexterity (Sleight of Hand) check to open the\ncage, releasing the homunculus. Once freed, the\nhomunculus doesn't attack when the traveler attacks\nwith the cage, and the homunculus becomes hostile to\nthe traveler.",
+      "rolls": [
+        {
+          "kind": "check",
+          "ability": "dex",
+          "skill": "sleight-of-hand",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Remote Bond",
@@ -52,12 +63,59 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one\ntarget. Hit: 5 (1d6 + 4) bludgeoning damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one\ntarget. Hit: 5 (1d6 + 4) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+4",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Homunculus Cage",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit,\nreach 10 ft., one target. Hit: 7 (1d6 + 4) bludgeoning\ndamage, and if the target is a creature, the homunculus\nmakes a bite attack against it.\n\nThe homunculus' bite attack has a +4 to hit. On hit,\nthe attack deals 1 piercing damage, and the target must\nsucceed on a DC 10 Constitution saving throw or be\npoisoned for 1 minute. If the saving throw fails by 5 or\nmore, the target is instead poisoned for 5 (1d10)\nminutes and unconscious while poisoned in this way."
+      "text": "Melee Weapon Attack: +4 to hit,\nreach 10 ft., one target. Hit: 7 (1d6 + 4) bludgeoning\ndamage, and if the target is a creature, the homunculus\nmakes a bite attack against it.\n\nThe homunculus' bite attack has a +4 to hit. On hit,\nthe attack deals 1 piercing damage, and the target must\nsucceed on a DC 10 Constitution saving throw or be\npoisoned for 1 minute. If the saving throw fails by 5 or\nmore, the target is instead poisoned for 5 (1d10)\nminutes and unconscious while poisoned in this way.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 10,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "amount": 1,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Mend (3/Day)",
@@ -65,5 +123,13 @@
       "text": "The traveler's pilot remotely casts\nmending on the traveler, causing it to regain 6 (1d6 + 3)\nhit points."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 12",
+  "damage_immunities": [
+    "poison, psychic"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ]
 }

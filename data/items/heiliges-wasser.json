@@ -1,20 +1,20 @@
 {
   "id": "heiliges_wasser",
   "type": "item",
-  "name": "Heiliges Wasser",
+  "name": "Holy Water",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Tempel",
-    "Fischer"
+    "Temple",
+    "Fishmonger"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "weapon",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -27,7 +27,7 @@
   },
   "price": {
     "amount": 25,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -43,15 +43,36 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Mit einer Aktion kann eine Flasche Heiliges Wasser auf eine Kreatur in 6 m Abstand geworfen werden. Das Ziel muss einen DEX-Rettungswurf machen oder wird davon getroffen. Wenn das Ziel ein Untoter oder ein Unhold ist, bekommt es 2W8 Strahlenschaden.",
+  "text": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead.",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "strahlen",
-    "einfach",
-    "fernkampf",
-    "tempel",
-    "religion"
+    "adventuring-gear",
+    "save-dex",
+    "adventuring",
+    "weapon",
+    "combat",
+    "Radiation",
+    "simple",
+    "ranged",
+    "temple",
+    "Religion"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 226,
+  "aliases": [
+    "Heiliges Wasser"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 8,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear",
+    "save-dex"
   ]
 }

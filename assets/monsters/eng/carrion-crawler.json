@@ -1,5 +1,9 @@
 {
   "name": "Carrion Crawler",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 66,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 51,
-    "formula": ""
+    "formula": "6d10 + 18"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -28,9 +37,10 @@
     "cha": 5
   },
   "skills": {
-    "Perception": 3
+    "Perception": 5
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -38,30 +48,26 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The carrion crawler has advantage on Wisdom (Perception) checks that rely on smell."
-    },
-    {
       "name": "Spider Climb",
-      "text": "The carrion crawler can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      "text": "The carrion crawler can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The carrion crawler makes two attacks: one with its tentacles and one with its bite."
-    },
-    {
-      "name": "Tentacles",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one creature. Hit: 4 (1d4 + 2) poison damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. Until this poison ends, the target is paralyzed. The target can repeat the saving throw at the end of each of its turns, ending the poison on itself on a success."
+      "text": "The carrion crawler uses Paralyzing Tentacles and makes one Bite attack."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Piercing damage plus 3 (1d6) Poison damage."
+    },
+    {
+      "name": "Paralyzing Tentacles",
+      "text": "Constitution Saving Throw: DC 12, one creature the carrion crawler can see within 10 feet. Failure: The target has the Poisoned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While Poisoned, the target has the Paralyzed condition."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underdark",
+    "Urban"
+  ]
 }

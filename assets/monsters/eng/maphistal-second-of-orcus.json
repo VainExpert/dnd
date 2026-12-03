@@ -15,9 +15,10 @@
   "ac": 21,
   "hp": {
     "average": 400,
-    "formula": ""
+    "formula": "32d10 + 224"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "26",
-    "proficiency_bonus": 8
+    "proficiency_bonus": 8,
+    "xp": 90000
   },
   "traits": [
     {
@@ -94,5 +96,32 @@
       "text": "Maphistal summons 1d12 dretches, 1d6 glabrezus,\n1d6 hezrous, 1d4 nalfeshnees, 1d3 marilith, or 1 balor. The summoned\ndemon appears in an unoccupied space within 60 feet of Maphistal, but\ncan’t summon other demons. It remains for 1 minute, until it or Maphistal\nis slain, or until Maphistal takes an action to dismiss it."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +15, Wis +13, Cha +14",
+  "senses": "truesight 120 ft., passive Perception 23",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Attack",
+      "text": "Maphistal makes one claw attack."
+    },
+    {
+      "name": "Circle of Death",
+      "text": "Maphistal casts circle of death."
+    },
+    {
+      "name": "Teleport",
+      "text": "Maphistal uses its Teleport action."
+    }
+  ],
+  "legendary_actions_intro": "Maphistal can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action can be used at a time and only at the\nend of another creature’s turn. Maphistal regains spent legendary actions\nat the start of its turn."
 }

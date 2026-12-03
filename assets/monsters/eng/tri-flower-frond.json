@@ -14,9 +14,11 @@
   "ac": 10,
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 +2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5
+  },
   "abilities": {
     "str": 1,
     "dex": 10,
@@ -55,5 +57,9 @@
       "text": "Melee Weapon Aitack: +2 to hit, reach 5 ft., one creature. Hit: 2 (ld4) piercing damage, and the target is grappled (escape DC 11). Until this grapple ends , the target takes 5 (2d4) poison damage at the start of each of its turns. The red blossom can grapple only one target at a time. Another creature within reach of the tri-flower frond can use its action to end the grapple on the target."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 30 ft., passive Perception 10",
+  "condition_immunities": [
+    "blinded, deafened, exhaustion, prone"
+  ]
 }

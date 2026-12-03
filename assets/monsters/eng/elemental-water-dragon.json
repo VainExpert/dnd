@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 310,
-    "formula": ""
+    "formula": "27d12 + 135"
   },
   "speed": {
+    "walk": 40,
     "fly": 60,
     "swim": 80
   },
@@ -40,7 +41,8 @@
   ],
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 18000
   },
   "traits": [
     {
@@ -87,5 +89,37 @@
       "text": "The dragon exhales a 60-foot cone of\nsuperheated steam that spreads around corners. Creatures within the area\nmust make DC 19 Dexterity saving throws, taking 63 (18d6) fire damage\non a failed saving throw, or half as much on a successful one. Being\nunderwater does not provide resistance to this effect."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +13, Con +11, Wis +8, Cha +10",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 24",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "acid; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Drench",
+      "text": "The elemental water dragon can extinguish any one nonmagical\nflame or one magical flame created by a 5th level or lower spell it can see\nwithin 15 feet of it."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 19 Dexterity\nsaving throw or take 14 (2d6 + 7) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn."
 }

@@ -1,11 +1,15 @@
 {
   "name": "Hobgoblin",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 170,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "fey",
     "tags": [
       "medium",
-      "humanoid",
+      "fey",
       "cr1/2",
       "monster-manual",
       "goblinoid"
@@ -13,11 +17,17 @@
   },
   "alignment": "lawful evil",
   "ac": 18,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 12,
@@ -31,6 +41,7 @@
     "Common",
     "Goblin"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -38,21 +49,84 @@
   },
   "traits": [
     {
-      "name": "Martial Advantage",
-      "text": "Once per turn, the hobgoblin can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 ft. of an ally of the hobgoblin that isn't incapacitated."
+      "name": "Pack Tactics",
+      "text": "The hobgoblin has Advantage on an attack roll against a creature if at least one of the hobgoblin's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
       "name": "Longsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands."
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 12 (2d10 + 1) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d10+1",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+      "text": "Ranged Attack Roll: +3, range 150/600 ft. Hit: 5 (1d8 + 1) Piercing damage plus 7 (3d4) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "3d4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Hobgoblin Warrior",
+  "gear": [
+    "Half Plate Armor",
+    "Longbow",
+    "Longsword",
+    "Shield"
+  ],
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Mountain",
+    "Planar, Acheron",
+    "Underdark"
+  ],
+  "treasure": [
+    "Armaments",
+    "Individual"
+  ],
+  "aliases": [
+    "Hobgoblin Warrior"
+  ]
 }

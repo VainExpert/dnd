@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 153,
-    "formula": ""
+    "formula": "18d8 + 72"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
@@ -80,5 +82,14 @@
       "text": "Melee Weapon Attack: +9 to\nhit, reach 5 ft., one target. Hit: 18 (4d8) necrotic\ndamage and the target must succeed on a DC 17\nWisdom saving throw or become magically charmed.\n\nWhile the target is charmed in this way, a blackened\nhalo appears over its head and causes its eyes to glow\nwith frenzied hatred. The charmed target must use its\naction before moving on each of its turns to make a\nmelee attack against a creature within range that the\nseraph chooses mentally. At the end of the charmed\ncreatures turns, or whenever that creature takes\ndamage, it may repeat this saving throw. On a success,\nthis effect ends."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +8, Cha +9",
+  "senses": "darkvision 120ft., passive Perception 14",
+  "condition_immunities": [
+    "charmed, exhausted, frightened"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

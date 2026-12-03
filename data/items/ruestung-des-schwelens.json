@@ -1,23 +1,23 @@
 {
   "id": "ruestung-des-schwelens",
   "type": "item",
-  "name": "Rüstung des Schwelens",
+  "name": "Smoldering Armor",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,12 +41,25 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Kann jede Art Rüstung sein. Schwaden von harmlosen, geruchlosen Rauch steigen von der Rüstung auf, während sie getragen wird.",
+  "text": "Wisps of harmless, odorless smoke rise from this armor while it is worn.",
   "tags": [
-    "magisch",
-    "rüstung",
-    "abwehr",
-    "schmied",
+    "armor",
+    "equippable",
+    "slot-armor",
+    "magic",
+    "defense",
+    "blacksmith",
     "illusion"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 305,
+  "aliases": [
+    "Rüstung des Schwelens"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor"
   ]
 }

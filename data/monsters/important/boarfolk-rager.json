@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 123,
-    "formula": ""
+    "formula": "13d10 + 52"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 20,
     "dex": 15,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -65,13 +68,54 @@
     {
       "name": "Tusks",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12\n(2d6 + 5) piercing damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12\n(2d6 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Greatclub",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit:\n14 (2d8 + 5) bludgeoning damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit:\n14 (2d8 + 5) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+5",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Str +9, Dex +6, Con +8",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage"
+  ]
 }

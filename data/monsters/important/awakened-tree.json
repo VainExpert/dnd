@@ -1,6 +1,10 @@
 {
-  "name": "Der erwachte Baum",
-  "size": "Riesig",
+  "name": "Awakened Tree",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 23,
+  "size": "Huge",
   "type": {
     "type": "plant",
     "tags": [
@@ -10,13 +14,19 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "neutral",
   "ac": 13,
+  "initiative": {
+    "bonus": -2,
+    "score": 8
+  },
   "hp": {
     "average": 59,
-    "formula": ""
+    "formula": "7d12 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 19,
     "dex": 6,
@@ -27,25 +37,50 @@
   },
   "skills": {},
   "languages": [
-    "one language known by its creator"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Schein",
-      "text": "Solange der Baum stillsteht, ist er von einem normalen Baum nicht zu unterscheiden."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Friede sei mit euch",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffer, Reichweite10 ft: , ein Ziel. Treffer: 14 (3d6 + 4) Bludgeoning-Schaden."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 13 (2d8 + 4) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+4",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing"
+  ],
+  "habitat": [
+    "Forest"
+  ],
+  "aliases": [
+    "Der erwachte Baum"
+  ]
 }

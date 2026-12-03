@@ -1,21 +1,21 @@
 {
   "id": "schleuder",
   "type": "item",
-  "name": "Schleuder",
+  "name": "Sling",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "ammunition",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "weapon",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,9 +23,19 @@
   },
   "price": {
     "amount": 1,
-    "currency": "SM"
+    "currency": "sp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d4",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "ammunition"
+    ],
+    "range": "30/120",
+    "mastery": [
+      "Slow"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,13 +51,30 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "wucht",
-    "einfach",
-    "fernkampf",
-    "munition",
-    "langsam"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "ammunition",
+    "damage-bludgeoning",
+    "adventuring",
+    "combat",
+    "bludgeoning",
+    "simple",
+    "ranged",
+    "Slow"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Schleuder"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "damage-bludgeoning"
   ]
 }

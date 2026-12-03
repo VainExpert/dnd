@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 241,
-    "formula": ""
+    "formula": "21d12 + 105"
   },
   "speed": {
+    "walk": 50,
     "fly": 120
   },
   "abilities": {
@@ -95,5 +96,36 @@
       "text": "Hraesvelgr unleashes a gale-force blast of wind in a line 60 feet long and 10 feet wide. Creatures in the area take 35 (10d6) bludgeoning damage and are pushed 15 feet directly away from Hraesvelgr, or they take half damage and are not pushed with a successful DC 19 Strength saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Int +9, Wis +9, Cha +11",
+  "senses": ", passive Perception 19",
+  "damage_immunities": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "exhaustion"
+  ],
+  "damage_resistances": [
+    "lightning, thunder"
+  ],
+  "speed_note": "50 ft. (20 ft., fly 120 ft. in roc form)",
+  "legendary_actions": [
+    {
+      "name": "Hraesvelgr can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. Hraesvelgr regains spent legendary actions at the start of his turn."
+    },
+    {
+      "name": "Attack",
+      "text": "Hraesvelgr makes a fist or talon attack."
+    },
+    {
+      "name": "Move (2 actions)",
+      "text": "Hraesvelgr moves half his speed. If in roc form, all creatures within 10 feet of Hraesvelgr at the end of this move must succeed on a DC 15 Dexterity saving throw or take 10 (3d6) bludgeoning damage and fall prone."
+    },
+    {
+      "name": "Swallow (3 actions, Roc Form Only)",
+      "text": "Hraesvelgr makes a bite attack against a creature he has grappled. If he hits, he swallows the creature. A swallowed creature is no longer grappled, but is blinded, restrained, and has advantage against attacks and effects originating from outside Hraesvelgr. A swallowed creature takes 14 (4d6) acid damage at the start of each of Hraesvelgr's turns. If Hraesvelgr returns to giant form, or takes 40 damage or more in a single turn from a swallowed creature, he must succeed on a DC 20 Constitution saving throw or regurgitate all swallowed creatures, which land prone within 10 feet of the giant. If Hraesvelgr dies, swallowed creatures are no longer restrained and can escape the corpse by spending 30 feet of movement, exiting prone."
+    }
+  ]
 }

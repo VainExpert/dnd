@@ -15,9 +15,11 @@
   "ac": 18,
   "hp": {
     "average": 350,
-    "formula": ""
+    "formula": "28d12 + 168"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 24,
     "dex": 10,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "23",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 50000
   },
   "traits": [
     {
@@ -67,6 +70,50 @@
       "text": "Juiblex can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "Juiblex makes three acid lash attacks."
+    },
+    {
+      "name": "Acid Lash",
+      "type": "special",
+      "text": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 21 (4d6 + 7) acid damage. Any creature killed by this attack is drawn into Juiblex's body, and the corpse is obliterated after 1 minute."
+    },
+    {
+      "name": "Eject Slime (Recharge 5-6)",
+      "type": "special",
+      "text": "Juiblex spews out a corrosive slime, targeting one creature that it can see within 60 feet of it. The target must make a DC 21 Dexterity saving throw. On a failure, the target takes 55 (10d10) acid damage. Unless the target avoids taking any of this damage, any metal armor worn by the target takes a permanent -1 penalty to the AC it offers, and any metal weapon it is carrying or wearing takes a permanent -1 penalty to damage rolls. The penalty worsens each time a target is subjected to this effect. If the penalty on an object drops to -5, the object is destroyed."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 151,
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +13, Wis +12",
+  "senses": "truesight 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "poison; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned, unconscious"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Acid Splash",
+      "text": "Juiblex casts acid splash."
+    },
+    {
+      "name": "Attack",
+      "text": "Juiblex makes one acid lash attack."
+    },
+    {
+      "name": "Corrupting Touch (Costs 2 Actions)",
+      "text": "Melee Weapon Attack: +14 to hit, reach 10 ft., one creature. Hit: 21 (4d6 + 7) poison damage, and the target is slimed. Until the slime is scraped off with an action, the target is poisoned, and any creature, other than an ooze, is poisoned while within 10 feet of the target."
+    }
+  ],
+  "legendary_actions_intro": "Juiblex can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. Juiblex regains spent legendary actions at the start of its turn."
 }

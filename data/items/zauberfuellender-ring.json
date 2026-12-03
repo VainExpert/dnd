@@ -1,21 +1,21 @@
 {
   "id": "zauberfuellender-ring",
   "type": "item",
-  "name": "Zauberfüllender Ring",
+  "name": "Spell-Refueling Ring",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "EFA",
   "item_category": "ring",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "durch einen Zauberwirker",
+  "attunement_text": "requires attunement by a spellcaster",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "ring",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,12 +39,27 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn der Ring getragen wird, kann ein verwendeter Zauberplatz als Bonus Aktion wiederhergestellt werden. Der Zauberplatz kann nu von Level 3 oder niedriger sein. Der Ring kann einmal pro Tag verwendet werden.",
+  "text": "While wearing this ring, you can recover one expended spell slot as a Bonus Action. The recovered slot can be of level 3 or lower. Once used, the ring can't be used again until the next dawn.",
   "tags": [
-    "magisch",
     "ring",
-    "zauber",
-    "zauberplatz",
-    "bonus aktion"
+    "equippable",
+    "slot-ring",
+    "attunement",
+    "magic",
+    "Magic",
+    "The Magic Place",
+    "bonus action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 112,
+  "aliases": [
+    "Zauberfüllender Ring"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-ring",
+    "attunement"
   ]
 }

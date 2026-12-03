@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 136,
-    "formula": ""
+    "formula": "16d8 + 64"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 22,
@@ -48,7 +50,21 @@
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The jester's spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). It can innately cast the following spells requiring no components:\n\nAt will: disguise self, grease, inflict wounds, magic mouth, misty step\n\n3/day each: contagion, mirror image\n\n1/day each: delayed blast fireball, finger of death, mislead, seeming"
+      "text": "The jester's spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). It can innately cast the following spells requiring no components:\n\nAt will: disguise self, grease, inflict wounds, magic mouth, misty step\n\n3/day each: contagion, mirror image\n\n1/day each: delayed blast fireball, finger of death, mislead, seeming",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 17,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Last Laugh",
@@ -67,13 +83,53 @@
     {
       "name": "Joker's Shuffle (recharge 6)",
       "type": "special",
-      "text": "The jester forces one Medium or Small humanoid within 60 feet to make a DC 17 Charisma saving throw. If the saving throw fails, the jester and the target exchange locations via teleportation and an illusion causes them to swap appearance: the jester looks and sounds like the target, and the target looks and sounds like the jester. The illusion lasts for 1 hour unless it is dismissed earlier by the jester as a bonus action, or dispelled (DC 17)."
+      "text": "The jester forces one Medium or Small humanoid within 60 feet to make a DC 17 Charisma saving throw. If the saving throw fails, the jester and the target exchange locations via teleportation and an illusion causes them to swap appearance: the jester looks and sounds like the target, and the target looks and sounds like the jester. The illusion lasts for 1 hour unless it is dismissed earlier by the jester as a bonus action, or dispelled (DC 17).",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "cha",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Killing Joke (recharge 6)",
       "type": "special",
-      "text": "The jester performs an ancient, nihilistic joke of necromantic power. This joke has no effect on undead or constructs. All other creatures within 60 feet of the jester must make a DC 17 Wisdom saving throw. Those that fail fall prone in a fit of deadly laughter. The laughter lasts 1d4 rounds, during which time the victim is incapacitated and unable to stand up from prone. At the end of its turn each round, an incapacitated victim must make a successful DC 17 Constitution saving throw or be reduced to 0 hit points. The laughter can be ended early by rendering the victim unconscious or with greater restoration or comparable magic."
+      "text": "The jester performs an ancient, nihilistic joke of necromantic power. This joke has no effect on undead or constructs. All other creatures within 60 feet of the jester must make a DC 17 Wisdom saving throw. Those that fail fall prone in a fit of deadly laughter. The laughter lasts 1d4 rounds, during which time the victim is incapacitated and unable to stand up from prone. At the end of its turn each round, an incapacitated victim must make a successful DC 17 Constitution saving throw or be reduced to 0 hit points. The laughter can be ended early by rendering the victim unconscious or with greater restoration or comparable magic.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 17,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +10, Con +8, Cha +9",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "necrotic, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "cold"
+  ],
+  "reactions": [
+    {
+      "name": "Ridicule Hope (recharge 4-6)",
+      "text": "When a spell that restores hit points is cast within 60 feet of the jester, the jester can cause that spell to inflict damage instead of curing it. The damage equals the hit points the spell would have cured."
+    }
+  ]
 }

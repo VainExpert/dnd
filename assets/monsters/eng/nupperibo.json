@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 16,
     "dex": 11,
@@ -47,6 +49,24 @@
       "text": "In the Nine Hells, the nupperibos can flawlessly track any creature that has taken damage from any nupperibo's Cloud of Vermin within the previous 24 hours."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 168,
+  "ac_note": "natural armor",
+  "senses": "blindsight 10 ft. (blind beyond this radius), passive Perception 11",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "acid, cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ]
 }

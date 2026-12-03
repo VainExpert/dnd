@@ -1,19 +1,64 @@
 {
   "id": "krone-des-wahnsinns",
-  "name": "Krone des Wahnsinns",
+  "name": "Crown of Madness",
   "level": 2,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Ein Humanoid, deiner Wahl in Reichweite, muss einen WIS-Rettungswurf bestehen oder wird für die Wirkungsdauer von dir bezaubert. Das Ziel wird mit einer verdrehten Krone aus Eisen auf seinem Kopf markiert und die Augen leuchten wahnsinnig.\nDas Ziel muss am Anfang jeder Runde einen Nahkampfangriff gegen ein Ziel deiner Wahl ausführen.\nEs bewegt sich normal, wenn kein Ziel gewählt wurde oder keines in Reichweite ist.\nIn den folgenden Zügen musst du deine Aktion nutzen, um die Kontrolle über das Ziel zu behalten. Außerdem kann das Ziel in jeder Runde einen WIS-Rettungswurf machen, bei Erfolg endet der Zauber."
+  "text": "One creature that you can see within range must succeed on a Wisdom saving throw or have the Charmed condition for the duration. The creature succeeds automatically if it isn't Humanoid.\n\nA spectral crown appears on the Charmed target's head, and it must use its action before moving on each of its turns to make a melee attack against a creature other than itself that you mentally choose. The target can act normally on its turn if you choose no creature or if no creature is within its reach. The target repeats the save at the end of each of its turns, ending the spell on itself on a success.\n\nOn your later turns, you must take the Magic action to maintain control of the target, or the spell ends.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 259,
+  "aliases": [
+    "Krone des Wahnsinns"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "charmed",
+      "operation": "apply",
+      "text": "One creature that you can see within range must succeed on a Wisdom saving throw or have the Charmed condition for the duration.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 229,
-    "formula": ""
+    "formula": "27d8 + 108"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 18,
@@ -84,5 +86,41 @@
       "text": "Ranged Weapon Attack: +10 to hit, range 150/600 ft., one target. Hit: 13 (2d8 + 4) piercing damage plus 7 (2d6) poison damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +11, Wis +10, Cha +8",
+  "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception passive Perception 20",
+  "damage_immunities": [
+    "cold, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, charmed, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from weapons that aren't made of cold iron"
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "The Lord of the Hunt adds 6 to his AC against one attack that would hit him. To do so, he must see the attacker and must be wielding a melee weapon."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "The Lord of the Hunt can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The Lord of the Hunt regains spent legendary actions at the start of his turn."
+    },
+    {
+      "name": "Strike",
+      "text": "The Lord of the Hunt makes a huntsman's spear attack or a howling longbow attack."
+    },
+    {
+      "name": "Tenacious Stride",
+      "text": "The Lord of the Hunt moves half his speed, or half the speed of any steed he rides."
+    },
+    {
+      "name": "Call the Hunt (2 actions)",
+      "text": "The Lord of the Hunt blows his hunting horn and chooses one creature he can see within 60 feet. If the creature can hear the horn, it must succeed on a DC 16 Charisma saving throw against this magic or be charmed by the Lord of the Hunt for 8 hours. A charmed creature joins the wild hunt and follows the verbal instructions of the Lord of the Hunt, treating all former allies as enemies. If a charmed creature damages or is damaged by a former ally, it can repeat the saving throw at the end of its turn, ending the effect on itself on a success. Once a creature successfully saves or the effect ends for it, it is immune to Call the Hunt for the next 24 hours."
+    }
+  ]
 }

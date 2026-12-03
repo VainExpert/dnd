@@ -1,5 +1,9 @@
 {
   "name": "Chuul",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 71,
   "size": "Large",
   "type": {
     "type": "aberration",
@@ -12,11 +16,16 @@
   },
   "alignment": "chaotic evil",
   "ac": 16,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 93,
-    "formula": ""
+    "average": 76,
+    "formula": "9d10 + 27"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -33,8 +42,10 @@
   "languages": [
     "understands Deep Speech but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
   "traits": [
@@ -44,25 +55,35 @@
     },
     {
       "name": "Sense Magic",
-      "text": "The chuul senses magic within 120 feet of it at will. This trait otherwise works like the detect magic spell but isn't itself magical."
+      "text": "The chuul senses magic within 120 feet of itself. This trait otherwise works like the Detect Magic spell but isn't itself magical."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The chuul makes two pincer attacks. If the chuul is grappling a creature, the chuul can also use its tentacles once."
+      "text": "The chuul makes two Pincer attacks and uses Paralyzing Tentacles."
     },
     {
       "name": "Pincer",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage. The target is grappled (escape DC 14) if it is a Large or smaller creature and the chuul doesn't have two other creatures grappled."
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two pincers."
     },
     {
-      "name": "Tentacles",
-      "type": "special",
-      "text": "One creature grappled by the chuul must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. Until this poison ends, the target is paralyzed. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "name": "Paralyzing Tentacles",
+      "text": "Constitution Saving Throw: DC 13, one creature Grappled by the chuul. Failure: The target has the Poisoned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While Poisoned, the target has the Paralyzed condition."
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "habitat": [
+    "Coastal",
+    "Swamp",
+    "Underdark"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

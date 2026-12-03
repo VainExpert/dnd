@@ -15,9 +15,10 @@
   "ac": 15,
   "hp": {
     "average": 68,
-    "formula": ""
+    "formula": "8d8 + 32"
   },
   "speed": {
+    "walk": 30,
     "fly": 40
   },
   "abilities": {
@@ -57,6 +58,46 @@
       "text": "At the start of its turn, the abishai can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against it have advantage until the start of its next turn."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The abishai makes two attacks: one with its longsword and one with its claw."
+    },
+    {
+      "name": "Longsword",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands."
+    },
+    {
+      "name": "Claw",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) slashing damage."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage plus 3 (1d6) cold damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 163,
+  "ac_note": "natural armor",
+  "saving_throws": "Str +6, Con +7",
+  "senses": "darkvision 120 ft., passive Perception 11",
+  "damage_immunities": [
+    "cold, fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ],
+  "reactions": [
+    {
+      "name": "Vicious Reprisal",
+      "text": "In response to taking damage, the abishai makes a bite attack against a random creature within 5 feet of it. If no creature is within reach, the abishai moves up to half its speed toward an enemy it can see, without provoking opportunity attacks."
+    }
+  ]
 }

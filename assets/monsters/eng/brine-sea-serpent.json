@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 195,
-    "formula": ""
+    "formula": "17d12 + 85"
   },
   "speed": {
+    "walk": 0,
     "swim": 60
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -67,5 +69,25 @@
       "text": "The brine serpent releases a 50-foot cone\nof briny acid. Creatures in the area must make a DC 18 Dexterity saving\nthrow. On a failed saving throw, the target takes 72 (16d8) acid damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +10, Dex +7, Con +9",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "acid"
+  ],
+  "condition_immunities": [
+    "prone"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Tail Attack",
+      "text": "The brine serpent uses its tail attack."
+    },
+    {
+      "name": "Coiling Maneuver (Costs 2 Actions)",
+      "text": "The brine sea serpent attempts to\ngrapple a Large or smaller target. The target must make a DC 18 Strength\nsaving throw or be grappled and restrained. The sea serpent can’t use its\nother legendary actions or its Tail Slap if it’s grappling a target. At the\nbeginning of each of the brine serpent’s turns, the grappled target takes 18\n(3d8 + 5) bludgeoning damage."
+    }
+  ],
+  "legendary_actions_intro": "The brine sea serpent can take up to 3 legendary actions, choosing from\nthe options below. Only one legendary action option can be used at a time\nand only at the end of another creature’s turn. The serpent regains spent\nlegendary actions at the start of its turn."
 }

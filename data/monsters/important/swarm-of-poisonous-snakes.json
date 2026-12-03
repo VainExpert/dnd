@@ -1,22 +1,31 @@
 {
   "name": "Swarm of Poisonous Snakes",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 371,
   "size": "Medium",
   "type": {
-    "type": "swarm",
+    "type": "beast",
     "tags": [
       "medium",
-      "swarm",
+      "beast",
       "cr2",
       "monster-manual"
     ]
   },
   "alignment": "unaligned",
   "ac": 14,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 36,
-    "formula": ""
+    "formula": "8d8"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 10 ft.; Passive Perception 10",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -37,15 +47,74 @@
   "traits": [
     {
       "name": "Swarm",
-      "text": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny snake. The swarm can't regain hit points or gain temporary hit points."
+      "text": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny snake. The swarm can't regain Hit Points or gain Temporary Hit Points."
     }
   ],
   "actions": [
     {
       "name": "Bites",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 0 ft., one creature in the swarm's space. Hit: 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer. The target must make a DC 10 Constitution saving throw, taking 14 (4d6) poison damage on a failed save, or half as much damage on a successful one."
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (1d8 + 4) Piercing damage—or 6 (1d4 + 4) Piercing damage if the swarm is Bloodied—plus 10 (3d6) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "1d4+4",
+          "average": 6,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Swarm of Venomous Snakes",
+  "swarm_size": "Tiny",
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "prone",
+    "restrained",
+    "stunned"
+  ],
+  "habitat": [
+    "Coastal",
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Swamp"
+  ],
+  "aliases": [
+    "Swarm of Venomous Snakes"
+  ]
 }

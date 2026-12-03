@@ -1,23 +1,33 @@
 {
   "name": "Berserker",
-  "size": "Mittelgroß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 37,
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr2",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any chaotic alignment",
+  "alignment": "neutral",
   "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 67,
-    "formula": ""
+    "formula": "9d8 + 27"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 12,
@@ -28,8 +38,9 @@
   },
   "skills": {},
   "languages": [
-    "any one language (usually Common)"
+    "Common"
   ],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -37,16 +48,47 @@
   },
   "traits": [
     {
-      "name": "Leichtsinnig",
-      "text": "Zu Beginn seines Zuges erhält der Berserker bei allen Angriffswürfen mit Nahkampfwaffen in diesem Zug einen Vorteil, doch Angriffswürfe gegen ihn haben bis zum Beginn seines nächsten Zuges einen Vorteil."
+      "name": "Bloodied Frenzy",
+      "text": "While Bloodied, the berserker has Advantage on attack rolls and saving throws."
     }
   ],
   "actions": [
     {
       "name": "Greataxe",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 9 (1d12 + 3) Schnittschaden."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 9 (1d12 + 3) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d12+3",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Greataxe",
+    "Hide Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments",
+    "Individual"
+  ]
 }

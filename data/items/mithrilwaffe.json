@@ -1,23 +1,23 @@
 {
   "id": "mithril-waffe",
   "type": "item",
-  "name": "Mithril Waffe",
+  "name": "Mithril Weapon",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "weapon",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,13 +41,24 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Eine geschmiedete Waffe aus Mithril. Sie ist leichter, magisch und bekommt dieselben Vorteile, wie von Silber.",
+  "text": "A forged weapon made of Mithril. It's lighter, magical, and it gets the same benefits as silver.",
   "tags": [
-    "abenteuer",
-    "magisch",
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "adventuring",
+    "magic",
     "mithril",
-    "schmied",
-    "waffe",
-    "kampf"
+    "blacksmith",
+    "combat"
+  ],
+  "aliases": [
+    "Mithril Waffe"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

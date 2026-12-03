@@ -1,6 +1,6 @@
 {
-  "name": "Angulotl-Klinge",
-  "size": "Klein",
+  "name": "Angulotl Blade",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,10 @@
   "ac": 12,
   "hp": {
     "average": 14,
-    "formula": ""
+    "formula": "4d6"
   },
   "speed": {
+    "walk": 20,
     "climb": 20,
     "swim": 30
   },
@@ -43,29 +44,87 @@
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Die Klinge kann Luft und Wasser aufnehmen."
+      "name": "Amphibious",
+      "text": "The blade can breathe air and water."
     },
     {
-      "name": "Rutschig",
-      "text": "Angriffe aus der Hinterhaltposition gegen die Klinge werden mit Nachteil ausgeführt."
+      "name": "Slippery",
+      "text": "Opportunity attacks against the blade are made with disadvantage."
     },
     {
-      "name": "giftig",
-      "text": "Wenn eine Kreatur die Klinge mit einem Nahkampfangriff trifft, während sie sich5 feetin ihrer Nähe befindet, oder die Klinge berührt, erleidet diese Kreatur 2 (1d4) Giftschaden."
+      "name": "Toxiferous",
+      "text": "When a creature hits the blade with a melee attack while within 5 feet of them or touches the blade, that creature takes 2 (1d4) poison damage.",
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "1d4",
+          "average": 2,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Machete",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 5 (1d6 + 2) Schnittschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Unentschieden",
+      "name": "Dart",
       "type": "special",
-      "text": "Fernkampfangriff: +4 auf den Treffer, Reichweite20/60  Fuß, ein Ziel. Treffer: 4 (1d4 + 2) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +4 to hit, range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Wild Hop",
+      "text": "The blade jumps a number of feet up to their walking speed. If the blade uses this bonus action to jump at least 10 feet straight toward a creature, the next Machete attack the blade makes agains that creature on the same turn is made with advantage."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/angulotl-blade",
+  "aliases": [
+    "Angulotl-Klinge"
+  ]
 }

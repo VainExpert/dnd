@@ -15,9 +15,11 @@
   "ac": 18,
   "hp": {
     "average": 117,
-    "formula": ""
+    "formula": "18d8+36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 10,
@@ -35,12 +37,27 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The priest is a 9th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks). It has the following cleric spells prepared:\n\n* Cantrips (at will): <i>light, mending, sacred flame, spare the dying</i>\n\n* 1st level (4 slots): <i>divine favor, guiding bolt, healing word, shield of faith</i>\n\n* 2nd level (3 slots): <i>lesser restoration, magic weapon, prayer of healing, silence, spiritual weapon</i>\n\n* 3rd level (3 slots): <i>beacon of hope, crusader's mantle, dispel magic, revivify, spirit guardians, water wall</i>\n\n* 4th level (3 slots): <i>banishment, freedom of movement, guardian of faith, stoneskin</i>\n\n* 5th level (1 slot): <i>flame strike, mass cure wounds, hold monster</i>"
+      "text": "The priest is a 9th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks). It has the following cleric spells prepared:\n\n* Cantrips (at will): <i>light, mending, sacred flame, spare the dying</i>\n\n* 1st level (4 slots): <i>divine favor, guiding bolt, healing word, shield of faith</i>\n\n* 2nd level (3 slots): <i>lesser restoration, magic weapon, prayer of healing, silence, spiritual weapon</i>\n\n* 3rd level (3 slots): <i>beacon of hope, crusader's mantle, dispel magic, revivify, spirit guardians, water wall</i>\n\n* 4th level (3 slots): <i>banishment, freedom of movement, guardian of faith, stoneskin</i>\n\n* 5th level (1 slot): <i>flame strike, mass cure wounds, hold monster</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -52,8 +69,35 @@
     {
       "name": "Maul",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (2d6 +3) bludgeoning damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (2d6 +3) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "saving_throws": "Con +6, Wis +7",
+  "reactions": [
+    {
+      "name": "Guided Strike (Recharges after a Short or Long Rest)",
+      "text": "The priest grants a +10 bonus to an attack roll made by itself or another creature within 30 feet of it. The priest can make this choice after the roll is made but before it hits or misses."
+    }
+  ],
+  "senses": "passive Perception 13"
 }

@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 149,
-    "formula": ""
+    "formula": "13d12 + 65"
   },
   "speed": {
+    "walk": 0,
     "fly": 100
   },
   "abilities": {
@@ -82,5 +83,20 @@
       "text": "The thuellai creates an icy blizzard in the area around it. A 50-foot radius sphere surrounding the theullai fills with icy fog, whirling snow, and driving ice crystals. Vision is lightly obscured, and creatures have disadvantage on Wisdom (Perception) checks that rely on vision or hearing. The ground in the affected area becomes difficult terrain. The effect lasts for 10 minutes and moves with the theullai."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Int +4, Wis +4, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ],
+  "speed_note": "0 ft., fly 100 ft. (hover)"
 }

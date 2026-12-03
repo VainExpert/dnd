@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 429,
-    "formula": ""
+    "formula": "26d20 + 156"
   },
   "speed": {
+    "walk": 50,
     "swim": 100
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "21",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 33000
   },
   "traits": [
     {
@@ -66,5 +68,29 @@
       "text": "All creatures within 60 ft. of Quackthulhu must succeed on a DC 16 Wisdom saving throw or become\nparalyzed until the end of Quackthulhu's next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +12, Con +11, Wis +7",
+  "senses": "blindsight 120 ft., darkvision 120 ft., passive Perception 15",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Tentacle",
+      "text": "Quackthulhu makes a tentacle attack."
+    },
+    {
+      "name": "Ground Slam",
+      "text": "All creatures within 5 ft. of Quackthulhu must succeed on a DC 14 Strength saving throw or be pushed 10 ft. away."
+    },
+    {
+      "name": "Command Infected",
+      "text": "A creature within 60 ft. of Quackthulhu who is currently infected moves up to half its speed and makes a single\nweapon attack against a creature of Quackthulhu's choice."
+    }
+  ],
+  "legendary_actions_intro": "Quackthulhu can take 3 legendary actions, choosing from the options below.  Only one legendary action can be used at a time and only at\nthe end of another creature's turn.  Quackthulhu regains spent legendary actions at the start of its turn."
 }

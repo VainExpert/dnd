@@ -1,23 +1,23 @@
 {
   "id": "zauberstab-der-zierde",
   "type": "item",
-  "name": "Zauberstab der Zierde",
+  "name": "Wand of Adornment",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Schreiner"
+    "Carpenter"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "wand",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,9 +41,20 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Du kannst ein winziges Objekt, das nicht mehr als 0.5 g wiegt über der Spitze des Stabes platzieren.. Das Objekt schwebt dann immer pber der Spitze des Stabes und kann sich langsam drehen. Der Stab kann bis zu 3 solcher Objekte halten.",
+  "text": "You can place a Tiny object weighing no more than 0.5 g above the wand's tip. The object floats there and can slowly spin. The wand can hold up to 3 such objects.",
   "tags": [
-    "magisch",
-    "zauberstab"
+    "wand",
+    "equippable",
+    "slot-hand",
+    "magic"
+  ],
+  "aliases": [
+    "Zauberstab der Zierde"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

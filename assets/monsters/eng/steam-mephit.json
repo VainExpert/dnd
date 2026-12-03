@@ -1,5 +1,9 @@
 {
   "name": "Steam Mephit",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 208,
   "size": "Small",
   "type": {
     "type": "elemental",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral evil",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 21,
-    "formula": ""
+    "average": 17,
+    "formula": "5d6"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -27,11 +36,13 @@
     "wis": 10,
     "cha": 12
   },
-  "skills": {},
+  "skills": {
+    "Stealth": 2
+  },
   "languages": [
-    "Aquan",
-    "Ignan"
+    "Primordial (Aquan, Ignan)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -39,30 +50,33 @@
   },
   "traits": [
     {
-      "name": "Death Burst",
-      "text": "When the mephit dies, it explodes in a cloud of steam. Each creature within 5 ft. of the mephit must succeed on a DC 10 Dexterity saving throw or take 4 (1d8) fire damage."
+      "name": "Blurred Form",
+      "text": "Attack rolls against the mephit are made with Disadvantage unless the mephit has the Incapacitated condition."
     },
     {
-      "name": "Innate Spellcasting (1/Day)",
-      "text": "The mephit can innately cast blur, requiring no material components. Its innate spellcasting ability is Charisma."
+      "name": "Death Burst",
+      "text": "The mephit explodes when it dies. Dexterity Saving Throw: DC 10, each creature in a 5-foot Emanation originating from the mephit. Failure: 5 (2d4) Fire damage. Success: Half damage."
     }
   ],
   "actions": [
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one creature. Hit: 2 (1d4) slashing damage plus 2 (1d4) fire damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Slashing damage plus 2 (1d4) Fire damage."
     },
     {
       "name": "Steam Breath (Recharge 6)",
-      "type": "special",
-      "text": "The mephit exhales a 15-foot cone of scalding steam. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 4 (1d8) fire damage on a failed save, or half as much damage on a successful one."
-    },
-    {
-      "name": "Variant: Summon Mephits (1/Day)",
-      "type": "special",
-      "text": "The mephit has a 25 percent chance of summoning 1d4 mephits of its kind. A summoned mephit appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other mephits. It remains for 1 minute, until it or its summoner dies, or until its summoner dismisses it as an action."
+      "text": "Constitution Saving Throw: DC 10, each creature in a 15-foot Cone. Failure: 5 (2d4) Fire damage, and the target's Speed decreases by 10 feet until the end of the mephit's next turn. Success: Half damage only. Failure or Success: Being underwater doesn't grant Resistance to this Fire damage."
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Elemental"
+  ]
 }

@@ -1,16 +1,69 @@
 {
   "id": "brandmarkendes-niederstrecken",
-  "name": "Brandmarkendes Niederstrecken",
+  "name": "Shining Smite",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Selbst",
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action, which you take immediately after hitting a creature with a Melee weapon or an Unarmed Strike",
+  "range": "Self",
   "components": "V",
-  "duration": "Konzentration, bis zu 1 min",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "Der nächste Treffer mit einem Waffenangriff, bevor der Zauber endet, lässt deine Waffe astral leuchten: +2W6 Strahlenschaden.\nDas Ziel wird sichtbar, falls es unsichtbar ist, strahlt gedimmtes Licht in 1,5 m Radius aus und kann nicht unsichtbar werden, bis der Zauber endet.\n\nAuf höheren Level gewirkt: +1W6 Strahlenschaden pro Level."
+  "text": "The target hit by the strike takes an extra 2d6 Radiant damage from the attack. Until the spell ends, the target sheds Bright Light in a 5-foot radius, attack rolls against it have Advantage, and it can't benefit from the Invisible condition.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 316,
+  "aliases": [
+    "Brandmarkendes Niederstrecken"
+  ],
+  "damage": [
+    {
+      "type": "radiant",
+      "dice": "2d6",
+      "text": "The target hit by the strike takes an extra 2d6 Radiant damage from the attack.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "light",
+      "text": "Until the spell ends, the target sheds Bright Light in a 5-foot radius, attack rolls against it have Advantage, and it can't benefit from the Invisible condition.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-radiant",
+    "light",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "concentration",
+    "damage",
+    "damage-radiant",
+    "light",
+    "scaling"
+  ]
 }

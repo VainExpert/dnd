@@ -1,6 +1,6 @@
 {
   "name": "Ash Drake",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 16,
   "hp": {
     "average": 117,
-    "formula": ""
+    "formula": "18d6 + 54"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -42,30 +43,40 @@
   "traits": [],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Aschdrache führt einen Bissangriff und zwei Klauenangriffe aus."
+      "text": "The ash drake makes one bite attack and two claw attacks."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 9 (2d6 + 2) Durchdringungsschaden + 3 (1d6) Feuerschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) piercing damage + 3 (1d6) fire damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 9 (2d6 + 2) Schnittschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage."
     },
     {
-      "name": "Aschewolke",
+      "name": "Ash Cloud",
       "type": "special",
-      "text": "Ein Aschdrache kann mit den Flügeln schlagen und eine Aschewolke erzeugen, die sich von ihm ausgehend in alle Richtungen10 feet ausbreitet. Diese Wolke bietet halbe Deckung, wobei der Aschdrache durch seine eigene Wolke hindurch normal sehen kann. Jede Kreatur, die die Wolke betritt oder ihren Zug in der Wolke beginnt, muss einenDC 14Konstitutions-Rettungswurf bestehen, sonst ist sie für1d6  Runden geblendet."
+      "text": "An ash drake can beat its wings and create a cloud of ash that extends 10 feet in all directions, centered on itself. This cloud provides half cover, though the ash drake can see normally through its own cloud. Any creature that enters or starts its turn in the cloud must succeed on a DC 14 Constitution saving throw or become blinded for 1d6 rounds."
     },
     {
-      "name": "Ascheatem (Aufladen 6)",
+      "name": "Ash Breath (recharge 6)",
       "type": "special",
-      "text": "Ein Asche-Drachenmann speit einen 20 Fuß breiten Kegel glühend heißer, erstickender Asche aus. Alle Ziele, die sich im Weg dieses Strahls befinden, erleiden 14 (4d6) Feuerschaden und werden für eine Minute vergiftet; ein erfolgreicherDC 13Geschicklichkeits-Rettungswurf halbiert den Schaden und hebt die Vergiftung auf. Eine vergiftete Kreatur wiederholt den Rettungswurf am Ende jedes ihrer Züge und beendet den Effekt auf sich selbst mit einem erfolgreichen Rettungswurf."
+      "text": "An ash drake spews a 20-foot cone of blistering hot, choking ash. Any targets in the path of this spray takes 14 (4d6) fire damage and become poisoned for one minute; a successful DC 13 Dexterity saving throw reduces damage by half and negates the poisoning. A poisoned creature repeats the saving throw at the end of each of its turns, ending the effect on itself with a successful save."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +4",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "condition_immunities": [
+    "paralyzed, unconscious"
+  ],
+  "damage_resistances": [
+    "fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ash-drake"
 }

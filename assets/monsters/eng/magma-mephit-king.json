@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "10d8 + 20"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -76,5 +78,12 @@
       "text": "The mephit causes a ball\nof lava to appear in the throat of a creature it can\nsee within 90 ft. That creature must make a DC 13\nConstitution saving throw, taking 27 (5d10) fire\ndamage on a failed save and the creature is silenced\nas their throat is charred, or half as much damage\nand not silenced on a successful save. The silence\nlasts until the creature takes a short rest or is\nhealed by lesser restoration or similar magic."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

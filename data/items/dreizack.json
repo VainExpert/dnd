@@ -1,21 +1,21 @@
 {
   "id": "dreizack",
   "type": "item",
-  "name": "Dreizack",
+  "name": "Trident",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 2,
@@ -23,9 +23,21 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "properties": [
+      "thrown",
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d10",
+    "range": "20/60",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,15 +53,32 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "stich",
-    "krieg",
-    "nahkampf",
-    "geworfen",
-    "reichweite",
-    "vielseitig",
-    "umwerfen"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "thrown",
+    "versatile",
+    "damage-piercing",
+    "adventuring",
+    "combat",
+    "piercing",
+    "martial",
+    "melee",
+    "Disposaled",
+    "Range",
+    "topple"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Dreizack"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "thrown",
+    "damage-piercing"
   ]
 }

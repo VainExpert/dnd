@@ -1,11 +1,15 @@
 {
   "name": "Githyanki Knight",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 135,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "aberration",
     "tags": [
       "medium",
-      "humanoid",
+      "aberration",
       "cr8",
       "monster-manual",
       "gith"
@@ -13,11 +17,17 @@
   },
   "alignment": "lawful evil",
   "ac": 18,
-  "hp": {
-    "average": 91,
-    "formula": ""
+  "initiative": {
+    "bonus": 5,
+    "score": 15
   },
-  "speed": {},
+  "hp": {
+    "average": 117,
+    "formula": "18d8 + 36"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
@@ -28,29 +38,48 @@
   },
   "skills": {},
   "languages": [
+    "Common",
     "Gith"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "8",
+    "xp": 3900,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Innate Spellcasting (Psionics)",
-      "text": "The githyanki's innate spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no components:\n\n* At will: <i>mage hand </i>(the hand is invisible)\n\n* 3/day each: <i>jump, misty step, nondetection </i>(self only)<i>, tongues</i>\n\n* 1/day each: <i>plane shift, telekinesis</i>"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The githyanki makes two silver greatsword attacks."
+      "text": "The githyanki makes three Silver Sword attacks. It can replace one attack with a use of Spellcasting to cast Telekinesis if available."
     },
     {
-      "name": "Silver Greatsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 10 (3d6) psychic damage. This is a magic weapon attack. On a critical hit against a target in an astral body (as with the astral projection spell), the githyanki can cut the silvery cord that tethers the target to its material body, instead of dealing damage."
+      "name": "Silver Sword",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage plus 14 (4d6) Psychic damage. Critical Hit: If the target is in an astral body (as with the Astral Projection spell), the githyanki can cut the silvery cord that tethers the target to its material body instead of dealing damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The githyanki casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 13):\n\nAt Will: Mage Hand (the hand is Invisible)\n\n2/Day Each: Nondetection (self only), Tongues\n\n1/Day Each: Plane Shift, Telekinesis"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 5,
+    "int": 5,
+    "wis": 5
+  },
+  "bonus_actions": [
+    {
+      "name": "Misty Step (2/Day)",
+      "text": "The githyanki casts Misty Step, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "gear": [
+    "Plate Armor"
+  ],
+  "habitat": [
+    "Planar, Astral"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

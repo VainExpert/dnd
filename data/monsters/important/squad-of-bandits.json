@@ -14,9 +14,11 @@
   "ac": 11,
   "hp": {
     "average": 33,
-    "formula": ""
+    "formula": "6d8 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 10,
@@ -44,8 +46,42 @@
     {
       "name": "Scimitars",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 13 (2d6 + 6) slashing damage,\nor 6 (1d6 + 3) slashing damage if the swarm has\nhalf of its hit points or fewer."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 13 (2d6 + 6) slashing damage,\nor 6 (1d6 + 3) slashing damage if the swarm has\nhalf of its hit points or fewer.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+6",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "senses": "passive Perception 10",
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, slashing"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Rug of Smothering",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 17,
   "size": "Large",
   "type": {
     "type": "construct",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 12,
-  "hp": {
-    "average": 33,
-    "formula": ""
+  "initiative": {
+    "bonus": 4,
+    "score": 14
   },
-  "speed": {},
+  "hp": {
+    "average": 27,
+    "formula": "5d10"
+  },
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 17,
     "dex": 14,
@@ -27,31 +37,67 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 6",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Antimagic Susceptibility",
-      "text": "The rug is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the rug must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
-    },
-    {
-      "name": "Damage Transfer",
-      "text": "While it is grappling a creature, the rug takes only half the damage dealt to it, and the creature grappled by the rug takes the other half."
-    },
-    {
-      "name": "False Appearance",
-      "text": "While the rug remains motionless, it is indistinguishable from a normal rug."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Smother",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one Medium or smaller creature. Hit: The creature is grappled (escape DC 13). Until this grapple ends, the target is restrained, blinded, and at risk of suffocating, and the rug can't smother another target. In addition, at the start of each of the target's turns, the target takes 10 (2d6 + 3) bludgeoning damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the rug can give it the Grappled condition (escape DC 13) instead of dealing damage. Until the grapple ends, the target has the Blinded and Restrained conditions, is suffocating, and takes 10 (2d6 + 3) Bludgeoning damage at the start of each of its turns. The rug can smother only one creature at a time.\n\nWhile grappling the target, the rug can't take this action, the rug halves the damage it takes (round down), and the target takes the same amount of damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+3",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Animated Rug of Smothering",
+  "damage_immunities": [
+    "poison",
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "habitat": [
+    "Urban"
+  ],
+  "aliases": [
+    "Animated Rug of Smothering"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 19,
   "hp": {
     "average": 189,
-    "formula": ""
+    "formula": "18d10 + 90"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 13,
@@ -37,6 +39,32 @@
     "proficiency_bonus": 4
   },
   "traits": [],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The gray render makes three attacks: one with its bite and two with its claws."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) piercing damage. If the target is Medium or smaller, the target must succeed on a DC 16 Strength saving throw or be knocked prone."
+    },
+    {
+      "name": "Claws",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 13 (2d8 + 4) slashing damage. If the target is prone an additional 7 (2d6) bludgeoning damage is dealt to the target."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 209,
+  "ac_note": "natural armor",
+  "saving_throws": "Str +8, Con +9",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "reactions": [
+    {
+      "name": "Bloody Rampage",
+      "text": "When the gray render takes damage, it makes one attack with its claws against a random creature within its reach, other than its master."
+    }
+  ]
 }

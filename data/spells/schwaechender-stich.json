@@ -1,16 +1,82 @@
 {
   "id": "schwaechender-stich",
-  "name": "Schwächender Stich",
+  "name": "Sapping Sting",
   "level": 0,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Magier"
+    "Wizard"
   ],
-  "text": "Du raubst einer Kreatur in Reichweite, die du sehen kannst, Vitalität.\nDas Ziel muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 1W4 nekrotischer Schaden und es liegt am Boden.\n\nAuf höheren Level: Schaden steigt um je 1W4 auf Level 5, 11 und 17."
+  "text": "You sap the vitality of one creature you can see in range. The target must succeed on a Constitution saving throw or take 1d4 necrotic damage and fall prone.\n\nThis spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).",
+  "source": "EGW",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-egw.json",
+  "source_page_number": 189,
+  "aliases": [
+    "Schwächender Stich"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "necrotic",
+      "dice": "1d4",
+      "timing": "failed-save",
+      "text": "The target must succeed on a Constitution saving throw or take 1d4 necrotic damage and fall prone.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d4"
+        },
+        {
+          "level": 11,
+          "dice": "3d4"
+        },
+        {
+          "level": 17,
+          "dice": "4d4"
+        }
+      ],
+      "target": "damage",
+      "text": "This spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-necromancy",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-necromancy",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ]
 }

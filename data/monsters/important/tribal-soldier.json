@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 32,
-    "formula": ""
+    "formula": "5d8 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 15,
@@ -53,13 +55,57 @@
     {
       "name": "Glaive",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 10\nft., one target. Hit: 7 (1d10 + 2) slashing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 10\nft., one target. Hit: 7 (1d10 + 2) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d10+2",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Javelin",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range\n30/120 ft., one target. Hit: 5 (1d6 + 2) piercing\ndamage."
+      "text": "Ranged Weapon Attack: +4 to hit, range\n30/120 ft., one target. Hit: 5 (1d6 + 2) piercing\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "senses": "passive Perception 11",
+  "reactions": [
+    {
+      "name": "Readied Strike",
+      "text": "Whenever a creature enters the\nreach of the soldier's glaive, the soldier can\nimmediately make a glaive attack against that\ncreature at disadvantage."
+    }
+  ]
 }

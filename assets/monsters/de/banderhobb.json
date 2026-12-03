@@ -1,6 +1,6 @@
 {
   "name": "Banderhobb",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,15 @@
       "volos-guide"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 15,
   "hp": {
     "average": 84,
-    "formula": ""
+    "formula": "8d10+40"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 12,
@@ -35,39 +37,46 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
-      "name": "Resonanzverbindung",
-      "text": "Wenn der Banderhobb auch nur das kleinste Stückchen eines Lebewesens oder eines Gegenstands bei sich trägt, etwa eine Haarsträhne oder einen Holzsplitter, kennt er den direktesten Weg zu diesem Lebewesen oder Gegenstand, sofern es sich in einem Umkreis von 1 Meile um den Banderhobb befindet."
+      "name": "Resonant Connection",
+      "text": "If the banderhobb has even a tiny piece of a creature or an obect in its possession, such as a lock of hair or a splinter of wood, it knows the most direct route to that creature or object if it is within1 mile of the banderhobb."
     },
     {
-      "name": "Schatten-Tarnung",
-      "text": "Bei schwachem Licht oder Dunkelheit kann der Banderhobb die Aktion „Verstecken“ als Bonusaktion ausführen."
+      "name": "Shadow Stealth",
+      "text": "While in dim light or darkness, the banderhobb can take the Hide action as a bonus action."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 22 (5d6+5) Durchdringungsschaden, und das Ziel wird festgehalten (Befreiung DC 15), sofern es sich um eine Kreatur der Größe „Groß“ oder kleiner handelt. Bis dieser Festhalteschlag endet, ist das Ziel bewegungsunfähig, und der Banderhobb kann seinen Biss- oder Zungenangriff nicht gegen ein anderes Ziel einsetzen."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 22 (5d6+5) piercing damage, and the target is grappled (escape DC 15) if it is a Large or smaller creature. Until this grapple ends, the target is restrained, and the banderhobb can't use its bite attack or tongue attack on another target."
     },
     {
-      "name": "Zunge",
+      "name": "Tongue",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffer, Reichweite15 ft: , ein Ziel. Treffer: 10 (3d6) nekrotischer Schaden, und das Ziel muss einenDC 15  Stärke-Rettungswurf durchführen. Bei einem misslungenen Rettungswurf wird das Ziel auf ein Feld innerhalb5 feetvon  des Banderhobbs gezogen, der eine Bonusaktion nutzen kann, um einen Bissangriff gegen das Ziel auszuführen."
+      "text": "Melee Weapon Attack: +8 to hit, reach 15 ft., one target. Hit: 10 (3d6) necrotic damage, and the target must make a DC 15 Strength savng throw. On a failed save, the target is pulled to a space within 5 feet of the banderhobb, which can use a bonus action to make a bite attack against the target."
     },
     {
-      "name": "Schwalbe",
+      "name": "Swallow",
       "type": "special",
-      "text": "Der Banderhobb führt einen Bissangriff gegen eine mittelgroße oder kleinere Kreatur aus, die er im Griff hat. Trifft der Angriff, wird das Ziel verschlungen, und der Griff endet. Die verschlungene Kreatur ist geblendet und gefesselt, sie hat vollständige Deckung gegen Angriffe und andere Effekte außerhalb des Banderhobbs und erleidet zu Beginn jedes Zuges des Banderhobbs 10 (3d6) nekrotischen Schaden. Eine Kreatur, deren Trefferpunkte auf diese Weise auf 0 reduziert wurden, erleidet keinen nekrotischen Schaden mehr und ist stabil.\n\nDer Banderhobb kann jeweils nur ein Ziel verschlucken. Solange der Banderhobb nicht handlungsunfähig ist, kann er die Kreatur jederzeit (ohne Aktion) in einen Raum innerhalb5 feetvon  von sich auswürgen. Die Kreatur landet in liegender Position. Wenn der Banderhobb stirbt, würgt er ebenfalls eine verschluckte Kreatur aus."
+      "text": "The banderhobb makes a bite attack against a Medium or smaller creature it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed creature is blinded and restrained, it has total cover against attacks and other effects outside the banderhobb and it takes 10 (3d6) necrotic damage at the start of each of the banderhobb's turns. A creature reduced to 0 hit points in this way stops taking necrotic damage and becomes stable.\n\nThe banderhobb can have only one target swallowed at a time. While the banderhobb isn't incapacitated, it can regurgitate the creature at any time (no action required) in a space within 5 feet of it. The creature exits prone. If the banderhobb dies, it likewise regurgitates a swallowed creature."
     },
     {
-      "name": "Schattenschritt",
+      "name": "Shadow Step",
       "type": "special",
-      "text": "Der Banderhobb teleportiert sich auf magische Weise30 feetzu einem freien Platz in schwachem Licht oder Dunkelheit, den er sehen kann. Vor oder nach dem Teleportieren kann er einen Biss- oder Zungenangriff ausführen."
+      "text": "The banderhobb magically teleports up to 30 feet to an unoccupied space of dim light or darkness that it can see. Before or after teleporting, it can make a bite or tongue attack."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft.",
+  "condition_immunities": [
+    "charmed, frightened"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/banderhobb"
 }

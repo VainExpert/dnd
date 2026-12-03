@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 97,
-    "formula": ""
+    "formula": "15d10 + 15"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -63,5 +65,18 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 10 (2d6 + 3) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Int +7, Wis +6, Cha +7",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 20",
+  "damage_vulnerabilities": [
+    "psychic"
+  ],
+  "speed_note": "40 ft., fly 80 ft. (hover)",
+  "psionics": [
+    {
+      "name": "Charges",
+      "text": "15 | ***Recharge:*** 1d6 | ***Fracture:*** 18"
+    }
+  ]
 }

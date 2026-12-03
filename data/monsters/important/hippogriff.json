@@ -1,5 +1,9 @@
 {
   "name": "Hippogriff",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 169,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 19,
-    "formula": ""
+    "average": 26,
+    "formula": "4d10 + 4"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -31,6 +40,7 @@
     "Perception": 5
   },
   "languages": [],
+  "senses": "Passive Perception 15",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -38,26 +48,41 @@
   },
   "traits": [
     {
-      "name": "Keen Sight",
-      "text": "The hippogriff has advantage on Wisdom (Perception) checks that rely on sight."
+      "name": "Flyby",
+      "text": "The hippogriff doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The hippogriff makes two attacks: one with its beak and one with its claws."
+      "text": "The hippogriff makes two Rend attacks."
     },
     {
-      "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage."
-    },
-    {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Grassland",
+    "Hill",
+    "Mountain"
+  ]
 }

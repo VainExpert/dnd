@@ -1,25 +1,25 @@
 {
   "id": "streitkolben-des-zusammenbruchs",
   "type": "item",
-  "name": "Streitkolben des Zusammenbruchs",
+  "name": "Mace of Disruption",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "",
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -27,9 +27,16 @@
   },
   "price": {
     "amount": 700,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [],
+    "mastery": [
+      "Sap"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -43,14 +50,41 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du einen Unhold oder Untoten mit dieser magischen Waffe triffst, erleidet diese Kreatur zusätzlich 2W6 gleißenden Schaden. Wenn das Ziel nach Erleiden des Schadens noch höchstens 25 TP hat, muss es einen SG-15 WIS-Rettungswurf bestehen, oder es wird zerstört. Bei einem erfolgreichen Rettungswurf ist die Kreatur bis zum Ende deines nächsten Zugs von dir verängstigt. Wenn du diese Waffe hältst, spendet sie im Radius von 6 m helles Licht und im Radius von weiteren 6 m gedimmtes Licht.",
+  "text": "When you hit a Fiend or an Undead with this magic weapon, that creature takes an extra 2d6 Radiant damage. If the target has 25 Hit Points or fewer after taking this damage, it must succeed on a DC 15 Wisdom saving throw or be destroyed. On a successful save, the creature has the Frightened condition until the end of your next turn.\n\nLight. While you hold this weapon, it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
   "tags": [
-    "magisch",
-    "waffe",
-    "streitkolben",
-    "religion",
-    "verängstigt",
-    "unholde",
-    "untote"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "damage-bludgeoning",
+    "save-wis",
+    "magic",
+    "mace",
+    "Religion",
+    "frightened",
+    "Unfaithful",
+    "undead"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 276,
+  "aliases": [
+    "Streitkolben des Zusammenbruchs"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "damage-bludgeoning",
+    "save-wis"
   ]
 }

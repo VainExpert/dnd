@@ -14,9 +14,10 @@
   "ac": 25,
   "hp": {
     "average": 615,
-    "formula": ""
+    "formula": "30d20+300"
   },
   "speed": {
+    "walk": 60,
     "fly": 120
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "30",
-    "proficiency_bonus": 9
+    "proficiency_bonus": 9,
+    "xp": 155000
   },
   "traits": [
     {
@@ -93,5 +95,41 @@
       "text": "Each creature of Tiamat's choice that is within 240 feet of Tiamat and aware of her must succeed on a DC 26 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to Tiamat's Frightful Presence for the next 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +19, Dex +9, Wis +17",
+  "senses": "darkvision 240 ft., truesight 120 ft., passive Perception 36",
+  "damage_immunities": [
+    "acid, cold, fire, lightning, poison; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, frightened, poisoned, stunned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Bite",
+      "text": "Melee Weapon Attack: +19 to hit, reach 20 ft., one target. Hit: 32 (4d10 + 10) slashing damage plus 14 (4d6) acid damage (black dragon head), lightning damage (blue dragon head), poison damage (green dragon head), fire damage (red dragon head), or cold damage (white dragon head)."
+    },
+    {
+      "name": "Black Dragon Head: Acid Breath (Costs 2 Actions)",
+      "text": "Tiamat breathes acid in a 120-foot line that is 10 feet wide. Each creature in that line must make a DC 27 Dexterity saving throw, taking 67 (15d8) acid damage on a failed save, or half as much damage on a successful one."
+    },
+    {
+      "name": "Blue Dragon Head: Lightning Breath (Costs 2 Actions)",
+      "text": "Tiamat breathes lightning in a 120-foot line that is 10 feet wide. Each creature in that line must make a DC 27 Dexterity saving throw, taking 88 (16d10) lightning damage on a failed save, or half as much damage on a successful one."
+    },
+    {
+      "name": "Green Dragon Head: Poison Breath (Costs 2 Actions)",
+      "text": "Tiamat breathes poisonous gas in a 90-foot cone. Each creature in that area must make a DC 27 Constitution saving throw, taking 77 (22d6) poison damage on a failed save, or half as much damage on a successful one."
+    },
+    {
+      "name": "Red Dragon Head: Fire Breath (Costs 2 Actions)",
+      "text": "Tiamat breathes fire in a 90-foot cone. Each creature in that area must make a DC 27 Dexterity saving throw, taking 91 (26d6) fire damage on a failed save, or half as much damage on a successful one."
+    },
+    {
+      "name": "White Dragon Head: Cold Breath (Costs 2 Actions)",
+      "text": "Tiamat breathes an icy blast in a 90-foot cone. Each creature in that area must make a DC 27 Dexterity saving throw, taking 72 (16d8) cold damage on a failed save, or half as much damage on a successful one."
+    }
+  ],
+  "legendary_actions_intro": "Tiamat can take 5 legendary actions, choosing from the options listed. Only one legendary action option can be used at a time and only at the end of another creature's turn. Tiamat regains spent legendary actions at the start of her turn.\n\nTiamat's legendary action options are associated with her five dragon heads (a bite and a breath weapon for each). Once Tiamat chooses a legendary action option for one of her heads, she can't choose another one associated with that head until the start of her next turn."
 }

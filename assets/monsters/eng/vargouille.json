@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d4+6"
   },
   "speed": {
+    "walk": 5,
     "fly": 40
   },
   "abilities": {
@@ -56,5 +57,15 @@
       "text": "The vargouille shrieks. Each humanoid and beast within 30 feet of the vargouille and able to hear it must succeed on a DC 12 Wisdom saving throw or be frightened until the end of the vargouille's next turn. While frightened in this way, a target is stunned. If a target's saving throw is successful or the effect ends for ft., the target is immune to the Stunning Shriek of all vargouilles for 1 hour."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ]
 }

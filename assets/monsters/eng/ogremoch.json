@@ -14,9 +14,10 @@
   "ac": 20,
   "hp": {
     "average": 526,
-    "formula": ""
+    "formula": "27d20+243"
   },
   "speed": {
+    "walk": 50,
     "burrow": 50
   },
   "abilities": {
@@ -34,7 +35,8 @@
   ],
   "challenge": {
     "cr": "20",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 25000
   },
   "traits": [
     {
@@ -80,5 +82,32 @@
       "text": "Ogremoch summons up to three earth elementals and loses 30 hit points for each elemental he summons. Summoned elementals have maximum hit points, appear within 100 feet of Ogremoch, and disappear if Ogremoch is reduced to 0 hit points."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +14, Con +15, Wis +8",
+  "senses": "blindsight 120 ft., tremorsense 120 ft., passive Perception 12",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, poisoned, prone"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Illuminating Crystals",
+      "text": "Ogremoch's crystalline protrusions flare. Each creature within 30 feet of Ogremoch becomes outlined in orange light, shedding dim light in a 10-foot radius. Any attack roll against an affected creature has advantage if the attacker can see it, and the affected creature can't benefit from being invisible."
+    },
+    {
+      "name": "Stomp (Costs 2 Actions)",
+      "text": "Ogremoch stomps the ground, creating an earth tremor that extends in a 30-foot radius. Other creatures standing on the ground in that radius must succeed on a DC 23 Dexterity saving throw or fall prone."
+    },
+    {
+      "name": "Create Gargoyle (Costs 3 Actions)",
+      "text": "Ogremoch's hit points are reduced by 50 as he breaks off a chunk of his body and places it on the ground in an unoccupied space within 15 feet of him. The chunk of rock instantly transforms into a gargoyle and acts on the same initiative count as Ogremoch. Ogremoch can't use this action if he has 50 hit points or fewer. The gargoyle obeys Ogremoch's commands and fights until destroyed."
+    }
+  ],
+  "legendary_actions_intro": "The ogremoch can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time, and only at the end of another creature's turn. The ogremoch regains spent legendary actions at the start of its turn."
 }

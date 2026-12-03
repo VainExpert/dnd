@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 94,
-    "formula": ""
+    "formula": "9d10 + 45"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -33,12 +34,21 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
       "name": "Acid",
-      "text": "A creature that touches the golem or hits it with a melee attack\nwhile within 5 feet of it takes 9 (2d8) acid damage."
+      "text": "A creature that touches the golem or hits it with a melee attack\nwhile within 5 feet of it takes 9 (2d8) acid damage.",
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "2d8",
+          "average": 9,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Amorphous",
@@ -46,7 +56,24 @@
     },
     {
       "name": "Death Throes",
-      "text": "When the ooze golem drops to 0 hit points, its body\nexplodes in a 10-foot sphere. Creatures in that area must make a DC 15\nDexterity saving throw, taking 10 (3d6) acid damage on a failed saving\nthrow, or half as much damage on a successful saving throw. The area of\nthe golem’s death throes remains acidic for 1 minute after death, and any\ncreature that begins its turn in the area or enters it is affected as well."
+      "text": "When the ooze golem drops to 0 hit points, its body\nexplodes in a 10-foot sphere. Creatures in that area must make a DC 15\nDexterity saving throw, taking 10 (3d6) acid damage on a failed saving\nthrow, or half as much damage on a successful saving throw. The area of\nthe golem’s death throes remains acidic for 1 minute after death, and any\ncreature that begins its turn in the area or enters it is affected as well.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Immutable Form",
@@ -78,8 +105,41 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13\n(2d8 + 4) bludgeoning damage plus 9 (2d8) acid damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13\n(2d8 + 4) bludgeoning damage plus 9 (2d8) acid damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d8+4",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "acid",
+          "dice": "2d8",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 10",
+  "damage_immunities": [
+    "acid, cold, poison, lightning, psychic; bludgeoning, piercing, and slashing from nonmagical weapons that aren’t adamantine"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned, prone"
+  ]
 }

@@ -1,18 +1,84 @@
 {
   "id": "hexenpfeil",
-  "name": "Hexenpfeil",
+  "name": "Witch Bolt",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (ein Ast eines, vom Blitz getroffenen, Baumes)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a twig struck by lightning)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Ein Strahl knisternder, blauer Energie schießt auf eine Kreatur in Reichweite und erschafft einen anhaltenden Blitzbogen zwischen dir und dem Ziel.\nDu machst einen Fernkampf-Zauberangriff gegen Ziel.\nBei Treffer: 1W12 Blitzschaden und für die Wirkungsdauer kannst du eine Aktion ausführen, um weitere 1W12 Blitzschaden zuzufügen.\nDer Zauber endet, wenn du mit deiner Aktion etwas anderes machst oder das Ziel außerhalb der Reichweite oder vollständig in Deckung von dir ist.\n\nAuf höheren Level gewirkt: pro Level 1W12 mehr Blitzschaden"
+  "text": "A beam of crackling energy lances toward a creature within range, forming a sustained arc of lightning between you and the target. Make a ranged spell attack against it. On a hit, the target takes 2d12 Lightning damage.\n\nOn each of your subsequent turns, you can take a Bonus Action to deal 1d12 Lightning damage to the target automatically, even if the first attack missed.\n\nThe spell ends if the target is ever outside the spell's range or if it has Total Cover from you.\n\nUsing a Higher-Level Spell Slot. The initial damage increases by 2d12 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 343,
+  "aliases": [
+    "Hexenpfeil"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "lightning",
+      "dice": "2d12",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 2d12 Lightning damage.",
+      "inferred_from_text": true
+    },
+    {
+      "type": "lightning",
+      "dice": "1d12",
+      "text": "On each of your subsequent turns, you can take a Bonus Action to deal 1d12 Lightning damage to the target automatically, even if the first attack missed.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "2d12"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The initial damage increases by 2d12 for each spell slot level above 1.",
+      "inferred_from_text": true,
+      "verification_required": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-lightning",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-lightning",
+    "scaling"
+  ]
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Baba Lysagas kriechende Hütte",
-  "size": "Gigantisch",
+  "name": "Baba Lysaga's Creeping Hut",
+  "size": "Gargantuan",
   "type": {
     "type": "construct",
     "tags": [
@@ -10,13 +10,15 @@
       "curse-of-strahd"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 16,
   "hp": {
     "average": 263,
-    "formula": ""
+    "formula": "17d10+85"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 26,
     "dex": 7,
@@ -31,38 +33,52 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
-      "name": "Künstliche Natur",
-      "text": "Ein belebtes Objekt benötigt weder Luft noch Nahrung, Getränke oder Schlaf.\n\nDie Magie, die ein Objekt belebt, wird gebannt, sobald die Trefferpunkte des Konstrukts auf 0 sinken. Ein belebtes Objekt, dessen Trefferpunkte auf 0 gesunken sind, wird leblos und ist zu stark beschädigt, um für irgendjemanden noch von Nutzen oder Wert zu sein."
+      "name": "Constructed Nature",
+      "text": "An animated object doesn't require air, food, drink, or sleep.\n\nThe magic that animates an object is dispelled when the construct drops to 0 hit points. An animated object reduced to 0 hit points becomes inanimate and is too damaged to be of much use or value to anyone."
     },
     {
-      "name": "Anfälligkeit für Magie",
-      "text": "Die Hütte ist handlungsunfähig, solange sich der magische Edelstein, der sie belebt, im Wirkungsbereich eines Antimagiefeldes befindet. Wird sie von „Magie bannen“ getroffen, muss die Hütte einen Konstitutions-Rettungswurf gegen die Zauberrettungs-Schwierigkeitsklasse des Zauberers bestehen, andernfalls fällt sie für 1 Minute bewusstlos."
+      "name": "Antimagic Susceptibility",
+      "text": "The hut is incapacitated while the magic gem that animates it is in the area of an antimagic field. If targeted by dispel magic, the hut must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
     },
     {
       "name": "Siege Monster",
-      "text": "Die Hütte fügt Objekten und Gebäuden doppelten Schaden zu."
+      "text": "The hut deals double damage to objects and structures."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Hütte führt drei Angriffe mit ihren Wurzeln aus. Sie kann einen dieser Angriffe durch einen Steinangriff ersetzen."
+      "text": "The hut makes three attacks with its roots. It can replace one of these attacks with a rock attack."
     },
     {
       "name": "Root",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +12 zum Treffen, Reichweite60 ft: , ein Ziel. Treffer: 30 (4d10+8) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +12 to hit, reach 60 ft., one target. Hit: 30 (4d10+8) bludgeoning damage."
     },
     {
       "name": "Rock",
       "type": "special",
-      "text": "Fernkampfangriff: +12 auf Treffer, Reichweite 36 m., ein Ziel. Treffer: 21 (3d8+8) Bludegoning-Schaden."
+      "text": "Ranged Weapon Attack: +12 to hit, range 120 ft., one target. Hit: 21 (3d8+8) bludegoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +9, Wis +0, Cha +0",
+  "senses": "blindsight 120 ft. (blind beyond this radius)",
+  "damage_immunities": [
+    "poison, psychic"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, prone"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/baba-lysagas-creeping-hut",
+  "aliases": [
+    "Baba Lysagas kriechende Hütte"
+  ]
 }

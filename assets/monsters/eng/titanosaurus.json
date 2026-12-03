@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 201,
-    "formula": ""
+    "formula": "13d20 + 65"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 30,
     "dex": 7,
@@ -31,7 +33,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [],
   "actions": [
@@ -46,5 +49,23 @@
       "text": "Melee Weapon Attack: +13 to hit, reach 20 ft.,\none target. Hit: 45 (7d10 + 7) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +8",
+  "senses": "passive Perception 8",
+  "legendary_actions": [
+    {
+      "name": "Momentum",
+      "text": "The titanosaurus moves half its speed\nwithout provoking opportunity attacks."
+    },
+    {
+      "name": "Tough Defense (2 actions)",
+      "text": "The titanosaurus picks\none of the following damage types and is\nresistant to that type of damage until the start of\nits next turn: bludgeoning, piercing or slashing."
+    },
+    {
+      "name": "Tail Thunder (Costs 3 Actions)",
+      "text": "The titanosaurus\nmakes a tail attack with disadvantage against\neach creature in a 20 foot cone."
+    }
+  ],
+  "legendary_actions_intro": "The titanosaurus can take 3 legendary actions,\nchoosing from the options below. Only one\nlegendary action can be used at a time and only at\nthe end of another creature’s turn. The\ntitanosaurus regains spent legendary actions at the\nstart of its turn."
 }

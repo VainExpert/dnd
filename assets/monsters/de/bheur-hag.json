@@ -1,6 +1,6 @@
 {
-  "name": "Guten Morgen",
-  "size": "Mittelgroß",
+  "name": "Bheur Hag",
+  "size": "Medium",
   "type": {
     "type": "fey",
     "tags": [
@@ -10,13 +10,15 @@
       "volos-guide"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
   "hp": {
     "average": 91,
-    "formula": ""
+    "formula": "14d8+28"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 13,
     "dex": 16,
@@ -38,57 +40,68 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
-      "name": "Graystaff-Magie",
-      "text": "Die Hexe trägt einen Graustab, ein Stück graues Holz, das als Fokus für ihre innere Kraft dient. Sie kann auf dem Stab reiten, als wäre er ein fliegender Besen. Während sie den Stab hält, kann sie dank ihrer Eigenschaft „Angeborene Zauberkunst“ zusätzliche Zauber wirken (diese Zauber sind mit einem Sternchen gekennzeichnet). Wenn der Stab verloren geht oder zerstört wird, muss die Hexe einen neuen anfertigen, was ein Jahr und einen Tag dauert. Nur eine Bheur-Hexe kann einen Graustab benutzen."
+      "name": "Graystaff Magic",
+      "text": "The hag carries a graystaff, a length of gray wood that is a focus for her inner power. She can ride the staff as if it were a broom of flying. While holding the staff, she can cast additional spells with her Innate Spellcasting trait (these spells are marked with an asterisk). If the staff is lost or destroyed, the hag must craft another, which takes a year and a day. Only a bheur hag can use a graystaff."
     },
     {
-      "name": "Eiswanderung",
-      "text": "Die Hexe kann sich auf vereisten Oberflächen fortbewegen und diese erklimmen, ohne eine Fertigkeitsprobe ablegen zu müssen. Außerdem kostet sie schwieriges Gelände aus Eis oder Schnee keine zusätzlichen Schritte."
+      "name": "Ice Walk",
+      "text": "The hag can move across and climb icy surfaces without needing to make an ability check. Additionally, difficult terrain composed of ice or snow doesn't cost her extra moment."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit der Hexe ist Charisma (ZauberrettungswurfDC 14, +6 auf Treffer bei Zauberangriffen). Sie kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten benötigt werden:\n\n* Beliebig oft: Person fesseln*, Froststrahl\n\n* Je 3/Tag: Kältekegel* , Eissturm* , Eiswand* \n\n* Je 1/Tag: Wetterbeherrschung"
+      "name": "Innate Spellcasting",
+      "text": "The hag's innate spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). She can innately cast the following spells, requiring no material components:\n\n* At will: <i>hold person* , ray of frost</i>\n\n* 3/day each: <i>cone of cold* , ice storm* , wall of ice* </i>\n\n* 1/day each: <i>control weather</i>"
     },
     {
-      "name": "Hexenzirkel",
-      "text": "Wenn Hexen zusammenarbeiten müssen, bilden sie trotz ihrer egoistischen Natur Hexenzirkel. Ein Hexenzirkel setzt sich aus Hexen aller Art zusammen, die innerhalb der Gruppe alle gleichberechtigt sind. Dennoch strebt jede einzelne Hexe weiterhin nach mehr persönlicher Macht.\n\nEin Zirkel besteht aus drei Hexen, damit Streitigkeiten zwischen zwei Hexen von der dritten geschlichtet werden können. Wenn jemals mehr als drei Hexen zusammenkommen – was passieren kann, wenn zwei Zirkel in Konflikt geraten –, ist das Ergebnis meist Chaos."
+      "name": "Hag Coven",
+      "text": "When hags must work together, they form covens, in spite of their selfish natures. A coven is made up of hags of any type, all of whom are equals within the group. However, each of the hags continues to desire more personal power.\n\nA coven consists of three hags so that any arguments between two hags can be settled by the third. If more than three hags ever come together, as might happen if two covens come into conflict, the result is usually chaos."
     },
     {
-      "name": "Gemeinsames Zaubern (nur für Hexenzirkel)",
-      "text": "Solange sich alle drei Mitglieder eines Hexenzirkels in30 feetunmittelbarer Nähe zueinander befinden, können sie jeweils die folgenden Zauber aus der Zauberliste des Zauberers wirken, müssen sich jedoch die Zauberslots untereinander aufteilen:\n\n* 1. Stufe (4 Slots): Identifizieren, Strahl der Krankheit\n\n* 2. Stufe (3 Slots): Person fesseln, Gegenstand orten\n\n* 3. Stufe (3 Plätze): Fluch auferlegen, Gegenzauber, Blitzschlag\n\n* 4. Stufe (3 Plätze): Phantasmatischer Mörder, Verwandlung\n\n* 5. Stufe (2 Plätze): Kontakt mit anderer Ebene, Hellsehen\n\n* 6. Stufe (1 Platz): Augenbiss\n\nZum Wirken dieser Zauber gilt jede Hexe als Zauberwirkerin der 12. Stufe, die Intelligenz als ihre Zauberwirksamkeit verwendet. Die Rettungswurf-Schwierigkeitsklasse beträgt 12 + den Intelligenz-Modifikator der Hexe, und der Angriffsbonus für den Zauber beträgt 4 + den Intelligenz-Modifikator der Hexe."
+      "name": "Shared Spellcasting (Coven Only)",
+      "text": "While all three members of a hag coven are within 30 feet of one another, they can each cast the following spells from the wizard's spell list but must share the spell slots among themselves:\n\n* 1st level (4 slots): <i>identify, ray of sickness</i>\n\n* 2nd level (3 slots): <i>hold person, locate object</i>\n\n* 3rd level (3 slots): <i>bestow curse, counterspell, lightning bolt</i>\n\n* 4th level (3 slots): <i>phantasmal killer, polymorph</i>\n\n* 5th level (2 slots): <i>contact other plane, scrying</i>\n\n* 6th level (1 slot): <i>eyebite</i>\n\nFor casting these spells, each hag is a 12th-level spellcaster that uses Intelligence as her spellcasting ability. The spell save DC is 12+the hag's Intelligence modifier, and the spell attack bonus is 4+the hag's Intelligence modifier."
     },
     {
-      "name": "Hexenauge (nur für Hexenzirkel)",
-      "text": "Ein Hexenzirkel kann einen magischen Gegenstand namens „Hexenauge“ herstellen, der aus einem echten, mit Lack überzogenen Auge besteht und oft an einem Anhänger oder einem anderen tragbaren Gegenstand befestigt wird. Das Hexenauge wird in der Regel einem Diener zur Aufbewahrung und zum Transport anvertraut. Eine Hexe des Zirkels kann eine Aktion ausführen, um zu sehen, was das Hexenauge sieht, sofern sich das Hexenauge auf derselben Existenzebene befindet. Ein Hexenauge hat eine RK von 10, 1 Trefferpunkt und Dunkelheitssicht mit einem Radius von 18 m. Wird es zerstört, erleidet jedes 3d10Zirkelmitglied  psychischen Schaden und ist für 24 Stunden geblendet.\n\nEin Hexenzirkel kann jeweils nur ein Hexenauge besitzen, und um ein neues zu erschaffen, müssen alle drei Mitglieder des Zirkels ein Ritual durchführen. Das Ritual dauert 1 Stunde, und die Hexen können es nicht durchführen, solange sie geblendet sind. Wenn die Hexen während des Rituals eine andere Aktion ausführen als das Ritual selbst, müssen sie von vorne beginnen."
+      "name": "Hag Eye (Coven Only)",
+      "text": "A hag coven can craft a magic item called a hag eye, which is made from a real eye coated in varnish and often fitted to a pendant or other wearable item. The hag eye is usually entrusted to a minion for safekeeping and transport. A hag in the coven can take an action to see what the hag eye sees if the hag eye is on the same plane of existence. A hag eye has AC 10, 1 hit point, and darkvision with a radius of 60 feet. If it is destroyed, each coven member takes 3d10 psychic damage and is blinded for 24 hours.\n\nA hag coven can have only one hag eye at a time, and creating a new one requires all three members of the coven to perform a ritual. The ritual takes 1 hour, and the hags can't perform it while blinded. During the ritual, if the hags take any action other than performing the ritual, they must start over."
     },
     {
-      "name": "Variante: Todeszirkel",
-      "text": "Bei einem Todeszirkel ersetzt du die Zauberliste der Eigenschaft „Gemeinsames Zaubern“ der Hexen durch die folgenden Zauber:\n\n* 1. Stufe (4 Plätze): Falsches Leben, Wunden zufügen\n\n* 2. Stufe (3 Plätze): Sanfte Ruhe, Strahl der Schwächung\n\n* 3. Stufe (3 Plätze): Tote beleben, Wiederbeleben, Mit Toten sprechen\n\n* 4. Stufe (3 Plätze): Verwüstung, Todesabwehr\n\n* 5. Stufe (2 Plätze): Ansteckung, Tote auferwecken\n\n* 6. Stufe (1 Platz): Kreis des Todes"
+      "name": "Variant: Death Coven",
+      "text": "For a death coven, replace the spell list of the hags' Shared Spellcasting trait with the folllowing spells:\n\n* 1st level (4 slots): <i>false life, inflict wounds</i>\n\n* 2nd level (3 slots): <i>gentle repose, ray of enfeeblement</i>\n\n* 3rd level (3 slots): <i>animate dead, revivify, speak with dead</i>\n\n* 4th level (3 slots): <i>blight, death ward</i>\n\n* 5th level (2 slots): <i>contagion, raise dead</i>\n\n* 6th level (1 slot): <i>circle of death</i>"
     },
     {
-      "name": "Variante: Naturzirkel",
-      "text": "Für einen Natur-Zirkel ersetzt ihr die Zauberliste der Eigenschaft „Gemeinsames Zaubern“ der Hexen durch die folgenden Zauber:\n\n* 1. Stufe (4 Plätze): Verwickeln, Mit Tieren sprechen\n\n* 2. Stufe (3 Plätze): Flammende Kugel, Mondstrahl, Stachelwachstum\n\n* 3. Stufe (3 Plätze): Blitzruf, Pflanzenwachstum\n\n* 4. Stufe (3 Plätze): Bestie beherrschen, Greifende Ranke\n\n* 5. Stufe (2 Plätze): Insektenplage, Baumschritt\n\n* 6. Stufe (1 Platz): Dornwand"
+      "name": "Variant: Nature Coven",
+      "text": "For a nature coven, replace the spell list of the hags' Shared Spellcasting trait with the folllowing spells:\n\n* 1st level (4 slots): <i>entangle, speak with animals</i>\n\n* 2nd level (3 slots): <i>flaming sphere, moonbeam, spike growth</i>\n\n* 3rd level (3 slots): <i>call lightning, plant growth</i>\n\n* 4th level (3 slots): <i>dominate beast, grasping vine</i>\n\n* 5th level (2 slots): <i>insect plague, tree stride</i>\n\n* 6th level (1 slot): <i>wall of thorns</i>"
     },
     {
-      "name": "Variante: Prophecy Coven",
-      "text": "Bei einem Prophezeiungszirkel ersetzt du die Zauberliste der Eigenschaft „Gemeinsames Zaubern“ der Hexen durch die folgenden Zauber:\n\n* 1. Stufe (4 Plätze): bane, bless\n\n* 2. Stufe (3 Plätze): augury, detect thoughts\n\n* 3. Stufe (3 Plätze): Hellsehen, Magie bannen, Unauffindbarkeit\n\n* 4. Stufe (3 Plätze): Arkanes Auge, Kreatur orten\n\n* 5. Stufe (2 Plätze): Geas, Legendenwissen\n\n* 6. Stufe (1 Platz): Wahrsehen"
+      "name": "Variant: Prophecy Coven",
+      "text": "For a prophecy coven, replace the spell list of the hags' Shared Spellcasting trait with the folllowing spells:\n\n* 1st level (4 slots): <i>bane, bless</i>\n\n* 2nd level (3 slots): <i>augury, detect thoughts</i>\n\n* 3rd level (3 slots): <i>calirvoyance, dispel magic, nondetection</i>\n\n* 4th level (3 slots): <i>arcane eye, locate creature</i>\n\n* 5th level (2 slots): <i>geas, legend lore</i>\n\n* 6th level (1 slot): <i>true seeing</i>"
     }
   ],
   "actions": [
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 10 (2d8+1) Bludgeoning-Schaden plus 3 (1d6) Kälteschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit:10 (2d8+1) bludgeoning damage plus 3 (1d6) cold damage."
     },
     {
-      "name": "Ein wahnsinniges Festmahl",
+      "name": "Maddening Feast",
       "type": "special",
-      "text": "Die Hexe ernährt sich von der Leiche eines Gegners in5 feetihrer Nähe, der innerhalb der letzten Minute gestorben ist. Jede Kreatur nach Wahl der Hexe, die sich in60 feetihrer Nähe befindet und sie sehen kann, muss einenDC 15Weisheits-Rettungswurf bestehen oder wird für 1 Minute von ihr erschreckt. Solange sie auf diese Weise erschreckt ist, ist eine Kreatur handlungsunfähig, kann nicht verstehen, was andere sagen, kann nicht lesen und spricht nur Kauderwelsch; der Spielleiter steuert die Bewegung der Kreatur, die unberechenbar ist. Eine Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und beendet den Effekt auf sich selbst bei Erfolg. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen das „Maddening Feast“ der Hexe."
+      "text": "The hag feasts on the corpse of one enemy within 5 feet of her that died within the past minute. Each creature of the hag's choice that is within 60 feet of her and able to see her must succeed on a DC 15 Wisdom saving throw or be frightened of her for 1 minute. While frightened in this way, a creature is incapacitated, can't understand what others say, can't read, and speaks only in gibberish; the DM controls the creature's movement, which is erratic. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the hag's Maddening Feast for the next 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +4",
+  "senses": "darkvision 60 ft.",
+  "damage_immunities": [
+    "cold"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bheur-hag",
+  "aliases": [
+    "Guten Morgen"
+  ]
 }

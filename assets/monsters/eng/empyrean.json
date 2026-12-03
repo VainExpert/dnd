@@ -1,23 +1,33 @@
 {
   "name": "Empyrean",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 113,
   "size": "Huge",
   "type": {
     "type": "celestial",
     "tags": [
       "huge",
       "celestial",
+      "fiend",
       "cr23",
       "monster-manual",
       "titan"
     ]
   },
-  "alignment": "chaotic good (75%) or neutral evil (25%)",
+  "alignment": "neutral",
   "ac": 22,
+  "initiative": {
+    "bonus": 19,
+    "score": 29
+  },
   "hp": {
-    "average": 313,
-    "formula": ""
+    "average": 346,
+    "formula": "21d12 + 210"
   },
   "speed": {
+    "walk": 50,
     "fly": 50,
     "swim": 50
   },
@@ -31,44 +41,83 @@
   },
   "skills": {
     "Insight": 13,
-    "Persuasion": 15
+    "Perception": 13
   },
   "languages": [
     "all"
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 23",
   "challenge": {
     "cr": "23",
+    "xp": 50000,
     "proficiency_bonus": 7
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The empyrean's innate spellcasting ability is Charisma (spell save DC 23, +15 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>greater restoration, pass without trace, water breathing, water walk</i>\n\n* 1/day each: <i>commune, dispel evil and good, earthquake, fire storm, plane shift </i>(self only)"
-    },
-    {
-      "name": "Legendary Resistance (3/Day)",
+      "name": "Legendary Resistance (4/Day)",
       "text": "If the empyrean fails a saving throw, it can choose to succeed instead."
     },
     {
       "name": "Magic Resistance",
-      "text": "The empyrean has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The empyrean's weapon attacks are magical."
+      "text": "The empyrean has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Maul",
-      "type": "special",
-      "text": "Melee Weapon Attack: +17 to hit, reach 10 ft., one target. Hit: 31 (6d6 + 10) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Constitution saving throw or be stunned until the end of the empyrean's next turn."
+      "name": "Multiattack",
+      "text": "The empyrean makes two attacks, using Sacred Weapon or Divine Ray in any combination."
     },
     {
-      "name": "Bolt",
-      "type": "special",
-      "text": "Ranged Spell Attack: +15 to hit, range 600 ft., one target. Hit: 24 (7d6) damage of one of the following types (empyrean's choice): acid, cold, fire, force, lightning, radiant, or thunder."
+      "name": "Sacred Weapon",
+      "text": "Melee Attack Roll: +17, reach 10 ft. Hit: 31 (6d6 + 10) Force damage, and the target has the Stunned condition until the start of the empyrean's next turn. The target can choose not to be Stunned, in which case it takes an extra 21 Force damage that bypasses Resistance or Immunity."
+    },
+    {
+      "name": "Divine Ray",
+      "text": "Ranged Attack Roll: +15, range 600 ft. Hit: 35 (6d8 + 8) Necrotic or Radiant damage (empyrean's choice)."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The empyrean casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 23):\n\nAt Will: Calm Emotions, Greater Restoration, Pass without Trace, Water Breathing\n\n1/Day Each: Commune, Dispel Evil and Good, Plane Shift"
     }
   ],
-  "source": "creature"
+  "creature_type_options": [
+    "celestial",
+    "fiend"
+  ],
+  "speed_note": "Fly 50 ft. (hover)",
+  "saving_throws": {
+    "str": 17,
+    "wis": 13
+  },
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "damage_immunities": [
+    "necrotic",
+    "radiant"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Bolster",
+      "text": "The empyrean gains 10 Temporary Hit Points, and the empyrean and each ally within 30 feet of it gain Advantage on D20 Tests until the end of the empyrean's next turn. The empyrean can't take this action again until the start of its next turn."
+    },
+    {
+      "name": "Shockwave of Glory",
+      "text": "Constitution Saving Throw: DC 23, each creature in a 30-foot Emanation originating from the empyrean. Failure: 27 (6d8) Force damage, and the target has the Prone condition. Success: Half damage only. Failure or Success: The empyrean can't take this action again until the start of its next turn."
+    },
+    {
+      "name": "Smite",
+      "text": "The empyrean makes one Divine Ray attack."
+    }
+  ],
+  "legendary_actions_per_round": 3,
+  "legendary_actions_intro": "Legendary Action Uses: 3. Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

@@ -1,78 +1,205 @@
 {
   "id": "npc-abgeschwaechter-assassine",
   "src": "chat://custom",
-  "name": "Abgeschwächter Assassine",
-  "size": "Mittelgroß",
+  "name": "Attenuated assassins",
+  "size": "Medium",
   "type": "Humanoid (beliebige Abstammung)",
-  "alignment": "beliebige nicht gute Gesinnung",
-  "armor-class": { "value": "16", "info": "beschlagenes Leder" },
-  "hit-points": { "value": "66", "formula": "12W8+12" },
-  "speeds": { "walk": "9 m" },
+  "alignment": "Any not good mind",
+  "armor-class": {
+    "value": "16",
+    "info": "Fogged leather"
+  },
+  "hit-points": {
+    "value": "66",
+    "formula": "12W8+12"
+  },
+  "speeds": {
+    "walk": "9 m"
+  },
   "attributes": [
-    { "class": "str", "value": "11", "modifier": "+0" },
-    { "class": "dex", "value": "17", "modifier": "+3" },
-    { "class": "con", "value": "13", "modifier": "+1" },
-    { "class": "int", "value": "13", "modifier": "+1" },
-    { "class": "wis", "value": "12", "modifier": "+1" },
-    { "class": "cha", "value": "10", "modifier": "+0" }
+    {
+      "class": "str",
+      "value": "11",
+      "modifier": "+0"
+    },
+    {
+      "class": "dex",
+      "value": "17",
+      "modifier": "+3"
+    },
+    {
+      "class": "con",
+      "value": "13",
+      "modifier": "+1"
+    },
+    {
+      "class": "int",
+      "value": "13",
+      "modifier": "+1"
+    },
+    {
+      "class": "wis",
+      "value": "12",
+      "modifier": "+1"
+    },
+    {
+      "class": "cha",
+      "value": "10",
+      "modifier": "+0"
+    }
   ],
-  "saving-throws": ["Ges +6", "Int +4"],
-  "skills": ["Akrobatik +6", "Täuschung +3", "Wahrnehmung +4", "Heimlichkeit +9"],
-  "damage-resistances": ["Gift"],
-  "senses": ["Passive Wahrnehmung 14"],
-  "languages": ["Diebessprache", "zwei beliebige Sprachen"],
+  "saving-throws": [
+    "Ges +6",
+    "Int +4"
+  ],
+  "skills": [
+    "Akrobatik +6",
+    "Deception +3",
+    "Wahrnehmung +4",
+    "Secretiveness +9"
+  ],
+  "damage-resistances": [
+    "poison"
+  ],
+  "senses": [
+    "Passive Wahrnehmung 14"
+  ],
+  "languages": [
+    "Diebessprache",
+    "zwei beliebige Sprachen"
+  ],
   "challenge": "5",
   "xp": "1.800",
   "traits": [
     {
-      "name": "Meucheln",
-      "value": "Während seines ersten Zuges im Kampf hat der Assassine Vorteil bei Angriffswürfen gegen Kreaturen, die noch nicht am Zug waren. Jeder Treffer, den der Assassine gegen eine überraschte Kreatur erzielt, ist ein kritischer Treffer."
+      "name": "Assassinate",
+      "value": "During his first turn in combat, the Assassin has an advantage in attacking throws against creatures that were not yet on the train, and every hit the Assassine scores against a surprised creature is a critical hit."
     },
     {
-      "name": "Ausweichen",
-      "value": "Wenn der Assassine einem Effekt ausgesetzt ist, der ihm bei einem gelungenen Geschicklichkeitsrettungswurf nur halben Schaden zufügen würde, erleidet er stattdessen bei einem Erfolg keinen Schaden und bei einem Misserfolg nur halben Schaden."
+      "name": "Evasion",
+      "value": "If the assassin is exposed to an effect that would only do half damage to him if he succeeded in a skill-saving throw, instead he will suffer no harm if he succeeds and half damage if he fails."
     },
     {
-      "name": "Hinterhältiger Angriff",
-      "value": "Einmal pro Zug verursacht der Assassine zusätzlich 10 (3W6) Schaden, wenn er ein Ziel mit einem Waffenangriff trifft und Vorteil beim Angriffswurf hat oder wenn sich das Ziel innerhalb von 1,5 m um einen Verbündeten des Assassinen befindet, der nicht handlungsunfähig ist, und der Assassine keinen Nachteil beim Angriffswurf hat."
+      "name": "Devious attack",
+      "value": "Once per turn, the assassin deals an extra 10 (3d6) damage when it hits a target with a weapon attack and has Advantage on the attack roll. It also deals this extra damage if the target is within 1.5 m of an ally of the assassin who isn't Incapacitated and the assassin doesn't have Disadvantage on the attack roll.",
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "3d6",
+          "average": 10,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Gerissene Bewegung",
-      "value": "Als Bonusaktion kann der Assassine die Aktion Rennen, Rückzug oder Verstecken ausführen."
+      "name": "Cunning Action",
+      "value": "As a bonus action, the Assassin can perform the action of race, retreat or hide."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "value": "Der Assassine führt zwei Angriffe mit Kurzschwert oder Leichter Armbrust aus."
+      "name": "Multiple Attacks",
+      "value": "The assassin performs two attacks with short sword or light crossbow."
     },
     {
-      "name": "Kurzschwert",
-      "value": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W6+3) Stichschaden, und das Ziel muss einen SG-14-Konstitutionsrettungswurf ausführen. Bei Misslingen erleidet es 10 (3W6) Giftschaden, bei Erfolg die Hälfte."
+      "name": "Shortsword",
+      "value": "Melee Weapon Attack: +6 to hit, reach 1.5 m, one target. Hit: 6 (1d6+3) Piercing damage, and the target must make a DC 14 Constitution saving throw. On a failed save, it takes 10 (3d6) Poison damage, or half as much on a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Leichte Armbrust",
-      "value": "Fernkampfwaffenangriff: +6 auf Treffer, Distanz 24/96 m, ein Ziel. Treffer: 7 (1W8+3) Stichschaden, und das Ziel muss einen SG-14-Konstitutionsrettungswurf ausführen. Bei Misslingen erleidet es 10 (3W6) Giftschaden, bei Erfolg die Hälfte."
+      "name": "Light Crossbow",
+      "value": "Ranged Weapon Attack: +6 to hit, range 24/96 m, one target. Hit: 7 (1d8+3) Piercing damage, and the target must make a DC 14 Constitution saving throw. On a failed save, it takes 10 (3d6) Poison damage, or half as much on a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Rauchbombe (Aufladung 5-6)",
-      "value": "Der Assassine wirft eine Rauchbombe auf einen Punkt, den er innerhalb von 9 m sehen kann. Es entsteht eine 3 m durchmessende Wolke aus dichtem Rauch, die den Bereich bis zum Ende des nächsten Zuges des Assassinen schwer verschleiert. Kreaturen innerhalb der Wolke sind effektiv stark verdeckt. Ein mäßiger oder stärkerer Wind zerstreut den Rauch frühzeitig."
+      "name": "Smoke Bomb (Recharge 5-6)",
+      "value": "The assassin throws a smoke bomb at a point it can see within 9 m. A cloud of thick smoke 3 m in diameter heavily obscures that area until the end of the assassin's next turn. A moderate or stronger wind disperses the smoke early."
     },
     {
-      "name": "Lähmendes Gift (1/Tag)",
-      "value": "Der Assassine setzt eine konzentrierte Dosis Gift gegen eine Kreatur ein, die er innerhalb von 1,5 m sehen kann. Das Ziel muss einen SG-14-Konstitutionsrettungswurf bestehen. Bei Misslingen ist es bis zum Ende seines nächsten Zuges gelähmt. Danach ist es bis zu 1 Minute vergiftet. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt bei Erfolg beenden. Bei einem Erfolg auf den ersten Rettungswurf ist das Ziel nicht gelähmt, aber bis zum Ende seines nächsten Zuges vergiftet."
+      "name": "Paralyzing poison (1/day)",
+      "value": "The assassin uses a concentrated dose of poison against a creature that he can see within 1.5 meters. The target must pass a DC 14 Constitution saving throw. If it fails, it is paralyzed until the end of its next turn. After that, it is poisoned up to 1 minute. The target can repeat the saving throw at the end of each of its moves and finish the effect on success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "bonus_actions": [
     {
-      "name": "Gerissene Bewegung",
-      "value": "Der Assassine führt die Aktion Rennen, Rückzug oder Verstecken aus."
+      "name": "Cunning Action",
+      "value": "The Assassin performs the action of race, retreat or hiding."
     }
   ],
   "reactions": [
     {
-      "name": "Parieren",
-      "value": "Der Assassine erhöht seine RK um 2 gegen einen Nahkampfangriff, der ihn treffen würde. Dazu muss er den Angreifer sehen und eine Nahkampfwaffe führen."
+      "name": "Parry",
+      "value": "The assassin increases his RK by 2 against a close-to attack that would hit him, and he must see the attacker and carry a close-to weapon."
     }
   ],
   "legendary-actions": [],

@@ -1,5 +1,9 @@
 {
   "name": "Pteranodon",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 367,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -7,16 +11,22 @@
       "medium",
       "beast",
       "cr1/4",
-      "monster-manual"
+      "monster-manual",
+      "dinosaur"
     ]
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d8"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
@@ -31,6 +41,7 @@
     "Perception": 1
   },
   "languages": [],
+  "senses": "Passive Perception 11",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -39,15 +50,18 @@
   "traits": [
     {
       "name": "Flyby",
-      "text": "The pteranodon doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+      "text": "The pteranodon doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) piercing damage"
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Coastal",
+    "Grassland",
+    "Mountain"
+  ]
 }

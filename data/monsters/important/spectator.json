@@ -1,5 +1,9 @@
 {
   "name": "Spectator",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 289,
   "size": "Medium",
   "type": {
     "type": "aberration",
@@ -7,16 +11,22 @@
       "medium",
       "aberration",
       "cr3",
-      "monster-manual"
+      "monster-manual",
+      "beholder"
     ]
   },
   "alignment": "lawful neutral",
   "ac": 14,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 39,
-    "formula": ""
+    "average": 45,
+    "formula": "7d8 + 14"
   },
   "speed": {
+    "walk": 5,
     "fly": 30
   },
   "abilities": {
@@ -32,9 +42,9 @@
   },
   "languages": [
     "Deep Speech",
-    "Undercommon",
-    "telepathy 120 ft."
+    "Undercommon; telepathy 120 ft."
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 16",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -43,20 +53,106 @@
   "traits": [],
   "actions": [
     {
+      "name": "Multiattack",
+      "text": "The spectator uses Eye Rays twice."
+    },
+    {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Eye Rays",
-      "type": "special",
-      "text": "The spectator shoots up to two of the following magical eye rays at one or two creatures it can see within 90 ft. of it. It can use each ray only once on a turn.\n\n1. Confusion Ray. The target must succeed on a DC 13 Wisdom saving throw, or it can't take reactions until the end of its next turn. On its turn, the target can't move, and it uses its action to make a melee or ranged attack against a randomly determined creature within range. If the target can't attack, it does nothing on its turn.\n\n2. Paralyzing Ray. The target must succeed on a DC 13 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\n3. Fear Ray. The target must succeed on a DC 13 Wisdom saving throw or be frightened for 1 minute. The target can repeat the saving throw at the end of each of its turns, with disadvantage if the spectator is visible to the target, ending the effect on itself on a success.\n\n4. Wounding Ray. The target must make a DC 13 Constitution saving throw, taking 16 (3d10) necrotic damage on a failed save, or half as much damage on a successful one."
-    },
-    {
-      "name": "Create Food and Water",
-      "type": "special",
-      "text": "The spectator magically creates enough food and water to sustain itself for 24 hours."
+      "text": "The spectator randomly shoots one of the following magical rays at a target it can see within 90 feet of itself (roll 1d4; reroll if the spectator has already used that ray during this turn):\n\n1: Confusion Ray. Wisdom Saving Throw: DC 12. Failure: 5 (2d4) Psychic damage, and the target can't take Reactions until the end of its next turn. On its next turn, the target can't move, and it uses its action to make a melee or ranged attack against a randomly determined creature within range. If the target can't attack, it does nothing on that turn.\n2: Paralyzing Ray. Constitution Saving Throw: DC 12. Failure: The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.\n3: Fear Ray. Wisdom Saving Throw: DC 12. Failure: 5 (2d4) Psychic damage, and the target has the Frightened condition until the end of its next turn.\n4: Wounding Ray. Constitution Saving Throw: DC 12. Failure: 16 (3d10) Necrotic damage. Success: Half damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 12,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "psychic",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "3d10",
+          "average": 16,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "condition_immunities": [
+    "exhaustion",
+    "prone"
+  ],
+  "reactions": [
+    {
+      "name": "Spell Reflection",
+      "text": "Trigger: The spectator succeeds on a saving throw against a spell, or a spell's attack roll misses it. Response:Dexterity Saving Throw: DC 12, one creature the spectator can see within 120 feet. Failure: 10 (3d6) Force damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

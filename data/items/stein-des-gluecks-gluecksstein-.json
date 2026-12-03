@@ -1,18 +1,18 @@
 {
   "id": "stein-des-gluecks",
   "type": "item",
-  "name": "Stein des Glücks",
+  "name": "Stone of Good Luck (Luckstone)",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Juwelier"
+    "Jeweler"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "wondrous-item",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
   "attunement_text": "",
   "consumable": false,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,16 +37,48 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "ability_checks",
+      "value": 1,
+      "condition": {
+        "while_carried": true,
+        "while_attuned": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "saving_throws",
+      "value": 1,
+      "condition": {
+        "while_carried": true,
+        "while_attuned": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Solange du diesen polierten Achat bei dir trägst, erhältst du einen Bonus von +1 auf Attributs- und Rettungswürfe.",
+  "text": "As long as you carry this polished agate with you, you will receive a +1 bonus on attribute and rescue throws.",
   "tags": [
-    "magisch",
-    "edelstein",
-    "achat",
-    "rettungswürfe",
-    "attributswürfe"
+    "wondrous-item",
+    "attunement",
+    "magic",
+    "precious stone",
+    "agate",
+    "Life-saving throws",
+    "attributory throws"
+  ],
+  "aliases": [
+    "Stein des Glücks"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "attunement"
   ]
 }

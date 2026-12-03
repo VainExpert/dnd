@@ -1,17 +1,54 @@
 {
   "id": "tier-beschwoeren",
-  "name": "Tier beschwören",
+  "name": "Summon Beast",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "27 m",
-  "components": "V, G, M (eine Feder, ein Fellbüschel und ein Fischschwanz in einer vergoldeten Eichel, im Wert von mind. 200 GM)",
-  "duration": "Konzentration, bis zu 1 h",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "90 feet",
+  "components": "V, S, M (a feather, tuft of fur, and fish tail inside a gilded acorn worth 200+ GP)",
+  "duration": "Concentration, up to 1 hour",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Waldläufer"
+    "Druid",
+    "Ranger"
   ],
-  "text": "Es erscheint ein Tiergeist an einer freien Stelle in Reichweite. Es nutzt die Tiergeist-Werte. Seine Gestalt ist ähnlich einem Tier aus der von dir gewählten Umwelt (Wasser, Land, Luft). Dies hat einen Einfluss auf bestimmte Eigenschaften des Tiergeistes.\nDie Kreatur verschwindet wenn seine TP auf 0 fallen oder der Zauber endet.\nDer Tiergeist ist ein Verbündeter für dich und deine Begleiter. Im Kampf hat er diesselbe Initiative wie du, ist aber immer nach dir dran. Es folgt deinen verbalen Befehlen (ohne Aktion). Ohne einen Befehl macht er immer eine Ausweichen-Aktion und vermeidet Schaden.\n\nAuf höheren Level gewirkt: pro Level bessere Werte und Eigenschaften"
+  "text": "You call forth a bestial spirit. It manifests in an unoccupied space that you can see within range and uses the Bestial Spirit stat block. When you cast the spell, choose an environment: Air, Land, or Water. The creature resembles an animal of your choice that is native to the chosen environment, which determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n\nThe creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.\n\nUsing a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 322,
+  "aliases": [
+    "Tier beschwören"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "summon",
+      "text": "You call forth a bestial spirit.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "summon",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "summon",
+    "scaling"
+  ]
 }

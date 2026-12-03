@@ -1,19 +1,64 @@
 {
   "id": "einfluesterung",
-  "name": "Einflüsterung",
+  "name": "Suggestion",
   "level": 2,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, M (Schlangenzunge oder Stück Honigwabe oder Tropfen Süßöl)",
-  "duration": "Konzentration, bis zu 8 h",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, M (a drop of honey)",
+  "duration": "Concentration, up to 8 hours",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Magier",
-    "Hexenmeister"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du unterbreitest einer Kreatur in Reichweite, das du sehen kannst und die dich hören und verstehen kann, einen Vorschlag (max 2 Sätze) und beeinflusst das Ziel auf magische Weise.\nKreaturen, die nicht bezaubert werden können, sind immun.\nDer Vorschlag muss angemessen umsetzbar formuliert sein. Ein Vorschlag sich selbst zu töten, beendet den Zauber.\nDas Ziel muss einen WIS-Rettungswurf ausführen.\nBei Fehlschlag: Dein Vorschlag wird ausgeführt und kann für die gesamte Wirkungsdauer fortgesetzt werden. Der Zauber endet, sobald der Vorschlag ausgeführt wurde.\nBedingungen für besondere Aktionen können mit formuliert werden, diese müssen nicht eintreffen und ausgeführt werden.\nWenn du oder deine Begleiter das Ziel verletzen, endet der Zauber."
+  "text": "You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, \"Fetch the key to the cult's treasure vault, and give the key to me.\" Or you could say, \"Stop fighting, leave this library peacefully, and don't return.\"\n\nThe target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for the target upon completing it.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 321,
+  "aliases": [
+    "Einflüsterung"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "charmed",
+      "operation": "apply",
+      "text": "The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed"
+  ]
 }

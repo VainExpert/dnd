@@ -15,9 +15,10 @@
   "ac": 10,
   "hp": {
     "average": 104,
-    "formula": ""
+    "formula": "16d8 + 32"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -57,13 +59,67 @@
     {
       "name": "Halberd",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft.,\none target. Hit: 8 (1d10 + 3) slashing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft.,\none target. Hit: 8 (1d10 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\ncreature. Hit: 8 (1d10 + 3) piercing damage, and the\ntarget is grappled (escape DC 13). Until this grapple\nends, the target is restrained, and the crocodile can't\nbite another target. If the target is a humanoid, it must\nsucceed on a DC 13 Constitution saving throw or be\ncursed with werecrocodile lycanthropy."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\ncreature. Hit: 8 (1d10 + 3) piercing damage, and the\ntarget is grappled (escape DC 13). Until this grapple\nends, the target is restrained, and the crocodile can't\nbite another target. If the target is a humanoid, it must\nsucceed on a DC 13 Constitution saving throw or be\ncursed with werecrocodile lycanthropy.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "in humanoid form, 12 (natural armor) in crocodile or hybrid form",
+  "senses": "passive Perception 10",
+  "damage_immunities": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+  ],
+  "speed_note": "30 ft. (20 ft., swim 30 ft. in crocodile or hybrid form)"
 }

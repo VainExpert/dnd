@@ -1,19 +1,75 @@
 {
   "id": "erdruetteln",
-  "name": "Erdrütteln",
+  "name": "Earth Tremor",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (3 m Kreis)",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "10 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Druide",
-    "Zauberer",
-    "Magier"
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du verursachst ein Beben im Boden in einem 3 m Radius um dich herum.\nJede Kreatur, außer dir, in dem Bereich muss einen DEX-Rettungswurf machen.\nBei Fehlschlag: 1W6 Wuchtschaden und sie wird auf den Boden geworfen.\nEin Boden aus loser Erde oder Stein wird zu schwierigen Terrain, bis er durch eine Aktion geräumt wird.\n\nAuf höheren Level gewirkt: pro Level 1W6 mehr Wuchtschaden"
+  "text": "You cause a tremor in the ground within range. Each creature other than you in that area must make a Dexterity saving throw. On a failed save, a creature takes 1d6 bludgeoning damage and is knocked prone. If the ground in that area is loose earth or stone, it becomes difficult terrain until cleared, with each 5-foot-diameter portion requiring at least 1 minute to clear by hand.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 155,
+  "aliases": [
+    "Erdrütteln"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "bludgeoning",
+      "dice": "1d6",
+      "timing": "failed-save",
+      "text": "On a failed save, a creature takes 1d6 bludgeoning damage and is knocked prone.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 1,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-bludgeoning",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-bludgeoning",
+    "scaling"
+  ]
 }

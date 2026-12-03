@@ -1,6 +1,6 @@
 {
   "name": "Bebilith",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,14 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 18,
   "hp": {
     "average": 150,
-    "formula": ""
+    "formula": "12d12+72"
   },
   "speed": {
+    "walk": 40,
     "climb": 20
   },
   "abilities": {
@@ -30,51 +31,59 @@
   },
   "skills": {},
   "languages": [
-    "understands Abyssal but can't speak; telepathy 30 m."
+    "understands Abyssal but can't speak; telepathy 100 ft."
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Der Bebilith hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf dem Geruchssinn beruhen."
+      "name": "Keen Smell",
+      "text": "The bebilith has advantage on Wisdom (Perception) checks that rely on smell."
     },
     {
-      "name": "Spinnenklettern",
-      "text": "Der Bebilith kann schwierige Oberflächen erklimmen, auch kopfüber an Decken, ohne dafür eine Fertigkeitsprobe ablegen zu müssen."
+      "name": "Spider Climb",
+      "text": "The bebilith can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
     },
     {
       "name": "Web Sense",
-      "text": "Solange es mit einem Netz in Verbindung steht, kennt das Bebilith den genauen Aufenthaltsort jedes anderen Wesens, das mit demselben Netz in Verbindung steht."
+      "text": "While in contact with a web, the bebilith knows the exact location of any other creature in contact with the same web."
     },
     {
       "name": "Web Walker",
-      "text": "Der Bebilith ignoriert Bewegungsbeschränkungen, die durch Spinnweben verursacht werden."
+      "text": "The bebilith ignores movement restrictions caused by webbing."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Bebilith führt drei Angriffe aus: zwei mit seinen Klauen und einen mit seinem Biss. Treffen beide Klauenangriffe dasselbe Ziel, erhält dessen Rüstung oder natürliche Rüstung (falls vorhanden) einen dauerhaften und kumulativen Malus von −1 auf die Rüstungsklasse (bis zu einem Mindestwert von 10 vor anderen Modifikatoren). Eine Rüstung, deren Rüstungsklasse auf 10 gesenkt wurde, wird zerstört."
+      "text": "The bebilith makes three attacks: two with its claws and one with its bite. If both claw attacks hit one target, the target's armor or natural armor (if any) takes a permanent and cumulative −1 penalty to the AC it offers (to a minimum of 10 before other modifiers). Armor reduced to an AC of 10 is destroyed."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d6 + 7) Durchdringungsschaden, und das Ziel muss einenDC 18Konstitutions-Rettungswurf bestehen oder erleidet 17 (5d6) Strahlungsschaden. Am Ende jedes seiner Züge muss die Kreatur einen weiteren Rettungswurf durchführen; bei Erfolg endet der Effekt, bei Misserfolg erleidet sie 17 (5d6) Strahlungsschaden. Stirbt eine Kreatur, während sie unter diesem Effekt steht, entzündet sich der Körper und brennt, bis er zerstört oder mit „Segnen“, „Böses und Gutes vertreiben“ oder ähnlicher Magie behandelt wird."
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 14 (2d6 + 7) piercing damage, and the target must succeed on a DC 18 Constitution saving throw or take 17 (5d6) radiant damage. At the end of each of its turns, the creature must make another save, ending the effect on a success or taking 17 (5d6) radiant damage on a failure. If a creature dies while under this effect, the body ignites and burns until destroyed or targeted with bless, dispel evil and good, or similar magic."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 12 (2d4 + 7) Schnittschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 12 (2d4 + 7) slashing damage."
     },
     {
-      "name": "Web (Aufladen 5–6)",
+      "name": "Web (Recharge 5–6)",
       "type": "special",
-      "text": "Fernkampfangriff: +11 auf Treffer, Reichweite30/60  Fuß, eine Kreatur. Treffer: Das Ziel wird durch Spinnweben gefesselt. Als Aktion kann das gefesselte Ziel einenDC 18  Stärke-Wurf durchführen und die Spinnweben bei Erfolg zerreißen. Die Spinnweben können auch angegriffen und zerstört werden (RK 10; TP 5; Widerstand gegen Feuerschaden; Immunität gegen Schlag-, Gift- und psychischen Schaden)."
+      "text": "Ranged Weapon Attack: +11 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 18 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; resistance to fire damage; immunity to bludgeoning, poison, and psychic damage)."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +11, Dex +5, Con +10, Wis +5",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bebilith"
 }

@@ -1,5 +1,9 @@
 {
   "name": "Pit Fiend",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 243,
   "size": "Large",
   "type": {
     "type": "fiend",
@@ -12,12 +16,17 @@
     ]
   },
   "alignment": "lawful evil",
-  "ac": 19,
+  "ac": 21,
+  "initiative": {
+    "bonus": 14,
+    "score": 24
+  },
   "hp": {
-    "average": 300,
-    "formula": ""
+    "average": 337,
+    "formula": "27d10 + 189"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -28,59 +37,77 @@
     "wis": 18,
     "cha": 24
   },
-  "skills": {},
+  "skills": {
+    "Perception": 10,
+    "Persuasion": 19
+  },
   "languages": [
-    "Infernal",
-    "telepathy 120 ft."
+    "Infernal; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 20",
   "challenge": {
     "cr": "20",
+    "xp": 25000,
     "proficiency_bonus": 6
   },
   "traits": [
     {
+      "name": "Diabolical Restoration",
+      "text": "If the pit fiend dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+    },
+    {
       "name": "Fear Aura",
-      "text": "Any creature hostile to the pit fiend that starts its turn within 20 feet of the pit fiend must make a DC 21 Wisdom saving throw, unless the pit fiend is incapacitated. On a failed save, the creature is frightened until the start of its next turn. If a creature's saving throw is successful, the creature is immune to the pit fiend's Fear Aura for the next 24 hours."
+      "text": "The pit fiend emanates an aura in a 20-foot Emanation while it doesn't have the Incapacitated condition. Wisdom Saving Throw: DC 21, any enemy that starts its turn in the aura. Failure: The target has the Frightened condition until the start of its next turn. Success: The target is immune to this pit fiend's aura for 24 hours."
+    },
+    {
+      "name": "Legendary Resistance (4/Day)",
+      "text": "If the pit fiend fails a saving throw, it can choose to succeed instead."
     },
     {
       "name": "Magic Resistance",
-      "text": "The pit fiend has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The pit fiend's weapon attacks are magical."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The pit fiend's spellcasting ability is Charisma (spell save DC 21). The pit fiend can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect magic, fireball</i>\n\n* 3/day each: <i>hold monster, wall of fire</i>"
+      "text": "The pit fiend has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The pit fiend makes four attacks: one with its bite, one with its claw, one with its mace, and one with its tail."
+      "text": "The pit fiend makes one Bite attack, two Devilish Claw attacks, and one Fiery Mace attack."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +14 to hit, reach 5 ft., one target. Hit: 22 (4d6 + 8) piercing damage. The target must succeed on a DC 21 Constitution saving throw or become poisoned. While poisoned in this way, the target can't regain hit points, and it takes 21 (6d6) poison damage at the start of each of its turns. The poisoned target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 18 (3d6 + 8) Piercing damage. If the target is a creature, it must make the following saving throw. Constitution Saving Throw: DC 21. Failure: The target has the Poisoned condition. While Poisoned, the target can't regain Hit Points and takes 21 (6d6) Poison damage at the start of each of its turns, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +14 to hit, reach 10 ft. , one target. Hit: 17 (2d8 + 8) slashing damage."
+      "name": "Devilish Claw",
+      "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 26 (4d8 + 8) Necrotic damage."
     },
     {
-      "name": "Mace",
-      "type": "special",
-      "text": "Melee Weapon Attack: +14 to hit, reach 10ft., one target. Hit: 15 (2d6 + 8) bludgeoning damage plus 21 (6d6) fire damage."
+      "name": "Fiery Mace",
+      "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 22 (4d6 + 8) Force damage plus 21 (6d6) Fire damage."
     },
     {
-      "name": "Tail",
-      "type": "special",
-      "text": "Melee Weapon Attack: +14 to hit, reach 10ft., one target. Hit: 24 (3d10 + 8) bludgeoning damage."
+      "name": "Hellfire Spellcasting (Recharge 4–6)",
+      "text": "The pit fiend casts Fireball (level 5 version) twice, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21). It can replace one Fireball with Hold Monster (level 7 version) or Wall of Fire."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 8,
+    "wis": 10
+  },
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Nine Hells"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

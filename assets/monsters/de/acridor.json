@@ -1,6 +1,6 @@
 {
   "name": "Acridor",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -10,13 +10,15 @@
       "out-of-the-box-5e"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 14,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 14,
     "dex": 12,
@@ -41,35 +43,37 @@
   },
   "traits": [
     {
-      "name": "Natürliche Springer",
-      "text": "Der Weitsprung des Acridors beträgt bis zu\n30 feetund sein Hochsprung bis zu 4,5 m, mit oder\nohne Anlauf."
+      "name": "Natural Jumpers",
+      "text": "The acridor’s long jump is up to\n30 feet and its high jump is up to 15 feet, with or\nwithout a running start."
     },
     {
-      "name": "Begrenzter Flug (Aufladen 4-6)",
-      "text": "Acridor sind keine\ngeschickten Flieger und können nur kurze Strecken zurücklegen.\nAls Bewegungsaktion kann ein Acridor fliegen60 ft."
+      "name": "Limited Flight (Recharge 4-6)",
+      "text": "Acridor are not\nskilled fliers, and can only fly over short distances.\nAs a move action, an acridor can fly 60 ft."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Acridor führt zwei Angriffe aus, einen mit seinem\nBiss und einen mit seiner Klaue oder seinem Kpinga, oder zwei Kpinga-Angriffe."
+      "text": "The acridor makes two attacks, one with its\nbite and one with its claw or kpinga, or two kpinga attacks."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf Treffer, Reichweite5 ft: , ein\nZiel. Treffer: 5 (1d6 +2) Durchdringungsschaden und 3 (1d6) Säureschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one\ntarget. Hit: 5 (1d6 +2) piercing and 3 (1d6) acid damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite:1,5 m .,\nein Ziel. Treffer: 4 (1d4 +2) Schnittschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 4 (1d4 +2) slashing damage."
     },
     {
-      "name": "sich widersetzen",
+      "name": "Kpinga",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfwaffenangriff: +4 auf den Trefferwurf,\nReichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 5 (1d6 +2) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +4 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d6 +2) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "Darkvision 60 ft., passive Perception 13",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/acridor"
 }

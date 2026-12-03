@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "6d6 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 10
+  },
   "abilities": {
     "str": 8,
     "dex": 10,
@@ -49,5 +51,13 @@
       "text": "The phycomid ejects spores in a 10-foot\nradius. All creatures within this area must succeed a DC 13 Constitution\nsaving throw, or take 10 (3d6) necrotic damage and have its hit point\nmaximum reduced by an amount equal to the damage taken. The reduction\nlasts until the target finishes a long rest."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "tremorsense 30 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, psychic"
+  ],
+  "condition_immunities": [
+    "frightened, prone, stunned, unconscious"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
   "speed": {
+    "walk": 0,
     "fly": 30
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [],
   "actions": [
@@ -53,5 +55,17 @@
       "text": "The dark witness targets up to\ntwo creatures it can see within 120 ft. Eyes from\ntwo of its faces use one of the following effects on\nthe target. The dark witness can use each effect\nonly once per turn.\n* **Paralyzing Gaze.** The target creature must\nsucceed on a DC 14 Constitution saving throw or\nbe paralyzed for 1 minute. The target can repeat\nthe saving throw at the end of each of its turns,\nending the effect on a success.\n* **Fear Gaze.** The target creature must succeed\non a DC 14 Wisdom saving throw or be frightened\nof the dark witness for 1 minute. The target can\nrepeat the saving throw at the end of each of its\nturns, ending the effect on a success.\n* **Shocking Gaze.** The target creature must succeed\non a DC 14 Dexterity saving throw or take 28\n(8d6) lightning damage on a failed save, or half as\nmuch on a successful one.\n* **Forceful Gaze.** The target creature must succeed\non a DC 14 Strength saving throw or be\nmoved up to 30 ft. in any direction. The target is\nrestrained by the gaze’s telekinetic grip until the\nstart of the dark witness’s next turn or until the\ndark witness is incapacitated."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "Darkvision 120 ft., Passive Perception 14",
+  "condition_immunities": [
+    "Prone"
+  ],
+  "speed_note": "0 ft., fly 30 ft. (hover)",
+  "reactions": [
+    {
+      "name": "Phase (3/day)",
+      "text": "If a dark witness fails a saving\nthrow or check that would restrain, paralyze, or\ngrapple it, it can use its reaction to briefly phase\ninto an aberrant plane and repeat the saving\nthrow."
+    }
+  ]
 }

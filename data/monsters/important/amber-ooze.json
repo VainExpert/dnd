@@ -1,6 +1,6 @@
 {
-  "name": "Bernsteinfarbenes Schlamm",
-  "size": "Winzig",
+  "name": "Amber Ooze",
+  "size": "Tiny",
   "type": {
     "type": "ooze",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 8,
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d4 + 6"
   },
   "speed": {
+    "walk": 10,
     "climb": 10
   },
   "abilities": {
@@ -38,20 +39,63 @@
   },
   "traits": [
     {
-      "name": "Schein",
-      "text": "Der bernsteinfarbene Schlamm ist von einem Pint\nBier oder Met nicht zu unterscheiden, solange er sich nicht bewegt."
+      "name": "False Appearance",
+      "text": "The amber ooze is indistinguishable from a pint of\nale or mead as long as it does not move."
     },
     {
-      "name": "Aufgießen",
-      "text": "Ein Opfer, das bernsteinfarbenen Schleim verschluckt hat, muss einenDC\n12  Konstitutions-Rettungswurf durchführen. Bei einem erfolgreichen Rettungswurf wird der bernsteinfarbene\nSchleim aus dem Körper des Wirts in einen unbesetzten Bereich innerhalb\n5 feetdes Wirts ausgestoßen. Bei einem misslungenen Rettungswurf dringt der bernsteinfarbene Schleim\nin den Körper des Wirts ein. Der bernsteinfarbene Schleim ist vollständig vor Effekten\naußerhalb des Körpers des Wirts geschützt und ist blind und taub.\n\nSolange der bernsteinfarbene Schleim im Körper des Wirts ist, muss die Wirtskreatur zu Beginn jedes ihrer Züge einenDC 12\n Rettungswurf auf Konstitution zu Beginn jedes seiner Züge bestehen. Bei\neinem misslungenen Rettungswurf erleidet der Wirt 7 (2d6) Säureschaden oder die Hälfte davon\nbei einem erfolgreichen Rettungswurf. Wenn dieser Schaden den Wirt auf 0 Trefferpunkte\nreduziert, werden seine Innereien verflüssigt und ein weiterer bernsteinfarbener Schleim entsteht.\nEin bernsteinfarbener Schleim kann mit Magie wie E lesser\nrestorationE  gewaltsam entfernt werden."
+      "name": "Infuse",
+      "text": "A victim that has ingested an amber ooze must make a DC\n12 Constitution saving throw. On a successful saving throw, the amber\nooze is expelled from the host’s body into an unoccupied space within\n5 feet of the host. On a failed saving throw, the amber ooze infuses\nitself into the host’s body. The amber ooze has total cover from effects\noutside the host’s body, and is blind and deafened.\n\nWhile the amber ooze is infused, the host creature must succeed on a\nDC 12 Constitution saving throw at the beginning of each of its turns. On\na failed saving throw, the host takes 7 (2d6) acid damage, or half as much\ndamage on a successful saving throw. If this damage drops to host to 0 hit\npoints, its insides are liquefied and another amber ooze is created.\nAn amber ooze can be forcibly removed with magic such as <i>lesser\nrestoration</i>.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Anhängen",
+      "name": "Attach",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite:1,5 m 0, eine Kreatur. Treffer: Der\nbernsteinfarbene Schleim haftet am Ziel. Solange er daran haftet, wandert der bernsteinfarbene Schleim\nmithilfe seiner Bewegung den Körper hinauf und versucht, in einen neuen\nWirt einzudringen. Eine Kreatur kann ihre Aktion nutzen, um einenDC 11  Stärke (Sportlichkeit)-\nProbe durchzuführen, um den Schleim von der Kreatur abzuziehen, an der er haftet."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: The\namber ooze attaches to the target. While attached, the amber ooze makes its\nway up the body using its movement and attempts to infuse itself into a new\nhost. A creature can use its action to attempt a DC 11 Strength (Athletics)\ncheck to pull the ooze from the creature it is attached to.",
+      "rolls": [
+        {
+          "kind": "check",
+          "ability": "str",
+          "skill": "athletics",
+          "dc": 11,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 5",
+  "damage_immunities": [
+    "acid"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, prone"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/amber-ooze",
+  "aliases": [
+    "Bernsteinfarbenes Schlamm"
+  ]
 }

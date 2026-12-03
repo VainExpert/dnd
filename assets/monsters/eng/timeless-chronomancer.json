@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 169,
-    "formula": ""
+    "formula": "26d8 + 52"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 18,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 18000
   },
   "traits": [
     {
@@ -75,5 +78,24 @@
       "text": "The chronomancer conjures an\nhourglass shaped prison in an attempt to trap a\ncreature within 120 feet. That creature must succeed\non a DC 21 Dexterity saving throw or be imprisoned.\nSand immediately begins to pour from the top of the\nhourglass to the bottom, causing the trapped creature\nto age rapidly. A creature that starts its turn within the\nhourglass ages 1d20 years. If 30 points of damage are\ndealt to the glass walls of the hourglass in a single turn,\nthe glass shatters and the hourglass disappears."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "17 with <i>mage armor</i>, 19 with <i>haste</i>",
+  "saving_throws": "Int +13, Wis +10, Dex +10",
+  "senses": "passive Perception 20",
+  "speed_note": "30 ft. (60 ft. with <i>haste</i>)",
+  "legendary_actions": [
+    {
+      "name": "Dagger",
+      "text": "The chronomancer makes an attack with one of\nits daggers."
+    },
+    {
+      "name": "Teleport (Costs 2 Actions)",
+      "text": "The chronomancer magically\nteleports, along with any equipment it is wearing or\ncarrying, up to 120 feet to an unoccupied space it can\nsee."
+    },
+    {
+      "name": "Entomb (Costs 3 Actions)",
+      "text": "The chronomancer uses its\nEntombed By Time ability."
+    }
+  ],
+  "legendary_actions_intro": "The chronomancer can take 3 legendary actions,\nchoosing from the options below. Only one legendary\naction can be used at a time and only at the end of\nanother creature’s turn. The chronomancer regains\nspent legendary actions at the start of its turn."
 }

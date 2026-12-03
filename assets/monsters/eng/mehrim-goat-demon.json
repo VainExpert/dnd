@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 31,
-    "formula": ""
+    "formula": "7d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 20,
     "dex": 14,
@@ -57,6 +59,11 @@
   ],
   "actions": [
     {
+      "name": "Multiattack",
+      "type": "special",
+      "text": ". The mehrim demon makes three attacks: one with its bite\nand two with its hooves."
+    },
+    {
       "name": "Bite",
       "type": "special",
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d8 + 5) piercing damage. If the target is a creature, it must succeed on a DC\n10 Constitution saving throw against disease or become poisoned until\nthe disease is cured. Every 24 hours that elapse, the target must repeat the\nsaving throw, reducing its hit point maximum by 5 (1d10) on a failure.\nThe disease is cured on a success. The target dies if the disease reduces its\nhit point maximum to 0. This reduction to the target’s hit point maximum\nlasts until the disease is cured."
@@ -67,5 +74,16 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 120,
-    "formula": ""
+    "formula": "16d10 + 32"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 14,
     "dex": 17,
@@ -32,7 +34,8 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
@@ -69,5 +72,19 @@
       "text": "The magmoid hurls a blast of magma in\na 60-foot line that is 5-foot-wide. Each creature in the line must make a\nDC 15 Dexterity saving throw, taking 18 (4d8) fire damage on a failure\nand half as much damage on a success. In addition, any creature or a\nflammable object in the line ignites. Until a creature takes an action to\ndouse the fire, the target takes 4 (1d8) fire damage at the start of each of\nits turns."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, lightning, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ]
 }

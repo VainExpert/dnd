@@ -1,16 +1,16 @@
 {
   "id": "kraehenfuesse",
   "type": "item",
-  "name": "Krähenfüße",
+  "name": "Caltrops",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "wondrous-item",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 1,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,12 +39,33 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Ein Beutel mit 20 Krähenfüßen. Mit einer Aktion können die Krähenfüße in einem 1,5 m Quadrat in 1,5 m Abstand ausgebreitet werden. Eine Kreatur, die in dem Bereich startet muss einen DEX-Rettungswurf (SG 15) machen oder nimmt 1 Stichschaden u nd kann sich bis zu seiner nächsten Runde nicht bewegen. ES braucht 10 min um die Krähenfüße wieder einzusammeln.",
+  "text": "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.",
   "tags": [
-    "abenteuer",
-    "kampf",
-    "hindernis",
-    "schaden",
-    "schmied"
+    "wondrous-item",
+    "save-dex",
+    "adventuring",
+    "combat",
+    "Obstacle",
+    "damage",
+    "blacksmith"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 224,
+  "aliases": [
+    "Krähenfüße"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "save-dex"
   ]
 }

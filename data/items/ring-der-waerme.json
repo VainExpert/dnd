@@ -1,21 +1,21 @@
 {
   "id": "ring-der-waerme",
   "type": "item",
-  "name": "Ring der Wärme",
+  "name": "Ring of Warmth",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "ring",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "",
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "ring",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 175,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,11 +39,26 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diesen Ring trägst, bist du gegen Kälteschaden resistent. Außerdem kann alles, was du trägst oder hältst, Temperaturen bis zu -45 °C unbeschadet widerstehen.",
+  "text": "If you take Cold damage while wearing this ring, the ring reduces the damage you take by 2d8.\n\nIn addition, while wearing this ring, you and everything you wear and carry are unharmed by temperatures of 0 degrees Fahrenheit or lower.",
   "tags": [
-    "magisch",
     "ring",
-    "schmuck",
-    "kälte"
+    "equippable",
+    "slot-ring",
+    "attunement",
+    "magic",
+    "jewelry",
+    "cold"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 296,
+  "aliases": [
+    "Ring der Wärme"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-ring",
+    "attunement"
   ]
 }

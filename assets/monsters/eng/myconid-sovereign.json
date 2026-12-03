@@ -1,5 +1,9 @@
 {
   "name": "Myconid Sovereign",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 223,
   "size": "Large",
   "type": {
     "type": "plant",
@@ -12,11 +16,17 @@
   },
   "alignment": "lawful neutral",
   "ac": 13,
-  "hp": {
-    "average": 60,
-    "formula": ""
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 45,
+    "formula": "6d10 + 12"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 10,
@@ -26,7 +36,10 @@
     "cha": 10
   },
   "skills": {},
-  "languages": [],
+  "languages": [
+    "telepathy 240 ft."
+  ],
+  "senses": "Darkvision 120 ft.; Passive Perception 12",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -34,45 +47,36 @@
   },
   "traits": [
     {
-      "name": "Distress Spores",
-      "text": "When the myconid takes damage, all other myconids within 240 feet of it can sense its pain."
-    },
-    {
       "name": "Sun Sickness",
-      "text": "While in sunlight, the myconid has disadvantage on ability checks, attack rolls, and saving throws. The myconid dies if it spends more than 1 hour in direct sunlight."
+      "text": "While in sunlight, the myconid has Disadvantage on D20 Tests. The myconid dies if it spends more than 1 hour in sunlight."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The myconid uses either its Hallucination Spores or its Pacifying Spores, then makes a fist attack."
+      "text": "The myconid makes one Slam attack and uses Pacifying Spores."
     },
     {
-      "name": "Fist",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (3d4 + 1) bludgeoning damage plus 7 (3d4) poison damage."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 6 (2d4 + 1) Bludgeoning damage plus 5 (2d4) Poison damage."
     },
     {
-      "name": "Animating Spores",
-      "type": "special",
-      "text": "The myconid targets one corpse of a humanoid or a Large or smaller beast within 5 feet of it and releases spores at the corpse. In 24 hours, the corpse rises as a spore servant. The corpse stays animated for 1d4 + 1 weeks or until destroyed, and it can't be animated again in this way."
-    },
-    {
-      "name": "Hallucination Spores",
-      "type": "special",
-      "text": "The myconid ejects spores at one creature it can see within 5 feet of it. The target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. The poisoned target is incapacitated while it hallucinates. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "name": "Animating Spores (3/Day)",
+      "text": "The myconid releases spores at a Medium or Small corpse within 5 feet of it that wasn't a Construct or an Undead. In 24 hours, the corpse rises as a Myconid Spore Servant. The corpse stays animate for 1d4 + 1 weeks or until destroyed, and it can't be animated again in this way."
     },
     {
       "name": "Pacifying Spores",
-      "type": "special",
-      "text": "The myconid ejects spores at one creature it can see within 5 feet of it. The target must succeed on a DC 12 Constitution saving throw or be stunned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "text": "Constitution Saving Throw: DC 12, one creature the myconid can see within 10 feet. Failure: The target has the Stunned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
     },
     {
       "name": "Rapport Spores",
-      "type": "special",
-      "text": "A 30-foot radius of spores extends from the myconid. These spores can go around corners and affect only creatures with an Intelligence of 2 or higher that aren't undead, constructs, or elementals. Affected creatures can communicate telepathically with one another while they are within 30 feet of each other. The effect lasts for 1 hour."
+      "text": "The myconid expels spores in a 30-foot Emanation originating from itself. Creatures in that area with an Intelligence score of 2 or higher that aren't Constructs, Elementals, or Undead gain telepathy with a range of 30 feet for 1 hour."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

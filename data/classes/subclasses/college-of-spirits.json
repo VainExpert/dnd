@@ -1,0 +1,147 @@
+{
+  "id": "college-of-spirits",
+  "type": "subclass",
+  "name": "College of Spirits",
+  "original_name": "College of Spirits",
+  "rules_version": "2024",
+  "source": "Ravenloft: The Horrors Within",
+  "source_id": "RHW",
+  "source_url": "https://dnd2024.wikidot.com/bard:college-of-spirits",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/bard:college-of-spirits",
+    "https://5e.tools/data/class/class-bard.json"
+  ],
+  "source_page": 17,
+  "summary": "Channel a rotating set of spirit effects through Bardic Inspiration and gain stronger control over the spirits at higher levels.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Channel a rotating set of spirit effects through Bardic Inspiration and gain stronger control over the spirits at higher levels."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: College of Spirits"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Channeler"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Spirits from Beyond"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you give Bardic Inspiration, roll on the spirit table for an additional effect. You can spend inspiration to select an effect instead."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Empowered Channeling"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add a d6 to qualifying damage or healing and gain a way to cast an enhanced Spirit Guardians."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Mystical Connection"
+    },
+    {
+      "type": "paragraph",
+      "text": "Roll twice on the spirit table and select the result you prefer."
+    }
+  ],
+  "class": "Bard",
+  "class_id": "barde",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "College of Spirits",
+        "Channeler",
+        "Spirits from Beyond"
+      ],
+      "feature_details": [
+        {
+          "name": "College of Spirits"
+        },
+        {
+          "name": "Channeler",
+          "spells": [
+            "guidance"
+          ]
+        },
+        {
+          "name": "Spirits from Beyond",
+          "dice": [
+            "d8"
+          ],
+          "conditions": [
+            "charmed",
+            "invisible",
+            "frightened",
+            "prone",
+            "blinded",
+            "deafened",
+            "paralyzed",
+            "poisoned",
+            "stunned"
+          ],
+          "saving_throw_abilities": [
+            "wis",
+            "con",
+            "dex",
+            "str"
+          ],
+          "text": "When you give Bardic Inspiration, roll on the spirit table for an additional effect. You can spend inspiration to select an effect instead."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Empowered Channeling"
+      ],
+      "feature_details": [
+        {
+          "name": "Empowered Channeling",
+          "dice": [
+            "1d6"
+          ],
+          "spells": [
+            "spirit guardians"
+          ],
+          "text": "Add a d6 to qualifying damage or healing and gain a way to cast an enhanced Spirit Guardians."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Mystical Connection"
+      ],
+      "feature_details": [
+        {
+          "name": "Mystical Connection",
+          "text": "Roll twice on the spirit table and select the result you prefer."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 6,
+        "spells": [
+          "spirit guardians"
+        ]
+      }
+    ]
+  }
+}

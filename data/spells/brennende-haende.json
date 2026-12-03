@@ -1,17 +1,78 @@
 {
   "id": "brennende-haende",
-  "name": "Brennende Hände",
+  "name": "Burning Hands",
   "level": 1,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (4,5 m Kegel)",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "Self (15-foot Cone)",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Eine Flammenwand erscheint vor dir.\nKreaturen innerhalb eines 4,5 m Kegel vor dir müssen einen DEX-Rettungswurf machen.\nBei Fehlschlag: 3W6 Feuerschaden, sonst die Hälfte\nDas Feuer entzündet nicht getragene oder gehaltene, brennbare Gegenstände.\n\nAuf höheren Level gewirkt: pro Level 1W6 mehr Feuerschaden"
+  "text": "A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.\n\nFlammable objects in the Cone that aren't being worn or carried start burning.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 248,
+  "aliases": [
+    "Brennende Hände"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "fire",
+      "dice": "3d6",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling",
+    "area",
+    "area-cone"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-fire",
+    "scaling",
+    "area",
+    "area-cone"
+  ]
 }

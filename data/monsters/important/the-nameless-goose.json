@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d8 + 24"
   },
   "speed": {
+    "walk": 25,
     "fly": 60,
     "swim": 60
   },
@@ -41,12 +42,21 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The goose’s innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material or somatic components:\n\n* At will: <i>arcane lock, shatter, fear, thunderous smite, wrathful smite</i>\n\n* 1/day each: <i>divine word, etherealness, power word stun</i>"
+      "text": "The goose’s innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material or somatic components:\n\n* At will: <i>arcane lock, shatter, fear, thunderous smite, wrathful smite</i>\n\n* 1/day each: <i>divine word, etherealness, power word stun</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Evasive",
@@ -66,13 +76,55 @@
     {
       "name": "Beak",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 10 (3d6) psychic damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 10 (3d6) psychic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "psychic",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Honk",
       "type": "special",
-      "text": "All creatures of the goose's choice within 120 ft. that can hear it must make a DC 15 Wisdom saving throw. On a fail, the creature is enraged, having disadvantage on attacks against any target other than the goose until the end of the goose's next turn."
+      "text": "All creatures of the goose's choice within 120 ft. that can hear it must make a DC 15 Wisdom saving throw. On a fail, the creature is enraged, having disadvantage on attacks against any target other than the goose until the end of the goose's next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +5 Wis +4, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, grappled, prone"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d10 + 8"
   },
   "speed": {
+    "walk": 30,
     "fly": 50
   },
   "abilities": {
@@ -46,8 +47,44 @@
     {
       "name": "Bites",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 0 ft., up to 4 creatures in the swarm's space. Hit: 17 (5d6) piercing damage plus 3 (1d6) poison damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 0 ft., up to 4 creatures in the swarm's space. Hit: 17 (5d6) piercing damage plus 3 (1d6) poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "5d6",
+          "average": 17,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "fire, poison, psychic"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing"
+  ]
 }

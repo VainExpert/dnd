@@ -1,27 +1,27 @@
 {
   "id": "magicitem-armschienen-des-bogenschuetzen",
-  "type": "Wundersamer Gegenstand",
-  "name": "Armschienen des Bogenschützen ",
+  "type": "Wondrous Item",
+  "name": "Bracers of Archery",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Schneider",
-    "Schreiner"
+    "Tailor",
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "Wundersamer Gegenstand",
-  "rarity": "ungewöhnlich",
+  "source": "XDMG",
+  "item_category": "wondrous-item",
+  "rarity": "uncommon",
   "requires_attunement": true,
-  "attunement_text": "",
+  "attunement_text": "requires attunement",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "wrists",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -29,7 +29,7 @@
   },
   "price": {
     "amount": 150,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,16 +41,45 @@
     "max": null,
     "recharge": ""
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 2,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true,
+        "bow_attack": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diese Armschienen trägst, bist du im Umgang mit Langbögen und Kurzbögen geübt und erhältst einen Bonus von +2 auf Schadenswürfe nach Fernkampfangriffen mit solchen Waffen.",
+  "text": "While wearing these bracers, you have proficiency with the Longbow and Shortbow, and you gain a +2 bonus to damage rolls made with such weapons.",
   "tags": [
-    "kampf",
-    "magisch",
-    "bogen",
-    "bonus",
-    "arm"
+    "wondrous-item",
+    "equippable",
+    "slot-wrists",
+    "attunement",
+    "combat",
+    "magic",
+    "arches",
+    "Bonuses",
+    "Poor"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 240,
+  "aliases": [
+    "Armschienen des Bogenschützen "
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "equippable",
+    "slot-wrists",
+    "attunement"
   ]
 }

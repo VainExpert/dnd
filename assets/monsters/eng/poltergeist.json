@@ -1,22 +1,32 @@
 {
   "name": "Poltergeist",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 246,
   "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
+      "small",
       "medium",
       "undead",
       "cr2",
       "monster-manual"
     ]
   },
-  "alignment": "chaotic evil",
+  "alignment": "chaotic neutral",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "5d8"
   },
   "speed": {
+    "walk": 5,
     "fly": 50
   },
   "abilities": {
@@ -25,12 +35,13 @@
     "con": 11,
     "int": 10,
     "wis": 10,
-    "cha": 11
+    "cha": 14
   },
   "skills": {},
   "languages": [
-    "understands all languages it knew in life but can't speak"
+    "Common plus one other language"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -39,28 +50,64 @@
   "traits": [
     {
       "name": "Incorporeal Movement",
-      "text": "The poltergeist can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
-    },
-    {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the poltergeist has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
-    },
-    {
-      "name": "Invisibility",
-      "text": "The poltergeist is invisible."
+      "text": "The poltergeist can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
     }
   ],
   "actions": [
     {
-      "name": "Forceful Slam",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft. one creature. Hit: 10 (3d6) force damage."
+      "name": "Multiattack",
+      "text": "The poltergeist makes one Object Slam attack and uses Telekinetic Thrust."
+    },
+    {
+      "name": "Object Slam",
+      "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 30 ft. Hit: 7 (2d4 + 2) Bludgeoning damage."
     },
     {
       "name": "Telekinetic Thrust",
-      "type": "special",
-      "text": "The poltergeist targets a creature or unattended object within 30 feet of it. A creature must be Medium or smaller to be affected by this magic, and an object can weigh up to 150 pounds.\n\nIf the target is a creature, the poltergeist makes a Charisma check contested by the target's Strength check. If the poltergeist wins the contest, the poltergeist hurls the target up to 30 feet in any direction, including upward. If the target then comes into contact with a hard surface or heavy object, the target takes 1d6 damage per 10 feet moved.\n\nIf the target is an object that isn't being worn or carried, the poltergeist hurls it up to 30 feet in any direction. The poltergeist can use the object as a ranged weapon, attacking one creature along the object's path (+4 to hit) and dealing 5 (2d4) bludgeoning damage on a hit."
+      "text": "Strength Saving Throw: DC 12, one creature the poltergeist can see within 30 feet. Failure: 9 (2d6 + 2) Force damage, and the target is pushed up to 30 feet straight away from the poltergeist."
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "speed_note": "Fly 50 ft. (hover)",
+  "damage_resistances": [
+    "acid",
+    "bludgeoning",
+    "cold",
+    "fire",
+    "lightning",
+    "piercing",
+    "slashing",
+    "thunder"
+  ],
+  "damage_immunities": [
+    "necrotic",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "exhaustion",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained",
+    "unconscious"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Vanish",
+      "text": "The poltergeist gives itself the Invisible condition or ends that condition on itself."
+    }
+  ],
+  "habitat": [
+    "Underdark",
+    "Urban"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

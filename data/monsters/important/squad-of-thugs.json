@@ -14,9 +14,11 @@
   "ac": 11,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "10d8 + 20"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 10,
@@ -48,13 +50,73 @@
     {
       "name": "Maces",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft.,\none target. Hit: 15 (2d6 + 8) bludgeoning damage,\nor 7 (1d6 + 4) bludgeoning damage if the swarm\nhas half of its hit points or fewer."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft.,\none target. Hit: 15 (2d6 + 8) bludgeoning damage,\nor 7 (1d6 + 4) bludgeoning damage if the swarm\nhas half of its hit points or fewer.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+8",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Heavy Crossbow Barrage",
       "type": "special",
-      "text": "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 11\n(2d10) piercing damage, or 5 (1d10) piercing\ndamage if the swarm has half of its hit points or\nfewer."
+      "text": "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 11\n(2d10) piercing damage, or 5 (1d10) piercing\ndamage if the swarm has half of its hit points or\nfewer.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d10",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "1d10",
+          "average": 5,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "senses": "passive Perception 10",
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, slashing"
+  ]
 }

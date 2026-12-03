@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 119,
-    "formula": ""
+    "formula": "14d10 + 42"
   },
   "speed": {
+    "walk": 50,
     "climb": 50
   },
   "abilities": {
@@ -73,5 +74,13 @@
       "text": "Ranged Weapon Attack: +9 to hit, range 40/160 ft., one target. Hit: The target is restrained by ghostly webbing. While restrained in this way, the target is invisible to all creatures except ghostwalk spiders, and it has resistance to acid, cold, fire, lightning, and thunder damage. A creature restrained by Ghostly Snare can escape by using an action to make a successful DC 14 Strength check, or the webs can be attacked and destroyed (AC 10; hp 5)."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +9, Cha +3",
+  "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

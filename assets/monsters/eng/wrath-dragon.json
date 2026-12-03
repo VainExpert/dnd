@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 356,
-    "formula": ""
+    "formula": "31d12 + 155"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -43,7 +44,8 @@
   ],
   "challenge": {
     "cr": "19",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 22000
   },
   "traits": [
     {
@@ -86,5 +88,29 @@
       "text": "The wrath dragon summons a deva from the deity\nthat it serve. The summoned deva appears in an unoccupied space within 60\nfeet of the wrath dragon. It remains for 1 minute, until it or the wrath dragon\nis slain, or until the wrath dragon takes an action to dismiss it."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +11, Wis +11, Cha +9",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 27",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 20 Dexterity\nsaving throw or take 13 (2d6 + 6) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed.\nPreserve Life (Costs 3 Actions). The wrath dragon causes up to 6\ncreatures within 30 feet of it to regain 14 (2d6 + 7) hit points each."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn."
 }

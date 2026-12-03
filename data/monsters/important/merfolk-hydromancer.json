@@ -15,9 +15,10 @@
   "ac": 15,
   "hp": {
     "average": 91,
-    "formula": ""
+    "formula": "14d8 + 28"
   },
   "speed": {
+    "walk": 30,
     "swim": 50
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -52,7 +54,21 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The merfolk is a 12th-level spellcaster. Its\nspellcasting ability is Intelligence (spell save DC 16, +8\nto hit with spell attacks). It has the following Wizard\nspells prepared:\n\n* Cantrips (at will): <i>dancing lights, frostbite, shape water</i>\n\n* 1st level (4 slots): <i>comprehend languages, shield, silent image</i>\n\n* 2nd level (3 slots): <i>blur, hold person</i>\n\n* 3rd level (3 slots): <i>tidal wave, wall of water</i>\n\n* 4th level (3 slots): <i>control water, greater invisibility, watery sphere</i>\n\n* 5th level (2 slots): <i>cone of cold, dominate person</i>\n\n* 6th level (1 slots): <i>globe of invulnerability, otiluke’s freezing sphere</i>"
+      "text": "The merfolk is a 12th-level spellcaster. Its\nspellcasting ability is Intelligence (spell save DC 16, +8\nto hit with spell attacks). It has the following Wizard\nspells prepared:\n\n* Cantrips (at will): <i>dancing lights, frostbite, shape water</i>\n\n* 1st level (4 slots): <i>comprehend languages, shield, silent image</i>\n\n* 2nd level (3 slots): <i>blur, hold person</i>\n\n* 3rd level (3 slots): <i>tidal wave, wall of water</i>\n\n* 4th level (3 slots): <i>control water, greater invisibility, watery sphere</i>\n\n* 5th level (2 slots): <i>cone of cold, dominate person</i>\n\n* 6th level (1 slots): <i>globe of invulnerability, otiluke’s freezing sphere</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 16,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -64,18 +80,74 @@
     {
       "name": "Staff",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5ft., one\ntarget. Hit: 6 (1d8 + 2) bludgeoning damage plus 14\n(3d8) cold damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5ft., one\ntarget. Hit: 6 (1d8 + 2) bludgeoning damage plus 14\n(3d8) cold damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "3d8",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Torrent of Water",
       "type": "special",
-      "text": "Target creature within 60 feet must\nsucceed on a DC 16 Dexterity saving throw or take 33\n(6d10) cold damage as a powerful torrent of freezing\nwater flows over them. If a creature fails this saving\nthrow by 10 or more, its movement speed is reduced\nto 10 ft. on its next turn."
+      "text": "Target creature within 60 feet must\nsucceed on a DC 16 Dexterity saving throw or take 33\n(6d10) cold damage as a powerful torrent of freezing\nwater flows over them. If a creature fails this saving\nthrow by 10 or more, its movement speed is reduced\nto 10 ft. on its next turn.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "6d10",
+          "average": 33,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Tether of the Tides (Recharge 5-6)",
       "type": "special",
-      "text": "The merfolk binds\ntwo targets together with a stream of ice cold water. If\neither target tries to move more than 20 feet away\nfrom its bound partner, it must expend 2 feet of\nmovement for every 1 foot traveled and it takes 11\n(2d10) cold damage for every 5 feet traveled."
+      "text": "The merfolk binds\ntwo targets together with a stream of ice cold water. If\neither target tries to move more than 20 feet away\nfrom its bound partner, it must expend 2 feet of\nmovement for every 1 foot traveled and it takes 11\n(2d10) cold damage for every 5 feet traveled.",
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "2d10",
+          "average": 11,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Int +8, Wis +7, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ]
 }

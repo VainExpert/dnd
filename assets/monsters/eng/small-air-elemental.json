@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 19,
-    "formula": ""
+    "formula": "3d8 + 6"
   },
   "speed": {
+    "walk": 0,
     "fly": 50
   },
   "abilities": {
@@ -54,5 +55,13 @@
       "text": "Each creature in the\nelemental's space must make a DC 11 Strength\nsaving throw. On a failure, a target takes 5 (1d8 +\n1) bludgeoning damage and is flung up 10 feet\naway from the elemental in a random direction and\nknocked prone. If a thrown target strikes an object,\nsuch as a·wall or floor, the target takes 3 (1d6)\nbludgeoning damage. If the target is thrown at\nanother creature, that creature must succeed on a\nDC 11 Dexterity saving throw or take the same\ndamage and be knocked prone.\n\nIf the saving throw is successful, the target takes\nhalf the bludgeoning damage and isn't flung away\nor knocked prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison, cold"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "speed_note": "0 ft., fly 50 ft. (hover)"
 }

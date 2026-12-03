@@ -15,9 +15,10 @@
   "ac": 25,
   "hp": {
     "average": 825,
-    "formula": ""
+    "formula": "50d12 + 500"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "35",
-    "proficiency_bonus": 10
+    "proficiency_bonus": 10,
+    "xp": 330000
   },
   "traits": [
     {
@@ -99,5 +101,74 @@
       "text": "Orcus magically teleports, along with any equipment it is\nwearing or carrying, up to 120 feet to an unoccupied space it can see."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +15, Con +20, Wis +18, Cha +20",
+  "senses": "truesight 120 ft., passive Perception 28",
+  "damage_immunities": [
+    "lightning, necrotic, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Tail",
+      "text": "Orcus makes one tail attack."
+    },
+    {
+      "name": "Devouring Darkness (Costs 2 Actions)",
+      "text": "Orcus chooses a point that it\ncan see within 100 feet of it. A cloud of darkness erupts from that point\nand lasts for 1 minute. The area is heavily obscured and each creature\nin the area must make a DC 24 Constitution saving throw, taking 28\n(8d6) necrotic damage on a failure, or half as much damage on a success.\nCreatures slain by the devouring darkness rise as ghouls under the\ncommand of Orcus within 1d4 rounds."
+    },
+    {
+      "name": "Charnel Wind (Costs 3 Actions)",
+      "text": "A putrid, carrion wind erupts from\nOrcus in a 30-foot radius centered on it and lasts until the end of Orcus’s\nnext turn. All non-undead creatures within this area must succeed on a DC\n24 Constitution saving throw against disease or be poisoned until the end\nof Orcus’s next turn. While poisoned in this way, the creature can take\neither an action or a bonus action on its turn, not both, and it can’t take\nreactions."
+    }
+  ],
+  "legendary_actions_intro": "Orcus can take 3 legendary actions, choosing from the options below.\nOnly one legendary action can be used at a time and only at the end of\nanother creature’s turn. Orcus regains spent legendary actions at the start\nof its turn.",
+  "lair_actions": [
+    {
+      "name": "Beckon Army of the Dead",
+      "text": "While in its lair, Orcus can use the wand to\nsummon an undead army that consists of:\n* 10 skeletons\n* 5 zombies\n* 3 ghouls\n* 3 specters\n* 2 wights\n* 1 mummy\n\nThese undead magically rise up from the ground or otherwise form\nin unoccupied spaces within 100 feet of Orcus and obey its commands\nuntil they are destroyed or until it dismisses them as an action. Orcus can\nonly use this lair action every 24 hours unless it is in the Palace of Bones\non Thanatos, the level of the Abyss it rules. Orcus may use it on each\nsubsequent initiative 20 at will if on that plane."
+    },
+    {
+      "name": "Bone Cage",
+      "text": "Orcus causes all bones within the lair to form tight\ncages around two creatures of its choice. The cages can be attacked and\ndestroyed (AC 15; hp 30; vulnerability to bludgeoning damage; resistance\nto piercing, poison, slashing, and psychic damage). While in a bone-cage,\na creature is restrained."
+    },
+    {
+      "name": "Fountain of Blood",
+      "text": "Orcus chooses a point on the ground that it can see\nwithin 100 feet of it. A geyser of caustic blood erupts from the ground\nat that point and rains down in a 40-foot high, 10-foot cylinder. Each\ncreature in that area must make a DC 24 Dexterity saving throw, taking\n24 (7d6) acid damage on a failure, or half as much damage on a success."
+    }
+  ],
+  "lair_actions_intro": "On Initiative count 20 (losing initiative ties), Orcus can take a lair\naction to cause one of the following effects; it can’t use the same effect\ntwo rounds in a row:",
+  "regional_effects": [
+    {
+      "name": "Aura of Death",
+      "text": "Any living creature is unable to take short or\nlong rests within 300 feet of the Wand of Orcus. If any creature\nwho is not Orcus touches the Wand of Orcus, it must succeed on\na DC 17 Charisma saving throw or drop to 0 hit points and begin\ndying. On a successful saving throw, the creature takes 6d6 necrotic\ndamage. A creature who succeeds on the saving throw is immune\nto this effect for 24 hours. Orcus can suppress this effect from any\nlocations."
+    },
+    {
+      "name": "Attunement",
+      "text": "To attune to the artifact, you must bathe yourself\nand the Wand of Orcus in the blood of a Solar Angel."
+    },
+    {
+      "name": "Magic Weapon",
+      "text": "The Wand of Orcus functions as a magic mace\nthat has a +3 bonus to attack and damage rolls made with this\nweapon. It deals 4d6 bludgeoning damage on a hit. It also functions\nas a sword of wounding."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "You can use an action to cast the following spells at\nwill: <i>blight, darkness,</i> or <i>speak with dead</i>. The Wand of Orcus has\n20 charges, which can be used to cast the following spells: <i>animate\ndead </i>(3 or more charges)<i>, bestow curse </i>(2 charges)<i>, circle of death\n</i>(6 charges)<i>, contagion </i>(5 charges)<i>, create undead </i>(6 or more\ncharges)<i>, finger of death </i>(7 charges)<i>, harm </i>(6 charges), or <i>power\nword kill </i>(9 charges). The Wand of Orcus recovers all charges each\nmidnight."
+    },
+    {
+      "name": "Sentience",
+      "text": "The Wand of Orcus is a sentient chaotic evil magic\nitem, with an Intelligence of 20, a Wisdom of 18, and a Charisma\nof 23. It has truesight out to 120 feet and understands Abyssal and\nInfernal. It can communicate with its wielder telepathically. Its\ngoal is the subjugation and destruction of all realms under the all encompassing\ngaze of Orcus. It will attempt to sway or control an\nattuned creature to further the goals of Orcus.\n\nThe Wand of Orcus is evil, wholly so. The wand’s telepathic\nmessages are quiet and breathy, almost a wet wheeze through\ndiseased lungs. It is not averse to assisting an attuned wielder’s\ntemporary goals, as long as they are not inimical to its long-term\ngoal of turning all planes of existence into fields of undead."
+    },
+    {
+      "name": "Destruction",
+      "text": "The Wand of Orcus can only be destroyed if Orcus\nis truly slain and destroyed. If Orcus is permanently slain, the Wand\nof Orcus becomes brittle and can be easily smashed into dust."
+    }
+  ],
+  "regional_effects_intro": "The region containing Orcus’s lair is warped by its magic. If a creature\nwithin 10 miles of Orcus’ lair dies, roll a d20. On a 19 or 20, the creature\nrises as a zombie under Orcus’ control.\n\nIf Orcus dies, this effect fade over the course of 1d10 days.\n\n# Wand of Orcus\n\n<i>Rod, artifact (requires attunement)</i>\n\nThe mighty Wand of Orcus is a huge, black, skull-tipped rod,\nfully 6-feet in length. Its head is an ancient, bleached jawless skull,\nwhose eye sockets glow with ruddy, red light. It exudes an aura of\nprimeval menace, chilling the soul and the body with the cold of\nthe grave."
 }

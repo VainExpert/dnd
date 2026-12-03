@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 51,
-    "formula": ""
+    "formula": "7d10 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 14,
     "dex": 16,
@@ -50,6 +52,11 @@
   ],
   "actions": [
     {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The raptor makes one attack with its\nbite and one with its claws."
+    },
+    {
       "name": "Bite",
       "type": "special",
       "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 7 (1d8 + 3) piercing damage plus 2\n(1d4) cold damage."
@@ -65,5 +72,12 @@
       "text": "The raptor locks eyes\nwith a creature and attempts to freeze it from the\ninside out. The target must make a DC 12\nConstitution saving throw, taking 14 (4d6) cold\ndamage and gaining one level of exhaustion on a\nfailed save, or half as much damage and not\nexhausted on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 12",
+  "damage_resistances": [
+    "cold, piercing, slashing"
+  ],
+  "damage_vulnerabilities": [
+    "bludgeoning"
+  ]
 }

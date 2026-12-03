@@ -1,5 +1,9 @@
 {
   "name": "Vine Blight",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 44,
   "size": "Medium",
   "type": {
     "type": "plant",
@@ -12,11 +16,17 @@
   },
   "alignment": "neutral evil",
   "ac": 12,
-  "hp": {
-    "average": 26,
-    "formula": ""
+  "initiative": {
+    "bonus": -1,
+    "score": 9
   },
-  "speed": {},
+  "hp": {
+    "average": 19,
+    "formula": "3d8 + 6"
+  },
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 15,
     "dex": 8,
@@ -31,28 +41,65 @@
   "languages": [
     "Common"
   ],
+  "senses": "Blindsight 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "False Appearance",
-      "text": "While the blight remains motionless, it is indistinguishable from a tangle of vines."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Constrict",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 10 ft., one target. Hit: 9 (2d6 + 2) bludgeoning damage, and a Large or smaller target is grappled (escape DC 12) . Until this grapple ends, the target is restrained, and the blight can't constrict another target."
+      "name": "Constricting Vine",
+      "text": "Melee Attack Roll: +4, reach 10 ft. Hit: 6 (1d8 + 2) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 12). Until the grapple ends, the target takes 4 (1d8) Bludgeoning damage at the start of each of its turns, and the blight can't make Constricting Vine attacks.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Entangling Plants (Recharge 5-6)",
-      "type": "special",
-      "text": "Grasping roots and vines sprout in a 15-foot radius centered on the blight, withering away after 1 minute. For the duration, that area is difficult terrain for nonplant creatures. In addition, each creature of the blight's choice in that area when the plants appear must succeed on a DC 12 Strength saving throw or become restrained. A creature can use its action to make a DC 12 Strength check, freeing it self or another entangled creature within reach on a success."
+      "name": "Entangling Plants (Recharge 5–6)",
+      "text": "The blight casts the Entangle spell, using Constitution as the spellcasting ability (spell save DC 12).",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "condition_immunities": [
+    "deafened"
+  ],
+  "habitat": [
+    "Forest"
+  ]
 }

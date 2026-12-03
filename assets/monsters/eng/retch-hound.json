@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "7d8 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 14,
     "dex": 15,
@@ -58,5 +60,13 @@
       "text": "The retch hound exhales acidic bile in a 15-foot\ncone. Each creature in that area must make a DC 12 Dexterity saving\nthrow, taking 21 (6d6) acid damage on a failed save, or half as much on\na successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

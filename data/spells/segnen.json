@@ -1,17 +1,65 @@
 {
   "id": "segnen",
-  "name": "Segnen",
+  "name": "Bless",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (Weihwasser)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a Holy Symbol worth 5+ GP)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Kleriker",
+    "Cleric",
     "Paladin"
   ],
-  "text": "Du segnest 3 Kreaturen deiner Wahl in Reichweite.\nWenn ein Ziel während der Wirkungsdauer einen Angriffs- oder Rettungswurf ausführt, darf es mit 1W4 würfeln und das Ergebnis auf den Wurf addieren.\n\nAuf höheren Level gewirkt: pro Level 1 zusätzliche Kreatur als Ziel wählbar"
+  "text": "You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 247,
+  "aliases": [
+    "Segnen"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "roll-modifier",
+      "dice": "1d4",
+      "operation": "add",
+      "targets": [
+        "attack-roll",
+        "saving-throw"
+      ],
+      "text": "Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "roll-modifier",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "roll-modifier",
+    "scaling"
+  ]
 }

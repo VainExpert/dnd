@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 186,
-    "formula": ""
+    "formula": "12d20 + 60"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 23,
     "dex": 10,
@@ -34,7 +36,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -73,5 +76,11 @@
       "text": "The crabstrosity attempts to eviscerate a\ntarget grappled by both of its claws. The grappled\ncreature takes 52 (8d12) piercing damage. If a creature\nis reduced to 0 hit points from this attack, their body is\nbrutally torn to pieces."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +10, Con +9",
+  "senses": "passive Perception 14",
+  "condition_immunities": [
+    "grappled, prone, restrained"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Killer Whale",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 364,
   "size": "Huge",
   "type": {
     "type": "beast",
@@ -12,23 +16,32 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 90,
-    "formula": ""
+    "formula": "12d12 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5,
+    "swim": 60
+  },
   "abilities": {
     "str": 19,
-    "dex": 10,
+    "dex": 14,
     "con": 13,
     "int": 3,
     "wis": 12,
     "cha": 7
   },
   "skills": {
-    "Perception": 3
+    "Perception": 3,
+    "Stealth": 4
   },
   "languages": [],
+  "senses": "Blindsight 120 ft.; Passive Perception 13",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -36,24 +49,17 @@
   },
   "traits": [
     {
-      "name": "Echolocation",
-      "text": "The whale can't use its blindsight while deafened."
-    },
-    {
       "name": "Hold Breath",
-      "text": "The whale can hold its breath for 30 minutes"
-    },
-    {
-      "name": "Keen Hearing",
-      "text": "The whale has advantage on Wisdom (Perception) checks that rely on hearing."
+      "text": "The whale can hold its breath for 30 minutes."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 21 (5d6 + 4) piercing damage."
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 21 (5d6 + 4) Piercing damage."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underwater"
+  ]
 }

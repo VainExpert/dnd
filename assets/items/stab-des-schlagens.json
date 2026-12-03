@@ -1,13 +1,13 @@
 {
   "id": "magicitem-stab-des-schlagens",
   "type": "item",
-  "name": "Stab des Schlagens",
+  "name": "Staff of Striking",
   "rules_version": "2024",
-  "source": "a-z.html",
-  "item_category": "staff",
-  "rarity": "sehr selten",
+  "source": "XDMG",
+  "item_category": "weapon",
+  "rarity": "very rare",
   "requires_attunement": true,
-  "attunement_text": "erfordert Einstimmung",
+  "attunement_text": "requires attunement",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,17 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +44,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Stab kann als magischer Kampfstab geführt werden, der einen Bonus von +3 auf Angriffs- und Schadenswürfe verleiht, die du mit ihm ausführst. Der Stab hat zehn Ladungen. Wenn du mit ihm einen erfolgreichen Nahkampfangriff ausführst, kannst du bis zu drei seiner Ladungen verbrauchen. Das Ziel erleidet für jede verbrauchte Ladung zusätzlich 1W6 Energieschaden. Der Stab erhält täglich im Morgengrauen 1W6+4 verbrauchte Ladungen zurück. Wenn du die letzte Ladung verbraucht hast, würfle mit einem W20. Bei einer 1 wird der Stab zu einem nichtmagischen Kampfstab.",
-  "tags": []
+  "text": "This staff can be wielded as a magic Quarterstaff that grants a +3 bonus to attack rolls and damage rolls made with it.\n\nThe staff has 10 charges. When you hit with a melee attack using it, you can expend up to 3 charges. For each charge you expend, the target takes an extra 1d6 Force damage.\n\nRegaining Charges. The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff becomes a nonmagical Quarterstaff.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 309,
+  "aliases": [
+    "Stab des Schlagens"
+  ]
 }

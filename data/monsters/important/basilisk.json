@@ -1,6 +1,10 @@
 {
   "name": "Basilisk",
-  "size": "Mittelgroß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 32,
+  "size": "Medium",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +14,19 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
-  "ac": 12,
+  "alignment": "unaligned",
+  "ac": 15,
+  "initiative": {
+    "bonus": -1,
+    "score": 9
+  },
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d8 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 16,
     "dex": 8,
@@ -27,23 +37,63 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Der erstarrende Blick",
-      "text": "Wenn eine Kreatur ihren Zug in30 ft einer Entfernung von  vom Basilisken beginnt und sich beide sehen können, kann der Basilisken die Kreatur zu einemDC 12  Konstitutions-Rettungswurf zwingen, sofern der Basilisken nicht handlungsunfähig ist. Bei einem misslungenen Rettungswurf beginnt die Kreatur auf magische Weise zu versteinern und ist gefesselt. Sie muss den Rettungswurf am Ende ihres nächsten Zuges wiederholen. Bei Erfolg endet der Effekt. Bei einem Fehlschlag bleibt die Kreatur versteinert, bis sie durch den Zauber „Große Wiederherstellung“ oder andere Magie befreit wird.\n\nEine Kreatur, die nicht überrascht ist, kann zu Beginn ihres Zuges den Blick abwenden, um den Rettungswurf zu vermeiden. Tut sie dies, kann sie den Basilisken bis zum Beginn ihres nächsten Zuges nicht sehen; dann kann sie den Blick erneut abwenden. Wenn sie den Basilisken in der Zwischenzeit ansieht, muss sie sofort den Rettungswurf durchführen.\n\nWenn der Basilisken sein Spiegelbild in 30 fteinem Umkreis von . bei hellem Licht sieht, hält er sich für einen Rivalen und richtet seinen Blick auf sich selbst."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 10 (2d6 + 3) Durchdringungsschaden plus 7 (2d6) Giftschaden."
+      "name": "Bite",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Piercing damage plus 7 (2d6) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Petrifying Gaze (Recharge 4–6)",
+      "text": "Constitution Saving Throw: DC 12, each creature in a 30-foot Cone. If the basilisk sees its reflection within the Cone, the basilisk must make this save. Failure: The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Failure: The target has the Petrified condition instead of the Restrained condition.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "habitat": [
+    "Mountain",
+    "Underdark"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

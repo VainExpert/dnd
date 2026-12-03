@@ -1,23 +1,23 @@
 {
   "id": "dornenruestung",
   "type": "item",
-  "name": "Dornenrüstung",
+  "name": "Spiked Armor",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Lederer",
-    "Feine Künste"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Leatherworker",
+    "Fine Arts"
   ],
-  "rules_version": "2024",
-  "source": "PHB'24",
+  "rules_version": "2014",
+  "source": "SCAG",
   "item_category": "armor",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 22.5,
@@ -25,14 +25,14 @@
   },
   "price": {
     "amount": 75,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": {
     "base": 14,
     "dex_bonus": false,
     "stealth_disadvantage": false,
-    "type": "schwer"
+    "type": "heavy"
   },
   "charges": {
     "max": null,
@@ -46,13 +46,28 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Die Rüstung besteht aus Leder, das mit scharfen Dornen besetzt ist. Bei einem Nahkampf-Treffer gegen den Träger kann der Angreifer 1W4 Stichschaden erleiden.",
+  "text": "Spiked armor is a rare type of medium armor made by dwarves. It consists of a leather coat and leggings covered with spikes that are usually made of metal.",
   "tags": [
-    "abenteuer",
-    "rüstung",
-    "abwehr",
-    "schwer",
-    "schmied",
-    "selten"
+    "armor",
+    "equippable",
+    "slot-armor",
+    "armor-heavy",
+    "adventuring",
+    "defense",
+    "heavy",
+    "blacksmith",
+    "rare"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 121,
+  "aliases": [
+    "Dornenrüstung"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor",
+    "armor-heavy"
   ]
 }

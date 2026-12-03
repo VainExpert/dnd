@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 10,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -75,5 +78,14 @@
       "text": "The corlapis summons a\n10-foot diameter cage of stone at a point it can see\nwithin 90 feet. Each side of the cage has 15 hit\npoints and AC 15. Any creature in the cage's area\nmust make a DC 13 Dexterity saving throw. On a\nsuccessful save, a creature is ejected from that\nspace to the nearest unoccupied space outside of\nit. A Huge or larger creature succeeds on the saving\nthrow automatically. On a failed save, a creature is\ntrapped within the bars of the cage. The bars are\nwide enough to allow projectiles to pass through it,\nbut not melee weapons. The cage can hold a\nmaximum of four Medium or smaller creatures or\none Large creature."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +5",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

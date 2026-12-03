@@ -1,6 +1,6 @@
 {
-  "name": "Zweiauge",
-  "size": "Riesig",
+  "name": "Biclops",
+  "size": "Huge",
   "type": {
     "type": "giant",
     "tags": [
@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 283,
-    "formula": ""
+    "formula": "21d12 + 147"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 26,
     "dex": 10,
@@ -34,47 +36,55 @@
   ],
   "challenge": {
     "cr": "14",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 11500
   },
   "traits": [
     {
-      "name": "Verbessertes Kritisches",
-      "text": "Angriffe mit Langschwert und Speer erzielen einen kritischen Treffer,\nwenn die Augenzahl 19 oder 20 beträgt."
+      "name": "Improved Critical",
+      "text": "Longsword and spear attacks score a critical hit on\na roll of 19 or 20."
     },
     {
-      "name": "Meister im Umgang mit zwei Waffen",
-      "text": "Wenn ein Biclops mit zwei Waffen angreift,\nkann er jede 1 auf einem Schadenswürfel wiederholen und das zweite Ergebnis behalten."
+      "name": "Two-Weapon Master",
+      "text": "When attacking with two weapons, a biclops\nmay reroll any 1 on a damage dice, keeping the second result."
     },
     {
-      "name": "Zwei Köpfe",
-      "text": "Der Biclops hat einen Vorteil bei Weisheits- (Wahrnehmungs-)\nProben und bei Rettungswürfen gegen Blenden, Verzaubern, Betäuben,\nEinschüchtern, Betäuben und Bewusstlosigkeit."
+      "name": "Two Heads",
+      "text": "The biclops has advantage on Wisdom (Perception)\nchecks and on saving throws against being blinded, charmed, deafened,\nfrightened, stunned, and knocked unconscious."
     },
     {
-      "name": "Wach",
-      "text": "Wenn einer der Köpfe des Biclops schläft, ist der andere\nwach."
+      "name": "Wakeful",
+      "text": "When one head of the biclops is asleep, the other head is\nawake."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Biclops führt drei Angriffe mit seinen beiden Langschwertern aus.\nEr kann stattdessen auch zwei Speere oder zwei Steine werfen."
+      "text": "The biclops makes three attacks with its two longswords.\nIt can choose to hurl two spears or throw two rocks instead."
     },
     {
-      "name": "Langschwert",
+      "name": "Longsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 auf Treffer, Reichweite15 ft: , ein Ziel.\nTreffer: 26 (4d8 + 8) Schnittschaden."
+      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft., one target.\nHit: 26 (4d8 + 8) slashing damage."
     },
     {
-      "name": "Speer",
+      "name": "Spear",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +13 auf Treffer, Reichweite  15 ftFuß20/60,\nein Ziel. Treffer: 22 (4d6 + 8) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft. or range 20/60 ft.,\none target. Hit: 22 (4d6 + 8) piercing damage."
     },
     {
       "name": "Rock",
       "type": "special",
-      "text": "Fernkampfangriff: +13 auf Treffer, Reichweite30/120  Fuß, ein Ziel.\nTreffer: 30 (4d10 + 8) Bludgeoning-Schaden."
+      "text": "Ranged Weapon Attack: +13 to hit, range 30/120 ft., one target.\nHit: 30 (4d10 + 8) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chainmail",
+  "saving_throws": "Dex +5, Con +12, Wis +7",
+  "senses": "passive Perception 17",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/biclops",
+  "aliases": [
+    "Zweiauge"
+  ]
 }

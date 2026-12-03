@@ -1,20 +1,76 @@
 {
   "id": "person-bezaubern",
-  "name": "Person bezaubern",
+  "name": "Charm Person",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G",
-  "duration": "1 h",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Druide",
-    "Zauberer",
-    "Magier",
-    "Hexenmeister"
+    "Bard",
+    "Druid",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du versuchst einen Humanoiden in Reichweite, den du sehen kannst, zu bezaubern.\nEr muss einen WIS-Rettungswurf machen.\nDas Ziel hat einen Vorteil, wenn du oder deine Begleiter gegen ihn kämpfen.\nBei Fehlschlag: Ziel bekommt Status Bezaubert bis du oder deine Begleiter ihm Schaden machen.\nHumanoid betrachtet dich als freundlichen Bekannten.\nNach Ende des Zaubers weiß die Kreatur, das sie von dir bezaubert wurde.\n\nAuf höheren Level gewirkt: pro Level 1 weitere Kreatur als Ziel gleichzeitig wählbar. Alle Ziele müssen in Abstand von bis zu 9 m voneinander sein."
+  "text": "One Humanoid you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 249,
+  "aliases": [
+    "Person bezaubern"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "charmed",
+      "operation": "apply",
+      "text": "On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed",
+    "scaling"
+  ]
 }

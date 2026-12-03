@@ -1,11 +1,15 @@
 {
   "name": "Githyanki Warrior",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 134,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "aberration",
     "tags": [
       "medium",
-      "humanoid",
+      "aberration",
       "cr3",
       "monster-manual",
       "gith"
@@ -13,11 +17,17 @@
   },
   "alignment": "lawful evil",
   "ac": 17,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 49,
-    "formula": ""
+    "formula": "9d8 + 9"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 14,
@@ -28,30 +38,48 @@
   },
   "skills": {},
   "languages": [
+    "Common",
     "Gith"
   ],
+  "senses": "Passive Perception 11",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Innate Spellcasting (Psionics)",
-      "text": "The githyanki's innate spellcasting ability is Intelligence. It can innately cast the following spells, requiring no components:\n\n* At will: <i>mage hand </i>(the hand is invisible)\n\n* 3/day each: <i>jump, misty step, nondetection </i>(self only)"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The githyanki makes two greatsword attacks."
+      "text": "The githyanki makes two Psi Blade attacks."
     },
     {
-      "name": "Greatsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage plus 7 (2d6) psychic damage."
+      "name": "Psi Blade",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2) Slashing damage plus 7 (2d6) Psychic damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The githyanki casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability:\n\nAt Will: Mage Hand (the hand is Invisible)\n\n2/Day: Nondetection (self only)"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 3,
+    "int": 3,
+    "wis": 3
+  },
+  "bonus_actions": [
+    {
+      "name": "Misty Step (2/Day)",
+      "text": "The githyanki casts Misty Step, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "gear": [
+    "Half Plate Armor"
+  ],
+  "habitat": [
+    "Planar, Astral"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

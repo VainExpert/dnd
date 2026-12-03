@@ -1,6 +1,6 @@
 {
-  "name": "Algorithmus",
-  "size": "Mittelgroß",
+  "name": "Algorith",
+  "size": "Medium",
   "type": {
     "type": "construct",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 18,
   "hp": {
     "average": 136,
-    "formula": ""
+    "formula": "16d8 + 64"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -46,35 +47,51 @@
   },
   "traits": [
     {
-      "name": "Unveränderliche Form",
-      "text": "Der Algorithmus ist immun gegen alle Zauber und Effekte, die seine Form verändern würden."
+      "name": "Immutable Form",
+      "text": "The algorith is immune to any spell or effect that would alter its form."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Algorithmus ist Charisma (ZauberrettungswurfDC 16). Er kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Hilfe, Verschleierung, Magie erkennen, Dimensionstür\n\n* Je 5/Tag: Magie bannen\n\n* 1/Tag: Kommunikation (5 Fragen), Kraftwand"
+      "name": "Innate Spellcasting",
+      "text": "The algorith's innate spellcasting ability is Charisma (spell save DC 16). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>aid, blur, detect magic, dimension door</i>\n\n* 5/day each: <i>dispel magic</i>\n\n* 1/day: <i>commune </i>(5 questions)<i>, wall of force</i>"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Algorithmus führt zwei „Logic Razor“-Angriffe durch."
+      "text": "The algorith makes two logic razor attacks."
     },
     {
-      "name": "Logik-Rasierer",
+      "name": "Logic Razor",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 31 (4d12 + 5) Kraftschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 31 (4d12 + 5) force damage."
     },
     {
-      "name": "Kegel der Negation (Aufladezeit 5-6)",
+      "name": "Cone of Negation (Recharge 5-6)",
       "type": "special",
-      "text": "Ein Algorithmus kann einen Kegel aus Nullenergie projizieren. Ziele innerhalb des30 footKegels erleiden 42 (12d6) Kraftschaden und unterliegen dem Effekt eines Zauberbann-Zaubers. Ein erfolgreicherDC 16Geschicklichkeits-Rettungswurf halbiert den Schaden und hebt den Zauberbann-Effekt für dieses Ziel auf."
+      "text": "An algorith can project a cone of null energy. Targets inside the 30 foot cone take 42 (12d6) force damage and suffer the effect of a dispel magic spell. A successful DC 16 Dexterity saving throw reduces the damage to half and negates the dispel magic effect on that target."
     },
     {
-      "name": "Realitätsbombe (5/Tag)",
+      "name": "Reality Bomb (5/Day)",
       "type": "special",
-      "text": "Der Algorithmus kann eine winzige Runen der Ordnung heraufbeschwören und sie als Waffe werfen. Jedes Wesen im30 feetUmkreis von  des Feldes, auf dem die Realitätsbombe landet, erleidet 21 (6d6) Kraftschaden und ist bis zum Beginn des nächsten Zuges des Algorithmus betäubt. Ein Ziel, das einen erfolgreichenDC 16  Geschicklichkeits-Rettungswurf besteht, erleidet nur den halben Schaden und wird nicht betäubt."
+      "text": "The algorith can summon forth a tiny rune of law and throw it as a weapon. Any creature within 30 feet of the square where the reality bomb lands takes 21 (6d6) force damage and is stunned until the start of the algorith's next turn. A target that makes a successful DC 16 Dexterity saving throw takes half damage and isn't stunned."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +8, Wis +7, Cha +8",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "acid, cold, lightning"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/algorith",
+  "aliases": [
+    "Algorithmus"
+  ]
 }

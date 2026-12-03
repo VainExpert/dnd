@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 127,
-    "formula": ""
+    "formula": "17d10+34"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 12,
@@ -38,7 +40,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -55,7 +58,7 @@
     },
     {
       "name": "Innate Spellcasting (Psionics)",
-      "text": "The ulitharid's innate spellcasting ability is Intelligence (spell save DC 17). It can innately cast the following spells, requiring no components:\n\n* At will: <i>detect thoughts, levitate</i>\n\n* 1/day each: <i>confusion, dominate monster, eyebite, feeblemind, mass suggestion, plane shift </i>(self only)<i>, project image, scrying, telekinesis</i>"
+      "text": "The ulitharid's innate spellcasting ability is Intelligence (spell save DC 17). It can innately cast the following spells, requiring no components:\n\n* At will: <i>detect thoughts, levitate</i>\n\n* 1/day each: <i>confusion, dominate monster, eyebite, Befuddlement, mass suggestion, plane shift </i>(self only)<i>, project image, scrying, telekinesis</i>"
     }
   ],
   "actions": [
@@ -75,5 +78,8 @@
       "text": "The ulitharid magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a DC 17 Intelligence saving throw or take 31 (4d12+5) psychic damage and be stunned for 1 minute. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate",
+  "saving_throws": "Int +9, Wis +8, Cha +9",
+  "senses": "darkvision 120 ft., passive Perception 18"
 }

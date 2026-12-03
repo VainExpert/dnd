@@ -1,5 +1,9 @@
 {
   "name": "Hook Horror",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 173,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral",
   "ac": 15,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d10 + 20"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -28,37 +37,50 @@
     "cha": 7
   },
   "skills": {
-    "Perception": 3
+    "Perception": 5
   },
   "languages": [
     "Hook Horror"
   ],
+  "senses": "Blindsight 60 ft.; Darkvision 120 ft.; Passive Perception 15",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Echolocation",
-      "text": "The hook horror can't use its blindsight while deafened."
-    },
-    {
-      "name": "Keen Hearing",
-      "text": "The hook horror has advantage on Wisdom (Perception) checks that rely on hearing."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The hook horror makes two hook attacks."
+      "text": "The hook horror makes two Hook attacks."
     },
     {
       "name": "Hook",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) piercing damage."
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage. If the target is a Large or smaller creature, the hook horror moves the target 5 feet straight toward or away from itself.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 4
+  },
+  "habitat": [
+    "Underdark"
+  ]
 }

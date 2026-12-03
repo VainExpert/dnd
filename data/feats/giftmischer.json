@@ -1,7 +1,7 @@
 {
   "id": "giftmischer",
   "type": "feat",
-  "name": "Giftmischer",
+  "name": "Poisoner",
   "original_name": "Poisoner",
   "rules_version": "2024",
   "source": "Player's Handbook",
@@ -12,36 +12,35 @@
     "spdx": "CC-BY-SA-3.0",
     "url": "https://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "translation_note": "Automatisch aus dem englischen Wikidot-Text ins Deutsche uebersetzt; Inhalte wurden auf den deutschen Text normalisiert.",
   "category": "Allgemeine Talente",
-  "group": "Gewoehnlich",
+  "group": "Common",
   "prerequisites": [
-    "Stufe 4+"
+    "Level 4+"
   ],
-  "summary": "Voraussetzung: Level 4+",
+  "summary": "You gain the following benefits.",
   "entries": [
     {
       "type": "paragraph",
-      "text": "Voraussetzung: Level 4+"
+      "text": "Prerequisite: Level 4+"
     },
     {
       "type": "paragraph",
-      "text": "Sie profitieren von folgenden Vorteilen."
+      "text": "You gain the following benefits."
     },
     {
       "type": "paragraph",
-      "text": "Erhöhung des Fähigkeitswerts. Erhöhen Sie Ihren Geschicklichkeits- oder Intelligenzwert um 1 auf maximal 20."
+      "text": "Ability Score Increase. Increase your Dexterity or Intelligence score by 1, to a maximum of 20."
     },
     {
       "type": "paragraph",
-      "text": "Starkes Gift. Wenn Sie einen Schadenswurf durchführen, der Giftschaden verursacht, ignoriert dieser die Resistenz gegen Giftschaden."
+      "text": "Potent Poison. When you make a damage roll that deals Poison damage, it ignores Resistance to Poison damage."
     },
     {
       "type": "paragraph",
-      "text": "Gift brauen. Sie erwerben Kenntnisse im Umgang mit dem Poisoner’s Kit. Wenn Sie mit einem solchen Bausatz eine Stunde arbeiten und Materialien im Wert von 50 GP aufwenden, können Sie eine Anzahl an Giftdosen herstellen, die Ihrem Uebungsbonus entspricht. Als Bonusaktion können Sie eine Giftdosis auf eine Waffe oder ein Munitionsstück auftragen. Nach der Anwendung behält das Gift seine Wirksamkeit für 1 Minute oder bis Sie mit dem vergifteten Gegenstand Schaden verursachen, je nachdem, welcher Zeitraum kürzer ist. Wenn eine Kreatur Schaden durch den vergifteten Gegenstand erleidet, muss dieser Kreatur ein Konstitutions-Rettungswurf (SG 8 plus der durch dieses Talent erhöhte Modifikator der Fähigkeit und Ihr Uebungsbonus) gelingen oder sie erleidet 2W8 Giftschaden und bleibt bis zum Ende Ihres nächsten Zuges im Zustand „Vergiftet“."
+      "text": "Brew Poison. You gain proficiency with the Poisoner’s Kit. With 1 hour of work using such a kit and expending 50 GP worth of materials, you can create a number of poison doses equal to your Proficiency Bonus. As a Bonus Action, you can apply a poison dose to a weapon or piece of ammunition. Once applied, the poison retains its potency for 1 minute or until you deal damage with the poisoned item, whichever is shorter. When a creature takes damage from the poisoned item, that creature must succeed on a Constitution saving throw (DC 8 plus the modifier of the ability increased by this feat and your Proficiency Bonus) or take 2d8 Poison damage and have the Poisoned condition until the end of your next turn."
     }
   ],
-  "text": "Voraussetzung: Level 4+\n\nSie profitieren von folgenden Vorteilen.\n\nErhöhung des Fähigkeitswerts. Erhöhen Sie Ihren Geschicklichkeits- oder Intelligenzwert um 1 auf maximal 20.\n\nStarkes Gift. Wenn Sie einen Schadenswurf durchführen, der Giftschaden verursacht, ignoriert dieser die Resistenz gegen Giftschaden.\n\nGift brauen. Sie erwerben Kenntnisse im Umgang mit dem Poisoner’s Kit. Wenn Sie mit einem solchen Bausatz eine Stunde arbeiten und Materialien im Wert von 50 GP aufwenden, können Sie eine Anzahl an Giftdosen herstellen, die Ihrem Uebungsbonus entspricht. Als Bonusaktion können Sie eine Giftdosis auf eine Waffe oder ein Munitionsstück auftragen. Nach der Anwendung behält das Gift seine Wirksamkeit für 1 Minute oder bis Sie mit dem vergifteten Gegenstand Schaden verursachen, je nachdem, welcher Zeitraum kürzer ist. Wenn eine Kreatur Schaden durch den vergifteten Gegenstand erleidet, muss dieser Kreatur ein Konstitutions-Rettungswurf (SG 8 plus der durch dieses Talent erhöhte Modifikator der Fähigkeit und Ihr Uebungsbonus) gelingen oder sie erleidet 2W8 Giftschaden und bleibt bis zum Ende Ihres nächsten Zuges im Zustand „Vergiftet“.",
+  "text": "Prerequisite: Level 4+\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase your Dexterity or Intelligence score by 1, to a maximum of 20.\n\nPotent Poison. When you make a damage roll that deals Poison damage, it ignores Resistance to Poison damage.\n\nBrew Poison. You gain proficiency with the Poisoner’s Kit. With 1 hour of work using such a kit and expending 50 GP worth of materials, you can create a number of poison doses equal to your Proficiency Bonus. As a Bonus Action, you can apply a poison dose to a weapon or piece of ammunition. Once applied, the poison retains its potency for 1 minute or until you deal damage with the poisoned item, whichever is shorter. When a creature takes damage from the poisoned item, that creature must succeed on a Constitution saving throw (DC 8 plus the modifier of the ability increased by this feat and your Proficiency Bonus) or take 2d8 Poison damage and have the Poisoned condition until the end of your next turn.",
   "tags": [],
   "modifiers": [],
   "granted_action_ids": [],
@@ -52,5 +51,16 @@
     "ability_choices": [],
     "spell_choices": [],
     "always_prepared": false
-  }
+  },
+  "aliases": [
+    "Giftmischer"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc": 8,
+      "inferred_from_text": true
+    }
+  ]
 }

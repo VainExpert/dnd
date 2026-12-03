@@ -15,9 +15,10 @@
   "ac": 12,
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d6+4"
   },
   "speed": {
+    "walk": 25,
     "climb": 25
   },
   "abilities": {
@@ -67,5 +68,13 @@
       "text": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft, one target. Hit: 4 (1d4+2) piercing damage, and the target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +4",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "senses": "passive Perception 12"
 }

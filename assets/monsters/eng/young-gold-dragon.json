@@ -1,5 +1,9 @@
 {
   "name": "Young Gold Dragon",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 144,
   "size": "Large",
   "type": {
     "type": "dragon",
@@ -7,16 +11,22 @@
       "large",
       "dragon",
       "cr10",
-      "monster-manual"
+      "monster-manual",
+      "metallic"
     ]
   },
   "alignment": "lawful good",
   "ac": 18,
+  "initiative": {
+    "bonus": 6,
+    "score": 16
+  },
   "hp": {
     "average": 178,
-    "formula": ""
+    "formula": "17d10 + 85"
   },
   "speed": {
+    "walk": 40,
     "fly": 80,
     "swim": 40
   },
@@ -38,8 +48,10 @@
     "Common",
     "Draconic"
   ],
+  "senses": "Blindsight 30 ft.; Darkvision 120 ft.; Passive Perception 19",
   "challenge": {
     "cr": "10",
+    "xp": 5900,
     "proficiency_bonus": 4
   },
   "traits": [
@@ -51,24 +63,33 @@
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The dragon makes three attacks: one with its bite and two with its claws."
+      "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Weakening Breath."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 17 (2d10 + 6) piercing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +10, reach 10 ft. Hit: 17 (2d10 + 6) Slashing damage."
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage."
+      "name": "Fire Breath (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 17, each creature in a 30-foot Cone. Failure: 55 (10d10) Fire damage. Success: Half damage."
     },
     {
-      "name": "Breath Weapons (Recharge 5-6)",
-      "type": "special",
-      "text": "The dragon uses one of the following breath weapons.\n\nFire Breath. The dragon exhales fire in a 30-foot cone. Each creature in that area must make a DC 17 Dexterity saving throw, taking 55 (10d10) fire damage on a failed save, or half as much damage on a successful one.\n\nWeakening Breath. The dragon exhales gas in a 30-foot cone. Each creature in that area must succeed on a DC 17 Strength saving throw or have disadvantage on Strength-based attack rolls, Strength checks, and Strength saving throws for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "name": "Weakening Breath",
+      "text": "Strength Saving Throw: DC 17, each creature that isn't currently affected by this breath in a 30-foot Cone. Failure: The target has Disadvantage on Strength-based D20 Tests and subtracts 3 (1d6) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 6,
+    "wis": 5
+  },
+  "damage_immunities": [
+    "fire"
+  ],
+  "habitat": [
+    "Forest",
+    "Grassland"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

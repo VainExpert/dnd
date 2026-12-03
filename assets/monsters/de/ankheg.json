@@ -1,6 +1,10 @@
 {
   "name": "Ankheg",
-  "size": "Groß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 18,
+  "size": "Large",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,42 +14,54 @@
       "monster-manual"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 14,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 39,
-    "formula": ""
+    "average": 45,
+    "formula": "6d10 + 12"
   },
   "speed": {
+    "walk": 30,
     "burrow": 10
   },
   "abilities": {
     "str": 17,
     "dex": 11,
-    "con": 13,
+    "con": 14,
     "int": 1,
     "wis": 13,
     "cha": 6
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 60 ft.; Tremorsense 60 ft.; Passive Perception 11",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [],
-  "actions": [
+  "traits": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer, Reichweite5 ft: , ein Ziel. Treffer: 10 (2d6 + 3) Schnittschaden plus 3 (1d6) Säureschaden. Ist das Ziel eine Kreatur der Größe „Groß“ oder kleiner, wird es festgehalten (Befreiungswurf DC 13). Solange dieser Festhaltedurchgriff andauert, kann der Ankheg nur die festgehaltene Kreatur beißen und erhält dabei einen Vorteil bei Angriffswürfen."
-    },
-    {
-      "name": "Säurespray (Nachfüllpackung 6)",
-      "type": "special",
-      "text": "Der Ankheg spuckt Säure in einer Linie von 9 m. Länge und 1,5 m. Breite, sofern er kein Wesen im Griff hat. Jedes Wesen in dieser Linie muss einenDC 13Geschicklichkeits-Rettungswurf durchführen und erleidet bei einem misslungenen Rettungswurf 10 (3d6) Säureschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens."
+      "name": "Tunneler",
+      "text": "The ankheg can burrow through solid rock at half its Burrow Speed and leaves a 10-foot-diameter tunnel in its wake."
     }
   ],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Bite",
+      "text": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by the ankheg), reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage plus 3 (1d6) Acid damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13)."
+    },
+    {
+      "name": "Acid Spray (Recharge 6)",
+      "text": "Dexterity Saving Throw: DC 12, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 14 (4d6) Acid damage. Success: Half damage."
+    }
+  ],
+  "habitat": [
+    "Forest",
+    "Grassland"
+  ]
 }

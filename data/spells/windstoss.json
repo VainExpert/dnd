@@ -1,19 +1,52 @@
 {
   "id": "windstoss",
-  "name": "Windstoß",
+  "name": "Gust of Wind",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (18 m x 3 m Linie)",
-  "components": "V, G, M (Samen einer Hülsenfrucht)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "Self (60-foot Line)",
+  "components": "V, S, M (a legume seed)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Waldläufer",
-    "Zauberer",
-    "Magier"
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Für die Wirkungsdauer weht ein starker Wind in einer 18 m langen und 3 m breiten Linie von dir ausgehend in eine Richtung deiner Wahl.\nJede Kreatur, die ihren Zug innerhalb des Windes beginnt, muss einen STR-Rettungswurf bestehen oder sie wird 4,5 m entlang der Linie zurückgestoßen.\nInnerhalb der Linie ist schwieriges Terrain.\nDer Windstoß zerstreut Dampf oder Gas und löscht Kerzen, Fackeln und ähnliche ungeschützte Flammen. Geschützte Flammen, flackern wild und haben eine 50% Chance gelöscht zu werden.\nAls Bonus Aktion kannst du in jedem deiner Züge während der Wirkungsdauer die Windrichtung ändern."
+  "text": "A Line of strong wind 60 feet long and 10 feet wide blasts from you in a direction you choose for the duration. Each creature in the Line must succeed on a Strength saving throw or be pushed 15 feet away from you in a direction following the Line. A creature that ends its turn in the Line must make the same save.\n\nAny creature in the Line must spend 2 feet of movement for every 1 foot it moves when moving closer to you.\n\nThe gust disperses gas or vapor, and it extinguishes candles and similar unprotected flames in the area. It causes protected flames, such as those of lanterns, to dance wildly and has a  chance to extinguish them.\n\nAs a Bonus Action on your later turns, you can change the direction in which the Line blasts from you.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 282,
+  "aliases": [
+    "Windstoß"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-str"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "saving-throw",
+    "save-str"
+  ]
 }

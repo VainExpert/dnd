@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 147,
-    "formula": ""
+    "formula": "14d12 + 56"
   },
   "speed": {
+    "walk": 40,
     "fly": 50
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -70,5 +72,17 @@
       "text": "A sepia snake can fire a line of webbing to\na range of 20 feet. Creatures in this area must make a DC 16 Dexterity\nsaving throw. On a failure, the creature is restrained by webbing. If a\ncreature is completely covered in webbing, it must make a successful DC\n16 Constitution saving throw or be placed in a state of magical suspended\nanimation for 1d4 + 12 days. During this time, the creature does not need\nfood or water.\n\nIn one round, the sepia snake can spit enough webbing to cover one\nMedium or smaller creature. For each size category larger than Medium,\nthe snake must fire another line of webbing to completely encase an\nopponent.\n\nAs an action, creatures hit by the webbing but not completely covered\ncan make a DC 16 Strength check, bursting the webbing on a success. A\ncreature that is completely wrapped in the webbing cannot break free and\nmust rely on others to remove the webs. The webbing can be attacked\nand destroyed (AC 10; hp 10; vulnerability to fire damage; immunity to\nbludgeoning, poison, and psychic damage)."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +8",
+  "senses": "darkvision 120 ft., passive Perception 19",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned, prone"
+  ],
+  "damage_resistances": [
+    "\"bludgeoning, piercing, and slashing"
+  ]
 }

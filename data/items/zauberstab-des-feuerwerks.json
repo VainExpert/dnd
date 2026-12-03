@@ -1,21 +1,21 @@
 {
   "id": "zauberstab-des-feuerwerks",
   "type": "item",
-  "name": "Zauberstab des Feuerwerks",
+  "name": "Wand of Fireworks",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schreiner"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Carpenter"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
   "item_category": "wand",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,12 +39,25 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Der Zauberstab hat 7 Ladungen. Wenn er gehalten wird, kann mit einer Aktion eine Ladung verwendet werden um einen kleinen harmlosen, vielfarbigen Lichtblitz zu erzeugen an einem Punkt in bis zu 36 m Abstand, den du sehen kannst. Der Lichtblitz wird von einem knisternden Geräusch begleitet, das bis zu 90 m weit hörbar ist. Der Lichtblitz is so hell wie eine Fackel hält aber nur für 1 s. Der Zauberstab bekommt 1W6+1 am Morgen wieder. Wenn die letzte Ladung verwendet wurde, muss ein W20 gewürfelt werden. Bei einer 1 zerplatzt der Stab in einem kleinen, harmlosen Feuerwerk.",
+  "text": "The wand has 7 charges. While holding it, you can use an action to expend 1 charge and make a small, harmless, multicolored flash at a point you can see within 36 m. The flash is accompanied by a crackling sound audible up to 90 m away. It is as bright as a torch and lasts for 1 second. The wand regains 1d6 + 1 expended charges at dawn. When you expend the last charge, roll a d20. On a 1, the wand bursts in a small, harmless display of fireworks.",
   "tags": [
-    "magisch",
-    "zauberstab",
-    "ladungen",
-    "aktion",
+    "wand",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "magic",
+    "Loads",
+    "action",
     "illusion"
+  ],
+  "aliases": [
+    "Zauberstab des Feuerwerks"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Angulotl Slink",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,10 @@
   "ac": 13,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "10d6 + 10"
   },
   "speed": {
+    "walk": 20,
     "climb": 20,
     "swim": 30
   },
@@ -44,34 +45,88 @@
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Slink kann sowohl an der Luft als auch unter Wasser atmen."
+      "name": "Amphibious",
+      "text": "The slink can breathe air and water."
     },
     {
-      "name": "Spinnenklettern",
-      "text": "Der Slink kann schwierige Oberflächen erklimmen, darunter\nauch kopfüber an Decken, ohne dass er eine\nFähigkeitsprobe ablegen muss."
+      "name": "Spider Climb",
+      "text": "The slink can climb difficult surfaces, including\nupside down on ceilings, without needing to make an\nability check."
     },
     {
-      "name": "giftig",
-      "text": "Wenn eine Kreatur den Slink mit einem Nahkampfangriff trifft,\nwährend sie sich5 feetin seiner Nähe befindet, oder den Slink berührt, erleidet diese Kreatur\n2 (1d4) Giftschaden."
+      "name": "Toxiferous",
+      "text": "When a creature hits the slink with a melee attack\nwhile within 5 feet of them or touches the slink, that creature\ntakes 2 (1d4) poison damage.",
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "1d4",
+          "average": 2,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Slink führt einen „Giftdolch“-Angriff und\neinen „Zungenhieb“-Angriff aus."
+      "text": "The slink makes one Poison Dagger attack and\none Tongue Nab attack."
     },
     {
-      "name": "Giftdolch",
+      "name": "Poison Dagger",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +5 auf\nTreffer, Reichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 5 (1d4 + 3)\nDurchdringungsschaden plus 10 (3d6) Giftschaden, und das\nZiel kann bis zum Beginn seines nächsten Zuges keine Reaktionen ausführen."
+      "text": "Melee or Ranged Weapon Attack: +5 to\nhit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3)\npiercing damage plus 10 (3d6) poison damage, and the\ntarget can’t take reactions until the start of their next turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Zungenhalter",
+      "name": "Tongue Nab",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite:3 m .,\neine mittelgroße oder kleinere Kreatur. Treffer: Der Slink schnappt sich einen\nkleinen oder winzigen Gegenstand, den er sehen kann und den das Ziel in der Hand hält\noder bei sich trägt. Der Slink kann den Gegenstand auffangen, wenn er eine\nfreie Hand hat, andernfalls landet er vor den Füßen des Slinks."
+      "text": "Melee Weapon Attack: +5 to hit, reach 10 ft.,\none Medium or smaller creature. Hit: The slink grabs one\nSmall or Tiny object the slink can see that the target is holding\nor carrying. The slink can catch the object if they have a\nfree hand, otherwise it lands at the slink’s feet.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +5",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Hop and Hide",
+      "text": "The slink jumps a number of feet up to their\nwalking speed, then takes the Hide action."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/angulotl-slink"
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Kapitän der Azer-Wache",
-  "size": "Mittelgroß",
+  "name": "Azer Guard Captain",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -10,13 +10,15 @@
       "nerzugals-extended-bestiary"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 17,
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "10d10 + 30"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 10,
@@ -36,43 +38,62 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
-      "name": "Beheizter Körper",
-      "text": "Ein Wesen, das den Azer berührt oder\nihn mit einem Nahkampfangriff trifft, während es sich5 feetin seiner Nähe befindet,\nerleidet 5 (1d10) Feuerschaden."
+      "name": "Heated Body",
+      "text": "A creature that touches the azer or\nhits it with a melee attack while within 5 feet of it\ntakes 5 (1d10) fire damage."
     },
     {
-      "name": "Überhitzte Anlagen",
-      "text": "Wenn der Azer-Kapitän\nmit einer metallenen Nahkampfwaffe zuschlägt, verursacht er zusätzlich 7\n(2d6) Feuerschaden (im Angriff enthalten)."
+      "name": "Superheated Equipment",
+      "text": "When the azer captain hits\nwith a metal melee weapon, it deals an extra 7\n(2d6) fire damage (included in the attack)."
     },
     {
-      "name": "Beleuchtung",
-      "text": "Der Azer-Kapitän strahlt helles Licht in einem\nRadius von 4,5 Metern aus und schwaches Licht in einem weiteren Radius von 4,5 m."
+      "name": "Illumination",
+      "text": "The azer captain sheds bright light in a\n15-foot radius and dim light for an additional 15\nfeet."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Azer-Kapitän führt zwei Angriffe aus:\neinen mit seinem Kriegshammer und einen mit seinem Schildschlag."
+      "text": "The azer captain makes two attacks:\none with its warhammer and one shield bash."
     },
     {
       "name": "Warhammer",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffen, Reichweite\n1,5 m, ein Ziel. Treffer: 8 (1d8 + 4) Schlagschaden\nplus 7 (2d6) Feuerschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach\n5ft., one target. Hit: 8 (1d8 + 4) bludgeoning\ndamage plus 7 (2d6) fire damage."
     },
     {
-      "name": "Schildschlag",
+      "name": "Shield Bash",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf den Trefferwurf, Reichweite\n1,5 m\n: 1, ein Ziel. Treffer: 7 (1d6 + 4\n) Bludgeoning-Schaden\nund das Ziel muss einenDC 14\nKonstitutions-Rettungswurf bestehen, sonst ist es bis zum\nEnde seines nächsten Zuges betäubt."
+      "text": "Melee Weapon Attack: +6 to hit, reach\n5ft., one target. Hit: 7 (1d6 + 4) bludgeoning\ndamage and the target must succeed on a DC 14\nConstitution saving throw or be stunned until the\nend of its next turn."
     },
     {
-      "name": "Entzündung (1/Tag)",
+      "name": "Ignition (1/Day)",
       "type": "special",
-      "text": "Der Anführer der Azer stößt einen kraftvollen\nKampfschrei aus, der die inneren Flammen aller\nVerbündeten,120 feetdie ihn sehen oder hören können, anfachen.\nFür die nächste Minute erhöht sich der Schaden ihrer\nFähigkeit „Erhitzter Körper“ um eine Würfelstufe\nauf maximal1d12  und sie erhalten 10 temporäre\nTrefferpunkte."
+      "text": "The azer captain lets out a powerful\nrallying cry that increases the internal flames within\nall allies within 120 feet that can see it or hear it.\nFor the next minute, these azer have the damage of\ntheir Heated Body increased by one dice category\nto a maximum of 1d12 and gain 10 temporary hit\npoints."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor, shield",
+  "senses": "darkvision 90 ft., passive Perception 11",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "reactions": [
+    {
+      "name": "Flame Barrier",
+      "text": "The azer captain adds 3 to its AC\nagainst a ranged spell attack that would hit it by\nraising his shield and creating a protective barrier of\nflame. If the attack is still successful, the attacker\ntakes 5 (1d10) fire damage as a spiral of flame\ntracks the spell back to its origin. To use this ability,\nthe azer captain must see the attack and be\nwielding a shield."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/azerr-guard-captain",
+  "aliases": [
+    "Kapitän der Azer-Wache"
+  ]
 }

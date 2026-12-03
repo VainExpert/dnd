@@ -1,19 +1,75 @@
 {
   "id": "blindheit-taubheit",
-  "name": "Blindheit / Taubheit",
+  "name": "Blindness/Deafness",
   "level": 2,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "120 feet",
   "components": "V",
-  "duration": "1 min",
+  "duration": "1 minute",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Kleriker",
-    "Zauberer",
-    "Magier"
+    "Bard",
+    "Cleric",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Ein Feind wird blind oder taub.\nWähle eine Kreatur in Reichweite, die du sehen kannst.\nDas Ziel muss einen CON-Rettungswurf machen.\nBei Fehlschlag: Ziel ist für die Wirkungsdauer blind oder taub.\nAm Ende jeder seiner Züge kann die betroffene Kreatur einen CON-Rettungswurf machen, bei Erfolg endet der Zauber.\n\nAuf höheren Level gewirkt: pro Level ein zusätzliche Kreatur als Ziel wählbar"
+  "text": "One creature that you can see within range must succeed on a Constitution saving throw, or it has the Blinded or Deafened condition (your choice) for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 248,
+  "aliases": [
+    "Blindheit / Taubheit"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "blinded",
+      "operation": "apply",
+      "text": "One creature that you can see within range must succeed on a Constitution saving throw, or it has the Blinded or Deafened condition (your choice) for the duration.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "saving-throw",
+    "save-con",
+    "condition",
+    "condition-blinded",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "saving-throw",
+    "save-con",
+    "condition",
+    "condition-blinded",
+    "scaling"
+  ]
 }

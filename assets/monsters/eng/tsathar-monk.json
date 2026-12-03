@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d8 + 16"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -86,5 +87,12 @@
       "text": "Melee Weapon Attack: +6 to hit,\nreach 5 ft., one target. Hit: 8 (1d8 + 4) bludgeoning damage,\nand the target must succeed on a DC 14 Constitution saving\nthrow or be stunned until the end of the tsathar’s next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "reactions": [
+    {
+      "name": "Deflect Missiles",
+      "text": "If the tsathar has one hand free, it\ncan use its reaction in response to being hit with a ranged\nweapon attack. It reduces the damage by 14 (1d10 + 9). If it\nreduces the damage to 0, it can catch the missile if it is small\nenough for it to hold with one hand."
+    }
+  ]
 }

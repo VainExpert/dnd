@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 84,
-    "formula": ""
+    "formula": "13d8 + 26"
   },
   "speed": {
+    "walk": 0,
     "fly": 40
   },
   "abilities": {
@@ -44,11 +45,27 @@
   "traits": [
     {
       "name": "Incorporeal Movement",
-      "text": "The umbral vampire can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+      "text": "The umbral vampire can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.",
+      "damage": [
+        {
+          "type": "force",
+          "dice": "1d10",
+          "average": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The umbral vampire's innate spellcasting ability is Charisma (spell save DC 15). The umbral vampire can innately cast the following spells, requiring no material components:\n\n* At will: <i>mirror image, plane shift </i>(plane of shadows only)\n\n* 1/day each: <i>bane </i>(when in dim light or darkness only)<i>, black tentacles</i>"
+      "text": "The umbral vampire's innate spellcasting ability is Charisma (spell save DC 15). The umbral vampire can innately cast the following spells, requiring no material components:\n\n* At will: <i>mirror image, plane shift </i>(plane of shadows only)\n\n* 1/day each: <i>bane </i>(when in dim light or darkness only)<i>, black tentacles</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shadow Blend",
@@ -67,8 +84,38 @@
     {
       "name": "Umbral Grasp",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 18 (4d6 + 4) cold damage and the target's Strength score is reduced by 1d6. The target dies if this reduces its Strength to 0. Otherwise, the reduction lasts until the target finishes a short or long rest. If a non-evil humanoid dies from this attack, a shadow rises from the corpse 1d4 hours later."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 18 (4d6 + 4) cold damage and the target's Strength score is reduced by 1d6. The target dies if this reduces its Strength to 0. Otherwise, the reduction lasts until the target finishes a short or long rest. If a non-evil humanoid dies from this attack, a shadow rises from the corpse 1d4 hours later.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "4d6+4",
+          "average": 18,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +7, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "cold, necrotic, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "0 ft., fly 40 ft. (hover)"
 }

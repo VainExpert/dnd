@@ -1,18 +1,62 @@
 {
   "id": "magiestein",
-  "name": "Magiestein",
+  "name": "Magic Stone",
   "level": 0,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Berührung",
-  "components": "V, G",
-  "duration": "1 min",
+  "school": "Transmutation",
+  "casting_time": "1 Bonus Action",
+  "range": "Touch",
+  "components": "V, S",
+  "duration": "1 minute",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Hexenmeister",
-    "Artificer"
+    "Artificer",
+    "Druid",
+    "Warlock"
   ],
-  "text": "Du berührst 1 bis 3 Kieselsteine. Du oder eine andere Kreatur kann mit einem der Steine einen Fernkampf-Zauberangriff durchführen, in dem der Stein geworfen oder geschleudert wird. Bei Wurf hat er eine Reichweite von 18 m. Wenn jemand anderes mit dem Stein angreift, wird dein Zauberfähigkeits-Modifikator für den Angriff verwendet.\nBei Treffer: 1W6 + dein Zauberfähigkeits-Modifikator Wuchtschaden\nEgal ob Treffer oder Fehlschuss, der Zauber endet auf dem geworfenen Stein.\nWenn du den Zauber erneut wirkst, endet der Zauber auf allen Steinen, die noch davon betroffen sind."
+  "text": "You touch one to three pebbles and imbue them with magic. You or someone else can make a ranged spell attack with one of the pebbles by throwing it or hurling it with a sling. If thrown, a pebble has a range of 60 feet. If someone else attacks with a pebble, that attacker adds your spellcasting ability modifier, not the attacker's, to the attack roll. On a hit, the target takes bludgeoning damage equal to 1d6 + your spellcasting ability modifier. Whether the attack hits or misses, the spell then ends on the stone.\n\nIf you cast this spell again, the spell ends on any pebbles still affected by your previous casting.",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 160,
+  "aliases": [
+    "Magiestein"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "bludgeoning",
+      "dice": "1d6",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes bludgeoning damage equal to 1d6 + your spellcasting ability modifier.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [],
+  "tags": [
+    "cantrip",
+    "school-transmutation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-bludgeoning"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-transmutation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-bludgeoning"
+  ]
 }

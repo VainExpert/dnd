@@ -1,23 +1,33 @@
 {
   "name": "Noble",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 227,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1/8",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
+  "alignment": "neutral",
   "ac": 15,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 9,
-    "formula": ""
+    "formula": "2d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 12,
@@ -32,8 +42,9 @@
     "Persuasion": 5
   },
   "languages": [
-    "any two languages"
+    "Common plus two other languages"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -43,9 +54,45 @@
   "actions": [
     {
       "name": "Rapier",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "Trigger: The noble is hit by a melee attack roll while holding a weapon. Response: The noble adds 2 to its AC against that attack, possibly causing it to miss."
+    }
+  ],
+  "gear": [
+    "Breastplate",
+    "Rapier"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Individual"
+  ]
 }

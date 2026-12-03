@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d12 + 60"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
@@ -84,5 +86,29 @@
       "text": "The elemental\nsummons 3 immobile obelisks in unoccupied spaces\nwithin 60 feet. These obelisks are medium objects\nwith AC 15 and 20 hit points. Each of these have a\nsmall orb floating above them charged with elemental\npower – one cold, one fire, and one lightning. Until\nthey are destroyed or the elemental killed, on initiative\ncount 20 (losing initiative ties), these orbs perform a\nranged spell attack against a creature within 60 feet\nwith a +7 bonus to hit. On a hit, that creature takes 10\n(3d6) damage of the corresponding element type."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +8, Wis +6",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "40 ft., fly 40 ft. (hover)",
+  "legendary_actions": [
+    {
+      "name": "Touch",
+      "text": "The elemental makes a touch attack."
+    },
+    {
+      "name": "Elemental Onslaught (2 actions)",
+      "text": "The elemental uses its\nboulder barrage, icy pulse, or flame blades."
+    }
+  ],
+  "legendary_actions_intro": "The elemental can take 2 legendary actions, choosing\nfrom the options below. Only one legendary action can\nbe used at a time and only at the end of another\ncreature’s turn. The elemental regains spent legendary\nactions at the start of its turn."
 }

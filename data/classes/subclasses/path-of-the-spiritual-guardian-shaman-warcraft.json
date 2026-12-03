@@ -1,0 +1,143 @@
+{
+  "id": "path-of-the-spiritual-guardian-shaman-warcraft",
+  "type": "subclass",
+  "name": "Path of the Spiritual Guardian (Shaman, Warcraft)",
+  "original_name": "Path of the Spiritual Guardian",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/wow",
+  "source_urls": [
+    "https://www.dndbeyond.com/sources/dnd/wow",
+    "https://5e.tools/data/class/class-shaman.json"
+  ],
+  "summary": "Call on ancestral spirits to turn Rage into protection and healing.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Call on ancestral spirits to turn Rage into protection and healing."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Path of the Spiritual Guardian"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Spiritual Protectors"
+    },
+    {
+      "type": "paragraph",
+      "text": "Summon spectral protectors while raging and use a hit to hinder an enemy's attacks on others."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Spirit Shield"
+    },
+    {
+      "type": "paragraph",
+      "text": "React to reduce damage to another creature that you can see within 30 feet."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Consult the Spirits"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cast Augury or Clairvoyance without a slot or material components."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Spirits' Fury"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your spirits grant an additional melee attack when the Attack action roll is 18–20."
+    }
+  ],
+  "class": "Shaman",
+  "class_id": "shaman",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Path of the Spiritual Guardian",
+        "Spiritual Protectors"
+      ],
+      "feature_details": [
+        {
+          "name": "Path of the Spiritual Guardian"
+        },
+        {
+          "name": "Spiritual Protectors",
+          "dice": [
+            "1d4"
+          ],
+          "text": "Summon spectral protectors while raging and use a hit to hinder an enemy's attacks on others."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Spirit Shield"
+      ],
+      "feature_details": [
+        {
+          "name": "Spirit Shield",
+          "text": "React to reduce damage to another creature that you can see within 30 feet."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Consult the Spirits"
+      ],
+      "feature_details": [
+        {
+          "name": "Consult the Spirits",
+          "spells": [
+            "augury",
+            "clairvoyance"
+          ],
+          "text": "Cast Augury or Clairvoyance without a slot or material components."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Spirits' Fury"
+      ],
+      "feature_details": [
+        {
+          "name": "Spirits' Fury",
+          "dice": [
+            "d20"
+          ],
+          "text": "Your spirits grant an additional melee attack when the Attack action roll is 18–20."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "innate",
+        "level": 10,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "augury",
+          "clairvoyance"
+        ]
+      }
+    ]
+  }
+}

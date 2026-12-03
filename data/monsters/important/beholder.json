@@ -1,6 +1,10 @@
 {
-  "name": "Behälter",
-  "size": "Groß",
+  "name": "Beholder",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 36,
+  "size": "Large",
   "type": {
     "type": "aberration",
     "tags": [
@@ -10,17 +14,22 @@
       "monster-manual"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 18,
+  "initiative": {
+    "bonus": 12,
+    "score": 22
+  },
   "hp": {
-    "average": 180,
-    "formula": ""
+    "average": 190,
+    "formula": "20d10 + 80"
   },
   "speed": {
-    "fly": 20
+    "walk": 5,
+    "fly": 40
   },
   "abilities": {
-    "str": 10,
+    "str": 16,
     "dex": 14,
     "con": 18,
     "int": 17,
@@ -34,27 +43,166 @@
     "Deep Speech",
     "Undercommon"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 22",
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "xp": 10000,
+    "proficiency_bonus": 5,
+    "xp_in_lair": 11500
   },
   "traits": [
     {
-      "name": "Anti-Magie-Kegel",
-      "text": "Das zentrale Auge des Beholders erzeugt in einem 150-Fuß-Kegel einen Bereich mit Antimagie, ähnlich wie der Zauber „Antimagiefeld“. Zu Beginn jedes seiner Züge entscheidet der Beholder, in welche Richtung der Kegel zeigt und ob er aktiv ist. Der Bereich wirkt den eigenen Augenstrahlen des Beholders entgegen."
+      "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+      "text": "If the beholder fails a saving throw, it can choose to succeed instead."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer, Reichweite5 ft: , ein Ziel. Treffer: 14 (4d6) Durchdringungsschaden."
+      "name": "Multiattack",
+      "text": "The beholder uses Eye Rays three times."
     },
     {
-      "name": "Augenstrahlen",
-      "type": "special",
-      "text": "Der Beholder feuert nach dem Zufallsprinzip drei der folgenden magischen Augenstrahlen ab (Doppelte werden neu gewürfelt) und wählt dabei ein bis drei Ziele aus, die er in120 ft einem Umkreis von  m um sich herum sehen kann:\n\n1. Bezauberungsstrahl. Die betroffene Kreatur muss einenDC 16  Weisheits-Rettungswurf bestehen oder wird vom Beholder für 1 Stunde verzaubert, oder bis der Beholder der Kreatur Schaden zufügt.\n\n2. Lähmungsstrahl. Die betroffene Kreatur muss einenDC 16  Konstitutions-Rettungswurf bestehen oder wird für 1 Minute gelähmt. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt auf sich selbst bei Erfolg beenden.\n\n3. Furcht-Strahl. Die betroffene Kreatur muss einenDC 16  Weisheits-Rettungswurf bestehen oder wird für 1 Minute in Furcht versetzt. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt auf sich selbst bei Erfolg beenden.\n\n4. Verlangsamungsstrahl. Die betroffene Kreatur muss einenDC 16  Geschicklichkeits-Rettungswurf bestehen. Bei einem misslungenen Rettungswurf wird die Geschwindigkeit des Ziels für 1 Minute halbiert. Außerdem kann die Kreatur keine Reaktionen ausführen und in ihrem Zug entweder eine Aktion oder eine Bonusaktion ausführen, nicht beides. Die Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und beendet den Effekt auf sich selbst bei Erfolg.\n\n5. Entkräftungsstrahl. Die betroffene Kreatur muss einenDC 16  Konstitutions-Rettungswurf durchführen und erleidet bei einem misslungenen Rettungswurf 36 (8d8) nekrotischen Schaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens.\n\n6. Telekinetischer Strahl. Handelt es sich bei dem Ziel um eine Kreatur, muss diese einenDC 16  Stärke-Rettungswurf bestehen, andernfalls bewegt der Beholder sie bis zu 9 m. in eine beliebige Richtung. Es wird durch den telekinetischen Griff des Strahls festgehalten, bis der nächste Zug des Beholders beginnt oder bis der Beholder handlungsunfähig wird.\nIst das Ziel ein Gegenstand mit einem Gewicht von 300 Pfund oder weniger, der nicht getragen oder bei sich geführt wird, wird er bis 30 ftzu 100 Fuß in eine beliebige Richtung bewegt. Der Beholder kann mit diesem Strahl auch präzise Kontrolle über Gegenstände ausüben, beispielsweise ein einfaches Werkzeug bedienen oder eine Tür oder einen Behälter öffnen.\n\n7. Schlafstrahl. Die betroffene Kreatur muss einenDC 16  Weisheits-Rettungswurf bestehen oder schläft ein und bleibt 1 Minute lang bewusstlos. Das Ziel erwacht, wenn es Schaden erleidet oder eine andere Kreatur eine Aktion ausführt, um es zu wecken. Dieser Strahl hat keine Wirkung auf Konstrukte und Untote.\n\n8. Versteinerungsstrahl. Die betroffene Kreatur muss einenDC 16Geschicklichkeits-Rettungswurf durchführen. Bei einem misslungenen Rettungswurf beginnt die Kreatur, sich in Stein zu verwandeln, und ist gefesselt. Sie muss den Rettungswurf am Ende ihres nächsten Zuges wiederholen. Bei Erfolg endet der Effekt. Bei Misserfolg bleibt die Kreatur versteinert, bis sie durch den Zauber „Große Wiederherstellung“ oder andere Magie befreit wird.\n\n9. Desintegrationsstrahl. Ist das Ziel eine Kreatur, muss sie einenDC 16Geschicklichkeits-Rettungswurf bestehen oder 45 (10d8) Kraftschaden erleiden. Reduziert dieser Schaden die Lebenspunkte der Kreatur auf 0, zerfällt ihr Körper zu einem Haufen feinen grauen Staubs.\nIst das Ziel ein großer oder kleinerer nichtmagischer Gegenstand oder eine Schöpfung magischer Kraft, wird es ohne Rettungswurf desintegriert. Ist das Ziel ein riesiger oder größerer Gegenstand oder eine Schöpfung magischer Kraft, löst dieser Strahl einen 10-Fuß-Würfel davon auf.\n\n10. Todesstrahl. Die betroffene Kreatur muss einenDC 16  Geschicklichkeits-Rettungswurf bestehen oder erleidet 55 (10d10) nekrotischen Schaden. Das Ziel stirbt, wenn der Strahl seine Trefferpunkte auf 0 reduziert."
+      "name": "Bite",
+      "text": "Melee Attack Roll: +8, reach 5 ft. Hit: 13 (3d6 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d6+3",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Eye Rays",
+      "text": "The beholder randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll 1d10; reroll if the beholder has already used that ray during this turn):\n\n1: Charm Ray. Wisdom Saving Throw: DC 16. Failure: 13 (3d8) Psychic damage, and the target has the Charmed condition for 1 hour or until it takes damage. Success: Half damage only.\n2: Paralyzing Ray. Constitution Saving Throw: DC 16. Failure: The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.\n3: Fear Ray. Wisdom Saving Throw: DC 16. Failure: 14 (4d6) Psychic damage, and the target has the Frightened condition until the end of its next turn. Success: Half damage only.\n4: Slowing Ray. Constitution Saving Throw: DC 16. Failure: 18 (4d8) Necrotic damage. Until the end of the target's next turn, the target's Speed is halved; the target can't take Reactions; and it can take either an action or a Bonus Action on its turn, not both. Success: Half damage only.\n5: Enervation Ray. Constitution Saving Throw: DC 16. Failure: 13 (3d8) Poison damage, and the target has the Poisoned condition until the end of its next turn. While Poisoned, the target can't regain Hit Points. Success: Half damage only.\n6: Telekinetic Ray. Strength Saving Throw: DC 16 (the target succeeds automatically if it is Gargantuan). Failure: The beholder moves the target up to 30 feet in any direction. The target has the Restrained condition until the start of the beholder's next turn or until the beholder has the Incapacitated condition. The beholder can also exert fine control on objects with this ray, such as manipulating a tool or opening a door or container.\n7: Sleep Ray. Wisdom Saving Throw: DC 16 (the target succeeds automatically if it is a Construct or an Undead). Failure: The target has the Unconscious condition for 1 minute. The condition ends if the target takes damage or a creature within 5 feet of it takes an action to wake it.\n8: Petrification Ray. Constitution Saving Throw: DC 16. Failure: The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Failure: The target has the Petrified condition instead of the Restrained condition.\n9: Disintegration Ray. Dexterity Saving Throw: DC 16. Failure: 36 (8d8) Force damage. If the target is a nonmagical object or a creation of magical force, a 10-foot Cube of it disintegrates into dust. Success: Half damage. Failure or Success: If the target is a creature and this damage reduces it to 0 Hit Points, it disintegrates into dust.\n10: Death Ray. Dexterity Saving Throw: DC 16. Failure: 55 (10d10) Necrotic damage. Success: Half damage. Failure or Success: The target dies if the ray reduces it to 0 Hit Points.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 16,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 16,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 16,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "3d8",
+          "average": 13,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "psychic",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "4d8",
+          "average": 18,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "3d8",
+          "average": 13,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "force",
+          "dice": "8d8",
+          "average": 36,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "10d10",
+          "average": 55,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 40 ft. (hover)",
+  "saving_throws": {
+    "con": 9,
+    "wis": 7
+  },
+  "condition_immunities": [
+    "prone"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Antimagic Cone",
+      "text": "The beholder's central eye emits an antimagic wave in a 150-foot Cone. Until the start of the beholder's next turn, that area acts as an Antimagic Field spell, and that area works against the beholder's own Eye Rays."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "Chomp",
+      "text": "The beholder makes two Bite attacks."
+    },
+    {
+      "name": "Glare",
+      "text": "The beholder uses Eye Rays."
+    }
+  ],
+  "legendary_actions_per_round": 3,
+  "legendary_actions_in_lair": 4,
+  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Arcana"
+  ],
+  "regional_effects": [
+    "The region containing a beholder's lair is twisted by its presence, creating the following effects:",
+    "Scopophobia. Creatures within 1 mile of the lair feel as if they're being watched. Any creature (excluding the beholder and its allies) that finishes a Short Rest while within 1 mile of the lair must succeed on a DC 13 Wisdom saving throw or gain no benefit from that rest.\nWarping Terrain. Minor warps in reality occur near the lair; any creature (excluding the beholder) within 1 mile of the lair that makes a D20 Test and rolls a 1 has the Prone condition.",
+    "If the beholder dies or moves its lair elsewhere, these effects end immediately."
+  ],
+  "aliases": [
+    "Behälter"
+  ]
 }

@@ -1,17 +1,17 @@
 {
   "id": "netz",
   "type": "item",
-  "name": "Netz",
+  "name": "Net",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Fischer"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Fishmonger"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "weapon",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 1,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,15 +40,43 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "",
+  "text": "When you take the Attack action, you can replace one of your attacks with throwing a Net. Target a creature you can see within 15 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or have the Restrained condition until it escapes. The target succeeds automatically if it is Huge or larger.\n\nTo escape, the target or a creature within 5 feet of it must take an action to make a DC 10 Strength (Athletics) check, freeing the Restrained creature on a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect.",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "krieg",
-    "nahkampf",
-    "spezial",
-    "geworfen",
-    "reichweite"
+    "adventuring-gear",
+    "save-dex",
+    "adventuring",
+    "weapon",
+    "combat",
+    "martial",
+    "melee",
+    "Special",
+    "Disposaled",
+    "Range"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 227,
+  "aliases": [
+    "Netz"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 8,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "ability": "str",
+      "skill": "athletics",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear",
+    "save-dex"
   ]
 }

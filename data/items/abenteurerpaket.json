@@ -1,16 +1,16 @@
 {
   "id": "abenteurerpaket",
-  "type": "Paket",
-  "name": "Abenteurerpaket",
+  "type": "Pack",
+  "name": "Adventurer's Pack",
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "Abenteuerausrüstung",
-  "rarity": "alltäglich",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": true,
-  "equip_slot": "ring",
+  "equippable": false,
+  "equip_slot": null,
   "stackable": false,
   "weight": {
     "value": 27.5,
@@ -18,7 +18,7 @@
   },
   "price": {
     "amount": 12,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -33,14 +33,36 @@
   "modifiers": [],
   "granted_action_ids": [],
   "granted_spell_ids": [],
-  "contained_item_ids": ["rucksack", "kraehenfuesse", "oel", "ration", "hanf-seil", "zunderkaestchen", "fackel", "wasserschlauch", "leichter-hammer", "eisenkeile"],
+  "contained_item_ids": [
+    "rucksack",
+    "kraehenfuesse",
+    "oel",
+    "ration",
+    "hanf-seil",
+    "zunderkaestchen",
+    "fackel",
+    "wasserschlauch",
+    "leichter-hammer",
+    "eisenkeile"
+  ],
   "effects": [],
   "use_cost": null,
-  "text": "Das Paket enthält: - Rucksack\n - Krähenfüße\n - Brechstange\n - 2 Flaschen Öl\n - 10 Rationen\n - Seil\n - Zunderkästchen\n - 10 Fackeln\n - Wasserschlauch\n - Leichter Hammer\n - Eisenkeile",
+  "text": "This pack contains a backpack, caltrops, a crowbar, two flasks of oil, ten rations, rope, a tinderbox, ten torches, a waterskin, a light hammer, and iron spikes.",
   "tags": [
-    "abenteuer",
-    "paket",
-    "start"
+    "adventuring-gear",
+    "adventuring",
+    "pack",
+    "Start date"
   ],
-  "vendors": ["Abenteurerladen"]
+  "vendors": [
+    "Adventurer's Shop"
+  ],
+  "aliases": [
+    "Abenteurerpaket"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
+  ]
 }

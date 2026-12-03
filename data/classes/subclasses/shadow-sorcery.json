@@ -1,0 +1,194 @@
+{
+  "id": "shadow-sorcery",
+  "type": "subclass",
+  "name": "Shadow Sorcery",
+  "original_name": "Shadow Sorcery",
+  "rules_version": "2024",
+  "source": "Ravenloft: The Horrors Within",
+  "source_id": "RHW",
+  "source_url": "https://dnd2024.wikidot.com/sorcerer:shadow-sorcery",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/sorcerer:shadow-sorcery",
+    "https://5e.tools/data/class/class-sorcerer.json"
+  ],
+  "source_page": 23,
+  "summary": "Manipulate darkness, summon shadowy allies, and move between dark spaces.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Manipulate darkness, summon shadowy allies, and move between dark spaces."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Shadow Sorcery"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Shadow Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Power of Shadow"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gain tools for surviving and using magical darkness."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Beasts of Ill Omen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spend 3 Sorcery Points to cast Summon Beast as a Bonus Action without a spell slot."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Shadow Walk"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use a Bonus Action to teleport up to 120 feet between dimly lit or dark locations."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 18: Umbral Form"
+    },
+    {
+      "type": "paragraph",
+      "text": "Take on a shadowy form when you activate Innate Sorcery."
+    }
+  ],
+  "class": "Sorcerer",
+  "class_id": "zauberer",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Shadow Sorcery",
+        "Shadow Spells",
+        "Power of Shadow"
+      ],
+      "feature_details": [
+        {
+          "name": "Shadow Sorcery"
+        },
+        {
+          "name": "Shadow Spells",
+          "spells": [
+            "bane",
+            "darkness",
+            "inflict wounds",
+            "pass without trace",
+            "hunger of hadar",
+            "nondetection",
+            "greater invisibility",
+            "phantasmal killer",
+            "contagion",
+            "creation"
+          ]
+        },
+        {
+          "name": "Power of Shadow",
+          "saving_throw_abilities": [
+            "cha"
+          ],
+          "text": "Gain tools for surviving and using magical darkness."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Beasts of Ill Omen"
+      ],
+      "feature_details": [
+        {
+          "name": "Beasts of Ill Omen",
+          "spells": [
+            "summon beast"
+          ],
+          "text": "Spend 3 Sorcery Points to cast Summon Beast as a Bonus Action without a spell slot."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Shadow Walk"
+      ],
+      "feature_details": [
+        {
+          "name": "Shadow Walk",
+          "text": "Use a Bonus Action to teleport up to 120 feet between dimly lit or dark locations."
+        }
+      ]
+    },
+    {
+      "level": 18,
+      "features": [
+        "Umbral Form"
+      ],
+      "feature_details": [
+        {
+          "name": "Umbral Form",
+          "dice": [
+            "1d10"
+          ],
+          "text": "Take on a shadowy form when you activate Innate Sorcery."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "bane",
+          "darkness",
+          "inflict wounds",
+          "pass without trace"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "hunger of hadar",
+          "nondetection"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "spells": [
+          "greater invisibility",
+          "phantasmal killer"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "contagion",
+          "creation"
+        ]
+      },
+      {
+        "method": "innate",
+        "level": 6,
+        "spells": [
+          "summon beast"
+        ]
+      }
+    ]
+  }
+}

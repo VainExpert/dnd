@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "7d8 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 10,
@@ -41,25 +43,100 @@
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The stormwarden’s spellcasting ability is\nIntelligence (spell save DC 13, + 5 to hit with spell attacks). The\nstormwarden can innately cast the following spells, requiring only verbal\ncomponents:\n\n* At will: <i>thaumaturgy</i>\n\n* 1/day: <i>fog cloud</i>"
+      "text": "The stormwarden’s spellcasting ability is\nIntelligence (spell save DC 13, + 5 to hit with spell attacks). The\nstormwarden can innately cast the following spells, requiring only verbal\ncomponents:\n\n* At will: <i>thaumaturgy</i>\n\n* 1/day: <i>fog cloud</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target.\nHit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used\nwith two hands."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target.\nHit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used\nwith two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+2",
+          "average": 7,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +2 to hit, range 150/600 ft., one\ntarget. Hit: 4 (1d8) piercing damage."
+      "text": "Ranged Weapon Attack: +2 to hit, range 150/600 ft., one\ntarget. Hit: 4 (1d8) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Stormscream (1/day)",
       "type": "special",
-      "text": "The stormwarden unleashes a deafening scream\nfilled with the fury of the storm in a 15-foot cone. Each creature in that\narea must make a DC 12 Constitution saving throw. On a failed save, a\ncreature takes 9 (2d8) thunder damage and is pushed 10 feet away from\nthe stormwarden. On a successful save, the creature takes half as much\ndamage and isn’t pushed."
+      "text": "The stormwarden unleashes a deafening scream\nfilled with the fury of the storm in a 15-foot cone. Each creature in that\narea must make a DC 12 Constitution saving throw. On a failed save, a\ncreature takes 9 (2d8) thunder damage and is pushed 10 feet away from\nthe stormwarden. On a successful save, the creature takes half as much\ndamage and isn’t pushed.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "thunder",
+          "dice": "2d8",
+          "average": 9,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_resistances": [
+    "lightning, thunder"
+  ]
 }

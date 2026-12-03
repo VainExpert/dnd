@@ -1,6 +1,6 @@
 {
-  "name": "Shifter-Lehrling",
-  "size": "Mittelgroß",
+  "name": "Apprentice Shifter",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 15,
@@ -41,20 +43,67 @@
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Der Shifter ist ein Zauberwirker der Stufe 3. Seine\nZauberfertigkeit ist Weisheit (ZauberrettungswurfDC 13, +5\nauf Treffer bei Zauberangriffen). Der Shifter hat die\nfolgenden Druidenzauber vorbereitet:\n\n* Cantrips (beliebig oft): Druidkunst, Dornenpeitsche\n\n* 1. Stufe (4 Plätze): Verwickeln, Feenfeuer, Nebelwolke, Mit Tieren sprechen\n\n* 2. Stufe (2 Plätze): Geringe Wiederherstellung, Mondstrahl"
+      "name": "Spellcasting",
+      "text": "The shifter is a 3th-level spellcaster. Its\nspellcasting ability is Wisdom (spell save DC 13, +5\nto hit with spell attacks). The shifter has the\nfollowing druid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, thorn whip</i>\n\n* 1st level (4 slots): <i>entangle, faerie fire, fog cloud, speak with animals</i>\n\n* 2nd level (2 slots): <i>lesser restoration, moonbeam</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Wilde Gestalt – Schwarzbär (2/Kurze Erholung)",
-      "text": "Als Bonusaktion\nverwandelt sich der Druide für bis zu\nzwei Stunden in einen Schwarzbären. Wenn der Bär auf 0 Trefferpunkte\nreduziert wird, nimmt der Druide wieder seine normale Gestalt an, wobei\nder überschüssige Schaden auf die Trefferpunkte\ndes Druiden übertragen wird."
+      "name": "Wild Shape - Black Bear (2/Short Rest)",
+      "text": "As a bonus\naction, the druid transforms into a black bear for up\nto two hours. When the bear is reduced to 0 hit\npoints, the druid reverts to its normal form, with\nany excess damage carrying over to the druid's hit\npoints."
     }
   ],
   "actions": [
     {
-      "name": "Langstock",
+      "name": "Quarterstaff",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen, Reichweite\n1,5 m, ein Ziel. Treffer: 4 (1d6 + 1) Bludgeoning-Schaden\noder 5 (1d8 +1) Bludgeoning-Schaden bei\nZweihandgebrauch."
+      "text": "Melee Weapon Attack: +3 to hit, reach\n5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning\ndamage or 5 (1d8 +1) bludgeoning damage if used\nwith two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "saving_throws": "Int +2, Wis +5",
+  "senses": "passive Perception 13",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/apprentice-shifter",
+  "aliases": [
+    "Shifter-Lehrling"
+  ]
 }

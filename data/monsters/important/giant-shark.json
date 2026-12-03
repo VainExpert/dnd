@@ -1,5 +1,9 @@
 {
   "name": "Giant Shark",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 359,
   "size": "Huge",
   "type": {
     "type": "beast",
@@ -12,11 +16,18 @@
   },
   "alignment": "unaligned",
   "ac": 13,
-  "hp": {
-    "average": 126,
-    "formula": ""
+  "initiative": {
+    "bonus": 3,
+    "score": 13
   },
-  "speed": {},
+  "hp": {
+    "average": 92,
+    "formula": "8d12 + 40"
+  },
+  "speed": {
+    "walk": 5,
+    "swim": 60
+  },
   "abilities": {
     "str": 23,
     "dex": 11,
@@ -29,15 +40,13 @@
     "Perception": 3
   },
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
   "traits": [
-    {
-      "name": "Blood Frenzy",
-      "text": "The shark has advantage on melee attack rolls against any creature that doesn't have all its hit points."
-    },
     {
       "name": "Water Breathing",
       "text": "The shark can breathe only underwater."
@@ -45,10 +54,34 @@
   ],
   "actions": [
     {
+      "name": "Multiattack",
+      "text": "The shark makes two Bite attacks."
+    },
+    {
       "name": "Bite",
-      "type": "special",
-      "text": "Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 22 (3d10 + 6) piercing damage."
+      "text": "Melee Attack Roll: +9 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. Hit: 22 (3d10 + 6) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 9,
+          "condition": "with Advantage if the target doesn't have all its Hit Points",
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d10+6",
+          "average": 22,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underwater"
+  ]
 }

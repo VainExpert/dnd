@@ -1,20 +1,66 @@
 {
   "id": "unsichtbarkeit",
-  "name": "Unsichtbarkeit",
+  "name": "Invisibility",
   "level": 2,
-  "school": "Illusionsmagie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (eine Wimper)",
-  "duration": "Konzentration, bis zu 1 h",
+  "school": "Illusion",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S, M (an eyelash in gum arabic)",
+  "duration": "Concentration, up to 1 hour",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Zauberer",
-    "Magier",
-    "Hexenmeister"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Eine Kreatur, die du berührst, wird unsichtbar, bis der Zauber endet.\nAlles, was das Ziel trägt, wird unsichtbar, solange es an der Person bleibt.\nDer Zauber endet, sobald das Ziel einen Angriff ausführt oder selbst einen Zauber wirkt.\n\nAuf höheren Level gewirkt: pro Level 1 weitere Kreatur wählbar"
+  "text": "A creature you touch has the Invisible condition until the spell ends. The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 289,
+  "aliases": [
+    "Unsichtbarkeit"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "invisible",
+      "operation": "apply",
+      "text": "A creature you touch has the Invisible condition until the spell ends.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "condition",
+    "condition-invisible",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "condition",
+    "condition-invisible",
+    "scaling"
+  ]
 }

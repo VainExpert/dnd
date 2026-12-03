@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "14d8+42"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 16,
@@ -40,7 +42,8 @@
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -84,5 +87,32 @@
       "text": "Var teleports up to 30 feet to an unoccupied space he can see. Alternatively, he can choose a space within range that is occupied by a Small or Medium creature. If that creature is willing, both creatures teleport, swapping places. Var can use this feature again only after he finishes a long rest or casts a conjuration spell of 1st level or higher."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +8, Int +9, Wis +7",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, lightning, necrotic; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Cantrip",
+      "text": "Var casts a cantrip."
+    },
+    {
+      "name": "Paralyzing Touch (Costs 2 Actions)",
+      "text": "Var uses Paralyzing Touch ."
+    },
+    {
+      "name": "Frightening Gaze (Costs 2 Actions)",
+      "text": "Var fixes his gaze on one creature he can see within 10 feet of him . The target must succeed on a DC 17 Wisdom saving throw against this magic or become frightened for 1 minute. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to Var's gaze for the next 24 hours."
+    }
+  ],
+  "legendary_actions_intro": "Var can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. Var regains spent legendary actions at the start of his turn."
 }

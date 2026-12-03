@@ -1,6 +1,6 @@
 {
-  "name": "Baba Yagas Reiter, Rote Sonne",
-  "size": "Mittelgroß",
+  "name": "Baba Yaga's Horsemen, Red Sun",
+  "size": "Medium",
   "type": {
     "type": "fey",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 20,
   "hp": {
     "average": 171,
-    "formula": ""
+    "formula": "18d8 + 90"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 22,
     "dex": 11,
@@ -34,7 +36,7 @@
   "languages": [
     "Celestial",
     "Common",
-    "Infernal; telepathy 30 m."
+    "Infernal; telepathy 100 ft."
   ],
   "challenge": {
     "cr": "11",
@@ -43,43 +45,59 @@
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Der Reiter ist ein Zauberwirker der Stufe 12. Seine Zauberfertigkeit ist Charisma (RettungswurfDC 16, +8 auf Treffer bei Zauberangriffen). Er kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten benötigt werden:\n\nJe 1/Tag: Dimensionspforte, Feuerschild, Eile, Verlangsamung\n\nJe 2/Tag: Ewige Flamme, Versengender Strahl\n\nJe 3/Tag: Ätherische Reise, Phantomross (erscheint als Pferd in der Farbe des Reiters), Ebenenwechsel (nur für sich selbst und das Ross)"
+      "name": "Innate Spellcasting",
+      "text": "The horseman is a 12th-level spellcaster. Its spellcasting ability is Charisma (save DC 16, +8 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n1/day each: dimension door, fire shield, haste, slow\n\n2/day each: continual flame, scorching ray\n\n3/day each: ethereal jaunt, phantom steed (appears as a horse colored appropriately to the horseman), plane shift (self and steed only)"
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Reiter hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The horseman has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Der unvergleichliche Reiter",
-      "text": "Jeder Angriff, der auf das Reittier des Reiters gerichtet ist, trifft stattdessen den Reiter. Das Reittier profitiert von den Immunitäten des Reiters gegen Schaden und Zustände, und wenn der Reiter einen Rettungswurf gegen einen Flächenangriff besteht, erleidet das Reittier keinen Schaden."
+      "name": "Peerless Rider",
+      "text": "Any attacks directed at the horseman's mount targets the horseman instead. Its mount gains the benefit of the rider's damage and condition immunities, and if the horseman passes a saving throw against an area effect, the mount takes no damage."
     },
     {
-      "name": "Schnellzugriff",
-      "text": "Der Reiter kann als Bonusaktion zwischen dem Einsatz seiner Lanze und seines Langschwerts wechseln."
+      "name": "Quick Draw",
+      "text": "The horseman can switch between wielding its lance and longsword as a bonus action."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Reiter führt drei Angriffe mit seiner Lanze oder seinem Langschwert aus. Er kann bei einem dieser Angriffe den „Zeitangriff“ einsetzen, sofern dieser verfügbar ist."
+      "text": "The horseman makes three attacks with its lance or longsword. It can use Temporal Strike with one of these attacks when it is available."
     },
     {
       "name": "Lance",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +10 auf Treffer, Reichweite 3 m. (Nachteil innerhalb von 1,5 m.), ein Ziel. Treffer: 12 (1d12 + 6) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +10 to hit, reach 10 ft. (disadvantage within 5 ft.), one target. Hit: 12 (1d12 + 6) piercing damage."
     },
     {
-      "name": "Langschwert",
+      "name": "Longsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +10 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 10 (1d8 + 6) Schnittschaden."
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 10 (1d8 + 6) slashing damage."
     },
     {
-      "name": "Zeitangriff (Abklingzeit 5-6)",
+      "name": "Temporal Strike (recharge 5-6)",
       "type": "special",
-      "text": "Wenn der Reiter ein Ziel mit einem Nahkampfangriff trifft, erleidet das Ziel nicht nur den normalen Schaden, sondern muss zudem einenDC 17  Konstitutions-Rettungswurf bestehen, andernfalls altert es augenblicklich um3d10  Jahre. Eine Kreatur, die auf diese Weise altert, hat Nachteil bei Angriffswürfen, Eigenschaftsproben und Rettungswürfen, die auf Stärke, Geschicklichkeit und Konstitution basieren, bis der Alterungsprozess rückgängig gemacht wird. Eine Kreatur, die über ihre Lebensdauer hinaus altert, stirbt sofort. Die Alterung wird nach 24 Stunden automatisch rückgängig gemacht oder kann durch „Große Wiederherstellung“ oder vergleichbare Magie magisch rückgängig gemacht werden. Eine Kreatur, die den Rettungswurf besteht, ist 24 Stunden lang immun gegen den Effekt des Zeitangriffs."
+      "text": "When the horseman strikes a target with a melee attack, in addition to taking normal damage, the target must succeed on a DC 17 Constitution saving throw or instantly age 3d10 years. A creature that ages this way has disadvantage on attack rolls, ability checks, and saving throws based on Strength, Dexterity, and Constitution until the aging is reversed. A creature that ages beyond its lifespan dies immediately. The aging reverses automatically after 24 hours, or it can be reversed magically by greater restoration or comparable magic. A creature that succeeds on the save is immune to the temporal strike effect for 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate and shield",
+  "saving_throws": "Dex +4, Wis +8",
+  "senses": ", passive Perception 18",
+  "damage_immunities": [
+    "fire, lightning, poison"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, exhaustion, frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/baba-yaga's-horsemen-red-sun",
+  "aliases": [
+    "Baba Yagas Reiter, Rote Sonne"
+  ]
 }

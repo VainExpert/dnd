@@ -1,5 +1,9 @@
 {
   "name": "Plesiosaurus",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 366,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -7,16 +11,22 @@
       "large",
       "beast",
       "cr2",
-      "monster-manual"
+      "monster-manual",
+      "dinosaur"
     ]
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 68,
-    "formula": ""
+    "formula": "8d10 + 24"
   },
   "speed": {
+    "walk": 20,
     "swim": 40
   },
   "abilities": {
@@ -32,6 +42,7 @@
     "Stealth": 4
   },
   "languages": [],
+  "senses": "Passive Perception 13",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -46,9 +57,11 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 14 (3d6 + 4) piercing damage."
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Arctic",
+    "Underwater"
+  ]
 }

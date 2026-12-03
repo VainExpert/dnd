@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "10d10 + 50"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
@@ -83,5 +85,17 @@
       "text": "The giant dire Abyssal frog makes one bite attack against\na Large or smaller target it is grappling. If the attack hits, the target is\nswallowed, and the grapple ends. The swallowed target is blinded and\nrestrained, it has total cover against attacks and other effects outside the\ngiant dire Abyssal frog, and it takes 14 (4d6) acid damage at the start of\neach of the giant dire Abyssal frog’s turns. The giant dire Abyssal frog can\nonly swallow one target at a time.\nIf the giant dire Abyssal frog dies, a swallowed creature is no longer\nrestrained by it and can escape from the corpse using 5 feet of movement,\nexiting prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +8",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "acid, cold; bludgeoning, piercing and slashing from nonmagical weapons"
+  ]
 }

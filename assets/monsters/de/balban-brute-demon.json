@@ -1,6 +1,6 @@
 {
-  "name": "Balban (Brute-Dämon)",
-  "size": "Groß",
+  "name": "Balban (Brute Demon)",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,15 @@
       "demon"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
   "hp": {
     "average": 126,
-    "formula": ""
+    "formula": "11d10 + 66"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 25,
     "dex": 14,
@@ -35,47 +37,64 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der Dämon hat einen Vorteil bei Rettungswürfen gegen\nZauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The demon has advantage on saving throws against\nspells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Dämons sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The demon’s weapon attacks are magical."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die Zauberkompetenz des Dämons ist Weisheit (Zauber\nrettungswurfDC 14, +6 auf Treffer bei Zauberangriffen). Der Dämon kann von Natur aus die\nfolgenden Zauber wirken, ohne dass er dafür materielle Komponenten benötigt:\n\n* Beliebig oft: Angst, Dunkelheit, Magie bannen, Teleportation, Unsichtbares sehen"
+      "name": "Innate Spellcasting",
+      "text": "The demon’s spellcasting ability is Wisdom (spell\nsave DC 14, +6 to hit with spell attacks). The demon can innately cast the\nfollowing spells, requiring no material components:\n\n* At will: <i>fear, darkness, dispel magic, teleport, see invisibility</i>"
     },
     {
-      "name": "Last",
-      "text": "Wenn sich der Dämon mindestens20 feetgeradeaus auf eine Kreatur zubewegt\nund sie dann im selben Zug mit einem Bissangriff trifft, muss dieses Ziel\neinenDC 17Stärke-Rettungswurf bestehen oder wird zu Boden geworfen. Befindet sich das\nZiel am Boden, kann der Dämon als\nBonusaktion einen Schlagangriff gegen es ausführen."
+      "name": "Charge",
+      "text": "If the demon moves at least 20 feet straight toward a creature\nand then hits it with a bite attack on the same turn, that target must\nsucceed on a DC 17 Strength saving throw or be knocked prone. If the\ntarget is prone, the demon can make one slam attack against it as a\nbonus action."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Dämon kann seinen Schlag einsetzen, einen Bissangriff\nund zwei Klauenangriffe ausführen."
+      "text": "The demon can use its smash, make one bite attack\nand two claw attacks."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer:\n16 (2d8 + 7) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit:\n16 (2d8 + 7) piercing damage."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer:\n17 (3d6 + 7) Bludgeoning-Schaden. Ist das Ziel eine mittelgroße oder kleinere\nKreatur, wird es festgehalten (Befreiung DC 17). Bis dieser Festhalteschlag endet, ist das Ziel\ngefesselt und der Dämon kann diesen Angriff nicht gegen ein anderes Ziel einsetzen."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit:\n17 (3d6 + 7) bludgeoning damage. If the target is a Medium or smaller\ncreature, it is grappled (escape DC 17). Until this grapple ends, the target\nis restrained and the demon cannot use this attack against another target."
     },
     {
-      "name": "Zerschlagen",
+      "name": "Smash",
       "type": "special",
-      "text": "Eine mittelgroße oder kleinere Kreatur, die vom Dämon festgehalten wird,\nwird gegen nahegelegene feste Gegenstände oder eine feste Oberfläche geschleudert. Das Ziel erleidet 25\n(4d8 + 7) Bludgeoning-Schaden und muss einenDC 16  Konstitutions-\nRettungswurf bestehen, sonst ist es bis zum Ende seines nächsten Zuges betäubt."
+      "text": "One Medium or smaller creature grappled by the demon is\nsmashed into nearby solid objects or a solid surface. The target takes 25\n(4d8 + 7) bludgeoning damage and must succeed on a DC 16 Constitution\nsaving throw or be stunned until the end of its next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +10, Wis +6, Cha +6",
+  "senses": "darkvision 120 ft., passive Perception 16",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/balban",
+  "aliases": [
+    "Balban (Brute-Dämon)"
+  ]
 }

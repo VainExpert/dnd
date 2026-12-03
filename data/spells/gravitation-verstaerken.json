@@ -1,16 +1,77 @@
 {
   "id": "gravitation-verstaerken",
-  "name": "Gravitation verstärken",
+  "name": "Magnify Gravity",
   "level": 1,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "1 Runde (6 s)",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "1 round",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Magier"
+    "Wizard"
   ],
-  "text": "Die Schwerkraft in einer 3 m Radius-Sphäre um einen Punkt in Reichweite nimmt kurzzeitig zu.\nJede Kreatur in der Sphäre (beim Wirken) macht einen CON-Rettungswurf.\nBei Fehlschlag: 2W8 Kraftschaden und Bewegungsrate halbiert bis Ende ihres nächsten Zuges; bei Erfolg: halber Schaden, keine Verlangsamung.\nBis zum Beginn deines nächsten Zuges erfordern nicht getragene oder gehaltene Gegenstände in der Sphäre einen STR-Check gegen deinen Zauberrettungswurf-SG, um sie aufzuheben oder zu bewegen.\n\nAuf höheren Level gewirkt: +1W8 Kraftschaden pro Level."
+  "text": "The gravity in a 10-foot-radius sphere centered on a point you can see within range increases for a moment. Each creature in the sphere on the turn when you cast the spell must make a Constitution saving throw. On a failed save, a creature takes 2d8 force damage, and its speed is halved until the end of its next turn. On a successful save, a creature takes half as much damage and suffers no reduction to its speed.\n\nUntil the start of your next turn, any object that isn't being worn or carried in the sphere requires a successful Strength check against your spell save DC to pick up or move.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 2d8 for each slot level above 1st.",
+  "source": "EGW",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-egw.json",
+  "source_page_number": 188,
+  "aliases": [
+    "Gravitation verstärken"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "2d8",
+      "timing": "failed-save",
+      "text": "On a failed save, a creature takes 2d8 force damage, and its speed is halved until the end of its next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "2d8"
+      },
+      "base_level": 1,
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 2d8 for each slot level above 1st.",
+      "inferred_from_text": true,
+      "verification_required": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-force",
+    "scaling",
+    "area",
+    "area-sphere"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-force",
+    "scaling",
+    "area",
+    "area-sphere"
+  ]
 }

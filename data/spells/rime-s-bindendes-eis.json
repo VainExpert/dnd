@@ -1,17 +1,72 @@
 {
   "id": "rime-s-bindendes-eis",
-  "name": "Rime's Bindendes Eis",
+  "name": "Rime's Binding Ice",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (9 m Kegel)",
-  "components": "G, M (eine Viole Schmelzwasser)",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "Self (30-foot Cone)",
+  "components": "S, M (a vial of meltwater)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Eine Explosion kalter Energie strömt von dir in einem 9 m Kegel aus.\nJede Kreatur in dem Bereich muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 3W8 Kälteschaden und es wird, für 1 min oder bis eine andere Kreatur in Recihweite eine Aktionverwendet um das Eis zu brechen, durch eine Eisformation behindert. Eine gehinderte Kreatur kann sich nicht bewegen.\nBei Erfolg: Die Hälfte des Schadens und nicht durch das Eis behindert.\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Kälteschaden"
+  "text": "A burst of cold energy emanates from you in a 30-foot cone. Each creature in that area must make a Constitution saving throw. On a failed save, a creature takes 3d8 cold damage and is hindered by ice formations for 1 minute, or until it or another creature within reach of it uses an action to break away the ice. A creature hindered by ice has its speed reduced to 0. On a successful save, a creature takes half as much damage and isn't hindered by ice.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, increase the cold damage by 3d8 for each slot level above 2nd.",
+  "source": "FTD",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-ftd.json",
+  "source_page_number": 21,
+  "aliases": [
+    "Rime's Bindendes Eis"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "cold",
+      "dice": "3d8",
+      "timing": "failed-save",
+      "text": "On a failed save, a creature takes 3d8 cold damage and is hindered by ice formations for 1 minute, or until it or another creature within reach of it uses an action to break away the ice.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, increase the cold damage by 3d8 for each slot level above 2nd.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-cold",
+    "scaling",
+    "area",
+    "area-cone"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-cold",
+    "scaling",
+    "area",
+    "area-cone"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Blood Hawk",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 350,
   "size": "Small",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "2d6"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
@@ -28,9 +37,10 @@
     "cha": 5
   },
   "skills": {
-    "Perception": 4
+    "Perception": 6
   },
   "languages": [],
+  "senses": "Passive Perception 16",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,20 +48,22 @@
   },
   "traits": [
     {
-      "name": "Keen Sight",
-      "text": "The hawk has advantage on Wisdom (Perception) checks that rely on sight."
-    },
-    {
       "name": "Pack Tactics",
-      "text": "The hawk has advantage on an attack roll against a creature if at least one of the hawk's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The hawk has Advantage on an attack roll against a creature if at least one of the hawk's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
       "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage, or 6 (1d8 + 2) Piercing damage if the target is Bloodied."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Arctic",
+    "Coastal",
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Mountain"
+  ]
 }

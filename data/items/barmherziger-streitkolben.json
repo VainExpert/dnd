@@ -1,26 +1,26 @@
 {
   "id": "barmherziger-streitkolben",
-  "type": "Waffe",
-  "name": "Barmherziger Streitkolben",
+  "type": "weapon",
+  "name": "Merciful Mace",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Juwelier"
+    "Jeweler"
   ],
   "rules_version": "2024",
   "source": "PHB'24",
-  "item_category": "Waffe",
-  "rarity": "gewöhnlich",
+  "item_category": "weapon",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -28,7 +28,7 @@
   },
   "price": {
     "amount": 18,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -44,13 +44,22 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Ein rostig-aussehender Streitkolben, der Kreaturen nie unter 1 TP bringen kann.",
+  "text": "A rusty-looking quagmire that can never bring creatures under 1 TP.",
   "tags": [
-    "magisch",
-    "waffe",
-    "kampf"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "magic",
+    "combat"
   ],
   "aliases": [
-    "bamherziger-streitkolben"
+    "bamherziger-streitkolben",
+    "Barmherziger Streitkolben"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

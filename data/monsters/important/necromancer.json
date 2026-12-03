@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "12d8+12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 14,
@@ -35,12 +37,27 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The necromancer is a 12th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). The necromancer has the following wizard spells prepared:\n\n* Cantrips (at will): <i>chill touch, dancing lights, mage hand, mending</i>\n\n* 1st level (4 slots): <i>false life\\*, mage armor, ray of sickness* </i>\n\n* 2nd level (3 slots): <i>blindness/deafness\\*, ray of enfeeblement\\*, web</i>\n\n* 3rd level (3 slots): <i>animate dead\\*, bestow curse\\*, vampiric touch* </i>\n\n* 4th level (3 slots): <i>blight\\*, dimension door, stoneskin</i>\n\n* 5th level (2 slots): <i>Bigby's hand, cloudkill</i>\n\n* 6th level (1 slot): <i>circle of death* </i>\n\n*Necromancy spell of 1st level or higher"
+      "text": "The necromancer is a 12th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). The necromancer has the following wizard spells prepared:\n\n* Cantrips (at will): <i>chill touch, dancing lights, mage hand, mending</i>\n\n* 1st level (4 slots): <i>false life\\*, mage armor, ray of sickness* </i>\n\n* 2nd level (3 slots): <i>blindness/deafness\\*, ray of enfeeblement\\*, web</i>\n\n* 3rd level (3 slots): <i>animate dead\\*, bestow curse\\*, vampiric touch* </i>\n\n* 4th level (3 slots): <i>blight\\*, dimension door, stoneskin</i>\n\n* 5th level (2 slots): <i>Bigby's hand, cloudkill</i>\n\n* 6th level (1 slot): <i>circle of death* </i>\n\n*Necromancy spell of 1st level or higher",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Grim Harvest (1/Turn)",
@@ -51,8 +68,32 @@
     {
       "name": "Withering Touch",
       "type": "special",
-      "text": "Melee Spell Attack: +7 to hit, reach 5 ft., one creature. Hit: 5 (2d4) necrotic damage."
+      "text": "Melee Spell Attack: +7 to hit, reach 5 ft., one creature. Hit: 5 (2d4) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "15 with mage armor",
+  "saving_throws": "Int +7, Wis +5",
+  "damage_resistances": [
+    "necrotic"
+  ],
+  "senses": "passive Perception 11"
 }

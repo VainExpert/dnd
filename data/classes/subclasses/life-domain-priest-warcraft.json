@@ -1,0 +1,154 @@
+{
+  "id": "life-domain-priest-warcraft",
+  "type": "subclass",
+  "name": "Life Domain (Priest, Warcraft)",
+  "original_name": "Life Domain",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/wow",
+  "source_urls": [
+    "https://www.dndbeyond.com/sources/dnd/wow",
+    "https://5e.tools/data/class/class-priest.json"
+  ],
+  "source_page": 51,
+  "summary": "Priest specialization using the Life Domain feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Priest specialization using the Life Domain feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Life Domain"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Life Domain Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Disciple of Life"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Preserve Life"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Blessed Healer"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 17: Supreme Healing"
+    }
+  ],
+  "class": "Priest",
+  "class_id": "priest",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Life Domain",
+        "Life Domain Spells",
+        "Disciple of Life",
+        "Preserve Life"
+      ],
+      "feature_details": [
+        {
+          "name": "Life Domain"
+        },
+        {
+          "name": "Life Domain Spells",
+          "spells": [
+            "aid",
+            "bless",
+            "cure wounds",
+            "lesser restoration",
+            "mass healing word",
+            "revivify",
+            "aura of life",
+            "death ward",
+            "greater restoration",
+            "mass cure wounds"
+          ]
+        },
+        {
+          "name": "Disciple of Life"
+        },
+        {
+          "name": "Preserve Life"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Blessed Healer"
+      ],
+      "feature_details": [
+        {
+          "name": "Blessed Healer"
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Supreme Healing"
+      ],
+      "feature_details": [
+        {
+          "name": "Supreme Healing",
+          "dice": [
+            "2d6"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "aid",
+          "bless",
+          "cure wounds",
+          "lesser restoration"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "mass healing word",
+          "revivify"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "spells": [
+          "aura of life",
+          "death ward"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "greater restoration",
+          "mass cure wounds"
+        ]
+      }
+    ]
+  }
+}

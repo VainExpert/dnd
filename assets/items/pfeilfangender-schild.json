@@ -1,13 +1,13 @@
 {
   "id": "magicitem-pfeilfangender-schild",
   "type": "item",
-  "name": "Pfeilfangender Schild",
+  "name": "Arrow-Catching Shield",
   "rules_version": "2024",
-  "source": "a-z.html",
-  "item_category": "ammunition",
-  "rarity": "selten",
+  "source": "XDMG",
+  "item_category": "armor",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "Schild",
+  "attunement_text": "requires attunement",
   "consumable": true,
   "equippable": true,
   "equip_slot": "off-hand",
@@ -21,7 +21,12 @@
     "currency": "gp"
   },
   "weapon": null,
-  "armor": null,
+  "armor": {
+    "base": 2,
+    "dex_bonus": false,
+    "stealth_disadvantage": false,
+    "type": "shield"
+  },
   "charges": {
     "max": null,
     "recharge": ""
@@ -34,6 +39,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn du diesen Schild trägst, erhältst du einen Bonus von +2 gegen Fernkampfangriffe auf deine RK Dieser Bonus des Schildes wirkt zusätzlich zu seinem normalen Bonus auf die RK Wenn ein Angreifer einen Fernkampfangriff gegen ein Ziel im Abstand von bis zu 1,5 Metern von dir ausführt, kannst du außerdem als Reaktion selbst das Ziel werden.",
-  "tags": []
+  "text": "You gain a +2 bonus to Armor Class against ranged attack rolls while you wield this Shield. This bonus is in addition to the Shield's normal bonus to AC.\n\nWhenever an attacker makes a ranged attack roll against a target within 5 feet of you, you can take a Reaction to become the target of the attack instead.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 231,
+  "aliases": [
+    "Pfeilfangender Schild"
+  ]
 }

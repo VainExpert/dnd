@@ -15,9 +15,11 @@
   "ac": 18,
   "hp": {
     "average": 294,
-    "formula": ""
+    "formula": "28d12 + 112"
   },
-  "speed": {},
+  "speed": {
+    "walk": 60
+  },
   "abilities": {
     "str": 25,
     "dex": 13,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "24",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 62500
   },
   "traits": [
     {
@@ -68,18 +71,97 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +14 to hit, reach 5 ft., one target. Hit: 23\n(3d10 + 7) piercing damage plus 14 (4d6) fire damage."
+      "text": "Melee Weapon Attack: +14 to hit, reach 5 ft., one target. Hit: 23\n(3d10 + 7) piercing damage plus 14 (4d6) fire damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 14,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d10+7",
+          "average": 23,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +14 to hit, reach 10ft., one target. Hit: 20\n(3d8 + 7) slashing damage."
+      "text": "Melee Weapon Attack: +14 to hit, reach 10ft., one target. Hit: 20\n(3d8 + 7) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 14,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "3d8+7",
+          "average": 20,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Fire Breath (Recharge 5–6)",
       "type": "special",
-      "text": "One of Cerberus’ heads releases a 60-foot\ncone of flames. Each creature in the area must make a DC 18 Dexterity saving\nthrow, taking 42 (12d6) fire damage on a failed save, or half as much damage\non a successful saving throw. Each head has its own recharge counter."
+      "text": "One of Cerberus’ heads releases a 60-foot\ncone of flames. Each creature in the area must make a DC 18 Dexterity saving\nthrow, taking 42 (12d6) fire damage on a failed save, or half as much damage\non a successful saving throw. Each head has its own recharge counter.",
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "12d6",
+          "average": 42,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +11, Wis +8",
+  "senses": "darkvision 120 ft., passive Perception 18",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Open/Close the Gate",
+      "text": "Cerberus causes the Gate of Hell to open if it is\nclosed, or close if it is open."
+    },
+    {
+      "name": "Bite",
+      "text": "Cerberus makes a Bite attack."
+    },
+    {
+      "name": "Fire Breath (Costs 3 Actions)",
+      "text": "Cerberus uses its Fire Breath ability,\neven if it has not recharged."
+    }
+  ],
+  "legendary_actions_intro": "Cerberus can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. Cerberus regains spent legendary\nactions at the start of its turn."
 }

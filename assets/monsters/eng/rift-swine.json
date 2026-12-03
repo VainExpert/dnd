@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 110,
-    "formula": ""
+    "formula": "13d10 + 39"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
     "dex": 10,
@@ -41,21 +43,30 @@
     },
     {
       "name": "Chaos mutations",
-      "text": "50### Actions"
-    },
+      "text": "50"
+    }
+  ],
+  "actions": [
     {
       "name": "Multiattack",
-      "text": "The rift swine makes one tusks attack and two tentacle attacks."
+      "text": "The rift swine makes one tusks attack and two tentacle attacks.",
+      "type": "special"
     },
     {
       "name": "Tusks",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.",
+      "type": "special"
     },
     {
       "name": "Tentacle",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage. If the target is a creature, it is grappled (escape DC 14). Until this grapple ends, the target is restrained, and the rift swine can't use this tentacle against another target."
+      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage. If the target is a creature, it is grappled (escape DC 14). Until this grapple ends, the target is restrained, and the rift swine can't use this tentacle against another target.",
+      "type": "special"
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_resistances": [
+    "force, poison"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Crocodile",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 352,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,12 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 19,
-    "formula": ""
+    "average": 13,
+    "formula": "2d10 + 2"
   },
   "speed": {
-    "swim": 20
+    "walk": 20,
+    "swim": 30
   },
   "abilities": {
     "str": 15,
@@ -31,6 +40,7 @@
     "Stealth": 2
   },
   "languages": [],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -39,15 +49,45 @@
   "traits": [
     {
       "name": "Hold Breath",
-      "text": "The crocodile can hold its breath for 15 minutes."
+      "text": "The crocodile can hold its breath for 1 hour."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target is grappled (escape DC 12). Until this grapple ends, the target is restrained, and the crocodile can't bite another target"
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12). While Grappled, the target has the Restrained condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 3
+  },
+  "habitat": [
+    "Coastal",
+    "Swamp",
+    "Urban"
+  ]
 }

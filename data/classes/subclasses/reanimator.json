@@ -1,0 +1,242 @@
+{
+  "id": "reanimator",
+  "type": "subclass",
+  "name": "Reanimator",
+  "original_name": "Reanimator",
+  "rules_version": "2024",
+  "source": "Ravenloft: The Horrors Within",
+  "source_id": "RHW",
+  "source_url": "https://dnd2024.wikidot.com/artificer:reanimator",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/artificer:reanimator",
+    "https://5e.tools/data/class/class-artificer.json"
+  ],
+  "source_page": 15,
+  "summary": "Build a reanimated companion, then customize its body and extend its combat and recovery abilities as you advance.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Build a reanimated companion, then customize its body and extend its combat and recovery abilities as you advance."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Reanimator"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Reanimator Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Reanimator's Skill Set"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Reanimated Companion"
+    },
+    {
+      "type": "paragraph",
+      "text": "Create a companion with your tools and command it in combat. Use the referenced companion stat block."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 5: Strange Modifications"
+    },
+    {
+      "type": "paragraph",
+      "text": "Select a modification whenever you build a companion."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 9: Improved Reanimation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Its Death Burst rises to 4d4, and its necrotic damage bypasses resistance."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 9: Macabre Modifications"
+    },
+    {
+      "type": "paragraph",
+      "text": "Select two modifications when creating a companion."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 15: Refined Reanimation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gain stronger revivification abilities for your companion and allies."
+    }
+  ],
+  "class": "Artificer",
+  "class_id": "artificer",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Reanimator",
+        "Reanimator Spells",
+        "Reanimator's Skill Set",
+        "Reanimated Companion"
+      ],
+      "feature_details": [
+        {
+          "name": "Reanimator"
+        },
+        {
+          "name": "Reanimator Spells",
+          "spells": [
+            "false life",
+            "spare the dying",
+            "witch bolt",
+            "blindness/deafness",
+            "enhance ability",
+            "animate dead",
+            "lightning bolt",
+            "blight",
+            "death ward",
+            "antilife shell",
+            "raise dead"
+          ]
+        },
+        {
+          "name": "Reanimator's Skill Set",
+          "dice": [
+            "2d4",
+            "1d4",
+            "3d4",
+            "4d4"
+          ],
+          "spells": [
+            "spare the dying"
+          ],
+          "saving_throw_abilities": [
+            "dex"
+          ]
+        },
+        {
+          "name": "Reanimated Companion",
+          "conditions": [
+            "incapacitated"
+          ],
+          "text": "Create a companion with your tools and command it in combat. Use the referenced companion stat block."
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "features": [
+        "Strange Modifications"
+      ],
+      "feature_details": [
+        {
+          "name": "Strange Modifications",
+          "dice": [
+            "1d6"
+          ],
+          "text": "Select a modification whenever you build a companion."
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "features": [
+        "Improved Reanimation",
+        "Macabre Modifications"
+      ],
+      "feature_details": [
+        {
+          "name": "Improved Reanimation",
+          "dice": [
+            "4d4"
+          ],
+          "spells": [
+            "resistance"
+          ],
+          "text": "Its Death Burst rises to 4d4, and its necrotic damage bypasses resistance."
+        },
+        {
+          "name": "Macabre Modifications",
+          "conditions": [
+            "frightened"
+          ],
+          "saving_throw_abilities": [
+            "wis"
+          ],
+          "text": "Select two modifications when creating a companion."
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Refined Reanimation"
+      ],
+      "feature_details": [
+        {
+          "name": "Refined Reanimation",
+          "spells": [
+            "raise dead"
+          ],
+          "text": "Gain stronger revivification abilities for your companion and allies."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "false life",
+          "spare the dying",
+          "witch bolt"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "blindness/deafness",
+          "enhance ability"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "animate dead",
+          "lightning bolt"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 13,
+        "spells": [
+          "blight",
+          "death ward"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 17,
+        "spells": [
+          "antilife shell",
+          "raise dead"
+        ]
+      }
+    ]
+  }
+}

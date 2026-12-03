@@ -1,17 +1,59 @@
 {
   "id": "schuetzendes-band",
-  "name": "Schützendes Band",
+  "name": "Warding Bond",
   "level": 2,
-  "school": "Bannmagie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (ein Paar Platinringe, im Wert von je 50 GM)",
-  "duration": "1 h",
+  "school": "Abjuration",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S, M (a pair of platinum rings worth 50+ GP each, which you and the target must wear for the duration)",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Kleriker",
+    "Cleric",
     "Paladin"
   ],
-  "text": "Der Zauber schützt eine willige Kreatur, die du berührst und einen der Platinringe trägt, und erschafft eine magische Bindung zwischen dir und dem Ziel, solange sich das Ziel in max. 18 m Abstand zu dir befindet.\nDas Ziel bekommt +1 auf RK und Rettungswürfe und ist resistent gegen alle Schadenstypen. Allerdings erleidest du immer die gleiche Menge Schaden, wie dem Ziel zugefügt wird.\nDer Zauber endet, falls deine TP auf 0 sinken oder du und das Ziel mehr als 18 m voneinander entfernt seid. Der Zauber endet auch wenn er erneut auf einen der Beteiligten gewirkt wird oder als Aktion aufgehoben wurde."
+  "text": "You touch another creature that is willing and create a mystic connection between you and the target until the spell ends. While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws, and it has Resistance to all damage. Also, each time it takes damage, you take the same amount of damage.\n\nThe spell ends if you drop to 0 Hit Points or if you and the target become separated by more than 60 feet. It also ends if the spell is cast again on either of the connected creatures.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 340,
+  "aliases": [
+    "Schützendes Band"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "roll-modifier",
+      "amount": 1,
+      "operation": "add",
+      "targets": [
+        "armor-class",
+        "saving-throw"
+      ],
+      "text": "While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws, and it has Resistance to all damage.",
+      "inferred_from_text": true
+    },
+    {
+      "kind": "damage-defense",
+      "operation": "resistance",
+      "damage_type": "all",
+      "text": "While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws, and it has Resistance to all damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "roll-modifier",
+    "damage-defense"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "roll-modifier",
+    "damage-defense"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 120,
-    "formula": ""
+    "formula": "16d8 + 48"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -52,7 +53,21 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The deep one priest's innate spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: sacred flame, shocking grasp\n\n3/day each: inflict wounds, sanctuary, sleep\n\n1/day each: ice storm, shatter"
+      "text": "The deep one priest's innate spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: sacred flame, shocking grasp\n\n3/day each: inflict wounds, sanctuary, sleep\n\n1/day each: ice storm, shatter",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Lightless Depths",
@@ -64,15 +79,41 @@
     },
     {
       "name": "Voice of the Deeps",
-      "text": "A deep one priest may sway an audience of listeners with its rolling, droning speech, fascinating them for 5 minutes and making them dismiss or forget what they've seen recently unless they make a successful DC 13 Wisdom saving throw at the end of that period. If the saving throw succeeds, they remember whatever events the deep one sought to erase."
+      "text": "A deep one priest may sway an audience of listeners with its rolling, droning speech, fascinating them for 5 minutes and making them dismiss or forget what they've seen recently unless they make a successful DC 13 Wisdom saving throw at the end of that period. If the saving throw succeeds, they remember whatever events the deep one sought to erase.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack. +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+      "text": "Melee Weapon Attack. +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +5, Wis +3, Cha +4",
+  "senses": "darkvision 120 ft., passive Perception 13",
+  "damage_resistances": [
+    "cold"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ]
 }

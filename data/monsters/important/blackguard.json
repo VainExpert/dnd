@@ -1,6 +1,6 @@
 {
-  "name": "Schurke",
-  "size": "Mittelgroß",
+  "name": "Blackguard",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,11 @@
   "ac": 18,
   "hp": {
     "average": 153,
-    "formula": ""
+    "formula": "18d8+72"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 11,
@@ -36,35 +38,100 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Der Schwarzgardist ist ein Zauberwirker der Stufe 10. Seine Zauberfertigkeit ist Charisma (ZauberrettungswurfDC 13, +5 auf Treffer bei Zauberangriffen). Er hat die folgenden Paladin-Zauber vorbereitet:\n\n* Stufe 1 (4 Zauberplätze): Befehl, Schutz vor dem Bösen und dem Guten, Donnerschlag\n\n* 2. Stufe (3 Plätze): Brandmal, Reittier finden\n\n* 3. Stufe (2 Plätze): Blendschlag, Magie bannen"
+      "name": "Spellcasting",
+      "text": "The blackguard is a 10th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It has the following paladin spells prepared:\n\n* 1st level (4 slots): <i>command, protection from evil and good, thunderous smite</i>\n\n* 2nd level (3 slots): <i>branding smite, find steed</i>\n\n* 3rd level (2 slots): <i>blinding smite, dispel magic</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Schurke führt drei Angriffe mit seiner Gleve oder seinem Kurzbogen aus."
+      "text": "The blackguard makes three attacks with its glaive or its shortbow."
     },
     {
-      "name": "Lanze",
+      "name": "Glaive",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 9 (1d10+4) Schnittschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 9 (1d10+4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Kurzbogen",
+      "name": "Shortbow",
       "type": "special",
-      "text": "Fernkampfangriff: +3 auf Treffer, Reichweite80/320  Fuß, ein Ziel. Treffer: 5 (1d6+2) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +3 to hit, range 80/320 ft., one target. Hit: 5 (1d6+2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Schrecklicher Aspekt (Lädt sich nach einer kurzen oder langen Ruhepause wieder auf)",
+      "name": "Dreadful Aspect (Recharges after a Short or Long Rest)",
       "type": "special",
-      "text": "Der Schurke strahlt eine magische Bedrohung aus. Jeder Gegner im30 feetUmkreis von  des Schurken muss einenDC 13  Weisheits-Rettungswurf bestehen oder wird für 1 Minute in Angst versetzt. Beendet ein verängstigtes Ziel seinen Zug mehr als  vom 30 feetSchurken entfernt, kann es den Rettungswurf wiederholen und den Effekt bei Erfolg aufheben."
+      "text": "The blackguard exudes magical menace. Each enemy within 30 feet of the blackguard must succeed on a DC 13 Wisdom saving throw or be frightened for 1 minute. If a frightened target ends its turn more than 30 feet away from the blackguard, the target can repeat the saving throw, ending the effect on itself on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "saving_throws": "Wis +5, Cha +5",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blackguard",
+  "aliases": [
+    "Schurke"
+  ]
 }

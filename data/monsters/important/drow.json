@@ -1,69 +1,137 @@
 {
   "name": "Drow",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 247,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr1/4",
       "monster-manual",
-      "elf"
+      "cleric"
     ]
   },
-  "alignment": "neutral evil",
-  "ac": 15,
-  "hp": {
-    "average": 13,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 13,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 11,
+    "formula": "2d8 + 2"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
-    "str": 10,
-    "dex": 14,
-    "con": 10,
-    "int": 11,
-    "wis": 11,
-    "cha": 12
+    "str": 14,
+    "dex": 10,
+    "con": 12,
+    "int": 10,
+    "wis": 14,
+    "cha": 11
   },
   "skills": {
-    "Perception": 2,
-    "Stealth": 4
+    "Medicine": 4,
+    "Religion": 2
   },
   "languages": [
-    "Elvish",
-    "Undercommon"
+    "Common"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Fey Ancestry",
-      "text": "The drow has advantage on saving throws against being charmed, and magic can't put the drow to sleep."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The drow's spellcasting ability is Charisma (spell save DC 11). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>dancing lights</i>\n\n* 1/day each: <i>darkness, faerie fire</i>"
-    },
-    {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Shortsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "name": "Mace",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Hand Crossbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 hour. If the saving throw fails by 5 or more, the target is also unconscious while poisoned in this way. The target wakes up if it takes damage or if another creature takes an action to shake it awake."
+      "name": "Radiant Flame",
+      "text": "Ranged Attack Roll: +4, range 60 ft. Hit: 7 (2d6) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The priest casts one of the following spells, using Wisdom as the spellcasting ability:\n\nAt Will: Light, Thaumaturgy"
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Priest Acolyte",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Divine Aid (1/Day)",
+      "text": "The priest casts Bless, Healing Word, or Sanctuary, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "gear": [
+    "Chain Shirt",
+    "Holy Symbol",
+    "Mace"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Individual",
+    "Relics"
+  ],
+  "aliases": [
+    "Priest Acolyte"
+  ]
 }

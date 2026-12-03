@@ -1,21 +1,21 @@
 {
   "id": "grosshammer",
   "type": "item",
-  "name": "Großhammer",
+  "name": "Maul",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 5,
@@ -23,9 +23,19 @@
   },
   "price": {
     "amount": 10,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "2d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "heavy",
+      "two-handed"
+    ],
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,14 +51,31 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "wucht",
-    "krieg",
-    "nahkampf",
-    "schwer",
-    "2hände",
-    "umwerfen"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "heavy",
+    "two-handed",
+    "damage-bludgeoning",
+    "adventuring",
+    "combat",
+    "bludgeoning",
+    "martial",
+    "melee",
+    "2 hands",
+    "topple"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Großhammer"
+  ],
+  "hands_required": 2,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "two-handed",
+    "damage-bludgeoning"
   ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Myconid Adult",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 223,
   "size": "Medium",
   "type": {
     "type": "plant",
@@ -12,11 +16,17 @@
   },
   "alignment": "lawful neutral",
   "ac": 12,
-  "hp": {
-    "average": 22,
-    "formula": ""
+  "initiative": {
+    "bonus": 0,
+    "score": 10
   },
-  "speed": {},
+  "hp": {
+    "average": 16,
+    "formula": "3d8 + 3"
+  },
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 10,
     "dex": 10,
@@ -26,7 +36,10 @@
     "cha": 7
   },
   "skills": {},
-  "languages": [],
+  "languages": [
+    "telepathy 240 ft."
+  ],
+  "senses": "Darkvision 120 ft.; Passive Perception 11",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -34,30 +47,28 @@
   },
   "traits": [
     {
-      "name": "Distress Spores",
-      "text": "When the myconid takes damage, all other myconids within 240 feet of it can sense its pain."
-    },
-    {
       "name": "Sun Sickness",
-      "text": "While in sunlight, the myconid has disadvantage on ability checks, attack rolls, and saving throws. The myconid dies if it spends more than 1 hour in direct sunlight."
+      "text": "While in sunlight, the myconid has Disadvantage on D20 Tests. The myconid dies if it spends more than 1 hour in sunlight."
     }
   ],
   "actions": [
     {
-      "name": "Fist",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 5 (2d4) bludgeoning damage plus 5 (2d4) poison damage."
+      "name": "Slam",
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 4 (1d8) Bludgeoning damage plus 3 (1d6) Poison damage."
     },
     {
-      "name": "Pacifying Spores (3/Day)",
-      "type": "special",
-      "text": "The myconid ejects spores at one creature it can see within 5 feet of it. The target must succeed on a DC 11 Constitution saving throw or be stunned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "name": "Pacifying Spores (1/Day)",
+      "text": "Constitution Saving Throw: DC 11, one creature the myconid can see within 10 feet. Failure: The target has the Stunned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
     },
     {
       "name": "Rapport Spores",
-      "type": "special",
-      "text": "A 20-foot radius of spores extends from the myconid. These spores can go around corners and affect only creatures with an Intelligence of 2 or higher that aren't undead, constructs, or elementals. Affected creatures can communicate telepathically with one another while they are within 30 feet of each other. The effect lasts for 1 hour."
+      "text": "The myconid expels spores in a 30-foot Emanation originating from itself. Creatures in that area with an Intelligence score of 2 or higher that aren't Constructs, Elementals, or Undead gain telepathy with a range of 30 feet for 1 hour."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underdark"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

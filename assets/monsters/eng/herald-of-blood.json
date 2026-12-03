@@ -14,11 +14,12 @@
   "ac": 15,
   "hp": {
     "average": 115,
-    "formula": ""
+    "formula": "10d12 + 50"
   },
   "speed": {
-    "swim": 30,
-    "fly": 50
+    "walk": 30,
+    "fly": 50,
+    "swim": 30
   },
   "abilities": {
     "str": 22,
@@ -72,5 +73,35 @@
       "text": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 19 (2d12 + 6) slashing damage and the target must make a successful DC 17 Dexterity saving throw or be grappled by the herald of blood (escape DC 16). While grappled this way, the creature takes 39 (6d12) acid damage at the start of each of the herald's turns. The herald can have any number of creatures grappled this way."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +10, Con +9, Wis +7",
+  "senses": "darkvision 240 ft., passive Perception 17",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "piercing, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "A herald of blood can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. A herald of blood regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Move (1 Action)",
+      "text": "The herald of blood moves up to half its speed."
+    },
+    {
+      "name": "Call of Blood (2 Actions)",
+      "text": "Melee Weapon Attack. +10 to hit, reach 5 ft., all creatures in reach. Hit: 39 (6d12) necrotic damage and each target must make a successful DC 17 Constitution saving throw or gain 1 level of exhaustion."
+    },
+    {
+      "name": "Majesty of Ragnarok (3 Actions)",
+      "text": "The herald of blood emits a terrifying burst of eldritch power. All creatures within 100 feet and in direct line of sight of the herald take 32 (5d12) necrotic damage, gain 2 levels of exhaustion, and are permanently blinded. Targets that make a successful DC 15 Charisma saving throw are not blinded and gain only 1 level of exhaustion."
+    }
+  ]
 }

@@ -1,18 +1,18 @@
 {
   "id": "pruegelmunition",
   "type": "item",
-  "name": "Prügelmunition",
+  "name": "Walloping Ammunition",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "ammunition",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 25,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,11 +41,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Eine Kreatur, die von dieser Munition getroffen wird, muss einen SG-10 STR-Rettungswurf bestehen oder wird zu Boden geworfen.",
+  "text": "A creature hit by this ammunition must succeed on a DC 10 Strength saving throw or have the Prone condition.",
   "tags": [
-    "magisch",
-    "munition",
-    "stoßen",
-    "liegend"
+    "ammunition",
+    "consumable",
+    "save-str",
+    "magic",
+    "Collision",
+    "prone"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 318,
+  "aliases": [
+    "Prügelmunition"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "str",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "consumable",
+    "save-str"
   ]
 }

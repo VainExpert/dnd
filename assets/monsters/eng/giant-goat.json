@@ -1,5 +1,9 @@
 {
   "name": "Giant Goat",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 357,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,42 +16,49 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 19,
-    "formula": ""
+    "formula": "3d10 + 3"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40,
+    "climb": 30
+  },
   "abilities": {
     "str": 17,
-    "dex": 11,
+    "dex": 13,
     "con": 12,
     "int": 3,
     "wis": 12,
     "cha": 6
   },
-  "skills": {},
+  "skills": {
+    "Perception": 3
+  },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Charge",
-      "text": "If the goat moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
-    },
-    {
-      "name": "Sure-Footed",
-      "text": "The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Ram",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage. If the target is a Large or smaller creature and the goat moved 20+ feet straight toward it immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and has the Prone condition."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 5
+  },
+  "habitat": [
+    "Grassland",
+    "Hill",
+    "Mountain"
+  ]
 }

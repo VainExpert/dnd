@@ -1,5 +1,9 @@
 {
   "name": "Medusa",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 205,
   "size": "Medium",
   "type": {
     "type": "monstrosity",
@@ -12,14 +16,20 @@
   },
   "alignment": "lawful evil",
   "ac": 15,
+  "initiative": {
+    "bonus": 6,
+    "score": 16
+  },
   "hp": {
     "average": 127,
-    "formula": ""
+    "formula": "17d8 + 51"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
-    "dex": 15,
+    "dex": 17,
     "con": 16,
     "int": 12,
     "wis": 13,
@@ -27,44 +37,50 @@
   },
   "skills": {
     "Deception": 5,
-    "Insight": 4,
     "Perception": 4,
-    "Stealth": 5
+    "Stealth": 6
   },
   "languages": [
-    "Common"
+    "Common plus one other language"
   ],
+  "senses": "Darkvision 150 ft.; Passive Perception 14",
   "challenge": {
     "cr": "6",
+    "xp": 2300,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Petrifying Gaze",
-      "text": "When a creature that can see the medusa's eyes starts its turn within 30 ft. of the medusa, the medusa can force it to make a DC 14 Constitution saving throw if the medusa isn't incapacitated and can see the creature. If the saving throw fails by 5 or more, the creature is instantly petrified. Otherwise, a creature that fails the save begins to turn to stone and is restrained. The restrained creature must repeat the saving throw at the end of its next turn, becoming petrified on a failure or ending the effect on a success. The petrification lasts until the creature is freed by the greater restoration spell or other magic.\n\nUnless surprised, a creature can avert its eyes to avoid the saving throw at the start of its turn. If the creature does so, it can't see the medusa until the start of its next turn, when it can avert its eyes again. If the creature looks at the medusa in the meantime, it must immediately make the save.\n\nIf the medusa sees itself reflected on a polished surface within 30 ft. of it and in an area of bright light, the medusa is, due to its curse, affected by its own gaze."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The medusa makes either three melee attacks -  one with its snake hair and two with its shortsword - or two ranged attacks with its longbow."
+      "text": "The medusa makes two Claw attacks and one Snake Hair attack, or it makes three Poison Ray attacks."
+    },
+    {
+      "name": "Claw",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage."
     },
     {
       "name": "Snake Hair",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage plus 14 (4d6) poison damage."
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage plus 14 (4d6) Poison damage."
     },
     {
-      "name": "Shortsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
-    },
-    {
-      "name": "Longbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage plus 7 (2d6) poison damage."
+      "name": "Poison Ray",
+      "text": "Ranged Attack Roll: +5, range 150 ft. Hit: 11 (2d8 + 2) Poison damage."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "wis": 4
+  },
+  "bonus_actions": [
+    {
+      "name": "Petrifying Gaze (Recharge 5–6)",
+      "text": "Constitution Saving Throw: DC 13, each creature in a 30-foot Cone. If the medusa sees its reflection in the Cone, the medusa must make this save. Failure: The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Failure: The target has the Petrified condition instead of the Restrained condition."
+    }
+  ],
+  "habitat": [
+    "Desert"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

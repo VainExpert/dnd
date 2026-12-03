@@ -1,5 +1,9 @@
 {
   "name": "Green Slaad",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 286,
   "size": "Large",
   "type": {
     "type": "aberration",
@@ -7,85 +11,85 @@
       "large",
       "aberration",
       "cr8",
-      "monster-manual",
-      "shapechanger"
+      "monster-manual"
     ]
   },
   "alignment": "chaotic neutral",
   "ac": 16,
-  "hp": {
-    "average": 127,
-    "formula": ""
+  "initiative": {
+    "bonus": 5,
+    "score": 15
   },
-  "speed": {},
+  "hp": {
+    "average": 144,
+    "formula": "17d10 + 51"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
-    "str": 18,
+    "str": 16,
     "dex": 15,
     "con": 16,
     "int": 11,
     "wis": 8,
-    "cha": 12
+    "cha": 18
   },
   "skills": {
     "Arcana": 3,
     "Perception": 2
   },
   "languages": [
-    "Slaad",
-    "telepathy 60 ft."
+    "Common",
+    "Slaad; telepathy 60 ft."
   ],
+  "senses": "Blindsight 30 ft.; Darkvision 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "8",
+    "xp": 3900,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Shapechanger",
-      "text": "The slaad can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The slaad's innate spellcasting ability is Charisma (spell save DC 12). The slaad can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect magic, detect thoughts, mage hand</i>\n\n* 2/day each: <i>fear, invisibility </i>(self only)\n\n* 1/day: <i>fireball</i>"
-    },
-    {
       "name": "Magic Resistance",
-      "text": "The slaad has advantage on saving throws against spells and other magical effects"
+      "text": "The slaad has Advantage on saving throws against spells and other magical effects."
     },
     {
       "name": "Regeneration",
-      "text": "The slaad regains 10 hit points at the start of its turn if it has at least 1 hit point."
-    },
-    {
-      "name": "Variant: Control Gem",
-      "text": "Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being charmed while so controlled.\n\nCertain spells can be used to acquire the gem. If the slaad fails its saving throw against imprisonment, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A wish spell, if cast in the slaad's presence, can be worded to acquire the gem.\n\nA greater restoration spell cast on the slaad destroys the gem without harming the slaad.\n\nSomeone who is proficient in Wisdom (Medicine) can remove the gem from an incapacitated slaad. Each try requires 1 minute of uninterrupted work and a successful DC 20 Wisdom (Medicine) check. Each failed attempt deals 22 (4d10) psychic damage to the slaad."
+      "text": "The slaad regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The slaad makes three attacks: one with its bite and two with its claws or staff. Alternatively, it uses its Hurl Flame twice."
+      "text": "The slaad makes three Chaos Staff attacks."
     },
     {
-      "name": "Bite (Slaad Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage."
+      "name": "Chaos Staff",
+      "text": "Melee or Ranged Attack Roll: +7, reach 10 ft. or range 60 ft. Hit: 8 (1d8 + 4) Force damage. Until the start of the slaad's next turn, the target has a condition determined by rolling 1d4: on a 1, Charmed; on a 2, Frightened; on a 3, Poisoned; or on a 4, Incapacitated."
     },
     {
-      "name": "Claw (Slaad Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage."
-    },
-    {
-      "name": "Staff",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
-    },
-    {
-      "name": "Hurl Flame",
-      "type": "special",
-      "text": "Ranged Spell Attack: +4 to hit, range 60 ft., one target. Hit: 10 (3d6) fire damage. The fire ignites flammable objects that aren 't being worn or carried."
+      "name": "Spellcasting",
+      "text": "The slaad casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14, +6 to hit with spell attacks):\n\nAt Will: Detect Magic, Detect Thoughts, Mage Hand\n\n1/Day Each: Fireball, Invisibility (self only)"
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "thunder"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Shape-Shift",
+      "text": "The slaad shape-shifts into a Small or Medium Humanoid, or it returns to its true form. Other than its size, its game statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed."
+    }
+  ],
+  "habitat": [
+    "Planar, Limbo"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

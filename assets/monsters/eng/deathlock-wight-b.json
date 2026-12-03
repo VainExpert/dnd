@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 37,
-    "formula": ""
+    "formula": "5d8 + 15"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 14,
@@ -47,6 +49,35 @@
       "text": "While in sunlight, the wight has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The wight attacks twice with Grave Bolt."
+    },
+    {
+      "name": "Grave Bolt",
+      "type": "special",
+      "text": "Ranged Spell Attack: +5 to hit, range 120 ft., one target. Hit: 7 (1d8 + 3) necrotic damage."
+    },
+    {
+      "name": "Life Drain",
+      "type": "special",
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 9 (2d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.\n\nA humanoid slain by this attack rises 24 hours later as a zombie under the wight's control, unless the humanoid is restored to life or its body is destroyed. The wight can have no more than twelve zombies under its control at one time."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 129,
+  "ac_note": "15 with mage armor",
+  "saving_throws": "Wis +4",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

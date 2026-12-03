@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 123,
-    "formula": ""
+    "formula": "19d8 + 38"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 13,
     "dex": 18,
@@ -49,6 +51,34 @@
       "text": "For every 5 feet the myrmidon moves in 1 foot or more of water, it takes 2 (1d4) cold damage."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The myrmidon makes three scimitar attacks."
+    },
+    {
+      "name": "Scimitar",
+      "type": "special",
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage."
+    },
+    {
+      "name": "Fiery Strikes (Recharge 6)",
+      "type": "special",
+      "text": "The myrmidon uses Multiattack. Each attack that hits deals an extra 5 (1d10) fire damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 203,
+  "ac_note": "plate",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "paralyzed, petrified, poisoned, prone"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

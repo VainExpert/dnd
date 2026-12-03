@@ -1,6 +1,6 @@
 {
   "name": "Apophisis",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "out-of-the-box-5e"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 13,
   "hp": {
     "average": 82,
-    "formula": ""
+    "formula": "11d8 + 33"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 16,
@@ -36,42 +38,52 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Apophisis ist eine Zauberin der 5. Stufe.\nIhre Zauberfertigkeit ist Charisma (ZauberrettungswurfDC\n14, +6 auf Treffer bei Zauberangriffen). Apophisis hat die\nfolgenden Zauber der Zauberin vorbereitet:\n\n* Cantrips (beliebig oft): E Froststrahl, Kühle Berührung, Magische Hand, TaschenspielertrickE \n\n* 1. Stufe (4 Plätze): Person bezaubern, Magie entdecken, Magierrüstung, Schild\n\n* 2. Stufe (3 Plätze): Dunkelheit, Suggestion\n\n* 3. Stufe (2 Plätze): Zauberabwehr, Fliegen"
+      "name": "Spellcasting",
+      "text": "Apophisis is a 5th-level spellcaster.\nHer spellcasting ability is Charisma (spell save DC\n14, +6 to hit with spell attacks). Apophisis has the\nfollowing sorcerer spells prepared:\n\n* Cantrips (at will): <i>ray of frost, chill touch, mage hand, prestidigitation</i>\n\n* 1st level (4 slots): <i>charm person, detect magic, mage armor, shield</i>\n\n* 2nd level (3 slots): <i>darkness, suggestion</i>\n\n* 3rd level (2 slots): <i>counterspell, fly</i>"
     },
     {
       "name": "Regeneration",
-      "text": "Apophisis erhält zu Beginn ihres Zuges 10 Trefferpunkte zurück,\nsofern sie mindestens 1 Trefferpunkt hat und\nsich weder im Sonnenlicht noch in fließendem Wasser befindet. Wenn Apophisis\nStrahlungsschaden oder Schaden durch Weihwasser erleidet,\nwirkt diese Eigenschaft zu Beginn von Apophisis’ nächstem Zug nicht."
+      "text": "Apophisis regains 10 hit points at the\nstart of her turn if she has at least 1 hit point and\nisn’t in sunlight or running water. If Apophisis takes\nradiant damage or damage from holy water, this trait\ndoesn’t function at the start of Apophisis’ next turn."
     },
     {
-      "name": "Spinnenklettern",
-      "text": "Apophisis kann schwierige Oberflächen erklimmen,\nauch kopfüber an Decken, ohne\ndazu eine Fertigkeitsprobe ablegen zu müssen."
+      "name": "Spider Climb",
+      "text": "Apophisis can climb difficult surfaces,\nincluding upside down on ceilings, without\nneeding to make an ability check."
     },
     {
-      "name": "Schwächen von Vampiren",
-      "text": "Apophisis hat folgende\nSchwächen:\n* **Zutrittsverbot.** Apophisis kann eine Behausung nicht betreten,\nohne von einem der Bewohner dazu eingeladen worden zu sein.\n* **Verletzbar durch fließendes Wasser.** Apophisis erleidet 20 Säureschaden,\nwenn sie ihren Zug in fließendem Wasser beendet.\n* **Pfahl ins Herz.** Apophisis wird vernichtet, wenn eine\ndurchdringende Waffe aus Holz in ihr\nHerz getrieben wird, während sie an ihrem Ruheplatz handlungsunfähig ist.\n* **Überempfindlichkeit gegenüber Sonnenlicht.** Apophisis erleidet 20 Strahlungsschaden,\nwenn sie ihren Zug im Sonnenlicht beginnt.\nIm Sonnenlicht hat sie Nachteil bei Angriffswürfen\nund Fertigkeitsproben."
+      "name": "Vampire Weaknesses",
+      "text": "Apophisis has the following\nflaws:\n* **Forbiddance.** Apophisis can’t enter a residence\nwithout an invitation from one of the occupants.\n* **Harmed by Running Water.** Apophisis takes 20 acid\ndamage when she ends her turn in running water.\n* **Stake to the Heart.** Apophisis is destroyed if a\npiercing weapon made of wood is driven into her\nheart while she is incapacitated in her resting place.\n* **Sunlight Hypersensitivity.** Apophisis takes 20 radiant\ndamage when she starts her turn in sunlight.\nWhile in sunlight, she has disadvantage on attack\nrolls and ability checks."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Apophisis führt zwei Angriffe aus, einen\nmit ihrem Biss und einen mit ihren Klauen."
+      "text": "Apophisis makes two attacks, one\nwith her bite and one with her claws."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffen, Reichweite 1,5 m.,\neine Kreatur. Treffer: 8 (2d4 + 3) Schnittschaden. Anstatt\nSchaden zu verursachen, kann Apophisis das\nZiel festhalten (Befreiung DC 13)."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft.,\none creature. Hit: 8 (2d4 + 3) slashing damage. Instead\nof dealing damage, Apophisis can grapple the\ntarget (escape DC 13)."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 zum Treffen, Reichweite 1,5 m., eine\nwillige Kreatur oder eine Kreatur, die von\nApophisis im Schwitzkasten gehalten, handlungsunfähig oder gefesselt ist. Treffer: 6 (1d6 +\n3) Durchbohrungsschaden plus 7 (2d6) nekrotischer Schaden. Die\nmaximalen Trefferpunkte des Ziels werden um einen Wert\nverringert, der dem erlittenen nekrotischen Schaden entspricht, und Apophisis\nerhält Trefferpunkte in Höhe dieses Wertes zurück. Die Verringerung\ndauert an, bis das Ziel eine lange Ruhepause beendet hat. Das Ziel\nstirbt, wenn dieser Effekt seine maximalen Trefferpunkte auf 0 reduziert."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\nwilling creature, or a creature that is grappled by\nApophisis, incapacitated, or restrained. Hit: 6 (1d6 +\n3) piercing damage plus 7 (2d6) necrotic damage. The\ntarget’s hit point maximum is reduced by an amount\nequal to the necrotic damage taken, and Apophisis\nregains hit points equal to that amount. The reduction\nlasts until the target finishes a long rest. The target\ndies if this effect reduces its hit point maximum to 0."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "16 with <i>Mage Armor</i>",
+  "saving_throws": "Dex +6, Wis +5",
+  "senses": "Darkvision 60 ft., passive Perception 13",
+  "damage_resistances": [
+    "Necrotic; Bludgeoning, Piercing, And Slashing From Nonmagical Attacks"
+  ],
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), Apophisis\ntakes a lair action to cause one of the following effects:\n* Apophisis creates fog as though she had cast the\n<i>fog cloud</i> spell. The fog lasts until initiative count\n20 on the next round.\n* The barge lets out a long low gong sound. All\ncreatures within 100 feet who can hear that are\nnot undead must make a DC 13 Constitution saving\nthrow, taking 10 (3d6) necrotic damage on a failed\nsave and half as much damage on a successful one.",
+  "regional_effects_intro": "The region surrounding Apophisis’ barge is warped\nby her unnatural presence, creating any of the following\neffects:\n* There’s a noticeable increase in the populations of\nbats, rats, and wolves in the region.\n* Plants wilt within 500 feet of the boat. This effect\nlasts for the next 24 hours.\n* Shadows cast within 500 feet of the lair seem abnormally\ngaunt and sometimes move and flit about\nas though alive.\n* A creeping fog clings to the ground and water\nwithin 500 feet of Apophisis’s lair. The fog occasionally\ntakes eerie forms, such as grasping claws\nand writhing serpents.\n* Anyone traversing the water within 500 feet of\nher lair feels things pull and snag on their watercraft,\ngarments, and feet while they are in or near\nthe water. While this does not impede their movement,\nit is disconcerting\n\nIf Apophisis is destroyed, these effects end after 2d6\ndays.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/apophisis"
 }

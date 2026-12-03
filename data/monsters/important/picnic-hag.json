@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 95,
-    "formula": ""
+    "formula": "10d8 + 50"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 21,
     "dex": 12,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [],
   "actions": [
@@ -47,12 +50,80 @@
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft.,\none target. Hit: 15 (3d6 + 5) slashing damage."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft.,\none target. Hit: 15 (3d6 + 5) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "3d6+5",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Unhinge Jaw",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit,\nreach 5 ft., one target. Hit: 15 (3d6 + 5) piercing\ndamage, and the target is grappled (escape DC 15).\nUntil the grapple ends, the target is restrained, and\nthe hag can’t bite another target.\n\n***Swallow.** The hag makes a jaw attack against a Medium\nor smaller target it is grappling. If the attack\nhits, the target is swallowed, and the grapple ends.\nThe swallowed target is blinded and restrained,\nit has total cover against attacks and other effects\noutside the hag, and it takes 10 (4d4) acid damage\nat the start of each of the hag’s turns.\n\nThe hag can have only one target swallowed at\na time. If the hag takes 20 damage or more on a\nsingle turn from a creature inside it, the hag must\nsucceed on a DC 20 Constitution saving throw at\nthe end of that turn or regurgitate the creature,\nwhich falls prone in a space within 10 feet of the\nhag. If the hag dies, a swallowed creature is no longer\nrestrained by it and can escape from the corpse\nusing 5 feet of movement, exiting prone."
+      "text": "Melee Weapon Attack: +8 to hit,\nreach 5 ft., one target. Hit: 15 (3d6 + 5) piercing\ndamage, and the target is grappled (escape DC 15).\nUntil the grapple ends, the target is restrained, and\nthe hag can’t bite another target.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d6+5",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Swallow",
+      "type": "special",
+      "text": "The hag makes a jaw attack against a Medium\nor smaller target it is grappling. If the attack\nhits, the target is swallowed, and the grapple ends.\nThe swallowed target is blinded and restrained,\nit has total cover against attacks and other effects\noutside the hag, and it takes 10 (4d4) acid damage\nat the start of each of the hag’s turns.\n\nThe hag can have only one target swallowed at\na time. If the hag takes 20 damage or more on a\nsingle turn from a creature inside it, the hag must\nsucceed on a DC 20 Constitution saving throw at\nthe end of that turn or regurgitate the creature,\nwhich falls prone in a space within 10 feet of the\nhag. If the hag dies, a swallowed creature is no longer\nrestrained by it and can escape from the corpse\nusing 5 feet of movement, exiting prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 20,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "4d4",
+          "average": 10,
+          "inferred_from_text": true
+        },
+        {
+          "type": "varies",
+          "amount": 20,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "You Are What You Eat",
@@ -60,5 +131,41 @@
       "text": "If the hag has swallowed\na creature, it can use one of that creature’s actions\nas if it were that creature. The hag’s physical form\nmutates to reflect its stomach’s contents."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +8",
+  "senses": "darkvision 60 ft., Passive Perception 15",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "Bludgeoning, Piercing And Slashing From Nonmagical Attacks"
+  ],
+  "reactions": [
+    {
+      "name": "Belch",
+      "text": "When a creature damages the hag, she can\nchoose to belch noxious gas. Each creature in a\n15-foot cone originating from the hag must make\na DC 15 Constitution saving throw, taking 10 (3d6)\npoison damage on a failed save or half as much\ndamage on a successful one. If the hag has swallowed\na creature she can choose to eject the creature\nas part of her belch, depositing it prone within\n10 feet of her.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ]
 }

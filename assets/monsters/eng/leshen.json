@@ -14,9 +14,11 @@
   "ac": 19,
   "hp": {
     "average": 172,
-    "formula": ""
+    "formula": "15d10 + 90"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 26,
     "dex": 9,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -73,5 +76,20 @@
       "text": "The leshen targets up to two creatures within 60 ft. from it. The targets must make a DC 17 Dexterity save or take 26 (4d8+8) bludgeoning damage and become grappled (Escape DC 17). The target is restrained as long as the grapple remains. If the target ends their turn in the roots, they take an additional 26 (4d8+8) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +12, Con +10, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks from non-silvered weapons"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ]
 }

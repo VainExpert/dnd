@@ -1,6 +1,6 @@
 {
-  "name": "Bärenkönig",
-  "size": "Mittelgroß",
+  "name": "Bear King",
+  "size": "Medium",
   "type": {
     "type": "fey",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 18,
   "hp": {
     "average": 133,
-    "formula": ""
+    "formula": "14d8 + 70"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 10,
@@ -43,56 +45,220 @@
   },
   "traits": [
     {
-      "name": "Alternative Form",
-      "text": "Als Bonusaktion kann der Bärenkönig die Gestalt eines zotteligen Grizzlybären oder einer Mischform aus seiner humanoiden Gestalt und seiner Bärengestalt annehmen. In dieser alternativen Gestalt vergrößert sich der Bärenkönig auf die Größe „Groß“ und kann Biss- und Klauenangriffe ausführen. Er bleibt in dieser Gestalt, bis er als Bonusaktion wieder seine menschliche Gestalt annimmt oder bewusstlos wird oder stirbt."
+      "name": "Alternate Form",
+      "text": "As a bonus action, the Bear King can assume the form of a shaggy grizzly bear, or a hybrid of his humanoid and bear forms. In alternate form the Bear King's size increases to Large, and he can make bite and claw attacks. He remains in this form until he returns to human form as a bonus action or he falls unconscious or dies."
     },
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Der Bärenkönig hat einen Vorteil bei Wahrnehmungsproben (Weisheit), die auf dem Geruchssinn beruhen."
+      "name": "Keen Smell",
+      "text": "The Bear King has advantage on Perception (Wisdom) checks that rely on smell."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Bärenkönig einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/day)",
+      "text": "If the Bear King fails a saving throw, he can choose to succeed instead."
     },
     {
-      "name": "Regeneration (nur in der alternativen Form)",
-      "text": "Der Bärenkönig erhält zu Beginn seines Zuges 10 Trefferpunkte zurück, sofern er mindestens 1 Trefferpunkt hat."
+      "name": "Regeneration (Alternate Form only)",
+      "text": "The Bear King regains 10 hit points at the start of his turn if he has at least 1 hit point."
     },
     {
-      "name": "Die Höhle des Bärenkönigs",
-      "text": "Bei einer Initiativwert von 20 (bei Gleichstand verliert er) führt der Bärenkönig eine „Höhlenaktion“ durch, um einen der folgenden Effekte auszulösen; der Bärenkönig kann denselben Effekt nicht in zwei aufeinanderfolgenden Runden anwenden:\n\n- Der Bärenkönig beschwört auf magische Weise einen Schwarm von acht Riesenbienen (Werte wie bei Riesenwespen verwenden), um seine Höhle zu verteidigen. Die Bienen handeln sofort und in den20 infolgenden Runden entsprechend ihrer Initiativwert. Die Bienen bleiben so lange bestehen, bis sie getötet werden oder bis der Bärenkönig sie als Aktion entlässt. Der Bärenkönig kann diese Aktion erneut nutzen, es können jedoch nicht mehr als acht Riesenbienen gleichzeitig anwesend sein.\n\n- Der Bärenkönig wählt eine Kreatur innerhalb der Höhle als Ziel, die er sehen kann. Die Kreatur muss einenDC 15  Konstitutionsrettungswurf bestehen oder wird magisch in einen Braunbären verwandelt, als ob durch einen Polymorph-Zauber. Zu Beginn seines Zuges wiederholt eine verwandelte Kreatur den Rettungswurf. Bei einem Fehlschlag muss die Kreatur ihre Aktion nutzen, um einen der Gegner des Bärenkönigs anzugreifen. Bei Erfolg endet der Effekt und die Kreatur kehrt zu ihrer normalen Gestalt zurück. Der Effekt hält an, bis die Kreatur den Rettungswurf besteht oder bis der Bärenkönig diese Höhlenaktion erneut einsetzt.\n\n- Der Bärenkönig lässt den Boden in einem Umkreis von 20 Fuß beben und zittern. Alle Kreaturen im betroffenen Bereich müssen einenDC 15  Stärke-Rettungswurf bestehen oder erleiden 7 (2d6) Bludgeoning-Schaden und fallen zu Boden. Der Boden bebt weiter bis zur Initiativzahl 50 cm der folgenden Runde; während dieser Zeit gilt der Bereich als schwieriges Gelände."
+      "name": "Bear King's Lair",
+      "text": "On initiative count 20 (losing initiative ties), the Bear King takes a lair action to cause one of the following effects; the Bear King can't use the same effect two rounds in a row:\n\n- The Bear King magically conjures up a swarm of eight giant bees (use giant wasp statistics) to defend his lair. The bees act immediately, and on initiative count 20 in subsequent rounds. The bees remain until they're killed or until the Bear King dismisses them as an action. The Bear King can use this action again, but no more than eight giant bees can be present at a time.\n\n- The Bear King targets a creature within the lair that he can see. The creature must succeed on a DC 15 Constitution saving throw or be magically transformed into a brown bear as if by a polymorph spell. At the beginning of its turn, a transformed creature repeats the saving throw. If it fails, the creature must use its action to attack one of the Bear King's foes. If it succeeds, the effect ends and the creature returns to its normal form. The effect lasts until the creature succeeds on the saving throw or until the Bear King uses this lair action again.\n\n- The Bear King causes the ground in a 20-foot radius to tremble and shake. Any creatures in the affected area must succeed on a DC 15 Strength saving throw or suffer 7 (2d6) bludgeoning damage and fall prone. The ground continues to tremble until initiative count 20 on the following round, during which time the area is difficult terrain.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 15,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Regionale Auswirkungen",
-      "text": "Die Region um den Gloaming Crag ist durch die Magie des Bärenkönigs verzerrt, was einen oder mehrere der folgenden Effekte hervorruft:\n\n- Im Umkreis10 milesvon  um die Höhle des Bärenkönigs haben Kreaturen einen Nachteil bei Rettungswürfen, mit denen sie versuchen, sich nicht bei einem Bärenmenschen mit Lykanthropie anzustecken.\n\n- Bienen im Umkreis10 milesvon  um die Höhle des Bärenkönigs sind leicht reizbar und greifen schnell an. Insektenschwärme (Bienen oder Hornissen) sind in der Gegend weit verbreitet, neigen jedoch dazu, Einheimische zu ignorieren.\n\n- Innerhalb5 milesvon  um die Höhle des Bärenkönigs herrschen starke Emotionen. Streitigkeiten eskalieren schnell zu Handgreiflichkeiten, und gesellige Zusammenkünfte werden leicht zu ausgelassenen Zechgelagen oder sogar Schlägereien.\n\nWenn der Bärenkönig stirbt, normalisieren sich die Verhältnisse in der Umgebung der Höhle im Laufe von1d6  Tagen wieder."
+      "name": "Regional Effects",
+      "text": "The region surrounding Gloaming Crag is warped by the Bear King's magic, which creates one or more of the following effects:\n\n- Within 10 miles of the Bear King's lair, creatures have disadvantage on saving throws made to avoid contracting lycanthropy from a werebear.\n\n- Bees within 10 miles of the Bear King's lair are easily agitated quick to attack. Insect swarms (bees or hornets) are common in the area, but they tend to ignore locals.\n\n- Emotions within 5 miles of the Bear King's lair run high. Arguments quickly descend into physical scuffles and enjoyable get-togethers are likely to become raucous carousing or even brawls.\n\nIf the Bear King dies, conditions in the area surrounding the lair return to normal over the course of 1d6 days."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Bärenkönig führt zwei Fernkampfangriffe oder zwei Nahkampfangriffe aus. In seiner Hybrid- oder Grizzlybärenform kann er zudem einen zusätzlichen Bissangriff ausführen."
+      "text": "The bear king makes two ranged attacks or two melee attacks. In hybrid or grizzly bear form he can also make one additional bite attack."
     },
     {
-      "name": "Biss (nur Grizzly oder Hybridform)",
+      "name": "Bite (Grizzly or Hybrid Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 10 (1d10 + 5) Durchbohrungsschaden. Eine Zielkreatur, die kein Konstrukt oder Untoter ist, muss zu Beginn jedes ihrer Züge einen erfolgreichenDC 17  Konstitutionsrettungswurf bestehen oder verliert 10 (3d6) Trefferpunkte durch Blutverlust. Jedes Mal, wenn der Bärenkönig die verwundete Kreatur mit diesem Angriff trifft, erhöht sich der Trefferpunktverlust um 10 (3d6). Eine Kreatur kann eine Aktion aufwenden, um die Blutung bei sich selbst oder einem benachbarten Verbündeten durch einen erfolgreichenDC 12  Weisheits- (Medizin-)Wurf zu stillen. Die Blutung hört auch auf, wenn die Kreatur magische Heilung erhält."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 10 (1d10 + 5) piercing damage. A target creature other than a construct or undead must make a successful DC 17 Constitution saving throw at the start of each of its turns or lose 10 (3d6) hit points from blood loss. Each time the Bear King hits the wounded creature with this attack, the hit point loss increases by 10 (3d6). A creature can take an action to staunch the bleeding on itself or an adjacent ally with a successful DC 12 Wisdom (Medicine) check. The bleeding also stops if the creature receives any magical healing.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "ability": "wis",
+          "skill": "medicine",
+          "dc": 12,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d10+5",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Klauen (nur bei Grizzly- oder Hybridform)",
+      "name": "Claws (Grizzly or Hybrid Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 12 (2d6 + 5) Schnittschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Maul (nur in menschlicher oder hybrider Gestalt)",
+      "name": "Maul (Human or Hybrid Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 12 (2d6 + 5) Bludgeoning-Schaden. Eine Kreatur, die im selben Zug von zwei Angriffen mit dem Streitkolben getroffen wird, muss einenDC 17Stärke-Rettungswurf bestehen oder fällt zu Boden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage. A creature hit by two maul attacks in the same turn must succeed on a DC 17 Strength saving throw or fall prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 17,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+5",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Speer (nur in menschlicher Gestalt)",
+      "name": "Javelin (Human Form Only)",
       "type": "special",
-      "text": "Fernkampfangriff: +9 zum Treffen, Reichweite30/60  Fuß, ein Ziel. Treffer: 8 (1d6 + 5) Durchschlagschaden."
+      "text": "Ranged Weapon Attack: +9 to hit, range 30/60 ft., one target. Hit: 8 (1d6 + 5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+5",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +9, Dex +4, Wis +7",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "poison; bludgeoning, slashing, and piercing from nonmagical weapons that aren't made of cold iron"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold"
+  ],
+  "legendary_actions": [
+    {
+      "name": "The Bear King can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The Bear King regains spent legendary actions at the start of his turn."
+    },
+    {
+      "name": "Melee Attack",
+      "text": "The Bear King makes a claw or maul attack."
+    },
+    {
+      "name": "Honey Toss",
+      "text": "The Bear King reaches into the jar he carries at his side and hurls a glob of honey at a target within 30 feet as a ranged weapon attack (+9 to hit). If the attack hits, the creature is restrained (escape DC 17).",
+      "rolls": [
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Frightful Roar (2 actions)",
+      "text": "The Bear King lets out a bloodcurdling roar. All creatures within 90 feet who can hear the Bear King must succeed on a DC 15 Wisdom saving throw or be frightened for 1 minute. A creature that makes its save, or who the effect ends for, is immune to the Frightful Roar for 24 hours. The bear king's allies are unaffected.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bear-king",
+  "aliases": [
+    "Bärenkönig"
+  ]
 }

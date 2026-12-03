@@ -1,5 +1,9 @@
 {
   "name": "Dryad",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 107,
   "size": "Medium",
   "type": {
     "type": "fey",
@@ -11,12 +15,18 @@
     ]
   },
   "alignment": "neutral",
-  "ac": 11,
+  "ac": 16,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "5d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 12,
@@ -33,6 +43,7 @@
     "Elvish",
     "Sylvan"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -40,33 +51,42 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The dryad's innate spellcasting ability is Charisma (spell save DC 14). The dryad can innately cast the following spells, requiring no material components:\n\n* At will: <i>druidcraft</i>\n\n* 3/day each: <i>entangle, goodberry</i>\n\n* 1/day each: <i>barkskin, pass without trace, shillelagh</i>"
-    },
-    {
       "name": "Magic Resistance",
-      "text": "The dryad has advantage on saving throws against spells and other magical effects."
+      "text": "The dryad has Advantage on saving throws against spells and other magical effects."
     },
     {
       "name": "Speak with Beasts and Plants",
-      "text": "The dryad can communicate with beasts and plants as if they shared a language."
-    },
-    {
-      "name": "Tree Stride",
-      "text": "Once on her turn, the dryad can use 10 ft. of her movement to step magically into one living tree within her reach and emerge from a second living tree within 60 ft. of the first tree, appearing in an unoccupied space within 5 ft. of the second tree. Both trees must be large or bigger."
+      "text": "The dryad can communicate with Beasts and Plants as if they shared a language."
     }
   ],
   "actions": [
     {
-      "name": "Club",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit (+6 to hit with shillelagh), reach 5 ft., one target. Hit: 2 (1 d4) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage with shillelagh."
+      "name": "Multiattack",
+      "text": "The dryad makes one Vine Lash or Thorn Burst attack, and it can use Spellcasting to cast Charm Monster."
     },
     {
-      "name": "Fey Charm",
-      "type": "special",
-      "text": "The dryad targets one humanoid or beast that she can see within 30 feet of her. If the target can see the dryad, it must succeed on a DC 14 Wisdom saving throw or be magically charmed. The charmed creature regards the dryad as a trusted friend to be heeded and protected. Although the target isn't under the dryad's control, it takes the dryad's requests or actions in the most favorable way it can.\n\nEach time the dryad or its allies do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until the dryad dies, is on a different plane of existence from the target, or ends the effect as a bonus action. If a target's saving throw is successful, the target is immune to the dryad's Fey Charm for the next 24 hours.\n\nThe dryad can have no more than one humanoid and up to three beasts charmed at a time."
+      "name": "Vine Lash",
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 8 (1d8 + 4) Slashing damage."
+    },
+    {
+      "name": "Thorn Burst",
+      "text": "Ranged Attack Roll: +6, range 60 ft. Hit: 7 (1d6 + 4) Piercing damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The dryad casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14):\n\nAt Will: Animal Friendship, Charm Monster (lasts 24 hours; ends early if the dryad casts the spell again), Druidcraft\n\n1/Day Each: Entangle, Pass without Trace"
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Tree Stride",
+      "text": "If within 5 feet of a Large or bigger tree, the dryad teleports to an unoccupied space within 5 feet of a second Large or bigger tree that is within 60 feet of the previous tree."
+    }
+  ],
+  "habitat": [
+    "Forest"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

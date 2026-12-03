@@ -1,26 +1,36 @@
 {
   "name": "Goblin",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 142,
   "size": "Small",
   "type": {
-    "type": "humanoid",
+    "type": "fey",
     "tags": [
       "small",
-      "humanoid",
+      "fey",
       "cr1/4",
       "monster-manual",
       "goblinoid"
     ]
   },
-  "alignment": "neutral evil",
+  "alignment": "chaotic neutral",
   "ac": 15,
-  "hp": {
-    "average": 7,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 10,
+    "formula": "3d6"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
-    "dex": 14,
+    "dex": 15,
     "con": 10,
     "int": 10,
     "wis": 8,
@@ -33,28 +43,99 @@
     "Common",
     "Goblin"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Nimble Escape",
-      "text": "The goblin can take the Disengage or Hide action as a bonus action on each of its turns."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Scimitar",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage, plus 2 (1d4) Slashing damage if the attack roll had Advantage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shortbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "text": "Ranged Attack Roll: +4, range 80/320 ft. Hit: 5 (1d6 + 2) Piercing damage, plus 2 (1d4) Piercing damage if the attack roll had Advantage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Goblin Warrior",
+  "bonus_actions": [
+    {
+      "name": "Nimble Escape",
+      "text": "The goblin takes the Disengage or Hide action."
+    }
+  ],
+  "gear": [
+    "Leather Armor",
+    "Scimitar",
+    "Shield",
+    "Shortbow"
+  ],
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Planar, Acheron",
+    "Planar, Feywild",
+    "Underdark"
+  ],
+  "treasure": [
+    "Implements",
+    "Individual"
+  ],
+  "aliases": [
+    "Goblin Warrior"
+  ]
 }

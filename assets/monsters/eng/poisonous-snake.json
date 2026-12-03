@@ -1,5 +1,9 @@
 {
   "name": "Poisonous Snake",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 372,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -11,17 +15,22 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 13,
+  "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 2,
-    "formula": ""
+    "average": 5,
+    "formula": "2d4"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
     "str": 2,
-    "dex": 16,
+    "dex": 15,
     "con": 11,
     "int": 1,
     "wis": 10,
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 10 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,9 +48,16 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 1 piercing damage, and the target must make a DC 10 Constitution saving throw, taking 5 (2d4) poison damage on a failed save, or half as much damage on a successful one."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage plus 3 (1d6) Poison damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Venomous Snake",
+  "habitat": [
+    "Coastal",
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Swamp"
+  ]
 }

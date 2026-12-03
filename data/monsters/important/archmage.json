@@ -1,23 +1,34 @@
 {
   "name": "Archmage",
-  "size": "Mittelgroß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 199,
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr12",
       "monster-manual",
-      "any race"
+      "wizard"
     ]
   },
-  "alignment": "any alignment",
-  "ac": 12,
-  "hp": {
-    "average": 99,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 17,
+  "initiative": {
+    "bonus": 6,
+    "score": 16
   },
-  "speed": {},
+  "hp": {
+    "average": 170,
+    "formula": "31d8 + 31"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -28,31 +39,98 @@
   },
   "skills": {
     "Arcana": 13,
-    "History": 13
+    "History": 9,
+    "Perception": 6
   },
   "languages": [
-    "any six languages"
+    "Common plus five other languages"
   ],
+  "senses": "Passive Perception 16",
   "challenge": {
     "cr": "12",
+    "xp": 8400,
     "proficiency_bonus": 4
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der Erzmagier hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
-    },
-    {
-      "name": "Zaubersprechen",
-      "text": "Der Erzmagier ist ein Zauberwirker der Stufe 18. Seine Zauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 17, +9 auf Treffer bei Zauberangriffen). Der Erzmagier kann „Selbsttäuschung“ und „Unsichtbarkeit“ nach Belieben wirken und hat die folgenden Zauber vorbereitet:\n\n* Cantrips (nach Belieben): Feuerblitz, Licht, Magische Hand, Taschenspielertrick, Schockgriff\n\n* 1. Stufe (4 Plätze): Magie entdecken, Identifizieren, Magierrüstung*, Magischer Geschoss\n\n* 2. Stufe (3 Plätze): Gedanken lesen, Spiegelbild, Nebelschritt\n\n* 3. Stufe (3 Plätze): Zauberabwehr, Fliegen, Blitzschlag\n\n* 4. Stufe (3 Plätze): Verbannung, Feuerschild, Steinhaut*\n\n* 5. Stufe (3 Plätze): Kältekegel, Hellsehen, Kraftwand\n\n* 6. Stufe (1 Platz): Kugel der Unverwundbarkeit\n\n* 7. Stufe (1 Platz): Teleportation\n\n* 8. Stufe (1 Platz): Geistige Leere*\n\n* 9. Stufe (1 Platz): Zeitstillstand\n\n*Der Erzmagier wirkt diese Zauber vor dem Kampf auf sich selbst."
+      "name": "Magic Resistance",
+      "text": "The archmage has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Dolch",
-      "type": "special",
-      "text": "Nahkampf- oder Fernkampfwaffenangriff: +6 auf den Trefferwurf, Reichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 4 (1d4 + 2) Durchdringungsschaden."
+      "name": "Multiattack",
+      "text": "The archmage makes four Arcane Burst attacks."
+    },
+    {
+      "name": "Arcane Burst",
+      "text": "Melee or Ranged Attack Roll: +9, reach 5 ft. or range 150 ft. Hit: 27 (4d10 + 5) Force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "4d10+5",
+          "average": 27,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The archmage casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 17):\n\nAt Will: Detect Magic, Detect Thoughts, Disguise Self, Invisibility, Light, Mage Armor (included in AC), Mage Hand, Prestidigitation\n\n2/Day Each: Fly, Lightning Bolt (level 7 version)\n\n1/Day Each: Cone of Cold (level 9 version), Mind Blank (cast before combat), Scrying, Teleport",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 17,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "saving_throws": {
+    "int": 9,
+    "wis": 6
+  },
+  "damage_immunities": [
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed (with Mind Blank)"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Misty Step (3/Day)",
+      "text": "The mage casts Misty Step, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Protective Magic (3/Day)",
+      "text": "The archmage casts Counterspell or Shield in response to the spell's trigger, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "gear": [
+    "Wand"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Arcana",
+    "Individual"
+  ]
 }

@@ -1,16 +1,54 @@
 {
   "id": "ruestung-von-agathys",
-  "name": "Rüstung von Agathys",
+  "name": "Armor of Agathys",
   "level": 1,
-  "school": "Bannzauber",
-  "casting_time": "1 Bonus Aktion",
-  "range": "Selbst",
-  "components": "V, G, M (Splitter aus blauem Glas)",
-  "duration": "1 h",
+  "school": "Abjuration",
+  "casting_time": "1 Bonus Action",
+  "range": "Self",
+  "components": "V, S, M (a shard of blue glass)",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Hexenmeister"
+    "Warlock"
   ],
-  "text": "Magischer Frost umhüllt dich: Du erhältst 5 temporäre TP.\nSolange du noch temporäre TP durch diesen Zauber hast, erleidet jede Kreatur, die dich mit einem Nahkampf-Angriffswurf trifft, 5 Kälteschaden.\nDer Zauber endet vorzeitig, wenn du keine temporären TP mehr hast.\n\nAuf höheren Level gewirkt: Temporäre TP und Kälteschaden steigen je um 5 pro Level."
+  "text": "Protective magical frost surrounds you. You gain 5 Temporary Hit Points. If a creature hits you with a melee attack roll before the spell ends, the creature takes 5 Cold damage. The spell ends early if you have no Temporary Hit Points.\n\nUsing a Higher-Level Spell Slot. The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 243,
+  "aliases": [
+    "Rüstung von Agathys"
+  ],
+  "damage": [
+    {
+      "type": "cold",
+      "amount": 5,
+      "text": "If a creature hits you with a melee attack roll before the spell ends, the creature takes 5 Cold damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "damage",
+    "damage-cold",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "damage",
+    "damage-cold",
+    "scaling"
+  ]
 }

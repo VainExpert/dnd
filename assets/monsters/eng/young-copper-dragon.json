@@ -1,5 +1,9 @@
 {
   "name": "Young Copper Dragon",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 78,
   "size": "Large",
   "type": {
     "type": "dragon",
@@ -7,16 +11,22 @@
       "large",
       "dragon",
       "cr7",
-      "monster-manual"
+      "monster-manual",
+      "metallic"
     ]
   },
   "alignment": "chaotic good",
   "ac": 17,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 119,
-    "formula": ""
+    "formula": "14d10 + 42"
   },
   "speed": {
+    "walk": 40,
     "climb": 40,
     "fly": 80
   },
@@ -37,32 +47,42 @@
     "Common",
     "Draconic"
   ],
+  "senses": "Blindsight 30 ft.; Darkvision 120 ft.; Passive Perception 17",
   "challenge": {
     "cr": "7",
+    "xp": 2900,
     "proficiency_bonus": 3
   },
   "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The dragon makes three attacks: one with its bite and two with its claws."
+      "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Slowing Breath."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 15 (2d10 + 4) Slashing damage."
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+      "name": "Acid Breath (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 14, each creature in a 40-foot-long, 5-foot-wide Line. Failure: 40 (9d8) Acid damage. Success: Half damage."
     },
     {
-      "name": "Breath Weapons (Recharge 5-6)",
-      "type": "special",
-      "text": "The dragon uses one of the following breath weapons.\n\nAcid Breath. The dragon exhales acid in an 40-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 40 (9d8) acid damage on a failed save, or half as much damage on a successful one.\n\nSlowing Breath. The dragon exhales gas in a 30-foot cone. Each creature in that area must succeed on a DC 14 Constitution saving throw. On a failed save, the creature can't use reactions, its speed is halved, and it can't make more than one attack on its turn. In addition, the creature can use either an action or a bonus action on its turn, but not both. These effects last for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save."
+      "name": "Slowing Breath",
+      "text": "Constitution Saving Throw: DC 14, each creature in a 30-foot Cone. Failure: The target can't take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 4,
+    "wis": 4
+  },
+  "damage_immunities": [
+    "acid"
+  ],
+  "habitat": [
+    "Hill"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

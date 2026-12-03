@@ -1,6 +1,6 @@
 {
   "name": "Blemmyes",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 15,
   "hp": {
     "average": 168,
-    "formula": ""
+    "formula": "16d10 + 80"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 20,
     "dex": 13,
@@ -38,31 +40,34 @@
   },
   "traits": [
     {
-      "name": "Der Drang zum Fleischessen",
-      "text": "Wenn die Blemmyen eine handlungsunfähige Kreatur sehen, müssen sie einenDC 11Weisheits-Rettungswurf bestehen, sonst werden sie dazu getrieben, sich auf diese Kreatur zuzubewegen und sie anzugreifen."
+      "name": "Carnivorous Compulsion",
+      "text": "If it can see an incapacitated creature, the blemmyes must succeed on a DC 11 Wisdom save or be compelled to move toward that creature and attack it."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Blemmy führt zwei Schlagangriffe und einen Bissangriff aus."
+      "text": "The blemmyes makes two slam attacks and one bite attack."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffer, Reichweite 1,5 m., ein Ziel. Treffer: 19 (4d6 + 5) Durchdringungsschaden. Ist das Ziel eine handlungsunfähige Kreatur mittlerer Größe oder kleiner, wird diese verschlungen. Während sie verschlungen ist, ist die Kreatur geblendet und gefesselt, sie hat vollständige Deckung gegen Angriffe und andere Effekte von außerhalb des Blemmyes und erleidet zu Beginn jedes Zuges des Blemmyes 14 (4d6) Säureschaden. Wenn der Blemmyes während eines einzigen Zuges 20 oder mehr Schaden von einer Kreatur in seinem Inneren erleidet, muss der Blemmyes am Ende dieses Zuges einenDC 16  Konstitutionsrettungswurf bestehen oder die verschluckte Kreatur wieder auswürgen, die dann in einem Feld innerhalb5 feetvon  vom Blemmyes liegend zu Boden fällt. Der Blemmyes kann jeweils nur ein Ziel verschluckt haben. Wenn der Blemmyes stirbt, wird eine verschluckte Kreatur nicht mehr von ihm festgehalten und kann mit5 feet  Bewegungspunkten aus der Leiche entkommen, wobei sie liegend herauskommt."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 19 (4d6 + 5) piercing damage. If the target is a Medium or smaller incapacitated creature, that creature is swallowed. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects from outside the blemmyes, and it takes 14 (4d6) acid damage at the start of each of the blemmyes' turns. If the blemmyes takes 20 damage or more during a single turn from a creature inside it, the blemmyes must succeed on a DC 16 Constitution saving throw at the end of that turn or regurgitate the swallowed creature, which falls prone in a space within 5 feet of the blemmyes. The blemmyes can have only one target swallowed at a time. If the blemmyes dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d8 + 5) Bludgeoning-Schaden. Ist das Ziel eine Kreatur, muss sie einenDC 16Weisheits-Rettungswurf bestehen oder ist bis zum Ende ihres nächsten Zuges betäubt."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 16 Wisdom saving throw or be stunned until the end of its next turn."
     },
     {
       "name": "Rock",
       "type": "special",
-      "text": "Fernkampfangriff: +8 auf Treffer, Reichweite30/120  Fuß, ein Ziel. Treffer: 27 (4d10 + 5) Bludgeoning-Schaden. Ist das Ziel eine Kreatur, muss sie einenDC 16  Weisheits-Rettungswurf bestehen oder ist bis zum Ende ihres nächsten Zuges verängstigt."
+      "text": "Ranged Weapon Attack: +8 to hit, range 30/120 ft., one target. Hit: 27 (4d10 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 16 Wisdom saving throw or be frightened until the end of its next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blemmyes"
 }

@@ -22,12 +22,15 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeItem, buildLookupIndex, renderRichText, renderEntityArtwork, renderRecordFields, renderCompleteRecord, itemKindLabel } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeItem, buildLookupIndex, renderRichText, renderEntityArtwork, renderRecordFields, renderCompleteRecord, itemKindLabel, renderRuleRolls } from "../../lib.js?v=codex-20261008";
+    import { campaignCatalogRecord, campaignError, catalogEditorUrl } from "../../campaign-client.js";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
 
-    const id = new URLSearchParams(location.search).get("id");
+    const params = new URLSearchParams(location.search);
+    const id = params.get("id");
+    const catalogCampaign = params.get("campaign");
     if (!id) {
       view.innerHTML = "<p>Fehlende Gegenstands-ID.</p>";
       throw new Error("Fehlende Gegenstands-ID");
@@ -35,16 +38,22 @@
 
     const entries = await loadCollectionMetadata("../../data/items");
     const itemLookup = buildLookupIndex(entries);
-    const match = findEntity(entries, id);
-    const rawItem = match ? await fetchJson(`../../data/items/${match.sourceFile}`) : null;
-    const item = rawItem ? normalizeItem(rawItem) : null;
+    async function loadItem() {
+      if (catalogCampaign) return campaignCatalogRecord(catalogCampaign, "items", id);
+      const match = findEntity(entries, id);
+      return match ? fetchJson(`../../data/items/${match.sourceFile}`) : null;
+    }
 
-    if (!item) {
+    const rawItem = await loadItem().catch(error => {
+      if (!catalogCampaign) throw error;
+      view.textContent = campaignError(error);
+      return null;
+    });
+    if (rawItem) renderItem(rawItem);
+    else if (!catalogCampaign) {
       view.innerHTML = `<p>Gegenstand nicht gefunden: <code>${escapeHtml(id)}</code></p>`;
       throw new Error("Gegenstand nicht gefunden");
     }
-
-    titleEl.textContent = item.name || "Gegenstand";
 
     function weightDisplay(entry){
       const weight = entry.weight;
@@ -76,14 +85,19 @@
       return itemKindLabel(entry);
     }
 
+    function renderItem(rawItem) {
+    const item = normalizeItem(rawItem);
+    titleEl.textContent = item.name || "Gegenstand";
     const weight = weightDisplay(rawItem);
     const vendors = (item.vendors ?? []).map(escapeHtml).join(", ");
 
     const descriptionHtml = item.html
       ? `<div class="mini-box-text">${item.html}</div>`
       : (item.text ? `<div class="mini-box-text">${renderRichText(item.text, { lookups: { item: itemLookup } })}</div>` : "");
+    const checks = renderRuleRolls(item, "item");
 
     view.innerHTML = `
+      ${catalogCampaign ? `<a class="select" href="${escapeHtml(catalogEditorUrl(catalogCampaign, "items", id))}">JSON bearbeiten</a>` : ""}
       ${renderEntityArtwork(item, "item", { detail:true })}
       <span class="section-eyebrow">Die Schatzkammer</span>
       <h1>${escapeHtml(item.name)}</h1>
@@ -97,6 +111,8 @@
           ${weight ? `<div><b>Gewicht:</b> ${weight}</div>` : ""}
           ${vendors ? `<div><b>Händler:</b> ${vendors}</div>` : ""}
           ${item.source ? `<div><b>Quelle:</b> ${escapeHtml(item.source)}</div>` : ""}
+          ${item.equip_slot ? `<div><b>Ausrüstung:</b> ${escapeHtml({ armor: "Rüstung", shield: "Schild", hand: item.hands_required === 2 ? "Beide Hände" : "Hand", ring: "Finger", head: "Kopf", eyes: "Augen", neck: "Hals", chest: "Brust", cloak: "Umhang", wrists: "Handgelenke", hands: "Hände", feet: "Füße", waist: "Taille", back: "Rücken", body: "Kleidung" }[item.equip_slot] || item.equip_slot)}</div>` : ""}
+          ${checks ? `<div>${checks}</div>` : ""}
         </div>
       </div>
 
@@ -106,10 +122,11 @@
       </div>` : ""}
       <div class="mini-box" style="margin-top:18px;">
         <div class="mini-box-title">Eigenschaften &amp; Verwendung</div>
-        ${renderRecordFields(rawItem, { includeEmpty:false, omit:["id","name","type","item_category","rarity","price","weight","vendors","source","text","html","description","description_html","attunement_text"], lookups:{item:itemLookup} })}
+        ${renderRecordFields(rawItem, { includeEmpty:false, omit:["id","name","type","item_category","rarity","price","weight","vendors","source","text","html","description","description_html","attunement_text","rolls"], lookups:{item:itemLookup} })}
       </div>
       ${renderCompleteRecord(rawItem, { lookups:{item:itemLookup} })}
     `;
+    }
   </script>
 </body>
 </html>

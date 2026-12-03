@@ -1,5 +1,9 @@
 {
   "name": "Vulture",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 372,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 10,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 5,
-    "formula": ""
+    "formula": "1d8 + 1"
   },
   "speed": {
+    "walk": 10,
     "fly": 50
   },
   "abilities": {
@@ -31,6 +40,7 @@
     "Perception": 3
   },
   "languages": [],
+  "senses": "Passive Perception 13",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -38,20 +48,37 @@
   },
   "traits": [
     {
-      "name": "Keen Sight and Smell",
-      "text": "The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell."
-    },
-    {
       "name": "Pack Tactics",
-      "text": "The vulture has advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The vulture has Advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
       "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) piercing damage."
+      "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert",
+    "Grassland",
+    "Hill"
+  ]
 }

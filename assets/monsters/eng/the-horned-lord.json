@@ -14,9 +14,11 @@
   "ac": 23,
   "hp": {
     "average": 285,
-    "formula": ""
+    "formula": "38d8 + 114"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "22",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 41000
   },
   "traits": [
     {
@@ -77,5 +80,86 @@
       "text": "The Horned Lord speaks in a commanding\nvoice, calling on all to bow down to him. Each creature within 60 feet\nof the Horned Lord must succeed on a DC 20 Wisdom saving throw or\nbe incapacitated for 1 minute. A creature can repeat the saving throw at\nthe end of each of its turns, ending the effect on a success. If a creature’s\nsaving throw is successful or the effect ends for it, the creature is immune\nto the Horned Lord’s Dominate for the next 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor, robe of the archmagi, Harowblade, cloak of protection",
+  "saving_throws": "Dex +9, Int +12, Wis +13, Cha +12",
+  "senses": "truevision 120 ft., passive Perception 23",
+  "damage_immunities": [
+    "cold, necrotic, poison, psychic"
+  ],
+  "condition_immunities": [
+    "charmed, deafened, exhaustion, frightened, paralyzed, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "force; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Cantrip",
+      "text": "The Horned Lord casts a cantrip."
+    },
+    {
+      "name": "Spell (Costs 2 Actions)",
+      "text": "The Horned Lord casts a prepared spell."
+    },
+    {
+      "name": "Stunning Wave (Costs 2 Actions)",
+      "text": "The Horned Lord unleashes a pulse\nof overwhelming evil energy. Each living creature within 20 feet of the\nHorned Lord must make a DC 20 Constitution saving throw or be stunned\nuntil the end of the Horned Lord’s next turn."
+    },
+    {
+      "name": "Death Gaze (Costs 3 Actions)",
+      "text": "The Horned Lord chooses one creature\nwithin 60 feet of it that it can see. The creature must make a DC 18\nConstitution saving throw. On a failure, the creature drops to 0 hit points.\nOn a success, a creature takes 21 (6d6) psychic damage."
+    }
+  ],
+  "legendary_actions_intro": "The Horned Lord can take 3 legendary actions, choosing from the\noptions below. Only one legendary action can be used at a time and only\nat the end of another creature’s turn. The Horned Lord regains spent legendary actions at the start of his turn.",
+  "lair_actions": [
+    {
+      "name": "Miasmal Cloud",
+      "text": "A dark miasma permeates the area in a 90-foot radius\nfrom the Horned Lord. All living creatures in the area must make a DC 20\nConstitution saving throw or be poisoned until the end of Horned Lord’s\nnext turn."
+    },
+    {
+      "name": "Shades",
+      "text": "The Horned Lord summons memories and shades from one\nliving creature’s past. The creature must make a DC 18 Wisdom saving\nthrow or take 36 (8d8) psychic damage and gain a level of exhaustion."
+    },
+    {
+      "name": "Wall of Arms",
+      "text": "The Horned Lord can make the ghostly limbs of past\nvictims manifest in the air around foes in a 60-foot radius centered on him.\nEach creature in this area must make a DC 20 Dexterity saving throw or\nbe restrained until the end of the Horned Lord’s next turn."
+    }
+  ],
+  "lair_actions_intro": "The Horned Lord instinctively makes his lair in a dark fortress, located\nin the heart of a wasteland far from civilization, and here, he marshals\nhis evil forces, summons nightmarish demons, and performs unspeakable\nsacrifices. Guarded by hordes of evil humanoids and fiends, the Horned\nLord can also perform several unique acts to help defend himself against\nthose who dare to challenge him in his lair.\n\nOn Initiative 20 (losing initiative ties), the Horned Lord takes a lair\naction to cause one of the following effects. The Horned Lord can’t use\nthe same effect two rounds in a row.",
+  "regional_effects": [
+    {
+      "name": "Hot Lava",
+      "text": "Fissures and magma eruptions spread across the area,\ndestroying structures and causing 11 (2d10) fire damage per turn to\nanyone who falls into one."
+    },
+    {
+      "name": "Dark and Stormy",
+      "text": "The sky grows gloomy and clouded, causing dim\nlight conditions and occasionally lightly obscured patches of smoke and\ndark fog."
+    },
+    {
+      "name": "Sulfurous Gas",
+      "text": "Vents of sulfurous gas release poison into the\natmosphere. Anyone encountering such a vent must make a DC 12\nConstitution saving throw or take 13 (3d8) poison damage and be poisoned\nfor 1d6 hours.\n\nIf the Horned Lord dies, conditions surrounding the lair return to normal\nover the course of 1d10 days.\n\n# Harrowblade\n\n<i>Weapon (scythe), artifact (requires attunement)</i>\n\nThis perpetually bloody weapon is a crooked scythe, a farming\nimplement. It appears truly ancient, the blade filthy with ichor\nand long rust-covered. It stands 7 feet tall and exudes menace;\nit awakens a primal fear within all living creatures, causing their\nbowels to loosen in terror."
+    },
+    {
+      "name": "Unholy Aura",
+      "text": "Living creatures cannot take long rests within 300\nfeet of Harrowblade. In addition, within 10 feet of Harrowblade,\nall holy water is destroyed, and creatures of CR 0 and plants that\nare not creatures die."
+    },
+    {
+      "name": "Magic Weapon",
+      "text": "Harrowblade is a heavy, two-handed weapon\nthat deals 2d6 slashing damage plus 4d6 cold damage on a hit, and\nyou have a +3 bonus to attack and damage rolls made with the\nweapon. You score a critical hit if you roll a natural 19 or 20 on\nthe attack roll with the weapon, and any living creature struck by\nthe critical hit must make a DC 20 Wisdom saving throw, taking an\nadditional 4d6 psychic damage on a failed saving throw, or half as\nmuch damage on a successful saving throw. Finally, Harrowblade\nalso functions as a mace of terror, save that it has 7 charges and\nregains them at midnight."
+    },
+    {
+      "name": "Blessings of the Dead",
+      "text": "You have a +1 bonus to your Armor\nClass while you wield Harrowblade, and have resistance to radiant\ndamage. In addition, at the beginning of each of your turns, you\nregain 1d6 hit points if you have at least 1 hit point remaining."
+    },
+    {
+      "name": "Sentience",
+      "text": "Harrowblade is a lawful evil magic weapon. It has\nhearing and vision to a distance of 120 feet and understands all\nthe languages you do. It can communicate with emotions alone.\nIt has an Intelligence of 10, a Wisdom of 14, and a Charisma of\n16. Harrowblade’s purpose is to enslave all living creatures and\nenthrone its wielder atop the new empire of tyranny it has helped\ncreate. It will rebel against a wielder whom it believes is not strong\nenough to carry out such a task."
+    },
+    {
+      "name": "Destruction",
+      "text": "Harrowblade can be destroyed by a group of 7\nlawful good clerics immersing Harrowblade into a bath of holy\nwater, then each casting holy aura on the weapon. The combined\nmight of these blessings is enough to shatter the blade of the magic\nweapon into fragments, leaving it nascent...until the Horned Lord\nrises again."
+    }
+  ],
+  "regional_effects_intro": "The region around the Horned Lord’s lair is warped by his magic,\ncreating one or more of the following effects:"
 }

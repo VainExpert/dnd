@@ -1,6 +1,6 @@
 {
-  "name": "Herbst-Eladrin",
-  "size": "Mittelgroß",
+  "name": "Autumn Eladrin",
+  "size": "Medium",
   "type": {
     "type": "fey",
     "tags": [
@@ -11,13 +11,15 @@
       "elf"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 19,
   "hp": {
     "average": 127,
-    "formula": ""
+    "formula": "17d8 + 51"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 16,
@@ -42,22 +44,48 @@
   },
   "traits": [
     {
-      "name": "Bezaubernde Ausstrahlung",
-      "text": "Jedes Wesen, das kein Eladrin ist und seinen Zug in60 feetder Nähe des Eladrins beginnt, muss einenDC 16Weisheits-Rettungswurf durchführen. Bei einem misslungenen Rettungswurf wird das Wesen für 1 Minute vom Eladrin verzaubert. Bei einem erfolgreichen Rettungswurf ist das Wesen für 24 Stunden immun gegen die „Verzaubernde Präsenz“ jedes Eladrins.\nWann immer der Eladrin der verzauberten Kreatur Schaden zufügt, kann diese den Rettungswurf wiederholen und den Effekt bei Erfolg auf sich selbst beenden."
+      "name": "Enchanting Presence",
+      "text": "Any non-eladrin creature that starts its turn within 60 feet of the eladrin must make a DC 16 Wisdom saving throw. On a failed save, the creature is charmed by the eladrin for 1 minute. On a successful save, the creature becomes immune to any eladrin's Enchanting Presence for 24 hours.\nWhenever the eladrin deals damage to the charmed creature, the creature can repeat the saving throw, ending the effect on itself on a success."
     },
     {
-      "name": "Feen-Schritt (Aufladen 4-6)",
-      "text": "Als Bonusaktion kann sich der Eladrin bis zu30 feet  zu einem freien Feld teleportieren, das er sehen kann."
+      "name": "Fey Step (Recharge 4-6)",
+      "text": "As a bonus action, the eladrin can teleport up to 30 feet to an unoccupied space it can see."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit der Eladrin ist Charisma (ZauberwirksamkeitDC 16). Sie können die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: E Emotionen beruhigen, SchlafE \n\n* Je 3/Tag: E Wunden heilenE  (als Zauber der Stufe 5)E , Geringe WiederherstellungE \n\n* Je 1/Tag: große Wiederherstellung, heilen, Tote erwecken"
+      "name": "Innate Spellcasting",
+      "text": "The eladrin's innate spellcasting ability is Charisma (spell sace DC 16). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>calm emotions, sleep</i>\n\n* 3/day each: <i>cure wounds </i>(as a 5th-level spell)<i>, lesser restoration</i>\n\n* 1/day each: <i>greater restoration, heal, raise dead</i>"
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Eladrin hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The eladrin has advantage on saving throws against spells and other magical effects."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Longsword",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage plus 18 (4d8) psychic damage, or 6 (1d10 + 1) slashing damage plus 18 (4d8) psychic damage if used with two hands."
+    },
+    {
+      "name": "Longbow",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +7 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 18 (4d8) psychic damage."
+    }
+  ],
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "reactions": [
+    {
+      "name": "Foster Peace",
+      "text": "If a creature charmed by the eladrin hits with an attack roll while whitin 60 feet of the eladrin, the eladrin magically causes the attack to miss, provided the eladrin can see the attacker."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/autumn-eladrin",
+  "aliases": [
+    "Herbst-Eladrin"
+  ]
 }

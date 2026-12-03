@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "10d8 + 40"
   },
-  "speed": {},
+  "speed": {
+    "fly": 50
+  },
   "abilities": {
     "str": 6,
     "dex": 18,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -64,5 +67,17 @@
       "text": "The demonic mist\nattempts to crush the mind of a single creature it can see\nwithin 30 feet. The target must make a successful DC 15\nWisdom saving throw or take 14 (4d6) psychic damage and\nbe frightened for 1 minute."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +6",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ]
 }

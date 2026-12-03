@@ -1,5 +1,9 @@
 {
   "name": "Sea Horse",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 369,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -11,12 +15,19 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 11,
+  "ac": 12,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
-  "speed": {},
+  "speed": {
+    "walk": 5,
+    "swim": 20
+  },
   "abilities": {
     "str": 1,
     "dex": 12,
@@ -25,19 +36,34 @@
     "wis": 10,
     "cha": 2
   },
-  "skills": {},
+  "skills": {
+    "Perception": 2,
+    "Stealth": 5
+  },
   "languages": [],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "0",
-    "xp": 10,
+    "xp": 0,
     "proficiency_bonus": 2
   },
   "traits": [
     {
       "name": "Water Breathing",
-      "text": "The sea horse can breathe only underwater."
+      "text": "The seahorse can breathe only underwater."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Bubble Dash",
+      "text": "While underwater, the seahorse moves up to its Swim Speed without provoking Opportunity Attacks."
+    }
+  ],
+  "stat_block_name": "Seahorse",
+  "habitat": [
+    "Underwater"
+  ],
+  "aliases": [
+    "Seahorse"
+  ]
 }

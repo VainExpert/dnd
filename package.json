@@ -4,10 +4,14 @@
   "type": "module",
   "engines": { "node": ">=22.19.0" },
   "scripts": {
+    "start": "node server/index.mjs",
+    "campaign:admin": "node server/admin.mjs",
+    "test:backend": "node tests/campaign-backend.mjs",
     "check": "node scripts/check-project.mjs",
-    "test": "node scripts/test-dice.mjs && node scripts/test-search.mjs && node scripts/test-bestiary.mjs && node scripts/test-loading.mjs && node scripts/test-html-sanitizer.mjs && node scripts/test-collections.mjs && node scripts/test-codex.mjs && node scripts/test-publication.mjs",
+    "test": "node scripts/test-dice.mjs && node scripts/test-search.mjs && node scripts/test-bestiary.mjs && node scripts/test-loading.mjs && node scripts/test-html-sanitizer.mjs && node scripts/test-collections.mjs && node scripts/test-codex.mjs && node scripts/test-publication.mjs && node tests/campaign-backend.mjs",
     "build:lookups": "node scripts/build-lookup-indexes.mjs",
     "build:search": "node scripts/build-search-index.mjs",
+    "build:mechanics": "node scripts/enrich-roll-data.mjs --write",
     "measure:loading": "node scripts/measure-loading.mjs",
     "build:public": "node scripts/build-public.mjs"
   },

@@ -1,5 +1,9 @@
 {
   "name": "Frog",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 354,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
   "speed": {
+    "walk": 20,
     "swim": 20
   },
   "abilities": {
@@ -32,6 +41,7 @@
     "Stealth": 3
   },
   "languages": [],
+  "senses": "Darkvision 30 ft.; Passive Perception 11",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -40,13 +50,38 @@
   "traits": [
     {
       "name": "Amphibious",
-      "text": "The frog can breathe air and water"
+      "text": "The frog can breathe air and water."
     },
     {
       "name": "Standing Leap",
-      "text": "The frog's long jump is up to 10 ft. and its high jump is up to 5 ft., with or without a running start."
+      "text": "The frog's Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Bite",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 1 Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "habitat": [
+    "Forest",
+    "Swamp"
+  ]
 }

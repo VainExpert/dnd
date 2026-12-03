@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "14d8 + 42"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 20,
@@ -79,5 +81,14 @@
       "text": "The vine lord magically animates one or two trees it can see within 60 feet of it. These trees have the same statistics as a treant, except they have Intelligence and Charisma scores of 1, they can't speak, and they have only the Slam action option. An animated tree acts as an ally of the vine lord. The tree remains animate for 1 day or until it dies; until the vine lord dies or is more than 120 feet from the tree; or until the vine lord takes a bonus action to turn it back into an inanimate tree. The tree then takes root if possible."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +6, Wis +6, Cha +7",
+  "senses": "blindsight 30 ft. (blind beyond this radius), passive Perception 13",
+  "condition_immunities": [
+    "blinded, deafened"
+  ],
+  "damage_vulnerabilities": [
+    "fire"
+  ]
 }

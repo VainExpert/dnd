@@ -1,6 +1,6 @@
 {
   "name": "Aboleth, Nihilith",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,15 +10,16 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 17,
   "hp": {
     "average": 135,
-    "formula": ""
+    "formula": "18d10 + 36"
   },
   "speed": {
-    "swim": 40,
-    "fly": 40
+    "walk": 10,
+    "fly": 40,
+    "swim": 40
   },
   "abilities": {
     "str": 21,
@@ -34,7 +35,7 @@
   },
   "languages": [
     "Void Speech",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "12",
@@ -43,61 +44,99 @@
   },
   "traits": [
     {
-      "name": "Die Standhaftigkeit der Untoten",
-      "text": "Wenn der Schaden die Lebenspunkte des Nihileth auf 0 reduziert, muss es einen Konstitutionsrettungswurf mit einer Schwierigkeitsklasse von 5 + dem erlittenen Schaden ausführen, es sei denn, es handelt sich um Strahlenschaden oder um einen kritischen Treffer. Bei Erfolg sinken die Lebenspunkte des Nihileth stattdessen auf 1."
+      "name": "Undead Fortitude",
+      "text": "If damage reduces the nihileth to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the nihileth drops to 1 hit point instead."
     },
     {
-      "name": "Zweistufig",
-      "text": "Ein Nihileth existiert auf der materiellen Ebene in einer von zwei Formen und kann nach Belieben zwischen diesen wechseln. In seiner materiellen Form verfügt es über eine Resistenz gegen Schaden durch nichtmagische Waffen. In seiner ätherischen Form ist es immun gegen Schaden durch nichtmagische Waffen. Die ätherische Form der Kreatur erscheint als dunkelvioletter Umriss ihrer materiellen Form, mit einem schwarz-violetten Schleier im Inneren. Ein Nihileth in ätherischer Form kann sich durch die Luft bewegen, als wäre sie Wasser, mit einer Fluggeschwindigkeit von 12 m."
+      "name": "Dual State",
+      "text": "A nihileth exists upon the Material Plane in one of two forms and can switch between them at will. In its material form, it has resistance to damage from nonmagical weapons. In its ethereal form, it is immune to damage from nonmagical weapons. The creature's ethereal form appears as a dark purple outline of its material form, with a blackish-purple haze within. A nihileth in ethereal form can move through air as though it were water, with a fly speed of 40 feet."
     },
     {
-      "name": "Leere Aura",
-      "text": "Der untote Nihileth ist von einer eisigen Wolke umgeben. Ein Lebewesen, das seinen Zug innerhalb5 feetder Aura eines Nihileths beginnt, muss einen erfolgreichenDC 14Konstitutions-Rettungswurf bestehen oder wird bis zum Beginn seines nächsten Zuges verlangsamt. Außerdem erleidet jede Kreatur, die von einem Nihileth oder einem nihilethischen Zombie infiziert wurde, jedes Mal 7 (2d6) Kälteschaden, wenn sie ihren Zug innerhalb der Aura beginnt."
+      "name": "Void Aura",
+      "text": "The undead nihileth is surrounded by a chilling cloud. A living creature that starts its turn within 5 feet of a nihileth must make a successful DC 14 Constitution saving throw or be slowed until the start of its next turn. In addition, any creature that has been diseased by a nihileth or a nihilethic zombie takes 7 (2d6) cold damage every time it starts its turn within the aura."
     },
     {
-      "name": "Ansteckende Telepathie",
-      "text": "Wenn ein Wesen telepathisch mit dem Nihileth kommuniziert oder einen psychischen Angriff gegen ihn einsetzt, kann der Nihileth seine Krankheit auf das Wesen übertragen. Das Wesen muss einenDC 14Weisheits-Rettungswurf bestehen, sonst infiziert es sich mit derselben Krankheit, die durch den Tentakelangriff des Nihileths verursacht wird."
+      "name": "Infecting Telepathy",
+      "text": "If a creature communicates telepathically with the nihileth, or uses a psychic attack against it, the nihileth can spread its disease to the creature. The creature must succeed on a DC 14 Wisdom save or become infected with the same disease caused by the nihileth's tentacle attack."
     },
     {
-      "name": "Nihileths Versteck",
-      "text": "Bei einer Initiativwert von 20 (bei Gleichstand verliert der Nihileth) kann der Nihileth eine „Lair“-Aktion ausführen, um einen der magischen Effekte eines Aboleths oder die unten aufgeführte „Void Absorbance“-Aktion zu erzeugen. Der Nihileth kann denselben Effekt nicht in zwei aufeinanderfolgenden Runden anwenden.\n\n- Void-Absorption: Ein Nihileth kann die Lebenskraft derjenigen, die er in nihilethische Zombies verwandelt hat, an sich ziehen, um sein eigenes Leben wieder aufzufüllen. Dies entzieht den Zombies im Umkreis30 feetvon  des Nihileths 18 (6d6) Trefferpunkte, die gleichmäßig auf die Zombies verteilt werden, und heilt den Nihileth. Wenn ein Zombie durch diese Aktion 0 Trefferpunkte erreicht, stirbt er ohne einen Rettungswurf gegen Untoten-Willenskraft."
+      "name": "Nihileth 's Lair",
+      "text": "On initiative count 20 (losing initiative ties), the nihileth can take a lair action to create one of the magical effects as per an aboleth, or the void absorbance action listed below. The nihileth cannot use the same effect two rounds in a row.\n\n- Void Absorbance: A nihileth can pull the life force from those it has converted to nihilethic zombies to replenish its own life. This takes 18 (6d6) hit points from zombies within 30 feet of the nihileth, spread evenly between the zombies, and healing the nihileth. If a zombie reaches 0 hit points from this action, it perishes with no Undead Fortitude saving throw."
     },
     {
-      "name": "Regionale Auswirkungen",
-      "text": "Die regionalen Auswirkungen eines Nihileth-Lagers entsprechen denen eines Aboleth-Lagers, mit folgenden Ausnahmen:\n\n- Wasserquellen im Umkreis1 milevon  eines Nihileth-Lagers sind nicht nur auf übernatürliche Weise verseucht, sondern können auch die Krankheit des Nihileth verbreiten. Eine Kreatur, die von diesem Wasser trinkt, muss einen erfolgreichenDC 14  Konstitutionswurf bestehen, sonst infiziert sie sich."
+      "name": "Regional Effects",
+      "text": "The regional effects of a nihileth's lair are the same as that of an aboleth, except as following.\n\n- Water sources within 1 mile of a nihileth's lair are not only supernaturally fouled but can spread the disease of the nihileth. A creature who drinks from such water must make a successful DC 14 Constitution check or become infected."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Nihileth führt je nach seiner aktuellen Gestalt entweder drei Tentakelangriffe oder drei vernichtende Berührungen aus."
+      "text": "The nihileth makes three tentacle attacks or three withering touches, depending on what form it is in."
     },
     {
-      "name": "Tentakel (nur materielle Form)",
+      "name": "Tentacle (Material Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffer, Reichweite 3 m., ein Ziel. Treffer: 12 (2d6 + 5) Bludgeoning-Schaden. Wird die Zielkreatur getroffen, muss sie einen erfolgreichenDC 14Konstitutions-Rettungswurf bestehen oder erkrankt. Die Krankheit hat 1 Minute lang keine Wirkung; während dieser Zeit kann sie durch „Lesser Restoration“ oder vergleichbare Magie geheilt werden. Nach 1 Minute wird die Haut der erkrankten Kreatur durchscheinend und schleimig. Die Kreatur kann keine Trefferpunkte zurückgewinnen, es sei denn, sie befindet sich vollständig unter Wasser, und die Krankheit kann nur durch „Heilen“ oder vergleichbare Magie beseitigt werden. Sofern die Kreatur nicht vollständig untergetaucht ist oder häufig mit Wasser übergossen wird, erleidet sie alle 10 Minuten 6 (1d12) Säureschaden. Stirbt eine Kreatur, während sie erkrankt ist, erwacht sie nach1d6  Runden als nihilethischer Zombie wieder zum Leben. Dieser Zombie steht unter der permanenten Kontrolle des Nihileths."
+      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage. If the target creature is hit, it must make a successful DC 14 Constitution saving throw or become diseased. The disease has no effect for 1 minute; during that time, it can be removed by lesser restoration or comparable magic. After 1 minute, the diseased creature's skin becomes translucent and slimy. The creature cannot regain hit points unless it is entirely underwater, and the disease can only be removed by heal or comparable magic. Unless the creature is fully submerged or frequently doused with water, it takes 6 (1d12) acid damage every 10 minutes. If a creature dies while diseased, it rises in 1d6 rounds as a nihilethic zombie. This zombie is permanently dominated by the nihileth."
     },
     {
-      "name": "Verwelkender Hauch (nur in ätherischer Gestalt)",
+      "name": "Withering Touch (Ethereal Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite10 ft: , eine Kreatur. Treffer: 14 (3d6+4) nekrotischer Schaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one creature. Hit: 14 (3d6+4) necrotic damage."
     },
     {
-      "name": "Formular austauschen",
+      "name": "Form Swap",
       "type": "special",
-      "text": "Als Bonusaktion kann der Nihileth nach Belieben zwischen seiner materiellen und seiner ätherischen Gestalt wechseln."
+      "text": "As a bonus action, the nihileth can alter between its material and ethereal forms at will."
     },
     {
-      "name": "Schwanz (nur als Materialform)",
+      "name": "Tail (Material Form Only)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 15 (3d6 + 5) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 15 (3d6 + 5) bludgeoning damage."
     },
     {
-      "name": "Versklaven (3 Mal pro Tag)",
+      "name": "Enslave (3/day)",
       "type": "special",
-      "text": "Der Nihileth wählt eine Kreatur als Ziel aus, die er innerhalb30 ft von  Metern von sich aus sehen kann. Das Ziel muss einenDC 14  Weisheits-Rettungswurf bestehen, sonst wird es vom Nihileth magisch verzaubert, bis der Nihileth stirbt oder sich auf einer anderen Existenzebene als das Ziel befindet. Das verzauberte Ziel steht unter der Kontrolle des Nihileth und kann keine Reaktionen ausführen; der Nihileth und das Ziel können über jede Entfernung hinweg telepathisch miteinander kommunizieren. Immer wenn das verzauberte Ziel Schaden erleidet, kann es den Rettungswurf wiederholen. Bei Erfolg endet der Effekt. Nicht öfter als einmal alle 24 Stunden kann das Ziel den Rettungswurf auch wiederholen, wenn es sich mindestens  vom 1 mileNihileth entfernt befindet."
+      "text": "The nihileth targets one creature it can see within 30 ft. of it. The target must succeed on a DC 14 Wisdom saving throw or be magically charmed by the nihileth until the nihileth dies or until it is on a different plane of existence from the target. The charmed target is under the nihileth's control and can't take reactions, and the nihileth and the target can communicate telepathically with each other over any distance. Whenever the charmed target takes damage, the target can repeat the saving throw. On a success, the effect ends. No more than once every 24 hours, the target can also repeat the saving throw when it is at least 1 mile away from the nihileth."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +6, Int +8, Wis +6",
+  "senses": "darkvision 120 ft., passive Perception 20",
+  "damage_immunities": [
+    "cold, necrotic, poison; bludgeoning, piercing and slashing from nonmagical weapons (only when in ethereal form)"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, fire, lightning, thunder (only when in ethereal form); bludgeoning, piercing and slashing from nonmagical weapons"
+  ],
+  "speed_note": "10 ft., swim 40 ft., fly 40 ft. (ethereal only, hover)",
+  "reactions": [
+    {
+      "name": "Void Body",
+      "text": "The nihileth can reduce the damage it takes from a single source to 0. Radiant damage can only be reduced by half."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "A nihileth can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The nihileth regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Detect",
+      "text": "The aboleth makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Swipe",
+      "text": "The aboleth makes one tail attack."
+    },
+    {
+      "name": "Psychic Drain (Costs 2 Actions)",
+      "text": "One creature charmed by the aboleth takes 10 (3d6) psychic damage, and the aboleth regains hit points equal to the damage the creature takes.\n\n***.*** The nihileth cannot use the same effect two rounds in a row.\n\n***.*** A nihileth can pull the life force from those it has converted to nihilethic zombies to replenish its own life. This takes 18 (6d6) hit points from zombies within 30 feet of the nihileth, spread evenly between the zombies, and healing the nihileth. If a zombie reaches 0 hit points from this action, it perishes with no Undead Fortitude saving throw.\n\n***The regional effects of a nihileth's lair are the same as that of an aboleth, except as following.***\n\n***Water sources within 1 mile of a nihileth's lair are not only supernaturally fouled but can spread the disease of the nihileth.*** A creature who drinks from such water must make a successful DC 14 Constitution check or become infected."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aboleth-nihilith"
 }

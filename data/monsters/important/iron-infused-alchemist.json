@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 27,
-    "formula": ""
+    "formula": "5d6 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 25
+  },
   "abilities": {
     "str": 14,
     "dex": 10,
@@ -39,13 +41,60 @@
     {
       "name": "Pummeling Strike",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit,\nreach 5ft., one target. Hit: 6 (1d8 + 2) bludgeoning\ndamage and the target must succeed on a DC 11\nStrength saving throw or be knocked prone."
+      "text": "Melee Weapon Attack: +4 to hit,\nreach 5ft., one target. Hit: 6 (1d8 + 2) bludgeoning\ndamage and the target must succeed on a DC 11\nStrength saving throw or be knocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 11,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Iron Shard",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range\n20/60 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+      "text": "Ranged Weapon Attack: +4 to hit, range\n20/60 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 10",
+  "damage_resistances": [
+    "piercing, bludgeoning, and slashing damage from nonmagical weapons"
+  ]
 }

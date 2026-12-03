@@ -1,6 +1,6 @@
 {
   "name": "Angulotl Yegg",
-  "size": "Klein",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -18,6 +18,7 @@
     "formula": ""
   },
   "speed": {
+    "walk": 25,
     "climb": 20,
     "swim": 30
   },
@@ -40,14 +41,42 @@
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Angulotl-Yegg kann sowohl an der Luft als auch unter Wasser atmen."
+      "name": "Amphibious",
+      "text": "The angulotl yegg can breathe air and water."
     },
     {
-      "name": "Signaturangriff (Giftmesser)",
-      "text": "Nahkampf- oder Fernkampfwaffe\nAngriff: +3 plus PB zum Treffen, Reichweite 1,5 m. oder Reichweite20/60  Fuß,\nein Ziel. Treffer:1d4  plus PB durchdringender Schaden plus 7 (2d6)\nGiftschaden. Ab Stufe 7 kann der Yegg\ndiesen Angriff zweimal statt einmal ausführen, wenn er in seinem Zug die Aktion „Angriff“\nwählt."
+      "name": "Signature Attack (Poison Knife)",
+      "text": "Melee or Ranged Weapon\nAttack: +3 plus PB to hit, reach 5 ft. or range 20/60 ft.,\none target. Hit: 1d4 plus PB piercing damage plus 7 (2d6)\npoison damage. Beginning at 7th level, the yegg can make\nthis attack twice, instead of once, when they take the Attack\naction on their turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "poison",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "light armor",
+  "saving_throws": "+PB to all",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "damage_resistances": [
+    "poison"
+  ],
+  "additional_sections": {
+    "Features": "***3rd Level: Death from Above! (3/Day).*** As a bonus action,\nthe yegg jumps up to their walking speed without provoking\nopportunity attacks. If they leap over an enemy during this\njump, the yegg can make a signature attack with advantage\nagainst that enemy. On a hit, this attack deals an extra PB\npiercing damage.\n\n***5th Level: Lay Low (3/Day).*** When the yegg hits a creature\nwith a signature attack while hidden, the yegg can use their\nreaction to remain hidden.\n\n***7th Level: Excoriating Acid (3/Day).*** As an action, the yegg\nthrows a flask of acid at a point they can see within 20 feet of\nthem. The flask shatters, and each creature within 10 feet of\nthat point must make a DC 10 plus PB Dexterity saving throw,\ntaking PBd10 acid damage on a failed save, or half as much\ndamage on a successful one."
+  },
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/angulotl-yegg"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Abasheen",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "elemental",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 102,
-    "formula": ""
+    "formula": "12d10 + 36"
   },
   "speed": {
+    "walk": 20,
     "fly": 50
   },
   "abilities": {
@@ -37,42 +38,50 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
-      "name": "Beherrschung der Luft",
-      "text": "Fliegende Kreaturen haben einen Nachteil, wenn sie Abasheen angreifen."
+      "name": "Air Mastery",
+      "text": "Airborne creatures attack at disadvantage against abasheen."
     },
     {
-      "name": "Der Untergang der Elemente",
-      "text": "Stirbt der Abasheen, löst sich sein Körper in\neine warme Brise auf und hinterlässt lediglich die Ausrüstung, die der Abasheen\ntrug oder bei sich hatte."
+      "name": "Elemental Demise",
+      "text": "If the abasheen dies, its body disintegrates into\na warm breeze, leaving behind only the equipment the abasheen was\nwearing or carrying."
     },
     {
-      "name": "Wunsch erfüllen",
-      "text": "Der Geist kann einem Wesen, das sich in60\nfeetseiner Nähe befindet, einen Wunsch erfüllen."
+      "name": "Grant Wish",
+      "text": "The genie can grant one creature’s wish that is within 60\nfeet of it."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Abasheen ist\nIntelligenz (ZauberrettungswurfDC 15, +7 auf Treffer bei Zauberangriffen). Er kann von Natur aus\ndie folgenden Zauber wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Befehl, Person bezaubern, Ebenenwechsel (willige Ziele nur auf Elementarebenen, die Astralebene oder die Materielle Ebene)\n\n* 1/Tag: Geas"
+      "name": "Innate Spellcasting",
+      "text": "The abasheen’s innate spellcasting ability is\nIntelligence (spell save DC 15, +7 to hit with spell attacks). It can innately\ncast the following spells, requiring no material components:\n\n* At will: <i>command, charm person, plane shift </i>(willing targets to elemental planes, Astral Plane, or Material Plane only)\n\n* 1/day: <i>geas</i>"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Abasheen führt zwei Angriffe mit seinem Falchion aus."
+      "text": "The abasheen makes two attacks with its falchion."
     },
     {
       "name": "Falchion",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer:\n12 (2d8 + 3) Schnittschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit:\n12 (2d8 + 3) slashing damage."
     },
     {
-      "name": "Donnerschlag (Aufladen 5–6)",
+      "name": "Thunderclap (Recharge 5–6)",
       "type": "special",
-      "text": "Der Abasheen schlägt laut in die Hände,\nund eine Welle donnernder Kraft breitet sich in einem Radius von 9 Metern\naus. Jedes Wesen in diesem Bereich muss einenDC 15  Konstitutions-Rettungswurf\nausführen oder wird zurückgestoßen10 feet  und erleidet bei einem\nfehlgeschlagenen Rettungswurf 18 (4d8) Blitzschaden oder bei einem erfolgreichen Rettungswurf die Hälfte des Schadens ohne Zurückstoß."
+      "text": "The abasheen claps its hands together\nloudly, and a wave of thundering force emanates out from it in a 30-foot\nradius. Each creature in this area must make a DC 15 Constitution saving\nthrow or be pushed back 10 feet and take 18 (4d8) thunder damage on a\nfailed save, or half as much damage with no pushback on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +5, Wis +7, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 20",
+  "damage_immunities": [
+    "lightning, thunder"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/abasheen"
 }

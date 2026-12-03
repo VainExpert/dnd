@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 105,
-    "formula": ""
+    "formula": "14d8 + 42"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 13,
@@ -49,13 +51,56 @@
     {
       "name": "Battleaxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8\n(1d10 + 3) slashing damage if used with two hands."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8\n(1d10 + 3) slashing damage if used with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Javelin",
       "type": "special",
-      "text": "Melee or Ranged Weap on Attack: +5 to hit,\nreach 5 ft. or range 30/120 feet, one target. Hit: 6\n(1d6 + 3) piercing damage."
+      "text": "Melee or Ranged Weap on Attack: +5 to hit,\nreach 5 ft. or range 30/120 feet, one target. Hit: 6\n(1d6 + 3) piercing damage.",
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide armor",
+  "senses": "passive Perception 10",
+  "reactions": [
+    {
+      "name": "Stone’s Endurance",
+      "text": "If the goliath takes damage and\nremains above 0 hit points, it can make a\nConstitution saving throw with a DC of 5 + the\ndamage taken. On a success, it gains 5 temporary\nhit points."
+    }
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Yochlol",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 341,
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -13,23 +17,28 @@
   },
   "alignment": "chaotic evil",
   "ac": 15,
+  "initiative": {
+    "bonus": 8,
+    "score": 18
+  },
   "hp": {
-    "average": 136,
-    "formula": ""
+    "average": 153,
+    "formula": "18d8 + 72"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
     "str": 15,
-    "dex": 14,
+    "dex": 19,
     "con": 18,
     "int": 13,
     "wis": 15,
-    "cha": 15
+    "cha": 17
   },
   "skills": {
-    "Deception": 10,
+    "Deception": 11,
     "Insight": 6
   },
   "languages": [
@@ -37,53 +46,74 @@
     "Elvish",
     "Undercommon"
   ],
+  "senses": "Darkvision 120 ft.; Passive Perception 12",
   "challenge": {
     "cr": "10",
+    "xp": 5900,
     "proficiency_bonus": 4
   },
   "traits": [
     {
-      "name": "Shapechanger",
-      "text": "The yochlol can use its action to polymorph into a form that resembles a female drow or giant spider, or back into its true form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      "name": "Demonic Restoration",
+      "text": "If the yochlol dies outside the Abyss, its body dissolves, and it gains a new body instantly, reviving with all its Hit Points in the Abyss."
     },
     {
       "name": "Magic Resistance",
-      "text": "The yochlol has advantage on saving throws against spells and other magical effects."
+      "text": "The yochlol has Advantage on saving throws against spells and other magical effects."
     },
     {
       "name": "Spider Climb",
-      "text": "The yochlol can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
-    },
-    {
-      "name": "Innate Spellcasting",
-      "text": "The yochlol's spellcasting ability is Charisma (spell save DC 14). The yochlol can innately cast the following spells, requiring no material components:\n\nAt will: detect thoughts, web\n\n1/day: dominate person"
+      "text": "The yochlol can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     },
     {
       "name": "Web Walker",
-      "text": "The yochlol ignores movement restrictions caused by webbing."
+      "text": "The yochlol ignores movement restrictions caused by webs."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The yochlol makes two melee attacks."
+      "text": "The yochlol makes two Caustic Lash attacks, and it can use Spellcasting to cast Web or Dominate Person if available."
     },
     {
-      "name": "Slam (Bite in Spider Form)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft. (10 ft. in demon form), one target. Hit: 5 (1d6 + 2) bludgeoning (piercing in spider form) damage plus 21 (6d6) poison damage."
+      "name": "Caustic Lash",
+      "text": "Melee or Ranged Attack Roll: +8, reach 10 ft. or range 120 ft. Hit: 25 (6d6 + 4) Acid damage."
     },
     {
-      "name": "Mist Form",
-      "type": "special",
-      "text": "The yochlol transforms into toxic mist or reverts to its true form. Any equipment it is wearing or carrying is also transformed. It reverts to its true form if it dies.\n\nWhile in mist form, the yochlol is incapacitated and can't speak. It has a flying speed of 30 feet, can hover, and can pass through any space that isn't airtight. It has advantage on Strength, Dexterity, and Constitution saving throws, and it is immune to nonmagical damage.\n\nWhile in mist form, the yochlol can enter a creature's space and stop there. Each time that creature starts its turn with the yochlol in its space, the creature must succeed on a DC 14 Constitution saving throw or be poisoned until the start of its next turn. While poisoned in this way, the target is incapacitated."
-    },
-    {
-      "name": "Variant: Summon Demon (1/Day)",
-      "type": "special",
-      "text": "The demon chooses what to summon and attempts a magical summoning.\n\nA yochlol has a 50 percent chance of summoning one yochlol.\n\nA summoned demon appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other demons. It remains for 1 minute, until it or its summoner dies, or until its summoner dismisses it as an action."
+      "name": "Spellcasting",
+      "text": "The yochlol casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 15):\n\nAt Will: Detect Thoughts, Gaseous Form (self only), Web\n\n1/Day: Dominate Person"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 8,
+    "int": 5,
+    "wis": 6,
+    "cha": 7
+  },
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Shape-Shift",
+      "text": "The yochlol shape-shifts into a Medium Humanoid or a Medium spider or back into its true form. Its game statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed."
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Toxic Escape",
+      "text": "Trigger: The yochlol is hit by an attack roll. Response: The yochlol halves the attack's damage to itself (round down), and it teleports to an unoccupied space it can see within 30 feet of itself. Constitution Saving Throw: DC 15, each creature within 5 feet of the yochlol's destination space. Failure: The target has the Poisoned condition until the end of its next turn. While Poisoned, it has the Incapacitated condition."
+    }
+  ],
+  "habitat": [
+    "Planar, Abyss"
+  ]
 }

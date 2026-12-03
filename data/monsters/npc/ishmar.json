@@ -4,12 +4,12 @@
   "aliases": [],
   "source": "homebrew",
   "image": "",
-  "kind": "Verbündeter",
+  "kind": "Ally",
   "npc": true,
   "size": "Medium",
   "creature_type": "Humanoid",
   "subtype": "Genasi",
-  "alignment": "neutral",
+  "alignment": "Neutral",
   "armor_class": {
     "value": 13,
     "display": "[[item:lederrüstung]]"
@@ -20,7 +20,7 @@
   },
   "speeds": {
     "walk": "9 m",
-    "fly": "9 m (schweben; nur auf dem magischen Teppich)"
+    "fly": "9 m (floating; only on the magic carpet)"
   },
   "abilities": {
     "str": {
@@ -61,7 +61,7 @@
     "Wahrnehmung": 2
   },
   "damage_resistances": [
-    "Feuer"
+    "fire"
   ],
   "damage_immunities": [],
   "damage_vulnerabilities": [],
@@ -85,22 +85,22 @@
   "proficiency_bonus": 2,
   "traits": [
     {
-      "name": "Geschäftstüchtig",
-      "text": "Der Händler hat Vorteil bei Überreden-Würfen, um zu handeln. Wenn er dafür mindestens 1 min Zeit hat, kann er auch einen Täuschen-Wurf verwenden."
+      "name": "Businessmanship",
+      "text": "The trader has an advantage in persuasion to trade, and if he has at least 1 minute to do so, he can also use a deceit toss."
     },
     {
-      "name": "Magischer Teppich (Warenkarawane)",
-      "text": "Solange der Händler auf seinem magischen Teppich steht, hat er eine Flugbewegungsrate von 9 m (schweben). Wird er vom Teppich heruntergestoßen oder ist der Teppich nicht verfügbar, verliert er diese Flugbewegungsrate. Der Teppich trägt ihn und seine Waren; der Händler hat Vorteil bei Athletik- oder Akrobatik-Würfen, um das Gleichgewicht auf dem Teppich zu halten."
+      "name": "Magic Carpet (Goods Caravan)",
+      "text": "As long as the dealer is standing on his magic carpet, he has a 9 m flight rate (floating), if he is pushed down from the carpet or if the carpet is unavailable, he loses this flight rate, the carpet carries him and his goods; the dealer has an advantage in athletic or acrobatics throws to keep the balance on the carpet."
     },
     {
-      "name": "Waren verteidigen",
-      "text": "Solange sich mindestens eine Kiste oder ein Beutel mit Waren innerhalb von 1,5 m um den Händler befindet, hat er Vorteil bei Angriffswürfen gegen Kreaturen, die sich ebenfalls innerhalb von 1,5 m um diese Waren befinden."
+      "name": "Defend the Goods",
+      "text": "As long as at least one box or bag of goods is within 1.5 m around the dealer, he has an advantage in attack throws against creatures that are also within 1.5 m around those goods."
     }
   ],
   "spellcasting": [
     {
-      "name": "Zauberei",
-      "text": "Als Feuer-Genasi ist Ishmar ein Zauberwirker. Seine Zauberfähigkeit ist CHA (Zauberrettungs-SG 13, Zauberangriffsbonus +5). Er kann die folgenden Zauber wirken:",
+      "name": "Spellcasting",
+      "text": "As a Fire Genasi, Ishmar is a spell caster. His spell casting ability is CHA (spell save DC 13, spell attack bonus +5).",
       "spells": {
         "cantrips_at_will": [
           "[[spell:feuerpfeil]]"
@@ -108,29 +108,79 @@
       },
       "ability": "CHA",
       "save_dc": 13,
-      "attack_bonus": 5
+      "attack_bonus": 5,
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "[[item:doppleklingen-krummsaebel]]",
-      "text": "*Nahkampfwaffenangriff:* +4, 1,5 m, 1 Ziel. *Treffer:* [[roll:2W4+2|6 (2W4 + 2)]] Stichschaden."
+      "text": "*Melee Weapon Attack:* +4, 1.5 m, 1 target. *Hit:* [[roll:2W4+2|6 (2W4 + 2)]] piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d4+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "[[spell:feuerpfeil]]",
-      "text": "*Fernkampfzauberangriff:* +5, 36 m, 1 Ziel. *Treffer:* [[roll:1W10|5 (1W10)]] Feuerschaden."
+      "text": "*Ranged Spell Attack:* +5, 36 m, 1 target. *Hit:* [[roll:1W10|5 (1W10)]] Fire damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "1d10",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "bonus_actions": [
     {
-      "name": "Teppich-Ausweichmanöver",
-      "text": "Der Händler führt Flucht als Bonusaktion aus, sofern er auf seinem magischen Teppich steht."
+      "name": "Carpet evasion manoeuvres",
+      "text": "The dealer will perform escape as a bonus action, provided he is on his magic carpet."
     }
   ],
   "reactions": [
     {
-      "name": "Schütze die Ware!",
-      "text": "Wenn eine Kreatur innerhalb von 1,5 m um die Waren des Händlers einen Angriff gegen eine Ware oder einen Behälter ausführt oder versucht, eine Ware zu stehlen, kann der Händler eine Bewegung von bis zu 3 m ausführen (ohne Gelegenheitsangriffe zu provozieren), um sich zwischen die Kreatur und die Ware zu bringen."
+      "name": "Protect the goods!",
+      "text": "If a creature within 1.5 m of the merchant's goods performs an attack against a commodity or container, or attempts to steal a commodity, the merchandise can perform a movement of up to 3 m (without provoking casual attacks) to get between the creature and the commodity."
     }
   ],
   "legendary_actions": [],
@@ -141,5 +191,9 @@
   "regional_effects": [],
   "background": "",
   "personality": "",
-  "inventory": ["[[item:lederruestung]]", "[[item:doppelklingen-krummsaebel]]", "[[item:beutel|Geldbeutel mit 1500 GM]]"]
+  "inventory": [
+    "[[item:lederruestung]]",
+    "[[item:doppelklingen-krummsaebel]]",
+    "[[item:beutel|Purse with 1500 GP]]"
+  ]
 }

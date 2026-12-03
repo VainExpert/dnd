@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 134,
-    "formula": ""
+    "formula": "16d10 + 48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 35
+  },
   "abilities": {
     "str": 14,
     "dex": 18,
@@ -38,7 +40,8 @@
   ],
   "challenge": {
     "cr": "7",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2900
   },
   "traits": [
     {
@@ -73,5 +76,26 @@
       "text": "The queen launches a\nvolley of deadly thorns in a 30-foot cone. Each creature\nin the area must make a DC 14 Dexterity saving throw,\ntaking 35 (10d6) piercing damage on a failed save, or\nhalf as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "emerald bark armor",
+  "saving_throws": "Dex +7, Cha +6",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "condition_immunities": [
+    "poisoned, charmed"
+  ],
+  "damage_resistances": [
+    "piercing"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Strike",
+      "text": "The queen makes an attack with her shortsword\nor her longbow."
+    },
+    {
+      "name": "Swift Repositioning",
+      "text": "The queen can move up to half of\nher movement speed without provoking attacks of\nopportunity."
+    }
+  ],
+  "legendary_actions_intro": "The queen can take 3 legendary actions, choosing from\nthe options below. Only one legendary action can be\nused at a time and only at the end of another creature’s\nturn. The queen regains spent legendary actions at the\nstart of her turn.",
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the queen takes a\nlair action to cause one of the following effects; the queen\ncan’t use the same effect two rounds in a row.\n\n* Vines erupt from the floor and attempt to envelop a\ncreature the queen can see within 120 feet of her. The\ntarget must succeed on a DC 14 Strength saving throw or\nbecome restrained. A creature can use its action to make a\nDC 14 Strength saving throw, ending the effect on a\nsuccess. The vines wilt away when the queen uses this lair\naction again or when she dies.\n\n* A burst of thorns explodes from the wall and launch at two\ncreatures with deadly precision. Those creatures must\nsucceed on a DC 14 Dexterity saving throw or take 17\n(5d6) piercing damage.\n\n* A magical green energy billows around one creature the\nqueen can see within 120 feet of her. The creature must\nmake a DC 14 Wisdom saving throw or or be charmed by\nthe queen until she chooses another lair action."
 }

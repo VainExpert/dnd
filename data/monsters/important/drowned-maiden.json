@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 90,
-    "formula": ""
+    "formula": "20d8"
   },
   "speed": {
+    "walk": 30,
     "swim": 40
   },
   "abilities": {
@@ -39,11 +40,27 @@
   "traits": [
     {
       "name": "Grasping Hair",
-      "text": "The drowned maiden's hair attacks as though it were three separate limbs, each of which can be attacked (AC 19; 15 hit points; immunity to necrotic, poison, and psychic damage; resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't silvered). A lock of hair can be broken if a creature takes an action and succeeds on a DC 15 Strength check against it."
+      "text": "The drowned maiden's hair attacks as though it were three separate limbs, each of which can be attacked (AC 19; 15 hit points; immunity to necrotic, poison, and psychic damage; resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't silvered). A lock of hair can be broken if a creature takes an action and succeeds on a DC 15 Strength check against it.",
+      "rolls": [
+        {
+          "kind": "check",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The drowned maiden's innate spellcasting ability is Charisma (spell save DC 15). She can innately cast the following spells, requiring no material components:\n\nAt will: disguise self, silence"
+      "text": "The drowned maiden's innate spellcasting ability is Charisma (spell save DC 15). She can innately cast the following spells, requiring no material components:\n\nAt will: disguise self, silence",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -55,17 +72,76 @@
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 3) slashing damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hair",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 20 ft., one target. Hit: 14 (2d10 + 3) slashing damage, and the target is grappled (escape DC 16). Three creatures can be grappled at a time."
+      "text": "Melee Weapon Attack: +6 to hit, reach 20 ft., one target. Hit: 14 (2d10 + 3) slashing damage, and the target is grappled (escape DC 16). Three creatures can be grappled at a time.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d10+3",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Kiss",
       "type": "special",
-      "text": "The drowned maiden can kiss one target that is grappled and adjacent to her. The target must succeed on a DC 15 Charisma saving throw or take 1d6 Strength damage."
+      "text": "The drowned maiden can kiss one target that is grappled and adjacent to her. The target must succeed on a DC 15 Charisma saving throw or take 1d6 Strength damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "cha",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "ability-score",
+          "ability": "strength",
+          "dice": "1d6",
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Reel",
@@ -73,5 +149,17 @@
       "text": "The drowned maiden pulls a grappled creature of Large size or smaller up to 15 feet straight toward herself."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Cha +7",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ]
 }

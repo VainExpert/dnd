@@ -1,6 +1,6 @@
 {
-  "name": "Lippen",
-  "size": "Mittelgroß",
+  "name": "Belabra",
+  "size": "Medium",
   "type": {
     "type": "aberration",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
   "speed": {
+    "walk": 5,
     "fly": 30
   },
   "abilities": {
@@ -40,31 +41,37 @@
   },
   "traits": [
     {
-      "name": "Saurer Blut",
-      "text": "Jedes Mal, wenn das Belabra von einem Angriff getroffen wird,\nder durchdringenden oder schneidenden Schaden verursacht, müssen alle Kreaturen im Umkreis10\nfeetvon  des Belabra einenDC 12  Geschicklichkeits-Rettungswurf\nausführen oder werden mit dem Blut des Belabra bespritzt. Bei einem misslungenen Rettungswurf erleidet die\nKreatur 4 (1d6 + 1) Säureschaden und hat aufgrund von Niesen\nund teilweiser Blindheit bis zum Ende des nächsten\nZugs des Belabra\nNachteil bei Angriffen, Rettungswürfen oder Fähigkeitsproben."
+      "name": "Acidic Blood",
+      "text": "Each time the belabra is hit with an attack\nthat does piercing or slashing damage, all creatures within 10\nfeet of the belabra must make a DC 12 Dexterity saving throw\nor be sprayed with the belabra’s blood. On a failed save, the\ncreature takes 4 (1d6 + 1) acid damage and has disadvantage\non attacks, saving throws, or ability checks, due to sneezing\nand partial blindness, until the end of the belabra’s next\nturn."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das Belabra führt drei Angriffe aus: einen\nmit seinem Schlag und zwei mit seinen Tentakeln. Wenn es ein Ziel festhält,\nbeißt es dieses anstelle eines Tentakelangriffs."
+      "text": "The belabra makes three attacks: one\nwith its slam and two with its tentacles. If it is grappling\na target, it will bite the target in place of a tentacle attack."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d8 + 2) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 auf Treffer, Reichweite5 ft: ., ein Ziel. Treffer: 5\n(1d6 + 2) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5\n(1d6 + 2) bludgeoning damage."
     },
     {
-      "name": "Tentakel",
+      "name": "Tentacles",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffer, Reichweite 1,5 m., ein Ziel. Treffer:\n9 (2d6 + 2) Durchbohrungsschaden, und das Ziel wird festgehalten (Befreiung DC 12). Bis\nder Festhalteschlag endet, ist das Ziel bewegungsunfähig und erleidet zu Beginn seines Zuges 4 (1d6 + 1) Durchbohrungsschaden\ndurch die Stacheln der Tentakel. Das Belabra kann\ndrei Ziele gleichzeitig festhalten."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit:\n9 (2d6 + 2) piercing damage, and target is grappled (escape DC 12). Until\nthe grapple ends, the target is restrained and takes 4 (1d6 + 1) piercing\ndamage from the tentacle barbs at the start of its turn. The belabra can\ngrapple three targets at the same time."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/belabra",
+  "aliases": [
+    "Lippen"
+  ]
 }

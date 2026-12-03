@@ -1,16 +1,71 @@
 {
   "id": "waffe-des-glaubens",
-  "name": "Waffe des Glaubens",
+  "name": "Spiritual Weapon",
   "level": 2,
-  "school": "Hervorrufung",
-  "casting_time": "1 Bonus Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "1 min",
-  "concentration": false,
+  "school": "Evocation",
+  "casting_time": "1 Bonus Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
   "ritual": false,
   "classes": [
-    "Kleriker"
+    "Cleric"
   ],
-  "text": "Du erzeugst eine schwebende Spektralwaffe in Reichweite, die während der Wirkungsdauer oder bis du den Zauber erneut wirkst, bestehen bleibt.\nBeim Wirken kannst du einen Nahkampf-Zauberangriff gegen eine Kreatur im Abstand von bis zu 1,5 m von der Waffe ausführen.\nBei Treffer: 1W8 + dein Zauberfähigkeit-Modifikator Energieschaden.\nAls Bonus Aktion kann die Waffe in einem Zug bis zu 6 m bewegt werden und einen weiteren Angriff gegen eine Kreatur im Abstand von bis zu 1,5 m von ihr ausführen.\nDie Waffe hat die Form deiner Wahl, bevorzugt in der Form der Waffe deines Gottes.\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Schaden"
+  "text": "You create a floating, spectral force that resembles a weapon of your choice and lasts for the duration. The force appears within range in a space of your choice, and you can immediately make one melee spell attack against one creature within 5 feet of the force. On a hit, the target takes Force damage equal to 1d8 plus your spellcasting ability modifier.\n\nAs a Bonus Action on your later turns, you can move the force up to 20 feet and repeat the attack against a creature within 5 feet of it.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for every slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 319,
+  "aliases": [
+    "Waffe des Glaubens"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "melee",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "1d8",
+      "add_ability_modifier": true,
+      "timing": "on-hit",
+      "text": "On a hit, the target takes Force damage equal to 1d8 plus your spellcasting ability modifier.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for every slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-force",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-evocation",
+    "concentration",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-force",
+    "scaling"
+  ]
 }

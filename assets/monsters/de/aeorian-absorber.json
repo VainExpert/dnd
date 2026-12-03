@@ -1,6 +1,6 @@
 {
   "name": "Aeorian Absorber",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,15 @@
       "explorers-guide-to-wildemount"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 15,
   "hp": {
     "average": 171,
-    "formula": ""
+    "formula": "18d10 + 72"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 18,
@@ -35,39 +37,53 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der Absorber gewährt einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The absorber has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Heranstürzen",
-      "text": "Bewegt sich der Absorber mindestens20 feetgerade auf eine Kreatur zu und trifft diese im selben Zug mit einem Klauenangriff, muss das Ziel einenDC 17Stärke-Rettungswurf bestehen oder wird zu Boden geworfen. Befindet sich das Ziel am Boden, kann der Absorber als Bonusaktion einen Bissangriff gegen es ausführen."
+      "name": "Pounce",
+      "text": "If the absorber moves at least 20 feet straight toward a creature and then hits its claws attack on the same turn, that target must succeed on a DC 17 Strength saving throw or be knocked prone. If the target is prone, the absorber can make one bite attack against it as a bonus action."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Absorber führt drei Angriffe aus: einen mit seinem Biss oder seinem „Mind Bolt“ und zwei mit seinen Klauen."
+      "text": "The absorber makes three attacks: one with its bite or Mind Bolt and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 zum Treffen, Reichweite:1,5 m ., eine Kreatur. Treffer: 10 (1d10 + 5) Durchdringungsschaden plus 5 (1d10) Kraftschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one creature. Hit: 10 (1d10 + 5) piercing damage plus 5 (1d10) force damage."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +9 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d6 + 5) Schnittschaden plus 3 (1d6) Kraftschaden."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) slashing damage plus 3 (1d6) force damage."
     },
     {
-      "name": "Alles im Shop",
+      "name": "Mind Bolt",
       "type": "special",
-      "text": "Fernkampf-Zauberangriff: +8 auf Treffer, Reichweite 36 m., eine Kreatur. Treffer: 22 (4d10) psychischer Schaden."
+      "text": "Ranged Spell Attack: +8 to hit, range 120 ft., one creature. Hit: 22 (4d10) psychic damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +6, Cha +3",
+  "senses": "darkvision 120 ft., passive Perception 16",
+  "damage_immunities": [
+    "radiant, necrotic"
+  ],
+  "reactions": [
+    {
+      "name": "Tail Ray",
+      "text": "When the absorber takes damage from a spell, the absorber takes only half the triggering damage. If the spellcaster is within 60 feet of the absorber, the absorber can force the caster to make a DC 16 Dexterity saving throw. Unless the save succeeds, the caster takes the other half of the damage."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aeorian-absorber"
 }

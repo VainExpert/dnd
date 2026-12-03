@@ -23,10 +23,20 @@
     .sheet-list{margin:0;padding-left:16px;font-size:12px;line-height:1.35}
     .sheet-ability{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
     .sheet-muted{font-size:10px;color:#555;text-transform:uppercase}
+    .sheet-control-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+    .sheet-control-group{display:grid;align-content:start;gap:8px;padding:12px;border:1px solid var(--rule-soft);border-radius:8px}
+    .sheet-control-group h3,.sheet-control-group p,.sheet-control-group ul{margin:0}
+    .sheet-control-group ul{display:grid;gap:10px;padding-left:18px}
+    .sheet-control-row{display:flex;flex-wrap:wrap;gap:6px;align-items:end}
+    .sheet-control-row label{display:grid;gap:3px}
+    .sheet-control-row input[type=number]{width:75px}
+    .sheet-control-row input:not([type]){max-width:180px}
+    .sheet-notes{margin:0 0 12px}
+    .sheet-notes textarea{width:100%;min-height:110px;box-sizing:border-box;resize:vertical}
     .span-2{grid-column:span 2}.span-3{grid-column:span 3}.span-4{grid-column:span 4}.span-6{grid-column:span 6}.span-8{grid-column:span 8}.span-12{grid-column:span 12}
     @media print{
       body{background:#fff!important;color:#000!important}
-      .topbar,.sidebar,nav,.pc-actions,#nav,.site-nav{display:none!important}
+      .topbar,.sidebar,nav,.pc-actions,#nav,.site-nav,#characterEditor{display:none!important}
       .main,.content{max-width:none!important;margin:0!important;padding:0!important}
       .sheet-pages{display:block}
       .sheet-page{box-shadow:none;border-radius:0}
@@ -45,6 +55,24 @@
 
   <main class="main">
     <div class="content" style="max-width:980px;">
+      <section id="characterEditor" class="mini-box" hidden>
+        <h2 class="mini-box-title">Charakter verwalten</h2>
+        <div class="sheet-control-row">
+          <button class="select" type="button" data-sheet-open>Charakter bearbeiten</button>
+          <button class="select" type="button" data-sheet-refresh hidden>Neu laden</button>
+          <a data-sheet-rolls hidden>Charakterwürfe</a>
+        </div>
+        <p role="status"></p>
+        <form class="sheet-control-group sheet-notes" data-sheet-notes hidden>
+          <label for="characterNotes"><strong>Charakternotizen</strong></label>
+          <textarea id="characterNotes" name="text" class="select" rows="5"></textarea>
+          <div class="sheet-control-row">
+            <button type="submit" class="select">Notizen speichern</button>
+            <p data-sheet-note-status role="status"></p>
+          </div>
+        </form>
+        <div data-sheet-controls></div>
+      </section>
       <div id="view"></div>
     </div>
   </main>
@@ -67,16 +95,21 @@
       normalizeSpell,
       formatSpeedList,
       renderRollExpressionHtml,
+      characterRollStats,
       buildLookupIndex,
       resolveEntityRef,
       entityLinkHtml,
       renderCompleteRecord
     } from "../../lib.js?v=codex-20261008";
+    import { applySheetProgress } from "../../character-sheet.js";
+    import { loadEditableSheet, mountEditableSheet } from "../../character-sheet-controls.js";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
+    const activeCampaign = params.get("campaign");
+    const editorEnabled = params.get("draft") !== "builder" && (activeCampaign || params.get("view") !== "player");
     const isPublicSite = !!window.DND_PUBLICATION;
     const isPlayerView = isPublicSite || params.get("view") === "player";
     const isSheetView = params.get("sheet") === "1";
@@ -101,7 +134,9 @@
       return loadRecord("../../data/pcs", id).catch(() => null);
     }
 
-    const rawPc = await loadPc();
+    const basePc = await loadPc();
+    const editableSheet = editorEnabled && basePc ? await loadEditableSheet(id, activeCampaign) : {};
+    const rawPc = editableSheet.sheet?.progress ? applySheetProgress(basePc, editableSheet.sheet.progress) : basePc;
     const p = normalizePc(rawPc);
     if (!p) {
       view.innerHTML = `<p>SC nicht gefunden: <code>${escapeHtml(id)}</code></p>`;
@@ -224,6 +259,7 @@
         requiresAttunement: Boolean(normalized.requires_attunement || normalized.attunement),
         consumable: Boolean(normalized.consumable),
         equipSlot: normalized.equip_slot || normalized.equipSlot || "",
+        handsRequired: normalized.hands_required ?? normalized.handsRequired ?? null,
         weapon: normalized.weapon || null,
         armor: normalized.armor || null,
         charges: normalized.charges || null,
@@ -296,6 +332,7 @@
           requiresAttunement: Boolean(item.requiresAttunement),
           consumable: Boolean(item.consumable),
           equipSlot: item.equipSlot || item.equip_slot || "",
+          handsRequired: item.handsRequired ?? item.hands_required ?? null,
           weapon: item.weapon || null,
           armor: item.armor || null,
           charges: item.charges || null,
@@ -428,6 +465,7 @@
         armor: "armor",
         ruestung: "armor",
         shield: "shield",
+        "off-hand": "shield",
         schild: "shield",
         head: "head",
         kopf: "head",
@@ -438,15 +476,22 @@
         hands: "hands",
         waist: "waist",
         back: "back",
+        chest: "chest",
+        eyes: "eyes",
+        wrists: "wrists",
         body: "body",
+        worn: "worn",
         hand: "held",
         held: "held"
       };
       if (explicitMap[explicitSlot]) {
         const slot = explicitMap[explicitSlot];
         if (slot === "finger") return { slot, slotLabel: "Finger", slotCost: numberValue(entry.qty, 1), handCost: 0 };
-        if (slot === "held") return { slot, slotLabel: "Hand", slotCost: 0, handCost: numberValue(entry.qty, 1) };
-        return { slot, slotLabel: { armor: "Ruestung", shield: "Schild", head: "Kopf", neck: "Hals", cloak: "Umhang", feet: "Fuesse", hands: "Haende", waist: "Guertel", back: "Ruecken", body: "Kleidung" }[slot] || slot, slotCost: 1, handCost: slot === "shield" ? 1 : 0 };
+        if (slot === "held") {
+          const hands = item.handsRequired ?? item.hands_required ?? (item.weapon?.properties?.includes?.("two-handed") ? 2 : 1);
+          return { slot, slotLabel: hands === 2 ? "Beide Hände" : "Hand", slotCost: 0, handCost: hands * numberValue(entry.qty, 1) };
+        }
+        return { slot, slotLabel: { armor: "Ruestung", shield: "Schild", head: "Kopf", neck: "Hals", cloak: "Umhang", feet: "Fuesse", hands: "Haende", waist: "Guertel", back: "Ruecken", chest: "Brust", eyes: "Augen", wrists: "Handgelenke", body: "Kleidung" }[slot] || slot, slotCost: 1, handCost: slot === "shield" ? 1 : 0 };
       }
 
       if (/ring|reif/.test(hay)) return { slot: "finger", slotLabel: "Finger", slotCost: numberValue(entry.qty, 1), handCost: 0 };
@@ -481,6 +526,9 @@
       hands: 1,
       waist: 1,
       back: 1,
+      chest: 1,
+      eyes: 1,
+      wrists: 1,
       body: 1
     };
 
@@ -520,6 +568,9 @@
             hands: "Handschuhe",
             waist: "Guertel",
             back: "Ruecken",
+            chest: "Brust",
+            eyes: "Augen",
+            wrists: "Handgelenke",
             body: "Kleidung"
           };
           return `${labels[slot] || slot} ist bereits belegt (${usage.slots[slot]}/${limit}).`;
@@ -1949,7 +2000,7 @@
       const currentId = encodeURIComponent(p.id || id || p.name || "");
       const gmUrl = `pc.html?id=${currentId}&view=gm`;
       const playerUrl = `pc.html?id=${currentId}&view=player`;
-      const sheetUrl = `pc.html?id=${currentId}&sheet=1`;
+      const sheetUrl = `pc.html?${new URLSearchParams({ id, sheet: "1", ...(activeCampaign ? { campaign: activeCampaign } : {}) })}`;
       return `
         <div class="pc-actions">
           <a class="pc-action" href="${escapeHtml(isPublicSite ? playerUrl : isPlayerView ? gmUrl : playerUrl)}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
@@ -1974,7 +2025,7 @@
               <div class="mini-box-title">Werte</div>
               <div class="mini-box-text">
                 ${p.ac != null ? `<div><b>RK:</b> ${escapeHtml(p.ac)}</div>` : ""}
-                ${p.hp != null ? `<div><b>HP:</b> ${escapeHtml(p.hp)}</div>` : ""}
+                ${p.hp != null ? `<div><b>HP:</b> <span data-live-sheet-hp>${escapeHtml(p.hp)}</span></div>` : ""}
                 ${p.hit_dice ? `<div><b>Trefferwürfel:</b> ${formatScalar(p.hit_dice, "hit_dice")}</div>` : ""}
                 ${p.speed != null ? `<div><b>Bewegung:</b> ${escapeHtml(p.speed)}</div>` : ""}
                 ${p.player ? `<div><b>Spieler:</b> ${escapeHtml(p.player)}</div>` : ""}
@@ -1993,6 +2044,7 @@
                 </div>
               </div>
             ` : ""}
+            ${renderInfoBox("Charakterwürfe", characterChecksHtml)}
             ${spellSections.length ? renderInfoBox("Zauber", renderSectionList("spell", spellSections, "../zauber/")) : ""}
             ${itemSections.length ? renderInfoBox("Gegenstände", renderSectionList("item", itemSections, "../items/")) : ""}
             ${publicFeatures.length ? renderInfoBox("Features", renderDefinitionList(publicFeatures)) : ""}
@@ -2078,7 +2130,7 @@
               <div class="sheet-box span-2"><h3>RK</h3><div class="sheet-value">${escapeHtml(p.ac ?? "")}</div></div>
               <div class="sheet-box span-2"><h3>Initiative</h3><div class="sheet-value">${escapeHtml(combat.initiative != null ? fmtSigned(combat.initiative) : fmtSigned(mod(ab.dex ?? 10)))}</div></div>
               <div class="sheet-box span-2"><h3>Bewegung</h3><div class="sheet-value">${escapeHtml(p.speed || "")}</div></div>
-              <div class="sheet-box span-3"><h3>HP</h3><div class="sheet-value">${escapeHtml(p.hp ?? "")}</div></div>
+              <div class="sheet-box span-3"><h3>HP</h3><div class="sheet-value" data-live-sheet-hp>${escapeHtml(p.hp ?? "")}</div></div>
               <div class="sheet-box span-3"><h3>Trefferwuerfel</h3><div class="sheet-value">${escapeHtml(p.hit_dice || "")}</div></div>
               <div class="sheet-box span-6"><h3>Rettungswurf-Modifikatoren</h3><div class="sheet-lines">${escapeHtml(Object.entries(saves).map(([key, value]) => `${key}: ${fmtSigned(Number(value?.save ?? mod(value?.score ?? value ?? 10)) || 0)}`).join("\n"))}</div></div>
               <div class="sheet-box span-6"><h3>Fertigkeiten</h3><div class="sheet-lines">${escapeHtml(skillRows.join("\n"))}</div></div>
@@ -2221,12 +2273,22 @@
     const personality = character.personality || {};
     const backstory = character.backstory || {};
     const dynamicInventoryEntries = readDynamicInventoryEntries(p);
+    const checks = characterRollStats(rawPc, isPlayerView ? [] : dynamicInventoryEntries);
+    const checkLabels = { str: "Stärke", dex: "Geschicklichkeit", con: "Konstitution", int: "Intelligenz", wis: "Weisheit", cha: "Charisma" };
+    const localRolls = [
+      ...Object.entries(checks.saves).map(([ability, value]) => [`${checkLabels[ability]}-Rettungswurf`, value]),
+      ["Initiative", checks.initiative], ["Zauberangriff", checks.spellAttack]
+    ].filter(([, value]) => Number.isSafeInteger(value));
+    const characterChecksHtml = `${localRolls.length ? `<div class="pillbar">${localRolls.map(([name, value]) =>
+      `<span class="pill">${renderRollExpressionHtml(`1d20${fmtSigned(value)}`, `${name} ${fmtSigned(value)}`)}</span>`).join("")}</div>` : ""}
+      ${checks.spellSaveDc === null ? "" : `<p>Zauberrettungs-SG ${checks.spellSaveDc}</p>`}`.trim();
     const dynamicInventoryHtml = renderDynamicInventory(dynamicInventoryEntries);
     const dynamicWeaponsHtml = renderDynamicWeapons(dynamicInventoryEntries);
     const dynamicActionsHtml = renderDynamicActions(dynamicInventoryEntries);
     const dynamicSpellsHtml = renderDynamicSpells(dynamicInventoryEntries);
     const characterInventoryEditorHtml = isPlayerView ? "" : renderCharacterInventoryEditor();
-    const resourceList = isPlayerView ? [] : collectResources({ spellcasting, features, inventoryEntries: dynamicInventoryEntries });
+    const resourceList = isPlayerView ? [] : collectResources({ spellcasting, features, inventoryEntries: dynamicInventoryEntries })
+      .filter(resource => !editorEnabled || resource.type === "item");
     const resourceTrackerHtml = isPlayerView ? "" : renderResourceTracker(resourceList);
 
     const identityDetails = renderDefinitionList(Object.entries(identity).filter(([key]) => !["name", "player_name", "class", "race"].includes(key)));
@@ -2237,6 +2299,7 @@
     const rawSections = [
       ["Identität", identityDetails],
       ["Kampf", combatDetails],
+      ["Charakterwürfe", characterChecksHtml],
       ["Angriffe und Zaubertricks", renderAttacks(combat.attacks_and_cantrips)],
       ["Übungen", renderValue(proficiencies)],
       ["Zauberwirken", spellcastingDetails],
@@ -2268,7 +2331,7 @@
             <div class="mini-box-title">Werte</div>
             <div class="mini-box-text">
               ${p.ac != null ? `<div><b>AC:</b> ${escapeHtml(p.ac)}</div>` : ""}
-              ${p.hp != null ? `<div><b>HP:</b> ${escapeHtml(p.hp)}</div>` : ""}
+              ${p.hp != null ? `<div><b>HP:</b> <span data-live-sheet-hp>${escapeHtml(p.hp)}</span></div>` : ""}
               ${p.hit_dice ? `<div><b>Trefferwürfel:</b> ${formatScalar(p.hit_dice, "hit_dice")}</div>` : ""}
               ${p.speed != null ? `<div><b>Bewegung:</b> ${escapeHtml(p.speed)}</div>` : ""}
               ${p.player ? `<div><b>Spieler:</b> ${escapeHtml(p.player)}</div>` : ""}
@@ -2333,6 +2396,10 @@
       bindLevelUpPanel();
       bindResourceTracker(resourceList);
       bindCharacterInventoryEditor();
+    }
+
+    if (editorEnabled) {
+      mountEditableSheet(document.getElementById("characterEditor"), { id, campaign: activeCampaign, raw: basePc, initial: editableSheet });
     }
   </script>
 </body>

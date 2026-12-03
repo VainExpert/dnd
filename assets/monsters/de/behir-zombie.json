@@ -1,6 +1,6 @@
 {
   "name": "Behir Zombie",
-  "size": "Riesig",
+  "size": "Huge",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 17,
   "hp": {
     "average": 168,
-    "formula": ""
+    "formula": "16d12 + 64"
   },
   "speed": {
+    "walk": 50,
     "climb": 40
   },
   "abilities": {
@@ -33,35 +34,46 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
-      "name": "Die Standhaftigkeit der Untoten",
-      "text": "Wenn der Schaden die Lebenspunkte des Zombies auf 0 reduziert,\nmuss er einen Konstitutions-Rettungswurf mit einer Schwierigkeitsklasse von 5 + dem erlittenen Schaden\nausführen, es sei denn, es handelt sich um Strahlenschaden oder um einen kritischen Treffer. Bei Erfolg\nsinkt die Lebenspunktzahl des Zombies stattdessen auf 1."
+      "name": "Undead Fortitude",
+      "text": "If damage reduces the zombie to 0 hit points, it\nmust make a Constitution saving throw with a DC of 5 + the damage\ntaken, unless the damage is radiant or from a critical hit. On a success, the\nzombie drops to 1 hit point instead."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Zombie führt zwei Angriffe aus: einen durch seinen Biss und einen\ndurch sein Würgegriff."
+      "text": "The zombie makes two attacks: one with its bite and one\nwith its constrict."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +10 auf Treffer, Reichweite5 ft: ., ein Ziel. Treffer: 17\n(2d10 + 6) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 17\n(2d10 + 6) piercing damage."
     },
     {
-      "name": "Einschnüren",
+      "name": "Constrict",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +10 zum Treffen, Reichweite:1,5 m 0 m, eine große oder\nkleinere Kreatur. Treffer: 17 (2d10 + 6) Schlagschaden plus 17 (2d10 +\n6) Schnittschaden. Das Ziel wird festgehalten (Befreiung:DC 16 ), sofern der Zombie\nnicht bereits eine andere Kreatur festhält, und das Ziel ist bewegungsunfähig, bis dieser\nFesthaltgriff endet."
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one Large or\nsmaller creature. Hit: 17 (2d10 + 6) bludgeoning damage plus 17 (2d10 +\n6) slashing damage. The target is grappled (escape DC 16) if the zombie\nisn’t already constricting a creature, and the target is restrained until this\ngrapple ends."
     },
     {
-      "name": "Schwalbe",
+      "name": "Swallow",
       "type": "special",
-      "text": "Der Zombie führt einen Bissangriff gegen ein mittelgroßes oder kleineres\nZiel aus, das er im Schwitzkasten hält. Trifft der Angriff, wird das Ziel zusätzlich verschlungen, und\nder Schwitzkasten endet. Während es verschlungen ist, ist das Ziel geblendet und gefesselt, es\nhat vollständige Deckung gegen Angriffe und andere Effekte außerhalb des Zombies und\nerleidet zu Beginn jedes Zuges des Zombies 21 (6d6) nekrotischen Schaden.\nEin Behir-Zombie kann jeweils nur eine Kreatur verschluckt haben.\n\nStirbt der Zombie, ist die verschluckte Kreatur nicht mehr durch ihn bewegungsunfähig und\nkann aus der Leiche entkommen, indem sie15 ft 10 Fuß Bewegungsreichweite nutzt und sich dabei in Bauchlage befindet."
+      "text": "The zombie makes one bite attack against a Medium or smaller\ntarget it is grappling. If the attack hits, the target is also swallowed, and\nthe grapple ends. While swallowed, the target is blinded and restrained, it\nhas total cover against attacks and other effects outside the zombie, and it\ntakes 21 (6d6) necrotic damage at the start of each of the zombie’s turns.\nA behir zombie can have only one creature swallowed at a time.\n\nIf the zombie dies, a swallowed creature is no longer restrained by it and\ncan escape from the corpse by using 15 ft. of movement, exiting prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +2",
+  "senses": "darkvision 90 ft., passive Perception 8",
+  "damage_immunities": [
+    "lightning, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/behir-zombie"
 }

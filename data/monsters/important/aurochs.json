@@ -1,6 +1,6 @@
 {
-  "name": "Auerochse",
-  "size": "Groß",
+  "name": "Aurochs",
+  "size": "Large",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +10,15 @@
       "volos-guide"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 11,
   "hp": {
     "average": 38,
-    "formula": ""
+    "formula": "4d10+16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 20,
     "dex": 10,
@@ -34,16 +36,55 @@
   },
   "traits": [
     {
-      "name": "Last",
-      "text": "Wenn sich der Auerochse mindestens20 feet  geradlinig auf ein Ziel zubewegt und es dann im selben Zug mit einem Hornstoß trifft, erleidet das Ziel zusätzlich 9 (2d8) Durchschlagschaden. Handelt es sich bei dem Ziel um eine Kreatur, muss diese einenDC 15  Stärke-Rettungswurf bestehen oder wird zu Boden geworfen."
+      "name": "Charge",
+      "text": "If the aurochs moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8",
+          "average": 9,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Um",
+      "name": "Gore",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 14 (2d8+5) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8+5) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d8+5",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aurochs",
+  "aliases": [
+    "Auerochse"
+  ]
 }

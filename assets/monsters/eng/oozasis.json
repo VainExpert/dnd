@@ -14,9 +14,10 @@
   "ac": 7,
   "hp": {
     "average": 217,
-    "formula": ""
+    "formula": "14d20 + 70"
   },
   "speed": {
+    "walk": 20,
     "climb": 20,
     "swim": 20
   },
@@ -79,5 +80,19 @@
       "text": "The oozasis sublimates its waters into a vapor that fills a disk centered on the oozasis, 60 feet in radius, and 10 feet thick. All creatures in the area are affected by either the calm emotions spell or the confusion spell (save DC 16). The oozasis chooses which effect to use, and it must be the same for all creatures."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Int +5, Wis +10, Cha +8",
+  "senses": "blindsight 60 ft. (blind beyond this radius), tremorsense 120 ft., passive Perception 20",
+  "damage_immunities": [
+    "acid"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, prone"
+  ],
+  "damage_resistances": [
+    "fire, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "thunder"
+  ]
 }

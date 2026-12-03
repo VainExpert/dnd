@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 28,
-    "formula": ""
+    "formula": "8d4 + 8"
   },
   "speed": {
+    "walk": 15,
     "fly": 40
   },
   "abilities": {
@@ -52,19 +53,65 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The lantern dragonette's innate spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* 1/day each: <i>burning hands, color spray, scorching ray</i>"
+      "text": "The lantern dragonette's innate spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* 1/day each: <i>burning hands, color spray, scorching ray</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Vulnerable to Magical Darkness",
-      "text": "A lantern dragonette in an area of magical darkness loses its lantern belly ability and its ability to fly. It also suffers 1d6 radiant damage for every minute of exposure."
+      "text": "A lantern dragonette in an area of magical darkness loses its lantern belly ability and its ability to fly. It also suffers 1d6 radiant damage for every minute of exposure.",
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "1d6",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+1",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +3, Wis +3, Cha +3",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "condition_immunities": [
+    "paralyzed, unconscious"
+  ],
+  "speed_note": "15 ft., fly 40 ft. (hover)"
 }

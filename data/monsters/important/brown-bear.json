@@ -1,5 +1,9 @@
 {
   "name": "Brown Bear",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 350,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,17 +16,22 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
-    "average": 34,
-    "formula": ""
+    "average": 22,
+    "formula": "3d10 + 6"
   },
   "speed": {
+    "walk": 40,
     "climb": 30
   },
   "abilities": {
-    "str": 19,
-    "dex": 10,
-    "con": 16,
+    "str": 17,
+    "dex": 12,
+    "con": 15,
     "int": 2,
     "wis": 13,
     "cha": 7
@@ -31,33 +40,66 @@
     "Perception": 3
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1",
     "xp": 200,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Keen Smell",
-      "text": "The bear has advantage on Wisdom (Perception) checks that rely on smell."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The bear makes two attacks: one with its bite and one with its claws."
+      "text": "The bear makes one Bite attack and one Claw attack."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage. If the target is a Large or smaller creature, it has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Arctic",
+    "Forest",
+    "Hill"
+  ]
 }

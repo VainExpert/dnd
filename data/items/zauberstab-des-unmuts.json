@@ -1,21 +1,21 @@
 {
   "id": "zauberstab-des-unmuts",
   "type": "item",
-  "name": "Zauberstab des Unmuts",
+  "name": "Wand of Scowls",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schreiner"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Carpenter"
   ],
-  "rules_version": "2024",
-  "source": "PHB'24",
+  "rules_version": "2014",
+  "source": "XGE",
   "item_category": "wand",
-  "rarity": "gewöhnlich",
+  "rarity": "common",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 50,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,11 +39,36 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Der Zauberstab hat 3 Ladungen. Wenn er gehalten wird, kann mit einer Aktion eine Ladung verwendet werden um einen Humanoiden in 9 m Abstand, den du sehen kannst, als Ziel zu wählen. Das Ziel muss einen SG-10 CHA-Rettungswurf machen oder ist gezwungen für 1 min zu fisnter zu blicken. Der Zauberstab bekommt alle Ladungen am Morgen wieder. Wenn die letzte Ladung verwendet wurde, muss ein W20 gewürfelt werden. Bei einer 1 wird er zu einem Zauberstab des Lächelns.",
+  "text": "This wand has 3 charges. While holding it, you can use an action to expend 1 of its charges and target a humanoid you can see within 30 feet of you. The target must succeed on a DC 10 Charisma saving throw or be forced to scowl for 1 minute.\n\nThe wand regains all expended charges daily at dawn. If you expend the wand's last charge, roll a d20. On a 1, the wand transforms into a wand of smiles.",
   "tags": [
-    "magisch",
-    "zauberstab",
-    "ladungen",
-    "aktion"
+    "wand",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "save-cha",
+    "magic",
+    "Loads",
+    "action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 140,
+  "aliases": [
+    "Zauberstab des Unmuts"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "cha",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "save-cha"
   ]
 }

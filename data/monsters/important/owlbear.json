@@ -1,5 +1,9 @@
 {
   "name": "Owlbear",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 234,
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,18 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 59,
-    "formula": ""
+    "formula": "7d10 + 21"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40,
+    "climb": 40
+  },
   "abilities": {
     "str": 20,
     "dex": 12,
@@ -26,36 +37,45 @@
     "cha": 7
   },
   "skills": {
-    "Perception": 3
+    "Perception": 5
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "3",
     "xp": 700,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Keen Sight and Smell",
-      "text": "The owlbear has advantage on Wisdom (Perception) checks that rely on sight or smell."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The owlbear makes two attacks: one with its beak and one with its claws."
+      "text": "The owlbear makes two Rend attacks."
     },
     {
-      "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (1d10 + 5) piercing damage."
-    },
-    {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d8+5",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest"
+  ]
 }

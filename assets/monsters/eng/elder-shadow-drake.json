@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 114,
-    "formula": ""
+    "formula": "12d10 + 48"
   },
   "speed": {
+    "walk": 20,
     "fly": 60
   },
   "abilities": {
@@ -77,5 +78,17 @@
       "text": "The elder shadow drake exhales a ball of black liquid that travels up to 60 feet before exploding into a cloud of frigid black mist with a 20-foot radius. Each creature in that sphere takes 42 (12d6) cold damage, or half damage with a successful DC 15 Constitution saving throw. Within the area of effect, the mist snuffs out nonmagical light sources and dispels magical light of 1st level or lower."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +4, Con +7, Cha +4",
+  "senses": "darkvision 120 ft., passive Perception 15",
+  "damage_immunities": [
+    "cold"
+  ],
+  "condition_immunities": [
+    "paralyzed, unconscious"
+  ],
+  "damage_vulnerabilities": [
+    "radiant"
+  ]
 }

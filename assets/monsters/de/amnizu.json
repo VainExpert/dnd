@@ -1,6 +1,6 @@
 {
   "name": "Amnizu",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,14 @@
       "devil"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 21,
   "hp": {
     "average": 202,
-    "formula": ""
+    "formula": "27d8 + 81"
   },
   "speed": {
+    "walk": 30,
     "fly": 40
   },
   "abilities": {
@@ -35,26 +36,66 @@
     "Common",
     "Infernal",
     "telepathy 1",
-    "0 m."
+    "000 ft."
   ],
   "challenge": {
     "cr": "18",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 20000
   },
   "traits": [
     {
-      "name": "Teufelsblick",
-      "text": "Magische Dunkelheit beeinträchtigt die Dunkelheitssicht des Amnizu nicht."
+      "name": "Devil's Sight",
+      "text": "Magical darkness doesn't impede the amnizu's darkvision."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Amnizu basiert auf seiner Intelligenz (ZauberrettungswurfDC 19, +11 auf Treffer bei Zauberangriffen). Der Amnizu kann die folgenden Zauber von Natur aus wirken, ohne dass dafür materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Person bezaubern, Befehl\n\n* Je 3/Tag: Person beherrschen, Feuerball\n\n* Je 1/Tag: Monster beherrschen, Geist schwächen"
+      "name": "Innate Spellcasting",
+      "text": "The amnizu's innate spellcasting ability is Intelligence (spell save DC 19, +11 to hit with spell attacks). The amnizu can innately cast the following spells, requiring no material components:\n\n* At will: <i>charm person, command</i>\n\n* 3/day each: <i>dominate person, fireball</i>\n\n* 1/day each: <i>dominate monster, feeblemind</i>"
     },
     {
-      "name": "Magieresistenz",
-      "text": "Das Amnizu hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The amnizu has advantage on saving throws against spells and other magical effects."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The amnizu uses Poison Mind. It also makes two attacks: one with its whip and one with its Disruptive Touch."
+    },
+    {
+      "name": "Taskmaster Whip",
+      "type": "special",
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 10 (2d4 + 5) slashing damage plus 33 (6d10) force damage."
+    },
+    {
+      "name": "Disruptive Touch",
+      "type": "special",
+      "text": "Melee Spell Attack: +11 to hit, reach 5 ft., one target. Hit: 44 (8d10) necrotic damage."
+    },
+    {
+      "name": "Poison Mind",
+      "type": "special",
+      "text": "The amnizu targets one or two creatures that it can see within 60 feet of it. Each target must succeed on a DC 19 Wisdom saving throw or take 26 (4d12) necrotic damage and is blinded until the start of the amnizu's next turn."
+    },
+    {
+      "name": "Forgetfulness (Recharge 6)",
+      "type": "special",
+      "text": "The amnizu targets one creature it can see within 60 feet of it. That creature must make a DC 18 Intelligence saving throw and on a failure the target is stunned for 1 minute. A stunned creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. If the target remains stunned for the full minute, it forgets everything it sensed, experienced, and learned during the last 5 hours."
+    }
+  ],
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +9, Wis +7, Cha +10",
+  "senses": "darkvision 120 ft., passive Perception 17",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "charmed, poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/amnizu"
 }

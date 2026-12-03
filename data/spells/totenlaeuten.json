@@ -1,18 +1,75 @@
 {
   "id": "totenlaeuten",
-  "name": "Totenläuten",
+  "name": "Toll the Dead",
   "level": 0,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "1,5 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Kleriker",
-    "Hexenmeister",
-    "Magier"
+    "Cleric",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du zeigst auf eine Kreatur, die du in Reichweite siehst. Es hört laute Glocken um sich herum.\nDas Ziel muss einen WIS-Rettungswurf machen.\nBei Fehlschlag: 1W8 nekrotischer Schaden, falls es schon TP verloren hat 1W12.\n\nAuf höheren Level: Schaden steigt um je 1W8 oder 1W12 auf Level 5, 11 und 17."
+  "text": "You point at one creature you can see within range, and the single chime of a dolorous bell is audible within 10 feet of the target. The target must succeed on a Wisdom saving throw or take 1d8 Necrotic damage. If the target is missing any of its Hit Points, it instead takes 1d12 Necrotic damage.\n\nCantrip Upgrade. The damage increases by one die when you reach levels 5 (2d8 or 2d12), 11 (3d8 or 3d12), and 17 (4d8 or 4d12).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 334,
+  "aliases": [
+    "Totenläuten"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "necrotic",
+      "dice": "1d8",
+      "timing": "failed-save",
+      "text": "The target must succeed on a Wisdom saving throw or take 1d8 Necrotic damage.",
+      "inferred_from_text": true
+    },
+    {
+      "type": "necrotic",
+      "dice": "1d12",
+      "text": "If the target is missing any of its Hit Points, it instead takes 1d12 Necrotic damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "text": "Cantrip Upgrade. The damage increases by one die when you reach levels 5 (2d8 or 2d12), 11 (3d8 or 3d12), and 17 (4d8 or 4d12).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-necromancy",
+    "saving-throw",
+    "save-wis",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-necromancy",
+    "saving-throw",
+    "save-wis",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ]
 }

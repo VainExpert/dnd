@@ -15,9 +15,11 @@
   "ac": 13,
   "hp": {
     "average": 18,
-    "formula": ""
+    "formula": "4d6 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 16,
@@ -54,13 +56,67 @@
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 5 (1d4 + 3) slashing damage plus 2\n(1d4) elemental damage (See <i>Dragon's Blood</i> above)."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 5 (1d4 + 3) slashing damage plus 2\n(1d4) acid, lightning, poison, fire, or cold damage, as determined by Dragon's Blood.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "varies",
+          "type_choices": [
+            "acid",
+            "lightning",
+            "poison",
+            "fire",
+            "cold"
+          ],
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Sling",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range\n30/120 ft., one target. Hit: 5 (1d4 + 3)\nbludgeoning damage."
+      "text": "Ranged Weapon Attack: +5 to hit, range\n30/120 ft., one target. Hit: 5 (1d4 + 3)\nbludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_resistances": [
+    "see <i>Dragon’s Blood</i> below"
+  ]
 }

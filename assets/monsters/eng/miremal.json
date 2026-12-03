@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "5d6 + 5"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
@@ -77,5 +78,12 @@
       "text": "The miremal spews a noxious stream of bog filth mixed with stomach acid at a target up to 20 feet away. Target must succeed on a DC 11 Constitution saving throw or be blinded for 1d4 rounds."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "reactions": [
+    {
+      "name": "Muddled Escape (1/Day)",
+      "text": "If an attack would reduce the miremal's hit points to 0, it collapses into a pool of filth-laden swamp water and its hit points are reduced to 1 instead. The miremal can move at its normal speed in this form, including moving through spaces occupied by other creatures. As a bonus action at the beginning of the miremal's next turn, it can reform, still with 1 hit point."
+    }
+  ]
 }

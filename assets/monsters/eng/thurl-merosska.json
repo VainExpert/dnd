@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 71,
-    "formula": ""
+    "formula": "11d8+22"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
@@ -64,5 +66,12 @@
       "text": "Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 9 (1d12 + 3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate",
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "Thurl adds 2 to his AC against one melee attack that would hit him. To do so, Thurl must see the attacker and be wielding a melee weapon."
+    }
+  ]
 }

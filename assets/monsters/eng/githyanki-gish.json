@@ -15,9 +15,11 @@
   "ac": 17,
   "hp": {
     "average": 123,
-    "formula": ""
+    "formula": "19d8 + 38"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 15,
@@ -53,6 +55,21 @@
       "text": "When the githyanki uses its action to cast a spell, it can make one weapon attack as a bonus action"
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The githyanki makes two longsword attacks."
+    },
+    {
+      "name": "Longsword",
+      "type": "special",
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage plus 18 (4d8) psychic damage, or 8 (1d10 + 3) slashing damage plus 18 (4d8) psychic damage if used with two hands."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 205,
+  "ac_note": "half plate",
+  "saving_throws": "Con +6, Int +7, Wis +6",
+  "senses": "passive Perception 16"
 }

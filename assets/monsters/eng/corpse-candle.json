@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 55,
-    "formula": ""
+    "formula": "10d8 + 10"
   },
   "speed": {
+    "fly": 50,
     "swim": 50
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
@@ -61,5 +63,15 @@
       "text": "The corpse candle creates a twisting,\ndancing pattern of ever-shifting colored lights in a 10-foot cube\nat a point it can see within 60 feet of itself. The pattern appears\nfor a minute then vanishes. Each creature in the area who sees\nthe pattern must succeed on a DC 13 Wisdom saving throw.\nOn a failed save, the creature becomes charmed for 1 minute.\nWhile charmed, the creature is incapacitated and has a speed\nof 0. When a charmed creature takes damage it can repeat the\nsaving throw, ending the effect on a success.\nA creature that starts its turn within the 10-foot cube of lights\nmust succeed on a DC 13 Constitution saving throw or the target’s\nConstitution score is reduced by 1d4. The target dies if this reduces\nits Constitution to 0. Otherwise, the reduction lasts until the target\nfinishes a short or long rest."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "\"charmed, exhaustion, frightened,"
+  ],
+  "damage_resistances": [
+    "\"acid, cold, fire, lightning, thunder;"
+  ]
 }

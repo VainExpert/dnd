@@ -1,6 +1,6 @@
 {
   "name": "Barrow Wight",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 14,
@@ -39,20 +41,32 @@
   },
   "traits": [
     {
-      "name": "Blick des Wahnsinns",
-      "text": "Wenn eine Kreatur ihren Zug in30 feetReichweite des\nHügelgeistes beginnt und beide sich sehen können, kann der Hügelgeist\ndie Kreatur zu einemDC 13Weisheits-Rettungswurf zwingen, sofern der Hügelgeist\nnicht handlungsunfähig ist. Bei einem misslungenen Rettungswurf ist die Kreatur 1 Minute lang von einem kurzzeitigen\nWahnsinnseffekt betroffen. Wirf einen Prozentwürfel und bestimme den Effekt anhand der folgenden Tabelle.\n* E 1E  Das Ziel zieht-20 sich in seine Gedanken zurück und wird\ngelähmt. Der Effekt endet, sobald die Kreatur\nSchaden erleidet.\n* E -3021E  Die Kreatur ist handlungsunfähig und kann nur\nhysterisch schreien, lachen oder weinen.\n* E 31E  Die Kreatur ist verängstigt und muss ihre -40Aktionen nutzen,\num vor der Quelle der Angst zu fliehen.\n* 41 -50Die Kreatur plappert unzusammenhängend und kann nicht\nnormal sprechen oder Zauber wirken.\n* 51-60 Die Kreatur muss ihre Aktion nutzen, um die\nnächstgelegene Kreatur anzugreifen.\n* 61 Die Kreatur hat lebhafte Halluzinationen, was ihr\nbei-70 allen Fähigkeitsproben einen Nachteil einbringt.\n* 71 Die -75Kreatur tut alles, was man ihr sagt,\nsolange es nicht offensichtlich selbstzerstörerisch ist.\n* 76 Die Kreatur verspürt einen überwältigenden Drang,\n-80etwas Seltsames zu essen, wie zum Beispiel Erde, Innereien oder\nSchleim.\n* 81 Die -90Kreatur ist betäubt.\n* -10091 Die Kreatur wird bewusstlos.\n\nDas Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen. Ein\nerfolgreicher Rettungswurf beendet den Effekt und macht das Ziel für 24 Stunden immun gegen denselben\nWahnsinnsblick des Barrow-Wights.\nEine Kreatur, die nicht überrascht ist, kann zu Beginn ihres Zuges den Blick abwenden, um den\nRettungswurf zu vermeiden. Tut sie dies, kann sie das Barrow-Wight\nbis zum Beginn ihres nächsten Zuges nicht sehen, dann kann sie den Blick erneut abwenden. Wenn die\nKreatur das Barrow-Wight in der Zwischenzeit ansieht, muss sie sofort\nden Rettungswurf durchführen."
+      "name": "Gaze of Insanity",
+      "text": "If a creature starts its turn within 30 feet of the barrow\nwight and the two of them can see each other, the barrow wight can force\nthe creature to make a DC 13 Wisdom saving throw if the barrow wight is\nnot incapacitated. On a failed save, the creature is affected by a short-term\nmadness effect for 1 minute. Roll percentile dice and determine the effect from the table below.\n* <i>1-20</i> The target retreats into its mind and becomes\nparalyzed. The effect ends if the creature takes\nany damage.\n* <i>21-30</i> The creature is incapacitated, and can only\nscream, laugh, or weep hysterically.\n* <i>31-40</i> The creature is frightened and must use its actions\nto flee from the source of the fear.\n* <i>41-50</i> The creature babbles incoherently and cannot\nspeak normally or cast spells.\n* <i>51-60</i> The creature must use its action to attack the\nnearest creature.\n* <i>61-70</i> The creature hallucinates vividly, incurring\ndisadvantage on all ability checks.\n* <i>71-75</i> The creature does whatever anyone tells it to do\nthat isn’t obviously self-destructive.\n* <i>76-80</i> The creature experiences an overpowering urge\nto eat something strange, such as dirt, offal, or\nslime.\n* <i>81-90</i> The creature is stunned.\n* <i>91-100</i> The creature falls unconscious.\n\nThe target can repeat the saving throw at the end of each of its turns. A\nsuccessful save ends the effect and renders the target immune to the same\nbarrow wight’s insanity gaze for 24 hours.\nA creature that isn’t surprised can avert its eyes to avoid the saving\nthrow at the start of its turn. If the creature does so, it can’t see the barrow\nwight until the start of its next turn, when it can avert its eyes again. If the\ncreature looks at the barrow wight in the meantime, it must immediately\nmake the save."
     },
     {
-      "name": "Sonnenlichtempfindlichkeit",
-      "text": "Im Sonnenlicht hat das Wesen einen Nachteil bei\nAngriffswürfen sowie bei Weisheits- (Wahrnehmungs-)Proben, die auf dem Sehsinn beruhen."
+      "name": "Sunlight Sensitivity",
+      "text": "While in sunlight, the wight has disadvantage on\nattack rolls, as well as on Wisdom (Perception) checks that rely on sight."
     }
   ],
   "actions": [
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer, Reichweite5 ft: , eine Kreatur. Treffer:\n6 (1d6+3) Bludgeoning-Schaden plus 6 (1d6 + 3) nekrotischer Schaden. Das\nZiel muss einenDC 13  Konstitutions-Rettungswurf bestehen, sonst verringert sich seine maximale Trefferpunktzahl\num einen Wert, der dem erlittenen nekrotischen Schaden entspricht.\n\nDiese Verringerung hält an, bis das Ziel eine lange Ruhepause einlegt. Das Ziel stirbt, wenn dieser\nEffekt seine maximale Trefferpunktzahl auf null reduziert.\n\nEin durch diesen Angriff getöteter Humanoid erwacht1d4  Runden später als Grabgeister\nunter der Kontrolle des Geistes, der ihn getötet hat, es sei denn, der Humanoid wird\nwiederbelebt oder sein Körper wird zerstört. Der Geist kann nicht mehr als drei\nGrabgeister gleichzeitig unter seiner Kontrolle haben."
+      "text": "Melee weapon attack: +5 to hit, reach 5 ft., one creature. Hit:\n6 (1d6+3) bludgeoning damage plus 6 (1d6 + 3) necrotic damage. The\ntarget must succeed on a DC 13 Constitution saving throw or its hit point\nmaximum is reduced by an amount equal to the necrotic damage taken.\n\nThis reduction lasts until the target takes a long rest. The target dies if this\neffect reduces their hit point maximum to zero.\n\nA humanoid slain by this attack rises 1d4 rounds later as a barrow wight\nunder the control of the wight that killed it unless the humanoid is restored\nto life or its body is destroyed. The wight can have no more than three\nbarrow wights under its control at one time."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing and slashing from nonmagical weapons that are not silvered"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/barrow-wight"
 }

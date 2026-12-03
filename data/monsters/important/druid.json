@@ -1,56 +1,139 @@
 {
   "name": "Druid",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 106,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr2",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
-  "ac": 11,
-  "hp": {
-    "average": 27,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
   },
-  "speed": {},
+  "hp": {
+    "average": 44,
+    "formula": "8d8 + 8"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 12,
     "con": 13,
     "int": 12,
-    "wis": 15,
+    "wis": 16,
     "cha": 11
   },
   "skills": {
-    "Medicine": 4,
+    "Medicine": 5,
     "Nature": 3,
-    "Perception": 4
+    "Perception": 5
   },
   "languages": [
-    "Druidic plus any two languages"
+    "Common",
+    "Druidic",
+    "Sylvan"
   ],
+  "senses": "Passive Perception 15",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Spellcasting",
-      "text": "The druid is a 4th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). It has the following druid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, produce flame, shillelagh</i>\n\n* 1st level (4 slots): <i>entangle, longstrider, speak with animals, thunderwave</i>\n\n* 2nd level (3 slots): <i>animal messenger, barkskin</i>"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Quarterstaff",
-      "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit (+4 to hit with shillelagh), reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage with shillelagh or if wielded with two hands."
+      "name": "Multiattack",
+      "text": "The druid makes two attacks, using Vine Staff or Verdant Wisp in any combination."
+    },
+    {
+      "name": "Vine Staff",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Bludgeoning damage plus 2 (1d4) Poison damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "poison",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Verdant Wisp",
+      "text": "Ranged Attack Roll: +5, range 90 ft. Hit: 10 (3d6) Radiant damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "radiant",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The druid casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 13):\n\nAt Will: Druidcraft, Speak with Animals\n\n2/Day Each: Entangle, Thunderwave\n\n1/Day Each: Animal Messenger, Longstrider, Moonbeam",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "gear": [
+    "Studded Leather Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Individual",
+    "Relics"
+  ]
 }

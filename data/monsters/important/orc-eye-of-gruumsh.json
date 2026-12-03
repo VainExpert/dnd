@@ -1,64 +1,128 @@
 {
   "name": "Orc Eye of Gruumsh",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 85,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr2",
-      "monster-manual",
-      "orc"
+      "monster-manual"
     ]
   },
-  "alignment": "chaotic evil",
-  "ac": 16,
-  "hp": {
-    "average": 45,
-    "formula": ""
+  "alignment": "neutral",
+  "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 44,
+    "formula": "8d8 + 8"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
-    "str": 16,
-    "dex": 12,
-    "con": 17,
-    "int": 9,
-    "wis": 13,
-    "cha": 12
+    "str": 11,
+    "dex": 14,
+    "con": 12,
+    "int": 10,
+    "wis": 14,
+    "cha": 13
   },
   "skills": {
-    "Intimidation": 3,
-    "Religion": 1
+    "Deception": 3,
+    "Persuasion": 3,
+    "Religion": 2
   },
   "languages": [
-    "Common",
-    "Orc"
+    "Common"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
+  "traits": [],
+  "actions": [
     {
-      "name": "Aggressive",
-      "text": "As a bonus action, the orc can move up to its speed toward a hostile creature that it can see."
-    },
-    {
-      "name": "Gruumsh's Fury",
-      "text": "The orc deals an extra 4 (1d8) damage when it hits with a weapon attack (included in the attacks)."
+      "name": "Pact Blade",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage plus 7 (2d6) Necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "2d6",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The orc is a 3rd-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 11, +3 to hit with spell attacks). The orc has the following cleric spells prepared:\n\n* Cantrips (at will): <i>guidance, resistance, thaumaturgy</i>\n\n* 1st level (4 slots): <i>bless, command</i>\n\n* 2nd level (2 slots): <i>augury, spiritual weapon </i>(spear)"
+      "text": "The cultist casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 12, +4 to hit with spell attacks):\n\nAt Will: Light, Thaumaturgy\n\n1/Day: Hold Person\n\n2/Day: Command",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "actions": [
+  "stat_block_name": "Cultist Fanatic",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "saving_throws": {
+    "wis": 4
+  },
+  "bonus_actions": [
     {
-      "name": "Spear",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 11 (1d6 + 3 plus 1d8) piercing damage, or 12 (2d8 + 3) piercing damage if used with two hands to make a melee attack."
+      "name": "Spiritual Weapon (2/Day)",
+      "text": "The cultist casts the Spiritual Weapon spell, using the same spellcasting ability as Spellcasting."
     }
   ],
-  "source": "creature"
+  "gear": [
+    "Holy Symbol",
+    "Leather Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Individual",
+    "Relics"
+  ]
 }

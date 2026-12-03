@@ -1,6 +1,6 @@
 {
-  "name": "Avatar des Todes",
-  "size": "Mittelgroß",
+  "name": "Avatar of Death",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,14 @@
       "monster-manual"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 20,
   "hp": {
     "average": 0,
     "formula": ""
   },
   "speed": {
+    "walk": 60,
     "fly": 60
   },
   "abilities": {
@@ -37,24 +38,58 @@
   },
   "traits": [
     {
-      "name": "Körperlose Bewegung",
-      "text": "Der Avatar kann sich durch andere Wesen und Objekte bewegen, als wären diese schwieriges Gelände. Er erleidet 5 (1d10) Kraftschaden, wenn er seinen Zug innerhalb eines Objekts beendet."
+      "name": "Incorporeal Movement",
+      "text": "The avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.",
+      "damage": [
+        {
+          "type": "force",
+          "dice": "1d10",
+          "average": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Immunität umkehren",
-      "text": "Der Avatar ist immun gegen Wirkungen, die Untote vertreiben."
+      "name": "Turning Immunity",
+      "text": "The avatar is immune to features that turn undead."
     },
     {
-      "name": "Trefferpunkte",
-      "text": "Der Avatar des Todes erscheint mit einer Lebenspunktzahl, die der Hälfte der maximalen Lebenspunkte seines Beschwörers entspricht."
+      "name": "Hit Points",
+      "text": "The Avatar of Death appears with hit points equal to half its summoner's maximum hit points."
     }
   ],
   "actions": [
     {
-      "name": "Erntesense",
+      "name": "Reaping Scythe",
       "type": "special",
-      "text": "Der Avatar führt seine geisterhafte Sense durch eine Kreatur in5 feetseiner Nähe und verursacht 7 (1d8 + 3) Schnittschaden sowie 4 (1d8) nekrotischen Schaden."
+      "text": "The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage.",
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., truesight 60 ft.",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, poisoned , unconscious"
+  ],
+  "speed_note": "60 ft., fly 60 ft. (hover)",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/avatar-of-death",
+  "aliases": [
+    "Avatar des Todes"
+  ]
 }

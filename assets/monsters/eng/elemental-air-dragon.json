@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 312,
-    "formula": ""
+    "formula": "25d12 + 150"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 18000
   },
   "traits": [
     {
@@ -83,5 +85,31 @@
       "text": "The dragon creates a cyclone in a 30-\nfoot radius centered on itself. Creatures, other than the dragon, within\nthe area can only move half their normal movement, nonmagical ranged\nattacks automatically fail, and all nonmagical unprotected flames are\nautomatically extinguished. Large or smaller creatures within the area\nmust also succeed on a DC 21 Strength saving throw. On a failed saving\nthrow, the creature takes 20 (3d8 + 7) bludgeoning damage and is knocked\nprone and pushed 30 in a random direction. On a successful saving throw,\nthe creature takes half damage and is not otherwise affected."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +11, Con +12, Wis +8, Cha +10",
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 24",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 21 Dexterity\nsaving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn."
 }

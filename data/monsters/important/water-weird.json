@@ -1,5 +1,9 @@
 {
   "name": "Water Weird",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 323,
   "size": "Large",
   "type": {
     "type": "elemental",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral",
   "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
-    "average": 58,
-    "formula": ""
+    "average": 65,
+    "formula": "10d10 + 10"
   },
   "speed": {
+    "walk": 5,
     "swim": 60
   },
   "abilities": {
@@ -29,8 +38,9 @@
   },
   "skills": {},
   "languages": [
-    "understands Aquan but doesn't speak"
+    "understands Primordial but can't speak"
   ],
+  "senses": "Blindsight 30 ft.; Passive Perception 10",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -39,7 +49,7 @@
   "traits": [
     {
       "name": "Invisible in Water",
-      "text": "The water weird is invisible while fully immersed in water."
+      "text": "The water weird has the Invisible condition while fully immersed in water."
     },
     {
       "name": "Water Bound",
@@ -48,10 +58,55 @@
   ],
   "actions": [
     {
-      "name": "Constrict",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 10 ft., one creature. Hit: 13 (3d6 + 3) bludgeoning damage. If the target is Medium or smaller, it is grappled (escape DC 13) and pulled 5 ft. toward the water weird. Until this grapple ends, the target is restrained, the water weird tries to drown it, and the water weird can't constrict another target."
+      "name": "Surge",
+      "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 13 (3d6 + 3) Cold damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13), and it has the Restrained condition until the grapple ends.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "cold",
+          "dice": "3d6+3",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "fire"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained",
+    "unconscious"
+  ],
+  "habitat": [
+    "Underdark",
+    "Urban"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

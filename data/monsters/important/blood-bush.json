@@ -1,6 +1,6 @@
 {
-  "name": "Blutbusch",
-  "size": "Klein",
+  "name": "Blood Bush",
+  "size": "Small",
   "type": {
     "type": "plant",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 13,
   "hp": {
     "average": 59,
-    "formula": ""
+    "formula": "7d6 + 35"
   },
-  "speed": {},
+  "speed": {
+    "walk": 0
+  },
   "abilities": {
     "str": 15,
     "dex": 14,
@@ -36,26 +38,97 @@
   },
   "traits": [
     {
-      "name": "Keimen",
-      "text": "Wesen, denen ein Blutbuschsamen implantiert wurde, leiden unter\nden Auswirkungen seiner raschen Keimung in ihrem Inneren. Sobald er implantiert ist,\nbeginnt der Samen schnell zu wachsen und sich auszubreiten. Alle 24 Stunden\nmuss das Ziel denDC 14Konstitutions-Rettungswurf wiederholen; bei einem Fehlschlag\nverringert sich seine maximale Trefferpunktzahl um 5 (1d10). Bei einem Erfolg\nwird der keimende Samen vom Immunsystem zerstört. Das Ziel stirbt, wenn dadurch\nseine maximalen Trefferpunkte auf 0 reduziert werden. Diese Reduzierung der maximalen Trefferpunkte\ndes Ziels hält so lange an, bis der Blutbusch-Samen entfernt wird."
+      "name": "Germinate",
+      "text": "Creatures that are implanted with a blood bush seed begin to suffer\nthe effects of it rapidly germinating inside of them. Once implanted, the\nseed quickly begins to grow and expand. For every 24 hours that elapse,\nthe target must repeat the DC 14 Constitution saving throw, reducing\nits hit point maximum by 5 (1d10) on a failure. The germinating seed\nis destroyed by the immune system on a success. The target dies if this\nreduces its hit point maximum to 0. This reduction to the target’s hit point\nmaximum lasts until the blood bush seed is removed.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Blutbusch führt einen Angriff mit seinen Blütenpfeilen und\nzwei Angriffe mit seinen Ranken aus."
+      "text": "The blood bush makes one attack with its flower darts and\ntwo attacks with its tendrils."
     },
     {
-      "name": "Ranke",
+      "name": "Tendril",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffer, Reichweite5 ft: 0, ein Ziel. Treffer: 4\n(1d4 + 2) Schnittschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur,\nwird sie festgehalten (Befreiung:DC 12 ) und bewegungsunfähig gemacht, und der Blutbusch kann\nkein weiteres Ziel festhalten."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4\n(1d4 + 2) slashing damage. If the target is a Medium or smaller creature,\nit is grappled (escape DC 12) and restrained, and the blood bush cannot\ngrapple another target.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Blumenpfeil",
+      "name": "Flower Dart",
       "type": "special",
-      "text": "Fernkampfangriff: +4 auf den Trefferwurf, Reichweite5 ft: , ein Ziel.\nTreffer: 5 (1d6 + 2) Durchdringungsschaden; außerdem muss das Ziel einenDC\n14Konstitutions-Rettungswurf bestehen oder es wird ihm ein Blutbusch-Samen implantiert (siehe\nKeimen)."
+      "text": "Ranged Weapon Attack: +4 to hit, reach 5 ft., one target.\nHit: 5 (1d6 + 2) piercing damage, and the target must succeed on a DC\n14 Constitution saving throw or be implanted with a blood bush seed (see\nGerminate).",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 30 ft., passive Perception 11",
+  "damage_immunities": [
+    "lightning"
+  ],
+  "damage_resistances": [
+    "cold, fire"
+  ],
+  "damage_vulnerabilities": [
+    "thunder"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blood-bush",
+  "aliases": [
+    "Blutbusch"
+  ]
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Allein",
-  "size": "Mittelgroß",
+  "name": "Alhoon",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 120,
-    "formula": ""
+    "formula": "16d8+48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 12,
@@ -36,41 +38,58 @@
   "languages": [
     "Deep Speech",
     "Undercommon",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der Alhoon hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The alhoon has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Angeborene Zauberfähigkeit (Psionik)",
-      "text": "Die angeborene Zauberfähigkeit des Alhoons ist Intelligenz (ZauberrettungswurfDC 16). Er kann die folgenden Zauber von Natur aus wirken, ohne dass dafür Komponenten benötigt werden:\n\n* Beliebig oft: Gedanken erkennen, Schweben\n\n* Je 1 Mal pro Tag: Monster beherrschen, Ebenenwechsel (nur für sich selbst)"
+      "name": "Innate Spellcasting (Psionics)",
+      "text": "The alhoon's innate spellcasting ability is Intelligence (spell save DC 16). It can innately cast the following spells, requiring no components:\n\n* At will: <i>detect thoughts, levitate</i>\n\n* 1/day each: <i>dominate monster, plane shift</i> (self only)"
     },
     {
-      "name": "Zaubersprechen",
-      "text": "Der Alhoon ist ein Zauberwirker der Stufe 12. Seine Zauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 16, +8 auf Treffer bei Zauberangriffen). Der Alhoon hat die folgenden Zauber vorbereitet:\n\n* Cantrips (beliebig oft): Kühle Berührung, Tanzende Lichter, Magische Hand, Kleinstzauber, Schockierender Griff\n\n* 1. Stufe (4 Plätze): Magie entdecken, Selbsttarnung, Magischer Geschoss, Schild\n\n* 2. Stufe (3 Plätze): Unsichtbarkeit, Spiegelbild, Versengender Strahl\n\n* 3. Stufe (3 Plätze): Zauberabwehr, Fliegen, Blitzschlag\n\n* 4. Stufe (3 Plätze): Verwirrung, Evards schwarze Tentakel, Phantasmatischer Mörder\n\n* 5. Stufe (2 Plätze): Erinnerung verändern, Kraftwand\n\n* 6. Stufe (1 Platz): Zersetzen, Kugel der Unverwundbarkeit"
+      "name": "Spellcasting",
+      "text": "The alhoon is a 12th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). The alhoon has the following wizard spells prepared:\n\n* Cantrips (at will): <i>chill touch, dancing lights, mage hand, prestidigitation, shocking grasp</i>\n\n* 1st level (4 slots): <i>detect magic, disguise self, magic missile, shield</i>\n\n* 2nd level (3 slots): <i>invisibility, mirror image, scorching ray</i>\n\n* 3rd level (3 slots): <i>counterspell, fly, lightning bolt</i>\n\n* 4th level (3 slots): <i>confusion, Evard's black tentacles, phantasmal killer</i>\n\n* 5th level (2 slots): <i>modify memory, wall of force</i>\n\n* 6th level (1 slot): <i>disintegrate, globe of invulnerability</i>"
     },
     {
-      "name": "Drehwiderstand",
-      "text": "Der Alhoon hat einen Vorteil bei Rettungswürfen gegen jeden Effekt, der Untote vertreibt."
+      "name": "Turn Resistance",
+      "text": "The alhoon has advantage on saving throws against any effect that turns undead."
     }
   ],
   "actions": [
     {
-      "name": "Eisiger Griff",
+      "name": "Chilling Grasp",
       "type": "special",
-      "text": "Nahkampf-Zauberangriff: +8 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 10 (3d6) Kälteschaden."
+      "text": "Melee Spell Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (3d6) cold damage."
     },
     {
-      "name": "Gedankenschlag (Aufladezeit 5-6)",
+      "name": "Mind Blast (Recharge 5-6)",
       "type": "special",
-      "text": "Der Alhoon strahlt auf magische Weise psychische Energie in einem 18-Meter-Kegel aus. Jede Kreatur in diesem Bereich muss einenDC 16  Intelligenz-Rettungswurf bestehen oder erleidet 22 (4d8+4) psychischen Schaden und ist 1 Minute lang betäubt. Ein Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt auf sich selbst bei Erfolg beenden."
+      "text": "The alhoon magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a DC 16 Intelligence saving throw or take 22 (4d8+4) psychic damage and be stunned for 1 minute. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +7, Int +8, Wis +7, Cha +7",
+  "senses": "truesight 120 ft.",
+  "damage_immunities": [
+    "poison; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, lightning, necrotic"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alhoon",
+  "aliases": [
+    "Allein"
+  ]
 }

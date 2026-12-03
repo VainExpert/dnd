@@ -1,5 +1,9 @@
 {
   "name": "Giant Scorpion",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 359,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,13 +16,19 @@
   },
   "alignment": "unaligned",
   "ac": 15,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d10 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
-    "str": 15,
+    "str": 16,
     "dex": 13,
     "con": 15,
     "int": 1,
@@ -27,6 +37,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -36,19 +47,18 @@
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The scorpion makes three attacks: two with its claws and one with its sting."
+      "text": "The scorpion makes two Claw attacks and one Sting attack."
     },
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage, and the target is grappled (escape DC 12). The scorpion has two claws, each of which can grapple only one target."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13) from one of two claws."
     },
     {
       "name": "Sting",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target must make a DC 12 Constitution saving throw, taking 22 (4d10) poison damage on a failed save, or half as much damage on a successful one."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 11 (2d10) Poison damage."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Desert"
+  ]
 }

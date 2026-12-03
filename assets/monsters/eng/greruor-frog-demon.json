@@ -15,9 +15,11 @@
   "ac": 17,
   "hp": {
     "average": 136,
-    "formula": ""
+    "formula": "13d10 + 65"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 23,
     "dex": 17,
@@ -37,7 +39,8 @@
   ],
   "challenge": {
     "cr": "11",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 7200
   },
   "traits": [
     {
@@ -80,5 +83,17 @@
       "text": "The demon spits a line of acid in a\n30-foot line that is 5 feet wide. Each creature in that line must make a DC\n17 Dexterity saving throw, taking 27 (6d8) acid damage on a failed save,\nor half as much on a successful one. At the start of the demon’s next turn,\nthe acid ignites and any targets hit by it burst into flames, taking 10 (3d6)\nfire damage per round until extinguished."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Con +9, Cha +7",
+  "senses": "truesight 120 ft., passive Perception 16",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ]
 }

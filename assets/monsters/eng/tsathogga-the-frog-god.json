@@ -15,9 +15,10 @@
   "ac": 20,
   "hp": {
     "average": 546,
-    "formula": ""
+    "formula": "28d20 + 252"
   },
   "speed": {
+    "walk": 40,
     "swim": 20
   },
   "abilities": {
@@ -45,7 +46,8 @@
   ],
   "challenge": {
     "cr": "35",
-    "proficiency_bonus": 10
+    "proficiency_bonus": 10,
+    "xp": 330000
   },
   "traits": [
     {
@@ -109,5 +111,47 @@
       "text": "Tsathogga summons 2d6 hezrous, 2d4 greruors, 1\nnalfeshnee, or 1 balor. The summoned demon appears in an unoccupied\nspace within 60 feet of Tsathogga, and can’t summon other demons. It\nremains for 1 minute, until it or Tsathogga is slain, or until Tsathogga\ntakes an action to dismiss it."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +12, Con +19, Wis +14, Cha +16",
+  "senses": "truesight 120 ft., passive Perception 34",
+  "damage_immunities": [
+    "acid, lightning, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Retract Tongue",
+      "text": "Tsathogga can pull one creature grappled by its\ntongue attack 40 feet towards it."
+    },
+    {
+      "name": "Quake",
+      "text": "Tsathogga causes the area around it to violently shake in a\nradius of 100 feet. Creatures in the area must make a DC 24 Dexterity\nsaving throw or fall prone. Until the beginning of Tsathogga’s next turn,\nthe ground continues shaking, and creatures must repeat the saving throw\nto rise from prone."
+    },
+    {
+      "name": "Seeping Darkness (Costs 2 Actions)",
+      "text": "Magical darkness fills the area\nsurrounding Tsathogga out to a distance of 50 feet. The darkness spreads\naround corners, douses any nonmagical lights, and any light-producing\nspell of 6th level or lower is immediately dispelled. The magical darkness\nremains for 1 hour, or until Tsathogga uses an action to dismiss it."
+    }
+  ],
+  "legendary_actions_intro": "Tsathogga can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. Tsathogga regains spent legendary\nactions at the start of its turn.",
+  "lair_actions": [
+    {
+      "name": "Acid Swamp",
+      "text": "Tsathogga chooses an area of swamp that it can see within\n120 feet of it. The area can be no larger than a 30-foot cube. Creatures in\nthe area must make a DC 24 Strength saving throw. On a failed saving\nthrow, the target takes 21 (6d6) acid damage and is grappled (escape DC\n24). On a successful saving throw, the target takes half damage and is not\ngrappled. On the next initiative count 20, the target takes an additional 21\n(6d6) acid damage if it is still grappled by this lair action."
+    },
+    {
+      "name": "Insect Swarms",
+      "text": "Tsathogga causes 7 (2d6) insect swarms to converge\non an area of Tsathogga’s choosing that it can see."
+    },
+    {
+      "name": "Swamp Mist",
+      "text": "Tsathogga causes swamp mist to rise. This acts as if\nTsathogga had cast the fog cloud spell as a 9th level spell. Tsathogga does\nnot need to maintain concentration on this effect."
+    }
+  ],
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), Tsathogga takes a lair\naction to cause one of the following magical effects."
 }

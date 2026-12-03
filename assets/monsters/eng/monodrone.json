@@ -1,5 +1,9 @@
 {
   "name": "Monodrone",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 216,
   "size": "Medium",
   "type": {
     "type": "construct",
@@ -10,18 +14,23 @@
       "monster-manual"
     ]
   },
-  "alignment": "construct",
+  "alignment": "lawful neutral",
   "ac": 15,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 5,
-    "formula": ""
+    "formula": "1d8 + 1"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
     "str": 10,
-    "dex": 13,
+    "dex": 14,
     "con": 12,
     "int": 4,
     "wis": 10,
@@ -31,6 +40,7 @@
   "languages": [
     "Modron"
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -38,25 +48,25 @@
   },
   "traits": [
     {
-      "name": "Axiomatic Mind",
-      "text": "The monodrone can't be compelled to act in a manner contrary to its nature or its instructions."
-    },
-    {
       "name": "Disintegration",
-      "text": "If the monodrone dies, its body disintegrates into dust, leaving behind its weapons and anything else it was carrying."
+      "text": "If the modron dies, it disintegrates into dust, leaving behind anything it was wearing or carrying."
     }
   ],
   "actions": [
     {
-      "name": "Dagger",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+      "name": "Gear",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Force damage."
     },
     {
-      "name": "Javelin",
-      "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6) piercing damage."
+      "name": "Gear Flinger",
+      "text": "Ranged Attack Roll: +4, range 120 ft. Hit: 6 (1d8 + 2) Force damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Modron Monodrone",
+  "condition_immunities": [
+    "charmed"
+  ],
+  "habitat": [
+    "Planar, Mechanus"
+  ]
 }

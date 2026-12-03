@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 36,
-    "formula": ""
+    "formula": "8d8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 15,
@@ -40,17 +42,76 @@
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The deathlock's innate spellcasting ability is Charisma (spell save DC 13). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect magic, disguise self, mage armor</i>"
+      "text": "The deathlock's innate spellcasting ability is Charisma (spell save DC 13). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>detect magic, disguise self, mage armor</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The deathlock is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:\n\n* Cantrips (at will): <i>chill touch, eldritch blast, mage hand</i>\n\n* 3rd level (2 slots): <i>arms of Hadar, dispel magic, hold person, hunger of Hadar, invisibility, spider climb</i>"
+      "text": "The deathlock is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:\n\n* Cantrips (at will): <i>chill touch, eldritch blast, mage hand</i>\n\n* 3rd level (2 slots): <i>arms of Hadar, dispel magic, hold person, hunger of Hadar, invisibility, spider climb</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Turn Resistance",
       "text": "The deathlock has advantage on saving throws against any effect that turns undead."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Deathly Claw",
+      "type": "special",
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "2d6+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 128,
+  "ac_note": "15 with mage armor",
+  "saving_throws": "Int +4, Cha +5",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ]
 }

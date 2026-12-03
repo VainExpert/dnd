@@ -1,6 +1,6 @@
 {
-  "name": "Dickhornbison",
-  "size": "Groß",
+  "name": "Bighorn Bison",
+  "size": "Large",
   "type": {
     "type": "beast",
     "tags": [
@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 57,
-    "formula": ""
+    "formula": "6d10 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 22,
     "dex": 12,
@@ -31,35 +33,42 @@
   ],
   "challenge": {
     "cr": "4",
-    "proficiency_bonus": 2
+    "proficiency_bonus": 2,
+    "xp": 1100
   },
   "traits": [
     {
-      "name": "Zertrampeln",
-      "text": "Wenn sich der Bison mindestens20 feetgeradeaus auf eine Kreatur zubewegt\nund sie dann im selben Zug mit einem Hornstoß-Angriff trifft, muss dieses Ziel\neinenDC 16Stärke-Rettungswurf bestehen oder wird zu Boden geworfen. Befindet sich das Ziel\nam Boden, kann der Bison als Bonusaktion einen Tritt-Angriff gegen es ausführen."
+      "name": "Trample",
+      "text": "If the bison moves at least 20 feet straight toward a creature\nand then hits it with a gore attack on the same turn, that target must succeed\non a DC 16 Strength saving throw or be knocked prone. If the target is\nprone, the bison can make one stomp attack against it as a bonus action."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Dickhornbison kann einen Hornstoß und einen Tritt ausführen."
+      "text": "The bighorn bison can make one gore attack and one kick\nattack."
     },
     {
-      "name": "Um",
+      "name": "Gore",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 19\n(3d8 + 6) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 19\n(3d8 + 6) piercing damage."
     },
     {
-      "name": "Stumpf",
+      "name": "Stomp",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 22\n(3d10 + 6) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 22\n(3d10 + 6) bludgeoning damage."
     },
     {
       "name": "Kick",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite5 ft: ein Ziel direkt\nhinter dem Angreifer. Treffer: 15 (2d8 + 6) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target directly\nbehind it. Hit: 15 (2d8 + 6) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "passive Perception 11",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bighorn-bison",
+  "aliases": [
+    "Dickhornbison"
+  ]
 }

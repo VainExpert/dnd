@@ -1,6 +1,6 @@
 {
   "name": "Alseid",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 14,
   "hp": {
     "average": 49,
-    "formula": ""
+    "formula": "9d8 + 9"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 13,
     "dex": 17,
@@ -44,20 +46,23 @@
   "traits": [
     {
       "name": "Woodfriend",
-      "text": "Wenn du dich im Wald befindest, hinterlasse keine Spuren und orientiere dich automatisch am geografischen Norden."
+      "text": "When in a forest, alseid leave no tracks and automatically discern true north."
     }
   ],
   "actions": [
     {
-      "name": "Speer",
+      "name": "Spear",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +3 auf den Trefferwurf, Reichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 4 (1d6 + 1) Durchdringungsschaden oder 5 (1d8 + 1) Durchdringungsschaden, wenn die Waffe für einen Nahkampfangriff beidhändig eingesetzt wird."
+      "text": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack."
     },
     {
-      "name": "Kurzbogen",
+      "name": "Shortbow",
       "type": "special",
-      "text": "Fernkampfangriff: +5 auf Treffer, Reichweite80/320  Fuß, ein Ziel. Treffer: 6 (1d6+3) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 6 (1d6+3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather armor",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alseid"
 }

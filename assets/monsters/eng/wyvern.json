@@ -1,5 +1,9 @@
 {
   "name": "Wyvern",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 337,
   "size": "Large",
   "type": {
     "type": "dragon",
@@ -11,12 +15,17 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 13,
+  "ac": 14,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 110,
-    "formula": ""
+    "average": 127,
+    "formula": "15d10 + 45"
   },
   "speed": {
+    "walk": 30,
     "fly": 80
   },
   "abilities": {
@@ -31,32 +40,32 @@
     "Perception": 4
   },
   "languages": [],
+  "senses": "Darkvision 120 ft.; Passive Perception 14",
   "challenge": {
     "cr": "6",
+    "xp": 2300,
     "proficiency_bonus": 3
   },
   "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The wyvern makes two attacks: one with its bite and one with its stinger. While flying, it can use its claws in place of one other attack."
+      "text": "The wyvern makes one Bite attack and one Sting attack."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage."
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Piercing damage."
     },
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage."
-    },
-    {
-      "name": "Stinger",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage. The target must make a DC 15 Constitution saving throw, taking 24 (7d6) poison damage on a failed save, or half as much damage on a successful one."
+      "name": "Sting",
+      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage plus 24 (7d6) Poison damage, and the target has the Poisoned condition until the start of the wyvern's next turn."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Hill",
+    "Mountain"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

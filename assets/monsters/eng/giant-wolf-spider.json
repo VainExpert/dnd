@@ -1,5 +1,9 @@
 {
   "name": "Giant Wolf Spider",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 362,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 11,
-    "formula": ""
+    "formula": "2d8 + 2"
   },
   "speed": {
+    "walk": 40,
     "climb": 40
   },
   "abilities": {
@@ -32,6 +41,7 @@
     "Stealth": 7
   },
   "languages": [],
+  "senses": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -40,23 +50,20 @@
   "traits": [
     {
       "name": "Spider Climb",
-      "text": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
-    },
-    {
-      "name": "Web Sense",
-      "text": "While in contact with a web, the spider knows the exact location of any other creature in contact with the same web."
-    },
-    {
-      "name": "Web Walker",
-      "text": "The spider ignores movement restrictions caused by webbing."
+      "text": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 7 (2d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage plus 5 (2d4) Poison damage."
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Coastal",
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Hill"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Ultroloth",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 311,
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -13,75 +17,94 @@
   },
   "alignment": "neutral evil",
   "ac": 19,
+  "initiative": {
+    "bonus": 8,
+    "score": 18
+  },
   "hp": {
-    "average": 153,
-    "formula": ""
+    "average": 221,
+    "formula": "26d8 + 104"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
-    "str": 16,
+    "str": 19,
     "dex": 16,
     "con": 18,
-    "int": 18,
+    "int": 19,
     "wis": 15,
-    "cha": 19
+    "cha": 18
   },
   "skills": {
-    "Intimidation": 9,
+    "Deception": 9,
     "Perception": 7,
     "Stealth": 8
   },
   "languages": [
     "Abyssal",
-    "Infernal",
-    "telepathy 120 ft."
+    "Infernal; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 17",
   "challenge": {
     "cr": "13",
+    "xp": 10000,
     "proficiency_bonus": 5
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The ultroloth's innate spellcasting ability is Charisma (spell save DC 17). The ultroloth can innately cast the following spells, requiring no material components:\n\n* At will: <i>alter self, clairvoyance, darkness, detect magic, detect thoughts, dispel magic, invisibility </i>(self only)<i>, suggestion</i>\n\n* 3/day each: <i>dimension door, fear, wall of fire</i>\n\n* 1/day each: <i>fire storm, mass suggestion</i>"
+      "name": "Fiendish Restoration",
+      "text": "If the ultroloth dies outside Gehenna, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in Gehenna."
     },
     {
       "name": "Magic Resistance",
-      "text": "The ultroloth has advantage on saving throws against spells and other magical effects."
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The ultroloth's weapon attacks are magical."
+      "text": "The ultroloth has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The ultroloth can use its Hypnotic Gaze and makes three melee attacks."
+      "text": "The ultroloth uses Hypnotic Gaze and makes two Mercurial Whip attacks."
     },
     {
-      "name": "Longsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands."
+      "name": "Mercurial Whip",
+      "text": "Melee Attack Roll: +9, reach 15 ft. Hit: 25 (6d6 + 4) Force damage, and the ultroloth can teleport the target up to 10 feet to an unoccupied space the ultroloth can see that isn't in the air."
     },
     {
       "name": "Hypnotic Gaze",
-      "type": "special",
-      "text": "The ultroloth's eyes sparkle with opalescent light as it targets one creature it can see within 30 feet of it. If the target can see the ultroloth, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed until the end of the ultroloth's next turn. The charmed target is stunned. If the target's saving throw is successful, the target is immune to the ultroloth's gaze for the next 24 hours."
+      "text": "Wisdom Saving Throw: DC 17, each creature in a 30-foot Cone. Failure: 10 (3d6) Psychic damage, and the target has the Stunned condition until the start of the ultroloth's next turn. Success: The target is immune to this ultroloth's Hypnotic Gaze for 24 hours."
     },
     {
-      "name": "Teleport",
-      "type": "special",
-      "text": "The ultroloth magically teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see."
-    },
-    {
-      "name": "Variant: Summon Yugoloth (1/Day)",
-      "type": "special",
-      "text": "The yugoloth chooses what to summon and attempts a magical summoning.\n\nAn ultroloth has a 50 percent chance of summoning 1d6 mezzoloths, 1d4 nycaloths, or one ultroloth.\n\nA summoned yugoloth appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other yugoloths. The summoned yugoloth remains for 1 minute, until it or its summoner dies, or until its summoner takes a bonus action to dismiss it."
+      "name": "Spellcasting",
+      "text": "The ultroloth casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 17):\n\nAt Will: Alter Self, Clairvoyance, Detect Magic\n\n1/Day Each: Dimension Door, Fireball (level 5 version), Wall of Fire"
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 60 ft. (hover)",
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "acid",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "frightened",
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Fiendish Guile (Recharge 4–6)",
+      "text": "The ultroloth casts Dispel Magic, Invisibility (self only), Misty Step, or Suggestion, requiring no Material components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Planar, Lower"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

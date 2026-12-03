@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 142,
-    "formula": ""
+    "formula": "15d8 + 75"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -38,12 +39,21 @@
   ],
   "challenge": {
     "cr": "12",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 8400
   },
   "traits": [
     {
       "name": "Aura of Pain",
-      "text": "A creature that deals damage to the\nbringer while within 30 feet of it takes 5 (1d10)\nnecrotic damage."
+      "text": "A creature that deals damage to the\nbringer while within 30 feet of it takes 5 (1d10)\nnecrotic damage.",
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "1d10",
+          "average": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Light Seeker",
@@ -63,18 +73,87 @@
     {
       "name": "Glaive",
       "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 10 ft.,\none target. Hit: 17 (2d10 + 6) slashing damage plus\n22 (5d8) necrotic damage if the creature is good."
+      "text": "Melee Weapon Attack: +10 to hit, reach 10 ft.,\none target. Hit: 17 (2d10 + 6) slashing damage plus\n22 (5d8) necrotic damage if the creature is good.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d10+6",
+          "average": 17,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "5d8",
+          "average": 22,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Punishing Strike (3/Day)",
       "type": "special",
-      "text": "Melee Weapon Attack: +10 to\nhit, reach 10 ft., one target. Hit: 17 (2d10 + 6) slashing\ndamage plus half of the total damage that creature\ndealt to the bringer with its last attack as bonus\nnecrotic damage."
+      "text": "Melee Weapon Attack: +10 to\nhit, reach 10 ft., one target. Hit: 17 (2d10 + 6) slashing\ndamage plus half of the total damage that creature\ndealt to the bringer with its last attack as bonus\nnecrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d10+6",
+          "average": 17,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Wave of Necrosis (Recharge 5-6)",
       "type": "special",
-      "text": "The bringer lets loose\na blast of necrotic energy in a 60 foot cone. Each\ncreature allied with the bringer regains 50 hit points\nand each enemy must make a DC 17 Constitution\nsaving throw, taking 45 (10d8) necrotic damage on a\nfailed save, or half as much damage on a successful\none."
+      "text": "The bringer lets loose\na blast of necrotic energy in a 60 foot cone. Each\ncreature allied with the bringer regains 50 hit points\nand each enemy must make a DC 17 Constitution\nsaving throw, taking 45 (10d8) necrotic damage on a\nfailed save, or half as much damage on a successful\none.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 17,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "10d8",
+          "average": 45,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +9, Wis +7, Cha +8",
+  "senses": "darkvision 120ft., passive Perception 17",
+  "condition_immunities": [
+    "charmed, exhausted, frightened"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

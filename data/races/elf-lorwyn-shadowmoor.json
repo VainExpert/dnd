@@ -1,0 +1,274 @@
+{
+  "id": "elf-lorwyn-shadowmoor",
+  "type": "race",
+  "name": "Elf (Lorwyn–Shadowmoor)",
+  "original_name": "Elf",
+  "rules_version": "2024",
+  "source": "Lorwyn: First Light",
+  "source_id": "LFL",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/lfl",
+  "source_urls": [
+    "https://www.dndbeyond.com/sources/dnd/lfl",
+    "https://5e.tools/data/races.json"
+  ],
+  "category": "Species",
+  "group": "Lorwyn",
+  "summary": "Choose Lorwyn or Shadowmoor heritage for an elf's lineage magic.",
+  "size": [
+    "Medium"
+  ],
+  "creature_type": "Humanoid",
+  "speed": {
+    "walk": 30
+  },
+  "darkvision_ft": 60,
+  "senses": [
+    "Darkvision 60 ft."
+  ],
+  "traits": [
+    {
+      "name": "Darkvision",
+      "text": "You have Darkvision with a range of 60 feet."
+    },
+    {
+      "name": "Elven Lineage",
+      "text": "Choose Lorwyn for druidic cantrip magic, Command, and Silence, or Shadowmoor for stronger darkvision, Starry Wisp, Heroism, and Gentle Repose.",
+      "spells": [
+        "thorn whip",
+        "command",
+        "silence",
+        "starry wisp",
+        "heroism",
+        "gentle repose"
+      ]
+    },
+    {
+      "name": "Fey Ancestry",
+      "conditions": [
+        "charmed"
+      ]
+    },
+    {
+      "name": "Keen Senses"
+    },
+    {
+      "name": "Trance",
+      "text": "You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness."
+    }
+  ],
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Choose Lorwyn or Shadowmoor heritage for an elf's lineage magic."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Darkvision"
+    },
+    {
+      "type": "paragraph",
+      "text": "You have Darkvision with a range of 60 feet."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Elven Lineage"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose Lorwyn for druidic cantrip magic, Command, and Silence, or Shadowmoor for stronger darkvision, Starry Wisp, Heroism, and Gentle Repose."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Fey Ancestry"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Keen Senses"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Trance"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness."
+    }
+  ],
+  "spell_grants": [
+    {
+      "method": "known",
+      "level": 1,
+      "option": "Lorwyn",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "choices": [
+        "level=0|class=Druid"
+      ]
+    },
+    {
+      "method": "innate",
+      "level": 3,
+      "option": "Lorwyn",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "command"
+      ]
+    },
+    {
+      "method": "innate",
+      "level": 5,
+      "option": "Lorwyn",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "silence"
+      ]
+    },
+    {
+      "method": "known",
+      "level": 1,
+      "option": "Shadowmoor",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "starry wisp"
+      ]
+    },
+    {
+      "method": "innate",
+      "level": 3,
+      "option": "Shadowmoor",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "heroism"
+      ]
+    },
+    {
+      "method": "innate",
+      "level": 5,
+      "option": "Shadowmoor",
+      "abilities": [
+        "int",
+        "wis",
+        "cha"
+      ],
+      "spells": [
+        "gentle repose"
+      ]
+    }
+  ],
+  "choice_sets": [
+    {
+      "id": "lineage",
+      "type": "lineage",
+      "choose": 1,
+      "options": [
+        {
+          "name": "Lorwyn Lineage",
+          "spell_grants": [
+            {
+              "method": "known",
+              "level": 1,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "choices": [
+                "level=0|class=Druid"
+              ]
+            },
+            {
+              "method": "innate",
+              "level": 3,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "command"
+              ]
+            },
+            {
+              "method": "innate",
+              "level": 5,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "silence"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Shadowmoor Lineage",
+          "darkvision_ft": 120,
+          "spell_grants": [
+            {
+              "method": "known",
+              "level": 1,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "starry wisp"
+              ]
+            },
+            {
+              "method": "innate",
+              "level": 3,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "heroism"
+              ]
+            },
+            {
+              "method": "innate",
+              "level": 5,
+              "abilities": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "spells": [
+                "gentle repose"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

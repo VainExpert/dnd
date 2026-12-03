@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 264,
-    "formula": ""
+    "formula": "16d20 + 96"
   },
   "speed": {
+    "walk": 0,
     "fly": 120
   },
   "abilities": {
@@ -33,7 +34,8 @@
   ],
   "challenge": {
     "cr": "23",
-    "proficiency_bonus": 7
+    "proficiency_bonus": 7,
+    "xp": 50000
   },
   "traits": [
     {
@@ -57,6 +59,50 @@
       "text": "The tempest deals double damage to objects and structures."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The tempest makes two attacks with its thunderous slam."
+    },
+    {
+      "name": "Thunderous Slam",
+      "type": "special",
+      "text": "Melee Weapon Attack: +16 to hit, reach 20 ft., one target. Hit: 23 (4d6 + 9) thunder damage."
+    },
+    {
+      "name": "Lightning Storm (Recharge 6)",
+      "type": "special",
+      "text": "All other creatures within 120 feet of the tempest must each make a DC 20 Dexterity saving throw, taking 27 (6d8) lightning damage on a failed save, or half as much damage on a successful one. If a target's saving throw fails by 5 or more, the creature is also stunned until the end of its next turn."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 200,
+  "saving_throws": "Wis +12, Cha +11",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "lightning, poison, thunder"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "speed_note": "0 ft., fly 120 ft. (hover)",
+  "legendary_actions": [
+    {
+      "name": "Move",
+      "text": "The tempest moves up to its speed."
+    },
+    {
+      "name": "Lightning Strike (Costs 2 Actions)",
+      "text": "The tempest can cause a bolt of lightning to strike a point on the ground anywhere under its storm. Each creature within 5 feet of that point must make a DC 20 Dexterity saving throw, taking 16 (3d10) lightning damage on a failed save, or half as much damage on a successful one."
+    },
+    {
+      "name": "Screaming Gale (Costs 3 Actions)",
+      "text": "The tempest releases a blast of thunder and wind in a line that is 1 mile long and 20 feet wide. Objects in that area take 22 (4d10) thunder damage. Each creature there must succeed on a DC 21 Dexterity saving throw or take 22 (4d10) thunder damage and be flung up to 60 feet in a direction away from the line. If a thrown target collides with an immovable object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown before impact. If the target would collide with another creature instead, that other creature must succeed on a DC 19 Dexterity saving throw or take the same damage and be knocked prone."
+    }
+  ],
+  "legendary_actions_intro": "The tempest can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The tempest regains spent legendary actions at the start of its turn."
 }

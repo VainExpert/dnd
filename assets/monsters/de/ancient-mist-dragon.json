@@ -1,6 +1,6 @@
 {
-  "name": "Uralter Nebeldrache",
-  "size": "Gigantisch",
+  "name": "Ancient Mist Dragon",
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 333,
-    "formula": ""
+    "formula": "18d20 + 144"
   },
   "speed": {
+    "walk": 40,
     "fly": 80,
     "swim": 40
   },
@@ -46,54 +47,106 @@
   ],
   "challenge": {
     "cr": "20",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 25000
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Nebeldrache kann sowohl Wasser als auch Luft ausstoßen."
+      "name": "Amphibious",
+      "text": "The mist dragon can breathe both water and air."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er\nsich stattdessen für einen Erfolg entscheiden."
+      "name": "Legendary Resistance (3/day)",
+      "text": "If the dragon fails a saving throw, it can\nchoose to succeed instead."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Drache setzt seine „Furchteinflößende Präsenz“ ein und führt drei\nAngriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The dragon uses its Frightful Presence and makes three\nattacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +14 zum Treffen, Reichweite20 ft: , ein Ziel. Treffer:\n19 (2d10 + 8) Durchdringungsschaden plus 14 (4d6) Feuerschaden."
+      "text": "Melee Weapon Attack: +14 to hit, reach 20 ft., one target. Hit:\n19 (2d10 + 8) piercing damage plus 14 (4d6) fire damage."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +14 zum Treffen, Reichweite10 ft: , ein Ziel.\nTreffer: 22 (4d6 + 8) Schnittschaden."
+      "text": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target.\nHit: 22 (4d6 + 8) slashing damage."
     },
     {
-      "name": "Schwanz",
+      "name": "Tail",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +14 zum Treffen, Reichweite20 ft: , ein Ziel.\nTreffer: 17 (2d8 + 8) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +14 to hit, reach 20 ft., one target.\nHit: 17 (2d8 + 8) bludgeoning damage."
     },
     {
-      "name": "Furchterregende Präsenz",
+      "name": "Frightful Presence",
       "type": "special",
-      "text": "Jedes Wesen nach Wahl des Drachen, das\nsich in120 feetReichweite des Drachen befindet und ihn wahrnimmt, muss\neinenDC 16Weisheits-Rettungswurf bestehen oder wird für 1\nMinute verängstigt. Eine Kreatur kann den Rettungswurf am Ende\njedes ihrer Züge wiederholen und beendet den Effekt auf sich selbst bei Erfolg. Wenn der\nRettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet,\nist die Kreatur für die\nnächsten 24 Stunden immun gegen die Furchterregende Präsenz des Drachen."
+      "text": "Each creature of the dragon’s choice that\nis within 120 feet of the dragon and aware of it must succeed\non a DC 16 Wisdom saving throw or become frightened for 1\nminute. A creature can repeat the saving throw at the end of\neach of its turns, ending the effect on itself on a success. If a\ncreature’s saving throw is successful or the effect ends for it,\nthe creature is immune to the dragon’s Frightful Presence for the\nnext 24 hours."
     },
     {
-      "name": "Atemwaffe (Aufladezeit 5–6)",
+      "name": "Breath Weapon (Recharge 5–6)",
       "type": "special",
-      "text": "Der Nebeldrache setzt eine der\nfolgenden Atemwaffen ein.\n\n1. Verdunkelnder Nebel. Der Drache speit einen trüben, undurchsichtigen Nebel in einem 90-Fuß-\nWürfel aus, der sich um Ecken herum ausbreitet. Dieser Nebel verdunkelt den Bereich stark und\nbleibt 1 Minute lang bestehen oder bis er durch mäßigen oder stärkeren Wind\n(mindestens10 miles  pro Stunde) zerstreut wird.\n\n2. Heißer Nebel. Der Drache haucht einen feurigen Stoß aus lang anhaltendem Nebel in\neinem 90-Fuß-Kegel aus, der sich um Ecken herum ausbreitet. Der Nebel verdeckt den Bereich leicht\nund bleibt 1 Minute lang bestehen oder bis er durch mäßigen oder\nstärkeren Wind (mindestens10 miles  pro Stunde) zerstreut wird. Jede Kreatur, die den\nBereich betritt oder dort ihren Zug beginnt, muss einenDC 22  Konstitutionsrettungswurf durchführen und\nerleidet bei einem misslungenen Rettungswurf 77 (22d6) Feuerschaden oder die Hälfte davon\nbei einem erfolgreichen. Unter Wasser zu sein gewährt keine Resistenz\ngegen diesen Schaden."
+      "text": "The mist dragon uses one of the\nfollowing breath weapons.\n\n1. <i>Obscuring Mist.</i> The dragon exhales a murky opaque mist in a 90-foot\ncube that spreads around corners. This mist heavily obscures the area and\nremains for 1 minute, or until dispersed with a moderate or stronger wind\n(at least 10 miles per hour).\n\n2. <i>Scalding Mist.</i> The dragon exhales a fiery blast of lingering mist in\na 90-foot cone that spreads around corners. The mist lightly obscures\nthe area and remains for 1 minute, or until dispersed with a moderate or\nstronger wind (at least 10 miles per hour). Each creature that enters the\narea or begins its turn there must make a DC 22 Constitution saving throw,\ntaking 77 (22d6) fire damage on a failed saving throw, or half as much\ndamage on a successful one. Being underwater doesn’t grant resistance\nto this damage."
     },
     {
-      "name": "Nebelform",
+      "name": "Mist Form",
       "type": "special",
-      "text": "Der Nebeldrache verwandelt sich in eine riesige Nebelwolke\noder zurück in seine wahre Gestalt. In Nebelform kann der Drache keine\nAktionen ausführen, nicht sprechen und keine Gegenstände manipulieren. Er ist schwerelos, hat eine Fluggeschwindigkeit von\n6 m, kann schweben und den Raum einer feindlichen Kreatur betreten und\ndort verweilen. Außerdem kann der Nebel, sofern Luft durch einen Raum strömen kann, dies\ntun, ohne sich zusammenzudrücken, und er kann nicht durch Wasser dringen. Er hat Vorteil bei\nRettungswürfen auf Stärke, Geschicklichkeit und Konstitution und ist immun gegen jeglichen\nnichtmagischen Schaden."
+      "text": "The mist dragon polymorphs into a Gargantuan cloud of\nmist, or back into its true form. While in mist form, the dragon can’t take\nany actions, speak, or manipulate objects. It is weightless, has a flying\nspeed of 20 feet, can hover, and can enter a hostile creature’s space and\nstop there. In addition, if air can pass through a space, the mist can do so\nwithout squeezing, and it can’t pass through water. It has advantage on\nStrength, Dexterity, and Constitution saving throws, it is immune to all\nnonmagical damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +8, Con +14, Wis +8, Cha +8",
+  "senses": "blindsight 120 ft., darkvision 120 ft., passive Perception 24",
+  "damage_immunities": [
+    "fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its wings. Each\ncreature within 15 feet of the dragon must succeed on a DC 22 Dexterity\nsaving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked\nprone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only\nat the end of another creature’s turn. The dragon regains spent legendary\nactions at the start of its turn.",
+  "lair_actions": [
+    {
+      "name": "Steam Cloud",
+      "text": "Scalding steam condenses into an area in a 20-foot sphere\ncentered on a point within 120 feet of the mist dragon. Creatures who\nenter the area or begin their turn within it must make a DC 16 Constitution\nsaving throw, taking 16 (4d6 + 2) fire damage on a failed saving throw, or\nhalf as much damage on a success. The mist cloud heavily obscures the\narea and remains until the next initiative count 20."
+    },
+    {
+      "name": "Rain",
+      "text": "The dragon causes rain to fall as if it had cast the create or destroy\nwater spell as a 9th level spell (creating rainfall within a 70-foot cube) on\nan area within 120 feet of it that it can see."
+    },
+    {
+      "name": "Wind Barrier",
+      "text": "The dragon causes strong winds to form barriers, as if\nit had cast the wind wall spell at a point it can see within 120 feet of it.\nThe effects last until the dragon uses this lair action again, or until the\ndragon dies."
+    }
+  ],
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the dragon takes a lair\naction to cause one of the following effects; the dragon can’t use the same\neffect two rounds in a row:",
+  "regional_effects": [
+    {
+      "name": "Tropical Atmosphere",
+      "text": "The dragon’s presence causes extreme moisture\nand humidity, creating a tropical atmosphere within 6 miles of the dragon’s\nlair."
+    },
+    {
+      "name": "Difficult Plants",
+      "text": "Plant life of all kinds flourishes, and sentient plant life\nflocks to the area, and makes trekking to the dragon’s lair difficult.\nIf the dragon dies, these effects fade over 1d10 days."
+    }
+  ],
+  "regional_effects_intro": "The region containing the ancient mist dragon’s lair is changed by its\npresence, which creates one or more of the following effects:",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-mist-dragon",
+  "aliases": [
+    "Uralter Nebeldrache"
+  ]
 }

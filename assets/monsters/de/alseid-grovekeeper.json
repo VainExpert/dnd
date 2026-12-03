@@ -1,6 +1,6 @@
 {
   "name": "Alseid Grovekeeper",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 15,
   "hp": {
     "average": 71,
-    "formula": ""
+    "formula": "13d8 + 13"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 13,
     "dex": 17,
@@ -43,25 +45,28 @@
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Der Hainswächter ist ein Zauberwirker der Stufe 5. Seine Zauberfertigkeit ist Weisheit (Zauber-RettungswurfDC 13, +5 auf Treffer bei Zauberangriffen). Er hat die folgenden Druidenzauber vorbereitet:\n\n* Cantrips (beliebig oft): Druidenkunst, Führung, Flamme erzeugen, Shillelagh\n\n* 1. Stufe (4 Plätze): Tierfreundschaft, Wunden heilen, Feenfeuer\n\n* 2. Stufe (3 Plätze): Tierbote, Metall erhitzen, Geringe Wiederherstellung\n\n* 3. Stufe (2 Plätze): Blitz herbeirufen, Magie bannen"
+      "name": "Spellcasting",
+      "text": "The grovekeeper is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It has the following druid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, guidance, produce flame, shillelagh</i>\n\n* 1st (4 slots): <i>animal friendship, cure wounds, faerie fire</i>\n\n* 2nd (3 slots): <i>animal messenger, heat metal, lesser restoration</i>\n\n* 3rd (2 slots): <i>call lightning, dispel magic</i>"
     },
     {
       "name": "Woodfriend",
-      "text": "Wenn du dich im Wald befindest, hinterlasse keine Spuren und orientiere dich automatisch am geografischen Norden."
+      "text": "When in a forest, alseid leave no tracks and automatically discern true north."
     }
   ],
   "actions": [
     {
-      "name": "Langstock",
+      "name": "Quarterstaff",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 zum Treffen (+5 mit Shillelagh), Reichweite5 ft: 0, eine Kreatur. Treffer: 4 (1d6 + 1) Bludgeoning-Schaden oder 5 (1d8 + 1) Bludgeoning-Schaden bei Zweihandgebrauch oder 7 (1d8 + 3) Bludgeoning-Schaden mit Shillelagh."
+      "text": "Melee Weapon Attack: +3 to hit (+5 with <i>shillelagh</i>), reach 5 ft., one creature.Hit: 4 (1d6 + 1) bludgeoning damage or 5 (1d8 + 1) bludgeoning damage if used in two hands, or 7 (1d8 + 3) bludgeoning damage with <i>shillelagh</i>."
     },
     {
-      "name": "Kurzbogen",
+      "name": "Shortbow",
       "type": "special",
-      "text": "Fernkampfangriff: +5 auf Treffer, Reichweite80/320  Fuß, ein Ziel. Treffer: 6 (1d6+3) Durchdringungsschaden."
+      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 6 (1d6+3) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather Armor",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alseid-grovekeeper"
 }

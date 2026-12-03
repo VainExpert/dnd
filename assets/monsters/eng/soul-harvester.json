@@ -15,9 +15,10 @@
   "ac": 19,
   "hp": {
     "average": 240,
-    "formula": ""
+    "formula": "23d10 + 114"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -35,7 +36,8 @@
   ],
   "challenge": {
     "cr": "17",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 18000
   },
   "traits": [
     {
@@ -83,5 +85,32 @@
       "text": "The soul harvester sends an empty soul\norb to drain the soul from a non-evil creature it can see.\nThe orb hovers in a 10 foot circle around that creature.\nAt the start of that creature’s turn, it is affected by this\norb based on how many turns the capture soul effect\nhas been active. If a creature under the effects of this\nability is reduced to 0 hit points for any reason, their\nsoul is immediately captured. The only way to end this\neffect is to destroy the orb or travel to another plane.\n* 1st Turn - The creature must make a DC 19 Wisdom\nsaving throw, taking 44 (8d10) psychic damage on a\nfailed save, or half as much damage on a successful\none.\n* 2nd Turn - The creature must make succeed on a DC\n19 Constitution saving throw or become paralyzed\nuntil the soul orb is destroyed.\n* 3rd Turn - The creature’s soul is ripped from its body\nand trapped within the soul orb. They are\nunconscious, but stable, until the soul orb is\ndestroyed. If the soul harvester consumes their soul\nto cast a spell or enhance an ability, the creature is\ninstantly killed."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "soul shielding",
+  "saving_throws": "Str + 12, Con +10, Int +11, Wis +8",
+  "senses": "darkvision 120 ft., passive Perception 12",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "\"bludgeoning, piercing, and"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Soul Assault",
+      "text": "The soul harvester makes one soul burst\nattack or one soul strike attack."
+    },
+    {
+      "name": "Scatter Explosive Runes (Costs 2 Actions)",
+      "text": "The soul\nharvester creates explosive runes on 3 unoccupied\nspaces within 120 feet. If a creature steps on one of\nthese runes they must make a DC 19 Dexterity saving\nthrow, taking 39 (6d12) fire damage on a failed save,\nor half as much damage on a successful one. The soul\nharvester may consume 2 souls to make these runes\ninvisible."
+    },
+    {
+      "name": "Harvest (Costs 3 Actions)",
+      "text": "The soul harvester uses its\nCapture Soul ability."
+    }
+  ],
+  "legendary_actions_intro": "The soul harvester can take 3 legendary actions,\nchoosing from the options below. Only one legendary\naction can be used at a time and only at the end of\nanother creature’s turn. The soul harvester regains\nspent legendary actions at the start of its turn."
 }

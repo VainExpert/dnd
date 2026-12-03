@@ -1,6 +1,6 @@
 {
-  "name": "Chaos",
-  "size": "Groß",
+  "name": "Bedlam",
+  "size": "Large",
   "type": {
     "type": "aberration",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 17,
   "hp": {
     "average": 112,
-    "formula": ""
+    "formula": "15d10 + 30"
   },
-  "speed": {},
+  "speed": {
+    "fly": 50
+  },
   "abilities": {
     "str": 17,
     "dex": 20,
@@ -32,38 +34,51 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
-      "name": "Chaotische Resonanz",
-      "text": "Das Chaos strahlt eine Aura des puren Chaos aus. Die\nAura fügt jeder Kreatur, die ihren Zug innerhalb\n30 feetdes Chaos beendet, 7 (2d6) psychischen Schaden zu. Kreaturen, die versuchen, in diesem Bereich einen Zauber zu wirken oder einen magischen\nGegenstand zu benutzen, haben eine 50-prozentige Chance, dass der Zauber fehlschlägt oder der Gegenstand nicht\nfunktioniert. Kreaturen, die von Natur aus chaotisch sind, ignorieren die Wirkung der\nchaotischen Resonanz des Chaos."
+      "name": "Chaotic Resonance",
+      "text": "The bedlam emanates an aura of pure chaos. The\naura deals 7 (2d6) psychic damage to any creature that ends its turn within\n30 feet of the bedlam. Creatures attempting to cast a spell or use a magic\nitem in this area have a 50% chance of the spell fizzling or the item not\nfunctioning. Creatures that are chaotic in nature ignore the effect of the\nbedlam’s chaotic resonance."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Bedlam hat einen Vorteil bei Rettungswürfen gegen\nZauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The bedlam has advantage on saving throws against\nspells and other magic effects."
     },
     {
-      "name": "Rechtssinn",
-      "text": "Der Bedlam kann die Anwesenheit und den Standort jedes\nLebewesens in120 feetseiner Nähe wahrnehmen, das eine rechtschaffene Gesinnung hat, ungeachtet\ndazwischenliegender Hindernisse, es sei denn, das Lebewesen wird durch einen Zauber wie\n„Unauffindbarkeit“ geschützt."
+      "name": "Sense Law",
+      "text": "The bedlam can sense the presence and location of any\ncreature within 120 feet of it that is lawfully aligned, regardless of\ninterposing barriers, unless the creature is protected by a spell such as\nnondetection."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Bedlam führt zwei Slam-Angriffe aus."
+      "text": "The bedlam makes two slam attacks."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 14\n(2d8 + 5) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 14\n(2d8 + 5) bludgeoning damage."
     },
     {
-      "name": "Chaos-Ausbruch (Aufladezeit 5–6)",
+      "name": "Chaos Burst (Recharge 5–6)",
       "type": "special",
-      "text": "Der Bedlam entfesselt eine Welle knisternder\ngrauer Energie in einem Umkreis von 6 Metern. Wesen in diesem Bereich müssen einenDC 14\nWeisheits-Rettungswurf durchführen; bei einem misslungenen Rettungswurf erleiden sie 22 (5d8\n) psychischen Schaden,\nbei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens. Wesen, die von Natur aus chaotisch\nsind, ignorieren den Chaosausbruch des Bedlams."
+      "text": "The bedlam releases a burst of crackling\ngray energy in a 20-foot radius. Creatures in this area must make a DC 14\nWisdom saving throw, taking 22 (5d8) psychic damage on a failed save,\nand half as much damage on a successful one. Creatures that are chaotic\nin nature ignore the bedlam’s chaos burst."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "condition_immunities": [
+    "petrification"
+  ],
+  "damage_resistances": [
+    "\"bludgeoning, piercing, and slashing"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bedlam",
+  "aliases": [
+    "Chaos"
+  ]
 }

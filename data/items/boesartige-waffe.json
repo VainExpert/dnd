@@ -1,23 +1,23 @@
 {
   "id": "boesartige-waffe",
   "type": "item",
-  "name": "Bösartige Waffe",
+  "name": "Vicious Weapon",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,12 +41,25 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Kann jede Art Waffe sein. Wenn du bei einem Angriffswurf mit dieser magischen Waffe einen kritischen Treffer erzielst, verursacht dieser zusätzlich 2W6 Schaden des Waffentyps.",
+  "text": "This magic weapon deals an extra 2d6 damage to any creature it hits. This extra damage is of the same type as the weapon's normal damage.",
   "tags": [
-    "abenteuer",
-    "magisch",
-    "schmied",
-    "waffe",
-    "modifikation"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "adventuring",
+    "magic",
+    "blacksmith",
+    "modification"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 318,
+  "aliases": [
+    "Bösartige Waffe"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

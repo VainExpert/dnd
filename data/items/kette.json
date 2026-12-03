@@ -1,16 +1,16 @@
 {
   "id": "kette",
   "type": "item",
-  "name": "Kette",
+  "name": "Chain",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "wondrous-item",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,10 +39,44 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Eisenkette mit 3 m Länge. Kann um eine ungewillte Kreatur im 1,5 m Abstand zu dir gebunden werden, die Gegriffen, Kampfunfähig oder Restrained ist, wenn du einen SG 13 Athletik-Wurf schaffst. Wenn die Beine gebunden sind, wird die Kreatur Restrained, bis sie entkommt. Ein Entkommen ist mit einem SG 18 Akrobatik-Wurf als Aktion möglich. Die Kette zu brechen braucht einen SG 20 Athetik-Wurf als Aktion.",
+  "text": "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics) check. If the creature's legs are bound, the creature has the Restrained condition until it escapes. Escaping the Chain requires the creature to make a successful DC 18 Dexterity (Acrobatics) check as an action. Bursting the Chain requires a successful DC 20 Strength (Athletics) check as an action.",
   "tags": [
-    "abenteuer",
-    "nützlich",
-    "fesseln"
+    "wondrous-item",
+    "adventuring",
+    "utility",
+    "enthrall"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 224,
+  "aliases": [
+    "Kette"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "ability": "str",
+      "skill": "athletics",
+      "dc": 13,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "ability": "dex",
+      "skill": "acrobatics",
+      "dc": 18,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "ability": "str",
+      "skill": "athletics",
+      "dc": 20,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item"
   ]
 }

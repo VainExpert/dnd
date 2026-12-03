@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 170,
-    "formula": ""
+    "formula": "20d8 + 80"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 16,
     "dex": 20,
@@ -96,5 +98,41 @@
       "text": "The Moonlit King magically summons a lunar devil. The summoned devil appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other devils. It remains for 10 minutes, until its summoner dies, or until its summoner dismisses it as an action."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "half plate",
+  "saving_throws": "Con +10, Wis +10, Cha +11",
+  "senses": "blindsight 30 ft., darkvision 120 ft., passive Perception 20",
+  "damage_immunities": [
+    "cold, fire, poison"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "acid; bludgeoning, piercing, and slashing from weapons that aren't made of cold iron."
+  ],
+  "reactions": [
+    {
+      "name": "Shadow Slip",
+      "text": "The Moonlit King takes on the quality of his manifest delusions when he is targeted by an attacker he can see. He becomes nearly insubstantial, so that the attack roll is made with disadvantage. If the attack hits, the Moonlit King takes half damage."
+    }
+  ],
+  "legendary_actions": [
+    {
+      "name": "The Moonlit King can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. The Moonlit King regains spent legendary actions at the start of his turn."
+    },
+    {
+      "name": "Staff",
+      "text": "The Moonlit King makes a crystal staff attack."
+    },
+    {
+      "name": "Lightwalking",
+      "text": "The Moonlit King teleports from one area of moonlight to another within 100 feet."
+    },
+    {
+      "name": "Aura of Madness (2 actions)",
+      "text": "While he is standing in an area of moonlight, the Moonlit King can spread his madness to other creatures within 30 feet. A creature other than a fiend that starts its turn in the aura or enters it for the first time on a turn (including when the aura is created) must succeed on a DC 19 Charisma saving throw or be confused (as if affected by the confusion spell) until the start of its next turn. The aura lasts until the start of the Moonlit King's next turn."
+    }
+  ]
 }

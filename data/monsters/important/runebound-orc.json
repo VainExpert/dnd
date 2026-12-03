@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 14,
@@ -43,19 +45,70 @@
     },
     {
       "name": "Runebound",
-      "text": "The orc's body is coated in magical\nrunes granted by a runespeaker that provide it with\nadditional strength. The orc gains one of the\nfollowing runic bonuses:\n* Rune of Brutality – When the orc hits a creature\nwith less than its maximum hit points, the attack\ndeals an additional 5 (1d10) slashing damage.\n* Rune of Fortitude – The orc's AC is increased to\n16. In addition, as long as the orc has at least 1\nhit point, it regenerates 5 hit points at the start\nof its turn.\n* Rune of Strength – The orc's greataxe attacks\ndeal an additional 3 slashing damage and it has\nadvantage on Strength-based checks and saving\nthrows."
+      "text": "The orc's body is coated in magical\nrunes granted by a runespeaker that provide it with\nadditional strength. The orc gains one of the\nfollowing runic bonuses:\n* Rune of Brutality – When the orc hits a creature\nwith less than its maximum hit points, the attack\ndeals an additional 5 (1d10) slashing damage.\n* Rune of Fortitude – The orc's AC is increased to\n16. In addition, as long as the orc has at least 1\nhit point, it regenerates 5 hit points at the start\nof its turn.\n* Rune of Strength – The orc's greataxe attacks\ndeal an additional 3 slashing damage and it has\nadvantage on Strength-based checks and saving\nthrows.",
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d10",
+          "average": 5,
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "amount": 3,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Runic Weapon",
-      "text": "The orc's greataxe is imbued with\npowerful arcane runes, causing attacks with that\nweapon to deal an additional 4 (1d8) force damage\n(included in the attack)."
+      "text": "The orc's greataxe is imbued with\npowerful arcane runes, causing attacks with that\nweapon to deal an additional 4 (1d8) force damage\n(included in the attack).",
+      "damage": [
+        {
+          "type": "force",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Runic Greataxe",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit,\nreach 5 ft., one target. Hit: 9 (1d12 + 3) slashing\ndamage plus 4 (1d8) force damage."
+      "text": "Melee Weapon Attack: +5 to hit,\nreach 5 ft., one target. Hit: 9 (1d12 + 3) slashing\ndamage plus 4 (1d8) force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d12+3",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "force",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide armor",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "condition_immunities": [
+    "charmed"
+  ]
 }

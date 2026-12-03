@@ -1,23 +1,32 @@
 {
   "name": "Lizardfolk Shaman",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 197,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "elemental",
     "tags": [
       "medium",
-      "humanoid",
+      "elemental",
       "cr2",
-      "monster-manual",
-      "lizardfolk"
+      "monster-manual"
     ]
   },
   "alignment": "neutral",
   "ac": 13,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 27,
-    "formula": ""
+    "average": 33,
+    "formula": "6d8 + 6"
   },
   "speed": {
+    "walk": 30,
+    "burrow": 20,
     "swim": 30
   },
   "abilities": {
@@ -29,49 +38,45 @@
     "cha": 8
   },
   "skills": {
+    "Nature": 2,
     "Perception": 4,
-    "Stealth": 4,
-    "Survival": 6
+    "Stealth": 4
   },
   "languages": [
-    "Draconic"
+    "Draconic",
+    "Primordial (Terran)"
   ],
+  "senses": "Passive Perception 14",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Hold Breath",
-      "text": "The lizardfolk can hold its breath for 15 minutes."
-    },
-    {
-      "name": "Spellcasting (Lizardfolk Form Only)",
-      "text": "The lizardfolk is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The lizardfolk has the following druid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, produce flame, thorn whip</i>\n\n* 1st Level (4 slots): <i>entangle, fog cloud</i>\n\n* 2nd Level (3 slots): <i>heat metal, spike growth</i>\n\n* 3rd Level (2 slots): <i>conjure animals </i>(reptiles only)<i>, plant growth</i>"
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Multiattack (Lizardfolk Form Only)",
-      "type": "special",
-      "text": "The lizardfolk makes two attacks: one with its bite and one with its claws."
+      "name": "Multiattack",
+      "text": "The lizardfolk makes two Earth Burst attacks."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage, or 7 (1d10 + 2) piercing damage in crocodile form. If the lizardfolk is in crocodile form and the target is a Large or smaller creature, the target is grappled (escape DC 12). Until this grapple ends, the target is restrained, and the lizardfolk can't bite another target. If the lizardfolk reverts to its true form, the grapple ends."
+      "name": "Earth Burst",
+      "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 60 ft. Hit: 9 (2d6 + 2) Bludgeoning damage."
     },
     {
-      "name": "Claws (Lizardfolk Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage."
+      "name": "Hail of Stone (Recharge 5–6)",
+      "text": "Constitution Saving Throw: DC 12, each creature in a 20-foot-radius, 40-foot-high Cylinder centered on a point the lizardfolk can see within 60 feet. Failure: 15 (6d4) Bludgeoning damage, and the target has the Prone condition. Success: Half damage only."
     },
     {
-      "name": "Change Shape (Recharges after a Short or Long Rest)",
-      "type": "special",
-      "text": "The lizardfolk magically polymorphs into a crocodile, remaining in that form for up to 1 hour. It can revert to its true form as a bonus action. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      "name": "Spellcasting",
+      "text": "The lizardfolk casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 12):\n\nAt Will: Elementalism\n\n1/Day Each: Meld into Stone, Speak with Plants, Spike Growth"
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Lizardfolk Geomancer",
+  "habitat": [
+    "Forest",
+    "Swamp"
+  ],
+  "treasure": [
+    "Individual"
+  ]
 }

@@ -1,21 +1,21 @@
 {
   "id": "kalligraphiewerkzeuge",
   "type": "item",
-  "name": "Kalligraphiewerkzeuge",
+  "name": "Calligrapher's Supplies",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist",
-    "Werkzeugladen",
-    "Bücherladen",
-    "Schneider",
-    "Juwelier"
+    "Tool Shop",
+    "Bookshop",
+    "Tailor",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -28,7 +28,7 @@
   },
   "price": {
     "amount": 10,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -44,11 +44,31 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeugset für Kalligraphie. Nutzen: Text schreiben mit Verschmückungen um gegen Fälschung zu schützen (SG 15). Fertigen: Tinte, Zauberschriftrolle",
+  "text": "- Ability: Dexterity\n- Utilize: Write text with impressive flourishes that guard against forgery (DC 15)\n- Craft: Ink, Spell Scroll",
   "tags": [
-    "werkzeug",
-    "schreiben",
-    "markieren",
-    "nützlich"
+    "adventuring-gear",
+    "tool",
+    "Writing",
+    "Marking",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 220,
+  "aliases": [
+    "Kalligraphiewerkzeuge"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Write text with impressive flourishes that guard against forgery",
+      "ability": "dex",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

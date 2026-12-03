@@ -1,5 +1,9 @@
 {
   "name": "Couatl",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 82,
   "size": "Medium",
   "type": {
     "type": "celestial",
@@ -12,11 +16,16 @@
   },
   "alignment": "lawful good",
   "ac": 19,
+  "initiative": {
+    "bonus": 5,
+    "score": 15
+  },
   "hp": {
-    "average": 97,
-    "formula": ""
+    "average": 60,
+    "formula": "8d8 + 24"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -29,43 +38,60 @@
   },
   "skills": {},
   "languages": [
-    "all",
-    "telepathy 120 ft."
+    "all; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 15",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The couatl's spellcasting ability is Charisma (spell save DC 14). It can innately cast the following spells, requiring only verbal components:\n\nAt will: detect evil and good, detect magic, detect thoughts\n\n3/day each: bless, create food and water, cure wounds, lesser restoration, protection from poison, sanctuary, shield\n\n1/day each: dream, greater restoration, scrying"
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The couatl's weapon attacks are magical."
-    },
-    {
       "name": "Shielded Mind",
-      "text": "The couatl is immune to scrying and to any effect that would sense its emotions, read its thoughts, or detect its location."
+      "text": "The couatl's thoughts can't be read by any means, and other creatures can communicate with it telepathically only if it allows them."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one creature. Hit: 8 (1d6 + 5) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 24 hours. Until this poison ends, the target is unconscious. Another creature can use an action to shake the target awake."
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 11 (1d12 + 5) Piercing damage, and the target has the Poisoned condition until the end of the couatl's next turn."
     },
     {
       "name": "Constrict",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one Medium or smaller creature. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained, and the couatl can't constrict another target."
+      "text": "Strength Saving Throw: DC 15, one Medium or smaller creature the couatl can see within 5 feet. Failure: 8 (1d6 + 5) Bludgeoning damage. The target has the Grappled condition (escape DC 13), and it has the Restrained condition until the grapple ends."
     },
     {
-      "name": "Change Shape",
-      "type": "special",
-      "text": "The couatl magically polymorphs into a humanoid or beast that has a challenge rating equal to or less than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the couatl's choice).\n\nIn a new form, the couatl retains its game statistics and ability to speak, but its AC, movement modes, Strength, Dexterity, and other actions are replaced by those of the new form, and it gains any statistics and capabilities (except class features, legendary actions, and lair actions) that the new form has but that it lacks. If the new form has a bite attack, the couatl can use its bite in that form."
+      "name": "Spellcasting",
+      "text": "The couatl casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability (spell save DC 15):\n\nAt Will: Detect Evil and Good, Detect Magic, Detect Thoughts, Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n1/Day Each: Create Food and Water, Dream, Greater Restoration, Scrying, Sleep"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 5,
+    "wis": 7
+  },
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "damage_immunities": [
+    "psychic",
+    "radiant"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Divine Aid (2/Day)",
+      "text": "The couatl casts Bless, Lesser Restoration, or Sanctuary, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Urban"
+  ],
+  "treasure": [
+    "Relics"
+  ]
 }

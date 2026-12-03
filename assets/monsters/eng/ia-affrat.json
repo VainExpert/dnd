@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 170,
-    "formula": ""
+    "formula": "20d10 + 60"
   },
   "speed": {
+    "walk": 5,
     "fly": 40
   },
   "abilities": {
@@ -84,5 +85,18 @@
       "text": "Each creature in Ia'Affrat's space must make a DC 18 Strength saving throw. Each creature that fails takes 28 (8d6) bludgeoning damage plus 14 (4d6) fire damage plus 14 (4d6) poison damage and is flung up 20 feet away from Ia'Affrat in a random direction and knocked prone. If the saving throw is successful, the target takes half the bludgeoning damage and isn't flung away or knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it traveled. If the target collides with another creature, that creature must succeed on a DC 18 Dexterity saving throw or take the same damage and be knocked prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +10, Con +8, Wis +9, Cha +11",
+  "senses": "blindsight 10 ft., darkvision 120 ft., passive Perception 19",
+  "damage_immunities": [
+    "fire, poison; bludgeoning, piercing, slashing"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, prone, poisoned, restrained, stunned"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ],
+  "speed_note": "5 ft., fly 40 ft. (hover)"
 }

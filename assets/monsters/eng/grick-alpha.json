@@ -1,22 +1,31 @@
 {
   "name": "Grick Alpha",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 158,
   "size": "Large",
   "type": {
-    "type": "monstrosity",
+    "type": "aberration",
     "tags": [
       "large",
-      "monstrosity",
+      "aberration",
       "cr7",
       "monster-manual"
     ]
   },
-  "alignment": "neutral",
+  "alignment": "unaligned",
   "ac": 18,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
-    "average": 75,
-    "formula": ""
+    "average": 135,
+    "formula": "18d10 + 36"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -27,39 +36,41 @@
     "wis": 14,
     "cha": 9
   },
-  "skills": {},
+  "skills": {
+    "Stealth": 6
+  },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 12",
   "challenge": {
     "cr": "7",
+    "xp": 2900,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Stone Camouflage",
-      "text": "The grick has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The grick makes two attacks: one with its tail and one with its tentacles. If it hits with its tentacles, the grick can make one beak attack against the same target."
-    },
-    {
-      "name": "Tail",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
-    },
-    {
-      "name": "Tentacles",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 22 (4d8 + 4) slashing damage."
+      "text": "The grick makes one Beak attack, one Slam attack, and one Tentacles attack."
     },
     {
       "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 13 (2d8 + 4) piercing damage."
+      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 22 (4d8 + 4) Piercing damage."
+    },
+    {
+      "name": "Slam",
+      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 7 (1d6 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+    },
+    {
+      "name": "Tentacles",
+      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 15 (2d10 + 4) Slashing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from all four tentacles."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Grick Ancient",
+  "habitat": [
+    "Forest",
+    "Underdark"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

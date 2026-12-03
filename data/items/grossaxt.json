@@ -1,21 +1,21 @@
 {
   "id": "grossaxt",
   "type": "item",
-  "name": "Großaxt",
+  "name": "Greataxe",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 3.5,
@@ -23,9 +23,19 @@
   },
   "price": {
     "amount": 30,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d12",
+    "damage_type": "slashing",
+    "properties": [
+      "heavy",
+      "two-handed"
+    ],
+    "mastery": [
+      "Cleave"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,17 +51,32 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "hieb",
-    "krieg",
-    "nahkampf",
-    "schwer",
-    "2hände",
-    "spalten"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "heavy",
+    "two-handed",
+    "damage-slashing",
+    "adventuring",
+    "combat",
+    "slashing",
+    "martial",
+    "melee",
+    "2 hands",
+    "cleave"
   ],
   "aliases": [
-    "grossxaxt"
+    "grossxaxt",
+    "Großaxt"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "hands_required": 2,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "two-handed",
+    "damage-slashing"
   ]
 }

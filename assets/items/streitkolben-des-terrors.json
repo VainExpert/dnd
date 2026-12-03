@@ -1,13 +1,13 @@
 {
   "id": "magicitem-streitkolben-des-terrors",
   "type": "item",
-  "name": "Streitkolben des Terrors",
+  "name": "Mace of Terror",
   "rules_version": "2024",
-  "source": "a-z.html",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "Streitkolben",
+  "attunement_text": "requires attunement",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,14 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [],
+    "mastery": [
+      "Sap"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +41,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Diese magische Waffe hat drei Ladungen. Wenn du ihn trägst, kannst du als Aktion eine Ladung verbrauchen, um eine Welle des Terrors zu entfesseln. Jede Kreatur deiner Wahl im Radius von neun Metern von dir muss einen SG-15-Weisheitsrettungswurf bestehen, oder sie ist eine Minute lang von dir verängstigt Eine auf diese Weise verängstigte Kreatur muss ihre Züge dafür verwenden, sich so weit wie möglich von dir zu entfernen, und darf dir nicht absichtlich näher als neun Meter kommen. Außerdem kann sie nicht reagieren. Als Aktion kann sie nur die Sprint-Aktion ausführen oder versuchen, sich von einem Effekt zu befreien, der sie in ihrer Bewegung einschränkt. Kann die Kreatur sich nirgendwohin bewegen, kann sie trotzdem eine Ausweichaktion verwenden. Am Ende jedes ihrer Züge kann eine Kreatur den Rettungswurf wiederholen und den Effekt bei einem Erfolg beenden. Der Streitkolben erhält täglich im Morgengrauen 1W3 verbrauchte Ladungen zurück.",
-  "tags": []
+  "text": "This magic weapon has 3 charges and regains 1d3 expended charges daily at dawn. While holding the weapon, you can take a Magic action and expend 1 charge to release a wave of terror from it. Each creature of your choice within 30 feet of you must succeed on a DC 15 Wisdom saving throw or have the Frightened condition for 1 minute. While Frightened in this way, a creature must spend its turns trying to move as far away from you as it can, and it can't make Opportunity Attacks. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If it has nowhere it can move, the creature can take the Dodge action. At the end of each of its turns, a creature repeats the save, ending the effect on itself on a success.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 276,
+  "aliases": [
+    "Streitkolben des Terrors"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "7d8 + 14"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -60,5 +61,12 @@
       "text": "The spider produces a\nmass of molten, sticky webbing at a point within 20\nfeet. The web fills a 10-foot cube from that point\nfor the next minute. The web is difficult terrain and\nlightly obscures the area. Each creature that starts\nits turn in the webs or that enters them during its\nturn takes 5 (2d4) fire damage and must make a DC\n11 Dexterity saving throw. On a failed saving throw\nthe creature is restrained as long as it remains in\nthe webs or until it breaks free. A creature\nrestrained by the webs can use its action to make a\nDC 11 Strength check, freeing itself on a success.\nThe webs are vulnerable to water. Any 5-foot cube\nof webs exposed to water dissolve in 1 round."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "fire"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ]
 }

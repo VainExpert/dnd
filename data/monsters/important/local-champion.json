@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 30,
-    "formula": ""
+    "formula": "4d10 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 11,
@@ -53,7 +55,25 @@
     {
       "name": "Glaive",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 10\nft., one target. Hit: 8 (1d10 + 3) slashing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 10\nft., one target. Hit: 8 (1d10 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d10+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Action Surge (1/Short Rest)",
@@ -61,5 +81,8 @@
       "text": "The champion makes\ntwo glaive attacks."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chainmail",
+  "saving_throws": "Str +5, Dex +2",
+  "senses": "passive Perception 11"
 }

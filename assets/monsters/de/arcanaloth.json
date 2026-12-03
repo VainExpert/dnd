@@ -1,6 +1,10 @@
 {
   "name": "Arcanaloth",
-  "size": "Mittelgroß",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 19,
+  "size": "Medium",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +15,18 @@
       "yugoloth"
     ]
   },
-  "alignment": "neutral böse",
-  "ac": 17,
+  "alignment": "neutral evil",
+  "ac": 18,
+  "initiative": {
+    "bonus": 5,
+    "score": 15
+  },
   "hp": {
-    "average": 104,
-    "formula": ""
+    "average": 175,
+    "formula": "27d8 + 54"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -29,53 +38,88 @@
     "cha": 17
   },
   "skills": {
-    "Arcana": 13,
-    "Deception": 9,
-    "Insight": 9,
+    "Arcana": 9,
+    "Deception": 7,
+    "Insight": 7,
     "Perception": 7
   },
   "languages": [
-    "all",
-    "telepathy 36 m."
+    "all; telepathy 120 ft."
   ],
+  "senses": "Truesight 120 ft.; Passive Perception 17",
   "challenge": {
     "cr": "12",
+    "xp": 8400,
     "proficiency_bonus": 4
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Arcanaloths ist Charisma (ZauberrettungswurfDC 15). Der Arcanaloth kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Selbstveränderung, Dunkelheit, Metall erhitzen, Unsichtbarkeit (nur auf sich selbst) , Magischer Geschoss"
+      "name": "Fiendish Restoration",
+      "text": "If the arcanaloth dies outside Gehenna, its body dissolves into ichor, and it gains a new body instantly and revives with all its Hit Points in Gehenna."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Arcanaloth hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The arcanaloth has Advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Arcanaloths sind magischer Natur."
-    },
-    {
-      "name": "Zaubersprechen",
-      "text": "Der Arcanaloth ist ein Zauberwirker der Stufe 16. Seine Zauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 17, +9 auf Treffer bei Zauberangriffen). Der Arcanaloth hat die folgenden Zauber des Zauberers vorbereitet:\n\n* Cantrips (beliebig oft): Feuerblitz, Magische Hand, Kleine Illusion, Taschenspielertrick\n\n* Stufe 1 (4 Zauberplätze): Magie entdecken, Identifizieren, Schild, Tensers schwebende Scheibe\n\n* 2. Stufe (3 Plätze): Gedanken entdecken, Spiegelbild, Phantasmatische Kraft, Suggestion\n\n* 3. Stufe (3 Plätze): Gegenzauber, Furcht, Feuerball\n\n* 4. Stufe (3 Plätze): Verbannung, Dimensionspforte\n\n* 5. Stufe (2 Plätze): Kontakt mit anderer Ebene, Monster festhalten\n\n* 6. Stufe (1 Platz): Kettenblitz\n\n* 7. Stufe (1 Platz): Finger des Todes\n\n* 8. Stufe (1 Platz): Geistige Leere"
+      "name": "Soul Tome",
+      "text": "The arcanaloth has a magic tome. While holding or carrying the tome, the arcanaloth can use its Banishing Claw action.\n\nThe tome has AC 17; HP 35; and Immunity to Necrotic, Poison, and Psychic damage. The tome regains all its Hit Points at the end of every turn, but it turns to dust if reduced to 0 Hit Points or when the arcanaloth dies. If the tome is destroyed, the arcanaloth can create a new one when it finishes a Short or Long Rest."
     }
   ],
   "actions": [
     {
-      "name": "Krallen",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 auf den Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (2d4 + 3) Schnittschaden. Das Ziel muss einenDC 14Konstitutions-Rettungswurf durchführen; bei einem misslungenen Rettungswurf erleidet es 10 (3d6) Giftschaden, bei einem erfolgreichen Rettungswurf nur die Hälfte dieses Schadens."
+      "name": "Multiattack",
+      "text": "The arcanaloth makes three Fiendish Burst attacks. It can replace one attack with a Banishing Claw attack."
     },
     {
-      "name": "Teleport",
-      "type": "special",
-      "text": "Der Arcanaloth teleportiert sich auf magische Weise – zusammen mit jeglicher Ausrüstung, die er trägt oder bei sich hat –60 feetan einen freien Platz, den er sehen kann."
+      "name": "Fiendish Burst",
+      "text": "Melee or Ranged Attack Roll: +9, reach 5 ft. or range 120 ft. Hit: 31 (4d12 + 5) Necrotic damage."
     },
     {
-      "name": "Variante: Yugoloth beschwören (1/Tag)",
-      "type": "special",
-      "text": "Der Yugoloth versucht, eine magische Beschwörung durchzuführen.\n\nEin Arcanaloth hat eine 40-prozentige Chance, einen weiteren Arcanaloth zu beschwören.\n\nEin beschworener Yugoloth erscheint auf einem freien Feld in60 feet  Entfernung zu seinem Beschwörer, handelt nach eigenem Gutdünken und kann keine weiteren Yugoloths beschwören. Der beschworene Yugoloth bleibt 1 Minute lang bestehen, bis er oder sein Beschwörer stirbt oder bis sein Beschwörer eine Bonusaktion nutzt, um ihn zu entlassen."
+      "name": "Banishing Claw (Requires Soul Tome)",
+      "text": "Melee Attack Roll: +9, reach 5 ft. Hit: 10 (2d4 + 5) Slashing damage plus 19 (3d12) Psychic damage. If the target is a creature, it is subjected to the following effect. Charisma Saving Throw: DC 17. Failure: The target is trapped in a demiplane inside the Soul Tome. While trapped there, the target has the Incapacitated condition. At the end of each of its turns, the target repeats the save, escaping the tome on a success. When the target escapes, it appears in the space it left or, if that space is occupied, the nearest unoccupied space.\n\nIf the target fails three of these saves while in the demiplane, it becomes bound to the tome and can escape only if the tome is reduced to 0 Hit Points."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The arcanaloth casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 17):\n\nAt Will: Alter Self, Detect Magic, Identify, Mage Hand, Prestidigitation\n\n1/Day Each: Contact Other Plane, Detect Thoughts, Dimension Door, Mind Blank"
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "saving_throws": {
+    "dex": 5,
+    "con": 6,
+    "int": 9,
+    "wis": 7
+  },
+  "damage_resistances": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damage_immunities": [
+    "acid",
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "poisoned"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Teleport",
+      "text": "The arcanaloth teleports up to 30 feet to an unoccupied space it can see."
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Counterspell",
+      "text": "The arcanaloth casts Counterspell in response to that spell's trigger, using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Planar, Lower"
+  ],
+  "treasure": [
+    "Arcana"
+  ]
 }

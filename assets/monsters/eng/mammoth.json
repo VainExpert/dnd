@@ -1,5 +1,9 @@
 {
   "name": "Mammoth",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 365,
   "size": "Huge",
   "type": {
     "type": "beast",
@@ -12,11 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 126,
-    "formula": ""
+    "formula": "11d12 + 55"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 24,
     "dex": 9,
@@ -27,27 +37,34 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Passive Perception 10",
   "challenge": {
     "cr": "6",
+    "xp": 2300,
     "proficiency_bonus": 3
   },
-  "traits": [
-    {
-      "name": "Trampling Charge",
-      "text": "If the mammoth moves at least 20 ft. straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 18 Strength saving throw or be knocked prone. If the target is prone, the mammoth can make one stomp attack against it as a bonus action."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Gore",
-      "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 25 (4d8 + 7) piercing damage."
+      "name": "Multiattack",
+      "text": "The mammoth makes two Gore attacks."
     },
     {
-      "name": "Stomp",
-      "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one prone creature. Hit: 29 (4d10 + 7) bludgeoning damage."
+      "name": "Gore",
+      "text": "Melee Attack Roll: +10, reach 10 ft. Hit: 18 (2d10 + 7) Piercing damage. If the target is a Huge or smaller creature and the mammoth moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 10,
+    "con": 8
+  },
+  "bonus_actions": [
+    {
+      "name": "Trample",
+      "text": "Dexterity Saving Throw: DC 18, one creature within 5 feet that has the Prone condition. Failure: 29 (4d10 + 7) Bludgeoning damage. Success: Half damage."
+    }
+  ],
+  "habitat": [
+    "Arctic"
+  ]
 }

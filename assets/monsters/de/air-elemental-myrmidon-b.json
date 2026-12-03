@@ -1,6 +1,6 @@
 {
-  "name": "Luftelementar-Myrmidon (B)",
-  "size": "Mittelgroß",
+  "name": "Air Elemental Myrmidon (B)",
+  "size": "Medium",
   "type": {
     "type": "elemental",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 117,
-    "formula": ""
+    "formula": "18d8 + 36"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -39,22 +40,38 @@
   },
   "traits": [
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Myrmidon sind magischer Natur. Aktionen"
+      "name": "Magic Weapons",
+      "text": "The myrmidon's weapon attacks are magical. Actions"
     },
     {
-      "name": "Mehrfachangriff",
-      "text": "Der Myrmidon führt drei Flegelangriffe aus."
+      "name": "Multiattack",
+      "text": "The myrmidon makes three flail attacks."
     },
     {
-      "name": "Schlegel",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d8 + 4) Bludgeoning-Schaden."
+      "name": "Flail",
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) bludgeoning damage."
     },
     {
-      "name": "Blitzschlag (Aufladen 6)",
-      "text": "Der Myrmidon führt einen Schlag mit dem Flegel aus. Bei einem Treffer erleidet das Ziel zusätzlich 18 (4d8) Blitzschaden und muss einenDC 13Konstitutions-Rettungswurf bestehen, sonst ist es bis zum Ende des nächsten Zuges des Myrmidons betäubt."
+      "name": "Lightning Strike (Recharge 6)",
+      "text": "The myrmidon makes one flail attack. On a hit, the target takes an extra 18 (4d8) lightning damage, and the target must succeed on a DC 13 Constitution saving throw or be stunned until the end of the myrmidon's next turn."
     }
   ],
   "actions": [],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "paralyzed, petrified, poisoned, prone"
+  ],
+  "damage_resistances": [
+    "lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "speed_note": "30 ft., fly 30 ft. (hover)",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/air-elemental-myrmidon-b",
+  "aliases": [
+    "Luftelementar-Myrmidon (B)"
+  ]
 }

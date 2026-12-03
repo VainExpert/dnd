@@ -1,6 +1,6 @@
 {
-  "name": "Schwarze Bulette",
-  "size": "Riesig",
+  "name": "Black Bulette",
+  "size": "Huge",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 19,
   "hp": {
     "average": 225,
-    "formula": ""
+    "formula": "18d12 + 108"
   },
   "speed": {
+    "walk": 80,
     "burrow": 80
   },
   "abilities": {
@@ -32,45 +33,56 @@
   },
   "languages": [
     "all",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
-      "name": "Das Schnäppchen des Lebens",
-      "text": "Wird die schwarze Bulette getötet, zerfällt ihr Körper\nin Obsidian-Glasscherben und befreit den darin gefangenen Dämon. Der\nDämon kann von beliebiger Art sein (nach Ermessen des Spielleiters), mit Ausnahme eines Dämons\nköniglichen Ranges. Der Dämon wird demjenigen dankbar sein, der seine\njahrhundertelange Gefangenschaft beendet hat, und den Verantwortlichen als Gegenleistung einen\nGefallen anbieten, bevor er in die höllischen Reiche seiner Heimatwelt zurückkehrt.\nKluge Empfänger dieses Angebots sollten bedenken, dass die üblichen Vorbehalte beim\nUmgang mit Teufeln bei jedem Handel in vollem Umfang gelten."
+      "name": "Deal of a Lifetime",
+      "text": "If killed, the body of the black bulette shatters\ninto shards of obsidian glass, freeing the devil imprisoned within. The\ndevil may be of any random type (GM’s discretion) save that of a royal\nrank. The devil will be grateful to whoever is responsible for ending its\ncenturies-long confinement, and will offer the responsible parties one\nfavor in payment before returning to the infernal realms of its home plane.\nWise recipients of this offer should bear in mind that the usual caveats of\ntreating with devils remain in full force when striking any bargains."
     },
     {
-      "name": "Das Böse und das Gute erkennen",
-      "text": "Die Bulette weiß, ob sich in30 feetihrer Nähe eine Abnormität befindet –\nsei es ein himmlisches Wesen, ein Elementar, ein Feenwesen, ein Dämon oder ein Untoter – und wo\nsich diese Kreatur aufhält. Die Bulette weiß außerdem, ob sich in30 feetihrer Nähe ein Ort oder ein Gegenstand befindet,\nder geweiht oder entweiht wurde."
+      "name": "Detect Evil and Good",
+      "text": "The bulette knows if there is an aberration,\ncelestial, elemental, fey, fiend, or undead within 30 feet of it and where\nthe creature is located. The bulette also knows if there is a place or object\nwithin 30 feet of it that has been consecrated or desecrated."
     },
     {
-      "name": "Doppelte planare Verbindung",
-      "text": "Die schwarze Bulette ist eng mit dem\nAbgrund verbunden, wo sie als angekettetes, adamantines Fass in Form einer\nabstrahierten Bulette erscheint."
+      "name": "Dual Planar Connection",
+      "text": "The black bulette has a planar tie to the\nAbyss, where it appears as a chained adamantine cask shaped like an\nabstracted bulette."
     },
     {
-      "name": "Höllischer Gestank",
-      "text": "Jedes Wesen, das seinen Zug in120 feetReichweite\nder Bulette beginnt, muss einenDC 18Konstitutions-Rettungswurf bestehen, sonst ist es\nbis zum Beginn seines nächsten Zuges vergiftet. Kommt eine Kreatur in physischen Kontakt mit\neiner schwarzen Bulette, wird ihr ein schrecklicher Gestank anhaftet,\nder dazu führt, dass sie 12\nStunden lang Nachteil bei Geschicklichkeits- (Verstecken-)Proben hat. Der Gestank kann früher beseitigt werden, wenn reichlich Seife, Wasser und\nzwei volle Stunden Schrubben zum Einsatz kommen."
+      "name": "Infernal Stench",
+      "text": "Any creature that starts its turn within 120 feet of\nthe bulette must succeed on a DC 18 Constitution saving throw or be\npoisoned until the start of its next turn. Coming into physical contact with\na black bulette results in the creature being imparted with a horrid stench\nthat causes it to have disadvantage on Dexterity (Stealth) checks for 12\nhours. The stench can be removed sooner with plenty of soap, water, and\ntwo full hours of scrubbing."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Die Bulette hat einen Vorteil bei Rettungswürfen gegen\nZauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The bulette has advantage on saving throws against\nspells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 zum Treffen, Reichweite:3 m ., ein Ziel. Treffer: 58\n(8d12 + 6) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 58\n(8d12 + 6) piercing damage."
     },
     {
-      "name": "Atem der Tiefen (Wiederladezeit 5–6)",
+      "name": "Abyssal Breath (Recharge 5–6)",
       "type": "special",
-      "text": "Die Bulette speit Feuer in einem 18 Meter\nbreiten Kegel. Jedes Wesen in diesem Bereich muss einenDC 18  Geschicklichkeits-Rettungswurf\nausführen und erleidet bei einem misslungenen Rettungswurf 42 (12d6) Feuerschaden oder die Hälfte des\nSchadens bei einem erfolgreichen Rettungswurf."
+      "text": "The bulette exhales fire in a 60-foot\ncone. Each creature in that area must make a DC 18 Dexterity saving\nthrow, taking 42 (12d6) fire damage on a failed save, or half as much\ndamage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Wis +7",
+  "senses": "blindsight 60 ft., darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "fire"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/black-bulette",
+  "aliases": [
+    "Schwarze Bulette"
+  ]
 }

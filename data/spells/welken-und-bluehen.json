@@ -1,18 +1,87 @@
 {
   "id": "welken-und-bluehen",
-  "name": "Welken und Blühen",
+  "name": "Wither and Bloom",
   "level": 2,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "18 m (3 m Sphäre)",
-  "components": "V, G, M (eine verwelkte Ranke zu einer Schlaufe gedreht)",
-  "duration": "Unmittelbar",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a withered vine twisted into a loop)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide",
-    "Zauberer",
-    "Magier"
+    "Druid",
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Du erschaffst eine Sphäre mit 3 m Radius, zentriert auf einen Punkt in Reichweite.\nJede Kreatur deiner Wahl in der Sphäre muss einen CON-Rettungswurf machen.\nBei Fehlschlag: 2W6 nekrotischer Schaden, sonst die Hälfte\nZusätzlich kannst du eine Kreatur in der Sphäre wählen, die 2W6 an TP geheilt wird.\nNichtmagische Pflanzen in der Sphäre verwelken."
+  "text": "You invoke both death and life in a 10-foot-radius Sphere centered on a point within range. Each creature of your choice in that area makes a Constitution saving throw, taking 3d6 Necrotic damage on a failed save or half as much damage on a successful one. Nonmagical plants in that area that aren't creatures, such as trees and shrubs, wither.\n\nIn addition, one creature of your choice in that area can roll one of its unexpended Hit Point Dice and regain a number of Hit Points equal to the roll plus your spellcasting ability modifier. That die is then expended.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2. The number of Hit Point Dice that can be rolled and expended increases by one for each spell slot level above 2. You add your spellcasting modifier to the number of Hit Points regained by this spell only once, regardless of the number of Hit Point Dice rolled and expended.",
+  "source": "AU",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-au.json",
+  "source_page_number": 45,
+  "aliases": [
+    "Welken und Blühen"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "necrotic",
+      "dice": "3d6",
+      "timing": "failed-save",
+      "on_success": "half",
+      "text": "Each creature of your choice in that area makes a Constitution saving throw, taking 3d6 Necrotic damage on a failed save or half as much damage on a successful one.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "healing",
+      "text": "In addition, one creature of your choice in that area can roll one of its unexpended Hit Point Dice and regain a number of Hit Points equal to the roll plus your spellcasting ability modifier.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d6"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2. The number of Hit Point Dice that can be rolled and expended increases by one for each spell slot level above 2. You add your spellcasting modifier to the number of Hit Points regained by this spell only once, regardless of the number of Hit Point Dice rolled and expended.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-necrotic",
+    "healing",
+    "scaling",
+    "area",
+    "area-sphere"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-necrotic",
+    "healing",
+    "scaling",
+    "area",
+    "area-sphere"
+  ]
 }

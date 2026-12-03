@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 44,
-    "formula": ""
+    "formula": "8d8 + 8"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 15,
@@ -53,13 +55,58 @@
     {
       "name": "Old Tools",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5\nft., one target. Hit: 5 (1d6 + 2) slashing damage. If\nthe target is a creature, it must succeed on a DC 11\nConstitution saving throw or be poisoned for one\nhour."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5\nft., one target. Hit: 5 (1d6 + 2) slashing damage. If\nthe target is a creature, it must succeed on a DC 11\nConstitution saving throw or be poisoned for one\nhour.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 11,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hay Fever",
       "type": "special",
-      "text": "The harvest scarecrow targets one\ncreature it can see within 10 feet of it. The target\nmust succeed on a DC 11 Constitution saving throw\nor spend its next action coughing and sneezing\nuncontrollably. Creatures that don’t need to breathe\nautomatically succeed on this saving throw."
+      "text": "The harvest scarecrow targets one\ncreature it can see within 10 feet of it. The target\nmust succeed on a DC 11 Constitution saving throw\nor spend its next action coughing and sneezing\nuncontrollably. Creatures that don’t need to breathe\nautomatically succeed on this saving throw.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 11,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., Passive Perception 11",
+  "damage_immunities": [
+    "Poison"
+  ],
+  "condition_immunities": [
+    "Charmed, exhaustion, frightened, paralyzed, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "Bludgeoning, Piercing, And Slashing From Nonmagical Attacks"
+  ],
+  "damage_vulnerabilities": [
+    "Fire"
+  ]
 }

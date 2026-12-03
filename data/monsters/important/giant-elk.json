@@ -1,25 +1,35 @@
 {
   "name": "Giant Elk",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 356,
   "size": "Huge",
   "type": {
-    "type": "beast",
+    "type": "celestial",
     "tags": [
       "huge",
-      "beast",
+      "celestial",
       "cr2",
       "monster-manual"
     ]
   },
-  "alignment": "unaligned",
+  "alignment": "neutral good",
   "ac": 14,
+  "initiative": {
+    "bonus": 6,
+    "score": 16
+  },
   "hp": {
     "average": 42,
-    "formula": ""
+    "formula": "5d12 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 60
+  },
   "abilities": {
     "str": 19,
-    "dex": 16,
+    "dex": 18,
     "con": 14,
     "int": 7,
     "wis": 14,
@@ -29,33 +39,65 @@
     "Perception": 4
   },
   "languages": [
-    "Giant Elk",
-    "understands Common",
+    "Celestial; understands Common",
     "Elvish",
-    "and Sylvan but can't speak"
+    "and Sylvan but can't speak them"
   ],
+  "senses": "Darkvision 90 ft.; Passive Perception 14",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Charge",
-      "text": "If the elk moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Ram",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
-    },
-    {
-      "name": "Hooves",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one prone creature. Hit: 22 (4d8 + 4) bludgeoning damage."
+      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Bludgeoning damage plus 5 (2d4) Radiant damage. If the target is a Huge or smaller creature and the elk moved 20+ feet straight toward it immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and has the Prone condition.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "dice": "2d4",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "2d4",
+          "average": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 6,
+    "dex": 6
+  },
+  "damage_resistances": [
+    "necrotic",
+    "radiant"
+  ],
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Hill"
+  ]
 }

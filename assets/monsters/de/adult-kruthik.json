@@ -1,6 +1,6 @@
 {
-  "name": "Erwachsener Kruthik",
-  "size": "Mittelgroß",
+  "name": "Adult Kruthik",
+  "size": "Medium",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,14 @@
       "mordenkainens-tome-of-foes"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 18,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d8 + 12"
   },
   "speed": {
+    "walk": 40,
     "burrow": 20,
     "climb": 40
   },
@@ -39,18 +40,40 @@
   },
   "traits": [
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Der Kruthik hat einen Vorteil bei Weisheits- (Wahrnehmungs-)Proben, die auf dem Geruchssinn beruhen."
+      "name": "Keen Smell",
+      "text": "The kruthik has advantage on Wisdom (Perception) checks that rely on smell."
     },
     {
-      "name": "Taktiken im Rudel",
-      "text": "Der Kruthik erhält einen Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens einer seiner Verbündeten in5 feetReichweite der Kreatur befindet und dieser Verbündete nicht handlungsunfähig ist."
+      "name": "Pack Tactics",
+      "text": "The kruthik has advantage on an attack roll against a creature if at least one of the kruthik's allies is within 5 feet of the creature and the ally isn't incapacitated."
     },
     {
-      "name": "Tunnel",
-      "text": "Der Kruthik kann sich mit der Hälfte seiner Grabgeschwindigkeit durch festes Gestein graben und hinterlässt dabei einen Tunnel mit einem Durchmesser von 1,5 Metern."
+      "name": "Tunneler",
+      "text": "The kruthik can burrow through solid rock at half its burrowing speed and leaves a 5-foot-diameter tunnel in its wake."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The kruthik makes two stab attacks or two spike attacks."
+    },
+    {
+      "name": "Stab",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+    },
+    {
+      "name": "Spike",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +5 to hit, range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+    }
+  ],
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., tremorsense 60 ft., passive Perception 11",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/adult-kruthik",
+  "aliases": [
+    "Erwachsener Kruthik"
+  ]
 }

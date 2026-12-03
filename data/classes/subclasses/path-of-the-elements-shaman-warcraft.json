@@ -1,0 +1,161 @@
+{
+  "id": "path-of-the-elements-shaman-warcraft",
+  "type": "subclass",
+  "name": "Path of the Elements (Shaman, Warcraft)",
+  "original_name": "Path of the Elements",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/wow",
+  "source_urls": [
+    "https://www.dndbeyond.com/sources/dnd/wow",
+    "https://5e.tools/data/class/class-shaman.json"
+  ],
+  "summary": "Use Rage to infuse attacks with elemental power and protect allies with shamanic magic.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Use Rage to infuse attacks with elemental power and protect allies with shamanic magic."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Path of the Elements"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Raging Elements"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose an elemental effect when you activate Rage."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Echo of the Elements"
+    },
+    {
+      "type": "paragraph",
+      "text": "Learn Elementalism and gain the ability to spend a Rage use on elemental utility magic."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Primordial Bond"
+    },
+    {
+      "type": "paragraph",
+      "text": "Resist cold, fire, and lightning damage during Rage."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Elemental Overload"
+    },
+    {
+      "type": "paragraph",
+      "text": "Improve the elemental options you use while raging."
+    }
+  ],
+  "class": "Shaman",
+  "class_id": "shaman",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Path of the Elements",
+        "Raging Elements"
+      ],
+      "feature_details": [
+        {
+          "name": "Path of the Elements"
+        },
+        {
+          "name": "Raging Elements",
+          "dice": [
+            "1d10",
+            "1d8",
+            "1d6"
+          ],
+          "saving_throw_abilities": [
+            "dex"
+          ],
+          "text": "Choose an elemental effect when you activate Rage."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Echo of the Elements"
+      ],
+      "feature_details": [
+        {
+          "name": "Echo of the Elements",
+          "spells": [
+            "elementalism",
+            "daylight",
+            "water walk",
+            "wind wall"
+          ],
+          "text": "Learn Elementalism and gain the ability to spend a Rage use on elemental utility magic."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Primordial Bond"
+      ],
+      "feature_details": [
+        {
+          "name": "Primordial Bond",
+          "text": "Resist cold, fire, and lightning damage during Rage."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Elemental Overload"
+      ],
+      "feature_details": [
+        {
+          "name": "Elemental Overload",
+          "saving_throw_abilities": [
+            "dex"
+          ],
+          "text": "Improve the elemental options you use while raging."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 6,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "elementalism"
+        ]
+      },
+      {
+        "method": "innate",
+        "level": 6,
+        "abilities": [
+          "wis"
+        ],
+        "spells": [
+          "daylight",
+          "water walk",
+          "wind wall"
+        ]
+      }
+    ]
+  }
+}

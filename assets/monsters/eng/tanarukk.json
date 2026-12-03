@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 95,
-    "formula": ""
+    "formula": "10d8+50"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 13,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -65,5 +68,16 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6+4) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "damage_resistances": [
+    "fire, poison"
+  ],
+  "reactions": [
+    {
+      "name": "Unbridled Fury",
+      "text": "In response to being hit by a melee attack, the tanarukk can make one melee weapon attack with advantage against the attacker."
+    }
+  ]
 }

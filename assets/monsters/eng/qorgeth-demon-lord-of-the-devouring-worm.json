@@ -14,9 +14,10 @@
   "ac": 21,
   "hp": {
     "average": 370,
-    "formula": ""
+    "formula": "20d20 + 160"
   },
   "speed": {
+    "walk": 50,
     "burrow": 50,
     "climb": 30
   },
@@ -92,5 +93,35 @@
       "text": "Melee Weapon Attack: +16 to hit, reach 15 ft., one target. Hit: 23 (4d6 + 9) piercing damage, and the target takes 33 (6d10) poison damage and is poisoned for 1 hour; a successful DC 23 Constitution saving throw reduces poison damage by half and negates the poisoned condition. A creature that fails the save by 10 or more is also paralyzed for as long as the poisoned condition lasts."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +5, Con +15, Wis +11, Cha +11",
+  "senses": "blindsight 120 ft., tremorsense 120 ft., passive Perception 21",
+  "damage_immunities": [
+    "poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Qorgeth can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. Qorgeth regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Shriek",
+      "text": "All creatures within a 60-foot cone that can hear Qorgeth must succeed on a DC 19 Wisdom saving throw or be frightened for 1 minute. A frightened creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success."
+    },
+    {
+      "name": "Death Roll (2 actions)",
+      "text": "Qorgeth moves half its speed and makes one Crush attack. Any structures or objects in spaces Qorgeth moves through take double Crush damage automatically."
+    },
+    {
+      "name": "Devour (3 actions)",
+      "text": "Qorgeth makes one bite attack."
+    }
+  ]
 }

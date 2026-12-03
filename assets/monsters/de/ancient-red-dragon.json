@@ -1,22 +1,32 @@
 {
-  "name": "Der uralte rote Drache",
-  "size": "Gigantisch",
+  "name": "Ancient Red Dragon",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 256,
+  "size": "Gargantuan",
   "type": {
     "type": "dragon",
     "tags": [
       "gargantuan",
       "dragon",
       "cr24",
-      "monster-manual"
+      "monster-manual",
+      "chromatic"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 22,
+  "initiative": {
+    "bonus": 14,
+    "score": 24
+  },
   "hp": {
-    "average": 546,
-    "formula": ""
+    "average": 507,
+    "formula": "26d20 + 234"
   },
   "speed": {
+    "walk": 40,
     "climb": 40,
     "fly": 80
   },
@@ -26,7 +36,7 @@
     "con": 29,
     "int": 18,
     "wis": 15,
-    "cha": 23
+    "cha": 27
   },
   "skills": {
     "Perception": 16,
@@ -36,47 +46,74 @@
     "Common",
     "Draconic"
   ],
+  "senses": "Blindsight 60 ft.; Darkvision 120 ft.; Passive Perception 26",
   "challenge": {
     "cr": "24",
-    "proficiency_bonus": 7
+    "xp": 62000,
+    "proficiency_bonus": 7,
+    "xp_in_lair": 75000
   },
   "traits": [
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn der Drache einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (4/Day, or 5/Day in Lair)",
+      "text": "If the dragon fails a saving throw, it can choose to succeed instead."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
-      "type": "special",
-      "text": "Der Drache kann seine „Furchteinflößende Präsenz“ einsetzen. Anschließend führt er drei Angriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "name": "Multiattack",
+      "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Scorching Ray (level 3 version)."
     },
     {
-      "name": "Biss",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +17 auf Treffer, Reichweite15 ft: , ein Ziel. Treffer: 21 (2d10 + 10) Durchdringungsschaden plus 14 (4d6) Feuerschaden."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +17, reach 15 ft. Hit: 19 (2d8 + 10) Slashing damage plus 10 (3d6) Fire damage."
     },
     {
-      "name": "Klaue",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +17 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 17 (2d6 + 10) Schnittschaden."
+      "name": "Fire Breath (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 24, each creature in a 90-foot Cone. Failure: 91 (26d6) Fire damage. Success: Half damage."
     },
     {
-      "name": "Schwanz",
-      "type": "special",
-      "text": "Nahkampfwaffenangriff: +17 auf Treffer, Reichweite20 ft: , ein Ziel. Treffer: 19 (2d8 + 10) Bludgeoning-Schaden."
-    },
-    {
-      "name": "Furchterregende Präsenz",
-      "type": "special",
-      "text": "Jede Kreatur, die sich120 feetin der Nähe des Drachen befindet und ihn wahrnimmt, muss einenDC 21Weisheits-Rettungswurf bestehen oder wird für 1 Minute in Angst versetzt. Eine Kreatur kann den Rettungswurf am Ende jedes ihrer Züge wiederholen und den Effekt auf sich selbst bei Erfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen die „Furchteinflößende Präsenz“ des Drachen."
-    },
-    {
-      "name": "Feueratem (Aufladezeit 5-6)",
-      "type": "special",
-      "text": "Der Drache speit Feuer in einem 27 Meter breiten Kegel. Jedes Wesen in diesem Bereich muss einenDC 24Geschicklichkeits-Rettungswurf durchführen und erleidet bei einem misslungenen Rettungswurf 91 (26d6) Feuerschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens."
+      "name": "Spellcasting",
+      "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 23, +15 to hit with spell attacks):\n\nAt Will: Command (level 2 version), Detect Magic, Scorching Ray (level 3 version)\n\n1/Day Each: Fireball (level 6 version), Scrying"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 7,
+    "wis": 9
+  },
+  "damage_immunities": [
+    "fire"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Commanding Presence",
+      "text": "The dragon uses Spellcasting to cast Command (level 2 version). The dragon can't take this action again until the start of its next turn."
+    },
+    {
+      "name": "Fiery Rays",
+      "text": "The dragon uses Spellcasting to cast Scorching Ray (level 3 version). The dragon can't take this action again until the start of its next turn."
+    },
+    {
+      "name": "Pounce",
+      "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+    }
+  ],
+  "legendary_actions_per_round": 3,
+  "legendary_actions_in_lair": 4,
+  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "habitat": [
+    "Hill",
+    "Mountain"
+  ],
+  "treasure": [
+    "Any"
+  ],
+  "regional_effects": [
+    "The region containing an adult or ancient red dragon's lair is warped by its presence, creating the following effects:",
+    "Burning Heat. The area within 1 mile of the lair is an area of extreme heat. A burning creature or object takes an additional 1d4 Fire damage at the start of each of its turns.\nSmoldering Haze. The area within 1 mile of the lair is Lightly Obscured with clouds of ash. Whenever a creature other than the dragon or one of its allies finishes a Long Rest in that area, that creature must succeed on a DC 15 Constitution saving throw or have the Poisoned condition for 1 hour.",
+    "If the dragon dies or moves its lair elsewhere, these effects end immediately."
+  ],
+  "aliases": [
+    "Der uralte rote Drache"
+  ]
 }

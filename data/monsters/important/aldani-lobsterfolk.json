@@ -1,6 +1,6 @@
 {
-  "name": "Aldani (Hummervolk)",
-  "size": "Mittelgroß",
+  "name": "Aldani (Lobsterfolk)",
+  "size": "Medium",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,14 @@
       "tomb-of-annihilation"
     ]
   },
-  "alignment": "gesetztreu-neutral",
+  "alignment": "lawful neutral",
   "ac": 14,
   "hp": {
     "average": 49,
-    "formula": ""
+    "formula": "9d8 +9"
   },
   "speed": {
+    "walk": 20,
     "swim": 30
   },
   "abilities": {
@@ -41,21 +42,44 @@
   },
   "traits": [
     {
-      "name": "Amphibisch",
-      "text": "Der Aldani kann sowohl an der Luft als auch unter Wasser atmen."
+      "name": "Amphibious",
+      "text": "The aldani can breathe air and water."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Aldani führt zwei Angriffe mit seinen Klauen aus."
+      "text": "The aldani makes two attacks with its claws."
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampf-Angriff mit Waffe: +3 auf den Trefferwurf, Reichweite5 ft: , ein Ziel. Treffer: 5 (1d8 +1) Schnittschaden, und das Ziel wird festgehalten (Befreiung:DC 11 ). Der Aldani hat zwei Klauen, von denen jede nur ein Ziel festhalten kann."
+      "text": "Mele Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 +1) slashing damage, and the target is grappled (escape DC 11). The aldani has two claws, each of which can grapple only one target.",
+      "rolls": [
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60ft., passive Perception 14",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aldani-lobsterfolk",
+  "aliases": [
+    "Aldani (Hummervolk)"
+  ]
 }

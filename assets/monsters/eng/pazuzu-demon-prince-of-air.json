@@ -15,9 +15,10 @@
   "ac": 19,
   "hp": {
     "average": 364,
-    "formula": ""
+    "formula": "27d10 + 216"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -51,7 +52,8 @@
   ],
   "challenge": {
     "cr": "27",
-    "proficiency_bonus": 8
+    "proficiency_bonus": 8,
+    "xp": 105000
   },
   "traits": [
     {
@@ -119,5 +121,78 @@
       "text": "Pazuzu summons 2d4 succubi, 1d4 nalfeshnees, 1d4\nvrocks, or 1 balor. The summoned demon appears in an unoccupied space\nwithin 60 feet of Pazuzu, but can’t summon other demons. It remains for 1\nminute, until it or Pazuzu is slain, or until Pazuzu takes an action to dismiss it."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +15, Dex +13, Con +16, Wis +12",
+  "senses": "truesight 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Shriek",
+      "text": "Pazuzu releases a blast of concussive sound in a 40-foot cone.\nCreatures within the area must make a DC 24 Strength saving throw. On\na failed saving throw, the target takes 26 (4d8 + 8) thunder damage and is\npushed 15 feet. On a successful saving throw, the target takes half damage\nand is not pushed."
+    },
+    {
+      "name": "Possess (Costs 2 Actions)",
+      "text": "Pazuzu uses its dominate person innate\nspellcasting ability. If it casts it as a legendary action, it does not need to\nmaintain concentration."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "Pazuzu beats its wings. Each creature\nwithin 15 feet of Pazuzu must succeed on a DC 23 Dexterity saving throw\nor take 15 (2d6 + 8) bludgeoning damage and be knocked prone. Pazuzu\ncan then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "Pazuzu can take 3 legendary actions, choosing from the options below.\nOnly one legendary action option can be used at a time and only at the end\nof another creature’s turn. Pazuzu regains spent legendary actions at the\nstart of its turn.",
+  "lair_actions": [
+    {
+      "name": "Gale",
+      "text": "Pazuzu causes strong winds to immediately gust, choosing a\n60-foot cube within its lair that wraps around corners (Pazuzu does not\nneed to see this area). Any creatures within this area must make a DC 22\nStrength saving throw or be pushed 60 feet in a random direction and be\nknocked prone. If this would push that creature into a solid surface, the\ntarget takes 1d6 bludgeoning damage per 10 feet traveled."
+    },
+    {
+      "name": "Insect Storm",
+      "text": "Pazuzu causes a storm of swarming insects to fill a 30-\nfoot cube. Until the next initiative count 20, that area is heavily obscured,\nand all creatures within the cube treat the area as difficult terrain."
+    }
+  ],
+  "lair_actions_intro": "On initiative count 20 (losing initiative ties), Pazuzu can take a lair\naction to cause one of the following effects; Pazuzu can’t use the same\neffect two rounds in a row:",
+  "regional_effects": [
+    {
+      "name": "Aviary",
+      "text": "Avian creatures crowd into the area surrounding Pazuzu’s lair\nand have advantage on saving throws against magical effects that charm\nor frighten them cast by creatures other than Pazuzu himself."
+    },
+    {
+      "name": "Tempests",
+      "text": "Strong winds whip through the area around Pazuzu’s lair,\nand lightning storms crash through the days and nights."
+    },
+    {
+      "name": "Clairvoyance",
+      "text": "Pazuzu can hear its name spoken by any creature in any\nlanguage within 10 miles of its lair. It knows the exact location of the\ncreature who spoke its name.\n\n# Carriontooth\n\n<i>Weapon (greatsword), artifact (requires attunement)</i>\n\nThis single-edged, blood-stained greatsword is the personal\nweapon of the demon lord Pazuzu. Legend has it Pazuzu created\nthe weapon from the claw of a bird goddess it dueled and lost to\nbefore being trapped in the skies above the Abyss. Carriontooth is\nserrated and jagged, rending flesh as it slices and slashes."
+    },
+    {
+      "name": "Attunement",
+      "text": "If you attempt to attune to Carriontooth, your\nmaximum hit points are reduced by 10 unless your alignment is\nchaotic evil. This reduction remains as long as you remain attuned\nto Carriontooth; magic cannot return the lost hit points."
+    },
+    {
+      "name": "Magic Weapon",
+      "text": "You gain a +3 bonus to attack and damage rolls\nmade with this weapon. Carriontooth also functions as a sword of\nsharpness, a sword of wounding and a vicious weapon."
+    },
+    {
+      "name": "Rend",
+      "text": "You deal an additional 6d6 necrotic damage when you hit\nwith Carriontooth."
+    },
+    {
+      "name": "Natural Enmity",
+      "text": "Celestials of all kinds find Carriontooth\nabhorrent and are always hostile to you if you carry the weapon."
+    },
+    {
+      "name": "Destruction",
+      "text": "To destroy Carriontooth, it must be used to slay\nPazuzu, and then returned to the bird goddess whose claw it was\nmade from; the goddess needs to only touch it to undo the artifact."
+    }
+  ],
+  "regional_effects_intro": "The region containing Pazuzu’s lair is warped by its magic, creating one\nor more of the following effects:"
 }

@@ -1,9 +1,14 @@
 {
   "name": "Vampire Spawn",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 315,
   "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
+      "small",
       "medium",
       "undead",
       "cr5",
@@ -11,12 +16,18 @@
     ]
   },
   "alignment": "neutral evil",
-  "ac": 15,
-  "hp": {
-    "average": 82,
-    "formula": ""
+  "ac": 16,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
   },
-  "speed": {},
+  "hp": {
+    "average": 90,
+    "formula": "12d8 + 36"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 16,
@@ -30,42 +41,120 @@
     "Stealth": 6
   },
   "languages": [
-    "the languages it knew in life"
+    "Common plus one other language"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "5",
+    "xp": 1800,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Regeneration",
-      "text": "The vampire regains 10 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn."
-    },
-    {
       "name": "Spider Climb",
-      "text": "The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      "text": "The vampire can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     },
     {
-      "name": "Vampire Weaknesses",
-      "text": "The vampire has the following flaws:\n\nForbiddance. The vampire can't enter a residence without an invitation from one of the occupants.\n\nHarmed by Running Water. The vampire takes 20 acid damage when it ends its turn in running water.\n\nStake to the Heart. The vampire is destroyed if a piercing weapon made of wood is driven into its heart while it is incapacitated in its resting place.\n\nSunlight Hypersensitivity. The vampire takes 20 radiant damage when it starts its turn in sunlight. While in sunlight, it has disadvantage on attack rolls and ability checks."
+      "name": "Vampire Weakness",
+      "text": "The vampire has these weaknesses:\n\nForbiddance. The vampire can't enter a residence without an invitation from an occupant.\nRunning Water. The vampire takes 20 Acid damage if it ends its turn in running water.\nStake to the Heart. The vampire is destroyed if a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition.\nSunlight. The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.",
+      "damage": [
+        {
+          "type": "acid",
+          "amount": 20,
+          "inferred_from_text": true
+        },
+        {
+          "type": "radiant",
+          "amount": 20,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The vampire makes two attacks, only one of which can be a bite attack."
+      "text": "The vampire makes two Claw attacks and uses Bite."
+    },
+    {
+      "name": "Claw",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (2d4 + 3) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from one of two claws.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d4+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one willing creature, or a creature that is grappled by the vampire, incapacitated, or restrained. Hit: 6 (1d6 + 3) piercing damage plus 7 (2d6) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage taken, and the vampire regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0."
-    },
-    {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 8 (2d4 + 3) slashing damage. Instead of dealing damage, the vampire can grapple the target (escape DC 13)."
+      "text": "Constitution Saving Throw: DC 14, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 5 (1d4 + 3) Piercing damage plus 10 (3d6) Necrotic damage. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "saving_throws": {
+    "dex": 6,
+    "wis": 3
+  },
+  "damage_resistances": [
+    "necrotic"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Deathless Agility",
+      "text": "The vampire takes the Dash or Disengage action."
+    }
+  ],
+  "habitat": [
+    "Underdark",
+    "Urban"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

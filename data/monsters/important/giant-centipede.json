@@ -1,5 +1,9 @@
 {
   "name": "Giant Centipede",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 355,
   "size": "Small",
   "type": {
     "type": "beast",
@@ -11,12 +15,17 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 13,
+  "ac": 14,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
-    "average": 4,
-    "formula": ""
+    "average": 9,
+    "formula": "2d6 + 2"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 30 ft.; Passive Perception 8",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -38,9 +48,29 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Bite. Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or take 10 (3d6) poison damage. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage, and the target has the Poisoned condition until the start of the centipede's next turn.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Underdark",
+    "Urban"
+  ]
 }

@@ -1,21 +1,21 @@
 {
   "id": "zauberstab-der-magischen-geschosse",
   "type": "item",
-  "name": "Zauberstab der magischen Geschosse",
+  "name": "Wand of Magic Missiles",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schreiner"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wand",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 400,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,12 +41,25 @@
     "magisches-geschoss"
   ],
   "effects": [],
-  "text": "Dieser Zauberstab hat sieben Ladungen. Wenn du ihn hältst, kannst du als Aktion eine oder mehrere seiner Ladungen verbrauchen, um den Zauber Magisches Geschoss mit ihm zu wirken. Für eine Ladung wirkst du den Zauber des 1. Grades. Du kannst den Zauberplatz-Grad für jede weitere Ladung, die du verbrauchst, um einen Grad erhöhen. Der Zauberstab erhält täglich im Morgengrauen 1W6+1 verbrauchte Ladungen zurück. Wenn du die letzte Ladung des Zauberstabs verbrauchst, würfle mit einem W20. Bei einer 1 zerfällt der Zauberstab zu Asche und ist damit zerstört.",
+  "text": "This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast Magic Missile from it. For 1 charge, you cast the level 1 version of the spell. You can increase the spell's level by 1 for each additional charge you expend.\n\nRegaining Charges. The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
   "tags": [
-    "magisch",
-    "zauberstab",
-    "zauber",
-    "aktion",
-    "magisches geschoss"
+    "wand",
+    "equippable",
+    "slot-hand",
+    "magic",
+    "Magic",
+    "action",
+    "magic missile"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 320,
+  "aliases": [
+    "Zauberstab der magischen Geschosse"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand"
   ]
 }

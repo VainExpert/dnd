@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d8+21"
   },
   "speed": {
+    "walk": 30,
     "burrow": 30,
     "climb": 30
   },
@@ -54,13 +55,57 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee weapon attack: +5 to hit, reach 5 ft., one target.  Hit: 7 (1d8+3)\npiercing damage."
+      "text": "Melee weapon attack: +5 to hit, reach 5 ft., one target.  Hit: 7 (1d8+3)\npiercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Tail",
       "type": "special",
-      "text": "Melee weapon attack: +5 to hit, reach 10 ft., one target.  Hit: 6 (1d6+3)\nbludgeoning damage, and the target must succeed on a DC 12 Constitution saving throw or\nbecome poisoned for 1 minute.  The target can repeat the saving throw at the end of each of\nits turns, ending the effect on itself on a success.  A creature poisoned in this way has their\nspeed halved and cannot take reactions."
+      "text": "Melee weapon attack: +5 to hit, reach 10 ft., one target.  Hit: 6 (1d6+3)\nbludgeoning damage, and the target must succeed on a DC 12 Constitution saving throw or\nbecome poisoned for 1 minute.  The target can repeat the saving throw at the end of each of\nits turns, ending the effect on itself on a success.  A creature poisoned in this way has their\nspeed halved and cannot take reactions.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 12"
 }

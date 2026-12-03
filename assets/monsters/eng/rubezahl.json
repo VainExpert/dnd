@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 110,
-    "formula": ""
+    "formula": "17d8 + 34"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 20,
     "dex": 15,
@@ -80,5 +82,17 @@
       "text": "The rubezahl calls a sizzling bolt of lightning out of the sky, or from the air if underground or indoors, to strike a point the rubezahl can see within 150 feet. All creatures within 20 feet of the target point take 36 (8d8) lightning damage, or half damage with a successful DC 16 Dexterity saving throw. A creature that fails its saving throw is stunned until the start of the rubezahl's next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +6, Wis +5",
+  "senses": "blindsight 10 ft., darkvision 120 ft., passive Perception 15",
+  "damage_immunities": [
+    "lightning, thunder, poison"
+  ],
+  "condition_immunities": [
+    "poisoned, stunned"
+  ],
+  "damage_resistances": [
+    "cold, fire; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ]
 }

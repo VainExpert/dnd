@@ -1,5 +1,9 @@
 {
   "name": "Giant Crab",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 356,
   "size": "Medium",
   "type": {
     "type": "beast",
@@ -12,25 +16,31 @@
   },
   "alignment": "unaligned",
   "ac": 15,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d8"
   },
   "speed": {
+    "walk": 30,
     "swim": 30
   },
   "abilities": {
     "str": 13,
-    "dex": 15,
+    "dex": 13,
     "con": 11,
     "int": 1,
     "wis": 9,
     "cha": 3
   },
   "skills": {
-    "Stealth": 4
+    "Stealth": 3
   },
   "languages": [],
+  "senses": "Blindsight 30 ft.; Passive Perception 9",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -45,9 +55,35 @@
   "actions": [
     {
       "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage, and the target is grappled (escape DC 11). The crab has two claws, each of which can grapple only one target."
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 11) from one of two claws.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Coastal",
+    "Underwater"
+  ]
 }

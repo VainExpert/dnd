@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 10,
-    "formula": ""
+    "formula": "3d6"
   },
   "speed": {
+    "walk": 20,
     "climb": 20
   },
   "abilities": {
@@ -51,20 +52,72 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The gremlin’s innate spellcasting ability is\nCharisma (spell save DC 12, +4 to hit with spell attacks). It can cast the\nfollowing spells without requiring material components.\n\n* At will: <i>arcane lock, knock</i>\n\n* 3/day: <i>find traps</i>\n\n* 1/day: <i>passwall</i>"
+      "text": "The gremlin’s innate spellcasting ability is\nCharisma (spell save DC 12, +4 to hit with spell attacks). It can cast the\nfollowing spells without requiring material components.\n\n* At will: <i>arcane lock, knock</i>\n\n* 3/day: <i>find traps</i>\n\n* 1/day: <i>passwall</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shortsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "leather",
+  "senses": "passive Perception 14"
 }

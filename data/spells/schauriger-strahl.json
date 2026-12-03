@@ -1,16 +1,68 @@
 {
   "id": "schauriger-strahl",
-  "name": "Schauriger Strahl",
+  "name": "Eldritch Blast",
   "level": 0,
-  "school": "Hervorrufung",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Evocation",
+  "casting_time": "1 Action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Hexenmeister"
+    "Warlock"
   ],
-  "text": "Du schleuderst einen Strahl knisternder Energie.\nMache einen Fernkampf-Zauberangriff gegen eine Kreatur oder einen Gegenstand in Reichweite.\nBei Treffer: 1W10 Kraftschaden.\n\nAuf höheren Level: 2 Strahlen auf Level 5, 3 auf Level 11, 4 auf Level 17. Du kannst sie auf dasselbe oder verschiedene Ziele richten; für jeden Strahl eigener Angriffswurf."
+  "text": "You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage.\n\nCantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 267,
+  "aliases": [
+    "Schauriger Strahl"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "1d10",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d10 Force damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "text": "Cantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-force",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-evocation",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-force",
+    "scaling"
+  ]
 }

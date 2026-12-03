@@ -15,9 +15,10 @@
   "ac": 22,
   "hp": {
     "average": 255,
-    "formula": ""
+    "formula": "30d8 + 120"
   },
   "speed": {
+    "walk": 30,
     "fly": 50
   },
   "abilities": {
@@ -39,7 +40,8 @@
   ],
   "challenge": {
     "cr": "19",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 22000
   },
   "traits": [
     {
@@ -55,6 +57,55 @@
       "text": "The abishai's weapon attacks are magical."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The abishai can use its Frightful Presence. It also makes three attacks: one with its morningstar, one with its claw, and one with its bite."
+    },
+    {
+      "name": "Morningstar",
+      "type": "special",
+      "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 10 (1d8 + 6) piercing damage."
+    },
+    {
+      "name": "Claw",
+      "type": "special",
+      "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 22 (5d10 + 6) piercing damage plus 38 (7d10) fire damage."
+    },
+    {
+      "name": "Frightful Presence",
+      "type": "special",
+      "text": "Each creature of the abishai's choice that is within 120 feet and aware of it must succeed on a DC 18 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the abishai's Frightful Presence for the next 24 hours."
+    },
+    {
+      "name": "Incite Fanaticism",
+      "type": "special",
+      "text": "The abishai chooses up to four of its allies within 60 feet of it that can see it. For 1 minute, each of those allies makes attack rolls with advantage and can't be frightened."
+    },
+    {
+      "name": "Power of the Dragon Queen",
+      "type": "special",
+      "text": "The abishai targets one dragon it can see within 120 feet of it. The dragon must make a DC 18 Charisma saving throw. A chromatic dragon makes this save with disadvantage. On a successful save, the target is immune to the abishai's Power of the Dragon Queen for 1 hour. On a failed save, the target is charmed by the abishai for 1 hour. While charmed in this way, the target regards the abishai as a trusted friend to be heeded and protected. This effect ends if the abishai or its companions deal damage to the target."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 160,
+  "ac_note": "natural armor",
+  "saving_throws": "Str +12, Con +10, Wis +8",
+  "senses": "darkvision 120 ft., passive Perception 18",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ]
 }

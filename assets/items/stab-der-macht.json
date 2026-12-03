@@ -1,13 +1,13 @@
 {
   "id": "magicitem-stab-der-macht",
   "type": "item",
-  "name": "Stab der Macht",
+  "name": "Staff of Power",
   "rules_version": "2024",
-  "source": "a-z.html",
-  "item_category": "staff",
-  "rarity": "sehr selten",
+  "source": "XDMG",
+  "item_category": "weapon",
+  "rarity": "very rare",
   "requires_attunement": true,
-  "attunement_text": "erfordert Einstimmung durch einen Hexenmeister, Magier oder Zauberer",
+  "attunement_text": "requires attunement by a sorcerer, warlock, or wizard",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,17 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +44,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Stab kann als magischer Kampfstab geführt werden, der einen Bonus von +2 auf Angriffs- und Schadenswürfe verleiht, die du mit ihm ausführst. Wenn du ihn hältst, erhältst du einen Bonus von +2 auf deine Rüstungsklasse, Rettungswürfe und Zauberangriffswürfe. Der Stab hat 20 Ladungen und die folgenden Eigenschaften. Der Stab erhält täglich im Morgengrauen 2W8+4 verbrauchte Ladungen zurück. Wenn du die letzte Ladung verbraucht hast, würfle mit einem W20. Bei einer 1 behält der Stab seinen Bonus von +2 auf Angriffs- und Schadenswürfe, verliert jedoch all seine anderen Eigenschaften. Bei einer 20 erhält er 1W8+2 Ladungen zurück Kraftschlag:  Wenn du mit dem Stab einen erfolgreichen Nahkampfangriff ausführst, kannst du eine Ladung verbrauchen, um dem Ziel zusätzlich 1W6 Energieschaden zuzufügen. Zauber:  Wenn du diesen Stab hältst, kannst du als Aktion eine oder mehrere Ladungen verbrauchen, um einen der folgenden Zauber zu wirken, wobei du deinen Zauberrettungswurf-SG und Zauberangriffsbonus verwendest Blitz  (5. Grad, fünf Ladungen), Energiewand  (fünf Ladungen), Feuerball  (5. Grad, fünf Ladungen), Kältekegel  (fünf Ladungen), Kugel der Unverwundbarkeit  (sechs Ladungen), Magisches Geschoss  (eine Ladung), Monster festhalten  (fünf Ladungen), Schwächestrahl  (eine Ladung) oder Schweben  (zwei Ladungen). Vergeltungsschlag:  Du kannst den Stab als Aktion über deinem Knie oder an einer harten Oberfläche zerbrechen und einen Vergeltungsschlag ausführen. Der Stab wird zerstört und entlädt seine übrige Magie als Explosion, die sich als Kugel mit einem Radius von neun Metern um den Stab herum ausbreitet Du hast eine Chance von 50 Prozent, sofort auf eine zufällige Existenzebene transportiert zu werden und der Explosion zu entkommen. Bei einem Fehlschlag entkommst du dem Effekt nicht und erleidest Energieschaden in Höhe des 16-fachen der Ladungen im Stab. Jede andere Kreatur im Bereich muss einen SG-17-GeschicklichkeitsRettungswurf bestehen. Scheitert der Wurf, erleidet eine Kreatur Schaden abhängig von ihrer Entfernung vom Ursprung, wie die folgende Tabelle zeigt. Anderenfalls erleidet eine Kreatur halb so viel Schaden.",
-  "tags": []
+  "text": "This staff has 20 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While holding it, you gain a +2 bonus to Armor Class, saving throws, and spell attack rolls.\n\nSpells. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.\n\nSpell | Charge Cost\nCone of Cold | 5\nFireball (level 5 version) | 5\nGlobe of Invulnerability | 6\nHold Monster | 5\nLevitate | 2\nLightning Bolt (level 5 version) | 5\nMagic Missile | 1\nRay of Enfeeblement | 1\nWall of Force | 5\n\nRegaining Charges. The staff regains 2d8 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff retains its +2 bonus to attack rolls and damage rolls but loses all other properties. On a 20, the staff regains 1d8 + 2 charges.\n\nRetributive Strike. You can take a Magic action to break the staff over your knee or against a solid surface. The staff is destroyed and releases its magic in an explosion that fills a 30-foot Emanation originating from itself. You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion. If you fail to avoid the effect, you take Force damage equal to 16 times the number of charges in the staff. Each other creature in the area makes a DC 17 Dexterity saving throw. On a failed save, a creature takes Force damage equal to 4 times the number of charges in the staff. On a successful save, a creature takes half as much damage.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 308,
+  "aliases": [
+    "Stab der Macht"
+  ]
 }

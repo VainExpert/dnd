@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 157,
-    "formula": ""
+    "formula": "15d10 +75"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 22,
     "dex": 1,
@@ -29,7 +31,8 @@
   "languages": [],
   "challenge": {
     "cr": "12",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 8400
   },
   "traits": [
     {
@@ -56,5 +59,14 @@
       "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 25 (3dl2 +6) bludgeoning damage. If the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be knocked prone."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 120 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison, bludgeoning, piercing, and slashing damage from nonmagical attacks not made with adamantine weapons"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned, prone"
+  ],
+  "speed_note": "50 ft. (in one direction chosen at the start of its turn)"
 }

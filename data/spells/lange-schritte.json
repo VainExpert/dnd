@@ -1,20 +1,54 @@
 {
   "id": "lange-schritte",
-  "name": "Lange Schritte",
+  "name": "Longstrider",
   "level": 1,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (eine Prise Dreck)",
-  "duration": "1 h",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S, M (a pinch of dirt)",
+  "duration": "1 hour",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Druide",
-    "Waldläufer",
-    "Magier"
+    "Bard",
+    "Druid",
+    "Ranger",
+    "Wizard"
   ],
-  "text": "Du berührst eine Kreatur.\nWährend der Wirkungsdauer steigt dessen Bewegungsgeschwindigkeit um 3 m.\n\nAuf höheren Level gewirkt: pro Level 1 zusätzliches Wesen als Ziel"
+  "text": "You touch a creature. The target's Speed increases by 10 feet until the spell ends.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 293,
+  "aliases": [
+    "Lange Schritte"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "scaling",
+    "utility"
+  ]
 }

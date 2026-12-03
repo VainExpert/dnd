@@ -14,9 +14,11 @@
   "ac": 11,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d8 + 21"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 19,
     "dex": 10,
@@ -63,5 +65,16 @@
       "text": "A gallows tree zombie can breathe a cloud\nof poisonous, greenish spores at the space directly in front of it in a 5-foot\ncube. A creature caught in the cloud must succeed on a DC 13 Constitution\nsaving throw or be poisoned for 1 minute. Until this poison ends, the target\nis slowed (as the slow spell). The target can repeat the saving throw at the\nend of each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned, frightened, prone, stunned, unconscious"
+  ],
+  "damage_resistances": [
+    "fire"
+  ]
 }

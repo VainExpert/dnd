@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 94,
-    "formula": ""
+    "formula": "9d10 + 45"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 14,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -64,18 +67,70 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 20\n(3d10 + 4) bludgeoning damage."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 20\n(3d10 + 4) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d10+4",
+          "average": 20,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Needle",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft. or range\n20/60 ft., one target. Hit: 14 (3d6 + 4) piercing damage."
+      "text": "Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft. or range\n20/60 ft., one target. Hit: 14 (3d6 + 4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d6+4",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Witch-Doll Curse",
       "type": "special",
-      "text": "The witch-doll golem chooses one creature it can\nsee within 60 feet of it. The target must make a DC 17 Wisdom saving\nthrow or be cursed. While cursed, the witch-doll golem deals an additional\n13 (3d8) necrotic damage to the target when it hits with a weapon attack,\nand any damage the witch-doll golem takes from targets other than the\ncursed target is halved, and the cursed target takes the other half. The\nwitch-doll golem can only have one active curse at a time.\n\nThe target remains cursed until the golem is destroyed or the target dies;\nmagic such as remove curse can end the curse early."
+      "text": "The witch-doll golem chooses one creature it can\nsee within 60 feet of it. The target must make a DC 17 Wisdom saving\nthrow or be cursed. While cursed, the witch-doll golem deals an additional\n13 (3d8) necrotic damage to the target when it hits with a weapon attack,\nand any damage the witch-doll golem takes from targets other than the\ncursed target is halved, and the cursed target takes the other half. The\nwitch-doll golem can only have one active curse at a time.\n\nThe target remains cursed until the golem is destroyed or the target dies;\nmagic such as remove curse can end the curse early.",
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "3d8",
+          "average": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 20",
+  "damage_immunities": [
+    "poison, psychic; bludgeoning, piercing, and slashing from nonmagical weapons that aren’t adamantine"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ]
 }

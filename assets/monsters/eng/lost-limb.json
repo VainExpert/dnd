@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 16,
-    "formula": ""
+    "formula": "3d6 + 6"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -68,5 +69,13 @@
       "text": "A creature grappled by the lost limb must make a DC 15\nConstitution saving throw. On a failed save, the target takes 10 (2d6 + 3)\nnecrotic damage as the lost limb starts to consume the limb of the target.\nThe target takes an additional 10 (2d6) + 3) necrotic damage at the start of\neach of its turns but can repeat the saving throw at the end of each of its\nturns, ending the effect on a success. If the limb consumes more than onequarter\nof the target’s hit points, the target’s limb is permanently replaced\nby the lost limb as it attaches to the joint (shoulder or hip) of the target."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ]
 }

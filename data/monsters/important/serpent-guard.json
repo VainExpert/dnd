@@ -15,9 +15,11 @@
   "ac": 18,
   "hp": {
     "average": 76,
-    "formula": ""
+    "formula": "9d8 + 36"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 14,
@@ -36,7 +38,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -65,18 +68,84 @@
     {
       "name": "Tepoztopilli",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10\nft., one target. Hit: 8 (1d8 + 4) bludgeoning damage, or\n9 (1d10 + 4) bludgeoning when wielded with two\nhands."
+      "text": "Melee Weapon Attack: +7 to hit, reach 10\nft., one target. Hit: 8 (1d8 + 4) bludgeoning damage, or\n9 (1d10 + 4) bludgeoning when wielded with two\nhands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Sling",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 30/120\nft., one target. Hit: 4 (1d4 + 2) piercing damage."
+      "text": "Ranged Weapon Attack: +5 to hit, range 30/120\nft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shield Bash",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5\nft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.\nIf the target is a Medium or smaller creature, it must\nsucceed on a DC 15 Strength saving throw or be\nknocked prone."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5\nft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.\nIf the target is a Medium or smaller creature, it must\nsucceed on a DC 15 Strength saving throw or be\nknocked prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 15,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate, shield",
+  "saving_throws": "Str +7, Dex 5, Con +7, Wis +5",
+  "senses": "passive Perception 15",
+  "damage_resistances": [
+    "poison"
+  ]
 }

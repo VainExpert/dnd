@@ -1,6 +1,6 @@
 {
-  "name": "Sie sind",
-  "size": "Groß",
+  "name": "Bael",
+  "size": "Large",
   "type": {
     "type": "fiend",
     "tags": [
@@ -11,13 +11,15 @@
       "devil"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 18,
   "hp": {
     "average": 189,
-    "formula": ""
+    "formula": "18d10 + 90"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 24,
     "dex": 17,
@@ -33,38 +35,90 @@
   },
   "languages": [
     "all",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "19",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 22000
   },
   "traits": [
     {
-      "name": "Schrecklich",
-      "text": "Bael kann mit einer Bonusaktion bis zum Beginn seines nächsten Zuges ein furchterregendes Aussehen annehmen. Jede Kreatur – mit Ausnahme von Teufeln –, die ihren Zug in10 feetBaels Nähe beginnt, muss einenDC 22Weisheits-Rettungswurf bestehen oder ist bis zum Beginn ihres nächsten Zuges verängstigt."
+      "name": "Dreadful",
+      "text": "Bael can use a bonus action to appear dreadful until the start of his next turn. Each creature, other than a devil, that starts its turn within 10 feet of Bael must succeed on a DC 22 Wisdom saving throw or be frightened until the start of the creature's next turn."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Baels angeborene Zauberfähigkeit ist Charisma (ZauberrettungswurfDC 21, +13 auf Treffer bei Zauberangriffen). Er kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Selbstverwandlung (kann bei einer Veränderung seines Aussehens die Größe „mittel“ annehmen), Tote beleben, Person bezaubern, Magie aufspüren, Wunden zufügen (als Zauber der Stufe 8), Unsichtbarkeit (nur für sich selbst), Großes Abbild\n\n* Jeweils 3/Tag: Gegenzauber, Magie bannen, Fliegen, Suggestion, Feuerwand\n\n* Jeweils 1/Tag: Monster beherrschen, Symbol (nur betäubend)"
+      "name": "Innate Spellcasting",
+      "text": "Bael's innate spellcasting ability is Charisma (spell save DC 21, +13 to hit with spell attacks). He can innately cast the following spells, requiring no material components:\n\n* At will: <i>alter self </i>(can become Medium when changing his appearance)<i>, animate dead, charm person, detect magic, inflict wounds </i>(as an 8th-level spell)<i>, invisibility </i>(self only)<i>, major image</i>\n\n* 3/day each: <i>counterspell, dispel magic, fly, suggestion, wall of fire</i>\n\n* 1/day each: <i>dominate monster, symbol </i>(stunning only)"
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn Bael einen Rettungswurf verfehlt, kann er sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/Day)",
+      "text": "If Bael fails a saving throw, he can choose to succeed instead."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Bael hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "Bael has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Baels Waffenangriffe sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "Bael's weapon attacks are magical."
     },
     {
       "name": "Regeneration",
-      "text": "Bael erhält zu Beginn seines Zuges 20 Trefferpunkte zurück. Wenn er Kälte- oder Strahlungsschaden erleidet, wirkt diese Eigenschaft zu Beginn seines nächsten Zuges nicht. Bael stirbt nur, wenn er seinen Zug mit 0 Trefferpunkten beginnt und sich nicht regeneriert."
+      "text": "Bael regains 20 hit points at the start of his turn. If he takes cold or radiant damage, this trait doesn't function at the start of his next turn. Bael dies only if he starts his turn with 0 hit points and doesn't regenerate."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "Bael makes two melee attacks."
+    },
+    {
+      "name": "Hellish Morningstar",
+      "type": "special",
+      "text": "Melee Weapon Attack: +13 to hit, reach 20 ft., one target. Hit: 16 (2d8 + 7) piercing damage plus 13 (3d8) necrotic damage."
+    },
+    {
+      "name": "Infernal Command",
+      "type": "special",
+      "text": "Each ally of Bael's within 60 feet of him can't be charmed or frightened until the end of his next turn. Teleport. Bael magically teleports, along with any equipment he is wearing and carrying, up to 120 feet to an unoccupied space he can see."
+    }
+  ],
+  "source": "creature",
+  "ac_note": "plate",
+  "saving_throws": "Dex +9, Con +11, Int +11, Cha +13",
+  "senses": "truesight 120 ft., passive Perception 23",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Attack (Cost 2 Actions)",
+      "text": "Bael attacks once with his hellish morningstar."
+    },
+    {
+      "name": "Awaken Greed",
+      "text": "Bael casts charm person or major image."
+    },
+    {
+      "name": "Infernal Command",
+      "text": "Bael uses his Infernal Command action."
+    },
+    {
+      "name": "Teleport",
+      "text": "Bael uses his Teleport action."
+    }
+  ],
+  "legendary_actions_intro": "Bael can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. Bael regains spent legendary actions at the start of his turn.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bael",
+  "aliases": [
+    "Sie sind"
+  ]
 }

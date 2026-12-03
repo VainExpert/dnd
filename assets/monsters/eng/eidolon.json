@@ -14,9 +14,10 @@
   "ac": 9,
   "hp": {
     "average": 63,
-    "formula": ""
+    "formula": "18d8 - 18"
   },
   "speed": {
+    "walk": 0,
     "fly": 40
   },
   "abilities": {
@@ -52,6 +53,25 @@
       "text": "The eidolon has advantage on saving throws against any effect that turns undead."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Divine Dread",
+      "type": "special",
+      "text": "Each creature within 60 feet of the eidolon that can see it must succeed on a DC 15 Wisdom saving throw or be frightened for 1 minute. While frightened in this way, the creature must take the Dash action and move away from the eidolon by the safest available route at the start of each of its turns, unless there is nowhere for it to move, in which case the creature also becomes stunned until it can move again. A frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to any eidolon's Divine Dread for the next 24 hours."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 194,
+  "saving_throws": "Wis +8",
+  "senses": "darkvision 60 ft., passive Perception 18",
+  "damage_immunities": [
+    "cold, necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "speed_note": "0 ft., fly 40 ft. (hover)"
 }

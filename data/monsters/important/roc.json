@@ -1,5 +1,9 @@
 {
   "name": "Roc",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 261,
   "size": "Gargantuan",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 15,
+  "initiative": {
+    "bonus": 8,
+    "score": 18
+  },
   "hp": {
     "average": 248,
-    "formula": ""
+    "formula": "16d20 + 80"
   },
   "speed": {
+    "walk": 20,
     "fly": 120
   },
   "abilities": {
@@ -28,35 +37,90 @@
     "cha": 9
   },
   "skills": {
-    "Perception": 4
+    "Perception": 8
   },
   "languages": [],
+  "senses": "Passive Perception 18",
   "challenge": {
     "cr": "11",
+    "xp": 7200,
     "proficiency_bonus": 4
   },
-  "traits": [
-    {
-      "name": "Keen Sight",
-      "text": "The roc has advantage on Wisdom (Perception) checks that rely on sight."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The roc makes two attacks: one with its beak and one with its talons."
+      "text": "The roc makes two Beak attacks. It can replace one attack with a Talons attack."
     },
     {
       "name": "Beak",
-      "type": "special",
-      "text": "Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 27 (4d8 + 9) piercing damage."
+      "text": "Melee Attack Roll: +13, reach 10 ft. Hit: 28 (3d12 + 9) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d12+9",
+          "average": 28,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Talons",
-      "type": "special",
-      "text": "Melee Weapon Attack: +13 to hit, reach 5 ft., one target. Hit: 23 (4d6 + 9) slashing damage, and the target is grappled (escape DC 19). Until this grapple ends, the target is restrained, and the roc can't use its talons on another target."
+      "text": "Melee Attack Roll: +13, reach 5 ft. Hit: 23 (4d6 + 9) Slashing damage. If the target is a Huge or smaller creature, it has the Grappled condition (escape DC 19) from both talons, and it has the Restrained condition until the grapple ends.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 19,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "4d6+9",
+          "average": 23,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 4,
+    "wis": 4
+  },
+  "bonus_actions": [
+    {
+      "name": "Swoop (Recharge 5–6)",
+      "text": "If the roc has a creature Grappled, the roc flies up to half its Fly Speed without provoking Opportunity Attacks and drops that creature."
+    }
+  ],
+  "habitat": [
+    "Arctic",
+    "Coastal",
+    "Desert",
+    "Hill",
+    "Mountain"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

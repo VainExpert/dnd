@@ -1,5 +1,9 @@
 {
   "name": "Cat",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 351,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,12 +16,17 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 2,
-    "formula": ""
+    "formula": "1d4"
   },
   "speed": {
-    "climb": 30
+    "walk": 40,
+    "climb": 40
   },
   "abilities": {
     "str": 3,
@@ -32,6 +41,7 @@
     "Stealth": 4
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -39,16 +49,40 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The cat has advantage on Wisdom (Perception) checks that rely on smell."
+      "name": "Jumper",
+      "text": "The cat's jump distance is determined using its Dexterity rather than its Strength."
     }
   ],
   "actions": [
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +0 to hit, reach 5 ft., one target. Hit: 1 slashing damage."
+      "name": "Scratch",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 4
+  },
+  "habitat": [
+    "Desert",
+    "Forest",
+    "Grassland",
+    "Urban"
+  ]
 }

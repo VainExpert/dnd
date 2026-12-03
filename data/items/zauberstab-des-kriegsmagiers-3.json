@@ -1,21 +1,21 @@
 {
   "id": "zauberstab-des-kriegsmagiers-3",
   "type": "item",
-  "name": "Zauberstab des Kriegsmagiers, +3",
+  "name": "+3 Wand of the War Mage",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schreiner"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wand",
-  "rarity": "sehr selten",
+  "rarity": "very rare",
   "requires_attunement": true,
-  "attunement_text": "",
+  "attunement_text": "requires attunement by a spellcaster",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 450,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -35,15 +35,41 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "spell_attack",
+      "value": 3,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Während du diesen Zauberstab hältst, erhältst du einen +3 Bonus auf Zauberangriffswürfe. Außerdem ignorierst du Teildeckung, wenn du einen Zauberangriff ausführst.",
+  "text": "While holding this wand, you gain a +3 bonus to spell attack rolls. In addition, you ignore Half Cover when making a spell attack roll.",
   "tags": [
-    "magisch",
-    "zauberstab",
-    "bonus",
-    "kampf"
+    "wand",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "magic",
+    "Bonuses",
+    "combat"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 322,
+  "aliases": [
+    "Zauberstab des Kriegsmagiers, +3"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement"
   ]
 }

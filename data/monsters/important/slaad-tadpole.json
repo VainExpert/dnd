@@ -1,5 +1,9 @@
 {
   "name": "Slaad Tadpole",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 284,
   "size": "Tiny",
   "type": {
     "type": "aberration",
@@ -12,11 +16,18 @@
   },
   "alignment": "chaotic neutral",
   "ac": 12,
-  "hp": {
-    "average": 10,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 7,
+    "formula": "3d4"
+  },
+  "speed": {
+    "walk": 30,
+    "burrow": 10
+  },
   "abilities": {
     "str": 7,
     "dex": 15,
@@ -31,6 +42,7 @@
   "languages": [
     "understands Slaad but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 7",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -39,15 +51,44 @@
   "traits": [
     {
       "name": "Magic Resistance",
-      "text": "The slaad has advantage on saving throws against spells and other magical effects"
+      "text": "The slaad has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "thunder"
+  ],
+  "habitat": [
+    "Planar, Limbo"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

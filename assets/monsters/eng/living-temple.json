@@ -14,9 +14,11 @@
   "ac": 19,
   "hp": {
     "average": 333,
-    "formula": ""
+    "formula": "18d20 + 144"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 27,
     "dex": 6,
@@ -31,12 +33,17 @@
   ],
   "challenge": {
     "cr": "20",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 24500
   },
   "traits": [
     {
       "name": "Enchanted Structure",
-      "text": "While unmoving, the temple is\nindistinguishable from an ordinary worn stone temple.\nIt does not activate until a specific set of conditions,\nspecified by its creator, are met.\n\n**Hollow Body.*** The temple’s body is filled with stone corridors and chambers. Creatures can\nascend the inner portions of the temple by using their\nclimb speed and moving along the thick overgrowth\nand worn stone within. The temple has vulnerability to\nbludgeoning and thunder damage from within its body."
+      "text": "While unmoving, the temple is\nindistinguishable from an ordinary worn stone temple.\nIt does not activate until a specific set of conditions,\nspecified by its creator, are met."
+    },
+    {
+      "name": "Hollow Body",
+      "text": "The temple’s body is filled with stone corridors and chambers. Creatures can\nascend the inner portions of the temple by using their\nclimb speed and moving along the thick overgrowth\nand worn stone within. The temple has vulnerability to\nbludgeoning and thunder damage from within its body."
     },
     {
       "name": "Guardian Orb",
@@ -80,5 +87,29 @@
       "text": "The temple magically transforms into a\n100 foot tall humanoid structure, or back into its\ntemple form. It reverts to temple form if it dies. Any\ncreatures within the temple when it transforms into its\nhumanoid form must succeed on a DC 16 Strength\nsaving throw or fall down to the bottom of the temple,\ntaking 3 (1d6) bludgeoning damage for every 10 feet\nthey fall when doing so. On a success, they find\nsomething to grab hold of and do not fall."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +14, Con +14, Wis +8",
+  "senses": "passive Perception 10",
+  "damage_immunities": [
+    "poison, psychic"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, restrained, unconscious"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Slam or Crush",
+      "text": "The temple makes one slam or crush\nattack."
+    },
+    {
+      "name": "Trigger Interior Dart Traps (Costs 2 Actions)",
+      "text": "The temple\nactivates a series of dart traps within its body. Anyone\nwithin the bounds of the temple must succeed on a DC\n22 Dexterity saving throw or take 10 (1d4 + 8)\npiercing damage and 22 (4d10) poison damage."
+    },
+    {
+      "name": "Guardian Beam (Costs 3 Actions)",
+      "text": "The temple uses its\nguardian beam."
+    }
+  ],
+  "legendary_actions_intro": "The temple can take 3 legendary actions, choosing\nfrom the options below. Only one legendary action can\nbe used at a time and only at the end of another\ncreature’s turn. The temple regains spent legendary\nactions at the start of its turn."
 }

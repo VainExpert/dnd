@@ -1,21 +1,21 @@
 {
   "id": "lanze",
   "type": "item",
-  "name": "Lanze",
+  "name": "Lance",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 3,
@@ -23,9 +23,19 @@
   },
   "price": {
     "amount": 10,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d10",
+    "damage_type": "piercing",
+    "properties": [
+      "heavy",
+      "reach"
+    ],
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -39,16 +49,35 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "",
+  "text": "A Lance requires two hands to wield when you aren't mounted.",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "stich",
-    "krieg",
-    "nahkampf",
-    "lang",
-    "spezial",
-    "umwerfen"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "heavy",
+    "reach",
+    "damage-piercing",
+    "adventuring",
+    "combat",
+    "piercing",
+    "martial",
+    "melee",
+    "long",
+    "Special",
+    "topple"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Lanze"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "heavy",
+    "reach",
+    "damage-piercing"
   ]
 }

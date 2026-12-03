@@ -14,9 +14,10 @@
   "ac": 13,
   "hp": {
     "average": 18,
-    "formula": ""
+    "formula": "4d6 + 4"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -39,15 +40,43 @@
   "traits": [
     {
       "name": "Death Throes",
-      "text": "When a stench beetle dies, it explodes in a rush of\neffluvium of nauseating fluids and gases in a 10-foot radius. Creatures\nwithin that radius must make a DC 13 Constitution saving throw or be\npoisoned for 1 minute. While poisoned, the creature can only take one\naction or bonus action on its turn as it spends the rest of its turn retching.\nA poisoned creature can repeat the saving throw at the end of each of\nits turns, ending the effect on a success."
+      "text": "When a stench beetle dies, it explodes in a rush of\neffluvium of nauseating fluids and gases in a 10-foot radius. Creatures\nwithin that radius must make a DC 13 Constitution saving throw or be\npoisoned for 1 minute. While poisoned, the creature can only take one\naction or bonus action on its turn as it spends the rest of its turn retching.\nA poisoned creature can repeat the saving throw at the end of each of\nits turns, ending the effect on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) piercing damage."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d4+1",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 10"
 }

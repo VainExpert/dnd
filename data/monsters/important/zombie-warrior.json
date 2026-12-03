@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 51,
-    "formula": ""
+    "formula": "6d10 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 10,
@@ -44,13 +46,56 @@
     {
       "name": "Greatsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 10 (2d6 + 3) slashing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 10 (2d6 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spew Bile (recharge 5-6)",
       "type": "special",
-      "text": "The zombie spews bile in 15-\nfoot line. Each creature in that line must make a DC 12\nConstitution saving throw, taking 17 (5d6) necrotic\ndamage on a failed save, or half as much damage on a\nsuccessful one."
+      "text": "The zombie spews bile in 15-\nfoot line. Each creature in that line must make a DC 12\nConstitution saving throw, taking 17 (5d6) necrotic\ndamage on a failed save, or half as much damage on a\nsuccessful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "5d6",
+          "average": 17,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "chainmail",
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ]
 }

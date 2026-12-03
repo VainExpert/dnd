@@ -1,17 +1,17 @@
 {
   "id": "unbewegliches-zepter",
   "type": "item",
-  "name": "Unbewegliches Zepter",
+  "name": "Immovable Rod",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Apothecary",
     "Alchemist"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "rod",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 300,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,11 +40,31 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieses flache eiserne Zepter hat an einem Ende einen Knopf. Du kannst eine Aktion verwenden, um diesen Knopf zu drücken, damit das Zepter magisch fixiert wird. Bis eine weitere Aktion verwendet und der Knopf erneut gedrückt wird, bewegt sich das Zepter nicht, selbst wenn es dabei der Schwerkraft trotzt. Das Zepter kann bis zu 4.000 kg Gewicht tragen. Bei noch mehr Gewicht wird das Zepter deaktiviert und fällt zu Boden. Eine Kreatur kann als Aktion einen SG-30 STR-Wurf ausführen. Bei einem Erfolg bewegt sie das fixierte Zepter um bis zu 3 m.",
+  "text": "This iron rod has a button on one end. You can take a Utilize action to press the button, which causes the rod to become magically fixed in place. Until you or another creature takes a Utilize action to push the button again, the rod doesn't move, even if it defies gravity. The rod can hold up to 8,000 pounds of weight. More weight causes the rod to deactivate and fall. A creature can take a Utilize action to make a DC 30 Strength (Athletics) check, moving the fixed rod up to 10 feet on a successful check.",
   "tags": [
-    "magisch",
-    "zepter",
-    "unbeweglich",
-    "aktion"
+    "rod",
+    "magic",
+    "Scepter",
+    "Immobile",
+    "action"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 270,
+  "aliases": [
+    "Unbewegliches Zepter"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "ability": "str",
+      "skill": "athletics",
+      "dc": 30,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "rod"
   ]
 }

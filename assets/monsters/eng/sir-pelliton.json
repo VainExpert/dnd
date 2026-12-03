@@ -14,9 +14,11 @@
   "ac": 20,
   "hp": {
     "average": 76,
-    "formula": ""
+    "formula": "9d10 + 27"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 8,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -48,7 +51,7 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "Sir Pelliton has gained the\npower to cast dark magic. All spells he casts\nwith this feature are cast as if using a 5th-level\nspell slot, and he casts cantrips as if he were\nan 11th-level warlock. His spellcasting ability is\nCharisma (DC 16, +8 to hit with spell attacks).\n\n* At will: <i>acid splash, eldritch blast (3 beams), minor illusion, hellish rebuke</i>\n\n* 5/day: <i>branding smite, black tentacles, counterspell, dimension door, hold person</i>\n\n* 1/day each: <i>cone of cold, eyebite, mass suggestion</i>"
+      "text": "Sir Pelliton has gained the\npower to cast dark magic. All spells he casts\nwith this feature are cast as if using a 5th-level\nspell slot, and he casts cantrips as if he were\nan 11th-level warlock. His spellcasting ability is\nCharisma (DC 16, +8 to hit with spell attacks).\n\n* At will: <i>acid splash, eldritch blast (3 beams), minor illusion, hellish rebuke</i>\n\n* 5/day: <i>Shining Smite, black tentacles, counterspell, dimension door, hold person</i>\n\n* 1/day each: <i>cone of cold, eyebite, mass suggestion</i>"
     }
   ],
   "actions": [
@@ -68,5 +71,20 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 10\nft., one target. Hit: 10 (1d12 + 4) piercing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate, shield",
+  "saving_throws": "Dex +3, Int +5",
+  "senses": "passive Perception 12",
+  "condition_immunities": [
+    "blinded, deafened"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning, psychic"
+  ],
+  "reactions": [
+    {
+      "name": "Villain Ability: Warlord",
+      "text": "As a reaction, when\na minion dies, Sir Pelliton can issue a command to his other\nminions. Those who can hear him gain a reaction\nthey can use to immediately take another\nmovement."
+    }
+  ]
 }

@@ -3,19 +3,19 @@
   "type": "item",
   "name": "Hoopak",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
-  "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "ammunition",
-  "rarity": "alltäglich",
+  "rules_version": "2014",
+  "source": "DSotDQ",
+  "item_category": "weapon",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 1,
@@ -23,9 +23,19 @@
   },
   "price": {
     "amount": 25,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "finesse",
+      "special",
+      "two-handed"
+    ],
+    "range": "40/160"
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -39,20 +49,40 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "",
+  "text": "A hoopak is a sturdy stick with a sling at one end and a pointed tip at the other.\n\nSpecial. When you make a melee attack with this weapon, you ignore its ammunition property. You can use the hoopak as a martial ranged weapon. If you do, it uses the ammunition property, uses sling bullets, and deals 1d4 bludgeoning damage on a hit.",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "wucht",
-    "stich",
-    "krieg",
-    "fernkampf",
-    "munition",
-    "langsam",
-    "schwächen",
-    "2hände",
-    "spezial",
-    "nahkampf"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "ammunition",
+    "finesse",
+    "special",
+    "two-handed",
+    "damage-piercing",
+    "adventuring",
+    "combat",
+    "bludgeoning",
+    "piercing",
+    "martial",
+    "ranged",
+    "Slow",
+    "sap",
+    "2 hands",
+    "Special",
+    "melee"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 188,
+  "hands_required": 2,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "finesse",
+    "special",
+    "two-handed",
+    "damage-piercing"
   ]
 }

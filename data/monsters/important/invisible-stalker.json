@@ -1,10 +1,14 @@
 {
   "name": "Invisible Stalker",
-  "size": "Medium",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 180,
+  "size": "Large",
   "type": {
     "type": "elemental",
     "tags": [
-      "medium",
+      "large",
       "elemental",
       "cr6",
       "monster-manual"
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral",
   "ac": 14,
+  "initiative": {
+    "bonus": 7,
+    "score": 17
+  },
   "hp": {
-    "average": 104,
-    "formula": ""
+    "average": 97,
+    "formula": "13d10 + 26"
   },
   "speed": {
+    "walk": 50,
     "fly": 50
   },
   "abilities": {
@@ -32,34 +41,106 @@
     "Stealth": 10
   },
   "languages": [
-    "Auran",
-    "understands Common but doesn't speak it"
+    "Common",
+    "Primordial (Auran)"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 18",
   "challenge": {
     "cr": "6",
+    "xp": 2300,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Invisibility",
-      "text": "The stalker is invisible."
+      "name": "Air Form",
+      "text": "The stalker can enter an enemy's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
     },
     {
-      "name": "Faultless Tracker",
-      "text": "The stalker is given a quarry by its summoner. The stalker knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The stalker also knows the location of its summoner."
+      "name": "Invisibility",
+      "text": "The stalker has the Invisible condition."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The stalker makes two slam attacks."
+      "text": "The stalker makes three Wind Swipe attacks. It can replace one attack with a use of Vortex."
     },
     {
-      "name": "Slam",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage."
+      "name": "Wind Swipe",
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 11 (2d6 + 4) Force damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Vortex",
+      "text": "Constitution Saving Throw: DC 14, one Large or smaller creature in the stalker's space. Failure: 7 (1d8 + 3) Thunder damage, and the target has the Grappled condition (escape DC 13). Until the grapple ends, the target can't cast spells with a Verbal component and takes 7 (2d6) Thunder damage at the start of each of the stalker's turns.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "thunder",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "thunder",
+          "dice": "2d6",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 50 ft. (hover)",
+  "damage_resistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained",
+    "unconscious"
+  ],
+  "habitat": [
+    "Urban"
+  ]
 }

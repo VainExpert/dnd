@@ -1,5 +1,9 @@
 {
   "name": "Giant Fire Beetle",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 357,
   "size": "Small",
   "type": {
     "type": "beast",
@@ -12,11 +16,18 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
     "average": 4,
-    "formula": ""
+    "formula": "1d6 + 1"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30,
+    "climb": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 10,
@@ -27,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 30 ft.; Passive Perception 8",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -35,15 +47,19 @@
   "traits": [
     {
       "name": "Illumination",
-      "text": "The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft.."
+      "text": "The beetle sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
     }
   ],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) slashing damage."
+      "text": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 Fire damage."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "fire"
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

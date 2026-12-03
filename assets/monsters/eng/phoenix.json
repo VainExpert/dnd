@@ -14,9 +14,10 @@
   "ac": 18,
   "hp": {
     "average": 175,
-    "formula": ""
+    "formula": "10d20 + 70"
   },
   "speed": {
+    "walk": 20,
     "fly": 120
   },
   "abilities": {
@@ -33,7 +34,8 @@
   ],
   "challenge": {
     "cr": "16",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 15000
   },
   "traits": [
     {
@@ -61,6 +63,49 @@
       "text": "The phoenix deals double damage to objects and structures."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The phoenix makes two attacks: one with its beak and one with its fiery talons."
+    },
+    {
+      "name": "Beak",
+      "type": "special",
+      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft., one target. Hit: 15 (2d6 + 8) fire damage. If the target is a creature or a flammable object, it ignites. Until a creature takes an action to douse the fire, the target takes 5 (1d10) fire damage at the start of each of its turns."
+    },
+    {
+      "name": "Fiery Talons",
+      "type": "special",
+      "text": "Melee Weapon Attack: +13 to hit, reach 15 ft., one target. Hit: 17 (2d8 + 8) fire damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 199,
+  "saving_throws": "Wis +10, Cha +9",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Peck",
+      "text": "The phoenix makes one beak attack."
+    },
+    {
+      "name": "Move",
+      "text": "The phoenix moves up to its speed."
+    },
+    {
+      "name": "Swoop (Costs 2 Actions)",
+      "text": "The phoenix moves up to its speed and attacks with its fiery talons."
+    }
+  ],
+  "legendary_actions_intro": "The phoenix can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The phoenix regains spent legendary actions at the start of its turn."
 }

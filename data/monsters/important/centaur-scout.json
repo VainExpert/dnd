@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d10 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 16,
     "dex": 15,
@@ -53,18 +55,73 @@
     {
       "name": "Longsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach\n5ft., one target. Hit: 7 (1d8 + 3) slashing damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach\n5ft., one target. Hit: 7 (1d8 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hooves",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 8 (2d4 + 3) bludgeoning damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 8 (2d4 + 3) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d4+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range\n150/600 ft., one target. Hit: 6 (1d8 + 2) piercing\ndamage."
+      "text": "Ranged Weapon Attack: +4 to hit, range\n150/600 ft., one target. Hit: 6 (1d8 + 2) piercing\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 14"
 }

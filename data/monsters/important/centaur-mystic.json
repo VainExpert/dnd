@@ -14,9 +14,11 @@
   "ac": 12,
   "hp": {
     "average": 39,
-    "formula": ""
+    "formula": "6d10 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 14,
     "dex": 14,
@@ -41,7 +43,21 @@
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The centaur is a 3rd-level spellcaster.\nIts spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It has the following\nDruid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, thornwhip</i>\n\n* 1st level (4 slots): <i>animal friendship, faerie fire, healing word</i>\n\n* 2nd level (2 slots): <i>barkskin, moonbeam</i>"
+      "text": "The centaur is a 3rd-level spellcaster.\nIts spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It has the following\nDruid spells prepared:\n\n* Cantrips (at will): <i>druidcraft, thornwhip</i>\n\n* 1st level (4 slots): <i>animal friendship, faerie fire, healing word</i>\n\n* 2nd level (2 slots): <i>barkskin, moonbeam</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -53,18 +69,73 @@
     {
       "name": "Quarterstaff",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach\n5ft., one target. Hit: 5 (1d6 + 2) bludgeoning\ndamage."
+      "text": "Melee Weapon Attack: +4 to hit, reach\n5ft., one target. Hit: 5 (1d6 + 2) bludgeoning\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hooves",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5ft.,\none target. Hit: 7 (2d4 + 2) bludgeoning damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5ft.,\none target. Hit: 7 (2d4 + 2) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d4+2",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range\n150/600 ft., one target. Hit: 6 (1d8 + 2) piercing\ndamage."
+      "text": "Ranged Weapon Attack: +4 to hit, range\n150/600 ft., one target. Hit: 6 (1d8 + 2) piercing\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 13"
 }

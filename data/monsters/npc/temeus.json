@@ -3,12 +3,12 @@
   "name": "Temeus",
   "aliases": [],
   "source": "homebrew",
-  "kind": "Verbündeter",
+  "kind": "Ally",
   "npc": true,
   "size": "Medium",
   "creature_type": "Humanoid",
-  "subtype": "Drachenblütiger (schwarz)",
-  "alignment": "gesetztreu gut",
+  "subtype": "Dragon-blooded (black)",
+  "alignment": "Lawful Good",
   "armor_class": {
     "value": 17,
     "note": "[[item:halbplatte]]"
@@ -60,7 +60,7 @@
     "Wahrnehmung": 3
   },
   "damage_resistances": [
-    "Säure"
+    "acid"
   ],
   "damage_immunities": [],
   "damage_vulnerabilities": [],
@@ -74,57 +74,105 @@
   "languages": {
     "speaks": [
       "Weltsprache",
-      "Drakonisch"
+      "Draconic"
     ],
-    "understands": ["Zwergisch", "Halbling", "Gnomisch", "Elfisch"]
+    "understands": [
+      "Dwarvish",
+      "Halfling",
+      "Gnomish",
+      "Elvish"
+    ]
   },
   "challenge_rating": "3",
   "xp": 700,
   "proficiency_bonus": 2,
   "traits": [
     {
-      "name": "Makellose Autorität",
-      "text": "Solange Temeus seine formelle Kleidung (Mantel, Handschuhe, Zylinder) trägt, hat er Vorteil bei Einschüchtern-Würfen, um Gehorsam von Kreaturen zu erzwingen, die ihn sehen können."
+      "name": "Immaculate authority",
+      "text": "As long as Temeus wears his formal clothes (coat, gloves, cylinders), he has an advantage in intimidating throws to enforce obedience from creatures who can see him."
     },
     {
-      "name": "Anführer (1/Tag)",
-      "text": "Für 1 min kann Temeus Befehle geben. Immer wenn eine nicht feindselige Kreatur, die er innerhalb von 9 m sehen kann, einen Angriffswurf oder Rettungswurf ausführt, kann sie 1W4 zu ihrem Wurf addieren, sofern sie ihn hören und verstehen kann. Der Effekt endet, wenn Temeus [[condition:kampfunfaehig]] wird."
+      "name": "Leader (1/day)",
+      "text": "For 1 minute, Temeus can give orders. Whenever a non-hostile creature he can see within 9 meters performs an attack throw or saving throw, it can 1d4 Add to her litter, if she can hear and understand it. [[condition:kampfunfaehig]] will."
     },
     {
-      "name": "Stock-Tarnung",
-      "text": "Der Spazierstock ist eine verborgene Rapierklinge. Temeus kann sie als Teil eines Angriffs ziehen."
+      "name": "Cane Disguise",
+      "text": "The walking stick is a hidden rapper blade, and Temeus can pull it as part of an attack."
     }
   ],
   "spellcasting": [],
   "actions": [
     {
-      "name": "Multiangriff",
-      "text": "Temeus führt zwei Angriffe mit der [[item:veteranenklinge|Gehstock-Rapier]] aus."
+      "name": "Multi-attack",
+      "text": "Temeus leads two attacks with the [[item:veteranenklinge|Cane Rapier]] Off."
     },
     {
-      "name": "[[item:veteranenklinge|Gehstock-Rapier]]",
-      "text": "*Nahkampfwaffenangriff:* +5, 1,5 m, 1 Ziel. *Treffer:* [[roll:1W8+3|7 (1W8 + 3)]] Stichschaden."
+      "name": "[[item:veteranenklinge|Cane Rapier]]",
+      "text": "*Melee Weapon Attack:* +5, 1.5 m, 1 target. *Hit:* [[roll:1W8+3|7 (1W8 + 3)]] piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
-    
     {
-      "name": "Säureodem (Aufladung 5-6)",
-      "text": "Temeus speit Säure in einer 4,5 m langen, 1,5 m breiten Linie. Jede Kreatur in der Linie muss einen SG 13 DEX-Rettungswurf ausführen. Bei Misserfolg: [[roll:4W8|16 (4W8)]] Säureschaden. Bei Erfolg: die Hälfte."
+      "name": "Acid Breath (Recharge 5-6)",
+      "text": "Temeus spews acid in a 4.5 m long, 1.5 m wide line. Each creature in the line must perform a DC 13 DEX saving throw, taking [[roll:4W8|16 (4W8)]] acid damage on a failed save or half as much on a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "4d8",
+          "average": 16,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "bonus_actions": [
     {
-      "name": "Königlicher Schritt",
-      "text": "Temeus führt Flucht als Bonusaktion aus."
+      "name": "Royal step",
+      "text": "Temeus runs escape as a bonus action."
     },
     {
-      "name": "Stockhaken",
-      "text": "Unmittelbar nachdem Temeus eine Kreatur mit [[item:veteranenklinge|Gehstock-Rapier]] trifft, muss das Ziel einen SG 13 STR-Rettungswurf bestehen oder es [[condition:liegend|liegt am Boden]]."
+      "name": "Cane Hook",
+      "text": "Immediately after Temeus, a creature with [[item:veteranenklinge|Cane Rapier]] If the target hits, it must pass a DC 13 STR saving throw or [[condition:liegend|Prone]].",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "str",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "reactions": [
     {
-      "name": "Parade",
-      "text": "Wenn Temeus sein [[item:veteranenklinge|Gehstock-Rapier]] hält, kann er einmal seiner RK +2 hinzufügen um einen Angriff zu parieren, der ihn trifft."
+      "name": "Parry",
+      "text": "When Temeus are [[item:veteranenklinge|Cane Rapier]] If he holds, he can add his RK +2 once to parry an attack that hits him."
     }
   ],
   "legendary_actions": [],
@@ -134,6 +182,11 @@
   "lair_actions": [],
   "regional_effects": [],
   "background": "",
-  "personality": "bedacht, langsam im Reden, schnell im Denken",
-  "inventory": ["[[item:veteranenklinge|Gehstock-Rapier]]", "[[item:halbplatte]]", "[[item:feine-kleidung]]", "[[item:beutel|Geldbeutel mit 15 GM]]"]
+  "personality": "Thoughtful, slow in speech, fast in thought",
+  "inventory": [
+    "[[item:veteranenklinge|Cane Rapier]]",
+    "[[item:halbplatte]]",
+    "[[item:feine-kleidung]]",
+    "[[item:beutel|Purse with 15 GP]]"
+  ]
 }

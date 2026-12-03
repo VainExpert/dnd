@@ -1,5 +1,9 @@
 {
   "name": "Flying Sword",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 17,
   "size": "Small",
   "type": {
     "type": "construct",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 17,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
-    "average": 17,
-    "formula": ""
+    "average": 14,
+    "formula": "4d6"
   },
   "speed": {
+    "walk": 5,
     "fly": 50
   },
   "abilities": {
@@ -29,27 +38,59 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 60 ft.; Passive Perception 7",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Antimagic Susceptibility",
-      "text": "The sword is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the sword must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
-    },
-    {
-      "name": "False Appearance",
-      "text": "While the sword remains motionless and isn't flying, it is indistinguishable from a normal sword."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
-      "name": "Longsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
+      "name": "Slash",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Animated Flying Sword",
+  "speed_note": "Fly 50 ft. (hover)",
+  "saving_throws": {
+    "dex": 4
+  },
+  "damage_immunities": [
+    "poison",
+    "psychic"
+  ],
+  "condition_immunities": [
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "habitat": [
+    "Urban"
+  ],
+  "aliases": [
+    "Animated Flying Sword"
+  ]
 }

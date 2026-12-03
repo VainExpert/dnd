@@ -1,5 +1,9 @@
 {
   "name": "Gas Spore",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 125,
   "size": "Large",
   "type": {
     "type": "plant",
@@ -11,12 +15,17 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 5,
+  "ac": 8,
+  "initiative": {
+    "bonus": -5,
+    "score": 5
+  },
   "hp": {
-    "average": 1,
-    "formula": ""
+    "average": 13,
+    "formula": "9d10 - 36"
   },
   "speed": {
+    "walk": 5,
     "fly": 10
   },
   "abilities": {
@@ -29,6 +38,7 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 30 ft.; Passive Perception 5",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -37,19 +47,30 @@
   "traits": [
     {
       "name": "Death Burst",
-      "text": "The gas spore explodes when it drops to 0 hit points. Each creature within 20 feet of it must succeed on a DC 15 Constitution saving throw or take 10 (3d6) poison damage and become infected with a disease on a failed save. Creatures immune to the poisoned condition are immune to this disease.\n\nSpores invade an infected creature's system, killing the creature in a number of hours equal to 1d12+the creature's Constitution score, unless the disease is removed. In half that time, the creature becomes poisoned for the rest of the duration. After the creature dies, it sprouts 2d4 Tiny gas spores that grow to full size in 7 days."
-    },
-    {
-      "name": "Eerie Resemblance",
-      "text": "The gas spore resembles a beholder. A creature that can see the gas spore can discern its true nature with a successful DC 15 Intelligence (Nature) check."
+      "text": "The gas spore bursts when it dies. Constitution Saving Throw: DC 10, each creature in a 20-foot Emanation originating from the gas spore. Failure: The target takes 10 (3d6) Poison damage and has the Poisoned condition for 1d12 hours. Unless the Poisoned condition is removed, the target dies at the end of that time and sprouts 2d4 Tiny Gas Spore Fungi (each with 1 Hit Point). After 2d6 days, they become Large and have 13 Hit Points."
     }
   ],
   "actions": [
     {
-      "name": "Touch",
-      "type": "special",
-      "text": "Melee Weapon Attack: +0 to hit, reach 5 ft., one creature. Hit: 1 poison damage, and the creature must succeed on a DC 10 Constitution saving throw or become infected with the disease described in the Death Burst trait."
+      "name": "Tendril",
+      "text": "Melee Attack Roll: +0, reach 5 ft. Hit: 3 (1d6) Poison damage, and the target has the Poisoned condition until the end of its next turn."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Gas Spore Fungus",
+  "speed_note": "Fly 10 ft. (hover)",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "frightened",
+    "paralyzed",
+    "poisoned",
+    "prone"
+  ],
+  "habitat": [
+    "Underdark"
+  ]
 }

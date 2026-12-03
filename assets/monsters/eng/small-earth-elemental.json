@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 25,
-    "formula": ""
+    "formula": "3d10 + 9"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 14,
     "dex": 8,
@@ -52,5 +54,16 @@
       "text": "Ranged Weapon Attack: +4 to hit,\nrange 20/60 ft., one target. Hit: 4 (1d4 +2)\nbludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., tremorsense 60 ft., passive Perception 10",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, unconscious"
+  ],
+  "damage_vulnerabilities": [
+    "thunder"
+  ]
 }

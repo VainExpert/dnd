@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 58,
-    "formula": ""
+    "formula": "9d8 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -48,15 +50,56 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The speaker is a 6th-level spellcaster.\nIts spellcasting ability is Charisma (spell save DC\n14, +6 to hit with spell attacks). It regains its\nexpended spellslots when it finishes a short or long\nrest. The speaker has the following warlock spells\nprepared:\n\n* Cantrips (at will): <i>chill touch, eldritch blast, mage hand</i>\n\n* 1st-3rd level (2 3rd-level slots): <i>clairvoyance, detect thoughts, dissonant whispers, mage armor, phantasmal force, sending, Tasha's hideous laughter</i>"
+      "text": "The speaker is a 6th-level spellcaster.\nIts spellcasting ability is Charisma (spell save DC\n14, +6 to hit with spell attacks). It regains its\nexpended spellslots when it finishes a short or long\nrest. The speaker has the following warlock spells\nprepared:\n\n* Cantrips (at will): <i>chill touch, eldritch blast, mage hand</i>\n\n* 1st-3rd level (2 3rd-level slots): <i>clairvoyance, detect thoughts, dissonant whispers, mage armor, phantasmal force, sending, Tasha's hideous laughter</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 14,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Dagger",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +4 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 4\n(1d4 + 2) piercing damage."
+      "text": "Melee or Ranged Weapon Attack: +4 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 4\n(1d4 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "15 with <i>mage armor</i>",
+  "saving_throws": "Wis +5, Cha +6",
+  "senses": "darkvision 120 ft., passive Perception 14",
+  "reactions": [
+    {
+      "name": "Entropic Ward (1/Short Rest)",
+      "text": "When an enemy\nmakes an attack roll against the speaker, it can use\nits reaction to impose disadvantage on that roll and\nthe next attack roll the speaker makes against that\ncreature is made with advantage."
+    }
+  ]
 }

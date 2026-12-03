@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "8d8 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 16,
@@ -50,13 +52,66 @@
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft., one\ntarget. Hit: 6 (1d6 + 3) slashing damage plus 3 (1d6) acid damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5ft., one\ntarget. Hit: 6 (1d6 + 3) slashing damage plus 3 (1d6) acid damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "acid",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Caustic Bile",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range\n15/30 ft., one target. Hit: The target must make a DC\n13 Dexterity saving throw, taking 17 (5d6) acid\ndamage on a failed save, or half as much damage on a\nsuccessful one."
+      "text": "Ranged Weapon Attack: +5 to hit, range\n15/30 ft., one target. Hit: The target must make a DC\n13 Dexterity saving throw, taking 17 (5d6) acid\ndamage on a failed save, or half as much damage on a\nsuccessful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "5d6",
+          "average": 17,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 10",
+  "damage_immunities": [
+    "acid"
+  ]
 }

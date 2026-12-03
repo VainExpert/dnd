@@ -1,19 +1,69 @@
 {
   "id": "dolchwolke",
-  "name": "Dolchwolke",
+  "name": "Cloud of Daggers",
   "level": 2,
-  "school": "Beschwörung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G, M (Glassplitter)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Conjuration",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a sliver of glass)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du füllst die Luft in einem 1,5 m Würfel um einen Punkt in Reichweite zentriert mit wirbelnden Dolchen.\nKreaturen, die den Bereich des Zaubers betreten oder ihren Zug darin beginnen, erleiden 4W4 Hiebschaden.\n\nAuf höheren Level gewirkt: pro Level 2W4 mehr Schaden"
+  "text": "You conjure spinning daggers in a 5-foot Cube centered on a point within range. Each creature in that area takes 4d4 Slashing damage. A creature also takes this damage if it enters the Cube or ends its turn there or if the Cube moves into its space. A creature takes this damage only once per turn.\n\nOn your later turns, you can take a Magic action to teleport the Cube up to 30 feet.\n\nUsing a Higher-Level Spell Slot. The damage increases by 4d4 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 251,
+  "aliases": [
+    "Dolchwolke"
+  ],
+  "damage": [
+    {
+      "type": "slashing",
+      "dice": "4d4",
+      "text": "Each creature in that area takes 4d4 Slashing damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "4d4"
+      },
+      "base_level": 2,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 4d4 for each spell slot level above 2.",
+      "inferred_from_text": true,
+      "verification_required": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "damage",
+    "damage-slashing",
+    "scaling",
+    "area",
+    "area-cube"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-conjuration",
+    "concentration",
+    "damage",
+    "damage-slashing",
+    "scaling",
+    "area",
+    "area-cube"
+  ]
 }

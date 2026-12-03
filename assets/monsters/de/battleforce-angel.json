@@ -1,6 +1,6 @@
 {
   "name": "Battleforce Angel",
-  "size": "Mittelgroß",
+  "size": "Medium",
   "type": {
     "type": "celestial",
     "tags": [
@@ -10,13 +10,14 @@
       "guildmasters-guide-to-ravnica"
     ]
   },
-  "alignment": "gesetztreu-gut",
+  "alignment": "lawful good",
   "ac": 18,
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "12d8 + 12"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -41,30 +42,40 @@
   },
   "traits": [
     {
-      "name": "Vorbeiflug",
-      "text": "Der Engel löst keinen Gelegenheitsangriff aus, wenn er sich aus der Reichweite eines Gegners entfernt."
+      "name": "Flyby",
+      "text": "The angel doesn’t provoke an opportunity attack when it flies out of an enemy’s reach."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Der Engel hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The angel has advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Engel führt zwei Nahkampfangriffe aus. Außerdem setzt er „Inspiration auf dem Schlachtfeld“ ein."
+      "text": "The angel makes two melee attacks. It also uses Battlefield Inspiration."
     },
     {
-      "name": "Langschwert",
+      "name": "Longsword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 7 (1d8 + 3) Schnittschaden oder 8 (1d10 + 3) Schnittschaden bei Zweihandgebrauch, plus 18 (4d8) Strahlungsschaden. Befindet sich das Ziel in einem Umkreis5 feetvon  um einen Verbündeten des Engels, erleidet es zusätzlich 2 (1d4) Strahlungsschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands, plus 18 (4d8) radiant damage. If the target is within 5 feet of any of the angel’s allies, the target takes an extra 2 (1d4) radiant damage."
     },
     {
-      "name": "Inspiration vom Schlachtfeld",
+      "name": "Battlefield Inspiration",
       "type": "special",
-      "text": "Der Engel wählt bis zu drei Kreaturen aus, die er in30 feetseiner Nähe sehen kann. Bis zum Ende seines nächsten Zuges kann jedes Ziel einen W4 zu seinen Angriffswürfen und Rettungswürfen hinzufügen."
+      "text": "The angel chooses up to three creatures it can see within 30 feet of it. Until the end of the angel’s next turn, each target can add a d4 to its attack rolls and saving throws."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "saving_throws": "Wis +6, Cha +7",
+  "senses": "darkvision 120 ft., truesight 120 ft., passive Perception 16",
+  "condition_immunities": [
+    "charmed, exhaustion, frightened"
+  ],
+  "damage_resistances": [
+    "fire, radiant"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/battleforce-angel"
 }

@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 93,
-    "formula": ""
+    "formula": "11d8 + 44"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 19,
     "dex": 14,
@@ -79,5 +81,17 @@
       "text": "The bouda consumes the organs of a corpse in a space it occupies. It gains temporary hit points equal to the dead creature's HD that last 1 hour. Organs consumed by this ability are gone, and the creature can't be restored to life through spells and magical effects that require a mostly intact corpse."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex+5, Con +7, Wis +4, Cha +5",
+  "senses": "darkvision 120 ft., passive Perception 14",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, poisoned"
+  ],
+  "damage_resistances": [
+    "acid, lightning; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ]
 }

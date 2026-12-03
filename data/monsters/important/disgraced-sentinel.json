@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 111,
-    "formula": ""
+    "formula": "13d8 + 52"
   },
   "speed": {
+    "walk": 30,
     "fly": 90
   },
   "abilities": {
@@ -37,12 +38,20 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
       "name": "Corrupted Angelic Weapons",
-      "text": "The sentinel's weapons\nare magical. When the sentinel hits with any\nweapon, the weapon deals an extra 3d8 necrotic\ndamage (included in the attack)."
+      "text": "The sentinel's weapons\nare magical. When the sentinel hits with any\nweapon, the weapon deals an extra 3d8 necrotic\ndamage (included in the attack).",
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "3d8",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Magic Resistance",
@@ -58,7 +67,32 @@
     {
       "name": "Longbow",
       "type": "special",
-      "text": "Ranged Weapon Attack: +7 to hit, range\n150/600 ft., one target. Hit: 8 (1d8 + 4) piercing\ndamage plus 13 (3d8) necrotic damage."
+      "text": "Ranged Weapon Attack: +7 to hit, range\n150/600 ft., one target. Hit: 8 (1d8 + 4) piercing\ndamage plus 13 (3d8) necrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "3d8",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Retreating Shot (Recharge 4-6)",
@@ -68,13 +102,57 @@
     {
       "name": "Decaying Touch (3/Day)",
       "type": "special",
-      "text": "Melee Spell Attack: +7 to\nhit, reach 5 ft., one target. Hit: 30 (6d8 + 3)\nnecrotic damage."
+      "text": "Melee Spell Attack: +7 to\nhit, reach 5 ft., one target. Hit: 30 (6d8 + 3)\nnecrotic damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "6d8+3",
+          "average": 30,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Crash of Arrows (1/Day)",
       "type": "special",
-      "text": "The sentinel creates a 30\nfoot diameter runic circle centered on a location it\ncan see within 120 feet. Whenever a creature\nenters this area for the first time on a turn or ends\nits turn in this area, conjured arrows rain down\nupon them. That creature must make a DC 15\nDexterity saving throw, taking 32 (7d8) piercing\ndamage on a failed save or half as much damage on\na successful one."
+      "text": "The sentinel creates a 30\nfoot diameter runic circle centered on a location it\ncan see within 120 feet. Whenever a creature\nenters this area for the first time on a turn or ends\nits turn in this area, conjured arrows rain down\nupon them. That creature must make a DC 15\nDexterity saving throw, taking 32 (7d8) piercing\ndamage on a failed save or half as much damage on\na successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "7d8",
+          "average": 32,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +7, Wis +7, Cha +6",
+  "senses": "darkvision 120ft., passive Perception 17",
+  "condition_immunities": [
+    "charmed, exhausted, frightened"
+  ],
+  "damage_resistances": [
+    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

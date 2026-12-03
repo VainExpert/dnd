@@ -1,20 +1,53 @@
 {
   "id": "schutz-vor-gut-und-boese",
-  "name": "Schutz vor Gut und Böse",
+  "name": "Protection from Evil and Good",
   "level": 1,
-  "school": "Bannmagie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (Weihwasser oder Silber- / Eisenpulver)",
-  "duration": "Konzentration, bis zu 10 min",
+  "school": "Abjuration",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S, M (a flask of Holy Water worth 25+ GP, which the spell consumes)",
+  "duration": "Concentration, up to 10 minutes",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Kleriker",
-    "Druide",
+    "Cleric",
+    "Druid",
     "Paladin",
-    "Hexenmeister",
-    "Magier"
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Eine willige Kreatur, die du berührst, wird für die Wirkungsdauer vor bestimmten Kreaturtypen beschützt:\nAberrationen, himmlischen und teuflischen Wesen, Feen und Untoten.\nKreaturen dieser Typen sind bei Angriffen auf das Ziel im Nachteil.\nEs ist bei Rettungswürfen gegen Bezaubern, Verängstigen oder Besessen sein im Vorteil."
+  "text": "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can't be possessed by or gain the Charmed or Frightened conditions from them. If the target is already possessed, Charmed, or Frightened by such a creature, the target has Advantage on any new saving throw against the relevant effect.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 309,
+  "aliases": [
+    "Schutz vor Gut und Böse"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "charmed",
+      "operation": "apply",
+      "text": "The target also can't be possessed by or gain the Charmed or Frightened conditions from them.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "concentration",
+    "condition",
+    "condition-charmed"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "concentration",
+    "condition",
+    "condition-charmed"
+  ]
 }

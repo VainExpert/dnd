@@ -1,19 +1,68 @@
 {
   "id": "furcht",
-  "name": "Furcht",
+  "name": "Fear",
   "level": 3,
-  "school": "Illusionsmagie",
-  "casting_time": "1 Aktion",
-  "range": "Selbst (9 m Kegel)",
-  "components": "V, G, M (weiße Feder)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Illusion",
+  "casting_time": "1 Action",
+  "range": "Self (30-foot Cone)",
+  "components": "V, S, M (a white feather)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Jede Kreatur in einem 9 m Kegel von dir aus muss einen WIS-Rettungswurf schaffen oder lässt alles los was sie hält und ist während der Wirkungsdauer verängstigt.\nEine verängstigte Kreatur muss die Sprint-Aktion machen um, auf einem sicheren Weg, so weit von dir weg zu kommen wie möglich. Wenn die Kreatur keine Sichtlinie mehr auf dich hat, mahct sie einen neuen WIS-Rettungswurf. Bei Erfolg endet der Zauber auf der Kreatur."
+  "text": "Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the Frightened condition for the duration.\n\nA Frightened creature takes the Dash action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends its turn in a space where it doesn't have line of sight to you, the creature makes a Wisdom saving throw. On a successful save, the spell ends on that creature.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 271,
+  "aliases": [
+    "Furcht"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "frightened",
+      "operation": "apply",
+      "text": "Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the Frightened condition for the duration.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-frightened",
+    "area",
+    "area-cone"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-illusion",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-frightened",
+    "area",
+    "area-cone"
+  ]
 }

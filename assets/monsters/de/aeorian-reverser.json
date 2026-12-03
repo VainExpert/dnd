@@ -1,6 +1,6 @@
 {
   "name": "Aeorian Reverser",
-  "size": "Groß",
+  "size": "Large",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,14 @@
       "explorers-guide-to-wildemount"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 15,
   "hp": {
     "average": 133,
-    "formula": ""
+    "formula": "14d10 + 56"
   },
   "speed": {
+    "walk": 40,
     "climb": 40
   },
   "abilities": {
@@ -37,30 +38,44 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Der Umkehrer hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The reverser has advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Reverser führt drei Angriffe aus: einen mit seinem Biss und zwei mit seinen Klauen."
+      "text": "The reverser makes three attacks: one with its bite and two with its claws."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite 5 ft0, eine Kreatur. Treffer: 11 (1d12 + 5) Durchdringungsschaden plus 6 (1d12) Kraftschaden."
+      "text": "Melee Weapon Attack: +8 to hit, range 5 ft., one creature. Hit: 11 (1d12 + 5) piercing damage plus 6 (1d12) force damage."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d6 + 5) Schnittschaden plus 7 (2d6) Kraftschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) slashing damage plus 7 (2d6) force damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Wis +5, Cha +2",
+  "senses": "darkvision 120 ft., passive Perception 15",
+  "damage_immunities": [
+    "radiant, necrotic"
+  ],
+  "reactions": [
+    {
+      "name": "Reversal",
+      "text": "When a creature the reverser can see within 30 feet of it regains hit points, the reverser reduces the number of hit points regained to 0, and the reverser deals 13 (3d8) force damage to the creature."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aeorian-reverser"
 }

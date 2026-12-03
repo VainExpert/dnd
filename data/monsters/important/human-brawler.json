@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d8 + 21"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 17,
     "dex": 14,
@@ -53,18 +55,92 @@
     {
       "name": "Grab",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one\nMedium or smaller creature. Hit: 5 (1d4 + 3) bludgeoning\ndamage, and the target is grappled (escape DC 13). Until this\ngrapple ends, the brawler can’t grab another creature."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one\nMedium or smaller creature. Hit: 5 (1d4 + 3) bludgeoning\ndamage, and the target is grappled (escape DC 13). Until this\ngrapple ends, the brawler can’t grab another creature.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Haymaker",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 5 (1d4 + 3) bludgeoning damage, or\n10 (3d4 + 3) bludgeoning damage against a grappled target."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 5 (1d4 + 3) bludgeoning damage, or\n10 (3d4 + 3) bludgeoning damage against a grappled target.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "3d4+3",
+          "average": 10,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Throw",
       "type": "special",
-      "text": "The brawler throws one Medium or smaller creature\nthey are grappling or object they are holding up to 30 feet\nhorizontally. If the thrown target is a creature, they fall prone\nafter this throw. If the thrown target would enter the space\nof a creature or solid object that is no more than one size\nsmaller than it, the thrown target collides with it and stops in\nthe nearest unoccupied space, taking 3 (1d6) bludgeoning\ndamage for every 10 feet it was thrown. A Large or smaller\ncreature hit by this thrown target must succeed on a DC 13\nDexterity saving throw or take the same amount of damage\nand fall prone."
+      "text": "The brawler throws one Medium or smaller creature\nthey are grappling or object they are holding up to 30 feet\nhorizontally. If the thrown target is a creature, they fall prone\nafter this throw. If the thrown target would enter the space\nof a creature or solid object that is no more than one size\nsmaller than it, the thrown target collides with it and stops in\nthe nearest unoccupied space, taking 3 (1d6) bludgeoning\ndamage for every 10 feet it was thrown. A Large or smaller\ncreature hit by this thrown target must succeed on a DC 13\nDexterity saving throw or take the same amount of damage\nand fall prone.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6",
+          "average": 3,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "senses": "passive Perception 10",
+  "reactions": [
+    {
+      "name": "Meat Shield",
+      "text": "When the brawler is grappling a target and is\nhit by a ranged attack made by another creature the brawler\ncan see, the brawler gains a +2 bonus to AC against the\ntriggering attack. If this bonus causes the attack to miss the\nbrawler, it hits the grappled target instead."
+    }
+  ]
 }

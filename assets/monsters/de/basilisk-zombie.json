@@ -1,6 +1,6 @@
 {
-  "name": "Basilisk-Zombie",
-  "size": "Mittelgroß",
+  "name": "Basilisk Zombie",
+  "size": "Medium",
   "type": {
     "type": "undead",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 12,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d8 + 16"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 16,
     "dex": 8,
@@ -36,16 +38,28 @@
   },
   "traits": [
     {
-      "name": "Die Standhaftigkeit der Untoten",
-      "text": "Wenn der Schaden die Lebenspunkte des Zombies auf 0 reduziert,\nmuss er einen Konstitutions-Rettungswurf mit einer Schwierigkeitsklasse von 5 + dem erlittenen Schaden\nausführen, es sei denn, es handelt sich um Strahlenschaden oder um einen kritischen Treffer. Bei Erfolg\nsinkt die Lebenspunktzahl des Zombies stattdessen auf 1."
+      "name": "Undead Fortitude",
+      "text": "If damage reduces the zombie to 0 hit points, it\nmust make a Constitution saving throw with a DC of 5 + the damage\ntaken, unless the damage is radiant or from a critical hit. On a success, the\nzombie drops to 1 hit point instead."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 10\n(2d6 + 3) Durchdringungsschaden plus 7 (2d6) nekrotischer Schaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10\n(2d6 + 3) piercing damage plus 7 (2d6) necrotic damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 9",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/basilisk-zombie",
+  "aliases": [
+    "Basilisk-Zombie"
+  ]
 }

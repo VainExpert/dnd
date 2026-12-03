@@ -1,16 +1,16 @@
 {
   "id": "bombe",
   "type": "item",
-  "name": "Bombe",
+  "name": "Bomb",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "wondrous-item",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -23,7 +23,7 @@
   },
   "price": {
     "amount": 150,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -39,11 +39,32 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Als Aktion kann ein Charakter die Bombe anzünden und bis zu 18 m werfen. Jede Kreatur in 1,5 m von dem Punkt muss einen DEX-Rettungswurf (SG 12) machen oder nimmt 3W6 Feuerschaden.",
+  "text": "As an action, you can light a Bomb and throw it at a point up to 60 feet away, where it explodes. Each creature in a 5-foot-radius Sphere centered on that point makes a DC 12 Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.",
   "tags": [
-    "abenteuer",
-    "sprengstoff",
-    "kampf",
-    "schaden"
+    "wondrous-item",
+    "save-dex",
+    "adventuring",
+    "explosives",
+    "combat",
+    "damage"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 73,
+  "aliases": [
+    "Bombe"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc": 12,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "save-dex"
   ]
 }

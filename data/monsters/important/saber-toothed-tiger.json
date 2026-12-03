@@ -1,5 +1,9 @@
 {
   "name": "Saber-Toothed Tiger",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 369,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -11,25 +15,32 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 12,
+  "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 52,
-    "formula": ""
+    "formula": "7d10 + 14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 18,
-    "dex": 14,
+    "dex": 17,
     "con": 15,
     "int": 3,
     "wis": 12,
     "cha": 8
   },
   "skills": {
-    "Perception": 3,
-    "Stealth": 6
+    "Perception": 5,
+    "Stealth": 7
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -37,25 +48,51 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The tiger has advantage on Wisdom (Perception) checks that rely on smell."
-    },
-    {
-      "name": "Pounce",
-      "text": "If the tiger moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action."
+      "name": "Running Leap",
+      "text": "With a 10-foot running start, the tiger can Long Jump up to 25 feet."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d10 + 5) piercing damage."
+      "name": "Multiattack",
+      "text": "The tiger makes two Rend attacks."
     },
     {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 11 (2d6 + 4) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 6,
+    "dex": 5
+  },
+  "bonus_actions": [
+    {
+      "name": "Nimble Escape",
+      "text": "The tiger takes the Disengage or Hide action."
+    }
+  ],
+  "habitat": [
+    "Arctic",
+    "Hill",
+    "Mountain"
+  ]
 }

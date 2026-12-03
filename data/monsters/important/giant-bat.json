@@ -1,5 +1,9 @@
 {
   "name": "Giant Bat",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 355,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 13,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "4d10"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
@@ -29,27 +38,40 @@
   },
   "skills": {},
   "languages": [],
+  "senses": "Blindsight 120 ft.; Passive Perception 11",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Echolocation",
-      "text": "The bat can't use its blindsight while deafened."
-    },
-    {
-      "name": "Keen Hearing",
-      "text": "The bat has advantage on Wisdom (Perception) checks that rely on hearing."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Mountain",
+    "Underdark"
+  ]
 }

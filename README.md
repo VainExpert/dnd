@@ -32,6 +32,28 @@ rejects duplicate IDs, and CI runs these checks. The
 [identity audit](docs/collection-identities.md) records the repairs, alias decisions
 and intentionally distinct records. Game mechanics were preserved.
 
+## Map and icon catalogs
+
+The map and icon indexes use the asset path as the stable ID. Titles and tags
+are searchable in the VTT. Image width and height in pixels are stored in
+`image_size`.
+
+Map `grid_size` stores columns and rows, including partial cells on some
+terrain tiles. `grid_size_source` records whether the dimensions came from a
+filename, a publisher, a visible grid, or an inferred image scale.
+For maps with a null grid size, the VTT still supports a manual grid.
+
+Icon `size` is the creature's tabletop size when known or suggested by the
+depiction. `size_source` identifies where the value came from. A null size
+keeps the artwork searchable by theme and appearance when its scale is unclear.
+
+In the VTT, choose **Karte bearbeiten** for the current map or select an icon
+and choose **Icon bearbeiten**. Edit the title and tags, separating tags with
+commas or line breaks. Standalone edits are saved in the current browser.
+In a shared campaign, DMs can edit assigned maps and published icons. Those
+labels are stored in the campaign database and shared with its members.
+New tokens use the current icon title by default.
+
 ## Publish the player site
 
 Requires Node.js 22 or newer. From the repository root:
@@ -138,6 +160,103 @@ output. GitHub Actions runs source checks, security regression tests, publicatio
 and HTTP verification on pushes and pull requests. Configure deployment to use
 this checked output; a host still deploying the repository root remains exposed.
 
+## Revised character options
+
+**Charakteroptionen** loads species, classes, and subclasses from
+`data/races`, `data/classes`, and `data/classes/subclasses`. The revised catalog
+covers the 2024 Player’s Handbook and official releases through December 3,
+2026, including Eberron, Forgotten Realms, Lorwyn, Ravenloft, Arcana Unleashed,
+World of Warcraft, and the published D&D Beyond Drops in these categories.
+Each revised record identifies its release and links to the rules references.
+Use the [5e.tools class data](https://5e.tools/data/class/index.json),
+[5e.tools species data](https://5e.tools/data/races.json), and
+[D&D 2024 Wikidot indexes](https://dnd2024.wikidot.com/species:all) to audit
+new releases. Catalog descriptions summarize the rules and link to source
+material for full feature text.
+
+## Shared campaigns
+
+Run the Node server from the repository root. It serves the checked player build
+and a same-origin API. Campaign memberships give each account the DM or player
+role for that campaign. Open **Kampagne öffnen** after signing in to use the
+workspace.
+
+- **Kampf** tracks the encounter, initiative, rounds, and the active turn. DMs
+  can set conditions, track concentration, and add effects that expire after
+  the target's turns or at round end. Damage consumes temporary HP first and
+  updates the same HP record used by the linked character sheet.
+- **Kampfkarten** lets DMs assign visible tokens to campaign characters. Players
+  can drag their own unlocked tokens during their turn on the encounter map,
+  and outside active encounters. DMs can undo moves. Use **Nebel** to place a
+  fog rectangle and **Bereich verdecken** to toggle it. Players receive the fog
+  geometry, while the API withholds objects whose centers it covers, hidden
+  objects, and DM notes. Fog masks the displayed map. The published background
+  image itself is publicly available.
+- **Ressourcen und Inventar** tracks spell slots and hit dice for each character.
+  Published character sheets provide initial counters where available. Players
+  edit their character inventories. DMs manage the party stash and can transfer
+  all or part of a stack between inventories.
+- **Journal und Kalender** supports quests, dated events, session notes, and
+  Markdown handouts. Entries start as drafts unless the DM publishes them.
+- **Würfelprotokoll** rolls expressions on the server and shares the results
+  with the campaign. **Charakterwürfe** uses the selected character's saving
+  throw, initiative, weapon and spell bonuses. To resolve a spell or item save,
+  choose the effect and a character you are authorized to roll for. The log shows
+  the target's result against the DC. The DM can mark a roll private.
+- **Verwaltung** lets DMs invite players, withdraw invitations, revoke player
+  access, and assign published characters and maps. Invitation links expire
+  after three days and work once. Existing accounts must sign in to accept their
+  own invitation. When a DM removes a player, that DM becomes the owner of the
+  player's characters.
+
+Open **Verwaltung → JSON-Katalog bearbeiten** as a DM to create and edit monster,
+NPC, and item records. Choose an entry, start one with **Neu**, or load a file
+with **JSON importieren**. **Speichern** writes to the campaign's DM catalog.
+Use **Gespeicherte Vorschau** to open the saved detail view or
+**JSON herunterladen** to export the current JSON.
+
+Open an assigned character from the campaign to use **Charakter verwalten**.
+Under **Charakternotizen**, the character's owner and campaign DMs can write
+and save notes that are available when they reopen the sheet. Standalone sheets
+save notes in the current browser.
+The owner and DM can apply healing or damage, spend hit dice, edit temporary
+HP, and restore resources. Short and long rests use the resource's recovery
+rule. Long rests restore HP and hit dice under the [2024 rest rules](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#LongRest).
+Use **Startvorräte übernehmen** to bring published starting consumables into
+the shared inventory. Depleted consumables can be restocked from the sheet.
+The level-up actions use either average or rolled HP and update hit dice,
+proficiency, and supported class counters from the class table. The sheet
+lists newly unlocked features when the progression table provides them.
+Standalone sheet edits use browser storage.
+
+Build the site and provision the first campaign with the local administration
+commands. Each `account` command prints a generated sign-in password once.
+
+```sh
+npm run build:public
+npm run campaign:admin -- account dm-alex
+npm run campaign:admin -- account player-sam
+npm run campaign:admin -- campaign demo "Demo Campaign" dm-alex
+npm run campaign:admin -- member demo player-sam player
+npm run campaign:admin -- character demo abraxas player-sam 20
+npm run campaign:admin -- map demo "AdventuresGuild/GuildOffice.png"
+npm start
+```
+
+Open `http://127.0.0.1:8787/pages/kampagne/campaign.html` and sign in. Character
+and map links on that page open the existing tools in shared mode. The console
+commands after the first `campaign` command are optional examples. Use the
+workspace to invite and assign players from the browser. Shared campaign data
+starts separately from browser-local saves.
+
+The server stores accounts, sessions and shared state in
+`.dnd-server/campaign.sqlite`. Set `DND_DATABASE` on the server and administration
+commands to use the same persistent database path outside `dist/public`. The
+server binds to `127.0.0.1`, with `DND_PORT` defaulting to `8787`. To make it
+available to players remotely, place it behind an HTTPS reverse proxy and set
+`DND_ORIGIN` to the exact public HTTPS origin. Run `npm run test:backend` to
+verify the API and access boundaries.
+
 ## HTML content checks
 
 Rich descriptions use the parser-backed allowlist in `lib.js`. Imported HTML,
@@ -160,3 +279,41 @@ Table rolls and the dice tool use the shared validated evaluator in `lib.js`.
 Multi-die tables sum independent dice; unmatched table ranges show an error.
 See [dice evaluation and limits](docs/dice-evaluation.md) for the supported
 expressions and deterministic regression tests, included in `npm test`.
+
+### Structured rule data
+
+`npm run build:mechanics` fills structured fields in indexed JSON. Item records
+use `item_category`, `equip_slot`, `hands_required`, and `tags`. A null slot is
+used for items with no regular equipment position, such as a potion. Spell
+records use `damage`, `healing`, `scaling`, `effects`, and `tags` for the rules
+the extractor can identify. An empty array indicates that no entries were
+identified for that field. Conditions and other rules that require context
+retain the relevant text.
+
+Fixed DCs and caster-based DCs have separate representations in `rolls`, and
+fixed ability checks are separate from saving throws. The shared roller uses
+written character values when present. When a spell attack bonus or spell save
+DC is missing, it uses the spellcasting ability modifier plus proficiency, with
+8 added for the DC. It can use supported skill modifiers, damage and healing
+dice, cantrip scaling, and slot-level scaling. These rolls are logged separately
+from applying an effect or spending a spell slot.
+Imported slot increases marked `verification_required` stay visible for
+reference and are omitted from automatic rolls until verified.
+
+Monster and NPC actions store attack bonuses and DCs in `rolls` and damage
+components in `damage`. Each damage component can describe its dice, published
+average, type, and hit or save outcome. The GM bestiary uses the fields for
+roll links. Roll links resolve individual components, and the GM applies their
+conditions and updates HP. The public bestiary publishes creature summaries.
+
+To apply a supported item bonus, add the item to the shared character inventory
+using its catalog name, alias, or ID. Mark it **Ausgerüstet** and mark it
+**Gebunden** if it requires attunement. The roller adds active modifiers to the
+character's recorded baseline. Use the source descriptions to adjudicate rules
+that depend on distance, reactions, or target traits. Resolving a save records
+success or failure in the dice log.
+
+Run `node scripts/enrich-roll-data.mjs` for a dry run. The script replaces
+entries marked `inferred_from_text` when the description changes and preserves
+manually authored `rolls` and `modifiers`. It also refreshes catalog tags while
+keeping legacy tags for search. Rebuild the public site after changes.

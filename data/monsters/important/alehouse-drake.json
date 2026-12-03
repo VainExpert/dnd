@@ -1,6 +1,6 @@
 {
-  "name": "Drake's Bierstube",
-  "size": "Winzig",
+  "name": "Alehouse Drake",
+  "size": "Tiny",
   "type": {
     "type": "dragon",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 13,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "10d4 + 40"
   },
   "speed": {
+    "walk": 40,
     "fly": 80
   },
   "abilities": {
@@ -43,35 +44,110 @@
   },
   "traits": [
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Die angeborene Zauberfähigkeit des Erpels ist Charisma (ZauberrettungswurfDC 13, +5 auf Treffer bei Zauberangriffen). Er kann die folgenden Zauber von Natur aus wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Beliebig oft: Freunde, Boshafte Verspottung\n\n* Je 5/Tag: Gefühle beruhigen, Dissonantes Flüstern, Strahl der Krankheit, Abscheuliches Gelächter\n\n* Je 3/Tag: Verwirrung, Unsichtbarkeit"
+      "name": "Innate Spellcasting",
+      "text": "The drake's innate casting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>friends, vicious mockery</i>\n\n* 5/day each: <i>calm emotions, dissonant whispers, ray of sickness, hideous laughter</i>\n\n* 3/day each: <i>confusion, invisibility</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Zaubersprüche, die man leicht vergisst",
-      "text": "Wenn eine Kreatur einen Rettungswurf auf Intelligenz, Weisheit oder Charisma gegen einen Zauber verfehlt, der von einem Wirtshausdrachen gewirkt wurde, vergisst sie sofort, von wem der Zauber stammt."
+      "name": "Forgetful Spellcasting",
+      "text": "When a creature fails an Intelligence, Wisdom, or Charisma saving throw against a spell cast by an alehouse drake, the creature immediately forgets the source of the spellcasting."
     }
   ],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffen, Reichweite5 ft: , ein Ziel. Treffer: 6 (1d6 + 3) Durchschlagschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Klaue",
+      "name": "Claw",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +5 zum Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (2d4 + 3) Schnittschaden."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d4+3",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Atemwaffe (Aufladezeit 5-6)",
+      "name": "Breath Weapon (Recharge 5-6)",
       "type": "special",
-      "text": "Ein „Alehouse Drake“ kann eine Wolke berauschenden Gases in einem 4,5 Meter breiten Kegel ausstoßen. Eine Kreatur, die von der Wolke erfasst wird, erleidet 1 Minute lang Vergiftungsschaden und muss einen erfolgreichenDC 14Konstitutions-Rettungswurf bestehen, sonst ist sie für1d6  Runden betäubt."
+      "text": "An alehouse drake can burp a cloud of intoxicating gas in a 15-foot cone. A creature caught in the cloud becomes poisoned for 1 minute and must make a successful DC 14 Constitution saving throw or become stunned for 1d6 rounds.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 14,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Verwirrende Berührung",
+      "name": "Discombobulating Touch",
       "type": "special",
-      "text": "Ein Alehouse-Drachen kann einen Berührungsangriff ausführen, der seinem Ziel einen Bonus von +3 auf Geschicklichkeits-basierte Fertigkeitsproben und Nahkampfangriffe gewährt, aber auch Verwirrung gemäß dem Zauber hervorruft. Dieser Effekt hält1d4  Runden an. Ein erfolgreicherDC 13Charisma-Rettungswurf hebt diesen Effekt auf."
+      "text": "An alehouse drake can make a touch attack that grants its target +3 to Dexterity-based skill checks and melee attacks but also induces confusion as per the spell. This effect lasts for 1d4 rounds. A successful DC 13 Charisma saving throw negates this effect.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "cha",
+          "dc": 13,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +5",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "condition_immunities": [
+    "paralyzed, unconscious"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alehouse-drake",
+  "aliases": [
+    "Drake's Bierstube"
+  ]
 }

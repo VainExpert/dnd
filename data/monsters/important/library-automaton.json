@@ -14,9 +14,11 @@
   "ac": 13,
   "hp": {
     "average": 7,
-    "formula": ""
+    "formula": "2d6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 8,
     "dex": 13,
@@ -48,7 +50,24 @@
     {
       "name": "Gaze of Confusion",
       "type": "special",
-      "text": "The library automaton chooses one creature it can see within 40 feet. The target must succeed on a DC 12 Intelligence saving throw or take 9 (3d4 + 2) psychic damage and have disadvantage on Intelligence-based checks, saving throws, and attacks until the end of its next turn. If the saving throw succeeds, then the target takes half damage and suffers no other effect."
+      "text": "The library automaton chooses one creature it can see within 40 feet. The target must succeed on a DC 12 Intelligence saving throw or take 9 (3d4 + 2) psychic damage and have disadvantage on Intelligence-based checks, saving throws, and attacks until the end of its next turn. If the saving throw succeeds, then the target takes half damage and suffers no other effect.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "3d4+2",
+          "average": 9,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Bibliotelekinesis",
@@ -56,5 +75,13 @@
       "text": "This ability functions as the cantrip <i>mage hand</i> but can be used only on books, scrolls, maps, and other printed or written materials."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft., truesight 10 ft., passive Perception 11",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, poisoned"
+  ]
 }

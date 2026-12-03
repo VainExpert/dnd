@@ -1,5 +1,9 @@
 {
   "name": "Hell Hound",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 165,
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -12,11 +16,17 @@
   },
   "alignment": "lawful evil",
   "ac": 15,
-  "hp": {
-    "average": 45,
-    "formula": ""
+  "initiative": {
+    "bonus": 1,
+    "score": 11
   },
-  "speed": {},
+  "hp": {
+    "average": 58,
+    "formula": "9d8 + 18"
+  },
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 17,
     "dex": 12,
@@ -29,8 +39,9 @@
     "Perception": 5
   },
   "languages": [
-    "understands Infernal but can't speak it"
+    "understands Infernal but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -38,25 +49,30 @@
   },
   "traits": [
     {
-      "name": "Keen Hearing and Smell",
-      "text": "The hound has advantage on Wisdom (Perception) checks that rely on hearing or smell."
-    },
-    {
       "name": "Pack Tactics",
-      "text": "The hound has advantage on an attack roll against a creature if at least one of the hound's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The hound has Advantage on an attack roll against a creature if at least one of the hound's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 7 (2d6) fire damage."
+      "name": "Multiattack",
+      "text": "The hound makes two Bite attacks."
     },
     {
-      "name": "Fire Breath (Recharge 5-6)",
-      "type": "special",
-      "text": "The hound exhales fire in a 15-foot cone. Each creature in that area must make a DC 12 Dexterity saving throw, taking 21 (6d6) fire damage on a failed save, or half as much damage on a successful one."
+      "name": "Bite",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 3 (1d6) Fire damage."
+    },
+    {
+      "name": "Fire Breath (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 12, each creature in a 15-foot Cone. Failure: 17 (5d6) Fire damage. Success: Half damage."
     }
   ],
-  "source": "creature"
+  "damage_immunities": [
+    "fire"
+  ],
+  "habitat": [
+    "Mountain",
+    "Planar, Lower",
+    "Underdark"
+  ]
 }

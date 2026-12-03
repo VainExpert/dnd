@@ -1,6 +1,6 @@
 {
-  "name": "Blisterkäfer",
-  "size": "Klein",
+  "name": "Blister Beetle",
+  "size": "Small",
   "type": {
     "type": "beast",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-horrors"
     ]
   },
-  "alignment": "ohne Gesinnung",
+  "alignment": "unaligned",
   "ac": 12,
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "3d6 + 3"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 10,
@@ -37,15 +39,66 @@
   "traits": [],
   "actions": [
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +2 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 3 (1d6)\nDurchdringungsschaden plus 3 (1d6) Säureschaden."
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6)\npiercing damage plus 3 (1d6) acid damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "acid",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Blister-Spray (Nachfüllpackung 5–6)",
+      "name": "Blister Spray (Recharge 5–6)",
       "type": "special",
-      "text": "Der Käfer stößt einen 4,5 Meter breiten Kegel aus\nÄtzsäure aus, wodurch sich auf der Haut jedes Lebewesens, das\nin den Sprühnebel gerät, schmerzhafte Blasen bilden. Lebewesen in diesem Bereich müssen einenDC 12  Geschicklichkeits-\nRettungswurf durchführen und erleiden bei einem misslungenen Rettungswurf 10 (3d6) Säureschaden oder die Hälfte\ndieses Schadens bei einem erfolgreichen Rettungswurf."
+      "text": "The beetle exhales a 15-foot cone of\ncaustic acid, causing painful blisters to form on the skin of any creature\ncaught in the spray. Creatures in the area must make a DC 12 Dexterity\nsaving throw, taking 10 (3d6) acid damage on a failed save, or half as\nmuch damage on a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "acid",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "\"darkvision 60 ft., tremorsense 60 ft., passive",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blister-beetle",
+  "aliases": [
+    "Blisterkäfer"
+  ]
 }

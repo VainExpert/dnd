@@ -15,9 +15,10 @@
   "ac": 12,
   "hp": {
     "average": 22,
-    "formula": ""
+    "formula": "5d8"
   },
   "speed": {
+    "walk": 30,
     "climb": 20
   },
   "abilities": {
@@ -34,7 +35,9 @@
     "Persuasion": 5,
     "Stealth": 4
   },
-  "languages": [],
+  "languages": [
+    "Common plus any two languages"
+  ],
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -59,13 +62,32 @@
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (ld4) slashing damage."
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (ld4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Dart",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 20/ 60 ft., one target. Hit: 4 (ld4 +2) piercing damage."
+      "text": "Ranged Weapon Attack: +4 to hit, range 20/ 60 ft., one target. Hit: 4 (ld4 +2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 13"
 }

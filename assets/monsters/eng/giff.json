@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 60,
-    "formula": ""
+    "formula": "8d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 14,
@@ -44,6 +46,35 @@
       "text": "The giff's mastery of its weapons enables it to ignore the loading property of muskets and pistols."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The giff makes two pistol attacks."
+    },
+    {
+      "name": "Longsword",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands."
+    },
+    {
+      "name": "Musket",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +4 to hit, range 40/120 ft., one target. Hit: 7 (1d12 + 2) piercing damage."
+    },
+    {
+      "name": "Pistol",
+      "type": "special",
+      "text": "Ranged Weapon Attack: +4 to hit, range 30/90 ft., one target. Hit: 7 (1d10 + 2) piercing damage."
+    },
+    {
+      "name": "Fragmentation Grenade (1/day)",
+      "type": "special",
+      "text": "The giff throws a grenade up to 60 feet. Each creature within 20 feet of the grenade's detonation must make a DC 15 Dexterity saving throw, taking 17 (5d6) piercing damage on a failed save, or half as much damage on a successful one."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 204,
+  "ac_note": "breastplate",
+  "senses": "passive Perception 11"
 }

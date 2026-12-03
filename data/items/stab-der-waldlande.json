@@ -1,27 +1,27 @@
 {
   "id": "stab-der-waldlande",
   "type": "item",
-  "name": "Stab der Waldlande",
+  "name": "Staff of the Woodlands",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Schreiner",
-    "Reittierhändler"
+    "Carpenter",
+    "Mount Dealer"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "staff",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "durch einen Druide",
+  "attunement_text": "requires attunement by a druid",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -29,9 +29,19 @@
   },
   "price": {
     "amount": 700,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "bludgeoning",
+    "properties": [
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d8",
+    "mastery": [
+      "Topple"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": 10,
@@ -41,7 +51,18 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "spell_attack",
+      "value": 2,
+      "condition": {
+        "while_equipped": true,
+        "while_attuned": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [
     "tierfreundschaft",
@@ -54,14 +75,33 @@
     "dornenwand"
   ],
   "effects": [],
-  "text": "Dieser Stab kann als magischer Kampfstab geführt werden, der einen Bonus von +2 auf Angriffs- und Schadenswürfe verleiht, die du mit ihm ausführst. Wenn du ihn hältst, erhältst du einen Bonus von +2 auf Zauberangriffswürfe. Der Stab hat zehn Ladungen und die folgenden Eigenschaften. Er erhält täglich im Morgengrauen 1W6+4 verbrauchte Ladungen zurück. Wenn du die letzte Ladung verbraucht hast, würfle mit einem W20. Bei einer 1 verliert der Stab seine Eigenschaften und wird zu einem nichtmagischen Kampfstab. Zauber: Du kannst als Aktion eine oder mehrere Ladungen des Stabs verbrauchen, um einen der folgenden Zauber mit ihm zu wirken, wobei du deinen Zauberrettungswurf-SG verwendest: Dornenwand (sechs Ladungen), Erwecken (fünf Ladungen), Mit Pflanzen sprechen (drei Ladungen), Mit Tieren sprechen (eine Ladung), Rindenhaut (zwei Ladungen), Tiere oder Pflanzen aufspüren (zwei Ladungen) oder Tierfreundschaft (eine Ladung). Du kannst außerdem eine Aktion verwenden, um den Zauber Spurloses Gehen mit dem Stab zu wirken, ohne Ladungen zu verbrauchen. Baumgestalt: Du kannst als Aktion ein Ende des Stabs in fruchtbare Erde einpflanzen und eine Ladung verbrauchen, um den Stab in einen gesunden Baum zu verwandeln. Der Baum ist 18 Meter hoch. Sein Stamm hat einen Durchmesser von 1,5 Metern, und die Krone erreicht einen Durchmesser von sechs Metern. Der Baum sieht normal aus, verströmt jedoch eine schwache Aura der Verwandlungsmagie, wenn er das Ziel von Magie entdecken wird. Wenn du den Baum berührst und eine weitere Aktion verwendest, um sein Befehlswort auszusprechen, verwandelst du den Stab wieder in seine normale Gestalt. Kreaturen auf dem Baum fallen herunter, wenn der Baum wieder zu einem Stab wird.",
+  "text": "This staff has 6 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While holding it, you have a +2 bonus to spell attack rolls.\n\nSpells. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.\n\nSpell | Charge Cost\nAnimal Friendship | 1\nAwaken | 5\nBarkskin | 2\nLocate Animals or Plants | 2\nPass without Trace | 2\nSpeak with Animals | 1\nSpeak with Plants | 3\nWall of Thorns | 6\n\nTree Form. You can take a Magic action to plant one end of the staff in earth in an unoccupied space and expend 1 charge to transform the staff into a healthy tree. The tree is 60 feet tall and has a 5-foot-diameter trunk, and its branches at the top spread out in a 20-foot radius. The tree appears ordinary but radiates a faint aura of Transmutation magic that can be discerned with the Detect Magic spell. While touching the tree and using a Magic action, you return the staff to its normal form. Any creature in the tree falls when the tree reverts to a staff.\n\nRegaining Charges. The staff regains 1d6 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff loses its properties and becomes a nonmagical Quarterstaff.",
   "tags": [
-    "magisch",
-    "stab",
-    "zauber",
-    "druide",
-    "natur",
-    "aktion",
-    "befehlswort"
+    "staff",
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "versatile",
+    "damage-bludgeoning",
+    "magic",
+    "Magic",
+    "druid",
+    "Nature",
+    "action",
+    "Command word"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 311,
+  "aliases": [
+    "Stab der Waldlande"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "attunement",
+    "versatile",
+    "damage-bludgeoning"
   ]
 }

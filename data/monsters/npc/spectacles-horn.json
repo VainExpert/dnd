@@ -6,15 +6,15 @@
   ],
   "source": "homebrew",
   "image": "",
-  "kind": "Verbündeter",
+  "kind": "Ally",
   "npc": true,
   "size": "Medium",
   "creature_type": "Humanoid",
   "subtype": "Elf",
-  "alignment": "gesetztreu neutral",
+  "alignment": "Lawful Neutral",
   "armor_class": {
     "value": 12,
-    "note": "15 mit [[spell:magierruestung]]"
+    "note": "15 with [[spell:magierruestung]]"
   },
   "hit_points": {
     "average": 99,
@@ -59,7 +59,9 @@
     "Arkane Kunde": 13,
     "Geschichte": 13
   },
-  "damage_resistances": ["Nichtmagischer Hieb-, Stich- und Wuchtschaden durch [[spell:steinhaut]]"],
+  "damage_resistances": [
+    "Non-magical slashing, stabbing and balancing damage caused by: [[spell:steinhaut]]"
+  ],
   "damage_immunities": [],
   "damage_vulnerabilities": [],
   "special_damage_defenses": [],
@@ -74,9 +76,9 @@
   "languages": {
     "speaks": [
       "Weltsprache",
-      "Drakonisch",
-      "Elfisch",
-      "Riesisch",
+      "Draconic",
+      "Elvish",
+      "Giant",
       "Infernal",
       "Sylvan"
     ],
@@ -87,14 +89,14 @@
   "proficiency_bonus": 4,
   "traits": [
     {
-      "name": "Magieresistenz",
-      "text": "Spectacles Horn hat Vorteil auf Rettungswürfe gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "Spectacles Horn has an advantage on saving throws against spells and other magical effects."
     }
   ],
   "spellcasting": [
     {
-      "name": "Zauberei",
-      "text": "Spectacles Horn ist ein Level 18 Zauberwirker. Seine Zauberfähigkeit ist INT (Zauberrettungs-SG 17, Zauberangriffsbonus +9). Er hat die folgenden Zauber vorbereitet:",
+      "name": "Spellcasting",
+      "text": "Spectacles Horn is a Level 18 spell caster, and his ability to do so is INT (spell save DC 17, spell attack bonus +9).",
       "spells": {
         "cantrips_at_will": [
           "[[spell:feuerpfeil]]",
@@ -158,13 +160,45 @@
         "level_7": 1,
         "level_8": 1,
         "level_9": 1
-      }
+      },
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 17,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "[[item:dolch]]",
-      "text": "*Nahkampf- oder Fernkampfwaffenangriff:* +6, 1,5 m, 1 Ziel, geworfen 6/18 m. *Treffer:* [[roll:1W4+2|4 (1W4 + 2)]] Stichschaden."
+      "text": "*Melee or Ranged Attack:* +6, 1.5 m, 1 target, thrown 6/18 m. *hits:* [[roll:1W4+2|4 (1W4 + 2)]] piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "both",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "bonus_actions": [],
@@ -176,6 +210,11 @@
   "lair_actions": [],
   "regional_effects": [],
   "background": "",
-  "personality": "weise, bedacht, rätselhaft",
-  "inventory": ["[[item:dolch]]", "[[item:kugel|Wahrsagekugel (arkaner Fokus)]]", "[[item:robe]]", "[[item:beutel|Geldbeutel mit 5 GM]]"]
+  "personality": "Wise, thoughtful, mysterious",
+  "inventory": [
+    "[[item:dolch]]",
+    "[[item:kugel|Divination Orb (Arcane Focus)]]",
+    "[[item:robe]]",
+    "[[item:beutel|Purse with 5 GP]]"
+  ]
 }

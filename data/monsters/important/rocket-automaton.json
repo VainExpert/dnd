@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 9,
-    "formula": ""
+    "formula": "2d6 + 2"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
@@ -41,7 +42,33 @@
   "traits": [
     {
       "name": "Animated Explosive",
-      "text": "When it takes fire damage, or as\nan action on its turn, the automaton's fuse lights. At\nthe start of each of the automaton's turns, roll a d4.\nOn a result of 1, the automaton explodes in a 15-\nfoot radius fireball at the start of its next turn,\nforcing each creature in the area to make a DC 12\nDexterity saving throw, taking 4 (1d8) fire damage\nplus 4 (1d8) bludgeoning damage on a failed save, or\nhalf as much on a successful one.\n\nIf the automaton is killed, the fuse remains lit,\npotentially setting off the explosion after its death. If\nanother creature hits the automaton with an\nunarmed strike attack, the creature can choose to\nsnuff out the fuse instead of dealing damage."
+      "text": "When it takes fire damage, or as\nan action on its turn, the automaton's fuse lights. At\nthe start of each of the automaton's turns, roll a d4.\nOn a result of 1, the automaton explodes in a 15-\nfoot radius fireball at the start of its next turn,\nforcing each creature in the area to make a DC 12\nDexterity saving throw, taking 4 (1d8) fire damage\nplus 4 (1d8) bludgeoning damage on a failed save, or\nhalf as much on a successful one.\n\nIf the automaton is killed, the fuse remains lit,\npotentially setting off the explosion after its death. If\nanother creature hits the automaton with an\nunarmed strike attack, the creature can choose to\nsnuff out the fuse instead of dealing damage.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d8",
+          "average": 4,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Flyby",
@@ -64,8 +91,37 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 5 (1d4 + 3) bludgeoning damage."
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 5 (1d4 + 3) bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "poison, psychic"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical attacks that aren't adamantine"
+  ]
 }

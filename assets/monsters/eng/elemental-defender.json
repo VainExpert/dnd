@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 65,
-    "formula": ""
+    "formula": "7d10 + 28"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 8,
@@ -56,5 +58,13 @@
       "text": "Melee Weapon Attack: +5 to hit, reach\n5ft., one target. Hit: 7 (1d8 + 3) slashing damage,\nor 8 (1d10 + 3) slashing damage if being wielded\nwith two hands, plus 3 (1d6) elemental damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor, shield",
+  "senses": "passive Perception 10",
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ],
+  "damage_resistances": [
+    "poison, See <i>Elemental Adaptation</i>"
+  ]
 }

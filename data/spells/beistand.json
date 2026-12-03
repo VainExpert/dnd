@@ -1,22 +1,50 @@
 {
   "id": "beistand",
-  "name": "Beistand",
+  "name": "Aid",
   "level": 2,
-  "school": "Bannmagie",
-  "casting_time": "1 Aktion",
-  "range": "9 m",
-  "components": "V, G, M (weißer Stoff)",
-  "duration": "8 h",
+  "school": "Abjuration",
+  "casting_time": "1 Action",
+  "range": "30 feet",
+  "components": "V, S, M (a strip of white cloth)",
+  "duration": "8 hours",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
-    "Barde",
-    "Kleriker",
-    "Druide",
-    "Waldläufer",
-    "Zauberer",
-    "Magier"
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Paladin",
+    "Ranger"
   ],
-  "text": "Wähle bis zu 3 Kreaturen in Reichweite.\nDas TP-Maximum und die aktuellen TP erhöhen sich um 5 für die Wirkungsdauer bei allen Zielen.\n\nAuf höheren Level gewirkt: pro Level 1 weitere Kreatur als Ziel wählbar."
+  "text": "Choose up to three creatures within range. Each target's Hit Point maximum and current Hit Points increase by 5 for the duration.\n\nUsing a Higher-Level Spell Slot. Each target's Hit Points increase by 5 for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 239,
+  "aliases": [
+    "Beistand"
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. Each target's Hit Points increase by 5 for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "scaling",
+    "utility"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "scaling",
+    "utility"
+  ]
 }

@@ -1,22 +1,22 @@
 {
   "id": "kurzbogen",
   "type": "item",
-  "name": "Kurzbogen",
+  "name": "Shortbow",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Schreiner"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Carpenter"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "ammunition",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "weapon",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 1,
@@ -24,9 +24,20 @@
   },
   "price": {
     "amount": 25,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "properties": [
+      "ammunition",
+      "two-handed"
+    ],
+    "range": "80/320",
+    "mastery": [
+      "Vex"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -42,15 +53,34 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "stich",
-    "einfach",
-    "fernkampf",
-    "reichweite",
-    "2hände",
-    "munition",
-    "ärgern"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "ammunition",
+    "two-handed",
+    "damage-piercing",
+    "adventuring",
+    "combat",
+    "piercing",
+    "simple",
+    "ranged",
+    "Range",
+    "2 hands",
+    "Annoying"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Kurzbogen"
+  ],
+  "hands_required": 2,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "two-handed",
+    "damage-piercing"
   ]
 }

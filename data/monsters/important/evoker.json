@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 66,
-    "formula": ""
+    "formula": "12d8+12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 14,
@@ -35,12 +37,27 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The evoker is a 12th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). The evoker has the following wizard spells prepared:\n\nCantrips (at will): <i>fire bolt* , light* , prestidigitation, ray of frost* </i>\n\n1st level (4 slots): <i>burning hands* , mage armor, magic missile* </i>\n\n2nd level (3 slots): <i>mirror image, misty step, shatter* </i>\n\n3rd level (3 slots): <i>counterspell, fireball* , lightning bolt* </i>\n\n4th level (3 slots): <i>ice storm* , stoneskin</i>\n\n5th level (2 slots): <i>Bigby's hand* , cone of cold* </i>\n\n6th level (1 slot): <i>chain lightning* , wall of ice* </i>\n\n*Evocation spell"
+      "text": "The evoker is a 12th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). The evoker has the following wizard spells prepared:\n\nCantrips (at will): <i>fire bolt* , light* , prestidigitation, ray of frost* </i>\n\n1st level (4 slots): <i>burning hands* , mage armor, magic missile* </i>\n\n2nd level (3 slots): <i>mirror image, misty step, shatter* </i>\n\n3rd level (3 slots): <i>counterspell, fireball* , lightning bolt* </i>\n\n4th level (3 slots): <i>ice storm* , stoneskin</i>\n\n5th level (2 slots): <i>Bigby's hand* , cone of cold* </i>\n\n6th level (1 slot): <i>chain lightning* , wall of ice* </i>\n\n*Evocation spell",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Sculpt Spells",
@@ -51,8 +68,37 @@
     {
       "name": "Quarterstaff",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d6-1) bludgeoning damage, or 3 (1d8-1) bludgeoning damage if used with two hands."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d6-1) bludgeoning damage, or 3 (1d8-1) bludgeoning damage if used with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6-1",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d8-1",
+          "average": 3,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "15 with mage armor",
+  "saving_throws": "Int +7, Wis +5",
+  "senses": "passive Perception 11"
 }

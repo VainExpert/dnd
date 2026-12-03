@@ -1,22 +1,22 @@
 {
   "id": "kostuem",
   "type": "item",
-  "name": "Kostüm",
+  "name": "Costume",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schneider",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Tailor",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "clothing",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "body",
   "stackable": true,
   "weight": {
     "value": 2,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 5,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,12 +40,27 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Kleidung für Aufführungen oder Verkleidungen. Wenn getragen: Vorteil auf Täuschung-Würfe und um eine andere Person darzustellen.",
+  "text": "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.",
   "tags": [
-    "kostüm",
-    "verkleidung",
-    "aufführung",
-    "soziales",
-    "täuschung"
+    "clothing",
+    "equippable",
+    "slot-body",
+    "Costume",
+    "Clothing",
+    "Presentation",
+    "Social",
+    "Deception"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 225,
+  "aliases": [
+    "Kostüm"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "clothing",
+    "equippable",
+    "slot-body"
   ]
 }

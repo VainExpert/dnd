@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 143,
-    "formula": ""
+    "formula": "22d8 + 44"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 15,
@@ -67,6 +69,24 @@
       "text": "While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The drow makes three death lance attacks."
+    },
+    {
+      "name": "Death Lance",
+      "type": "special",
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 8 (1d6 + 5) piercing damage plus 18 (4d8) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage it takes. This reduction lasts until the target finishes a long rest. The target dies if its hit point maximum is reduced to 0."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 184,
+  "ac_note": "breastplate",
+  "saving_throws": "Con +7, Wis +10, Cha +10",
+  "senses": "darkvision 120 ft., passive Perception 20",
+  "condition_immunities": [
+    "frightened"
+  ]
 }

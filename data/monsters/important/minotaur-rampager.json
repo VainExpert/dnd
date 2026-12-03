@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 114,
-    "formula": ""
+    "formula": "12d10 + 48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 10,
@@ -34,7 +36,8 @@
   ],
   "challenge": {
     "cr": "5",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 1800
   },
   "traits": [
     {
@@ -50,18 +53,75 @@
     {
       "name": "Greatmaul",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach\n10 ft., one target. Hit: 18 (2d12 + 5) bludgeoning\ndamage, or 23 (2d12 + 10) if the minotaur is\nbelow half of its maximum hit points."
+      "text": "Melee Weapon Attack: +8 to hit, reach\n10 ft., one target. Hit: 18 (2d12 + 5) bludgeoning\ndamage, or 23 (2d12 + 10) if the minotaur is\nbelow half of its maximum hit points.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "2d12+5",
+          "average": 18,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Hoof Stomp",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach\n5 ft., one prone creature. Hit: 24 (3d12 + 5)\nbludgeoning damage or 29 (3d12 + 10) if the\nminotaur is below half of its maximum hit points.."
+      "text": "Melee Weapon Attack: +8 to hit, reach\n5 ft., one prone creature. Hit: 24 (3d12 + 5)\nbludgeoning damage or 29 (3d12 + 10) if the\nminotaur is below half of its maximum hit points..",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "3d12+5",
+          "average": 24,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Rampaging Charge (Recharge 5-6)",
       "type": "special",
-      "text": "The minotaur\nexpends all of its movement to charge up to 40\nfeet in a straight line. Each creature in the\nminotaur's path must succeed on a DC 16\nDexterity saving throw or be pushed up to 10 feet\nto either side of the minotaur's path, knocked\nprone, and take 32 (5d12) bludgeoning damage. A\ncreature that succeeds on the saving throw takes\nhalf as much damage and is pushed but not\nknocked prone. This movement by the minotaur\ndoes not provoke attacks of opportunity."
+      "text": "The minotaur\nexpends all of its movement to charge up to 40\nfeet in a straight line. Each creature in the\nminotaur's path must succeed on a DC 16\nDexterity saving throw or be pushed up to 10 feet\nto either side of the minotaur's path, knocked\nprone, and take 32 (5d12) bludgeoning damage. A\ncreature that succeeds on the saving throw takes\nhalf as much damage and is pushed but not\nknocked prone. This movement by the minotaur\ndoes not provoke attacks of opportunity.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "5d12",
+          "average": 32,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60ft., passive Perception 19",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing damage from nonmagical weapons (if at or above half of its maximum hit points)"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "name": "Octopus",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 365,
   "size": "Small",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 3,
-    "formula": ""
+    "formula": "1d6"
   },
   "speed": {
+    "walk": 5,
     "swim": 30
   },
   "abilities": {
@@ -29,9 +38,10 @@
   },
   "skills": {
     "Perception": 2,
-    "Stealth": 4
+    "Stealth": 6
   },
   "languages": [],
+  "senses": "Darkvision 30 ft.; Passive Perception 12",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -39,12 +49,8 @@
   },
   "traits": [
     {
-      "name": "Hold Breath",
-      "text": "While out of water, the octopus can hold its breath for 30 minutes."
-    },
-    {
-      "name": "Underwater Camouflage",
-      "text": "The octopus has advantage on Dexterity (Stealth) checks made while underwater."
+      "name": "Compression",
+      "text": "The octopus can move through a space as narrow as 1 inch without expending extra movement to do so."
     },
     {
       "name": "Water Breathing",
@@ -54,14 +60,33 @@
   "actions": [
     {
       "name": "Tentacles",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1 bludgeoning damage, and the target is grappled (escape DC 10). Until this grapple ends, the octopus can't use its tentacles on another target."
-    },
-    {
-      "name": "Ink Cloud (Recharges after a Short or Long Rest)",
-      "type": "special",
-      "text": "A 5-foot-radius cloud of ink extends all around the octopus if it is underwater. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can use the Dash action as a bonus action."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "reactions": [
+    {
+      "name": "Ink Cloud (1/Day)",
+      "text": "Trigger: A creature ends its turn within 5 feet of the octopus while underwater. Response: The octopus releases ink that fills a 5-foot Cube centered on itself, and the octopus moves up to its Swim Speed. The Cube is Heavily Obscured for 1 minute or until a strong current or similar effect disperses the ink."
+    }
+  ],
+  "habitat": [
+    "Underwater"
+  ]
 }

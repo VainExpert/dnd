@@ -1,11 +1,15 @@
 {
   "name": "Githzerai Monk",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 136,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "aberration",
     "tags": [
       "medium",
-      "humanoid",
+      "aberration",
       "cr2",
       "monster-manual",
       "gith"
@@ -13,11 +17,17 @@
   },
   "alignment": "lawful neutral",
   "ac": 14,
+  "initiative": {
+    "bonus": 4,
+    "score": 14
+  },
   "hp": {
     "average": 38,
-    "formula": ""
+    "formula": "7d8 + 7"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 12,
     "dex": 15,
@@ -31,34 +41,53 @@
     "Perception": 4
   },
   "languages": [
+    "Common",
     "Gith"
   ],
+  "senses": "Passive Perception 14",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Innate Spellcasting (Psionics)",
-      "text": "The githzerai's innate spellcasting ability is Wisdom. It can innately cast the following spells, requiring no components:\n\n* At will: <i>mage hand </i>(the hand is invisible)\n\n* 3/day each: <i>feather fall, jump, see invisibility, shield</i>"
-    },
-    {
-      "name": "Psychic Defense",
-      "text": "While the githzerai is wearing no armor and wielding no shield, its AC includes its Wisdom modifier."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The githzerai makes two unarmed strikes."
+      "text": "The githzerai makes two Psi Strike attacks."
     },
     {
-      "name": "Unarmed Strike",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage plus 9 (2d8) psychic damage. This is a magic weapon attack."
+      "name": "Psi Strike",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Bludgeoning damage plus 9 (2d8) Psychic damage."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The githzerai casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability:\n\nAt Will: Mage Hand (the hand is Invisible)\n\n1/Day: See Invisibility"
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "str": 3,
+    "dex": 4,
+    "int": 3,
+    "wis": 4
+  },
+  "bonus_actions": [
+    {
+      "name": "Psi-Powered Leap (2/Day)",
+      "text": "The githzerai casts Jump, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Psionic Defense (2/Day)",
+      "text": "The githzerai casts Feather Fall or Shield in response to the spell's trigger, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Planar, Limbo"
+  ],
+  "treasure": [
+    "Arcana",
+    "Individual"
+  ]
 }

@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 10,
-    "formula": ""
+    "formula": "4d6 - 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 7,
     "dex": 12,
@@ -40,6 +42,18 @@
       "text": "The Wretched has advantage on an attack roll against a creature if at least one of the Wretched's allies is within 5 feet of the creature and the ally isn't incapacitated. The Wretched otherwise has disadvantage on attack rolls."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (1d10 + 1) piercing damage, and the Wretched attaches to the target. While attached, the Wretched can't attack, and at the start of each of the Wretched's turns, the target takes 6 (1d10 + 1) necrotic damage.\nThe attached Wretched moves with the target whenever the target moves, requiring none of the Wretched's movement. The Wretched can detach itself by spending 5 feet of its movement on its turn. A creature, including the target, can use its action to detach a Wretched."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 233,
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 8",
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing while in dim light or darkness"
+  ]
 }

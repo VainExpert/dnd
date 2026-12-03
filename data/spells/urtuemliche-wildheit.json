@@ -1,16 +1,83 @@
 {
   "id": "urtuemliche-wildheit",
-  "name": "Urtümliche Wildheit",
+  "name": "Primal Savagery",
   "level": 0,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "Selbst",
-  "components": "G",
-  "duration": "Unmittelbar",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "Self",
+  "components": "S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Druide"
+    "Druid"
   ],
-  "text": "Du kanalisierst eine urtümliche Energie, die deine Zähne oder Fingernägel schärft um einen ätzenden Angriff zu machen.\nDu machst einen Nahkampf-Zauberangriff gegen ein Ziel in 1,5 m Abstand zu dir.\nBei Treffer: 1W10 Säureschaden\nNach dem Angriff werden die Zähne oder Fingernägel wieder normal.\n\nAuf höheren Level: Schaden steigt um je 1W10 auf Level 5, 11 und 17."
+  "text": "You channel primal magic to cause your teeth or fingernails to sharpen, ready to deliver a corrosive attack. Make a melee spell attack against one creature within 5 feet of you. On a hit, the target takes 1d10 acid damage. After you make the attack, your teeth or fingernails return to normal.\n\nThe spell's damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10).",
+  "source": "XGE",
+  "rules_version": "2014",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
+  "source_page_number": 163,
+  "aliases": [
+    "Urtümliche Wildheit"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "melee",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "acid",
+      "dice": "1d10",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d10 acid damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d10"
+        },
+        {
+          "level": 11,
+          "dice": "3d10"
+        },
+        {
+          "level": 17,
+          "dice": "4d10"
+        }
+      ],
+      "target": "damage",
+      "text": "The spell's damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-transmutation",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-acid",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-transmutation",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-acid",
+    "scaling"
+  ]
 }

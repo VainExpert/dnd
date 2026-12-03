@@ -1,0 +1,206 @@
+{
+  "id": "arcane-archer",
+  "type": "subclass",
+  "name": "Arcane Archer",
+  "original_name": "Arcane Archer",
+  "rules_version": "2024",
+  "source": "Arcana Unleashed",
+  "source_id": "AU",
+  "source_url": "https://dnd2024.wikidot.com/fighter:arcane-archer",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/fighter:arcane-archer",
+    "https://5e.tools/data/class/class-fighter.json"
+  ],
+  "source_page": 9,
+  "summary": "Imbue ranged attacks with specialized Arcane Shots and gain ways to redirect missiles and reposition.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Imbue ranged attacks with specialized Arcane Shots and gain ways to redirect missiles and reposition."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Arcane Archer"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Arcane Archer Lore"
+    },
+    {
+      "type": "paragraph",
+      "text": "Learn arcane or natural knowledge and choose Druidcraft or Prestidigitation."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Arcane Shot"
+    },
+    {
+      "type": "paragraph",
+      "text": "Select shot options as you advance and expend uses to add magic to ranged attacks."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Arcane Shot Options"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 7: Curving Shot"
+    },
+    {
+      "type": "paragraph",
+      "text": "Redirect an ammunition attack that missed toward a different target."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 7: Magical Ammunition"
+    },
+    {
+      "type": "paragraph",
+      "text": "Imbue ordinary ammunition with magic and fire it into a solid surface to create an effect."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Ever-Ready Shot"
+    },
+    {
+      "type": "paragraph",
+      "text": "Regain one Arcane Shot use when you roll Initiative."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 15: Indomitable Teleport"
+    },
+    {
+      "type": "paragraph",
+      "text": "After succeeding on a save using Indomitable, teleport up to 60 feet."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 18: Masterful Shots"
+    },
+    {
+      "type": "paragraph",
+      "text": "React to a missed attack by moving up to half your speed away from the attacker."
+    }
+  ],
+  "class": "Fighter",
+  "class_id": "kaempfer",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Arcane Archer",
+        "Arcane Archer Lore",
+        "Arcane Shot",
+        "Arcane Shot Options"
+      ],
+      "feature_details": [
+        {
+          "name": "Arcane Archer"
+        },
+        {
+          "name": "Arcane Archer Lore",
+          "spells": [
+            "druidcraft",
+            "prestidigitation"
+          ],
+          "text": "Learn arcane or natural knowledge and choose Druidcraft or Prestidigitation."
+        },
+        {
+          "name": "Arcane Shot",
+          "dice": [
+            "d6",
+            "d8",
+            "d10",
+            "d12"
+          ],
+          "text": "Select shot options as you advance and expend uses to add magic to ranged attacks."
+        },
+        {
+          "name": "Arcane Shot Options"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "features": [
+        "Curving Shot",
+        "Magical Ammunition"
+      ],
+      "feature_details": [
+        {
+          "name": "Curving Shot",
+          "text": "Redirect an ammunition attack that missed toward a different target."
+        },
+        {
+          "name": "Magical Ammunition",
+          "text": "Imbue ordinary ammunition with magic and fire it into a solid surface to create an effect."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Ever-Ready Shot"
+      ],
+      "feature_details": [
+        {
+          "name": "Ever-Ready Shot",
+          "text": "Regain one Arcane Shot use when you roll Initiative."
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "features": [
+        "Indomitable Teleport"
+      ],
+      "feature_details": [
+        {
+          "name": "Indomitable Teleport",
+          "text": "After succeeding on a save using Indomitable, teleport up to 60 feet."
+        }
+      ]
+    },
+    {
+      "level": 18,
+      "features": [
+        "Masterful Shots"
+      ],
+      "feature_details": [
+        {
+          "name": "Masterful Shots",
+          "text": "React to a missed attack by moving up to half your speed away from the attacker."
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "ability": "int",
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "spells": [
+          "druidcraft"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 3,
+        "spells": [
+          "prestidigitation"
+        ]
+      }
+    ]
+  }
+}

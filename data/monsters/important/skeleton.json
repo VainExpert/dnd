@@ -1,5 +1,9 @@
 {
   "name": "Skeleton",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 282,
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -11,15 +15,21 @@
     ]
   },
   "alignment": "lawful evil",
-  "ac": 13,
+  "ac": 14,
+  "initiative": {
+    "bonus": 3,
+    "score": 13
+  },
   "hp": {
     "average": 13,
-    "formula": ""
+    "formula": "2d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
-    "dex": 14,
+    "dex": 16,
     "con": 15,
     "int": 6,
     "wis": 8,
@@ -27,8 +37,9 @@
   },
   "skills": {},
   "languages": [
-    "understands all languages it spoke in life but can't speak"
+    "understands Common plus one other language but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 9",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -38,14 +49,66 @@
   "actions": [
     {
       "name": "Shortsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Shortbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+      "text": "Ranged Attack Roll: +5, range 80/320 ft. Hit: 6 (1d6 + 3) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+3",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_vulnerabilities": [
+    "bludgeoning"
+  ],
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "gear": [
+    "Shortbow",
+    "Shortsword"
+  ],
+  "habitat": [
+    "Planar, Shadowfell",
+    "Underdark",
+    "Urban"
+  ]
 }

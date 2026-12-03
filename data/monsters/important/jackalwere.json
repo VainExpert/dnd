@@ -1,39 +1,49 @@
 {
   "name": "Jackalwere",
-  "size": "Medium",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 182,
+  "size": "Small",
   "type": {
-    "type": "humanoid",
+    "type": "fiend",
     "tags": [
-      "medium",
-      "humanoid",
+      "small",
+      "fiend",
       "cr1/2",
-      "monster-manual",
-      "shapechanger"
+      "monster-manual"
     ]
   },
   "alignment": "chaotic evil",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 18,
-    "formula": ""
+    "formula": "4d6 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 11,
     "dex": 15,
-    "con": 11,
+    "con": 12,
     "int": 13,
     "wis": 11,
     "cha": 10
   },
   "skills": {
     "Deception": 4,
-    "Perception": 2,
+    "Perception": 4,
     "Stealth": 4
   },
   "languages": [
-    "Common (can't speak in jackal form)"
+    "Common"
   ],
+  "senses": "Darkvision 90 ft.; Passive Perception 14",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
@@ -41,34 +51,83 @@
   },
   "traits": [
     {
-      "name": "Shapechanger",
-      "text": "The jackalwere can use its action to polymorph into a specific Medium human or a jackal-humanoid hybrid, or back into its true form (that of a Small jackal). Other than its size, its statistics are the same in each form. Any equipment it is wearing or carrying isn 't transformed. It reverts to its true form if it dies."
-    },
-    {
-      "name": "Keen Hearing and Smell",
-      "text": "The jackalwere has advantage on Wisdom (Perception) checks that rely on hearing or smell."
-    },
-    {
       "name": "Pack Tactics",
-      "text": "The jackalwere has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "text": "The jackalwere has Advantage on an attack roll against a creature if at least one of the jackalwere's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
     }
   ],
   "actions": [
     {
-      "name": "Bite (Jackal or Hybrid Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+      "name": "Multiattack",
+      "text": "The jackalwere makes two Rend or Slam attacks."
     },
     {
-      "name": "Scimitar (Human or Hybrid Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage."
+      "name": "Rend (Jackal or Hybrid Form Only)",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+2",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Sleep Gaze",
-      "type": "special",
-      "text": "The jackalwere gazes at one creature it can see within 30 feet of it. The target must make a DC 10 Wisdom saving throw. On a failed save, the target succumbs to a magical slumber, falling unconscious for 10 minutes or until someone uses an action to shake the target awake. A creature that successfully saves against the effect is immune to this jackalwere's gaze for the next 24 hours. Undead and creatures immune to being charmed aren't affected by it."
+      "name": "Slam (Human or Hybrid Form Only)",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    },
+    {
+      "name": "Sleep Gaze (Recharge 5–6)",
+      "text": "Wisdom Saving Throw: DC 10, one creature the jackalwere can see within 30 feet (Constructs and Undead succeed automatically). Failure: The target has the Unconscious condition for 10 minutes or until it takes damage or a creature within 5 feet of it takes an action to wake it. Success: The target is immune to this jackalwere's Sleep Gaze for 24 hours.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "wis",
+          "dc": 10,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Shape-Shift",
+      "text": "The jackalwere shape-shifts into a Medium human or a Medium jackal-humanoid hybrid, or it returns to its true form (that of a Small jackal). Other than its size, its game statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed."
+    }
+  ],
+  "habitat": [
+    "Desert",
+    "Grassland"
+  ],
+  "treasure": [
+    "Implements"
+  ]
 }

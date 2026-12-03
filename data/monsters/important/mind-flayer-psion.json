@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 71,
-    "formula": ""
+    "formula": "13d8+13"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 12,
@@ -40,7 +42,8 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
@@ -49,25 +52,98 @@
     },
     {
       "name": "Innate Spellcasting (Psionics)",
-      "text": "The mind flayer is a 10th-level spellcaster. Its innate spellcasting ability is Intelligence (spell save DC 15; +7 to hit with spell attacks). It can innately cast the following spells, requiring no components:\n\n* At will: <i>guidance, mage hand, vicious mockery, true strike</i>\n\n* 1st level (4 slots): <i>charm person, command, comprehend languages, sanctuary</i>\n\n* 2nd level (3 slots): <i>crown of madness, phantasmal force, see invisibility</i>\n\n* 3rd level (3 slots): <i>clairvoyance, fear, meld into stone</i>\n\n* 4th level (3 slots): <i>confusion, stone shape</i>\n\n* 5th level (2 slots): <i>scrying, telekinesis</i>"
+      "text": "The mind flayer is a 10th-level spellcaster. Its innate spellcasting ability is Intelligence (spell save DC 15; +7 to hit with spell attacks). It can innately cast the following spells, requiring no components:\n\n* At will: <i>guidance, mage hand, vicious mockery, true strike</i>\n\n* 1st level (4 slots): <i>charm person, command, comprehend languages, sanctuary</i>\n\n* 2nd level (3 slots): <i>crown of madness, phantasmal force, see invisibility</i>\n\n* 3rd level (3 slots): <i>clairvoyance, fear, meld into stone</i>\n\n* 4th level (3 slots): <i>confusion, stone shape</i>\n\n* 5th level (2 slots): <i>scrying, telekinesis</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 15,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Tentacles",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 15 (2dl0+4) psychic damage. If the target is Medium or smaller, it is grappled (escape DC 15) and must succeed on a DC 15 Intelligence saving throw or be stunned until this grapple ends."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 15 (2dl0+4) psychic damage. If the target is Medium or smaller, it is grappled (escape DC 15) and must succeed on a DC 15 Intelligence saving throw or be stunned until this grapple ends.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 15,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "check",
+          "label": "Escape",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Extract Brain",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one incapacitated humanoid grappled by the mind flayer. Hit: The target takes 55 (10d10) piercing damage. If this damage reduces the target to 0 hit points, the mind flayer kills the target by extracting and devouring its brain."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one incapacitated humanoid grappled by the mind flayer. Hit: The target takes 55 (10d10) piercing damage. If this damage reduces the target to 0 hit points, the mind flayer kills the target by extracting and devouring its brain.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "10d10",
+          "average": 55,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Mind Blast (Recharge 5-6)",
       "type": "special",
-      "text": "The mind flayer magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a DC 15 Intelligence saving throw or take 22 (4d8+4) psychic damage and be stunned for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "text": "The mind flayer magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a DC 15 Intelligence saving throw or take 22 (4d8+4) psychic damage and be stunned for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 15,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "4d8+4",
+          "average": 22,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "breastplate",
+  "saving_throws": "Int +7, Wis +6, Cha +6",
+  "senses": "darkvision 120 ft., passive Perception 16"
 }

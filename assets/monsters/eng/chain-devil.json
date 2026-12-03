@@ -1,23 +1,33 @@
 {
   "name": "Chain Devil",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 68,
   "size": "Medium",
   "type": {
     "type": "fiend",
     "tags": [
       "medium",
       "fiend",
-      "cr11",
+      "cr8",
       "monster-manual",
       "devil"
     ]
   },
   "alignment": "lawful evil",
-  "ac": 16,
+  "ac": 15,
+  "initiative": {
+    "bonus": 5,
+    "score": 15
+  },
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "10d8 + 40"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 15,
@@ -28,39 +38,65 @@
   },
   "skills": {},
   "languages": [
-    "Infernal",
-    "telepathy 120 ft."
+    "Infernal; telepathy 120 ft."
   ],
+  "senses": "Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 11",
   "challenge": {
-    "cr": "11",
-    "proficiency_bonus": 4
+    "cr": "8",
+    "xp": 3900,
+    "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Devil's Sight",
-      "text": "Magical darkness doesn't impede the devil's darkvision."
+      "name": "Diabolical Restoration",
+      "text": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
     },
     {
       "name": "Magic Resistance",
-      "text": "The devil has advantage on saving throws against spells and other magical effects."
+      "text": "The devil has Advantage on saving throws against spells and other magical effects."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The devil makes two attacks with its chains."
+      "text": "The devil makes two Chain attacks and uses Conjure Infernal Chain."
     },
     {
       "name": "Chain",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) slashing damage. The target is grappled (escape DC 14) if the devil isn't already grappling a creature. Until this grapple ends, the target is restrained and takes 7 (2d6) piercing damage at the start of each of its turns."
+      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Slashing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two chains, and it has the Restrained condition until the grapple ends."
     },
     {
-      "name": "Animate Chains (Recharges after a Short or Long Rest)",
-      "type": "special",
-      "text": "Up to four chains the devil can see within 60 feet of it magically sprout razor-edged barbs and animate under the devil's control, provided that the chains aren't being worn or carried.\n\nEach animated chain is an object with AC 20, 20 hit points, resistance to piercing damage, and immunity to psychic and thunder damage. When the devil uses Multiattack on its turn, it can use each animated chain to make one additional chain attack. An animated chain can grapple one creature of its own but can't make attacks while grappling. An animated chain reverts to its inanimate state if reduced to 0 hit points or if the devil is incapacitated or dies."
+      "name": "Conjure Infernal Chain",
+      "text": "The devil conjures a fiery chain to bind a creature. Dexterity Saving Throw: DC 15, one creature the devil can see within 60 feet. Failure: 9 (2d4 + 4) Fire damage, and the target has the Restrained condition until the end of the devil's next turn, at which point the chain disappears. If the target is Large or smaller, the devil moves the target up to 30 feet straight toward itself. Success: The chain disappears."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 7,
+    "wis": 4
+  },
+  "damage_resistances": [
+    "bludgeoning",
+    "cold",
+    "piercing",
+    "slashing"
+  ],
+  "damage_immunities": [
+    "fire",
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "reactions": [
+    {
+      "name": "Unnerving Gaze",
+      "text": "Trigger: A creature the devil can see starts its turn within 30 feet of the devil and can see the devil. Response:Wisdom Saving Throw: DC 15, the triggering creature. Failure: The target has the Frightened condition until the end of its turn. Success: The target is immune to this devil's Unnerving Gaze for 24 hours."
+    }
+  ],
+  "habitat": [
+    "Planar, Nine Hells"
+  ],
+  "treasure": [
+    "Implements"
+  ]
 }

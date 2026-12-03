@@ -1,18 +1,85 @@
 {
   "id": "kalte-hand",
-  "name": "Kalte Hand",
+  "name": "Chill Touch",
   "level": 0,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "36 m",
-  "components": "V, G",
-  "duration": "1 Runde (6 s)",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Eine geisterhafte Skeletthand erscheint im Bereich einer Kreatur in Reichweite.\nDu machst einen Fernkampf-Zauberangriff gegen das Ziel. Diese spürt eine Grabeskälte.\nBei Treffer: 1W8 nekrotischer Schaden und es bekommt keine Heilung bis zum Beginn deines nächsten Zuges. Die Hand klammert sich an das Ziel. Untote Ziele sind außerdem bis zum Ende deines nächsten Zuges bei Angriffen gegen dich mit Nachteil.\n\nAuf höheren Level: Schaden steigt um je 1W8 auf Level 5, 11 und 17."
+  "text": "Channeling the chill of the grave, make a melee spell attack against a target within reach. On a hit, the target takes 1d10 Necrotic damage, and it can't regain Hit Points until the end of your next turn.\n\nCantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 249,
+  "aliases": [
+    "Kalte Hand"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "melee",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "necrotic",
+      "dice": "1d10",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 1d10 Necrotic damage, and it can't regain Hit Points until the end of your next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d10"
+        },
+        {
+          "level": 11,
+          "dice": "3d10"
+        },
+        {
+          "level": 17,
+          "dice": "4d10"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-necromancy",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-necromancy",
+    "attack-roll",
+    "melee-attack",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ]
 }

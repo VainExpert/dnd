@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 112,
-    "formula": ""
+    "formula": "15d6 + 60"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 22,
     "dex": 16,
@@ -34,12 +36,27 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "text": "The gem dog’s spellcasting ability is Wisdom\n(spell save DC 16, +8 to hit with spell attacks). The gem dog can innately\ncast the following spells, requiring no material, verbal, or somatic components:\n\n* At will: <i>color spray, dancing lights, faerie fire</i>\n\n* 3/day each: <i>blur, heat metal, hypnotic pattern, mirror image, misty step, moonbeam</i>\n\n* 1/day: <i>hallucinatory terrain</i>"
+      "text": "The gem dog’s spellcasting ability is Wisdom\n(spell save DC 16, +8 to hit with spell attacks). The gem dog can innately\ncast the following spells, requiring no material, verbal, or somatic components:\n\n* At will: <i>color spray, dancing lights, faerie fire</i>\n\n* 3/day each: <i>blur, heat metal, hypnotic pattern, mirror image, misty step, moonbeam</i>\n\n* 1/day: <i>hallucinatory terrain</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 16,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Magic Resistance",
@@ -55,23 +72,87 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 28\n(4d10 + 6) piercing damage."
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 28\n(4d10 + 6) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "4d10+6",
+          "average": 28,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 15\n(2d8 + 6) slashing damage."
+      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 15\n(2d8 + 6) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d8+6",
+          "average": 15,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Gem Spine Spray",
       "type": "special",
-      "text": "Ranged Weapon Attack: +7 to hit, range 20/60 ft.,\none target. Hit: 30 (5d10 + 3) piercing."
+      "text": "Ranged Weapon Attack: +7 to hit, range 20/60 ft.,\none target. Hit: 30 (5d10 + 3) piercing.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Blinding Gleam",
       "type": "special",
-      "text": "If the gem dog is in bright light, it can force one\ncreature that it can see within 60 feet of it to make a DC 16 Dexterity\nsaving throw if the gem dog isn’t incapacitated. On a failed save, the\ncreature is blinded for 1 minute as the gem dog reflects light into its eyes.\n\nA creature that isn’t surprised can avert its eyes to avoid the saving\nthrow at the start of its turn. If it does so, it can’t see the gem dog until the\nstart of its next turn, when it can avert its eyes again. If it looks at the gem\ndog in the meantime, it must immediately make the save."
+      "text": "If the gem dog is in bright light, it can force one\ncreature that it can see within 60 feet of it to make a DC 16 Dexterity\nsaving throw if the gem dog isn’t incapacitated. On a failed save, the\ncreature is blinded for 1 minute as the gem dog reflects light into its eyes.\n\nA creature that isn’t surprised can avert its eyes to avoid the saving\nthrow at the start of its turn. If it does so, it can’t see the gem dog until the\nstart of its next turn, when it can avert its eyes again. If it looks at the gem\ndog in the meantime, it must immediately make the save.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 18",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons not made of adamantine"
+  ]
 }

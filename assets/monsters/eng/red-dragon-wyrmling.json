@@ -1,5 +1,9 @@
 {
   "name": "Red Dragon Wyrmling",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 254,
   "size": "Medium",
   "type": {
     "type": "dragon",
@@ -7,16 +11,22 @@
       "medium",
       "dragon",
       "cr4",
-      "monster-manual"
+      "monster-manual",
+      "chromatic"
     ]
   },
   "alignment": "chaotic evil",
   "ac": 17,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 75,
-    "formula": ""
+    "formula": "10d8 + 30"
   },
   "speed": {
+    "walk": 30,
     "climb": 30,
     "fly": 60
   },
@@ -35,22 +45,39 @@
   "languages": [
     "Draconic"
   ],
+  "senses": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "4",
+    "xp": 1100,
     "proficiency_bonus": 2
   },
   "traits": [],
   "actions": [
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (1d10 + 4) piercing damage plus 3 (1d6) fire damage."
+      "name": "Multiattack",
+      "text": "The dragon makes two Rend attacks."
     },
     {
-      "name": "Fire Breath (Recharge 5-6)",
-      "type": "special",
-      "text": "The dragon exhales fire in a 15-foot cone. Each creature in that area must make a DC l3 Dexterity saving throw, taking 24 (7d6) fire damage on a failed save, or half as much damage on a successful one."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 9 (1d10 + 4) Slashing damage plus 3 (1d6) Fire damage."
+    },
+    {
+      "name": "Fire Breath (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 13, each creature in a 15-foot Cone. Failure: 24 (7d6) Fire damage. Success: Half damage."
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "dex": 2,
+    "wis": 2
+  },
+  "damage_immunities": [
+    "fire"
+  ],
+  "habitat": [
+    "Hill",
+    "Mountain"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

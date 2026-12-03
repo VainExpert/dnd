@@ -1,6 +1,6 @@
 {
-  "name": "Kommandant der Schwarzen Ritter",
-  "size": "Mittelgroß",
+  "name": "Black Knight Commander",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "gesetztreu-böse",
+  "alignment": "lawful evil",
   "ac": 18,
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 18,
     "dex": 10,
@@ -39,39 +41,46 @@
   },
   "traits": [
     {
-      "name": "Last",
-      "text": "Wenn der Kommandant der schwarzen Ritter zu Pferd ist und sich mindestens30 feetin gerader Linie auf ein Ziel zubewegt und es dann im selben Zug mit einem Nahkampfangriff trifft, erleidet das Ziel zusätzlich 10 (3d6) Schaden."
+      "name": "Charge",
+      "text": "If the black knight commander is mounted and moves at least 30 feet in a straight line toward a target and then hits it with a melee attack on the same turn, the target takes an extra 10 (3d6) damage."
     },
     {
-      "name": "Aura des Hasses",
-      "text": "Der Kommandant der Schwarzen Ritter und seine Verbündeten im10 feetUmkreis des Kommandanten addieren ihren Charisma-Modifikator zu den Würfen für Waffenschaden (im unten angegebenen Schaden enthalten)."
+      "name": "Hateful Aura",
+      "text": "The black knight commander and allies within 10 feet of the commander add its Charisma modifier to weapon damage rolls (included in damage below)."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Angriffe des Kommandanten der Schwarzen Ritter erfolgen mit magischen Waffen (+1)."
+      "name": "Magic Weapons",
+      "text": "The black knight commander's weapon attacks are made with magical (+1) weapons."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Kommandant der schwarzen Ritter führt zwei Nahkampfangriffe aus."
+      "text": "The black knight commander makes two melee attacks."
     },
     {
-      "name": "Frau",
+      "name": "Mace",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite 1,5 m, ein Ziel. Treffer: 8 (1d6 + 5) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft, one target. Hit: 8 (1d6 + 5) bludgeoning damage."
     },
     {
       "name": "Lance",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +8 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 11 (1d12 + 5) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 11 (1d12 + 5) piercing damage."
     },
     {
-      "name": "Furchterregender Angriff (wird nach einer kurzen oder langen Ruhepause wieder aufgeladen)",
+      "name": "Frightful Charge (Recharges after a Short or Long Rest)",
       "type": "special",
-      "text": "Der Kommandant der Schwarzen Ritter stößt einen furchterregenden Schrei aus und führt am Ende eines Angriffs einen Nahkampfangriff aus. Unabhängig davon, ob der Angriff trifft oder verfehlt, müssen alle Gegner im15 feetUmkreis von  des Ziels, die die Anwesenheit des Kommandanten der Schwarzen Ritter bemerken, einenDC 13  Weisheits-Rettungswurf bestehen oder werden für 1 Minute verängstigt. Eine verängstigte Kreatur wiederholt den Rettungswurf am Ende jedes ihrer Züge; bei Erfolg endet der Effekt für sie."
+      "text": "The black knight commander lets loose a terrifying cry and makes one melee attack at the end of a charge. Whether the attack hits or misses, all enemies within 15 feet of the target and aware of the black knight commander's presence must succeed on a DC 13 Wisdom saving throw or become frightened for 1 minute. A frightened creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "plate",
+  "saving_throws": "Str +7, Wis +4, Cha +5,",
+  "senses": "passive Perception 11",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/black-knight-commander",
+  "aliases": [
+    "Kommandant der Schwarzen Ritter"
+  ]
 }

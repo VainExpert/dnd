@@ -148,12 +148,12 @@ test("generated publication metadata derives only from approved record identitie
 
 test("actual detail pages fetch one record, retain old links and eliminate duplicate requests", async () => {
   for (const [page, query, name, total] of [
-    ["pages/items/item.html", "id=zauberstab-des-feuerwerks", "Zauberstab des Feuerwerks", 2],
-    ["pages/items/item.html", "id=grossxaxt", "Großaxt", 2],
-    ["pages/zauber/spell.html", "id=brennende-haende", "Brennende Hände", 2],
-    ["pages/zauber/spell.html", `id=${encodeURIComponent("Brennende Hände")}`, "Brennende Hände", 2],
-    ["pages/bestiarium/monster.html", "id=erwachsener-silberdrache", "Erwachsener Silberdrache", 3],
-    ["pages/bestiarium/monster.html", "id=important/adult-silver-dragon.json", "Erwachsener Silberdrache", 3],
+    ["pages/items/item.html", "id=zauberstab-des-feuerwerks", "Wand of Fireworks", 2],
+    ["pages/items/item.html", "id=grossxaxt", "Greataxe", 2],
+    ["pages/zauber/spell.html", "id=brennende-haende", "Burning Hands", 2],
+    ["pages/zauber/spell.html", `id=${encodeURIComponent("Brennende Hände")}`, "Burning Hands", 2],
+    ["pages/bestiarium/monster.html", "id=erwachsener-silberdrache", "Adult Silver Dragon", 3],
+    ["pages/bestiarium/monster.html", "id=important/adult-silver-dragon.json", "Adult Silver Dragon", 3],
     ["pages/bestiarium/npc.html", "id=amalia-scaleheart", "Amalia Scaleheart", 3]
   ]) {
     const { dom, requests, warnings } = await renderDetailPage(page, query);
@@ -164,6 +164,87 @@ test("actual detail pages fetch one record, retain old links and eliminate dupli
       assert.equal(requestCounts(requests).records, 1);
       assert.equal(requestCounts(requests).duplicateCalls, 0);
     } finally { dom.window.close(); }
+  }
+});
+
+test("the DM catalog imports, saves, and exports edited JSON in the browser", async t => {
+  const campaign = "/api/campaigns/demo";
+  const jsonResponse = (data, status = 200) => ({ status, ok: status === 200, json: async () => data });
+  const requests = [];
+  const { dom, warnings } = await renderDetailPage("pages/kampagne/catalog.html", "campaign=demo&group=items", {
+    beforeRun(window) {
+      window.fetch = async (url, options) => {
+        requests.push({ url, options });
+        if (url === campaign && options.method === "GET") return jsonResponse({ role: "dm", name: "Demo" });
+        if (url === `${campaign}/catalog/items` && options.method === "GET") return jsonResponse([]);
+        if (url === `${campaign}/catalog/items/stone-ring` && options.method === "PUT") {
+          return jsonResponse({ id: "stone-ring", record: JSON.parse(options.body).record, revision: 1 });
+        }
+        return jsonResponse({ error: "Unexpected request" }, 404);
+      };
+    }
+  });
+  t.after(() => dom.window.close());
+  const { window } = dom;
+  const element = id => window.document.getElementById(id);
+  assert.equal(element("catalogLayout").hidden, false);
+  const imported = { name: "Stone Ring", equip_slot: "ring", tags: ["ward"], saving_throws: [{ ability: "wis", dc: 13 }] };
+  const file = element("catalogFile");
+  Object.defineProperty(file, "files", { value: [{ name: "stone-ring.json", size: 200, text: async () => JSON.stringify(imported) }] });
+  file.dispatchEvent(new window.Event("change"));
+  await new Promise(resolve => setImmediate(resolve));
+  const edited = { ...imported, id: "stone-ring", name: "Silver Stone Ring" };
+  const input = element("catalogJson");
+  assert.deepEqual(JSON.parse(input.value), { ...imported, id: "stone-ring" });
+  input.value = JSON.stringify(edited);
+  element("catalogForm").dispatchEvent(new window.Event("submit", { cancelable: true }));
+  await new Promise(resolve => setImmediate(resolve));
+  assert.deepEqual(JSON.parse(requests.at(-1).options.body), { create: true, revision: 0, record: edited });
+  assert.match(element("catalogStatus").textContent, /gespeichert/);
+  assert.equal(element("catalogRecords").options[0].textContent, "Silver Stone Ring · Kampagne");
+  assert.equal(element("previewCatalogRecord").getAttribute("href"), "../items/item.html?campaign=demo&id=stone-ring");
+
+  let downloaded;
+  window.URL.createObjectURL = blob => {
+    assert.equal(blob.type, "application/json");
+    return "blob:stone-ring";
+  };
+  window.HTMLAnchorElement.prototype.click = function () { downloaded = this.download; };
+  element("downloadCatalogRecord").click();
+  assert.equal(downloaded, "stone-ring.json");
+  assert.deepEqual(warnings, []);
+});
+
+test("campaign catalog previews display the saved data and require DM access", async () => {
+  for (const [page, kind, fields] of [
+    ["pages/bestiarium/monster.html", "monsters", { ac: 18, hp: { average: 20 } }],
+    ["pages/bestiarium/npc.html", "npcs", { background: "Learned magic at sea", notes: "Knows the reef" }],
+    ["pages/items/item.html", "items", { equip_slot: "ring", text: "Glows when it rains" }]
+  ]) {
+    for (const allowed of [true, false]) {
+      const { dom, warnings } = await renderDetailPage(page, "campaign=demo&id=homebrew", {
+        beforeRun(window) {
+          window.DND_PUBLICATION = {};
+          const fetchLocal = window.fetch;
+          window.fetch = async (url, options) => {
+            if (url !== `/api/campaigns/demo/catalog/${kind}/homebrew`) return fetchLocal(url, options);
+            return allowed ? { status: 200, ok: true, json: async () => ({ record: { id: "homebrew", name: "DM homebrew", ...fields } }) }
+              : { status: 403, ok: false, json: async () => ({ error: "DM required" }) };
+          };
+        }
+      });
+      try {
+        const view = dom.window.document.getElementById("view");
+        if (allowed) {
+          assert.equal(view.querySelector("h1")?.textContent, "DM homebrew", kind);
+          assert.equal(view.querySelector("a.select")?.getAttribute("href"), `../kampagne/catalog.html?campaign=demo&group=${kind}&id=homebrew`);
+        } else {
+          assert.match(view.textContent, /Dein Konto darf/);
+          assert.equal(view.querySelector("h1"), null);
+        }
+        assert.deepEqual(warnings, []);
+      } finally { dom.window.close(); }
+    }
   }
 });
 

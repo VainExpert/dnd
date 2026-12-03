@@ -1,13 +1,13 @@
 {
   "id": "magicitem-sonnenklinge",
   "type": "item",
-  "name": "Sonnenklinge",
+  "name": "Sun Blade",
   "rules_version": "2024",
-  "source": "a-z.html",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": true,
-  "attunement_text": "Langschwert",
+  "attunement_text": "requires attunement",
   "consumable": false,
   "equippable": true,
   "equip_slot": "hand",
@@ -20,7 +20,18 @@
     "amount": 0,
     "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d8",
+    "damage_type": "R",
+    "properties": [
+      "finesse",
+      "versatile"
+    ],
+    "versatile_damage_dice": "1d10",
+    "mastery": [
+      "Sap"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -34,6 +45,11 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Dieser Gegenstand sieht aus wie der Griff eines Langschwerts. Wenn du den Griff hältst, kannst du eine Bonusaktion verwenden, um eine Klinge aus purem Licht erscheinen oder wieder verschwinden zu lassen. Während die Klinge existiert, hat dieses magische Langschwert die Eigenschaft Finesse. Wenn du im Umgang mit Kurzschwertern oder Langschwertern geübt bist, bist du auch im Umgang mit der Sonnenklinge  geübt. Du erhältst einen Bonus von +2 auf Angriffs- und Schadenswürfe mit dieser Waffe, die gleißenden statt Hiebschaden verursacht. Wenn du einen Untoten damit triffst, erleidet diese Kreatur zusätzlich 1W8 gleißenden Schaden. Die leuchtende Klinge spendet in einem Radius von 4,5 Metern helles Licht und in einem Radius von weiteren 4,5 Metern dämmriges Licht. Das Licht ist Sonnenlicht. Solange die Klinge existiert, kannst du als Aktion den Radius des hellen und dämmrigen Lichts um jeweils 1,5 Meter erweitern oder reduzieren. Der maximale und der minimale Radius betragen jeweils neun Meter.",
-  "tags": []
+  "text": "This item appears to be a sword hilt.\n\nBlade of Radiance. While grasping the hilt, you can take a Bonus Action to cause a blade of pure radiance to spring into existence or make the blade disappear. While the blade exists, this magic weapon functions as a Longsword with Finesse. If you are proficient with Longswords or Shortswords, you are proficient with the Sun Blade.\n\nYou gain a +2 bonus to attack rolls and damage rolls made with this weapon, which deals Radiant damage instead of Slashing damage. When you hit an Undead with it, that target takes an extra 1d8 Radiant damage.\n\nSunlight. The sword's luminous blade emits Bright Light in a 15-foot radius and Dim Light for an additional 15 feet. The light is sunlight. While the blade persists, you can take a Magic action to expand or reduce its radius of Bright Light and Dim Light by 5 feet each, to a maximum of 30 feet each or a minimum of 10 feet each.",
+  "tags": [],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 312,
+  "aliases": [
+    "Sonnenklinge"
+  ]
 }

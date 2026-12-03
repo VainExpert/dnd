@@ -1,6 +1,6 @@
 {
-  "name": "Priester der Schwarzen Erde",
-  "size": "Mittelgroß",
+  "name": "Black Earth Priest",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "human"
     ]
   },
-  "alignment": "neutral böse",
+  "alignment": "neutral evil",
   "ac": 17,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "7d8+14"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 15,
     "dex": 11,
@@ -42,21 +44,32 @@
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Der Priester ist ein Zauberwirker der Stufe 5. Seine Zauberfertigkeit ist Charisma (ZauberrettungswurfDC 13, +5 auf Treffer bei Zauberangriffen). Er beherrscht die folgenden Zauber des Zauberers:\n\n* Cantrips (beliebig oft): Säurespritzer, Klingenabwehr, Licht, Ausbessern, Erde formen\n\n* 1. Stufe (4 Zauberplätze): Erdbeben, Schneller Rückzug, Schild\n\n* 2. Stufe (3 Zauberplätze): Zerschmettern, Spinnenklettern\n\n* 3. Stufe (2 Zauberplätze): Verlangsamen"
+      "name": "Spellcasting",
+      "text": "The priest is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It knows the following sorcerer spells:\n\n* Cantrips (at will): <i>acid splash, blade ward, light, mending, mold earth</i>\n\n* 1st level (4 slots): <i>earth tremor, expeditious retreat, shield</i>\n\n* 2nd level (3 slots): <i>shatter, spider climb</i>\n\n* 3rd level (2 slots): <i>slow</i>"
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Priester führt zwei Nahkampfangriffe aus."
+      "text": "The priest makes two melee attacks."
     },
     {
-      "name": "Lanze",
+      "name": "Glaive",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite10 ft: , ein Ziel. Treffer: 7 (1d10 + 2) Schnittschaden."
+      "text": "Melee Weapon Attack: +4 to hit, reach 10 ft., one target. Hit: 7 (1d10 + 2) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "splint",
+  "reactions": [
+    {
+      "name": "Unyielding",
+      "text": "When the priest is subjected to an effect that would move it, knock it prone, or both, it can use its reaction to be neither moved nor knocked prone."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/black-earth-priest",
+  "aliases": [
+    "Priester der Schwarzen Erde"
+  ]
 }

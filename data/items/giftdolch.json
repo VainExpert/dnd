@@ -1,26 +1,26 @@
 {
   "id": "giftdolch",
   "type": "item",
-  "name": "Giftdolch",
+  "name": "Dagger of Venom",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schwarzmarkt",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Black Market",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "weapon",
-  "rarity": "selten",
+  "rarity": "rare",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": true,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -28,9 +28,21 @@
   },
   "price": {
     "amount": 1500,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d4",
+    "damage_type": "piercing",
+    "properties": [
+      "finesse",
+      "light",
+      "thrown"
+    ],
+    "range": "20/60",
+    "mastery": [
+      "Nick"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -40,17 +52,71 @@
     "max": 1,
     "recharge": "Morgen"
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_attack",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "own_weapon": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Du erhältst einen Bonus von +1 auf Angriffs- und Schadenswürfe, die du mit dieser magischen Waffe ausführst. Du kannst als Aktion ein dickflüssiges, schwarzes Gift auf der Klinge erscheinen lassen. Das Gift bleibt 1 min lang wirksam, oder bis ein Angriff mit dieser Waffe eine Kreatur trifft. Diese Kreatur muss einen SG-15 CON-Rettungswurf bestehen, oder sie erleidet 2W10 Giftschaden und ist 1 min lang vergiftet. Der Dolch kann erst im nächsten Morgengrauen wieder auf diese Weise verwendet werden.",
+  "text": "You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.\n\nYou can take a Bonus Action to magically coat the blade with poison. The poison remains for 1 minute or until an attack using this weapon hits a creature. That creature must succeed on a DC 15 Constitution saving throw or take 2d10 Poison damage and have the Poisoned condition for 1 minute. The weapon can't be used this way again until the next dawn.",
   "tags": [
-    "magisch",
-    "dolch",
-    "gift",
-    "angriff",
-    "waffe",
-    "schaden"
+    "weapon",
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "finesse",
+    "light",
+    "thrown",
+    "damage-piercing",
+    "save-con",
+    "magic",
+    "dagger",
+    "poison",
+    "attack",
+    "damage"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 248,
+  "aliases": [
+    "Giftdolch"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "consumable",
+    "finesse",
+    "light",
+    "thrown",
+    "damage-piercing",
+    "save-con"
   ]
 }

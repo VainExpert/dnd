@@ -1,6 +1,6 @@
 {
-  "name": "Bärenmenschen",
-  "size": "Mittelgroß",
+  "name": "Bearfolk",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -10,13 +10,15 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch gut",
+  "alignment": "chaotic good",
   "ac": 14,
   "hp": {
     "average": 45,
-    "formula": ""
+    "formula": "6d8 + 18"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 19,
     "dex": 14,
@@ -37,31 +39,113 @@
   },
   "traits": [
     {
-      "name": "Feiner Geruchssinn",
-      "text": "Das Bärenvolk hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf dem Geruchssinn beruhen."
+      "name": "Keen Smell",
+      "text": "The bearfolk has advantage on Wisdom (Perception) checks that rely on smell."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das Bärenvolk führt drei Angriffe aus: einen mit seiner Streitaxt, einen mit seinem Kriegshammer und einen mit seinem Biss."
+      "text": "The bearfolk makes three attacks: one with its battleaxe, one with its warhammer, and one with its bite."
     },
     {
-      "name": "Streitaxt",
+      "name": "Battleaxe",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d8 + 4) Schnittschaden oder 9 (1d10 + 4) Schnittschaden bei Zweihandgebrauch."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used two-handed.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 11 (2d6 + 4) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+4",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Warhammer",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +6 auf den Trefferwurf, Reichweite5 ft: , ein Ziel. Treffer: 8 (1d8 + 4) Bludgeoning-Schaden oder 9 (1d10 + 4) Bludgeoning-Schaden bei Zweihandgebrauch."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) bludgeoning damage, or 9 (1d10 + 4) bludgeoning damage if used two-handed.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d10+4",
+          "average": 9,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide armor",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "bonus_actions": [
+    {
+      "name": "Frenzy (1/short rest)",
+      "text": "The bearfolk triggers a berserk frenzy that lasts for 1 minute. While in frenzy, it gains resistance to bludgeoning, piercing, and slashing damage and has advantage on attack rolls. Attack rolls made against a frenzied bearfolk have advantage."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bearfolk",
+  "aliases": [
+    "Bärenmenschen"
+  ]
 }

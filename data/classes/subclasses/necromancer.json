@@ -1,0 +1,229 @@
+{
+  "id": "necromancer",
+  "type": "subclass",
+  "name": "Necromancer",
+  "original_name": "Necromancer",
+  "rules_version": "2024",
+  "source": "Arcana Unleashed",
+  "source_id": "AU",
+  "source_url": "https://dnd2024.wikidot.com/wizard:necromancer",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/wizard:necromancer",
+    "https://5e.tools/data/class/class-wizard.json"
+  ],
+  "source_page": 17,
+  "summary": "Draw strength from death and improve the undead you create or summon.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Draw strength from death and improve the undead you create or summon."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Necromancer"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Necromancy Savant"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add two Necromancy Wizard spells of level 2 or lower to your spellbook at no cost."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Necromancy Spellbook"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your spellbook grants benefits for manipulating the forces of life and death."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Grave Power"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: Undead Thralls"
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep Animate Dead prepared and use it once per long rest without spending a slot."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 10: Harvest Undead"
+    },
+    {
+      "type": "paragraph",
+      "text": "React to becoming Bloodied and draw power from your undead."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 14: Death's Master"
+    }
+  ],
+  "class": "Wizard",
+  "class_id": "magier",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "Necromancer",
+        "Necromancy Savant",
+        "Necromancy Spellbook"
+      ],
+      "feature_details": [
+        {
+          "name": "Necromancer"
+        },
+        {
+          "name": "Necromancy Savant",
+          "text": "Add two Necromancy Wizard spells of level 2 or lower to your spellbook at no cost."
+        },
+        {
+          "name": "Necromancy Spellbook",
+          "spells": [
+            "find familiar"
+          ],
+          "text": "Your spellbook grants benefits for manipulating the forces of life and death."
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "Grave Power",
+        "Undead Thralls"
+      ],
+      "feature_details": [
+        {
+          "name": "Grave Power",
+          "conditions": [
+            "exhaustion"
+          ]
+        },
+        {
+          "name": "Undead Thralls",
+          "spells": [
+            "animate dead"
+          ],
+          "text": "Keep Animate Dead prepared and use it once per long rest without spending a slot."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "features": [
+        "Harvest Undead"
+      ],
+      "feature_details": [
+        {
+          "name": "Harvest Undead",
+          "text": "React to becoming Bloodied and draw power from your undead."
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "features": [
+        "Death's Master"
+      ],
+      "feature_details": [
+        {
+          "name": "Death's Master",
+          "dice": [
+            "1d6"
+          ],
+          "saving_throw_abilities": [
+            "dex"
+          ]
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "known",
+        "level": 3,
+        "spells": [
+          "find familiar"
+        ],
+        "choices": [
+          "level=0;1;2|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 5,
+        "choices": [
+          "level=0;1;2;3|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 7,
+        "choices": [
+          "level=0;1;2;3;4|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 9,
+        "choices": [
+          "level=0;1;2;3;4;5|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 11,
+        "choices": [
+          "level=0;1;2;3;4;5;6|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 13,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 15,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "known",
+        "level": 17,
+        "choices": [
+          "level=0;1;2;3;4;5;6;7;8;9|class=Wizard|school=N"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 6,
+        "spells": [
+          "animate dead"
+        ]
+      },
+      {
+        "method": "innate",
+        "level": 6,
+        "spells": [
+          "animate dead"
+        ]
+      }
+    ]
+  }
+}

@@ -15,9 +15,10 @@
   "ac": 18,
   "hp": {
     "average": 190,
-    "formula": ""
+    "formula": "20d8 + 100"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -37,7 +38,8 @@
   ],
   "challenge": {
     "cr": "15",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 13000
   },
   "traits": [
     {
@@ -57,6 +59,40 @@
       "text": "The nabassu's weapon attacks are magical."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The nabassu uses its Soul-Stealing Gaze and makes two attacks: one with its claws and one with its bite."
+    },
+    {
+      "name": "Claws",
+      "type": "special",
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage."
+    },
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 32 (4d12 + 6) piercing damage."
+    },
+    {
+      "name": "Soul-Stealing Gaze",
+      "type": "special",
+      "text": "The nabassu targets one creature it can see within 30 feet of it. If the target can see the nabassu and isn't a construct or an undead, it must succeed on a DC 16 Charisma saving throw or reduce its hit point maximum by 13 (2d12) damage and give the nabassu an equal number of temporary hit points. This reduction lasts until the target finishes a short or long rest. The target dies if its hit point maximum is reduced to 0, and if the target is a humanoid, it immediately rises as a ghoul under the nabassu's control."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 135,
+  "ac_note": "natural armor",
+  "saving_throws": "Str +11, Dex +7",
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

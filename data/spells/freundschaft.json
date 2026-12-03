@@ -1,19 +1,64 @@
 {
   "id": "freundschaft",
-  "name": "Freundschaft",
+  "name": "Friends",
   "level": 0,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "Selbst",
-  "components": "G, M (Gesichts Make-Up)",
-  "duration": "Konzentration, bis zu 1 min",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "10 feet",
+  "components": "S, M (some makeup)",
+  "duration": "Concentration, up to 1 minute",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Bard",
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Für die Wirkungsdauer hast du Vorteil auf CHA-Würfe gegen eine Kreatur deiner Wahl, die dir nicht feindselig gesinnt ist.\nWenn der Zauber endet, begreift das Ziel, das Magie verwendet wurde, um ihre Stimmung zu beeinflussen und wird feindselig. Eine gewalttätige Kreatur könnte angreifen. Andere Kreaturen können andere Wege suchen um sich zu rächen."
+  "text": "You magically emanate a sense of friendship toward one creature you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. The target succeeds automatically if it isn't a Humanoid, if you're fighting it, or if you have cast this spell on it within the past 24 hours.\n\nThe spell ends early if the target takes damage or if you make an attack roll, deal damage, or force anyone to make a saving throw. When the spell ends, the target knows it was Charmed by you.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 277,
+  "aliases": [
+    "Freundschaft"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "charmed",
+      "operation": "apply",
+      "text": "The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [],
+  "tags": [
+    "cantrip",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-enchantment",
+    "concentration",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-charmed"
+  ]
 }

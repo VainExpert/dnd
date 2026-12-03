@@ -1,16 +1,67 @@
 {
   "id": "pfeilspalier",
-  "name": "Pfeilspalier",
+  "name": "Cordon of Arrows",
   "level": 2,
-  "school": "Verwandlungsmagie",
-  "casting_time": "1 Aktion",
-  "range": "Berührung",
-  "components": "V, G, M (Zierschnur)",
-  "duration": "8 h",
+  "school": "Transmutation",
+  "casting_time": "1 Action",
+  "range": "Touch",
+  "components": "V, S, M (four or more arrows or bolts)",
+  "duration": "8 hours",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Waldläufer"
+    "Ranger"
   ],
-  "text": "Du berührst bis zu 4 nichtmagische Pfeile oder Bolzen und steckst sie in den Boden.\nBis der Zauber endet, können sie nicht herausgezogen werden. Betritt eine Kreatur außer dir zum ersten Mal in einem Zug einen Bereich innerhalb von 9 m um die Munition oder beendet dort ihren Zug, schießt 1 Geschoss hoch.\nDas Ziel macht einen DEX-Rettungswurf; bei Fehlschlag: 2W4 Stichschaden. Danach wird die Munition zerstört.\nDer Zauber endet, wenn keine Munition mehr steckt. Beim Wirken kannst du Kreaturen festlegen, die ignoriert werden.\n\nAuf höheren Level gewirkt: pro Level +2 Munition."
+  "text": "You touch up to four nonmagical Arrows or Bolts and plant them in the ground in your space. Until the spell ends, the ammunition can't be physically uprooted, and whenever a creature other than you enters a space within 30 feet of the ammunition for the first time on a turn or ends its turn there, one piece of ammunition flies up to strike it. The creature must succeed on a Dexterity saving throw or take 2d4 Piercing damage. The piece of ammunition is then destroyed. The spell ends when none of the ammunition remains planted in the ground.\n\nWhen you cast this spell, you can designate any creatures you choose, and the spell ignores them.\n\nUsing a Higher-Level Spell Slot. The amount of ammunition that can be affected increases by two for each spell slot level above 2.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 258,
+  "aliases": [
+    "Pfeilspalier"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "dex",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "piercing",
+      "dice": "2d4",
+      "timing": "failed-save",
+      "text": "The creature must succeed on a Dexterity saving throw or take 2d4 Piercing damage.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. The amount of ammunition that can be affected increases by two for each spell slot level above 2.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-piercing",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-transmutation",
+    "saving-throw",
+    "save-dex",
+    "damage",
+    "damage-piercing",
+    "scaling"
+  ]
 }

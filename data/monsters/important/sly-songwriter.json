@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 24,
-    "formula": ""
+    "formula": "4d8 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 10,
     "dex": 14,
@@ -44,7 +46,21 @@
   "traits": [
     {
       "name": "Spellcasting",
-      "text": "The songwriter is a 3th-level spellcaster.\nIts spellcasting ability is Charisma (spell save DC\n13, +5 to hit with spell attacks). The songwriter has\nthe following bard spells prepared:\n\n* Cantrips (at will): <i>dancing lights, message, vicious mockery</i>\n\n* 1st level (4 slots): <i>charm person, comprehend languages, tasha's hideous laughter</i>\n\n* 2nd level (2 slots): <i>enhance ability, hold person, silence</i>"
+      "text": "The songwriter is a 3th-level spellcaster.\nIts spellcasting ability is Charisma (spell save DC\n13, +5 to hit with spell attacks). The songwriter has\nthe following bard spells prepared:\n\n* Cantrips (at will): <i>dancing lights, message, vicious mockery</i>\n\n* 1st level (4 slots): <i>charm person, comprehend languages, tasha's hideous laughter</i>\n\n* 2nd level (2 slots): <i>enhance ability, hold person, silence</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 13,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Cutting Words (3/Short Rest)",
@@ -55,8 +71,29 @@
     {
       "name": "Rapier",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 6 (1d8 + 2) piercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft.,\none target. Hit: 6 (1d8 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+2",
+          "average": 6,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "studded leather",
+  "saving_throws": "Dex +4, Cha +5",
+  "senses": "passive Perception 11"
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Ablegeln",
-  "size": "Mittelgroß",
+  "name": "Abjurer",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -15,9 +15,11 @@
   "ac": 12,
   "hp": {
     "average": 84,
-    "formula": ""
+    "formula": "13d8+26"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 9,
     "dex": 14,
@@ -35,24 +37,71 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Der Abjurer ist ein Zauberwirker der Stufe 13. Seine Zauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 16, +8 auf Treffer bei Zauberangriffen). Der Abjurer hat die folgenden Zauber des Zauberers vorbereitet:\n\n* Cantrips (beliebig oft): Klingenabwehr, Tanzende Lichter, Ausbessern, Botschaft, Froststrahl\n\n* 1. Stufe (4 Plätze): Alarm*, Magierrüstung, Magischer Geschoss, Schild*\n\n* 2. Stufe (3 Plätze): Arkanes Schloss*, Unsichtbarkeit\n\n* 3. Stufe (3 Plätze): Gegenzauber*, Magie bannen*, Feuerball\n\n* 4. Stufe (3 Plätze): Verbannung*, Steinhaut*\n\n* 5. Stufe (2 Plätze): Kältekegel, Kraftwand\n\n* 6. Stufe (1 Platz): Fleisch zu Stein, Kugel der Unverwundbarkeit*\n\n* 7. Stufe (1 Platz): Symbol*, Teleportation\n\n*Abwehrzauber der 1. Stufe oder höher"
+      "name": "Spellcasting",
+      "text": "The abjurer is a 13th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). The abjurer has the following wizard spells prepared:\n\n* Cantrips (at will): <i>blade ward. dancing lights, mending, message, ray of frost</i>\n\n* 1st level (4 slots): <i>alarm* , mage armor, magic missile, shield* </i>\n\n* 2nd level (3 slots): <i>arcane lock* , invisibility</i>\n\n* 3rd level (3 slots): <i>counterspell* , dispel magic* , fireball</i>\n\n* 4th level (3 slots): <i>banishment* , stoneskin* </i>\n\n* 5th level (2 slots): <i>cone of cold, wall of force</i>\n\n* 6th level (1 slot): <i>flesh to stone, globe of invulnerability* </i>\n\n* 7th level (1 slot): <i>symbol* , teleport</i>\n\n*Abjuration spell of 1st level or higher",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 16,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Arkaner Schutzschild",
-      "text": "Der Abjurer verfügt über einen magischen Schutzschild mit 30 Trefferpunkten. Immer wenn der Abjurer Schaden erleidet, nimmt der Schutzschild diesen Schaden an seiner Stelle auf. Wenn der Schutzschild auf 0 Trefferpunkte reduziert wird, erleidet der Abjurer den verbleibenden Schaden. Wenn der Abjurer einen Abjurationszauber der Stufe 1 oder höher wirkt, erhält der Schutzschild so viele Trefferpunkte zurück, wie dem doppelten Zauberstufenwert entsprechen."
+      "name": "Arcane Ward",
+      "text": "The abjurer has a magical ward that has 30 hit points. Whenever the abjurer takes damage, the ward takes the damage instead. If the ward is reduced to 0 hit points, the abjurer takes any remaining damage. When the abjurer casts an abjuration spell of 1st level or higher, the ward regains a number of hit points equal to twice the level of the spell."
     }
   ],
   "actions": [
     {
-      "name": "Langstock",
+      "name": "Quarterstaff",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 auf den Trefferwurf, Reichweite:1,5 m ., ein Ziel. Treffer: 2 (1d6-1) Bludgeoning-Schaden oder 3 (1d8-1) Bludgeoning-Schaden bei Zweihandgebrauch."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage, or 3 (1d8 - 1) bludgeoning damage if used with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6-1",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "bludgeoning",
+          "dice": "1d8-1",
+          "average": 3,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "15 with mage armor",
+  "saving_throws": "Int +8, Wis +5",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/abjurer",
+  "aliases": [
+    "Ablegeln"
+  ]
 }

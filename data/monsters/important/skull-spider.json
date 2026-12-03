@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 2,
-    "formula": ""
+    "formula": "1d4"
   },
   "speed": {
+    "walk": 20,
     "climb": 10
   },
   "abilities": {
@@ -49,8 +50,34 @@
     {
       "name": "Sting",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target.\nHit: 7 (1d4 + 5) piercing damage, and the target must succeed on a\nDC 10 Constitution saving throw or become poisoned for 1 hour."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target.\nHit: 7 (1d4 + 5) piercing damage, and the target must succeed on a\nDC 10 Constitution saving throw or become poisoned for 1 hour.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 10,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4+5",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 14"
 }

@@ -3,16 +3,16 @@
   "type": "item",
   "name": "Horn",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Juwelier",
-    "Feine Künste",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Jeweler",
+    "Fine Arts",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 3,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -41,13 +41,37 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Ein einfaches Horn. Nutzen: Eine Melodie spielen (SG 10) oder ein Lied improvisieren (SG 15).",
+  "text": "- Ability: Charisma\n- Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",
   "tags": [
-    "abenteuer",
-    "instrument",
-    "nützlich",
-    "musik",
-    "soziales",
-    "ablenkung"
+    "adventuring-gear",
+    "adventuring",
+    "Instrument",
+    "utility",
+    "Music",
+    "Social",
+    "Deflection"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 221,
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Play a known tune",
+      "ability": "cha",
+      "dc": 10,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "label": "improvise a song",
+      "ability": "cha",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

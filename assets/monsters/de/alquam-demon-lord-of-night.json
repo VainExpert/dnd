@@ -1,6 +1,6 @@
 {
-  "name": "Alquam, Herrscher der Nacht",
-  "size": "Riesig",
+  "name": "Alquam, Demon Lord Of Night",
+  "size": "Huge",
   "type": {
     "type": "fiend",
     "tags": [
@@ -10,13 +10,14 @@
       "tome-of-beasts"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 20,
   "hp": {
     "average": 350,
-    "formula": ""
+    "formula": "28d12 + 168"
   },
   "speed": {
+    "walk": 20,
     "fly": 100
   },
   "abilities": {
@@ -34,7 +35,7 @@
   },
   "languages": [
     "all",
-    "telepathy 36 m."
+    "telepathy 120 ft."
   ],
   "challenge": {
     "cr": "21",
@@ -43,59 +44,93 @@
   },
   "traits": [
     {
-      "name": "Aus der Dunkelheit geboren",
-      "text": "Alquam kann in jedem Zug, solange es sich in schwachem Licht oder Dunkelheit befindet, die Aktion „Verstecken“ als Bonusaktion ausführen, selbst wenn es beobachtet wird."
+      "name": "Born of Darkness",
+      "text": "Alquam can take the Hide action as a bonus action on each turn while it is in dim light or darkness, even if it is being observed."
     },
     {
-      "name": "Angeborene Zauberfähigkeit",
-      "text": "Alquams angeborene Zauberfähigkeit ist Charisma (Rettungswurf DC 18). Es kann die folgenden Zauber von Natur aus ohne materielle Komponenten wirken.\n\nBeliebig oft: Dunkelheit, Stille\n\nJe 3/Tag: Furcht, Unsichtbarkeit, Teleportation\n\n1/Tag: Kreis des Todes"
+      "name": "Innate Spellcasting",
+      "text": "Alquam's innate spellcasting ability is Charisma (save DC 18). It can innately cast the following spells without material components.\n\nAt will: darkness, silence\n\n3/day each: fear, invisibility, teleport\n\n1/day: circle of death"
     },
     {
-      "name": "Scharfe Sinne",
-      "text": "Alquam hat einen Vorteil bei Weisheitsproben (Wahrnehmung), die auf dem Sehen beruhen."
+      "name": "Keen Senses",
+      "text": "Alquam has advantage on Wisdom (Perception) checks that rely on sight."
     },
     {
-      "name": "Legendärer Widerstand (3/Tag)",
-      "text": "Wenn Alquam einen Rettungswurf verfehlt, kann es sich entscheiden, ihn stattdessen zu bestehen."
+      "name": "Legendary Resistance (3/day)",
+      "text": "If Alquam fails a saving throw, it can choose to succeed instead."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Alquam hat einen Vorteil bei Rettungswürfen gegen Zauber und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "Alquam has advantage on saving throws against spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Alquams Waffenangriffe sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "Alquam's weapon attacks are magical."
     },
     {
-      "name": "Alquams Versteck",
-      "text": "Bei einer Initiativzahl von 20 (bei Gleichstand verliert Alquam) führt Alquam eine „Lair“-Aktion aus, um einen der folgenden Effekte zu bewirken; Alquam kann denselben Effekt nicht in zwei aufeinanderfolgenden Runden anwenden:\n\n- Alquam löscht alle Lichtquellen innerhalb der Höhle. Zauber, die Licht erzeugen, werden gebannt, gewöhnliche Lichtquellen erlöschen und magische Lichtquellen werden unterdrückt. Selbst von Artefakten erzeugtes Licht wird auf schwaches Licht mit der Hälfte seines normalen Leuchtbereichs reduziert. Dies hält bis zur Initiative 50 cm der folgenden Runde an.\n\n- Spukhafte, wahnsinnig machende Musik dringt von einem Punkt aus, den Alquam sehen kann. Kreaturen innerhalb50 feetvon  vom Ursprungsort, die die Musik hören können, müssen einenDC 15  Weisheits-Rettungswurf durchführen. Diejenigen, die scheitern, werden verzaubert, handlungsunfähig und ihre Geschwindigkeit wird auf 0 reduziert, bis sie Schaden erleiden oder bis zur Initiativzahl 50 cm der folgenden Runde.\n\n- Schwarze Ranken winden sich um bis zu drei Kreaturen, die 100 feetAlquam innerhalb von sehen kann. Die Kreaturen müssen einenDC 15  Stärke-Rettungswurf bestehen oder werden bis zur Initiativzahl 50 cm der folgenden Runde festgehalten."
+      "name": "Alquam's Lair",
+      "text": "On initiative count 20 (losing initiative ties), Alquam takes a lair action to cause one of the following effects; Alquam can't use the same effect two rounds in a row:\n\n- Alquam snuffs all light sources within the lair. Spells that create light are dispelled, mundane light sources are extinguished, and magical light sources are suppressed. Even light created by artifacts is reduced to dim light with half its normal radius of illumination. This lasts until initiative count 20 on the following round.\n\n- Haunting, maddening music emanates from a point Alquam can see. Creatures within 50 feet of the origin that can hear the music must make a DC 15 Wisdom saving throw. Those that fail are charmed, incapacitated, and have their speed reduced to 0 until they take damage or until initiative count 20 on the following round.\n\n- Black tendrils writhe around up to three creatures Alquam can see within 100 feet. The creatures must succeed on a DC 15 Strength saving throw or be restrained until initiative count 20 on the following round."
     },
     {
-      "name": "Regionale Auswirkungen",
-      "text": "Die Region, in der sich Alquams Versteck befindet, ist durch die Magie des Dämonenlords verzerrt, was einen oder mehrere der folgenden Effekte hervorruft:\n\n- Im Umkreis1 milevon  des Verstecks leuchten alle Lichtquellen mit Ausnahme von Artefakten nur bis zur Hälfte ihres üblichen Radius.\n\n- Eulen und andere nachtaktive Tiere geraten im Umkreis5 milesvon  des Verstecks in Raserei und werden feindselig; sie greifen Eindringlinge einzeln und in Schwärmen an.\n\n- Innerhalb eines Umkreises1 milevon  um das Versteck kann Alquam seine Sinne in jeden Bereich mit schwachem Licht oder Dunkelheit ausdehnen, als würde er Hellsehen einsetzen.\n\nWenn Alquam stirbt, normalisieren sich die Bedingungen in der Umgebung des Verstecks im Laufe von1d10  Tagen wieder."
+      "name": "Regional Effects",
+      "text": "The region containing Alquam's lair is warped by the demon lord's magic, which creates one or more of the following effects:\n\n- Within 1 mile of the lair all light sources except artifacts shed light to only half the usual radius.\n\n- Owls and other nocturnal beasts become enraged and hostile within 5 miles of the lair, attacking intruders individually and in swarms.\n\n- Within 1 mile of the lair, Alquam can cast his senses into any area of dim light or darkness as if using clairvoyance.\n\nIf Alquam dies, conditions in the area surrounding the lair return to normal over the course of 1d10 days."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Alquam führt einen Bissangriff, einen Flügelangriff und einen Krallenangriff aus."
+      "text": "Alquam makes one bite attack, one wing attack, and one talons attack."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 26 (4d10 + 4) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 26 (4d10 + 4) piercing damage."
     },
     {
-      "name": "Flügel",
+      "name": "Wing",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf den Trefferwurf, Reichweite15 ft: , ein Ziel. Treffer: 17 (3d8 + 4) Bludgeoning-Schaden; das Ziel muss einenDC 17Stärke-Rettungswurf bestehen oder wird zu Boden geworfen."
+      "text": "Melee Weapon Attack: +11 to hit, reach 15 ft., one target. Hit: 17 (3d8 + 4) bludgeoning damage and the target must succeed on a DC 17 Strength saving throw or be knocked prone."
     },
     {
-      "name": "Absätze",
+      "name": "Talons",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer: 14 (3d6 + 4) Schnittschaden; das Ziel wird festgehalten und bewegungsunfähig gemacht (Befreiung:DC 17 ). Alquam kann jeweils eine Kreatur festhalten, wenn diese am Boden ist, oder zwei, wenn sie fliegt. Krallen, die eine Kreatur festhalten, können keine andere Kreatur angreifen."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 14 (3d6 + 4) slashing damage and the target is grappled and restrained (escape DC 17). Alquam can grapple one creature at a time if it is on the ground or two if it is flying. Talons grappling a creature can't attack any other creature."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +11, Con +13, Wis +12",
+  "senses": "truesight 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "cold, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "fire, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Alquam can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. Alquam regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Attack",
+      "text": "Alquam makes one attack."
+    },
+    {
+      "name": "Move",
+      "text": "Alquam flies half its speed without provoking opportunity attacks."
+    },
+    {
+      "name": "Shroud (2 actions)",
+      "text": "Alquam radiates magical darkness in a 30.foot radius. The darkness lasts until the start of Alquam's next turn."
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alquam-demon-lord-of-night",
+  "aliases": [
+    "Alquam, Herrscher der Nacht"
+  ]
 }

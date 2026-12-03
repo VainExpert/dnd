@@ -1,6 +1,6 @@
 {
-  "name": "Fusion",
-  "size": "Gigantisch",
+  "name": "Amalgamation",
+  "size": "Gargantuan",
   "type": {
     "type": "construct",
     "tags": [
@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 435,
-    "formula": ""
+    "formula": "30d20 + 120"
   },
   "speed": {
+    "walk": 10,
     "fly": 50
   },
   "abilities": {
@@ -36,51 +37,63 @@
   ],
   "challenge": {
     "cr": "14",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 11500
   },
   "traits": [
     {
-      "name": "Unveränderliche Form",
-      "text": "Das Amalgam ist immun gegen alle Zauber und Effekte,\ndie seine Gestalt verändern würden."
+      "name": "Immutable Form",
+      "text": "The amalgamation is immune to any spell or effect\nthat would alter its form."
     },
     {
-      "name": "Verwendungszweck",
-      "text": "Die Fusion kann jeden beliebigen Gegenstand verwenden, der sich in\nihrem Bestand befindet. Gegenstände mit begrenzter Verwendungsanzahl, wie Tränke, Schriftrollen oder Zauberstäbe, werden\nwie gewohnt verbraucht."
+      "name": "Item Use",
+      "text": "The amalgamation can use any of the items contained within\nits bulk. Items with limited uses, such as potions, scrolls, or wands, are\nexpended normally."
     },
     {
-      "name": "Magieresistenz",
-      "text": "Die Verschmelzung bietet einen Vorteil bei\nRettungswürfen gegen Zaubersprüche und andere magische Effekte."
+      "name": "Magic Resistance",
+      "text": "The amalgamation has advantage on saving\nthrows against spells and other magical effects."
     },
     {
-      "name": "Magische Waffen",
-      "text": "Die Waffenangriffe des Amalgams sind magischer Natur."
+      "name": "Magic Weapons",
+      "text": "The amalgamation’s weapon attacks are magical."
     },
     {
-      "name": "Schwarmangriff",
-      "text": "Das Amalgam kann den Platz einer anderen Kreatur einnehmen\nund umgekehrt; dabei fügt es der Kreatur mit den fliegenden Waffen und Gegenständen,\naus denen es besteht, Schaden zu. Jede Kreatur, die ihren Zug auf demselben Feld beginnt\nwie das Amalgam, muss einenDC 18Geschicklichkeits-Rettungswurf bestehen oder\n21 (6d6) Schnittschaden erleiden."
+      "name": "Swarm Attack",
+      "text": "The amalgamation can occupy another creature’s space\nand vice versa, damaging the creature with the flying weapons and objects\ncomposing its bulk. Any creature that starts their turn in the same space\nas the amalgamation must succeed on a DC 18 Dexterity saving throw or\ntake 21 (6d6) slashing damage."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Das Amalgam führt vier Nahkampfangriffe aus."
+      "text": "The amalgamation makes four melee attacks."
     },
     {
-      "name": "Schwert",
+      "name": "Sword",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite10 ft: , ein Ziel. Treffer:\n17 (2d10 + 6) Schnittschaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit:\n17 (2d10 + 6) slashing damage."
     },
     {
-      "name": "Frau",
+      "name": "Mace",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 zum Treffen, Reichweite:3 m ., ein Ziel. Treffer: 15\n(2d8 + 6) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 15\n(2d8 + 6) bludgeoning damage."
     },
     {
-      "name": "Friede sei mit euch",
+      "name": "Slam",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +11 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 19\n(3d8 + 6) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +11 to hit, reach 5 ft., one target. Hit: 19\n(3d8 + 6) bludgeoning damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "damage_immunities": [
+    "\"fire, poison, psychic; bludgeoning,"
+  ],
+  "condition_immunities": [
+    "\"charmed, exhaustion, frightened,"
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/amalgamation",
+  "aliases": [
+    "Fusion"
+  ]
 }

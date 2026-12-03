@@ -14,9 +14,11 @@
   "ac": 17,
   "hp": {
     "average": 33,
-    "formula": ""
+    "formula": "6d8 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 17,
     "dex": 7,
@@ -44,6 +46,31 @@
       "text": "The hammerer deals double damage to objects and structures."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The hammerer makes two attacks: one with its claw and one with its hammer."
+    },
+    {
+      "name": "Claw",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage."
+    },
+    {
+      "name": "Hammer",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 188,
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 7",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ]
 }

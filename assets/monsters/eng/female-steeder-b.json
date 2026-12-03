@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 30,
-    "formula": ""
+    "formula": "4d10 + 8"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -49,6 +50,20 @@
       "text": "The distance of the steeder's long jumps is tripled; every foot of its walking speed that it spends on the jump allows it to move 3 feet."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Bite",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 9 (2d8) poison damage."
+    },
+    {
+      "name": "Sticky Leg",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one Medium or smaller creature. Hit: The target is stuck to the steeder's leg and is grappled until it escapes (escape DC 12). The steeder can have only one creature grappled at a time."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 238,
+  "ac_note": "natural armor",
+  "senses": "darkvision 120 ft., passive Perception 14"
 }

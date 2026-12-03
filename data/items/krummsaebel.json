@@ -1,21 +1,21 @@
 {
   "id": "krummsaebel",
   "type": "item",
-  "name": "Krummsäbel",
+  "name": "Scimitar",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "weapon",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hand",
   "stackable": true,
   "weight": {
     "value": 1.5,
@@ -23,9 +23,19 @@
   },
   "price": {
     "amount": 25,
-    "currency": "GM"
+    "currency": "gp"
   },
-  "weapon": null,
+  "weapon": {
+    "damage_dice": "1d6",
+    "damage_type": "slashing",
+    "properties": [
+      "finesse",
+      "light"
+    ],
+    "mastery": [
+      "Nick"
+    ]
+  },
   "armor": null,
   "charges": {
     "max": null,
@@ -41,14 +51,31 @@
   "effects": [],
   "text": "",
   "tags": [
-    "abenteuer",
-    "waffe",
-    "kampf",
-    "hieb",
-    "krieg",
-    "nahkampf",
+    "weapon",
+    "equippable",
+    "slot-hand",
     "finesse",
-    "leicht",
-    "kerben"
+    "light",
+    "damage-slashing",
+    "adventuring",
+    "combat",
+    "slashing",
+    "martial",
+    "melee",
+    "Finesse",
+    "Notches"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 215,
+  "aliases": [
+    "Krummsäbel"
+  ],
+  "hands_required": 1,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-hand",
+    "finesse",
+    "damage-slashing"
   ]
 }

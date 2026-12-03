@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 3,
-    "formula": ""
+    "formula": "1d6"
   },
   "speed": {
+    "walk": 20,
     "climb": 20,
     "fly": 30
   },
@@ -39,14 +40,28 @@
     {
       "name": "Pack Tactics",
       "text": "The flying monkey has advantage on an attack roll against a creature if at least one of the monkey's allies is within 5 feet of the creature and the ally isn't incapacitated."
+    },
+    {
+      "name": "Familiar",
+      "text": "With the DM's permission, the find familiar spell can summon a flying monkey."
     }
   ],
   "actions": [
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +l to hit, reach 5 ft., one target. Hit: 1 (1d4 -1) piercing damage."
+      "text": "Melee Weapon Attack: +l to hit, reach 5 ft., one target. Hit: 1 (1d4 -1) piercing damage.",
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4-1",
+          "average": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "passive Perception 11"
 }

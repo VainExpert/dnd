@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 93,
-    "formula": ""
+    "formula": "17d8 + 17"
   },
   "speed": {
+    "walk": 40,
     "fly": 60
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
@@ -69,5 +71,19 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9\n(2d4 + 4) slashing damage."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft. passive Perception 18",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, poisoned"
+  ],
+  "reactions": [
+    {
+      "name": "Soul Capture",
+      "text": "As a reaction, when a creature within 60 feet of the\nlantern goat that it can see dies, the lantern goat can draw the soul of that\ncreature into the lantern around its neck unless the creature succeeds on\na DC 15 Wisdom saving throw. On a failure, the creature’s soul is drawn\ninto the lantern, where it will be digested over the next 1 hour by the\nlantern goat. Once the hour has elapsed, the creature dies and can only\nbe returned to life by a resurrection, true resurrection, or wish spell. The\nlantern can only be removed from the lantern goat or be destroyed — thus\nreleasing the trapped soul — if the lantern goat is slain."
+    }
+  ]
 }

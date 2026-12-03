@@ -14,9 +14,11 @@
   "ac": 15,
   "hp": {
     "average": 38,
-    "formula": ""
+    "formula": "7d8 + 7"
   },
-  "speed": {},
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 18,
     "dex": 7,
@@ -40,6 +42,31 @@
       "text": "Once per turn, a creature that attacks the screamer can target the duergar trapped in it. The attacker has disadvantage on the attack roll. On a hit, the attack deals an extra 11 (2d10) damage to the screamer, and the screamer can respond by using its Multiattack with its reaction."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The screamer makes one drill attack and uses its Sonic Scream."
+    },
+    {
+      "name": "Drill",
+      "type": "special",
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) piercing damage."
+    },
+    {
+      "name": "Sonic Scream",
+      "type": "special",
+      "text": "The screamer emits destructive energy in a 15-foot cube. Each creature in that area must succeed on a DC 11 Strength saving throw or take 7 (2d6) thunder damage and be knocked prone."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 190,
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 7",
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+  ]
 }

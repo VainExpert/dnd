@@ -1,17 +1,17 @@
 {
   "id": "navigationswerkzeuge",
   "type": "item",
-  "name": "Navigationswerkzeuge",
+  "name": "Navigator's Tools",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Werkzeugladen",
-    "Juwelier"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Tool Shop",
+    "Jeweler"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 25,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,12 +40,39 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeug-Set zur Navigation (Sterne/See). Nutzen: Kann eine Route planen (SG 10) oder die Position über Sterne bestimmen (SG 15).",
+  "text": "- Ability: Wisdom\n- Utilize: Plot a course (DC 10), or determine position by stargazing (DC 15)",
   "tags": [
-    "navigation",
-    "handwerk",
-    "werkzeug",
-    "nützlich",
-    "reise"
+    "adventuring-gear",
+    "Navigation",
+    "Handicraft",
+    "tool",
+    "utility",
+    "Travel"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Navigationswerkzeuge"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Plot a course",
+      "ability": "wis",
+      "dc": 10,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "label": "determine position by stargazing",
+      "ability": "wis",
+      "dc": 15,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

@@ -14,9 +14,10 @@
   "ac": 17,
   "hp": {
     "average": 115,
-    "formula": ""
+    "formula": "1d10 + 60"
   },
   "speed": {
+    "walk": 40,
     "climb": 20
   },
   "abilities": {
@@ -45,7 +46,15 @@
     },
     {
       "name": "Quills",
-      "text": "A creature takes 4 (1d8) piercing damage at the start of its turn while it is grappling a savager."
+      "text": "A creature takes 4 (1d8) piercing damage at the start of its turn while it is grappling a savager.",
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8",
+          "average": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -57,13 +66,58 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 19 (2d12 + 6) piercing damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 19 (2d12 + 6) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d12+6",
+          "average": 19,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 38 (5d12 + 6) slashing damage."
+      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 38 (5d12 + 6) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 9,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "5d12+6",
+          "average": 38,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +5, Con +9",
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "condition_immunities": [
+    "charmed, frightened"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ]
 }

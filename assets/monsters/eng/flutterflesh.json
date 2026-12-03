@@ -14,9 +14,10 @@
   "ac": 16,
   "hp": {
     "average": 187,
-    "formula": ""
+    "formula": "22d10 + 66"
   },
   "speed": {
+    "walk": 10,
     "fly": 60
   },
   "abilities": {
@@ -81,5 +82,20 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage. On a critical hit, the target takes an additional 27 (5d10) slashing damage and must make a DC 12 Constitution saving throw. On a failure, the flutterflesh lops off and absorbs one of the target's limbs (chosen randomly) and heals hit points equal to the additional slashing damage it inflicted."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +4, Dex +8",
+  "senses": "darkvision 240 ft., passive Perception 15",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, paralyzed, exhaustion, poison, stunned, unconscious"
+  ],
+  "damage_resistances": [
+    "cold, lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damage_vulnerabilities": [
+    "radiant"
+  ]
 }

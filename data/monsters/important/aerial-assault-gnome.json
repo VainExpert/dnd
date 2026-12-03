@@ -1,6 +1,6 @@
 {
-  "name": "Luftangriff-Gnom",
-  "size": "Klein",
+  "name": "Aerial Assault Gnome",
+  "size": "Small",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,14 @@
       "gnome"
     ]
   },
-  "alignment": "chaotisch neutral",
+  "alignment": "chaotic neutral",
   "ac": 18,
   "hp": {
     "average": 44,
-    "formula": ""
+    "formula": "8d6 + 16"
   },
   "speed": {
+    "walk": 20,
     "fly": 60
   },
   "abilities": {
@@ -40,43 +41,125 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
-      "name": "Agiler Flug",
-      "text": "Der Gnom kann mit seinen Mechaflügeln an Ort und Stelle schweben und Haarnadelkurven fliegen, was ihm während des Fluges einen RK-Bonus von +2 gewährt."
+      "name": "Agile Flight",
+      "text": "The gnome may use his mechawings to hover in place and may make hairpin turns, granting him an AC bonus of +2 while flying."
     },
     {
-      "name": "Gnomenlist",
-      "text": "Der Luftangriffsgnom hat einen Vorteil bei allen Zaubern und magischen Effekten, die einen Rettungswurf auf Intelligenz, Weisheit oder Charisma erfordern."
+      "name": "Gnome Cunning",
+      "text": "The aerial assault gnome has advantage on all spells and magical effects that require an Intelligence, Wisdom, or Charisma saving throw."
     },
     {
-      "name": "Gepanzerter Fluganzug",
-      "text": "Der Luftangriffsgnom trägt einen futuristischen Anzug aus leichter, aber extrem widerstandsfähiger mechanisierter Rüstung, der Komfort und Schutz bietet."
+      "name": "Armored Flight Suit",
+      "text": "The aerial assault gnome wears a futuristic suit of lightweight, yet extremely strong, mechanized armor that provides comfort and protection."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Der Luftangriffs-Gnom kann zwei Angriffe ausführen: einen mit seinem Zahnradwerfer und einen mit „Letzter Ausweg“."
+      "text": "The aerial assault gnome can make two attacks: one with his cog thrower and one with Last Resort."
     },
     {
-      "name": "Zahnradwerfer",
+      "name": "Cog Thrower",
       "type": "special",
-      "text": "Fernkampfangriff: +8 auf Treffer, Reichweite80/320  Fuß, ein Ziel. Treffer: 10 (3d6) Schnittschaden. Ein Strom messerscharfer Zahnräder schießt aus der hohlen Metallkeule des Gnoms."
+      "text": "Ranged Weapon Attack: +8 to hit, range 80/320 ft., one target. Hit: 10 (3d6) slashing damage. A stream of razor-sharp cogs is propelled from the gnome’s hollow metallic club.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "3d6",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Letzter Ausweg",
+      "name": "Last Resort",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +4 zum Treffen, Reichweite 5 ft0, ein Ziel.\nTreffer: 3 (1d6) Bludgeoning-Schaden. Der Gnom peitscht seinen Gegner mit den noch glühenden Metallrohren seines Zahnradwerfers."
+      "text": "Melee Weapon Attack: +4 to hit, range 5 ft., one target.\nHit: 3 (1d6) bludgeoning damage. The gnome whips his enemy with the still hot metal barrels of his cog thrower.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d6",
+          "average": 3,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Bombardierungsflug (3/Tag)",
+      "name": "Strafing Run (3/day)",
       "type": "special",
-      "text": "Fernkampfangriff: +8 zum Treffer, Reichweite120/400  Fuß, ein Ziel. Treffer: ein Punkt, den der Gnom sehen kann. Von diesem Punkt geht eine Feuerstrahl aus. Alle Kreaturen im Umkreis von 20 Fuß um das Ziel müssen einenDC 16  Geschicklichkeits-Rettungswurf bestehen; bei einem misslungenen Rettungswurf erleiden sie 28 (8d6) Feuerschaden,\nbei einem erfolgreichen Rettungswurf nur die Hälfte des Schadens."
+      "text": "Ranged Weapon Attack: +8 to hit, range 120/400 ft., one target. Hit: a point the gnome can see. A blast of fire emanates from the target point. Any creatures in a 20-foot radius of the target must succeed on a DC 16 Dexterity saving throw, taking 28 (8d6) fire damage\non a failed save, or half as much damage on a successful one.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 16,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "fire",
+          "dice": "8d6",
+          "average": 28,
+          "timing": "failed-save",
+          "on_success": "half",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "armored flight suit",
+  "senses": "darkvision 60 ft., tremorsense 120 ft., passive Perception 12",
+  "reactions": [
+    {
+      "name": "Point Defense",
+      "text": "Any creature moving within 20 feet of the aerial assault gnome is blasted by his point defense cannons for 7 (3d4) piercing damage.",
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "3d4",
+          "average": 7,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aerial-assault-gnome",
+  "aliases": [
+    "Luftangriff-Gnom"
+  ]
 }

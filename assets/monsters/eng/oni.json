@@ -1,22 +1,31 @@
 {
   "name": "Oni",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 232,
   "size": "Large",
   "type": {
-    "type": "giant",
+    "type": "fiend",
     "tags": [
       "large",
-      "giant",
+      "fiend",
       "cr7",
       "monster-manual"
     ]
   },
   "alignment": "lawful evil",
-  "ac": 16,
+  "ac": 17,
+  "initiative": {
+    "bonus": 0,
+    "score": 10
+  },
   "hp": {
-    "average": 110,
-    "formula": ""
+    "average": 119,
+    "formula": "14d10 + 42"
   },
   "speed": {
+    "walk": 30,
     "fly": 30
   },
   "abilities": {
@@ -36,45 +45,61 @@
     "Common",
     "Giant"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "7",
+    "xp": 2900,
     "proficiency_bonus": 3
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The oni's innate spellcasting ability is Charisma (spell save DC 13). The oni can innately cast the following spells, requiring no material components:\n\n* At will: <i>darkness, invisibility</i>\n\n* 1/day each: <i>charm person, cone of cold, gaseous form, sleep</i>"
-    },
-    {
-      "name": "Magic Weapons",
-      "text": "The oni's weapon attacks are magical."
-    },
-    {
       "name": "Regeneration",
-      "text": "The oni regains 10 hit points at the start of its turn if it has at least 1 hit point."
+      "text": "The oni regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The oni makes two attacks, either with its claws or its glaive."
+      "text": "The oni makes two Claw or Nightmare Ray attacks. It can replace one attack with a use of Spellcasting."
     },
     {
-      "name": "Claw (Oni Form Only)",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 10 (1d12 + 4) Slashing damage plus 9 (2d8) Necrotic damage."
     },
     {
-      "name": "Glaive",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) slashing damage, or 9 (1d10 + 4) slashing damage in Small or Medium form."
+      "name": "Nightmare Ray",
+      "text": "Ranged Attack Roll: +5, range 60 ft. Hit: 9 (2d6 + 2) Psychic damage, and the target has the Frightened condition until the start of the oni's next turn."
     },
     {
-      "name": "Change Shape",
-      "type": "special",
-      "text": "The oni magically polymorphs into a Small or Medium humanoid, into a Large giant, or back into its true form. Other than its size, its statistics are the same in each form. The only equipment that is transformed is its glaive, which shrinks so that it can be wielded in humanoid form. If the oni dies, it reverts to its true form, and its glaive reverts to its normal size."
+      "name": "Shape-Shift",
+      "text": "The oni shape-shifts into a Small or Medium Humanoid or a Large Giant, or it returns to its true form. Other than its size, its game statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed."
+    },
+    {
+      "name": "Spellcasting",
+      "text": "The oni casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):\n\n1/Day Each: Charm Person (level 2 version), Darkness, Gaseous Form, Sleep"
     }
   ],
-  "source": "creature"
+  "speed_note": "Fly 30 ft. (hover)",
+  "saving_throws": {
+    "dex": 3,
+    "con": 6,
+    "wis": 4,
+    "cha": 5
+  },
+  "damage_resistances": [
+    "cold"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Invisibility",
+      "text": "The oni casts Invisibility on itself, requiring no spell components and using the same spellcasting ability as Spellcasting."
+    }
+  ],
+  "habitat": [
+    "Forest",
+    "Urban"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

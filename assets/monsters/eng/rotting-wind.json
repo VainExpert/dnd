@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 82,
-    "formula": ""
+    "formula": "11d10 + 22"
   },
   "speed": {
+    "walk": 0,
     "fly": 60
   },
   "abilities": {
@@ -57,5 +58,16 @@
       "text": "Melee Weapon Attack: +8 to hit, reach 0 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage plus 14 (4d6) necrotic damage. If the target is a creature, it must succeed on a DC 15 Constitution saving throw or be cursed with tomb rot. The cursed target can't regain hit points, and its hit point maximum decreases by 10 (3d6) for every 24 hours that elapse. If the curse reduces the target's hit point maximum to 0, the target dies and its body turns to dust. The curse lasts until removed by the remove curse spell or comparable magic."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 60 ft. (blind beyond this), passive Perception 10",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, grappled, frightened, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "0 ft., fly 60 ft. (hover)"
 }

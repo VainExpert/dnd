@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 85,
-    "formula": ""
+    "formula": "9d8 + 45"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 16,
@@ -38,12 +40,29 @@
   ],
   "challenge": {
     "cr": "8",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 3900
   },
   "traits": [
     {
       "name": "Death Throes",
-      "text": "When the lich shade drops to 0 hit points, it explodes in\na cloud of dust in a 10-foot radius. Creatures within this area must make\na DC 16 Constitution saving throw. On a failed saving throw, the creature\ntakes 22 (4d10) necrotic damage, and the creature’s maximum hit points\nare reduced by the same amount. If a creature’s maximum hit points are\nreduced to 0, it dies. Magic such as greater restoration is necessary to cure\nthis effect. On a successful saving throw, the creature takes half damage\nand is poisoned for 1 minute, but its maximum hit points are unaffected.\nMagic Resistance. The lich shade has advantage on saving throws\nagainst spells and other magical effects."
+      "text": "When the lich shade drops to 0 hit points, it explodes in\na cloud of dust in a 10-foot radius. Creatures within this area must make\na DC 16 Constitution saving throw. On a failed saving throw, the creature\ntakes 22 (4d10) necrotic damage, and the creature’s maximum hit points\nare reduced by the same amount. If a creature’s maximum hit points are\nreduced to 0, it dies. Magic such as greater restoration is necessary to cure\nthis effect. On a successful saving throw, the creature takes half damage\nand is poisoned for 1 minute, but its maximum hit points are unaffected.\nMagic Resistance. The lich shade has advantage on saving throws\nagainst spells and other magical effects.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 16,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "necrotic",
+          "dice": "4d10",
+          "average": 22,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Magic Weapon",
@@ -59,8 +78,58 @@
     {
       "name": "Claw",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12\n(2d8 + 3) slashing damage plus 11 (2d10) cold damage."
+      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12\n(2d8 + 3) slashing damage plus 11 (2d10) cold damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d8+3",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "cold",
+          "dice": "2d10",
+          "average": 11,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "damage_immunities": [
+    "necrotic"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, paralyzed, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, lightning, poison; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "reactions": [
+    {
+      "name": "Spell Leech",
+      "text": "When a creature the lich shade can see within 30 feet of it\ncasts a spell of 1st level or higher, the lich shade can counter the spell, as\nif the lich shade had cast counterspell. If the lich shade attempts to leech a\nspell of 4th level or higher, it must make an Intelligence ability check. The\nDC for this check is 10 + the spell’s level.\n\nIf the spell leech is successful, the lich shade absorbs the magical\nenergy and can use it only on its next turn in one of the following ways:\n\n* ***Cast.*** The lich shade can cast the spell as an action on its turn, using the\noriginal caster’s spell save DC and spell attack modifier.\n* ***Eldritch Bolt.*** The lich shade chooses one creature it can see within 60\nfeet of it as an action. That creature must make a DC 16 Dexterity saving\nthrow, taking 22 (4d10) force damage on a failed saving throw, or half as\nmuch damage on a successful one.\n* ***Heal.*** The lich shade uses an action to regain 22 (4d10) hit points, up to\nits maximum hit points.\n\nIf the lich shade does not use the absorbed magic, it fades at the end of\nits next turn.",
+      "damage": [
+        {
+          "type": "force",
+          "dice": "4d10",
+          "average": 22,
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ]
 }

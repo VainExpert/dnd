@@ -1,0 +1,118 @@
+{
+  "id": "tauren",
+  "type": "race",
+  "name": "Tauren",
+  "original_name": "Tauren",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://dnd2024.wikidot.com/species:tauren",
+  "source_urls": [
+    "https://dnd2024.wikidot.com/species:tauren",
+    "https://5e.tools/data/races.json"
+  ],
+  "source_page": 88,
+  "category": "Species",
+  "group": "Warcraft",
+  "summary": "Use powerful horns to charge and reposition enemies, with a choice among three Tauren lineages.",
+  "size": [
+    "Medium"
+  ],
+  "creature_type": "Humanoid",
+  "speed": {
+    "walk": 30
+  },
+  "senses": [],
+  "traits": [
+    {
+      "name": "Horns",
+      "text": "Your horns can be used for unarmed attacks.",
+      "dice": [
+        "1d6"
+      ]
+    },
+    {
+      "name": "Goring Rush",
+      "text": "Follow rapid movement with a horn attack."
+    },
+    {
+      "name": "Hammering Horns",
+      "text": "Use your horns to push an opponent."
+    },
+    {
+      "name": "Tauren Lineage",
+      "text": "Choose Highmountain, Mulgore, or Taunka heritage.",
+      "conditions": [
+        "prone",
+        "stunned"
+      ],
+      "saving_throw_abilities": [
+        "con",
+        "str"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Use powerful horns to charge and reposition enemies, with a choice among three Tauren lineages."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Horns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your horns can be used for unarmed attacks."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Goring Rush"
+    },
+    {
+      "type": "paragraph",
+      "text": "Follow rapid movement with a horn attack."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Hammering Horns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use your horns to push an opponent."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Tauren Lineage"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose Highmountain, Mulgore, or Taunka heritage."
+    }
+  ],
+  "choice_sets": [
+    {
+      "id": "lineage",
+      "type": "lineage",
+      "choose": 1,
+      "options": [
+        {
+          "name": "Highmountain Lineage"
+        },
+        {
+          "name": "Mulgore Lineage"
+        },
+        {
+          "name": "Taunka Lineage",
+          "damage_resistances": [
+            "cold"
+          ]
+        }
+      ]
+    }
+  ]
+}

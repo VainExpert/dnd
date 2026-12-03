@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 54,
-    "formula": ""
+    "formula": "12d6 + 12"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 12,
     "dex": 18,
@@ -78,5 +80,22 @@
       "text": "Ink devils can flick ink from their fingertips at a single target within 15 feet of the devil. The target must succeed on a Dexterity saving throw (DC 13), or the affected creature gains a devil's mark: a black, red, or purple tattoo in the shape of an archduke's personal seal (most often Mammon or Totivillus but sometimes Arbeyach, Asmodeus, Beelzebub, Dispater, or others). All devils have advantage on spell attacks made against the devil-marked creature, and the creature has disadvantage on saving throws made against spells and abilities used by devils. The mark can be removed only by a remove curse spell or comparable magic. In addition, the mark detects as faintly evil and often shifts its position on the body. Paladins, witchfinders, and some clerics may consider such a mark proof that a creature has made a pact with a devil."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +6",
+  "senses": "darkvision 120 ft., passive Perception 9",
+  "damage_immunities": [
+    "fire, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ],
+  "bonus_actions": [
+    {
+      "name": "Disrupt Concentration",
+      "text": "Their sharp, shrill tongues and sharper claws make ink devils more distracting than their own combat prowess might indicate. An ink devil can force a single foe within 30 feet of the ink devil to make a DC 13 Wisdom saving throw or lose concentration until the beginning of the target's next turn."
+    }
+  ]
 }

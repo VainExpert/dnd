@@ -1,24 +1,24 @@
 {
   "id": "weberwerkzeug",
   "type": "item",
-  "name": "Weberwerkzeug",
+  "name": "Weaver's Tools",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Apotheker",
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Apothecary",
     "Alchemist",
-    "Werkzeugladen",
-    "Schneider",
-    "Juwelier",
-    "Fischer"
+    "Tool Shop",
+    "Tailor",
+    "Jeweler",
+    "Fishmonger"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XPHB",
   "item_category": "adventuring-gear",
-  "rarity": "alltäglich",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -31,7 +31,7 @@
   },
   "price": {
     "amount": 1,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -47,13 +47,40 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeugset zum Weben und zur Stoffbearbeitung. Nutzen: Kann einen Riss in Kleidung reparieren (SG 10) oder ein kleines Design nähen (SG 10). Fertigen: Gepolsterte Rüstung, Korb, Schlafsack, Decke, Netz, Feine Kleidung, Seil, Robe, Strick, 2-Personen-Zelt, Wanderkleidung, Kleidung",
+  "text": "- Ability: Dexterity\n- Utilize: Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)\n- Craft: Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler's Clothes",
   "tags": [
-    "handwerk",
-    "kleidung",
-    "weben",
-    "reparieren",
-    "werkzeug",
-    "nützlich"
+    "adventuring-gear",
+    "Handicraft",
+    "clothing",
+    "Weaving",
+    "Repair",
+    "tool",
+    "utility"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Weberwerkzeug"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Mend a tear in clothing",
+      "ability": "dex",
+      "dc": 10,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "label": "sew a Tiny design",
+      "ability": "dex",
+      "dc": 10,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

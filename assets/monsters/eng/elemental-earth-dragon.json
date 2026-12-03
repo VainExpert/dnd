@@ -14,9 +14,10 @@
   "ac": 20,
   "hp": {
     "average": 362,
-    "formula": ""
+    "formula": "25d12 + 200"
   },
   "speed": {
+    "walk": 40,
     "burrow": 40,
     "fly": 80
   },
@@ -40,7 +41,8 @@
   ],
   "challenge": {
     "cr": "19",
-    "proficiency_bonus": 6
+    "proficiency_bonus": 6,
+    "xp": 22000
   },
   "traits": [
     {
@@ -91,5 +93,32 @@
       "text": "The dragon\nreleases a 60-foot cone of sand and gravel. Creatures\nwithin the area must make a DC 22 Constitution saving\nthrow, taking 35 (10d6) fire damage plus 35 (10d6)\nbludgeoning damage on a failed saving throw, or\nhalf as much damage on a successful one. A\ncreature slain by this damage has its body\npulverized; it can only be restored to life by\n<i>true resurrection</i> or <i>wish</i>."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Dex +6, Con +14, Wis +9, Cha +10",
+  "senses": "tremorsense 60 ft., blindsight 60 ft., darkvision 120 ft., passive Perception 25",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, paralyzed, petrified, poisoned, unconscious"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Detect",
+      "text": "The dragon makes a Wisdom (Perception) check."
+    },
+    {
+      "name": "Tail Attack",
+      "text": "The dragon makes a tail attack."
+    },
+    {
+      "name": "Wing Attack (Costs 2 Actions)",
+      "text": "The dragon beats its\nwings. Each creature within 15 feet of the dragon must\nsucceed on a DC 23 Dexterity saving throw or take 16 (2d6 + 9) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed."
+    }
+  ],
+  "legendary_actions_intro": "The dragon can take 3 legendary actions, choosing from the\noptions below. Only one legendary action option can be used at a\ntime and only at the end of another creature’s turn. The dragon\nregains spent legendary actions at the start of its turn."
 }

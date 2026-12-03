@@ -15,9 +15,11 @@
   "ac": 15,
   "hp": {
     "average": 38,
-    "formula": ""
+    "formula": "7d8 + 7"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 14,
     "dex": 13,
@@ -57,24 +59,59 @@
     },
     {
       "name": "Spellcasting",
-      "text": "The gnoll is a 4th-level spellcaster. Its\nspellcasting ability is Wisdom (spell save DC 12, +4 to\nhit with spell attacks). It has the following druid spells\nprepared.\n* Cantrips (at-will): <i>druidcraft, guidance, resistance</i>\n* lst level (4 slots): <i>animal friendship, cure wounds</i>\n* 2nd level (3 slots): <i>animal messenger, locate animals or plants, pass without trace</i>"
+      "text": "The gnoll is a 4th-level spellcaster. Its\nspellcasting ability is Wisdom (spell save DC 12, +4 to\nhit with spell attacks). It has the following druid spells\nprepared.\n* Cantrips (at-will): <i>druidcraft, guidance, resistance</i>\n* lst level (4 slots): <i>animal friendship, cure wounds</i>\n* 2nd level (3 slots): <i>animal messenger, locate animals or plants, pass without trace</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Bite (Beak in Vulture Form)",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (l d6 + 2) piercing damage."
+      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (l d6 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spear (Gnoll Form Only)",
       "type": "special",
-      "text": "Melee or Ranged Weapon\nAttack: +4 to hit, reach 5 ft. or range 20/60 ft., one\ntarget. Hit: 5 (l d6 + 2) piercing damage, or 6 (l d8 + 2)\npiercing damage if used with two hands to make a\nmelee attack."
+      "text": "Melee or Ranged Weapon\nAttack: +4 to hit, reach 5 ft. or range 20/60 ft., one\ntarget. Hit: 5 (l d6 + 2) piercing damage, or 6 (l d8 + 2)\npiercing damage if used with two hands to make a\nmelee attack.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Longbow (Gnoll Form Only)",
       "type": "special",
-      "text": "Ranged Weapon Attack: + 3\nto hit, range l 50/600 ft., one target. Hit: 5 (l d8 + l)\npiercing damage."
+      "text": "Ranged Weapon Attack: + 3\nto hit, range l 50/600 ft., one target. Hit: 5 (l d8 + l)\npiercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "ranged",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Wild Cackle (1/Day)",
@@ -82,5 +119,7 @@
       "text": "The gnoll laughs madly and swirls\nwith primal magic, inspiring each allied gnoll and beast\nwithin 30 feet ofit that can hear it. Affected creatures have their speed increased by l 0 feet and have advantage on attack rolls made using natural weapons. The gnoll can then make one bite attack as a bonus action."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "hide armor, shield",
+  "senses": "darkvision 60 ft., passive Perception 14"
 }

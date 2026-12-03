@@ -1,17 +1,17 @@
 {
   "id": "faelscherausruestung",
   "type": "item",
-  "name": "Fälscherausrüstung",
+  "name": "Forgery Kit",
   "vendors": [
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Werkzeugladen"
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Tool Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "armor",
-  "rarity": "alltäglich",
+  "source": "XPHB",
+  "item_category": "adventuring-gear",
+  "rarity": "mundane",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
@@ -24,7 +24,7 @@
   },
   "price": {
     "amount": 15,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -40,11 +40,38 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Werkzeug-Set zum Fälschen von Dokumenten. Nutzen: Kann bis zu 10 Wörter in einer anderen Handschrift nachstellen (SG 15) oder ein Wachs-Siegel duplizieren (SG 20).",
+  "text": "- Ability: Dexterity\n- Utilize: Mimic 10 or fewer words of someone else's handwriting (DC 15), or duplicate a wax seal (DC 20)",
   "tags": [
-    "abenteuer",
-    "werkzeug",
-    "nützlich",
-    "täuschen"
+    "adventuring-gear",
+    "adventuring",
+    "tool",
+    "utility",
+    "deception"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 221,
+  "aliases": [
+    "Fälscherausrüstung"
+  ],
+  "rolls": [
+    {
+      "kind": "check",
+      "label": "Mimic 10 or fewer words of someone else's handwriting",
+      "ability": "dex",
+      "dc": 15,
+      "inferred_from_text": true
+    },
+    {
+      "kind": "check",
+      "label": "duplicate a wax seal",
+      "ability": "dex",
+      "dc": 20,
+      "inferred_from_text": true
+    }
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "adventuring-gear"
   ]
 }

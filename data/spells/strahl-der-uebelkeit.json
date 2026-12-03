@@ -1,17 +1,86 @@
 {
   "id": "strahl-der-uebelkeit",
-  "name": "Strahl der Übelkeit",
+  "name": "Ray of Sickness",
   "level": 1,
-  "school": "Nekromantie",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G",
-  "duration": "Unmittelbar",
+  "school": "Necromancy",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Magier"
+    "Sorcerer",
+    "Wizard"
   ],
-  "text": "Ein Strahl aus kränklich grüner Magie fliegt auf eine Kreatur in Reichweite.\nDu machst einen Fernkampf-Zauberangriff gegen das Ziel.\nBei Treffer: 2W6 Giftschaden und es muss einen CON-Rettungswurf machen.\n-> Bei Fehlschlag: bis Ende seines nächsten Zuges ist es Vergiftet\n\nAuf höheren Level gewirkt: pro Level 1W8 mehr Giftschaden"
+  "text": "You shoot a greenish ray at a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 2d8 Poison damage and has the Poisoned condition until the end of your next turn.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 311,
+  "aliases": [
+    "Strahl der Übelkeit"
+  ],
+  "rolls": [
+    {
+      "kind": "attack",
+      "attack_type": "spell",
+      "range": "ranged",
+      "bonus_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "poison",
+      "dice": "2d8",
+      "timing": "on-hit",
+      "text": "On a hit, the target takes 2d8 Poison damage and has the Poisoned condition until the end of your next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "poisoned",
+      "operation": "apply",
+      "text": "On a hit, the target takes 2d8 Poison damage and has the Poisoned condition until the end of your next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "damage",
+      "per_level": {
+        "dice": "1d8"
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-poison",
+    "condition",
+    "condition-poisoned",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-necromancy",
+    "attack-roll",
+    "ranged-attack",
+    "damage",
+    "damage-poison",
+    "condition",
+    "condition-poisoned",
+    "scaling"
+  ]
 }

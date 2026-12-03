@@ -1,23 +1,23 @@
 {
   "id": "wraps-der-unbewaffneten-macht-1",
   "type": "item",
-  "name": "Wraps der unbewaffneten Macht, +1",
+  "name": "+1 Wraps of Unarmed Power",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
-  "item_category": "weapon",
-  "rarity": "ungewöhnlich",
+  "source": "XDMG",
+  "item_category": "wondrous-item",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "hands",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -25,7 +25,7 @@
   },
   "price": {
     "amount": 350,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -37,15 +37,51 @@
     "max": null,
     "recharge": null
   },
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_attack",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "unarmed_attack": true
+      },
+      "inferred_from_text": true
+    },
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 1,
+      "condition": {
+        "while_equipped": true,
+        "unarmed_attack": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Wenn diese Wraps getragen werden, hast du einen +1 Bonus auf Angriffs- und Schadenswürfe mit dem unbewaffneten Angriff. Der Schaden ist entweder Kraftschaden oder der normale Schaden.",
+  "text": "While wearing these wraps, you have a +1 bonus to attack rolls and damage rolls made with your Unarmed Strikes. Those strikes deal your choice of Force damage or their normal damage type.",
   "tags": [
-    "magisch",
-    "waffe",
-    "kampf",
-    "bonus"
+    "wondrous-item",
+    "equippable",
+    "slot-hands",
+    "magic",
+    "weapon",
+    "combat",
+    "Bonuses"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items.json",
+  "source_page_number": 325,
+  "aliases": [
+    "Wraps der unbewaffneten Macht, +1"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "wondrous-item",
+    "equippable",
+    "slot-hands"
   ]
 }

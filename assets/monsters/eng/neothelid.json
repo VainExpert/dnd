@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 325,
-    "formula": ""
+    "formula": "21d20+105"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 27,
     "dex": 7,
@@ -29,7 +31,8 @@
   "languages": [],
   "challenge": {
     "cr": "13",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 10000
   },
   "traits": [
     {
@@ -38,7 +41,7 @@
     },
     {
       "name": "Innate Spellcasting (Psionics)",
-      "text": "The neothelid's innate spellcasting ability is Wisdom (spell save DC 16). It can innately cast the following spells, requiring no components:\n\n* At will: <i>levitate</i>\n\n* 1/day each: <i>confusion, feeblemind, telekinesis</i>"
+      "text": "The neothelid's innate spellcasting ability is Wisdom (spell save DC 16). It can innately cast the following spells, requiring no components:\n\n* At will: <i>levitate</i>\n\n* 1/day each: <i>confusion, Befuddlement, telekinesis</i>"
     },
     {
       "name": "Magic Resistance",
@@ -57,5 +60,8 @@
       "text": "The neothelid exhales acid in a 60-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 35 (10d6) acid damage on a failed save, or half as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Int +1, Wis +8, Cha +6",
+  "senses": "blindsight 120 ft., passive Perception 13"
 }

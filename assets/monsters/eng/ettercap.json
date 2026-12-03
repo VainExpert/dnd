@@ -1,5 +1,9 @@
 {
   "name": "Ettercap",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 115,
   "size": "Medium",
   "type": {
     "type": "monstrosity",
@@ -12,11 +16,16 @@
   },
   "alignment": "neutral evil",
   "ac": 13,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 44,
-    "formula": ""
+    "formula": "8d8 + 8"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -33,6 +42,7 @@
     "Survival": 3
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -41,43 +51,41 @@
   "traits": [
     {
       "name": "Spider Climb",
-      "text": "The ettercap can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
-    },
-    {
-      "name": "Web Sense",
-      "text": "While in contact with a web, the ettercap knows the exact location of any other creature in contact with the same web."
+      "text": "The ettercap can climb difficult surfaces, including along ceilings, without needing to make an ability check."
     },
     {
       "name": "Web Walker",
-      "text": "The ettercap ignores movement restrictions caused by webbing."
+      "text": "The ettercap ignores movement restrictions caused by webs, and the ettercap knows the location of any other creature in contact with the same web."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The ettercap makes two attacks: one with its bite and one with its claws."
+      "text": "The ettercap makes one Bite attack and one Claw attack."
     },
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) piercing damage plus 4 (1d8) poison damage. The target must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage plus 2 (1d4) Poison damage, and the target has the Poisoned condition until the start of the ettercap's next turn."
     },
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage."
+      "name": "Claw",
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Slashing damage."
     },
     {
-      "name": "Web (Recharge 5-6)",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 30/60 ft., one Large or smaller creature. Hit: The creature is restrained by webbing. As an action, the restrained creature can make a DC 11 Strength check, escaping from the webbing on a success. The effect ends if the webbing is destroyed. The webbing has AC 10, 5 hit points, is vulnerable to fire damage and immune to bludgeoning damage."
-    },
-    {
-      "name": "Variant: Web Garrote",
-      "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one Medium or Small creature against which the ettercap has advantage on the attack roll. Hit: 4 (1d4 + 2) bludgeoning damage, and the target is grappled (escape DC 12). Until this grapple ends, the target can't breathe, and the ettercap has advantage on attack rolls against it."
+      "name": "Web Strand (Recharge 5–6)",
+      "text": "Dexterity Saving Throw: DC 12, one Large or smaller creature the ettercap can see within 30 feet. Failure: The target has the Restrained condition until the web is destroyed (AC 10; HP 5; Vulnerability to Fire damage; Immunity to Bludgeoning, Poison, and Psychic damage)."
     }
   ],
-  "source": "creature"
+  "bonus_actions": [
+    {
+      "name": "Reel",
+      "text": "The ettercap pulls one creature within 30 feet of itself that is Restrained by its Web Strand up to 25 feet straight toward itself."
+    }
+  ],
+  "habitat": [
+    "Forest"
+  ],
+  "treasure": [
+    "Implements"
+  ]
 }

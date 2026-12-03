@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 84,
-    "formula": ""
+    "formula": "13d12"
   },
   "speed": {
+    "walk": 5,
     "fly": 40
   },
   "abilities": {
@@ -62,5 +63,17 @@
       "text": "Melee Weapon Attack: +6 to hit, reach 0 ft., every target in the swarm's space. Hit: 24 (6d6 +3) piercing damage, or 13 (3d6 + 3) piercing damage if the swarm has half of its hit points or fewer. The target also takes 17 (5d6) poison damage and becomes poisoned for 1d4 rounds; a successful DC 15 Constitution saving throw reduces poison damage by half and prevents the poisoned condition."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "condition_immunities": [
+    "charmed, frightened, paralyzed, petrified, prone, restrained, petrified"
+  ],
+  "damage_resistances": [
+    "bludgeoning, piercing, and slashing"
+  ],
+  "damage_vulnerabilities": [
+    "cold, fire"
+  ],
+  "speed_note": "5 ft., fly 40 ft. (hover)"
 }

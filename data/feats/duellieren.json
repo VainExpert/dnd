@@ -1,7 +1,7 @@
 {
   "id": "duellieren",
   "type": "feat",
-  "name": "Duellieren",
+  "name": "Dueling",
   "original_name": "Dueling",
   "rules_version": "2024",
   "source": "Player's Handbook",
@@ -12,26 +12,35 @@
     "spdx": "CC-BY-SA-3.0",
     "url": "https://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "translation_note": "Automatisch aus dem englischen Wikidot-Text ins Deutsche uebersetzt; Inhalte wurden auf den deutschen Text normalisiert.",
   "category": "Kampfstil-Talente",
   "group": "Kampfstil-Talente",
   "prerequisites": [
-    "Talent im Kampfstil"
+    "Fighting Style Feature"
   ],
-  "summary": "Voraussetzung: Talent im Kampfstil",
+  "summary": "When you're holding a Melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.",
   "entries": [
     {
       "type": "paragraph",
-      "text": "Voraussetzung: Talent im Kampfstil"
+      "text": "Prerequisite: Fighting Style Feature"
     },
     {
       "type": "paragraph",
-      "text": "Wenn Sie in einer Hand eine Nahkampfwaffe und keine anderen Waffen halten, erhalten Sie einen Bonus von +2 auf Schadenswürfe mit dieser Waffe."
+      "text": "When you're holding a Melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
     }
   ],
-  "text": "Voraussetzung: Talent im Kampfstil\n\nWenn Sie in einer Hand eine Nahkampfwaffe und keine anderen Waffen halten, erhalten Sie einen Bonus von +2 auf Schadenswürfe mit dieser Waffe.",
+  "text": "Prerequisite: Fighting Style Feature\n\nWhen you're holding a Melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.",
   "tags": [],
-  "modifiers": [],
+  "modifiers": [
+    {
+      "modifier_type": "bonus",
+      "target": "weapon_damage",
+      "value": 2,
+      "condition": {
+        "single_melee_weapon": true
+      },
+      "inferred_from_text": true
+    }
+  ],
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "granted_feature_ids": [],
@@ -40,5 +49,8 @@
     "ability_choices": [],
     "spell_choices": [],
     "always_prepared": false
-  }
+  },
+  "aliases": [
+    "Duellieren"
+  ]
 }

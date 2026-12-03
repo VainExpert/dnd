@@ -58,15 +58,21 @@ test("size aliases and challenge-rating representations normalize in both monste
       assert.equal(preserved.xp, 8400);
       assert.equal(preserved.proficiency_bonus, 4);
       assert.equal(normalize({ ...base, type: " swarm " }).type.type, "Schwarm");
+      const authored = normalize({ ...base, type: "monster", type_data: { type: "fey", tags: ["goblinoid"] } });
+      assert.equal(authored.type.type, "Feenwesen");
+      assert.deepEqual(Array.from(authored.type.tags), ["goblinoid"]);
       assert.equal(normalize({ ...base, challenge_rating: 0 }).challenge.cr, "0");
       assert.equal(normalize(base).challenge.cr, "");
     }
   } finally { dom.window.close(); }
 });
 
-test("all 40 Mittelgroß records and Aarakocra remain discoverable, with combined filters", async () => {
-  const affected = records.filter(({ record }) => record.size === "Mittelgroß");
-  assert.equal(affected.length, 40);
+test("English Medium records and the revised Aarakocra use combined filters", async () => {
+  const affected = records.filter(({ record }) => record.size === "Medium");
+  assert(affected.length > 0);
+  const aarakocra = records.find(({ file }) => file === "important/aarakocra.json").record;
+  assert.equal(aarakocra.rules_version, "2024");
+  assert.equal(aarakocra.type.type, "elemental");
   const { dom, warnings } = await renderDetailPage(page, "");
   const { window } = dom;
   const { document } = window;
@@ -82,11 +88,11 @@ test("all 40 Mittelgroß records and Aarakocra remain discoverable, with combine
     assert.deepEqual(values(document, "size"), ["", "Winzig", "Klein", "Mittel", "Groß", "Riesig", "Gigantisch"]);
 
     search(window, "  AARAKOCRA  ");
-    select(window, "type", "Humanoid");
+    select(window, "type", "Elementar");
     select(window, "cr", "1/4");
     assert.deepEqual(names(document), ["Aarakocra"]);
     assert.equal(document.querySelector("#grid .mini-title a").getAttribute("href"), "./monster.html?id=Aarakocra");
-    for (const [id, wrongValue, correctValue] of [["size", "Klein", "Mittel"], ["type", "Drache", "Humanoid"], ["cr", "1/2", "1/4"]]) {
+    for (const [id, wrongValue, correctValue] of [["size", "Klein", "Mittel"], ["type", "Drache", "Elementar"], ["cr", "1/2", "1/4"]]) {
       select(window, id, wrongValue);
       assert.equal(names(document).length, 0, `${id} must combine with the other filters`);
       assert.match(document.getElementById("grid").textContent, /Keine Treffer/);
@@ -106,7 +112,7 @@ test("generated options include every high CR and omitted creature type, with nu
     const crOptions = values(document, "cr");
     assert.deepEqual(crOptions.slice(0, 9), ["", "0", "1/8", "1/4", "1/2", "1", "2", "3", "4"]);
     const highRecords = records.filter(({ record }) => Number(record.challenge?.cr) > 10);
-    assert.equal(highRecords.length, 37);
+    assert.equal(highRecords.length, 38);
     for (const { record } of highRecords) assert(crOptions.includes(String(record.challenge.cr)), `missing CR ${record.challenge.cr}`);
     assert(crOptions.indexOf("10") < crOptions.indexOf("11"));
     assert(crOptions.indexOf("24") < crOptions.indexOf("30"));
@@ -129,14 +135,14 @@ test("generated options include every high CR and omitted creature type, with nu
     assert.deepEqual(names(document), swarmRecords.map(({ record }) => record.name));
     select(window, "type", "");
     select(window, "cr", "—");
-    assert.deepEqual(names(document), ["Angulotl Yegg", "Avatar des Todes"]);
+    assert.deepEqual(names(document), ["Angulotl Yegg", "Avatar of Death"]);
   } finally { dom.window.close(); }
 });
 
 test("future sizes, types and ratings appear without hardcoded options or duplicate aliases", async () => {
   const fixture = [
     { ...siteRecord, name: "A", size: "Mittelgroß", challenge: { cr: "1/2" } },
-    { ...siteRecord, name: "B", challenge: { cr: 0 } },
+    { ...siteRecord, name: "B", size_options: ["Small", "Medium"], challenge: { cr: 0 } },
     { ...siteRecord, name: "C", size: "Variable", type: "Sondertyp", challenge: { cr: "31" } },
     { ...siteRecord, name: "D", challenge: { cr: " 3/4 " } },
     { ...siteRecord, name: "E", challenge: { cr: "1/8" } },
@@ -147,10 +153,13 @@ test("future sizes, types and ratings appear without hardcoded options or duplic
   const { document } = window;
   try {
     assert.deepEqual(warnings, []);
-    assert.deepEqual(values(document, "size"), ["", "Mittel", "Variable"]);
+    assert.deepEqual(values(document, "size"), ["", "Klein", "Mittel", "Variable"]);
     assert.deepEqual(values(document, "type"), ["", "Humanoid", "Sondertyp"]);
     assert.deepEqual(values(document, "cr"), ["", "0", "1/8", "1/2", "3/4", "12", "31"]);
     select(window, "cr", "0");
+    select(window, "size", "Klein");
+    assert.deepEqual(names(document), ["B"]);
+    select(window, "size", "Mittel");
     assert.deepEqual(names(document), ["B"]);
     select(window, "cr", "31");
     select(window, "size", "Variable");
@@ -173,7 +182,7 @@ test("public bestiary keeps normalized size/type filters without recovering omit
     assert(document.getElementById("cr").hidden);
     assert.deepEqual(values(document, "cr"), [""]);
     select(window, "size", "Mittel");
-    select(window, "type", "Humanoid");
+    select(window, "type", "Elementar");
     search(window, "aarakocra");
     assert.deepEqual(names(document), ["Aarakocra"]);
     assert(document.querySelector("#grid .mini-title a").getAttribute("href").endsWith("&view=player"));

@@ -1,6 +1,6 @@
 {
-  "name": "Barovianische Hexe",
-  "size": "Mittelgroß",
+  "name": "Barovian Witch",
+  "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
@@ -11,13 +11,15 @@
       "human"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 10,
   "hp": {
     "average": 16,
-    "formula": ""
+    "formula": "3d8+3"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 7,
     "dex": 11,
@@ -40,21 +42,76 @@
   },
   "traits": [
     {
-      "name": "Zaubersprechen",
-      "text": "Die Hexe ist eine Zauberin der 3. Stufe. Ihre Zauberfertigkeit ist Intelligenz (ZauberrettungswurfDC 12, +4 auf Treffer bei Zauberangriffen). Die Hexe hat folgende Zauber vorbereitet:\n\n* Cantrips (beliebig oft): Magische Hand, Taschenspielertrick, Froststrahl\n\n* 1. Stufe (4 Plätze): Krankheitsstrahl, Schlaf, Tashas schreckliches Gelächter\n\n* 2. Stufe (2 Plätze): Selbstverwandlung, Unsichtbarkeit"
+      "name": "Spellcasting",
+      "text": "The witch is a 3rd-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). The witch has the following wizard spells prepared:\n\n* Cantrips (at will): <i>mage hand, prestidigitation, ray of frost</i>\n\n* 1st level (4 slots): <i>ray of sickness, sleep, Tasha's hideous laughter</i>\n\n* 2nd level (2 slots): <i>alter self, invisibility</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 12,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "name": "Klauen (setzt „Selbstverwandlung“ voraus)",
+      "name": "Claws (Requires Alter Self)",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +3 auf Treffer, Reichweite5 ft: , ein Ziel. Treffer: 4 (1d6+1) Schnittschaden. Dieser Angriff ist magisch."
+      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6+1) slashing damage. This attack is magical.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d6+1",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
-      "name": "Dolch",
+      "name": "Dagger",
       "type": "special",
-      "text": "Nahkampf- oder Fernkampfangriff: +2 auf den Trefferwurf, Reichweite 1,5 m[ ]20/60Fuß, ein Ziel. Treffer: 2 (1d4) Durchdringungsschaden."
+      "text": "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 2 (1d4) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "both",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft.",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/barovian-witch",
+  "aliases": [
+    "Barovianische Hexe"
+  ]
 }

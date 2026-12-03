@@ -14,9 +14,11 @@
   "ac": 14,
   "hp": {
     "average": 78,
-    "formula": ""
+    "formula": "12d8 + 24"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 6,
     "dex": 19,
@@ -34,7 +36,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -54,8 +57,28 @@
     {
       "name": "Multiattack",
       "type": "special",
-      "text": "The assassin makes two Shadow Blade attacks.\n\n**Shadow Blade.** Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 10 (3d6) necrotic damage. Unless the target is immune to necrotic damage, the target’s Strength score is reduced by 1d4 each time it is hit by this attack. The target dies if its Strength is reduced to 0. The reduction lasts until the target finishes a short or long rest.\n\nIf a non-evil humanoid dies from this attack, a shadow (see the *Monster Manual*) rises from the corpse 1d4 hours later."
+      "text": "The assassin makes two Shadow Blade attacks."
+    },
+    {
+      "name": "Shadow Blade",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 10 (3d6) necrotic damage. Unless the target is immune to necrotic damage, the target’s Strength score is reduced by 1d4 each time it is hit by this attack. The target dies if its Strength is reduced to 0. The reduction lasts until the target finishes a short or long rest.\n\nIf a non-evil humanoid dies from this attack, a shadow (see the *Monster Manual*) rises from the corpse 1d4 hours later."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "source_page_number": 316,
+  "saving_throws": "Dex +8, Int +5",
+  "senses": "darkvision 60 ft., passive Perception 19",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "damage_vulnerabilities": [
+    "radiant"
+  ]
 }

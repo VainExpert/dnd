@@ -15,9 +15,10 @@
   "ac": 13,
   "hp": {
     "average": 40,
-    "formula": ""
+    "formula": "9d8"
   },
   "speed": {
+    "walk": 30,
     "swim": 40
   },
   "abilities": {
@@ -62,6 +63,34 @@
       "text": "As a bonus action, the merrenoloth magically teleports, along with any equipment it is wearing or carrying, up to 60 feet to an unoccupied space it can see."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The merrenoloth uses Fear Gaze once and makes one oar attack."
+    },
+    {
+      "name": "Oar",
+      "type": "special",
+      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage."
+    },
+    {
+      "name": "Fear Gaze",
+      "type": "special",
+      "text": "The merrenoloth targets one creature it can see within 60 feet of it. The target must succeed on a DC 13 Wisdom saving throw or become frightened for 1 minute. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 250,
+  "saving_throws": "Dex +5, Int +5",
+  "senses": "blindsight 60 ft., darkvision 60 ft., passive Perception 14",
+  "damage_immunities": [
+    "acid, poison"
+  ],
+  "condition_immunities": [
+    "poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ]
 }

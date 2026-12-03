@@ -15,9 +15,11 @@
   "ac": 16,
   "hp": {
     "average": 55,
-    "formula": ""
+    "formula": "10d8 + 10"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 13,
     "dex": 16,
@@ -67,13 +69,52 @@
     {
       "name": "Quarterstaff",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach\n5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning\ndamage."
+      "text": "Melee Weapon Attack: +6 to hit, reach\n5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Unarmed Strike",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit,\nreach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning\ndamage."
+      "text": "Melee Weapon Attack: +6 to hit,\nreach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning\ndamage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 6,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+3",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "unarmored defense",
+  "saving_throws": "Str +4, Dex +6",
+  "senses": "passive Perception 13"
 }

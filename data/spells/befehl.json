@@ -1,18 +1,74 @@
 {
   "id": "befehl",
-  "name": "Befehl",
+  "name": "Command",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "60 feet",
   "components": "V",
-  "duration": "Unmittelbar",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Kleriker",
+    "Bard",
+    "Cleric",
     "Paladin"
   ],
-  "text": "Du sprichst ein Machtwort zu einer Kreatur in Reichweite, die du sehen kannst. Das Ziel muss einen WIS-Rettungswurf bestehen oder den Befehl in seinem nächsten Zug ausführen. Folgende Befehle sind möglich:\n * Komm: Das Ziel bewegt sich schnellstmöglich zu dir. Sein Zug endet, wenn es 1,5 m von dir entfernt ist.\n * Loslassen: Das Ziel lässt fallen, was es hält, und beendet seinen Zug.\n * Flieh: Das Ziel bewegt sich schnellstmöglich von dir weg. \n * Hinlegen: Das Ziel legt sich hin und beendet seinen Zug.\n * Stopp: Das Ziel stoppt jegliche Aktion, die es tut. Fliegende bleiben in der Luft, bewegen sich aber nicht von der Stelle.\nAndere Wörter sind möglich. Deren ist SG von der Einschätzung des DM abhängig.\n\nAuf höheren Level gewirkt: pro Level 1 weitere Kreatur beeinflussen"
+  "text": "You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options:\n\n- Approach. The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.\n- Drop. The target drops whatever it is holding and then ends its turn.\n- Flee. The target spends its turn moving away from you by the fastest available means.\n- Grovel. The target has the Prone condition and then ends its turn.\n- Halt. On its turn, the target doesn't move and takes no action or Bonus Action.\n\nUsing a Higher-Level Spell Slot. You can affect one additional creature for each spell slot level above 1.",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 251,
+  "aliases": [
+    "Befehl"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "wis",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [],
+  "healing": [],
+  "effects": [
+    {
+      "kind": "condition",
+      "condition": "prone",
+      "operation": "apply",
+      "text": "The target has the Prone condition and then ends its turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "target": "targets",
+      "per_level": {
+        "amount": 1
+      },
+      "base_level": 1,
+      "text": "Using a Higher-Level Spell Slot. You can affect one additional creature for each spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-prone",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "saving-throw",
+    "save-wis",
+    "condition",
+    "condition-prone",
+    "scaling"
+  ]
 }

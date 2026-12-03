@@ -14,9 +14,11 @@
   "ac": 18,
   "hp": {
     "average": 209,
-    "formula": ""
+    "formula": "22d10 + 88"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 21,
     "dex": 10,
@@ -32,7 +34,8 @@
   ],
   "challenge": {
     "cr": "12",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 8400
   },
   "traits": [
     {
@@ -66,5 +69,14 @@
       "text": "When a\nhybrid revenant howls, those who hear its cry are consumed\nby the nameless, gaping loss within the revenant’s soul.\nAll creatures within 60 feet of the revenant that can hear\nit must succeed on a DC 17 Wisdom saving throw or be\nstunned for 1 minute. A creature can repeat the saving\nthrow at the end of each of its turns, ending the effect on a\nsuccess. If the saving throw is successful, or the effect ends\non it, the creature is immune to the revenant’s Wail of the Yawning Void\nfor 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Con +8, Int +4",
+  "senses": "darkvision 120 ft., passive Perception 6",
+  "damage_immunities": [
+    "necrotic, poison"
+  ],
+  "condition_immunities": [
+    "exhaustion, fright, poison, unconscious"
+  ]
 }

@@ -1,0 +1,158 @@
+{
+  "id": "war-domain-priest-warcraft",
+  "type": "subclass",
+  "name": "War Domain (Priest, Warcraft)",
+  "original_name": "War Domain",
+  "rules_version": "2024",
+  "source": "D&D: World of Warcraft",
+  "source_id": "WoW",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/wow",
+  "source_urls": [
+    "https://www.dndbeyond.com/sources/dnd/wow",
+    "https://5e.tools/data/class/class-priest.json"
+  ],
+  "source_page": 47,
+  "summary": "Priest specialization using the War Domain feature progression.",
+  "entries": [
+    {
+      "type": "paragraph",
+      "text": "Priest specialization using the War Domain feature progression."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: War Domain"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: War Domain Spells"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: War Priest"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 3: Guided Strike"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 6: War God's Blessing"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Level 17: Avatar of Battle"
+    }
+  ],
+  "class": "Priest",
+  "class_id": "priest",
+  "levels": [
+    {
+      "level": 3,
+      "features": [
+        "War Domain",
+        "War Domain Spells",
+        "War Priest",
+        "Guided Strike"
+      ],
+      "feature_details": [
+        {
+          "name": "War Domain"
+        },
+        {
+          "name": "War Domain Spells",
+          "spells": [
+            "guiding bolt",
+            "magic weapon",
+            "shield of faith",
+            "spiritual weapon",
+            "crusader's mantle",
+            "spirit guardians",
+            "fire shield",
+            "freedom of movement",
+            "hold monster",
+            "steel wind strike"
+          ]
+        },
+        {
+          "name": "War Priest"
+        },
+        {
+          "name": "Guided Strike"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "features": [
+        "War God's Blessing"
+      ],
+      "feature_details": [
+        {
+          "name": "War God's Blessing",
+          "spells": [
+            "shield of faith",
+            "spiritual weapon"
+          ],
+          "conditions": [
+            "incapacitated"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "features": [
+        "Avatar of Battle"
+      ],
+      "feature_details": [
+        {
+          "name": "Avatar of Battle"
+        }
+      ]
+    }
+  ],
+  "spellcasting_overrides": {
+    "spell_grants": [
+      {
+        "method": "prepared",
+        "level": 3,
+        "spells": [
+          "guiding bolt",
+          "magic weapon",
+          "shield of faith",
+          "spiritual weapon"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 5,
+        "spells": [
+          "crusader's mantle",
+          "spirit guardians"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 7,
+        "spells": [
+          "fire shield",
+          "freedom of movement"
+        ]
+      },
+      {
+        "method": "prepared",
+        "level": 9,
+        "spells": [
+          "hold monster",
+          "steel wind strike"
+        ]
+      }
+    ]
+  }
+}

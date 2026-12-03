@@ -15,9 +15,11 @@
   "ac": 14,
   "hp": {
     "average": 104,
-    "formula": ""
+    "formula": "16d8 + 32"
   },
-  "speed": {},
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 11,
     "dex": 18,
@@ -33,7 +35,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -46,13 +49,115 @@
     },
     {
       "name": "Innate Spellcasting",
-      "text": "The gloom weaver's innate spellcasting ability is Charisma (spell save DC 16, +8 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>arcane eye, mage armor, speak with dead</i>\n\n* 1/day each: <i>arcane gate, bane, compulsion, confusion, true seeing</i>"
+      "text": "The gloom weaver's innate spellcasting ability is Charisma (spell save DC 16, +8 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>arcane eye, mage armor, speak with dead</i>\n\n* 1/day each: <i>arcane gate, bane, compulsion, confusion, true seeing</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 16,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spellcasting",
-      "text": "The gloom weaver is a 12th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 16, +8 to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:\n\n* Cantrips (at will): <i>minor illusion, prestidigitation, chill touch </i>(3d8 damage)<i>, eldritch blast </i>(3 beams +4 bonus to each damage roll)\n\n* 5th level (3 slots): <i>armor of Agathys, blight, darkness, dream, invisibility, fear, hypnotic pattern, major image, contact other plane, vampiric touch, witch bolt</i>"
+      "text": "The gloom weaver is a 12th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 16, +8 to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:\n\n* Cantrips (at will): <i>minor illusion, prestidigitation, chill touch </i>(3d8 damage)<i>, eldritch blast </i>(3 beams +4 bonus to each damage roll)\n\n* 5th level (3 slots): <i>armor of Agathys, blight, darkness, dream, invisibility, fear, hypnotic pattern, major image, contact other plane, vampiric touch, witch bolt</i>",
+      "rolls": [
+        {
+          "kind": "save",
+          "dc": 16,
+          "label": "Spellcasting",
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "varies",
+          "dice": "3d8",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "The gloom weaver makes two spear attacks and casts one spell that takes 1 action to cast."
+    },
+    {
+      "name": "Shadow Spear",
+      "type": "special",
+      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 26 (4d12) necrotic damage, or 8 (1d8 + 4) piercing damage plus 26 (4d12) necrotic damage if used with two hands.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 8,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d6+4",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "4d12",
+          "average": 26,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "piercing",
+          "dice": "1d8+4",
+          "average": 8,
+          "timing": "on-hit",
+          "alternative": true,
+          "inferred_from_text": true
+        },
+        {
+          "type": "necrotic",
+          "dice": "4d12",
+          "average": 26,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 224,
+  "ac_note": "17 with mage armor",
+  "saving_throws": "Dex +8, Con +6",
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "damage_immunities": [
+    "necrotic"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion"
+  ],
+  "reactions": [
+    {
+      "name": "Misty Escape (Recharges after a Short or Long Rest)",
+      "text": "When the gloom weaver takes damage, it turns invisible and teleports up to 60 feet to an unoccupied space it can see. It remains invisible until the start of its next turn or until it attacks or casts a spell."
+    }
+  ]
 }

@@ -1,16 +1,56 @@
 {
   "id": "verwuenschen",
-  "name": "Verwünschen",
+  "name": "Hex",
   "level": 1,
-  "school": "Verzauberung",
-  "casting_time": "1 Bonus Aktion",
-  "range": "27 m",
-  "components": "V, G, M (versteinertes Molchaugen)",
-  "duration": "Konzentration, bis zu 1 h",
+  "school": "Enchantment",
+  "casting_time": "1 Bonus Action",
+  "range": "90 feet",
+  "components": "V, S, M (the petrified eye of a newt)",
+  "duration": "Concentration, up to 1 hour",
   "concentration": true,
   "ritual": false,
   "classes": [
-    "Hexenmeister"
+    "Warlock"
   ],
-  "text": "Du belegst eine Kreatur in Reichweite, die du sehen kannst, mit einem Fluch.\nBis der Zauber endet, fügst du dem Ziel bei jedem Treffer mit einem Angriffswurf zusätzlich 1W6 nekrotischen Schaden zu.\nWähle beim Wirken ein Attribut: Das Ziel hat Nachteil auf Würfe für dieses Attribut.\nSinkt das Ziel auf 0 TP, kannst du den Fluch später als Bonusaktion auf ein neues Ziel in Reichweite übertragen.\n\nAuf höheren Level gewirkt: Level 2: Konzentration bis zu 4 h; Level 3–4: bis zu 8 h; Lvel 5+: bis zu 24 h."
+  "text": "You place a curse on a creature that you can see within range. Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll. Also, choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability.\n\nIf the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.\n\nUsing a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3-4 (up to 8 hours), or 5+ (24 hours).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 285,
+  "aliases": [
+    "Verwünschen"
+  ],
+  "damage": [
+    {
+      "type": "necrotic",
+      "dice": "1d6",
+      "text": "Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3-4 (up to 8 hours), or 5+ (24 hours).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-enchantment",
+    "concentration",
+    "damage",
+    "damage-necrotic",
+    "scaling"
+  ]
 }

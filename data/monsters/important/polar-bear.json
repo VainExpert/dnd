@@ -1,5 +1,9 @@
 {
   "name": "Polar Bear",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 367,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -12,52 +16,70 @@
   },
   "alignment": "unaligned",
   "ac": 12,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 42,
-    "formula": ""
+    "formula": "5d10 + 15"
   },
   "speed": {
-    "swim": 30
+    "walk": 40,
+    "swim": 40
   },
   "abilities": {
     "str": 20,
-    "dex": 10,
+    "dex": 14,
     "con": 16,
     "int": 2,
     "wis": 13,
     "cha": 7
   },
   "skills": {
-    "Perception": 3
+    "Perception": 5,
+    "Stealth": 4
   },
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 15",
   "challenge": {
     "cr": "2",
     "xp": 450,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Keen Smell",
-      "text": "The bear has advantage on Wisdom (Perception) checks that rely on smell."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The bear makes two attacks: one with its bite and one with its claws."
+      "text": "The bear makes two Rend attacks."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d8 + 5) piercing damage."
-    },
-    {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage."
+      "name": "Rend",
+      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 9 (1d8 + 5) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 7,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d8+5",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "cold"
+  ],
+  "habitat": [
+    "Arctic"
+  ]
 }

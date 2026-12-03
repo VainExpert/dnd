@@ -1,5 +1,9 @@
 {
   "name": "Camel",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 351,
   "size": "Large",
   "type": {
     "type": "beast",
@@ -11,22 +15,29 @@
     ]
   },
   "alignment": "unaligned",
-  "ac": 9,
-  "hp": {
-    "average": 15,
-    "formula": ""
+  "ac": 10,
+  "initiative": {
+    "bonus": -1,
+    "score": 9
   },
-  "speed": {},
+  "hp": {
+    "average": 17,
+    "formula": "2d10 + 6"
+  },
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
-    "str": 16,
+    "str": 15,
     "dex": 8,
-    "con": 14,
+    "con": 17,
     "int": 2,
-    "wis": 8,
+    "wis": 11,
     "cha": 5
   },
   "skills": {},
   "languages": [],
+  "senses": "Darkvision 60 ft.; Passive Perception 10",
   "challenge": {
     "cr": "1/8",
     "xp": 25,
@@ -36,9 +47,31 @@
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d4+2",
+          "average": 4,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "con": 5
+  },
+  "habitat": [
+    "Desert"
+  ]
 }

@@ -1,23 +1,32 @@
 {
   "name": "Thri-kreen",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 306,
   "size": "Medium",
   "type": {
-    "type": "humanoid",
+    "type": "monstrosity",
     "tags": [
       "medium",
-      "humanoid",
+      "monstrosity",
       "cr1",
-      "monster-manual",
-      "thri-kreen"
+      "monster-manual"
     ]
   },
-  "alignment": "chaotic neutral",
+  "alignment": "neutral",
   "ac": 15,
+  "initiative": {
+    "bonus": 2,
+    "score": 12
+  },
   "hp": {
     "average": 33,
-    "formula": ""
+    "formula": "6d8 + 6"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 12,
     "dex": 15,
@@ -32,54 +41,41 @@
     "Survival": 3
   },
   "languages": [
-    "Thri-kreen"
+    "Thri-kreen; telepathy 60 ft."
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 13",
   "challenge": {
     "cr": "1",
     "xp": 200,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Chameleon Carapace",
-      "text": "The thri-kreen can change the color of its carapace to match the color and texture of its surroundings. As a result, it has advantage on Dexterity (Stealth) checks made to hide."
-    },
-    {
-      "name": "Standing Leap",
-      "text": "The thri-kreen's long jump is up to 30 feet and its high jump is up to 15 feet, with or without a running start."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The thri-kreen makes two attacks: one with its bite and one with its claws."
+      "text": "The thri-kreen makes two attacks, using Gythka or Chatkcha in any combination."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. If the saving throw fails by 5 or more, the target is also paralyzed while poisoned in this way. The poisoned target can repeat the saving throw on each of its turns, ending the effect on itself on a success."
+      "name": "Gythka",
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Slashing damage plus 2 (1d4) Poison damage."
     },
     {
-      "name": "Claws",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) slashing damage."
-    },
-    {
-      "name": "Variant: Weapons Multiattack",
-      "type": "special",
-      "text": "The thri-kreen makes two gythka attacks or two chatkcha attacks."
-    },
-    {
-      "name": "Variant: Gythka",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
-    },
-    {
-      "name": "Variant: Chatkcha",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) slashing damage."
+      "name": "Chatkcha",
+      "text": "Ranged Attack Roll: +4, range 30/120 ft. Hit: 5 (1d6 + 2) Slashing damage."
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Thri-kreen Marauder",
+  "bonus_actions": [
+    {
+      "name": "Leap",
+      "text": "The thri-kreen jumps up to 15 feet by spending 5 feet of movement."
+    }
+  ],
+  "habitat": [
+    "Desert",
+    "Grassland"
+  ],
+  "treasure": [
+    "Armaments"
+  ]
 }

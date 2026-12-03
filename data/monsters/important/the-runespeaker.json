@@ -15,9 +15,10 @@
   "ac": 18,
   "hp": {
     "average": 209,
-    "formula": ""
+    "formula": "22d8 + 110"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -41,7 +42,8 @@
   ],
   "challenge": {
     "cr": "15",
-    "proficiency_bonus": 5
+    "proficiency_bonus": 5,
+    "xp": 13000
   },
   "traits": [
     {
@@ -58,7 +60,15 @@
     },
     {
       "name": "Rune-Carved Blade",
-      "text": "The runespeaker's greatsword is\netched with 12 charged arcane runes that grant the\nweapon access to special abilities. When the\nrunespeaker makes a greatsword attack, it can choose\nto expend one or more of these charges to enhance\nthat strike. In addition, attacks with the runespeaker’s\ngreatsword deal an additional 14 (4d6) force damage\n(included in the attack)."
+      "text": "The runespeaker's greatsword is\netched with 12 charged arcane runes that grant the\nweapon access to special abilities. When the\nrunespeaker makes a greatsword attack, it can choose\nto expend one or more of these charges to enhance\nthat strike. In addition, attacks with the runespeaker’s\ngreatsword deal an additional 14 (4d6) force damage\n(included in the attack).",
+      "damage": [
+        {
+          "type": "force",
+          "dice": "4d6",
+          "average": 14,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
@@ -70,13 +80,114 @@
     {
       "name": "Rune-Carved Greatsword",
       "type": "special",
-      "text": "Melee Weapon Attack: +11 to\nhit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing\ndamage plus 14 (4d6) force damage and the\nrunespeaker may expend one or more charges of the\nblade to add one of the effects listed below.\n* ***Explosive Rune (1 charge).*** The blade applies a volatile\nrune to the target. At the end of that creature's next\nturn, this rune detonates, dealing 22 (4d10) fire\ndamage to that creature. Each creature within 10\nfeet of the detonation must make a DC 18 Dexterity\nsaving throw, taking 22 (4d10) fire damage on a\nfailed save, or half as much damage on a successful\none.\n* ***Sundering Rune (2 charges).*** The blade applies a rune\nto that target that causes runic weapons\nautomatically find weaknesses in the marked\ncreature's defense. The runespeaker and its allies\nhave advantage on attack rolls against the creature\nuntil the end of the runespeaker's next turn.\n* ***Impaling Strike (3 charges).*** The runespeaker's blade\nextends with vicious arcane energy, cutting deep\ninto the target and causing it to bleed. That creature\nimmediately takes 16 (3d10) slashing damage and\nloses an additional 16 (3d10) hit points at the start\nof each of each of its turns until it receives magical\nhealing."
+      "text": "Melee Weapon Attack: +11 to\nhit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing\ndamage plus 14 (4d6) force damage and the\nrunespeaker may expend one or more charges of the\nblade to add one of the effects listed below.\n* ***Explosive Rune (1 charge).*** The blade applies a volatile\nrune to the target. At the end of that creature's next\nturn, this rune detonates, dealing 22 (4d10) fire\ndamage to that creature. Each creature within 10\nfeet of the detonation must make a DC 18 Dexterity\nsaving throw, taking 22 (4d10) fire damage on a\nfailed save, or half as much damage on a successful\none.\n* ***Sundering Rune (2 charges).*** The blade applies a rune\nto that target that causes runic weapons\nautomatically find weaknesses in the marked\ncreature's defense. The runespeaker and its allies\nhave advantage on attack rolls against the creature\nuntil the end of the runespeaker's next turn.\n* ***Impaling Strike (3 charges).*** The runespeaker's blade\nextends with vicious arcane energy, cutting deep\ninto the target and causing it to bleed. That creature\nimmediately takes 16 (3d10) slashing damage and\nloses an additional 16 (3d10) hit points at the start\nof each of each of its turns until it receives magical\nhealing.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 18,
+          "inferred_from_text": true
+        },
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 11,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+6",
+          "average": 13,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "force",
+          "dice": "4d6",
+          "average": 14,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "4d10",
+          "average": 22,
+          "timing": "end-of-turn",
+          "inferred_from_text": true
+        },
+        {
+          "type": "fire",
+          "dice": "4d10",
+          "average": 22,
+          "timing": "failed-save",
+          "inferred_from_text": true
+        },
+        {
+          "type": "slashing",
+          "dice": "3d10",
+          "average": 16,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Runic Burst",
       "type": "special",
-      "text": "Ranged Spell Attack: +10 to hit, range 120\nft., one target. Hit: 32 (5d10 + 5) force damage. If the\ntarget is branded, it takes an additional 27 (5d10)\nforce damage and the brand is removed."
+      "text": "Ranged Spell Attack: +10 to hit, range 120\nft., one target. Hit: 32 (5d10 + 5) force damage. If the\ntarget is branded, it takes an additional 27 (5d10)\nforce damage and the brand is removed.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "spell",
+          "range": "ranged",
+          "bonus": 10,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "force",
+          "dice": "5d10+5",
+          "average": 32,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        },
+        {
+          "type": "force",
+          "dice": "5d10",
+          "average": 27,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "platemail",
+  "saving_throws": "Con +10, Int +10, Wis +7",
+  "senses": "darkvision 60ft., passive Perception 12",
+  "speed_note": "30 ft., fly 60 ft. (hover)",
+  "legendary_actions": [
+    {
+      "name": "Brand Creature (1 action)",
+      "text": "The runespeaker extends a\nhand and places and attempts to place a brand on a\ncreature it can see. That creature must succeed on a\nDC 18 Intelligence saving throw or be afflicted by this\nbrand until the end of its next turn.\n* Brand of Terror - The target becomes frightened of\nthe runespeaker.\n* Brand of Silence - The target's mouth is bound shut,\npreventing it from speaking.\n* Brand of Darkness - The target's eyes are forced\nclosed, blinding it.\n* Brand of Susceptibility - The target has disadvantage\non all saving throws.\n* Brand of Binding - The target takes 1d10 psychic\ndamage for every 5 feet it moves.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "int",
+          "dc": 18,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "psychic",
+          "dice": "1d10",
+          "inferred_from_text": true
+        }
+      ]
+    }
+  ],
+  "legendary_actions_intro": "The runeseaker can take 3 legendary actions, choosing\nfrom the options below. Only one legendary action can\nbe used at a time and only at the end of another\ncreature’s turn. The runespeaker regains spent\nlegendary actions at the start of its turn."
 }

@@ -1,6 +1,6 @@
 {
-  "name": "Arktische Chimäre",
-  "size": "Groß",
+  "name": "Arctic Chimera",
+  "size": "Large",
   "type": {
     "type": "monstrosity",
     "tags": [
@@ -10,13 +10,14 @@
       "out-of-the-box-5e"
     ]
   },
-  "alignment": "chaotisch böse",
+  "alignment": "chaotic evil",
   "ac": 14,
   "hp": {
     "average": 114,
-    "formula": ""
+    "formula": "12d10 + 48"
   },
   "speed": {
+    "walk": 30,
     "fly": 60
   },
   "abilities": {
@@ -35,40 +36,47 @@
   ],
   "challenge": {
     "cr": "6",
-    "proficiency_bonus": 3
+    "proficiency_bonus": 3,
+    "xp": 2300
   },
   "traits": [
     {
-      "name": "Arktische Tarnung",
-      "text": "Die Arktische Chimäre hat einen Vorteil bei\nGeschicklichkeitsproben (Verstecken), die sie durchführt, um sich in arktischem Gelände zu verstecken."
+      "name": "Arctic Camouflage",
+      "text": "The arctic chimera has advantage on\nDexterity (Stealth) checks made to hide in arctic terrain."
     }
   ],
   "actions": [
     {
-      "name": "Mehrfachangriff",
+      "name": "Multiattack",
       "type": "special",
-      "text": "Die Chimäre führt drei Angriffe aus: einen\nmit ihrem Biss, einen mit ihren Hörnern und einen mit ihren\nKlauen. Wenn ihr „Kalter Atem“ verfügbar ist, kann sie diesen\nanstelle ihres Bisses oder ihrer Hörner einsetzen."
+      "text": "The chimera makes three attacks: one\nwith its bite, one with its horns, and one with its\nclaws. When its Cold Breath is available, it can use the\nbreath in place of its bite or horns."
     },
     {
-      "name": "Biss",
+      "name": "Bite",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite:1,5 m ., ein\nZiel. Treffer: 11 (2d6 + 4) Durchdringungsschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one\ntarget. Hit: 11 (2d6 + 4) piercing damage."
     },
     {
-      "name": "Hörner",
+      "name": "Horns",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite:1,5 m .,\nein Ziel. Treffer: 10 (1d12 + 4) Bludgeoning-Schaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 10 (1d12 + 4) bludgeoning damage."
     },
     {
-      "name": "Krallen",
+      "name": "Claws",
       "type": "special",
-      "text": "Nahkampfwaffenangriff: +7 zum Treffen, Reichweite:1,5 m .,\nein Ziel. Treffer: 11 (2d6 + 4) Schnittschaden."
+      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft.,\none target. Hit: 11 (2d6 + 4) slashing damage."
     },
     {
-      "name": "Kalter Atem (Aufladezeit 5–6)",
+      "name": "Cold Breath (Recharge 5–6)",
       "type": "special",
-      "text": "Der Drachenkopf stößt\neinen eisigen Luftstrom in Form eines 4,5 Meter breiten\nKegels aus. Jedes Wesen in diesem Bereich muss einenDC 15  Konstitutions-\nRettungswurf durchführen und erleidet bei einem misslungenen\nRettungswurf 31 (7d8) Kälteschaden oder bei einem erfolgreichen Rettungswurf die Hälfte dieses Schadens."
+      "text": "The dragon head exhales\na freezing blast of icy air in a 15-foot\ncone. Each creature in that area must make a DC 15 Constitution\nsaving throw, taking 31 (7d8) cold damage on a failed\nsave, or half as much damage on a successful one."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "Darkvision 60 ft., passive Perception 18",
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/arctic-chimera",
+  "aliases": [
+    "Arktische Chimäre"
+  ]
 }

@@ -1,24 +1,24 @@
 {
   "id": "marine-ruestung",
   "type": "item",
-  "name": "Marine Rüstung",
+  "name": "Mariner's Armor",
   "vendors": [
-    "Ishmar's Magisches Allerlei",
-    "Zaubererturm",
-    "Schmied",
-    "Zwergenschmied",
-    "Abenteurerladen",
-    "Fischer"
+    "Ishmar's Magical Sundries",
+    "Wizard's Tower",
+    "Blacksmith",
+    "Dwarven Smith",
+    "Adventurer's Shop",
+    "Fishmonger"
   ],
   "rules_version": "2024",
-  "source": "PHB'24",
+  "source": "XDMG",
   "item_category": "armor",
-  "rarity": "ungewöhnlich",
+  "rarity": "uncommon",
   "requires_attunement": false,
   "attunement_text": "",
   "consumable": false,
-  "equippable": false,
-  "equip_slot": null,
+  "equippable": true,
+  "equip_slot": "armor",
   "stackable": true,
   "weight": {
     "value": 0,
@@ -26,7 +26,7 @@
   },
   "price": {
     "amount": 0,
-    "currency": "GM"
+    "currency": "gp"
   },
   "weapon": null,
   "armor": null,
@@ -42,10 +42,23 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "Kann jede Art Rüstung sein. Der Träger hat eine Schwimmgeschwindigkeit gleich seiner Laufgeschwindigkeit. Wenn der TRäger seinen Zug unter Wasser mit 0 TP beginnt bekommt es sofort 1W4 TP zurück. Das funktioniert nur einmal pro Tag.",
+  "text": "While wearing this armor, you have a Swim Speed equal to your Speed. In addition, if you start your turn underwater with 0 Hit Points, you immediately regain 1d4 Hit Points. The armor can't heal anyone again until the next dawn.\n\nThe armor is decorated with fish and shell motifs.",
   "tags": [
-    "rüstung",
-    "abwehr",
-    "magisch"
+    "armor",
+    "equippable",
+    "slot-armor",
+    "defense",
+    "magic"
+  ],
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/magicvariants.json",
+  "source_page_number": 278,
+  "aliases": [
+    "Marine Rüstung"
+  ],
+  "hands_required": 0,
+  "inferred_equipment": true,
+  "inferred_tags": [
+    "equippable",
+    "slot-armor"
   ]
 }

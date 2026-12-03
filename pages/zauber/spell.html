@@ -22,7 +22,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, renderCompleteRecord, renderRecordFields } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, renderCompleteRecord, renderRecordFields, renderRuleRolls, renderRollExpressionHtml } from "../../lib.js?v=codex-20261008";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
@@ -59,6 +59,13 @@
     const effectHtml = spell.html
       ? `<div class="mini-box-text">${spell.html}</div>`
       : (spell.text ? `<div class="mini-box-text">${renderRichText(spell.text, { lookups: { spell: spellLookup } })}</div>` : "");
+    const checks = renderRuleRolls(spell, "spell");
+    const numberSummary = (field, entries) => (Array.isArray(entries) ? entries : []).map(entry => {
+      const base = entry.dice ? renderRollExpressionHtml(entry.dice) : escapeHtml(entry.amount ?? "");
+      const modifier = entry.add_ability_modifier ? " + Zauberattributsmodifikator" : "";
+      const type = entry.type_choices?.length ? entry.type_choices.join(" / ") : entry.type === "varies" ? "" : entry.type;
+      return base ? `<div><b>${field}:</b> ${base}${modifier}${type ? ` · ${escapeHtml(type)}` : ""}</div>` : "";
+    }).join("");
 
     view.innerHTML = `
       ${renderEntityArtwork(spell, "spell", { detail:true })}
@@ -74,6 +81,9 @@
           ${spell.components ? `<div><b>Komponenten:</b> ${renderRichText(spell.components, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : ""}
           ${spell.duration ? `<div><b>Dauer:</b> ${renderRichText(spell.duration, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : ""}
           <div><b>Ritual:</b> ${spell.ritual ? "Ja" : "Nein"} · <b>Konzentration:</b> ${spell.concentration ? "Ja" : "Nein"}</div>
+          ${checks ? `<div>${checks}</div>` : ""}
+          ${numberSummary("Schaden", spell.damage)}
+          ${numberSummary("Heilung", spell.healing)}
         </div>
       </div>
 

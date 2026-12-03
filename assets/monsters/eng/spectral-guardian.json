@@ -14,9 +14,10 @@
   "ac": 14,
   "hp": {
     "average": 110,
-    "formula": ""
+    "formula": "13d8 + 52"
   },
   "speed": {
+    "walk": 0,
     "fly": 60
   },
   "abilities": {
@@ -66,5 +67,17 @@
       "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) necrotic damage. If the target is a creature, it must succeed on a DC 14 Wisdom saving throw or be frightened and have its speed reduced to 0; both effects last until the end of its next turn."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "saving_throws": "Dex +7, Wis +6",
+  "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 13",
+  "damage_immunities": [
+    "cold, necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, fire, lightning, thunder; bludgeoning, piercing, and slashing damage from nonmagical weapons"
+  ],
+  "speed_note": "0 ft., fly 60 ft. (hover)"
 }

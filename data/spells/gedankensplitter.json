@@ -1,18 +1,84 @@
 {
   "id": "gedankensplitter",
-  "name": "Gedankensplitter",
+  "name": "Mind Sliver",
   "level": 0,
-  "school": "Verzauberung",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
+  "school": "Enchantment",
+  "casting_time": "1 Action",
+  "range": "60 feet",
   "components": "V",
-  "duration": "1 Runde (6 s)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Zauberer",
-    "Hexenmeister",
-    "Magier"
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
   ],
-  "text": "Du bohrst einen desorientierenden Dorn psychischer Energie in die Gedanken einer Kreatur in Reichweite, die du sehen kannst.\nDas Ziel muss einen INT-Rettungswurf machen.\nBei Fehlschlag: 1W6 psychischer Schaden und es subtrahiert 1W4 von seinem nächsten Rettungswurf vor dem Ende deines nächsten Zuges.\n\nAuf höheren Level: Schaden steigt um je 1W6 auf Level 5, 11 und 17."
+  "text": "You try to temporarily sliver the mind of one creature you can see within range. The target must succeed on an Intelligence saving throw or take 1d6 Psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "source": "XPHB",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
+  "source_page_number": 298,
+  "aliases": [
+    "Gedankensplitter"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "int",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "psychic",
+      "dice": "1d6",
+      "timing": "failed-save",
+      "text": "The target must succeed on an Intelligence saving throw or take 1d6 Psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "character-level",
+      "thresholds": [
+        {
+          "level": 5,
+          "dice": "2d6"
+        },
+        {
+          "level": 11,
+          "dice": "3d6"
+        },
+        {
+          "level": 17,
+          "dice": "4d6"
+        }
+      ],
+      "target": "damage",
+      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "cantrip",
+    "school-enchantment",
+    "saving-throw",
+    "save-int",
+    "damage",
+    "damage-psychic",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "cantrip",
+    "school-enchantment",
+    "saving-throw",
+    "save-int",
+    "damage",
+    "damage-psychic",
+    "scaling"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 9,
   "hp": {
     "average": 51,
-    "formula": ""
+    "formula": "6d10 + 18"
   },
   "speed": {
+    "walk": 10,
     "swim": 10
   },
   "abilities": {
@@ -59,5 +60,15 @@
       "text": "The mudbog moves up to its speed. While doing so, it can\nenter Medium or smaller creatures’ spaces. Whenever the mudbog enters\na creature’s space, the creature must make a DC 13 Dexterity saving throw.\nOn a successful save, the creature can choose to be pushed 5 feet back or\nto the side of the mudbog. A creature that chooses not to be pushed suffers\nthe consequences of a failed saving throw. On a failed save, the creature\nis engulfed and the mudbog enters the creature’s space. The creature takes\n10 (3d6) acid damage. The engulfed creature can’t breathe, is restrained,\nand takes 21 (6d6) acid damage at the start of each of the ooze’s turns.\nWhen the mudbog moves, the engulfed creature moves with it.\n\nAn engulfed creature can try to escape by taking an action to make a\nDC 13 Strength check. On a success, the creature escapes and enters a\nspace of its choice within 5 feet of the ooze."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 10",
+  "damage_immunities": [
+    "acid, psychic"
+  ],
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion, frightened, prone"
+  ],
+  "damage_resistances": [
+    "fire"
+  ]
 }

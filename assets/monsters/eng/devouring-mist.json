@@ -14,9 +14,10 @@
   "ac": 15,
   "hp": {
     "average": 123,
-    "formula": ""
+    "formula": "19d10 + 19"
   },
   "speed": {
+    "walk": 0,
     "fly": 40
   },
   "abilities": {
@@ -36,7 +37,8 @@
   ],
   "challenge": {
     "cr": "10",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5900
   },
   "traits": [
     {
@@ -59,5 +61,17 @@
       "text": "One creature other than a construct or undead that is in\nthe devouring mist’s space must make a DC 16 Constitution saving throw.\nOn a failed save, the target takes 28 (8d6) necrotic damage and its hit point\nmaximum is reduced by an amount equal to the necrotic damage taken. In\naddition, the mist regains hit points equal to that amount. This reduction\nto the target’s hit point maximum lasts until the target finishes a long rest.\nIt dies if this effect reduces its hit point maximum to 0.\n\nA humanoid slain by this attack rises 24 hours later as a zombie under\nthe mist’s control, unless the humanoid is restored to life or its body is\ndestroyed. The mist can have no more than twelve zombies under its\ncontrol at one time."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "darkvision 60 ft., passive Perception 15",
+  "damage_immunities": [
+    "cold, necrotic, poison"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+  ],
+  "damage_resistances": [
+    "acid, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "speed_note": "0 ft., fly 40 ft. (hover)"
 }

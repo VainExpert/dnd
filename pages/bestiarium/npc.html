@@ -37,16 +37,19 @@
       entityLinkHtml,
       formatSpeedList,
       renderRollExpressionHtml,
+      renderRuleRolls,
       normalizeEntityRef,
       renderCompleteRecord
     } from "../../lib.js?v=codex-20261008";
+    import { campaignCatalogRecord, campaignError, catalogEditorUrl } from "../../campaign-client.js";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
+    const catalogCampaign = params.get("campaign");
     const isPublicSite = !!window.DND_PUBLICATION;
-    const isPlayerView = isPublicSite || params.get("view") === "player";
+    const isPlayerView = !catalogCampaign && (isPublicSite || params.get("view") === "player");
 
     if (!id) {
       view.innerHTML = "<p>Fehlende NSC-ID.</p>";
@@ -121,19 +124,20 @@
         background: raw.background || "",
         personality: raw.personality || "",
         inventory: Array.isArray(raw.inventory) ? raw.inventory : [],
-        traits: Array.isArray(raw.traits) ? raw.traits.map(t => ({ name: t.name, text: t.text ?? t.value ?? "" })) : [],
-        actions: Array.isArray(raw.actions) ? raw.actions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
-        bonus_actions: Array.isArray(raw.bonus_actions) ? raw.bonus_actions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
-        reactions: Array.isArray(raw.reactions) ? raw.reactions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
+        traits: Array.isArray(raw.traits) ? raw.traits : [],
+        actions: Array.isArray(raw.actions) ? raw.actions : [],
+        bonus_actions: Array.isArray(raw.bonus_actions ?? raw["bonus-actions"]) ? raw.bonus_actions ?? raw["bonus-actions"] : [],
+        reactions: Array.isArray(raw.reactions) ? raw.reactions : [],
         legendary_description: raw.legendary_description || "",
-        legendary_actions: Array.isArray(raw.legendary_actions) ? raw.legendary_actions.map(a => ({ name: a.name, text: a.text ?? a.value ?? a.type ?? "" })) : [],
+        legendary_actions: Array.isArray(raw.legendary_actions ?? raw["legendary-actions"]) ? raw.legendary_actions ?? raw["legendary-actions"] : [],
         spellcasting: Array.isArray(raw.spellcasting) ? raw.spellcasting : []
       };
     }
 
     let rawNpc;
     async function loadNpc(idParam){
-      const record = await loadRecord("../../data/monsters/npc", idParam);
+      const record = catalogCampaign ? await campaignCatalogRecord(catalogCampaign, "npcs", idParam)
+        : await loadRecord("../../data/monsters/npc", idParam);
       rawNpc = record;
       return record ? normalizeNpcData(record) : null;
     }
@@ -233,14 +237,20 @@
         return `
           <div class="mini" style="margin-bottom:10px;">
             ${entry?.name ? `<div><b>${linkifyRefs(entry.name, { lookups: { spell: spellLookup } })}</b></div>` : ""}
-            ${entry?.text ? `<div style="margin:4px 0 6px 0;">${renderMarkdownText(entry.text, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : ""}
+            ${entry?.text ? `<div style="margin:4px 0 6px 0;">${renderMarkdownText(entry.text, { lookups: { spell: spellLookup }, inlineOnly: true })} ${renderRuleRolls(entry, "creature")}</div>` : ""}
             ${groups}
           </div>
         `;
       }).join("");
     }
 
+    function renderAction(action) {
+      const description = action.text ?? action.value ?? action.type ?? "";
+      return `<div class="mini"><b>${linkifyRefs(action.name, { lookups: { spell: spellLookup } })}.</b> ${renderMarkdownText(description, { lookups: { spell: spellLookup }, inlineOnly: true })} ${renderRuleRolls(action, "creature")}</div>`;
+    }
+
     function npcActions(n){
+      if (catalogCampaign) return `<a class="select" href="${escapeHtml(catalogEditorUrl(catalogCampaign, "npcs", id))}">JSON bearbeiten</a>`;
       const currentId = encodeURIComponent(n.id || id || n.name || "");
       return `<div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;">
         <a class="select" href="npc.html?id=${currentId}&view=${isPublicSite ? "player" : isPlayerView ? "gm" : "player"}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
@@ -269,12 +279,18 @@
       `;
     }
 
-    const n = await loadNpc(id);
-    if (!n) {
+    const n = await loadNpc(id).catch(error => {
+      if (!catalogCampaign) throw error;
+      view.textContent = campaignError(error);
+      return null;
+    });
+    if (n) renderNpc(n);
+    else if (!catalogCampaign) {
       view.innerHTML = `<p>NSC nicht gefunden: <code>${escapeHtml(id)}</code></p>`;
       throw new Error("NSC nicht gefunden");
     }
 
+    function renderNpc(n) {
     titleEl.textContent = n.name || "NSC";
 
     const subtitle = [n.race, n.role, n.faction].filter(Boolean).join(" • ");
@@ -369,7 +385,7 @@
         <div class="mini-box" style="margin-top:12px;">
           <div class="mini-box-title">Eigenschaften</div>
           <div class="mini-box-text">
-            ${n.traits.map(t => `<div class="mini"><b>${linkifyRefs(t.name, { lookups: { spell: spellLookup } })}.</b> ${renderMarkdownText(t.text, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`).join("")}
+            ${n.traits.map(renderAction).join("")}
           </div>
         </div>
       ` : ""}
@@ -378,7 +394,7 @@
         <div class="mini-box" style="margin-top:12px;">
           <div class="mini-box-title">Aktionen</div>
           <div class="mini-box-text">
-            ${n.actions.map(a => `<div class="mini"><b>${linkifyRefs(a.name, { lookups: { spell: spellLookup } })}.</b> ${renderMarkdownText(a.text || "", { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`).join("")}
+            ${n.actions.map(renderAction).join("")}
           </div>
         </div>
       ` : ""}
@@ -387,7 +403,7 @@
         <div class="mini-box" style="margin-top:12px;">
           <div class="mini-box-title">Bonusaktionen</div>
           <div class="mini-box-text">
-            ${n.bonus_actions.map(a => `<div class="mini"><b>${linkifyRefs(a.name, { lookups: { spell: spellLookup } })}.</b> ${renderMarkdownText(a.text || "", { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`).join("")}
+            ${n.bonus_actions.map(renderAction).join("")}
           </div>
         </div>
       ` : ""}
@@ -396,7 +412,7 @@
         <div class="mini-box" style="margin-top:12px;">
           <div class="mini-box-title">Reaktionen</div>
           <div class="mini-box-text">
-            ${n.reactions.map(a => `<div class="mini"><b>${linkifyRefs(a.name, { lookups: { spell: spellLookup } })}.</b> ${renderMarkdownText(a.text || "", { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`).join("")}
+            ${n.reactions.map(renderAction).join("")}
           </div>
         </div>
       ` : ""}
@@ -406,7 +422,7 @@
           <div class="mini-box-title">Legendäre Aktionen</div>
           <div class="mini-box-text">
             ${n.legendary_description ? `<div class="mini">${renderMarkdownText(n.legendary_description, { lookups: { spell: spellLookup } })}</div>` : ""}
-            ${n.legendary_actions.map(a => `<div class="mini"><b>${linkifyRefs(a.name, { lookups: { spell: spellLookup } })}.</b> ${renderMarkdownText(a.text || "", { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`).join("")}
+            ${n.legendary_actions.map(renderAction).join("")}
           </div>
         </div>
       ` : ""}
@@ -415,14 +431,15 @@
         <div class="mini-box" style="margin-top:12px;">
           <div class="mini-box-title">Charakter</div>
           <div class="mini-box-text">
-            ${n.background ? `<div class="mini"><b>Hintergrund:</b> ${renderRichText(n.background)}</div>` : ""}
-            ${n.personality ? `<div class="mini"><b>Persönlichkeit:</b> ${renderRichText(n.personality)}</div>` : ""}
+            ${n.background ? `<div class="mini"><b>Hintergrund:</b> ${renderMarkdownText(n.background)}</div>` : ""}
+            ${n.personality ? `<div class="mini"><b>Persönlichkeit:</b> ${renderMarkdownText(n.personality)}</div>` : ""}
             ${(n.inventory && n.inventory.length) ? `<div class="mini"><b>Inventar:</b>${renderRichList(n.inventory)}</div>` : ""}
           </div>
         </div>
       ` : ""}
     `;
     view.insertAdjacentHTML("beforeend", renderCompleteRecord(rawNpc, { lookups:{spell:spellLookup} }));
+    }
     }
   </script>
 </body>

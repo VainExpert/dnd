@@ -1,22 +1,32 @@
 {
   "name": "Worg",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 335,
   "size": "Large",
   "type": {
-    "type": "monstrosity",
+    "type": "fey",
     "tags": [
       "large",
-      "monstrosity",
+      "fey",
       "cr1/2",
       "monster-manual"
     ]
   },
   "alignment": "neutral evil",
   "ac": 13,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 26,
-    "formula": ""
+    "formula": "4d10 + 4"
   },
-  "speed": {},
+  "speed": {
+    "walk": 50
+  },
   "abilities": {
     "str": 16,
     "dex": 13,
@@ -32,23 +42,41 @@
     "Goblin",
     "Worg"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 14",
   "challenge": {
     "cr": "1/2",
     "xp": 100,
     "proficiency_bonus": 2
   },
-  "traits": [
-    {
-      "name": "Keen Hearing and Smell",
-      "text": "The worg has advantage on Wisdom (Perception) checks that rely on hearing or smell."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage, and the next attack roll made against the target before the start of the worg's next turn has Advantage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "1d8+3",
+          "average": 7,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Forest",
+    "Grassland",
+    "Hill",
+    "Planar, Feywild"
+  ]
 }

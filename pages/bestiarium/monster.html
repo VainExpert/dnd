@@ -30,23 +30,27 @@
       fmtSigned,
       mod,
       normalizeMonster,
+      monsterSizeLabels,
       normalizeSpell,
       linkifyRefs,
       renderRichText,
       renderRollExpressionHtml,
+      renderRuleRolls,
       buildLookupIndex,
       resolveEntityRef,
       entityLinkHtml,
       normalizeEntityRef,
       renderEntityArtwork, renderRecordFields, renderCompleteRecord
     } from "../../lib.js?v=codex-20261008";
+    import { campaignCatalogRecord, campaignError, catalogEditorUrl } from "../../campaign-client.js";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
+    const catalogCampaign = params.get("campaign");
     const isPublicSite = !!window.DND_PUBLICATION;
-    const isPlayerView = isPublicSite || params.get("view") === "player";
+    const isPlayerView = !catalogCampaign && (isPublicSite || params.get("view") === "player");
 
     if (!id) {
       view.innerHTML = "<p>Fehlende Monster-ID.</p>";
@@ -55,7 +59,8 @@
 
     let rawMonster;
     async function loadMonster(idParam) {
-      const record = await loadRecord("../../data/monsters", idParam);
+      const record = catalogCampaign ? await campaignCatalogRecord(catalogCampaign, "monsters", idParam)
+        : await loadRecord("../../data/monsters", idParam);
       rawMonster = record;
       return record ? normalizeMonster(record) : null;
     }
@@ -141,7 +146,7 @@
         return `
           <div class="mini" style="margin-bottom:10px;">
             ${entry?.name ? `<div><b>${linkifyRefs(entry.name, { lookups: { spell: spellLookup } })}</b></div>` : ""}
-            ${entry?.text ? `<div style="margin:4px 0 6px 0;">${renderRichText(entry.text, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : ""}
+            ${entry?.text ? `<div style="margin:4px 0 6px 0;">${renderRichText(entry.text, { lookups: { spell: spellLookup }, inlineOnly: true })} ${renderRuleRolls(entry, "creature")}</div>` : ""}
             ${groups}
           </div>
         `;
@@ -149,6 +154,7 @@
     }
 
     function monsterActions(m){
+      if (catalogCampaign) return `<a class="select" href="${escapeHtml(catalogEditorUrl(catalogCampaign, "monsters", id))}">JSON bearbeiten</a>`;
       const currentId = encodeURIComponent(m.id || id || m.name || "");
       return `<div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;">
         <a class="select" href="monster.html?id=${currentId}&view=${isPublicSite ? "player" : isPlayerView ? "gm" : "player"}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
@@ -189,7 +195,7 @@
       titleEl.textContent = m.name || "Monster";
 
       const ab = m.abilities || {};
-      const typeLine = `${m.size || "—"} ${m.type?.type || "—"}, ${m.alignment || "—"}`;
+      const typeLine = `${monsterSizeLabels(m).join(" oder ") || "—"} ${m.type?.type || "—"}, ${m.alignment || "—"}`;
 
       if (isPlayerView) {
         renderPlayerMonster(m, typeLine);
@@ -211,10 +217,24 @@
       const languagesLine = Array.isArray(m.languages) ? m.languages.join(", ") : formatList(m.languages);
 
       const legIntro = m.legendary_actions_intro ? `<div class="mini">${renderRichText(m.legendary_actions_intro, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>` : "";
-      const legActions = (m.legendary_actions || []).map(action => {
+      function renderAction(action) {
         const cost = action.cost != null ? ` (Kosten ${action.cost})` : "";
-        return `<div class="mini"><b>${linkifyRefs(action.name, { lookups: { spell: spellLookup } })}${escapeHtml(cost)}.</b> ${renderRichText(action.text || "", { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`;
-      }).join("");
+        return `<div class="mini"><b>${linkifyRefs(action.name, { lookups: { spell: spellLookup } })}${escapeHtml(cost)}.</b> ${renderRichText(action.text || action.type || "", { lookups: { spell: spellLookup }, inlineOnly: true })} ${renderRuleRolls(action, "creature")}</div>`;
+      }
+
+      const actionSections = [
+        ["Eigenschaften", m.traits],
+        ["Aktionen", m.actions],
+        ["Bonusaktionen", m.bonus_actions],
+        ["Reaktionen", m.reactions],
+        ["Legendäre Aktionen", m.legendary_actions, legIntro],
+        ["Hortaktionen", m.lair_actions],
+        ["Mythische Aktionen", m.mythic_actions]
+      ].filter(([, entries]) => entries?.length).map(([label, entries, intro = ""]) => `
+        <div class="mini-box" style="margin-top:12px;">
+          <div class="mini-box-title">${label}</div>
+          <div class="mini-box-text">${intro}${entries.map(renderAction).join("")}</div>
+        </div>`).join("");
 
       view.innerHTML = `
         ${monsterActions(m)}
@@ -222,11 +242,13 @@
         <span class="section-eyebrow">Das Bestiarium</span>
         <h1>${escapeHtml(m.name)}</h1>
         <p class="muted">${escapeHtml(typeLine)}</p>
+        ${m.stat_block_name ? `<p class="muted">Statblock: ${escapeHtml(m.stat_block_name)}</p>` : ""}
 
         <div class="mini-box">
           <div class="mini-box-title">Werte</div>
           <div class="mini-box-text">
             <div><b>RK:</b> ${escapeHtml(m.ac)}${m.ac_note ? ` <span class="muted">(${linkifyRefs(m.ac_note, { lookups: { spell: spellLookup } })})</span>` : ""}</div>
+            ${Number.isFinite(m.initiative?.bonus) && Number.isFinite(m.initiative?.score) ? `<div><b>Initiative:</b> ${fmtSigned(m.initiative.bonus)} (${escapeHtml(m.initiative.score)})</div>` : ""}
             <div><b>TP:</b> ${escapeHtml(m.hp?.average)}${m.hp?.formula ? ` <span class="muted">(${renderHitDice(m.hp.formula)})</span>` : ""}</div>
             <div><b>Bewegung:</b> ${escapeHtml(formatSpeed(m.speed))}</div>
             <div style="margin-top:8px;">
@@ -260,27 +282,7 @@
           </div>
         ` : ""}
 
-        ${(m.traits && m.traits.length) ? `
-          <div class="mini-box" style="margin-top:12px;">
-            <div class="mini-box-title">Eigenschaften</div>
-            <div class="mini-box-text">
-              ${m.traits.map(trait => `<div class="mini"><b>${linkifyRefs(trait.name, { lookups: { spell: spellLookup } })}.</b> ${renderRichText(trait.text || "", { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`).join("")}
-            </div>
-          </div>` : ""}
-
-        ${(m.actions && m.actions.length) ? `
-          <div class="mini-box" style="margin-top:12px;">
-            <div class="mini-box-title">Aktionen</div>
-            <div class="mini-box-text">
-              ${m.actions.map(action => `<div class="mini"><b>${linkifyRefs(action.name, { lookups: { spell: spellLookup } })}.</b> ${renderRichText(action.text || action.type || "", { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`).join("")}
-            </div>
-          </div>` : ""}
-
-        ${(m.legendary_actions && m.legendary_actions.length) ? `
-          <div class="mini-box" style="margin-top:12px;">
-            <div class="mini-box-title">Legendäre Aktionen</div>
-            <div class="mini-box-text">${legIntro}${legActions}</div>
-          </div>` : ""}
+        ${actionSections}
 
         <p class="muted" style="margin-top:12px;">
           ${m.challenge?.cr != null && m.challenge.cr !== "" ? `<b>HG:</b> ${escapeHtml(m.challenge.cr)}` : ""}
@@ -289,15 +291,17 @@
           ${m.source ? ` • <b>Quelle:</b> ${escapeHtml(typeof m.source === "string" ? m.source : "homebrew")}` : ""}
         </p>
       `;
-      const extraFields = Object.fromEntries(Object.entries(rawMonster).filter(([key]) => !["id","name","sourceFile","size","type","alignment","ac","ac_note","hp","speed","abilities","saving_throws","skills","senses","languages","damage_vulnerabilities","damage_resistances","damage_immunities","condition_immunities","spellcasting","traits","actions","legendary_actions","legendary_actions_intro","challenge","xp","source"].includes(key)));
+      const extraFields = Object.fromEntries(Object.entries(rawMonster).filter(([key]) => !["id","name","sourceFile","size","size_options","type","alignment","ac","ac_note","initiative","stat_block_name","hp","speed","abilities","saving_throws","skills","senses","languages","damage_vulnerabilities","damage_resistances","damage_immunities","condition_immunities","spellcasting","traits","actions","bonus_actions","reactions","legendary_actions","lair_actions","mythic_actions","legendary_actions_intro","challenge","xp","source"].includes(key.replaceAll("-", "_"))));
       if (Object.keys(extraFields).length) view.insertAdjacentHTML("beforeend", `<div class="mini-box" style="margin-top:18px;"><div class="mini-box-title">Weitere Fähigkeiten &amp; Hintergründe</div>${renderRecordFields(extraFields, { lookups:{spell:spellLookup} })}</div>`);
       view.insertAdjacentHTML("beforeend", renderCompleteRecord(rawMonster, { lookups:{spell:spellLookup} }));
       }
     } catch (error) {
-      if (!view.innerHTML.trim()) {
+      if (catalogCampaign && !view.innerHTML.trim()) {
+        view.textContent = campaignError(error);
+      } else if (!view.innerHTML.trim()) {
         view.innerHTML = `<p>Fehler beim Laden des Monsters: <code>${escapeHtml(id)}</code></p>`;
       }
-      console.error(error);
+      if (!catalogCampaign || !error.status) console.error(error);
     }
   </script>
 </body>

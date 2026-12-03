@@ -1,5 +1,9 @@
 {
   "name": "Zombie",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 346,
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -12,11 +16,17 @@
   },
   "alignment": "neutral evil",
   "ac": 8,
-  "hp": {
-    "average": 22,
-    "formula": ""
+  "initiative": {
+    "bonus": -2,
+    "score": 8
   },
-  "speed": {},
+  "hp": {
+    "average": 15,
+    "formula": "2d8 + 6"
+  },
+  "speed": {
+    "walk": 20
+  },
   "abilities": {
     "str": 13,
     "dex": 6,
@@ -27,8 +37,9 @@
   },
   "skills": {},
   "languages": [
-    "understands all languages it spoke in life but can't speak"
+    "understands Common plus one other language but can't speak"
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 8",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -37,15 +48,54 @@
   "traits": [
     {
       "name": "Undead Fortitude",
-      "text": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+      "text": "If damage reduces the zombie to 0 Hit Points, it makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, the zombie drops to 1 Hit Point instead.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "con",
+          "dc": 5,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Slam",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage."
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Bludgeoning damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "bludgeoning",
+          "dice": "1d8+1",
+          "average": 5,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "saving_throws": {
+    "wis": 0
+  },
+  "damage_immunities": [
+    "poison"
+  ],
+  "condition_immunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "habitat": [
+    "Planar, Shadowfell",
+    "Underdark",
+    "Urban"
+  ]
 }

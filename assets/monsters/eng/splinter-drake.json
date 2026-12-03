@@ -14,9 +14,11 @@
   "ac": 16,
   "hp": {
     "average": 114,
-    "formula": ""
+    "formula": "12d10 + 48"
   },
-  "speed": {},
+  "speed": {
+    "walk": 40
+  },
   "abilities": {
     "str": 17,
     "dex": 15,
@@ -35,7 +37,8 @@
   ],
   "challenge": {
     "cr": "9",
-    "proficiency_bonus": 4
+    "proficiency_bonus": 4,
+    "xp": 5000
   },
   "traits": [
     {
@@ -65,5 +68,13 @@
       "text": "The splinter drake emits a spray of\nthorns in a 40-foot cone. Creatures within this area must make a DC 16\nDexterity saving throw, taking 21 (6d6) piercing damage and 28 (8d6)\npoison damage on a failed saving throw, or half as much damage on a\nsuccessful saving throw."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 15",
+  "condition_immunities": [
+    "blinded, charmed, deafened, exhaustion"
+  ],
+  "damage_resistances": [
+    "cold, fire"
+  ]
 }

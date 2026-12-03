@@ -1,5 +1,9 @@
 {
   "name": "Blue Slaad",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 285,
   "size": "Large",
   "type": {
     "type": "aberration",
@@ -12,11 +16,17 @@
   },
   "alignment": "chaotic neutral",
   "ac": 15,
-  "hp": {
-    "average": 123,
-    "formula": ""
+  "initiative": {
+    "bonus": 2,
+    "score": 12
   },
-  "speed": {},
+  "hp": {
+    "average": 133,
+    "formula": "14d10 + 56"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 20,
     "dex": 15,
@@ -29,43 +39,45 @@
     "Perception": 1
   },
   "languages": [
-    "Slaad",
-    "telepathy 60 ft."
+    "Slaad; telepathy 60 ft."
   ],
+  "senses": "Darkvision 60 ft.; Passive Perception 11",
   "challenge": {
     "cr": "7",
+    "xp": 2900,
     "proficiency_bonus": 3
   },
   "traits": [
     {
       "name": "Magic Resistance",
-      "text": "The slaad has advantage on saving throws against spells and other magical effects"
+      "text": "The slaad has Advantage on saving throws against spells and other magical effects."
     },
     {
       "name": "Regeneration",
-      "text": "The slaad regains 10 hit points at the start of its turn if it has at least 1 hit point."
-    },
-    {
-      "name": "Variant: Control Gem",
-      "text": "Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being charmed while so controlled.\n\nCertain spells can be used to acquire the gem. If the slaad fails its saving throw against imprisonment, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A wish spell, if cast in the slaad's presence, can be worded to acquire the gem.\n\nA greater restoration spell cast on the slaad destroys the gem without harming the slaad.\n\nSomeone who is proficient in Wisdom (Medicine) can remove the gem from an incapacitated slaad. Each try requires 1 minute of uninterrupted work and a successful DC 20 Wisdom (Medicine) check. Each failed attempt deals 22 (4d10) psychic damage to the slaad."
+      "text": "The slaad regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The slaad makes three attacks: one with its bite and two with its claws."
+      "text": "The slaad makes three Mutating Claw attacks."
     },
     {
-      "name": "Bite",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) piercing damage."
-    },
-    {
-      "name": "Claw",
-      "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be infected with a disease called chaos phage. While infected, the target can't regain hit points, and its hit point maximum is reduced by 10 (3d6) every 24 hours. If the disease reduces the target's hit point maximum to 0, the target instantly transforms into a red slaad or, if it has the ability to cast spells of 3rd level or higher, a green slaad. Only a wish spell can reverse the transformation."
+      "name": "Mutating Claw",
+      "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 12 (2d6 + 5) Slashing damage plus 3 (1d6) Poison damage. If the target is a Humanoid not cursed by a slaad, it is subjected to the following effect. Constitution Saving Throw: DC 15. Failure: The target is cursed. The cursed target can't regain Hit Points, and its Hit Point maximum decreases by 10 (3d6) after every 24 hours and doesn't return to normal after finishing a Long Rest. If the curse reduces the target's Hit Point maximum to 0, the curse ends, and instead of dying, the target instantly transforms into a Red Slaad or, if it can cast spells of level 3 or higher, a Green Slaad. Only a Wish spell can reverse this transformation."
     }
   ],
-  "source": "creature"
+  "damage_resistances": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "thunder"
+  ],
+  "habitat": [
+    "Planar, Limbo"
+  ],
+  "treasure": [
+    "Any"
+  ]
 }

@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 5,
-    "formula": ""
+    "formula": "2d4"
   },
   "speed": {
+    "walk": 40,
     "climb": 30
   },
   "abilities": {
@@ -46,15 +47,42 @@
     },
     {
       "name": "Aura of Misfortune",
-      "text": "Whenever a non-evil creature\nwithin 15 feet of the cat makes a skill check, they\nsubtract a d4 from the result. Whenever the cat is\nkilled, the creature that killed it must succeed on a\nDC 9 Charisma saving throw or by affected by the\n<i>bane</i> spell for the next 10 minutes."
+      "text": "Whenever a non-evil creature\nwithin 15 feet of the cat makes a skill check, they\nsubtract a d4 from the result. Whenever the cat is\nkilled, the creature that killed it must succeed on a\nDC 9 Charisma saving throw or by affected by the\n<i>bane</i> spell for the next 10 minutes.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "cha",
+          "dc": 9,
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
   "actions": [
     {
       "name": "Claws",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft.,\none target. Hit: 2 (1d4) slashing damage."
+      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft.,\none target. Hit: 2 (1d4) slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 2,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "1d4",
+          "average": 2,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 60 ft., passive Perception 13"
 }

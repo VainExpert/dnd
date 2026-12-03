@@ -15,9 +15,10 @@
   "ac": 17,
   "hp": {
     "average": 405,
-    "formula": ""
+    "formula": "30d12 + 210"
   },
   "speed": {
+    "walk": 40,
     "fly": 40
   },
   "abilities": {
@@ -38,7 +39,8 @@
   ],
   "challenge": {
     "cr": "26",
-    "proficiency_bonus": 8
+    "proficiency_bonus": 8,
+    "xp": 90000
   },
   "traits": [
     {
@@ -66,6 +68,50 @@
       "text": "When Orcus casts animate dead or create undead, he chooses the level at which the spell is cast, and the creatures created by the spells remain under his control indefinitely. Additionally, he can cast create undead even when it isn't night."
     }
   ],
-  "actions": [],
-  "source": "creature"
+  "actions": [
+    {
+      "name": "Multiattack",
+      "type": "special",
+      "text": "Orcus makes two Wand of Orcus attacks."
+    },
+    {
+      "name": "Wand of Orcus",
+      "type": "special",
+      "text": "Melee Weapon Attack: +19 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) bludgeoning damage plus 13 (2d12) necrotic damage."
+    },
+    {
+      "name": "Tail",
+      "type": "special",
+      "text": "Melee Weapon Attack: +16 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) piercing damage plus 9 (2d8) poison damage."
+    }
+  ],
+  "source": "creature",
+  "source_page_number": 153,
+  "ac_note": "(natural armor), 20 with the Wand of Orcus",
+  "saving_throws": "Dex +10, Con +15, Wis +13",
+  "senses": "truesight 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "necrotic, poison; bludgeoning, piercing, and slashing from nonmagical attacks"
+  ],
+  "condition_immunities": [
+    "charmed, exhaustion, frightened, poisoned"
+  ],
+  "damage_resistances": [
+    "cold, fire, lightning"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Tail",
+      "text": "Orcus makes one tail attack."
+    },
+    {
+      "name": "A Taste of Undeath",
+      "text": "Orcus casts chill touch (17th level)."
+    },
+    {
+      "name": "Creeping Death (Costs 2 Actions)",
+      "text": "Orcus chooses a point on the ground that he can see within 100 feet of him. A cylinder of swirling necrotic energy 60 feet tall and with a 10-foot radius rises from that point and lasts until the end of Orcus's next turn. Creatures in that area have vulnerability to necrotic damage."
+    }
+  ],
+  "legendary_actions_intro": "Orcus can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. Orcus regains spent legendary actions at the start of his turn."
 }

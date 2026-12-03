@@ -14,9 +14,10 @@
   "ac": 12,
   "hp": {
     "average": 10,
-    "formula": ""
+    "formula": "3d6"
   },
   "speed": {
+    "walk": 30,
     "climb": 30
   },
   "abilities": {
@@ -43,7 +44,15 @@
     },
     {
       "name": "Consume Magic",
-      "text": "Any magical cloth that the thaumaturmite hits starts\nto corrode. Each time the thaumaturmite bites into\na magical cloth which is worn or carried,\nthe bearer of the item must make\na successful DC 12 Dexterity\nsaving throw or the item starts\ncorroding. After two failed\nsaving throws the item loses\nits magical qualities."
+      "text": "Any magical cloth that the thaumaturmite hits starts\nto corrode. Each time the thaumaturmite bites into\na magical cloth which is worn or carried,\nthe bearer of the item must make\na successful DC 12 Dexterity\nsaving throw or the item starts\ncorroding. After two failed\nsaving throws the item loses\nits magical qualities.",
+      "rolls": [
+        {
+          "kind": "save",
+          "ability": "dex",
+          "dc": 12,
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Spider Climb",
@@ -58,8 +67,30 @@
     {
       "name": "Bite",
       "type": "special",
-      "text": "Melee weapon attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) piercing damage."
+      "text": "Melee weapon attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "weapon",
+          "range": "melee",
+          "bonus": 4,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d6+2",
+          "average": 9,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "senses": "darkvision 30 ft., passive Perception 7",
+  "condition_immunities": [
+    "prone"
+  ]
 }

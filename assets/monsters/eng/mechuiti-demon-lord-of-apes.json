@@ -14,9 +14,10 @@
   "ac": 19,
   "hp": {
     "average": 370,
-    "formula": ""
+    "formula": "20d20 + 160"
   },
   "speed": {
+    "walk": 60,
     "climb": 60
   },
   "abilities": {
@@ -113,5 +114,39 @@
       "text": "Each creature of Mechuiti's choice that is within 120 feet of Mechuiti and aware of it must succeed on a DC 24 Wisdom saving throw or become frightened for 1 minute. A frightened creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to Mechuiti's Frightful Presence for the next 24 hours."
     }
   ],
-  "source": "creature"
+  "source": "creature",
+  "ac_note": "natural armor",
+  "saving_throws": "Str +17, Dex + 12, Wis +12",
+  "senses": "truesight 120 ft., passive Perception 22",
+  "damage_immunities": [
+    "acid, fire, lightning, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "condition_immunities": [
+    "charmed, frightened, poisoned, stunned"
+  ],
+  "damage_vulnerabilities": [
+    "cold"
+  ],
+  "legendary_actions": [
+    {
+      "name": "Mechuiti can take 3 legendary actions, choosing from the options below",
+      "text": "Only one legendary action option can be used at a time and only at the end of another creature's turn. Mechuiti regains spent legendary actions at the start of its turn."
+    },
+    {
+      "name": "Move",
+      "text": "Mechuiti moves up to half its speed, using any move it wishes."
+    },
+    {
+      "name": "Burn from Inside",
+      "text": "Mechuiti targets a creature within 120 feet that has Mechuiti's Ichor disease. The creature takes 10 (3d6) fire damage plus 10 (3d6) acid damage, or half damage with a successful DC 24 Constitution saving throw. If the saving throw fails, the creature also catches fire and takes 3 (1d6) fire damage at the start of each of its turns while on fire. A creature can use an action to extinguish a fire on itself or on another creature within reach."
+    },
+    {
+      "name": "Spell (Costs 2 Actions)",
+      "text": "Mechuiti casts a spell."
+    },
+    {
+      "name": "Fiery Corona (Costs 2 Actions)",
+      "text": "Mechuiti uses Immolating Corona."
+    }
+  ]
 }

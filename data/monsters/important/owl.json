@@ -1,5 +1,9 @@
 {
   "name": "Owl",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 366,
   "size": "Tiny",
   "type": {
     "type": "beast",
@@ -12,11 +16,16 @@
   },
   "alignment": "unaligned",
   "ac": 11,
+  "initiative": {
+    "bonus": 1,
+    "score": 11
+  },
   "hp": {
     "average": 1,
-    "formula": ""
+    "formula": "1d4 - 1"
   },
   "speed": {
+    "walk": 5,
     "fly": 60
   },
   "abilities": {
@@ -28,10 +37,11 @@
     "cha": 7
   },
   "skills": {
-    "Perception": 3,
-    "Stealth": 3
+    "Perception": 5,
+    "Stealth": 5
   },
   "languages": [],
+  "senses": "Darkvision 120 ft.; Passive Perception 15",
   "challenge": {
     "cr": "0",
     "xp": 10,
@@ -40,19 +50,35 @@
   "traits": [
     {
       "name": "Flyby",
-      "text": "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
-    },
-    {
-      "name": "Keen Hearing and Sight",
-      "text": "The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+      "text": "The owl doesn't provoke Opportunity Attacks when it flies out of an enemy's reach."
     }
   ],
   "actions": [
     {
       "name": "Talons",
-      "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 1 slashing damage."
+      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 1 Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "amount": 1,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "habitat": [
+    "Arctic",
+    "Forest",
+    "Hill"
+  ]
 }

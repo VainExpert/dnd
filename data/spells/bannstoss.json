@@ -1,19 +1,70 @@
 {
   "id": "bannstoss",
-  "name": "Bannstoß",
+  "name": "Wardaway",
   "level": 1,
-  "school": "Bannmagie",
-  "casting_time": "1 Aktion",
-  "range": "18 m",
-  "components": "V, G, M (Miniatur-Hand aus Lehm)",
-  "duration": "Unmittelbar",
+  "school": "Abjuration",
+  "casting_time": "1 Action",
+  "range": "60 feet",
+  "components": "V, S, M (a miniature clay hand)",
+  "duration": "Instantaneous",
   "concentration": false,
   "ritual": false,
   "classes": [
-    "Barde",
-    "Kleriker",
+    "Bard",
+    "Cleric",
     "Paladin",
-    "Magier"
+    "Wizard"
   ],
-  "text": "Du schleuderst eine ablenkende magische Kraft auf eine Kreatur in Reichweite.\nDas Ziel macht einen CON-Rettungswurf (Konstrukte und Untote bestehen automatisch).\nBei Fehlschlag: 2W4 Kraftschaden, Bewegungsrate halbiert bis Beginn deines nächsten Zuges, und in seinem nächsten Zug kann es nur eine Aktion ODER eine Bonusaktion ausführen (nicht beides).\nBei Erfolg: halber Schaden, keine weiteren Effekte.\n\nAuf höheren Level gewirkt: +2W4 Kraftschaden pro Slot-Level über 1."
+  "text": "You hurl a disorienting magical force toward one creature within range. The target makes a Constitution saving throw; Constructs and Undead automatically succeed on this save.\n\nOn a failed save, the target takes 2d4 Force damage, its Speed is halved until the start of your next turn, and on its next turn, it can take only an action or a Bonus Action (but not both). On a successful save, the target takes half as much damage only.\n\nUsing a Higher-Level Spell Slot. The damage increases by 2d4 for every spell slot level above 1.",
+  "source": "FRHoF",
+  "rules_version": "2024",
+  "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-frhof.json",
+  "source_page_number": 147,
+  "aliases": [
+    "Bannstoß"
+  ],
+  "rolls": [
+    {
+      "kind": "save",
+      "ability": "con",
+      "dc_source": "caster",
+      "inferred_from_text": true
+    }
+  ],
+  "damage": [
+    {
+      "type": "force",
+      "dice": "2d4",
+      "timing": "failed-save",
+      "text": "On a failed save, the target takes 2d4 Force damage, its Speed is halved until the start of your next turn, and on its next turn, it can take only an action or a Bonus Action (but not both).",
+      "inferred_from_text": true
+    }
+  ],
+  "healing": [],
+  "effects": [],
+  "scaling": [
+    {
+      "basis": "slot-level",
+      "text": "Using a Higher-Level Spell Slot. The damage increases by 2d4 for every spell slot level above 1.",
+      "inferred_from_text": true
+    }
+  ],
+  "tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-force",
+    "scaling"
+  ],
+  "inferred_tags": [
+    "leveled-spell",
+    "school-abjuration",
+    "saving-throw",
+    "save-con",
+    "damage",
+    "damage-force",
+    "scaling"
+  ]
 }

@@ -1,23 +1,33 @@
 {
   "name": "Veteran",
+  "rules_version": "2024",
+  "source": "Monster Manual (2025)",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
+  "source_page_number": 320,
   "size": "Medium",
   "type": {
     "type": "humanoid",
     "tags": [
+      "small",
       "medium",
       "humanoid",
       "cr3",
-      "monster-manual",
-      "any race"
+      "monster-manual"
     ]
   },
-  "alignment": "any alignment",
+  "alignment": "neutral",
   "ac": 17,
-  "hp": {
-    "average": 58,
-    "formula": ""
+  "initiative": {
+    "bonus": 3,
+    "score": 13
   },
-  "speed": {},
+  "hp": {
+    "average": 65,
+    "formula": "10d8 + 20"
+  },
+  "speed": {
+    "walk": 30
+  },
   "abilities": {
     "str": 16,
     "dex": 13,
@@ -31,8 +41,9 @@
     "Perception": 2
   },
   "languages": [
-    "any one language (usually Common)"
+    "Common plus one other language"
   ],
+  "senses": "Passive Perception 12",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -42,24 +53,76 @@
   "actions": [
     {
       "name": "Multiattack",
-      "type": "special",
-      "text": "The veteran makes two longsword attacks. If it has a shortsword drawn, it can also make a shortsword attack."
+      "text": "The warrior makes two Greatsword or Heavy Crossbow attacks."
     },
     {
-      "name": "Longsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands."
-    },
-    {
-      "name": "Shortsword",
-      "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+      "name": "Greatsword",
+      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "melee",
+          "bonus": 5,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "slashing",
+          "dice": "2d6+3",
+          "average": 10,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     },
     {
       "name": "Heavy Crossbow",
-      "type": "special",
-      "text": "Ranged Weapon Attack: +3 to hit, range 100/400 ft., one target. Hit: 6 (1d10 + 1) piercing damage."
+      "text": "Ranged Attack Roll: +3, range 100/400 ft. Hit: 12 (2d10 + 1) Piercing damage.",
+      "rolls": [
+        {
+          "kind": "attack",
+          "attack_type": "other",
+          "range": "ranged",
+          "bonus": 3,
+          "inferred_from_text": true
+        }
+      ],
+      "damage": [
+        {
+          "type": "piercing",
+          "dice": "2d10+1",
+          "average": 12,
+          "timing": "on-hit",
+          "inferred_from_text": true
+        }
+      ]
     }
   ],
-  "source": "creature"
+  "stat_block_name": "Warrior Veteran",
+  "size_options": [
+    "Small",
+    "Medium"
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "text": "Trigger: The warrior is hit by a melee attack roll while holding a weapon. Response: The warrior adds 2 to its AC against that attack, possibly causing it to miss."
+    }
+  ],
+  "gear": [
+    "Greatsword",
+    "Heavy Crossbow",
+    "Splint Armor"
+  ],
+  "habitat": [
+    "Any"
+  ],
+  "treasure": [
+    "Armaments"
+  ],
+  "aliases": [
+    "Warrior Veteran"
+  ]
 }

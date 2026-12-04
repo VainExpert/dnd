@@ -29,18 +29,18 @@ export function writeResourceState(db, campaignId, id, { revision, ...state }) {
 }
 
 function limitCounters(input, validKey) {
-  requireValue(input && typeof input === "object" && !Array.isArray(input), "Invalid resource counters.");
+  requireValue(input && typeof input === "object" && !Array.isArray(input), "Ungültige Ressourcenzähler.");
   const result = {};
   for (const [key, count] of Object.entries(input)) {
     requireValue(validKey(key) && count && isInteger(count.maximum, 0, 100) && isInteger(count.remaining, 0, count.maximum),
-      "Remaining resources must be between zero and the maximum.");
+      "Verbleibende Ressourcen müssen zwischen null und dem Höchstwert liegen.");
     if (count.maximum > 0) result[key] = { maximum: count.maximum, remaining: count.remaining };
   }
   return result;
 }
 
 export function characterResources(db, campaign, username, id, root, body) {
-  requireValue(readCharacter(db, campaign, id, username), "Character not found.", 404);
+  requireValue(readCharacter(db, campaign, id, username), "Charakter nicht gefunden.", 404);
   const raw = readSheetDefinition(id, root);
   if (!body) {
     const { slots, hitDice, revision } = readResourceState(db, campaign.id, id, raw);
@@ -50,7 +50,7 @@ export function characterResources(db, campaign, username, id, root, body) {
   const hitDice = limitCounters(body.hitDice, key => hitDieTypes.has(key));
   return transaction(db, () => {
     const current = readResourceState(db, campaign.id, id, raw);
-    requireValue(body.revision === current.revision, "Character resources changed. Reload before saving.", 409);
+    requireValue(body.revision === current.revision, "Die Charakterressourcen wurden geändert. Lade die Seite vor dem Speichern neu.", 409);
     return { slots, hitDice, revision: writeResourceState(db, campaign.id, id, { ...current, slots, hitDice }) };
   });
 }
@@ -67,7 +67,7 @@ export function readInventory(db, campaign, username) {
 
 function inventoryAccess(db, campaign, username, id) {
   if (id === null) return requireDm(campaign);
-  requireValue(typeof id === "string" && readCharacter(db, campaign, id, username), "Character not found.", 404);
+  requireValue(typeof id === "string" && readCharacter(db, campaign, id, username), "Charakter nicht gefunden.", 404);
 }
 
 export function changeInventory(db, campaign, username, body) {
@@ -77,25 +77,25 @@ export function changeInventory(db, campaign, username, body) {
   transaction(db, () => {
     if (action === "add") {
       inventoryAccess(db, campaign, username, body.characterId);
-      requireValue(isInteger(quantity, 1, 9999), "Invalid item quantity.");
-      addItem(body.characterId, textValue(body.name, "Item name", 120), quantity);
+      requireValue(isInteger(quantity, 1, 9999), "Ungültige Gegenstandsmenge.");
+      addItem(body.characterId, textValue(body.name, "Der Gegenstandsname", 120), quantity);
       return;
     }
-    requireValue(typeof body.id === "string", "Invalid item ID.");
+    requireValue(typeof body.id === "string", "Ungültige Gegenstands-ID.");
     const item = db.prepare("SELECT * FROM campaign_inventory WHERE campaign_id = ? AND id = ?").get(campaign.id, body.id);
-    requireValue(item, "Item not found.", 404);
+    requireValue(item, "Gegenstand nicht gefunden.", 404);
     inventoryAccess(db, campaign, username, item.character_id);
-    requireValue(item.revision === body.revision, "Inventory changed. Reload before saving.", 409);
+    requireValue(item.revision === body.revision, "Das Inventar wurde geändert. Lade die Seite vor dem Speichern neu.", 409);
     if (action === "remove") {
       db.prepare("DELETE FROM campaign_inventory WHERE id = ?").run(item.id);
       return;
     }
-    requireValue(isInteger(quantity, 1, 9999), "Invalid item quantity.");
+    requireValue(isInteger(quantity, 1, 9999), "Ungültige Gegenstandsmenge.");
     if (action === "update") {
       const { equipped = false, attuned = false } = body;
-      requireValue(typeof equipped === "boolean" && typeof attuned === "boolean", "Invalid equipment status.");
+      requireValue(typeof equipped === "boolean" && typeof attuned === "boolean", "Ungültiger Ausrüstungsstatus.");
       db.prepare("UPDATE campaign_inventory SET name = ?, quantity = ?, revision = revision + 1 WHERE id = ?")
-        .run(textValue(body.name, "Item name", 120), quantity, item.id);
+        .run(textValue(body.name, "Der Gegenstandsname", 120), quantity, item.id);
       if (item.character_id) {
         db.prepare(`INSERT INTO campaign_equipment VALUES (?, ?, ?)
           ON CONFLICT(item_id) DO UPDATE SET equipped = excluded.equipped, attuned = excluded.attuned`)
@@ -103,10 +103,10 @@ export function changeInventory(db, campaign, username, body) {
       }
       return;
     }
-    requireValue(action === "transfer", "Unknown inventory action.");
+    requireValue(action === "transfer", "Unbekannte Inventaraktion.");
     requireDm(campaign);
     inventoryAccess(db, campaign, username, body.characterId);
-    requireValue(item.character_id !== body.characterId && quantity <= item.quantity, "Choose another inventory and an available quantity.");
+    requireValue(item.character_id !== body.characterId && quantity <= item.quantity, "Wähle ein anderes Inventar und eine verfügbare Menge.");
     if (quantity === item.quantity) {
       db.prepare("UPDATE campaign_inventory SET character_id = ?, revision = revision + 1 WHERE id = ?").run(body.characterId, item.id);
       db.prepare("DELETE FROM campaign_equipment WHERE item_id = ?").run(item.id);
@@ -135,21 +135,21 @@ export function changeJournal(db, campaign, body) {
   const { action, id, kind, published } = body;
   transaction(db, () => {
     if (action !== "add") {
-      requireValue(typeof id === "string", "Invalid entry ID.");
+      requireValue(typeof id === "string", "Ungültige Eintrags-ID.");
       const current = db.prepare("SELECT revision FROM campaign_journal WHERE id = ? AND campaign_id = ?").get(id, campaign.id);
-      requireValue(current, "Entry not found.", 404);
-      requireValue(current.revision === body.revision, "Journal changed. Reload before saving.", 409);
+      requireValue(current, "Eintrag nicht gefunden.", 404);
+      requireValue(current.revision === body.revision, "Das Tagebuch wurde geändert. Lade die Seite vor dem Speichern neu.", 409);
     }
     if (action === "remove") {
       db.prepare("DELETE FROM campaign_journal WHERE id = ?").run(id);
       return;
     }
-    requireValue(["add", "update"].includes(action) && journalKinds.includes(kind) && typeof published === "boolean", "Invalid journal action or entry.");
+    requireValue(["add", "update"].includes(action) && journalKinds.includes(kind) && typeof published === "boolean", "Ungültige Aktion oder ungültiger Tagebucheintrag.");
     const date = body.date ?? "";
-    requireValue((kind !== "event" && date === "") || validDate(date), "Calendar entries need a valid date.");
+    requireValue((kind !== "event" && date === "") || validDate(date), "Kalendereinträge brauchen ein gültiges Datum.");
     const status = kind === "quest" ? body.status : "";
-    requireValue(kind !== "quest" || ["open", "active", "done"].includes(status), "Invalid quest status.");
-    const fields = [kind, textValue(body.title, "Title", 160), textValue(body.body, "Entry", 20000), date, status, Number(published)];
+    requireValue(kind !== "quest" || ["open", "active", "done"].includes(status), "Ungültiger Auftragsstatus.");
+    const fields = [kind, textValue(body.title, "Der Titel", 160), textValue(body.body, "Der Eintrag", 20000), date, status, Number(published)];
     if (action === "add") {
       db.prepare(`INSERT INTO campaign_journal (id, campaign_id, kind, title, body, date, status, published) VALUES (?, ?, ?, ?, ?, ?, ?, ?)`)
         .run(randomUUID(), campaign.id, ...fields);
@@ -168,19 +168,19 @@ export function readRolls(db, campaign) {
 }
 
 export function addRoll(db, campaign, username, body, root) {
-  requireValue(typeof body.private === "boolean", "Invalid dice log entry.");
+  requireValue(typeof body.private === "boolean", "Ungültiger Eintrag im Würfelprotokoll.");
   if (body.private) requireDm(campaign);
   const check = body.check ? resolveCharacterCheck(db, campaign, username, body.check, root) : null;
-  const expression = check?.expression ?? textValue(body.expression, "Dice expression", 120);
+  const expression = check?.expression ?? textValue(body.expression, "Der Würfelausdruck", 120);
   const label = check?.label ?? body.label;
-  requireValue(isText(label, check ? 240 : 120), "Invalid dice log label.");
+  requireValue(isText(label, check ? 240 : 120), "Ungültige Bezeichnung im Würfelprotokoll.");
   let roll;
   try {
     roll = rollDiceExpression(expression, { random: () => randomInt(0x100000000) / 0x100000000 });
   } catch {
-    requireValue(false, "Invalid dice expression.");
+    requireValue(false, "Ungültiger Würfelausdruck.");
   }
-  requireValue(roll.breakdown.length && Number.isSafeInteger(roll.total), "Enter a dice expression such as 1d20+5.");
+  requireValue(roll.breakdown.length && Number.isSafeInteger(roll.total), "Gib einen Würfelausdruck wie 1W20+5 ein.");
   if (check?.dc !== null && check?.dc !== undefined) {
     roll.breakdown.push(`SG ${check.dc} · ${roll.total >= check.dc ? "Erfolg" : "Fehlschlag"}`);
   }

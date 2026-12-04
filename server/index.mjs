@@ -33,16 +33,16 @@ function sendJson(res, status, data, headers = {}) {
 
 async function jsonBody(req) {
   if (req.headers["content-type"]?.split(";")[0].trim() !== "application/json") {
-    throw new RequestError(415, "JSON required.");
+    throw new RequestError(415, "Die Anfrage muss JSON enthalten.");
   }
-  if (Number(req.headers["content-length"]) > bodyLimit) throw new RequestError(413, "Request body too large.");
+  if (Number(req.headers["content-length"]) > bodyLimit) throw new RequestError(413, "Die Anfrage enthält zu viele Daten.");
   let length = 0;
   const chunks = [];
   for await (const chunk of req.iterator({ destroyOnReturn: false })) {
     length += chunk.length;
     if (length > bodyLimit) {
       req.resume();
-      throw new RequestError(413, "Request body too large.");
+      throw new RequestError(413, "Die Anfrage enthält zu viele Daten.");
     }
     chunks.push(chunk);
   }
@@ -52,7 +52,7 @@ async function jsonBody(req) {
   } catch {
     // Report invalid JSON consistently with other invalid request bodies.
   }
-  throw new RequestError(400, "Invalid JSON object.");
+  throw new RequestError(400, "Ungültiges JSON-Objekt.");
 }
 
 function inside(root, target) {
@@ -64,16 +64,16 @@ function decodePath(value) {
   try {
     return decodeURIComponent(value);
   } catch {
-    throw new RequestError(400, "Invalid URL.");
+    throw new RequestError(400, "Ungültige URL.");
   }
 }
 
 async function sendStatic(req, res, pathname, root) {
-  if (req.method !== "GET" && req.method !== "HEAD") throw new RequestError(405, "Method not allowed.");
+  if (req.method !== "GET" && req.method !== "HEAD") throw new RequestError(405, "Diese Anfragemethode ist nicht zulässig.");
   const file = pathname === "/" ? "index.html" : decodePath(pathname.slice(1));
   const type = contentTypes.get(extname(file).toLowerCase());
   if (!type || file.includes("\\") || file.includes("\0") || file.split("/").some(part => part.startsWith("."))) {
-    throw new RequestError(404, "Not found.");
+    throw new RequestError(404, "Nicht gefunden.");
   }
   let target;
   let info;
@@ -83,7 +83,7 @@ async function sendStatic(req, res, pathname, root) {
   } catch (error) {
     if (error.code !== "ENOENT" && error.code !== "ENOTDIR") throw error;
   }
-  if (!info?.isFile()) throw new RequestError(404, "Not found.");
+  if (!info?.isFile()) throw new RequestError(404, "Nicht gefunden.");
   res.writeHead(200, { "Content-Type": type, "Content-Length": info.size, "Cache-Control": "no-cache" });
   if (req.method === "HEAD") return res.end();
   const stream = createReadStream(target);
@@ -105,13 +105,13 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
   function checkLoginRate() {
     const now = Date.now();
     while (loginAttempts.length && loginAttempts[0] <= now - 60_000) loginAttempts.shift();
-    if (loginAttempts.length >= 30) throw new RequestError(429, "Too many sign-in attempts. Try again in one minute.");
+    if (loginAttempts.length >= 30) throw new RequestError(429, "Zu viele Anmeldeversuche. Versuche es in einer Minute erneut.");
     loginAttempts.push(now);
   }
 
   async function handleApi(req, res, pathname) {
     const method = req.method;
-    if (method !== "GET" && req.headers.origin !== origin) throw new RequestError(403, "Origin rejected.");
+    if (method !== "GET" && req.headers.origin !== origin) throw new RequestError(403, "Anfragen von dieser Adresse sind nicht zulässig.");
     const token = req.headers.cookie?.split(/;\s*/).find(part => part.startsWith(`${cookieName}=`))?.slice(cookieName.length + 1);
     if (pathname === "/api/session") {
       if (method === "GET") return sendJson(res, 200, { username: sessionUser(db, token) });
@@ -122,15 +122,15 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
       if (method === "POST") {
         const { username, password } = await jsonBody(req);
         if (typeof username !== "string" || !safeId.test(username) || typeof password !== "string" || password.length > 256) {
-          throw new RequestError(400, "Invalid sign-in request.");
+          throw new RequestError(400, "Ungültige Anmeldeanfrage.");
         }
         checkLoginRate();
         const newToken = await signIn(db, username, password);
-        if (!newToken) throw new RequestError(401, "Invalid username or password.");
+        if (!newToken) throw new RequestError(401, "Benutzername oder Passwort ist ungültig.");
         signOut(db, token);
         return sendJson(res, 200, { username }, { "Set-Cookie": cookie(newToken, sessionLifetime) });
       }
-      throw new RequestError(405, "Method not allowed.");
+      throw new RequestError(405, "Diese Anfragemethode ist nicht zulässig.");
     }
 
     if (pathname === "/api/invitations/accept" && method === "POST") {
@@ -142,15 +142,15 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
     }
 
     const [, , collection, campaignId, kind, encodedId, extra, ...rest] = pathname.split("/");
-    if (collection !== "campaigns" || rest.length || (kind !== "catalog" && extra !== undefined)) throw new RequestError(404, "Not found.");
-    if (!sessionUser(db, token)) throw new RequestError(401, "Sign in required.");
+    if (collection !== "campaigns" || rest.length || (kind !== "catalog" && extra !== undefined)) throw new RequestError(404, "Nicht gefunden.");
+    if (!sessionUser(db, token)) throw new RequestError(401, "Anmeldung erforderlich.");
     const body = ["PUT", "PATCH", "POST"].includes(method) ? await jsonBody(req) : null;
     const username = sessionUser(db, token);
-    if (!username) throw new RequestError(401, "Sign in required.");
+    if (!username) throw new RequestError(401, "Anmeldung erforderlich.");
     if (campaignId === undefined && method === "GET") return sendJson(res, 200, campaignList(db, username));
 
     const campaign = campaignMember(db, decodePath(campaignId ?? ""), username);
-    if (!campaign) throw new RequestError(404, "Campaign not found.");
+    if (!campaign) throw new RequestError(404, "Kampagne nicht gefunden.");
     if (kind === undefined && method === "GET") return sendJson(res, 200, campaignEntries(db, campaign, username));
     if (kind === "catalog" && encodedId && ["GET", "PUT"].includes(method)) {
       return sendJson(res, 200, campaignCatalog(db, campaign, root, catalogSourceRoot, decodePath(encodedId),
@@ -173,16 +173,16 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
           return sendJson(res, 200, body ? changeManagement(db, campaign, username, root, body) : readManagement(db, campaign, root));
       }
     }
-    if (!encodedId) throw new RequestError(404, "Not found.");
+    if (!encodedId) throw new RequestError(404, "Nicht gefunden.");
     const id = decodePath(encodedId);
 
     if (kind === "characters" && ["GET", "PUT"].includes(method)) {
       const character = readCharacter(db, campaign, id, username);
-      if (!character) throw new RequestError(404, "Character not found.");
+      if (!character) throw new RequestError(404, "Charakter nicht gefunden.");
       if (method === "GET") return sendJson(res, 200, character);
-      if (!isHp(body.hp) || !isHp(body.temp_hp) || !isRevision(body.revision)) throw new RequestError(400, "Invalid character values.");
+      if (!isHp(body.hp) || !isHp(body.temp_hp) || !isRevision(body.revision)) throw new RequestError(400, "Ungültige Charakterwerte.");
       const updated = updateCharacter(db, campaign.id, id, body);
-      if (!updated) throw new RequestError(409, "Character state has changed. Reload before saving.");
+      if (!updated) throw new RequestError(409, "Die Charakterwerte wurden geändert. Lade die Seite vor dem Speichern neu.");
       return sendJson(res, 200, updated);
     }
     if (kind === "maps" && ["GET", "PUT", "PATCH"].includes(method)) {
@@ -197,7 +197,7 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
     if (kind === "checks" && method === "GET") {
       return sendJson(res, 200, characterCheckOptions(db, campaign, username, id, root));
     }
-    throw new RequestError(404, "Not found.");
+    throw new RequestError(404, "Nicht gefunden.");
   }
 
   return createServer(async (req, res) => {
@@ -211,7 +211,7 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
       if (res.headersSent) return res.destroy();
       if (error instanceof RequestError) return sendJson(res, error.status, { error: error.message });
       console.error(error);
-      sendJson(res, 500, { error: "Server error." });
+      sendJson(res, 500, { error: "Serverfehler." });
     }
   });
 }

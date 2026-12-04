@@ -1,5 +1,5 @@
 {
-  "name": "Sea Spawn",
+  "name": "Meerlaich",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -30,7 +30,7 @@
   },
   "skills": {},
   "languages": [
-    "understands Aquan and Common but can't speak"
+    "versteht Aquan und Common, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "1",
@@ -39,20 +39,20 @@
   },
   "traits": [
     {
-      "name": "Limited Amphibiousness",
-      "text": "The sea spawn can breathe air and water, but needs to be submerged in the sea at least once a day for 1 minute to avoid suffocating."
+      "name": "Begrenzte Amphibienwirkung",
+      "text": "Der Meereslaich kann Luft und Wasser atmen, muss aber mindestens einmal täglich für 1 Minute im Meer untergetaucht werden, um ein Ersticken zu vermeiden."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The sea spawn makes three attacks: two unarmed strikes and one with its Piscine Anatomy."
+      "text": "Der Meereslaich macht drei Angriffe: zwei unbewaffnete Schläge und einer mit seiner Piscine Anatomy."
     },
     {
-      "name": "Unarmed Strike",
+      "name": "Waffenloser Angriff",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W4+2) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -73,9 +73,9 @@
       ]
     },
     {
-      "name": "Piscine Anatomy",
+      "name": "Piscine Anatomie",
       "type": "special",
-      "text": "The sea spawn has one or more of the following attack options, provided it has the appropriate anatomy:\n\n* ***Bite.*** Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.\n\n* ***Poison Quills.*** Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 3 (1d6) poison damage, and the target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\n* ***Tentacle.*** Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 5 (1d6+2) bludgeoning damage, and the target is grappled (escape DC 12) if it is a Medium or smaller creature. Until this grapple ends, the sea spawn can't use this tentacle on another target.",
+      "text": "Der Seelaich hat eine oder mehrere der folgenden Angriffsoptionen, sofern er die entsprechende Anatomie aufweist:\n\n* ***Biss.**Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W4+2) Stichschaden.\n\n* *** Gift Quills.**Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein Geschöpf. Treffer: 3 (1W6) Giftschaden, und das Ziel muss auf einem SG-12-Verfassungsschutzwurf erfolgreich sein oder für 1 Minute vergiftet werden. Das Ziel kann den Rettungswurf am Ende jeder seiner Umdrehungen wiederholen, wodurch die Wirkung auf sich selbst auf einen Erfolg beendet wird.\n\n* ***Tentakel.**Nahkampfwaffenangriff: +5 zu treffen, Reichweite 3 m, ein Ziel. Treffer: 5 (1W6+2) Wuchtschaden, und das Ziel wird mitgenommen (entkommen SG 12), wenn es sich um eine mittlere oder kleinere Kreatur handelt. Bis dieser Greifer endet, kann der Seelaich diesen Tentakel nicht auf ein anderes Ziel verwenden.",
       "rolls": [
         {
           "kind": "save",
@@ -92,7 +92,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 12,
           "inferred_from_text": true
         }
@@ -123,6 +123,7 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 120 ft., passive Perception 10"
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 10",
+  "rules_language": "de"
 }

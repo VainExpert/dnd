@@ -1,12 +1,12 @@
 {
   "id": "wunden-heilen",
-  "name": "Cure Wounds",
+  "name": "Wunden heilen",
   "level": 1,
-  "school": "Abjuration",
-  "casting_time": "1 Action",
-  "range": "Touch",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Bannmagie",
+  "casting_time": "1 Aktion",
+  "range": "Berührung",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -17,27 +17,28 @@
     "Paladin",
     "Ranger"
   ],
-  "text": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.\n\nUsing a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.",
+  "text": "Eine Kreatur, die du berührst, erhält eine Anzahl von Trefferpunkten zurück, die 2W8 entsprechen, plus deinen Zauber-Fähigkeits-Modifikator.\n\nDie Heilung steigt um 2W8 für jede Zauberschlitzstufe über 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 259,
   "aliases": [
-    "Wunden heilen"
+    "Wunden heilen",
+    "Cure Wounds"
   ],
   "damage": [],
   "healing": [
     {
       "dice": "2d8",
       "add_ability_modifier": true,
-      "text": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.",
+      "text": "Eine Kreatur, die du berührst, erhält eine Anzahl von Trefferpunkten zurück, die 2W8 entsprechen, plus deinen Modifikator für die Zauberei.",
       "inferred_from_text": true
     }
   ],
   "effects": [
     {
       "kind": "healing",
-      "text": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.",
+      "text": "Eine Kreatur, die du berührst, erhält eine Anzahl von Trefferpunkten zurück, die 2W8 entsprechen, plus deinen Zauber-Fähigkeits-Modifikator.",
       "inferred_from_text": true
     }
   ],
@@ -49,7 +50,7 @@
         "dice": "2d8"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.",
+      "text": "Die Heilung steigt um 2W8 für jede Zauberschlitzstufe über 1.",
       "inferred_from_text": true
     }
   ],
@@ -64,5 +65,9 @@
     "school-abjuration",
     "healing",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Cure Wounds"
   ]
 }

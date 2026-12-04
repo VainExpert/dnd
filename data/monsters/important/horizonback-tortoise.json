@@ -1,5 +1,5 @@
 {
-  "name": "Horizonback Tortoise",
+  "name": "Horizontschildkröte",
   "size": "Gargantuan",
   "type": {
     "type": "monstrosity",
@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "understands Goblin but can’t speak"
+    "Goblin versteht, aber nicht sprechen kann"
   ],
   "challenge": {
     "cr": "8",
@@ -38,16 +38,16 @@
   },
   "traits": [
     {
-      "name": "Amphibious",
-      "text": "The tortoise can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Die Schildkröte kann Luft und Wasser atmen."
     },
     {
-      "name": "Massive Frame",
-      "text": "The tortoise can carry up to 20,000 pounds of weight atop its shell, but moves at half speed if the weight exceeds 10,000 pounds. Medium or smaller creatures can move underneath the tortoise while it’s not prone.\n\nAny creature under the tortoise when it falls prone is grappled (escape DC 18). Until the grapple ends, the creature is prone and restrained.",
+      "name": "Massiver Rahmen",
+      "text": "Die Schildkröte kann bis zu 20,000 Pfund Gewicht auf ihrer Schale tragen, bewegt sich aber mit halber Geschwindigkeit, wenn das Gewicht 10,000 Pfund übersteigt. Mittlere oder kleinere Kreaturen können sich unter der Schildkröte bewegen, während sie nicht anfällig ist.\n\nJedes Lebewesen, das unter der Schildkröte liegt, wird beim Fallen mitgenommen (Flucht SG 18), bis zum Ende des Kampfes ist es anfällig und zurückgehalten.",
       "rolls": [
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 18,
           "inferred_from_text": true
         }
@@ -56,9 +56,9 @@
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +12 to hit, reach 10 ft., one target. Hit: 28 (3d12 + 9) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +12, Reichweite 3 m, ein Ziel. Treffer: 28 (3W12 + 9) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -79,19 +79,20 @@
       ]
     },
     {
-      "name": "Shell Defense (Recharge 4–6)",
+      "name": "Shell Defense (Aufladung 4–6)",
       "type": "special",
-      "text": "The tortoise withdraws into its shell, falls prone, and gains a +5 bonus to AC. While the tortoise is in its shell, its speed is 0 and can’t increase. The tortoise can emerge from its shell as an action, whereupon it is no longer prone."
+      "text": "Die Schildkröte zieht sich in ihre Schale zurück, fällt anfällig und erhält einen Bonus von +5 auf AC. Während die Schildkröte in ihrer Schale ist, ist ihre Geschwindigkeit 0 und kann nicht steigen. Die Schildkröne kann als Aktion aus ihrer Schale heraustreten, worauf sie nicht mehr anfällig ist."
     }
   ],
   "source": "creature",
-  "ac_note": "(natural armor), 22 while in its shell",
+  "ac_note": "(natürliche Rüstung), 22, während in seiner Schale",
   "saving_throws": "Str +12, Con +10",
-  "senses": "darkvision 60 ft., passive Perception 10",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 10",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
-  ]
+    "Vergiftet"
+  ],
+  "rules_language": "de"
 }

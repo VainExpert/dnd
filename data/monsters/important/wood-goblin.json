@@ -1,5 +1,5 @@
 {
-  "name": "Wood Goblin",
+  "name": "Holzkobold",
   "size": "Small",
   "type": {
     "type": "humanoid",
@@ -37,9 +37,9 @@
     "Survival": 5
   },
   "languages": [
-    "Common",
-    "Goblin",
-    "Sylvan"
+    "Gemeinsprache",
+    "Goblinisch",
+    "Sylvanisch"
   ],
   "challenge": {
     "cr": "1",
@@ -48,13 +48,13 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The wood goblin’s\nspellcasting ability is Wisdom (spell save DC\n13, +5 to hit with spell attacks). The goblin\ncan innately cast the following spells,\nrequiring no material components:\n\n* At will: <i>detect poison or disease, poison spray, shillelagh, spare the dying</i>\n\n* 3/day each: <i>barkskin, cure wounds, entangle, lesser restoration, protection from poison</i>\n\n* 1/day: <i>spider climb</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Zaubereifähigkeit des Holzkobolds ist Weisheit (Zaubern Sie SG 13, +5, um mit Zauberattacken zu treffen). Der Kobold kann von Natur aus die folgenden Zauber wirken, ohne dass es materieller Komponenten bedarf:\n\n* Nach Belieben: <i>erkennen Gift oder Krankheit, Giftspray, Shillalagh, schonen das Sterben</i>\n\n* jeweils 3/Tag: <i>Borkenfell, heilen Wunden, Verschränkung, geringere Wiederherstellung, Schutz vor Gift</i>\n\n* 1/Tag: <i>Spinnenklettern</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -66,12 +66,12 @@
       ]
     },
     {
-      "name": "Herbal Medicine",
-      "text": "Due to their innate and\nmagical affinity for plants and herbs, a wood\ngoblin always has advantage on Wisdom (Medicine) skill checks. In addition, the wood\ngoblin’s innate cure wounds spells can be imitated\nherbally without limitation as long as the wood goblin\nhas access to wild plants. However, the herbal versions\nrequire 15 minutes to prepare and must be fresh, and thus are\nnot usable in combat."
+      "name": "Pflanzliche Medizin",
+      "text": "Aufgrund ihrer angeborenen und magischen Affinität zu Pflanzen und Kräutern hat ein Holzkoblin immer einen Vorteil bei der Weisheits-Fähigkeitsprüfung. Darüber hinaus können die angeborenen Heilwunden des Holzkoblins ohne Einschränkung krautal nachgeahmt werden, solange der Holzkoblin Zugang zu Wildpflanzen hat. Die Kräuterversionen benötigen jedoch 15 Minuten Vorbereitung und müssen frisch sein und sind daher im Kampf nicht verwendbar."
     },
     {
-      "name": "Sneak Attack (1/turn)",
-      "text": "The wood goblin deals an extra 7 (2d6) damage\nwhen it has advantage and hits a target with a weapon on the attack roll,\nor when the target is within 5 feet of an ally of the wood goblin that isn’t\nincapacitated and the wood goblin doesn’t have disadvantage on the\nattack roll.",
+      "name": "Sneak Attack (1/Turn)",
+      "text": "Der Holzkobold verursacht zusätzlichen Schaden von 7 (2W6), wenn er einen Vorteil hat und ein Ziel mit einer Waffe auf der Angriffswurf trifft oder wenn das Ziel innerhalb von 1,5 m von einem Verbündeten des Holzkoblins liegt, der nicht handlungsunfähig ist und der Holzkoblin keinen Nachteil auf der Angriffswurf hat.",
       "damage": [
         {
           "type": "varies",
@@ -86,7 +86,7 @@
     {
       "name": "Rapier",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W8 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -107,9 +107,9 @@
       ]
     },
     {
-      "name": "Shortbow",
+      "name": "Kurzbogen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one\ntarget. Hit: 5 (1d6 + 2) piercing damage.",
+      "text": "Fernkampfwaffenangriff: +4, Reichweite 24/96 m, ein Ziel. Treffer: 5 (1W6 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -130,9 +130,9 @@
       ]
     },
     {
-      "name": "Poison Cloud (1/day)",
+      "name": "Poison Cloud (1 pro Tag)",
       "type": "special",
-      "text": "A 10-foot radius of thick venomous gas\nextends out from the wood goblin. The gas spreads around corners,\nand its area is lightly obscured. It lasts for 1 minute or until a strong wind\ndisperses it. Any creature that starts its turn in that area must succeed on a\nDC 11 Constitution saving throw or be poisoned until the start of its next\nturn and it takes 7 (2d6) poison damage. While poisoned in this way, the\ntarget can take either an action or a bonus action on its turn, not both, and\ncan’t take reactions.",
+      "text": "Ein Radius von 3 m dickem Giftgas erstreckt sich aus dem Holz-Koblin. Das Gas breitet sich um Ecken aus und sein Bereich ist leicht verdeckt. Es dauert 1 Minute oder bis ein starker Wind es verteilt. Jede Kreatur, die in diesem Bereich an der Reihe ist, muss auf einem SG-11-Konstitutionsrettungswurf erfolgreich sein oder vergiftet werden, bis sie den nächsten Zug beginnt und 7 (2W6) Giftschaden braucht. Während sie auf diese Weise vergiftet wird, kann das Ziel entweder eine Aktion oder eine Bonusaktion durchführen, nicht beides, und kann keine Reaktionen nehmen.",
       "rolls": [
         {
           "kind": "save",
@@ -152,19 +152,20 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +4, Int +5",
-  "senses": "darkvision 120 ft., passive Perception 15",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 15",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
+    "Vergiftet"
   ],
   "damage_resistances": [
-    "cold; bludgeoning, piercing, and slashing from nonmagical weapons"
+    "kalt; Wucht, Stich und slash von nicht-magischen Waffen"
   ],
   "damage_vulnerabilities": [
-    "fire"
-  ]
+    "Feuer"
+  ],
+  "rules_language": "de"
 }

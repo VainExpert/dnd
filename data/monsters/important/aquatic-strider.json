@@ -1,5 +1,5 @@
 {
-  "name": "Aquatic Strider",
+  "name": "Wasserstrider",
   "size": "Medium",
   "type": {
     "type": "construct",
@@ -30,7 +30,7 @@
   },
   "skills": {},
   "languages": [
-    "understands Common and Aquan but can’t speak."
+    "Sie versteht Common und Aquan, kann aber nicht sprechen."
   ],
   "challenge": {
     "cr": "2",
@@ -39,20 +39,20 @@
   },
   "traits": [
     {
-      "name": "Shapeshifter",
-      "text": "The strider can use its bonus action to\ntransform its body into a tall, swift, four-legged\nconstruct held together by streams of water, or into\na tough, slow-moving, cannon construct. While in\nthe cannon form, the strider has its AC increased to\n16 and its movement speed reduced to 20 ft. The\nstrider falls to pieces when it dies, regardless of its\ncurrent form."
+      "name": "Formwandler",
+      "text": "Der Schrittmacher kann seine Bonusaktion nutzen, um seinen Körper in ein großes, schnelles, vierbeiniges Konstrukt zu verwandeln, das von Wasserströmen zusammengehalten wird, oder in ein zähes, langsam bewegendes Kanonenkonstrukt. Während in der Kanonenform der Schrittgeber seine AC auf 16 erhöht und seine Bewegungsgeschwindigkeit auf 6 m reduziert hat. Der Schrittgeber fällt in Stücke, wenn er stirbt, unabhängig von seiner aktuellen Form."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The strider makes two attacks with its\nimpale ability."
+      "text": "Der Strider macht zwei Angriffe mit seiner Impale-Fähigkeit."
     },
     {
-      "name": "Impale (Strider Form Only)",
+      "name": "Impale (nur als Streuner)",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft., one target. Hit: 7 (1d8 + 3)\npiercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 7 (1W8 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -73,9 +73,9 @@
       ]
     },
     {
-      "name": "Water Orb (Cannon Form Only)",
+      "name": "Wasserkugel (nur als Kanone)",
       "type": "special",
-      "text": "Ranged Weapon\nAttack: +5 to hit, range 30/90 ft., one target. Hit:\n18 (4d8) cold damage and the target’s speed is\nreduced by 10 feet on their next turn.",
+      "text": "Fernkampfwaffenangriff: +5 zu treffen, Reichweite 9/27 m, ein Ziel. Treffer: 18 (4W8) Kälteschaden und die Geschwindigkeit des Ziels wird bei der nächsten Runde um 3 m reduziert.",
       "rolls": [
         {
           "kind": "attack",
@@ -96,9 +96,9 @@
       ]
     },
     {
-      "name": "Aqua Cannon (Cannon Form Only) (Recharge 6)",
+      "name": "Aqua Cannon (nur Kanonenform) (Aufladung 6)",
       "type": "special",
-      "text": "The\nstrider unleashes a torrent of powerful water from\nits cannon in a 60-foot line. Any creature in this\narea must make a DC 12 Dexterity saving throw,\ntaking 7 (2d6) bludgeoning damage and 7 (2d6)\ncold damage and be pushed 15 feet on a failed\nsave, or half as much damage and not pushed on a\nsuccessful one. Any creatures behind the initial\ntarget hit by this ability have advantage on this\nsaving throw.",
+      "text": "Der Schrittmacher entfesselt einen Strom von starkem Wasser aus seiner Kanone in einer Linie von 18 m. Jede Kreatur in diesem Bereich muss einen SG-12-Geschicklichkeitsrettungswurf machen, 7 (2W6) Wuchtschaden und 7 (2W6) Kälteschaden nehmen und 4,5 m auf eine fehlgeschlagene Rettung geschoben werden, oder halb so viel Schaden und nicht auf eine erfolgreiche. Alle Kreaturen hinter dem ursprünglichen Ziel, das von dieser Fähigkeit getroffen wurde, haben einen Vorteil bei diesem Rettungswurf.",
       "rolls": [
         {
           "kind": "save",
@@ -124,10 +124,11 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "passive Perception 10",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Passive Wahrnehmung 10",
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
   ],
-  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aquatic-strider"
+  "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/aquatic-strider",
+  "rules_language": "de"
 }

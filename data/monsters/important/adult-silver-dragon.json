@@ -1,5 +1,5 @@
 {
-  "name": "Adult Silver Dragon",
+  "name": "Ausgewachsener Silberdrache",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -43,10 +43,10 @@
     "Stealth": 5
   },
   "languages": [
-    "Common",
-    "Draconic"
+    "Gemeinsprache",
+    "Drakonisch"
   ],
-  "senses": "Blindsight 60 ft.; Darkvision 120 ft.; Passive Perception 21",
+  "senses": "Blindsicht 18 m; Dunkelsicht 36 m; Passive Wahrnehmung 21",
   "challenge": {
     "cr": "16",
     "xp": 15000,
@@ -55,18 +55,18 @@
   },
   "traits": [
     {
-      "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
-      "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+      "name": "Legendärer Widerstand (3/Tag oder 4/Tag in der Höhle)",
+      "text": "Wenn der Drache einen Rettungswurf nicht schafft, kann er sich stattdessen dafür entscheiden, erfolgreich zu sein."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Paralyzing Breath or (B) Spellcasting to cast Ice Knife."
+      "name": "Mehrfachangriff",
+      "text": "Der Drache macht drei Rend-Angriffe. Er kann einen Angriff durch (A) Paralyzing Breath oder (B) Spellcasting ersetzen, um Eismesser zu werfen."
     },
     {
-      "name": "Rend",
-      "text": "Melee Attack Roll: +13, reach 10 ft. Hit: 17 (2d8 + 8) Slashing damage plus 4 (1d8) Cold damage.",
+      "name": "Zerfetzen",
+      "text": "Nahkampfangriffswurf: +13, Reichweite 3 m. Treffer: 17 (2W8 + 8) Hiebschaden plus 4 (1W8) Kälteschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -94,8 +94,8 @@
       ]
     },
     {
-      "name": "Cold Breath (Recharge 5–6)",
-      "text": "Constitution Saving Throw: DC 20, each creature in a 60-foot Cone. Failure: 54 (12d8) Cold damage. Success: Half damage.",
+      "name": "Kälteodem (Aufladung 5–6)",
+      "text": "Konstitutionsrettungswurf: SG 20, jede Kreatur in einem Kegel von 18 m. Misserfolg: 54 (12W8) Kälteschaden. Erfolg: Halber Schaden.",
       "rolls": [
         {
           "kind": "save",
@@ -116,8 +116,8 @@
       ]
     },
     {
-      "name": "Paralyzing Breath",
-      "text": "Constitution Saving Throw: DC 20, each creature in a 60-foot Cone. Failure: The target has the Incapacitated condition until the end of its next turn, when it repeats the save. Failure: The target has the Paralyzed condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.",
+      "name": "Lähmender Atem",
+      "text": "Konstitutionsrettungswurf: SG 20, jede Kreatur in einem Kegel von 18 m. Misserfolg: Das Ziel hat den Zustand Kampfunfähig bis zum Ende seiner nächsten Runde, wenn es das Save wiederholt. Misserfolg: Das Target hat den Zustand Gelähmt und es wiederholt das Save am Ende jeder seiner Drehungen, wodurch die Wirkung auf sich selbst bei einem Erfolg beendet wird. Nach 1 Minute gelingt es automatisch.",
       "rolls": [
         {
           "kind": "save",
@@ -128,13 +128,13 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 19, +11 to hit with spell attacks):\n\nAt Will: Detect Magic, Hold Monster, Ice Knife, Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)\n\n1/Day Each: Ice Storm (level 5 version), Zone of Truth",
+      "name": "Zauberwirken",
+      "text": "Der Drache wirft einen der folgenden Zauber, benötigt keine materiellen Komponenten und verwendet Charisma als Zaubereifähigkeit (Zaubern Sie SG 19, +11, um mit Zauberangriffen zu treffen):\n\nBeliebig: Erkennen von Magie, Haltemonster, Eismesser, Shapechange (nur Tier- oder Humanoidenform, keine temporären Trefferpunkte aus dem Zauberspruch gewonnen und keine Konzentrations- oder temporären Treffer Punkte erforderlich, um den Zauberspruch zu erhalten)\n\n1 pro Tag Jeder: Ice Storm (Level 5 Version), Zone der Wahrheit",
       "rolls": [
         {
           "kind": "save",
           "dc": 19,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -151,16 +151,16 @@
     "wis": 6
   },
   "damage_immunities": [
-    "cold"
+    "Kälte"
   ],
   "legendary_actions": [
     {
       "name": "Chill",
-      "text": "The dragon uses Spellcasting to cast Hold Monster. The dragon can't take this action again until the start of its next turn."
+      "text": "Der Drache benutzt Spellcasting, um Hold Monster zu werfen. Der Drache kann diese Aktion erst wieder ausführen, wenn er den nächsten Zug beginnt."
     },
     {
       "name": "Cold Gale",
-      "text": "Dexterity Saving Throw: DC 19, each creature in a 60-foot-long, 10-foot-wide Line. Failure: 14 (4d6) Cold damage, and the target is pushed up to 30 feet straight away from the dragon. Success: Half damage only. Failure or Success: The dragon can't take this action again until the start of its next turn.",
+      "text": "Geschicklichkeitsrettungswurf: SG 19, jede Kreatur in einer 18 m langen, 3 m breiten Linie. Misserfolg: 14 (4W6) Kälteschaden, und das Ziel wird direkt vom Drachen bis zu 9 m hochgeschoben. Erfolg: Nur halber Schaden. Erfolg oder Misserfolg: Der Drache kann diese Aktion erst wieder ausführen, wenn er den nächsten Zug beginnt.",
       "rolls": [
         {
           "kind": "save",
@@ -181,26 +181,27 @@
       ]
     },
     {
-      "name": "Pounce",
-      "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+      "name": "Senke",
+      "text": "Der Drache bewegt sich bis zur Hälfte seiner Geschwindigkeit und macht einen Rend-Angriff."
     }
   ],
   "legendary_actions_per_round": 3,
   "legendary_actions_in_lair": 4,
-  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "legendary_actions_intro": "Legendäre Aktion verwendet: 3 (4 in Lair). Unmittelbar nach dem Umdrehen einer anderen Kreatur kann die Kreatur eine Verwendung aufwenden, um eine der folgenden Aktionen auszuführen.",
   "habitat": [
-    "Mountain",
-    "Urban"
+    "Gebirge",
+    "Stadt"
   ],
   "treasure": [
-    "Arcana"
+    "Arkane Kunde"
   ],
   "regional_effects": [
-    "The region containing an adult or ancient silver dragon's lair is changed by its magic, creating the following effects:",
-    "Gentle Gusts. Winds buoy creatures that fall within 1 mile of the lair. Such creatures descend at a rate of 60 feet per round and take no damage from falling.\nSun and Storms. While in its lair, the dragon can cast Control Weather, requiring no Material components and using the same spellcasting ability as its Spellcasting action.",
+    "Die Region, die ein erwachsenes oder altes Silberdrachenversteck enthält, wird durch ihre Magie verändert und erzeugt folgende Effekte:",
+    "Sanfte Böen. Winde tragen Kreaturen, die im Umkreis von 1.584 m um den Hort fallen. Sie sinken mit 18 m pro Runde und erleiden keinen Sturzschaden.\n\nSonne und Stürme. In seinem Hort kann der Drache Wetter kontrollieren ohne Materialkomponenten wirken. Er verwendet dabei dasselbe Zauberattribut wie bei seiner Aktion Zauberwirken.",
     "If the dragon dies or moves its lair elsewhere, these effects end immediately."
   ],
   "aliases": [
     "Erwachsener Silberdrache"
-  ]
+  ],
+  "rules_language": "de"
 }

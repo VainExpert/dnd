@@ -1,5 +1,5 @@
 {
-  "name": "Kobold Chieftain",
+  "name": "Kobold-Häuptling",
   "size": "Small",
   "type": {
     "type": "humanoid",
@@ -32,8 +32,8 @@
     "Stealth": 5
   },
   "languages": [
-    "Common",
-    "Draconic"
+    "Gemeinsprache",
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "4",
@@ -42,24 +42,24 @@
   },
   "traits": [
     {
-      "name": "Pack Tactics",
-      "text": "The kobold chieftain has advantage on an attack roll against a target if at least one of the chieftain's allies is within 5 feet of the target and the ally isn't incapacitated."
+      "name": "Rudeltaktik",
+      "text": "Der Kobold-Häuptling hat einen Vorteil bei einem Angriffswurf gegen ein Ziel, wenn sich mindestens einer der Verbündeten des Häuptlings innerhalb von 1,5 m vom Ziel befindet und der Verbündete nicht handlungsunfähig ist."
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kobold chieftain has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat der Kobold Häuptling Nachteil auf Angriffswurf und Weisheit (Wahrnehmung) Kontrollen, die auf Sicht angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The kobold makes 2 attacks."
+      "text": "Der Kobold macht 2 Angriffe."
     },
     {
-      "name": "Shortsword",
+      "name": "Kurzschwert",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 10 (3d6) poison damage and the target must make a successful DC 12 Constitution saving throw or be poisoned for 1 minute. A poisoned creature repeats the saving throw at the end of each of its turns, ending the effect on a success.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W6 + 3) Stichschaden plus 10 (3W6) Giftschaden und das Ziel muss einen erfolgreichen SG-12-Konstitutionsrettungswurf machen oder für 1 Minute vergiftet werden. Eine vergiftete Kreatur wiederholt den Rettungswurf am Ende jeder ihrer Umdrehungen, wodurch der Effekt auf einen Erfolg beendet wird.",
       "rolls": [
         {
           "kind": "save",
@@ -93,9 +93,9 @@
       ]
     },
     {
-      "name": "Shortbow",
+      "name": "Kurzbogen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 10 (3d6) poison damage and the target must make a successful DC 12 Constitution saving throw or be poisoned for 1 minute. A poisoned creature repeats the saving throw at the end of each of its turns, ending the effect on a success.",
+      "text": "Fernkampfwaffenangriff: +5 zu treffen, Reichweite 24/96 m, ein Ziel. Treffer: 6 (1W6 + 3) Stichschaden plus 10 (3W6) Giftschaden und das Ziel muss einen erfolgreichen SG-12-Konstitutionsrettungswurf machen oder für 1 Minute vergiftet werden. Eine vergiftete Kreatur wiederholt den Rettungswurf am Ende jeder ihrer Umdrehungen, wodurch der Effekt auf einen Erfolg beendet wird.",
       "rolls": [
         {
           "kind": "save",
@@ -129,22 +129,22 @@
       ]
     },
     {
-      "name": "Inspiring Presence (Recharge after Short or Long Rest)",
+      "name": "Inspirierende Präsenz (Aufladung nach kurzer oder langer Ruhezeit)",
       "type": "special",
-      "text": "The chieftain chooses up to six allied kobolds it can see within 30 feet. For the next minute, the kobolds gain immunity to the charmed and frightened conditions, and add the chieftain's Charisma bonus to attack rolls."
+      "text": "Der Häuptling wählt bis zu sechs alliierte Kobolde, die er innerhalb von 9 m sehen kann. In der nächsten Minute erhalten die Kobolde Immunität gegen die bezaubernden und verängstigten Bedingungen und fügen den Charisma-Bonus des Häuptlings zu Angriffswürfen hinzu."
     }
   ],
   "source": "creature",
-  "ac_note": "studded leather and shield",
+  "ac_note": "Leder und Schild mit Bolzen",
   "saving_throws": "Dex +5, Cha +4",
-  "senses": "darkvision 60 ft., passive Perception 11",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 11",
   "condition_immunities": [
-    "charmed, frightened"
+    "bezaubert, verängstigt"
   ],
   "reactions": [
     {
       "name": "Springspike Shield (5/rest)",
-      "text": "When the kobold chieftain is hit by a melee attack within 5 feet, the kobold chieftain can fire one of its shield spikes at the attacker. The attacker takes 3 (1d6) piercing damage plus 3 (1d6) poison damage.",
+      "text": "Wenn der Kobold-Häuptling von einem Nahkampfangriff innerhalb von 1,5 m getroffen wird, kann der Kobold Häuptling einen seiner Schildspitzen auf den Angreifer abfeuern. Der Angreifer nimmt 3 (1W6) Stichschaden plus 3 (1W6) Giftschaden.",
       "damage": [
         {
           "type": "piercing",
@@ -160,5 +160,6 @@
         }
       ]
     }
-  ]
+  ],
+  "rules_language": "de"
 }

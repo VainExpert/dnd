@@ -1,5 +1,5 @@
 {
-  "name": "Living Trap",
+  "name": "Lebende Falle",
   "size": "Large",
   "type": {
     "type": "construct",
@@ -31,7 +31,7 @@
     "Stealth": 4
   },
   "languages": [
-    "Understands Common but speaks only through the use of its Mimicry trait"
+    "Versteht Common, spricht aber nur durch die Verwendung seiner Mimikry-Eigenschaft"
   ],
   "challenge": {
     "cr": "12",
@@ -40,16 +40,16 @@
   },
   "traits": [
     {
-      "name": "Shapechanger",
-      "text": "The living trap can use its action to\npolymorph into a section of ruined terrain no larger than\n10 foot radius sphere. This form can include objects and\nstructural features such as doors and pillars. Its statistics\nare the same in each form. It reverts to its true form if it\ndies."
+      "name": "Formwechselvorrichtung",
+      "text": "Die lebende Falle kann ihre Wirkung nutzen, um sich in einen Abschnitt des zerstörten Geländes zu verwandeln, der nicht größer als eine Kugel mit einem Radius von 3 m ist. Diese Form kann Objekte und strukturelle Merkmale wie Türen und Säulen enthalten. Ihre Statistik ist in jeder Form gleich. Sie kehrt zu ihrer wahren Form zurück, wenn sie stirbt."
     },
     {
-      "name": "False Appearance (terrain form only)",
-      "text": "The living trap is indistinguishable from an ordinary section of ruined terrain."
+      "name": "Falsches Aussehen (nur Terrainform)",
+      "text": "Die lebende Falle ist von einem gewöhnlichen Abschnitt des zerstörten Geländes nicht zu unterscheiden."
     },
     {
-      "name": "Mimicry",
-      "text": "The living trap can mimic any sounds it has\nheard, including voices. A creature that hears the\nsounds can tell they are imitations with a successful DC\n17 Wisdom (Insight) check.",
+      "name": "Mimik",
+      "text": "Die lebende Falle kann alle Geräusche nachahmen, die sie gehört hat, einschließlich Stimmen. Eine Kreatur, die die Geräusche hört, kann erkennen, dass es sich um Nachahmungen mit einer erfolgreichen SG 17 Weisheits-Prüfung handelt.",
       "rolls": [
         {
           "kind": "check",
@@ -63,14 +63,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The living trap makes two melee attacks."
+      "text": "Die lebende Falle macht zwei Nahkampfangriffe."
     },
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one\ntarget. Hit: 19 (3d8 + 6) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +10, Reichweite 1,5 m, ein Ziel. Treffer: 19 (3W8 + 6) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -92,26 +92,26 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 120 ft., passive Perception 10",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 10",
   "damage_immunities": [
-    "poison, psychic; bludgeoning, piercing and slashing from nonmagical weapons that aren’t adamantine"
+    "Gift, psychisch; Prügeln, Stich und Hieb von nicht-magischen Waffen, die nicht unnachgiebig sind"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
   ],
   "legendary_actions": [
     {
-      "name": "Detect",
-      "text": "The living trap makes a Wisdom (Perception) check."
+      "name": "Detekte",
+      "text": "Die lebende Falle macht einen Weisheits- (Wahrnehmungs-)Check."
     },
     {
       "name": "Slam Attack",
-      "text": "The living trap makes a slam attack."
+      "text": "Die lebende Falle macht einen Slam-Angriff."
     },
     {
-      "name": "Entangle (Costs 2 Actions)",
-      "text": "Each creature within 15 feet\nof the living trap must succeed on a DC 17 Dexterity\nsaving throw or it is grappled (Escape DC 16).",
+      "name": "Entangle (Kosten 2 Aktionen)",
+      "text": "Jede Kreatur innerhalb von 4,5 m der lebenden Falle muss auf einem SG-17-Geschicklichkeitsrettungswurf erfolgreich sein oder sie wird ausgefochten (Escape SG 16).",
       "rolls": [
         {
           "kind": "save",
@@ -121,14 +121,15 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 16,
           "inferred_from_text": true
         }
       ]
     }
   ],
-  "legendary_actions_intro": "The living trap can take 3 legendary actions, choosing\nfrom the options below. Only one legendary only can be\nused at a time and only at the end of another creature’s\nturn. The living trap regains spent legendary actions at\nthe start of its turn.",
-  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the living trap takes a lair action to cause one of the following effects; the living trap can’t use the same effect two rounds in a row:\n\n* Walls that the living trap can see within 120 feet sprout slashing blades. Any creature within 5 feet of such a wall must make a DC 17 Dexterity saving throw, taking 19 (3d8+6) slashing damage on a failed save, and half as much damage on a successful one.\n\n* A 40-foot-deep pit opens at a point the living trap chooses within 120 feet of it, occupying a 10-foot-radius area. Creatures standing over the pit when it appears must succeed on a DC 17 Dexterity saving throw to leap clear. The pit remains until the living trap dismisses it as an action, uses this lair action again, or dies. Any creatures inside the pit when it disappears are transported to the surface.\n\n* Magical darkness spreads from a point the living trap chooses within 60 feet of it, filling a 15-foot-radius sphere until the living trap dismisses it as an action, uses this lair action again, or dies. The darkness spreads around corners. A creature with darkvision can’t see through this darkness, and nonmagical light can’t illuminate it. If any of the effect’s area overlaps with an aura of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.",
-  "regional_effects_intro": "The region containing the living trap’s lair is warped by wild magic, which creates one or more of the following effects:\n\n* If a creature takes damage within one mile of the living trap’s lair, the living trap is immediately aware of its location.\n\n* Masonry and unattended objects within 1 mile of the lair appear cracked and old. Any damage dealt to break objects in this area is doubled.\n\n* When a creature within one mile of the living trap’s lair rolls a natural 1 on a spell attack, roll on the Wild Magic Surge table to create a magical effect (see chapter 3 of the Player’s Handbook).\n\nIf the living trap dies, the last two effects fade over the course of 3d10 days."
+  "legendary_actions_intro": "Die lebende Falle kann 3 legendäre Aktionen ausführen, wobei aus den folgenden Optionen ausgewählt wird. Nur eine legendäre kann gleichzeitig und nur am Ende des Zuges einer anderen Kreatur verwendet werden. Die lebende Falle gewinnt zu Beginn ihres Zuges wieder die legendären Aktionen zurück.",
+  "lair_actions_intro": "Bei Initiative Zählung 20 (Verlieren der Initiativbindungen) nimmt die lebende Falle eine Höhle Aktion, um einen der folgenden Effekte zu verursachen; die lebende Falle kann nicht den gleichen Effekt zwei Runden in Folge verwenden:\n\nWände, die die lebende Falle innerhalb von 36 m sehen kann, um Klingen zu zerschneiden. Jedes Lebewesen innerhalb von 1,5 m einer solchen Wand muss einen SG-17-Geschicklichkeitsrettungswurf machen, der 19 (3W8 + 6) Hiebschaden auf einem gescheiterten Save und halb so viel Schaden auf einem erfolgreichen nimmt.\n\n* Eine 12 m tiefe Grube öffnet sich an einem Punkt, den die lebende Falle innerhalb von 36 m von ihr auswählt und einen 3 m großen Radius einnimmt. Kreaturen, die über der Grube stehen, wenn sie erscheint, müssen auf einem SG-17-Geschicklichkeitsrettungswurf erfolgreich sein, um frei zu springen. Die Grube bleibt, bis die lebende Falle sie als Aktion absetzt, diese Höhlenaktion wieder benutzt oder stirbt. Alle Kreaturen in der Grube, wenn sie verschwindet, werden an die Oberfläche transportiert.\n\n* Magische Dunkelheit breitet sich von einem Punkt aus, den die lebende Falle innerhalb von 18 m wählt, und füllt eine 4,5-m-Radius-Kugel, bis die lebende Falle sie als Handlung abweist, diese Höhlenaktion wieder benutzt oder stirbt. Die Dunkelheit breitet sich um Ecken aus. Eine Kreatur mit Dunkelsicht kann diese Dunkelheit nicht durchschauen und nichtmagisches Licht kann sie nicht erleuchten. Wenn sich einer der Bereiche des Effekts mit einer Aura des Lichts überschneidet, das durch einen Zauber der 2. Ebene oder niedriger erzeugt wird, wird der Zauber, der das Licht erzeugt hat, zerstreut.",
+  "regional_effects_intro": "Die Region, in der sich die lebende Falle befindet, ist von wilder Magie verzerrt, was einen oder mehrere der folgenden Effekte erzeugt:\n\n* Wenn eine Kreatur innerhalb einer Meile von der Höhle der lebenden Falle Schaden nimmt, ist sich die lebende Falle sofort ihrer Lage bewusst.\n\n* Mauerwerk und unbeaufsichtigte Objekte innerhalb von 1 Meile um die Höhle erscheinen rissig und alt. Jeder Schaden, der verursacht wurde, um Objekte in diesem Bereich zu zerbrechen, wird verdoppelt.\n\n* Wenn eine Kreatur innerhalb einer Meile von der Höhle der lebenden Falle eine natürliche 1 bei einem Zauberangriff rollt, rollen Sie auf dem Wild Magic Surge Tisch, um einen magischen Effekt zu erzeugen (siehe Kapitel 3 des Spielerhandbuchs).\n\nWenn die lebende Falle stirbt, verblassen die letzten beiden Effekte im Laufe von 3W10 Tagen.",
+  "rules_language": "de"
 }

@@ -9,7 +9,7 @@ import { transaction } from "./store.mjs";
 
 function snapshot(db, campaign, username, id, raw, lookup) {
   const hp = readCharacter(db, campaign, id, username);
-  requireValue(hp, "Character not found.", 404);
+  requireValue(hp, "Charakter nicht gefunden.", 404);
   const state = readResourceState(db, campaign.id, id, raw);
   const progress = sheetProgress(raw, state.progress, hp.hp);
   const owned = readInventory(db, campaign, username).filter(item => item.characterId === id);

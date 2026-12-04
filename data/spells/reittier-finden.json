@@ -1,50 +1,51 @@
 {
   "id": "reittier-finden",
-  "name": "Find Steed",
+  "name": "Reittier finden",
   "level": 2,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "You summon an otherworldly being that appears as a loyal steed in an unoccupied space of your choice within range. This creature uses the Otherworldly Steed stat block. If you already have a steed from this spell, the steed is replaced by the new one.\n\nThe steed resembles a Large, rideable animal of your choice, such as a horse, a camel, a dire wolf, or an elk. Whenever you cast the spell, choose the steed's creature type—Celestial, Fey, or Fiend—which determines certain traits in the stat block.\n\nCombat. The steed is an ally to you and your allies. In combat, it shares your Initiative count, and it functions as a controlled mount while you ride it (as defined in the rules on 1). If you have the Incapacitated condition, the steed takes its turn immediately after yours and acts independently, focusing on protecting you.\n\nDisappearance of the Steed. The steed disappears if it drops to 0 Hit Points or if you die. When it disappears, it leaves behind anything it was wearing or carrying. If you cast this spell again, you decide whether you summon the steed that disappeared or a different one.\n\nUsing a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+  "text": "Du beschwörest ein jenseitiges Wesen, das als loyales Ross in einem unbesetzten Raum deiner Wahl innerhalb der Reichweite erscheint. Dieses Geschöpf benutzt den Statusblock des jenseitigen Steed. Wenn du bereits ein Ross aus diesem Zauber hast, wird das Ross durch das neue ersetzt.\n\nDas Ross ähnelt einem großen, reitbaren Tier deiner Wahl, wie einem Pferd, einem Kamel, einem schrecklichen Wolf oder einem Elch. Wann immer du den Zauber ausübst, wähle den Kreaturtyp des Rosses - Celestial, Fey oder Fiend -, der bestimmte Merkmale im Statblock bestimmt.\n\nKampf. Das Ross ist ein Verbündeter für dich und deine Verbündeten. Im Kampf teilt es deine Initiative und fungiert als kontrolliertes Reittier, während du es reitest (wie in den Regeln zu 1 definiert). Wenn du den Zustand Kampfunfähig hast, tritt das Pferd unmittelbar nach dir und handelt unabhängig, um dich zu schützen.\n\nDas Verschwinden des Rosses. Das Ross verschwindet, wenn es auf 0 Trefferpunkte fällt oder wenn du stirbst. Wenn es verschwindet, lässt es alles zurück, was es trug oder trug. Wenn du diesen Zauber wieder ausgibst, entscheidest du, ob du das verschwundene Ross beschwören willst oder ein anderes.\n\nVerwenden eines Zauberschlitzes mit höherer Stufe. Verwenden Sie die Ebene des Zauberschlitzes für die Ebene des Zaubers im Stat-Block.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 272,
   "aliases": [
-    "Reittier finden"
+    "Reittier finden",
+    "Find Steed"
   ],
   "damage": [],
   "healing": [],
   "effects": [
     {
       "kind": "summon",
-      "text": "You summon an otherworldly being that appears as a loyal steed in an unoccupied space of your choice within range.",
+      "text": "Du beschwörest ein jenseitiges Wesen, das als loyales Ross in einem unbesetzten Raum deiner Wahl in Reichweite erscheint.",
       "inferred_from_text": true
     },
     {
       "kind": "condition",
       "condition": "incapacitated",
       "operation": "apply",
-      "text": "If you have the Incapacitated condition, the steed takes its turn immediately after yours and acts independently, focusing on protecting you.",
+      "text": "Wenn du den Zustand Kampfunfähig hast, nimmt das Ross sofort nach dir die Reihe und handelt unabhängig, um dich zu schützen.",
       "inferred_from_text": true
     },
     {
       "kind": "summon",
-      "text": "If you cast this spell again, you decide whether you summon the steed that disappeared or a different one.",
+      "text": "Wenn du diesen Zauber noch einmal ausübst, entscheidest du, ob du das verschwundene Ross oder ein anderes beschwören willst.",
       "inferred_from_text": true
     }
   ],
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+      "text": "Verwenden eines Zauberschlitzes mit höherer Stufe. Verwenden Sie die Ebene des Zauberschlitzes für die Ebene des Zaubers im Stat-Block.",
       "inferred_from_text": true
     }
   ],
@@ -63,5 +64,9 @@
     "condition",
     "condition-incapacitated",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Find Steed"
   ]
 }

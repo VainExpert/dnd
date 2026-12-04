@@ -1,5 +1,5 @@
 {
-  "name": "Black Orc Champion",
+  "name": "Schwarzork-Champion",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,9 +34,9 @@
     "Religion": 2
   },
   "languages": [
-    "Abyssal",
-    "Common",
-    "Orc"
+    "Abyssisch",
+    "Gemeinsprache",
+    "Orkisch"
   ],
   "challenge": {
     "cr": "7",
@@ -45,24 +45,24 @@
   },
   "traits": [
     {
-      "name": "Blessing of Orcus",
-      "text": "Black orcs have advantage on saving throws against\nthe spells and effects of undead creatures."
+      "name": "Segen des Orcus",
+      "text": "Schwarze Orks haben den Vorteil, Würfe gegen die Zauber und Auswirkungen untoter Kreaturen zu retten."
     },
     {
-      "name": "Spellcasting",
-      "text": "The black orc champion is a 7th level spellcaster. Its\nspellcasting ability is Charisma (spell save DC 15, +7 to hit with spell\nattacks). It has the following paladin spells prepared:\n\n* 1st level (4 slots): <i>command, detect evil and good, false life, protection\nfrom evil and good, shield of faith</i>\n\n* 2nd level (3 slots): <i>magic weapon, silence, protection from poison</i>",
+      "name": "Zauberwirken",
+      "text": "Der schwarze Orc-Champion ist ein Zauberer der 7. Stufe. Seine Zaubereifähigkeit ist Charisma (Zauberrettungswurf SG 15, +7, um mit Zauberangriffen zu treffen).\n\n* 1. Ebene (4 Slots): <i>Befehl, entdecken Sie Böses und Gutes, falsches Leben, Schutz vor Bösem und Gutem, Schild des Glaubens</i>\n\n* 2. Ebene (3 Slots): <i>Zauberwaffe, Stille, Schutz vor Gift</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Unholy Strike",
-      "text": "Once on each of the black orc champion’s turns when it\nhits a creature with a melee weapon attack, the champion can cause the attack to\ndeal an extra 13 (3d8) necrotic damage to the target.",
+      "name": "Unheiliger Streik",
+      "text": "Einmal an jedem Zug des schwarzen Orc-Champions, wenn er eine Kreatur mit einem Nahkampfwaffenangriff trifft, kann der Champion den Angriff dazu bringen, dem Ziel einen zusätzlichen 13 (3W8) nekrotischen Schaden zuzufügen.",
       "damage": [
         {
           "type": "necrotic",
@@ -75,14 +75,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The black orc champion makes two melee attacks."
+      "text": "Der schwarze Orc-Champion macht zwei Nahkampfangriffe."
     },
     {
-      "name": "Greatsword",
+      "name": "Zweihänder",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target.\nHit: 12 (2d6 + 5) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +8, Reichweite 1,5 m, ein Ziel. Treffer: 12 (2W6 + 5) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -103,9 +103,9 @@
       ]
     },
     {
-      "name": "Light Crossbow",
+      "name": "Leichte Armbrust",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 80/320 ft.,\none target. Hit: 6 (1d8 + 2) piercing damage.",
+      "text": "Fernkampfwaffenangriff: +5, Reichweite 24/96 m, ein Ziel. Treffer: 6 (1W8 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -126,23 +126,24 @@
       ]
     },
     {
-      "name": "Dreadful Glare (Recharges on a Short or Long Rest)",
+      "name": "Dreadful Glare (Aufladungen bei einer kurzen oder langen Pause)",
       "type": "special",
-      "text": "Each enemy\nwithin 30 feet of the champion must succeed on a DC 15 Wisdom saving\nthrow or drop whatever it is holding and become frightened for 1 minute.\nA frightened creature can repeat the saving throw on the end of each of its\nturns, ending the effect on a success."
+      "text": "Jeder Gegner innerhalb von 9 m um den Champion muss auf einem SG-15-Weisheitsrettungswurf erfolgreich sein oder fallen lassen, was immer er hält und sich für 1 Minute fürchten. Eine verängstigte Kreatur kann den Rettungswurf am Ende jeder ihrer Umdrehungen wiederholen und den Effekt auf einen Erfolg beenden."
     }
   ],
   "source": "creature",
-  "ac_note": "plate",
+  "ac_note": "Platte",
   "saving_throws": "Wis +4, Cha +7",
-  "senses": "darkvision 60 ft., passive Perception 14",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 14",
   "reactions": [
     {
       "name": "Parry",
-      "text": "The black orc champion adds 3 to its AC against one melee\nattack that would hit it. To do so, the champion must see the attacker and\nbe wielding a melee weapon."
+      "text": "Der schwarze Orc-Champion fügt 3 zu seinem AC hinzu, gegen einen Nahkampfangriff, der ihn treffen würde."
     }
   ],
   "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/black-orc-champion",
   "aliases": [
     "Schwarzer Ork-Champion"
-  ]
+  ],
+  "rules_language": "de"
 }

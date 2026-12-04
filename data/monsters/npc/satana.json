@@ -11,7 +11,7 @@
   "alignment": "Neutral Evil",
   "armor_class": {
     "value": 14,
-    "note": "Natural armour"
+    "note": "natürliche Rüstung"
   },
   "hit_points": {
     "average": 95,
@@ -80,19 +80,19 @@
   "proficiency_bonus": 4,
   "traits": [
     {
-      "name": "Primal Power",
-      "text": "Magic flows through Satana and gives it the following characteristics for 10 min:\n*Giant Colossus:* The snake becomes huge, or fills up the available space, and gets 20 temporary TP.\n*Beißer:* All attacks make one damage cube more damage.\n- *Titanic step:* The movement speed increases by 3 m.\n- *Tree step:* Satana can do the magic [[spell:baumschritt]] once acting."
+      "name": "Primäre Macht",
+      "text": "Magie fließt durch Satana und gibt ihm die folgenden Eigenschaften für 10 min:\n- *Riesiger Koloss:* Die Schlange wird riesig, oder füllt den verfügbaren Raum aus, und bekommt 20 temporäre TP.\n- *Beißer:* Alle Angriffe machen einen Schadenswürfel mehr Schaden.\n- *Titanischer Schritt:* Die Bewegungsgeschwindigkeit erhöht sich um 3 m.\n- *Baumschritt:* Satana kann den Zauber [[spell:baumschritt]] einmal wirken."
     }
   ],
   "spellcasting": [],
   "actions": [
     {
-      "name": "Multi-attack",
-      "text": "Satana makes 2 attacks: a *bite* and a *tail* or *constrict*."
+      "name": "Multi-Attacken",
+      "text": "Satana macht 2 Angriffe: ein *Biss* und ein *Schwanz* oder *Einengen*."
     },
     {
-      "name": "Bite",
-      "text": "_Melee Weapon Attack:_ +6, 1.5 m, 1 target. _Hits:_ [[roll:1W8+2|6 (1W8 + 2)]] piercing damage.",
+      "name": "Biss",
+      "text": "_Nahkampfwaffenangriff:_ +6, 1,5 m, 1 Ziel. _Treffer:_ [[roll:1W8+2|6 (1W8 + 2)]] Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -113,8 +113,8 @@
       ]
     },
     {
-      "name": "Tail",
-      "text": "_Melee Weapon Attack:_ +6, 3 m, 1 target. _Hits:_ [[roll:1W6+2|5 (1W6 + 2)]] bludgeoning damage.",
+      "name": "Schwanz",
+      "text": "_Nahkampfwaffenangriff:_ +6, 3 m, 1 Ziel. _Treffer:_ [[roll:1W6+2|5 (1W6 + 2)]] Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -135,8 +135,8 @@
       ]
     },
     {
-      "name": "Constrict",
-      "text": "_Melee Weapon Attack:_ +6, 1.5 m, 1 creature. _Hits:_ [[roll:2W8+2|10 (2W8 + 2)]] Damage, and the goal is [[condition:gegriffen]] (Escape DC 14). Until the handle ends, the creature is [[condition:restrained]]And the serpent cannot constrict another creature.",
+      "name": "Einschnürung",
+      "text": "_Nahkampfwaffenangriff:_ +6, 1,5 m, 1 Kreatur. _Treffer:_ [[roll:2W8+2|10 (2W8 + 2)]] Wuchtschaden, und das Ziel ist [[condition:gegriffen]] (Ausbruch-SG 14). Bis der Griff endet ist die Kreatur [[condition:restrained]], und die Schlange kann keine weitere Kreatur *Einengen*.",
       "rolls": [
         {
           "kind": "attack",
@@ -147,7 +147,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -166,8 +166,8 @@
   "bonus_actions": [],
   "reactions": [
     {
-      "name": "Intercepting attack",
-      "text": "If a creature that can see Satana hits a target with an attack and the target is at 1.5 m from the snake, the target takes only half of the damage."
+      "name": "Intercepting Attack",
+      "text": "Wenn eine Kreatur, die Satana sehen kann, ein Ziel mit einem Angriff trifft und das Ziel in 1,5 m von der Schlange ist, nimmt das Ziel nur die Hälfte des Schadens. Satana nimmt den Rest des Schadens."
     }
   ],
   "legendary_actions": [],
@@ -175,5 +175,6 @@
   "legendary_description": null,
   "mythic_actions": [],
   "lair_actions": [],
-  "regional_effects": []
+  "regional_effects": [],
+  "rules_language": "de"
 }

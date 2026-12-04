@@ -35,7 +35,7 @@
     "Perception": 6
   },
   "languages": [
-    "Any two languages"
+    "Zwei beliebige Sprachen"
   ],
   "challenge": {
     "cr": "5",
@@ -44,20 +44,20 @@
   },
   "traits": [
     {
-      "name": "Danger Sense",
-      "text": "The ruffian has advantage on Dexterity\nsaving throws."
+      "name": "Gefährlicher Sinn",
+      "text": "Der Ruffian hat einen Vorteil auf Geschicklichkeit Sparwürfe."
     },
     {
-      "name": "Dueling Fighting Style",
-      "text": "The ruffian gains a +2 bonus to\ndamage rolls while wielding a melee weapon in one\nhand and no other weapons (included in the attack)."
+      "name": "Duelliger Kampfstil",
+      "text": "Der Ruffian erhält einen Bonus von +2 für Schadenswürfe, während er eine Nahkampfwaffe in einer Hand und keine anderen Waffen (im Angriff enthalten) führt."
     },
     {
-      "name": "Horde Breaker (1/Turn)",
-      "text": "When the ruffian makes a\nweapon attack, it can make another attack roll with the\nsame weapon against a different creature within 5 feet\nof the original target and within range of its weapon."
+      "name": "Horde Breaker (1 pro Zug)",
+      "text": "Wenn der Raufer einen Waffenangriff ausführt, kann er einen weiteren Angriff mit derselben Waffe gegen eine andere Kreatur innerhalb von 1,5 m vom ursprünglichen Ziel und in Reichweite seiner Waffe ausführen."
     },
     {
-      "name": "Rage (4/Day)",
-      "text": "As a bonus action, the ruffian can enter a\nrage for 1 minute. While raging, the ruffian gains the\nfollowing benefits:\n* Advantage on Strength checks and Strength saving\nthrows\n* Melee weapon attacks deal an addition 2 damage.\n* The ruffian gains resistance to bludgeoning, piercing,\nand slashing damage.",
+      "name": "Wut (4/Tag)",
+      "text": "Als Bonusaktion kann der Ruffian für 1 Minute in Wut geraten. Während er tobt, erhält er folgende Vorteile:\n* Vorteil bei Stärke-Checks und Kraft sparen Würfe\n* Nahkampf Waffenangriffe verursachen zusätzlich 2 Schaden.\n* Der Raufbrücker gewinnt Widerstand gegen Prüppeln, Stich und Hiebschaden.",
       "damage": [
         {
           "type": "varies",
@@ -67,32 +67,32 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The ruffian is a 3th-level spellcaster. Its\nspellcasting ability is Wisdom (spell save DC 14, +6 to\nhit with spell attacks). The ruffian has the following\nranger spells prepared:\n\n* 1st level (2 slots): <i>cure wounds, jump, speak with animals</i>",
+      "name": "Zauberwirken",
+      "text": "Der Ruffian ist ein Zauberer der 3. Stufe. Seine Zauberfähigkeit ist Weisheit (Zauberrettungswurf SG 14, +6, um mit Zauberangriffen zu treffen).\n\n* 1. Ebene (2 Slots): <i>Wunden heilen, springen, mit Tieren sprechen</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Unarmored Defense",
-      "text": "While not wearing armor, the\nruffian's AC includes its Constitution modifier."
+      "name": "Rüstungslose Verteidigung",
+      "text": "Während nicht tragen Rüstung, enthält die Ruffian AC seine Verfassung Modifikator."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The ruffian makes three battleaxe attacks or\ntwo longbow attacks."
+      "text": "Der Ruffian macht drei Battleaxe-Angriffe oder zwei Longbow-Angriffe."
     },
     {
-      "name": "Battleaxe",
+      "name": "Streitaxt",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft.,\none target. Hit: 10 (1d8 + 6) slashing damage, or 12\n(1d8 + 8) slashing damage is used while raging.",
+      "text": "Nahkampfwaffenangriff: +8 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 10 (1W8 + 6) Hiebschaden oder 12 (1W8 + 8) Hiebschader wird beim Toben eingesetzt.",
       "rolls": [
         {
           "kind": "attack",
@@ -121,9 +121,9 @@
       ]
     },
     {
-      "name": "Longbow",
+      "name": "Langbogen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +7 to hit, range\n150/600 ft., one target. Hit: 7 (1d8 + 3) piercing\ndamage.",
+      "text": "Fernkampfwaffenangriff: +7, Reichweite 45/180 m, ein Ziel. Treffer: 7 (1W8 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -145,7 +145,8 @@
     }
   ],
   "source": "creature",
-  "ac_note": "unarmored defense, shield",
+  "ac_note": "unbepanzerte Verteidigung, Schild",
   "saving_throws": "Str +8, Con +7",
-  "senses": "passive Perception 16"
+  "senses": "Passive Wahrnehmung 16",
+  "rules_language": "de"
 }

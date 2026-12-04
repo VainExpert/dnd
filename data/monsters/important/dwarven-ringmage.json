@@ -1,5 +1,5 @@
 {
-  "name": "Dwarven Ringmage",
+  "name": "Zwergenringmage",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -32,8 +32,8 @@
     "History": 7
   },
   "languages": [
-    "Common",
-    "Dwarvish"
+    "Gemeinsprache",
+    "Zwergisch"
   ],
   "challenge": {
     "cr": "7",
@@ -42,25 +42,25 @@
   },
   "traits": [
     {
-      "name": "Dwarven Resistance",
-      "text": "The dwarven ringmage has advantage on saving throws against poison."
+      "name": "Zwergenwiderstand",
+      "text": "Der Zwergenring hat den Vorteil, Würfe gegen Gift zu retten."
     },
     {
       "name": "Ring Magic",
-      "text": "The dwarven ringmage can imbue a nonmagical ring with a spell that has a range of self or touch. Doing so expends components as if the dwarven ringmage had cast the spell normally and uses a spell slot one level higher than the spell normally requires. When the wearer of the ring activates the ring as an action, the spell is cast as if the dwarven ringmage had cast the spell. The dwarven ringmage does not regain the spell slot until the ring is discharged or the dwarven ringmage chooses to dismiss the spell."
+      "text": "Der Zwergenring kann einen nicht-magischen Ring mit einem Zauberspruch erfüllen, der eine gewisse Selbst- oder Berührungsfreiheit hat. Dadurch werden Komponenten verbraucht, als ob der Zwergenring den Zauberspruch normal gegossen hätte, und es wird ein Zauberplatz verwendet, der eine Ebene höher liegt, als der Zauberspruch normalerweise erfordert. Wenn der Träger des Rings den Ring als Aktion aktiviert, wird der Zauberspruch so geworfen, als ob der Nwerring den Zauberspruch gegossen hätte. Der Zwergenringe gewinnt den Zauberplatz erst wieder zurück, wenn der Ring entladen ist oder der Zwergenringe den Zauberspruch ablehnt."
     },
     {
-      "name": "Ring-Staff Focus",
-      "text": "The dwarven ringmage can use his ring-staff as a focus for spells that require rings as a focus or component, or for his Ring Magic ability. If used as a focus for Ring Magic, the spell does not require a spell slot one level higher than the spell normally requires. Once per day, the dwarven ringmage can imbue a spell of 4th level or lower into his ring-staff by expending a spell slot equal to the spell being imbued."
+      "name": "Ring-Staff-Fokus",
+      "text": "Der Zwergenring kann seinen Ringstab als Fokus für Zauber verwenden, die Ringe als Fokus oder Komponente erfordern, oder für seine Ringmagie-Fähigkeit. Wenn er als Fokus für Ringmagie verwendet wird, benötigt der Zauber keinen Zauberplatz, der eine Ebene höher ist als der Zauber normalerweise erfordert. Einmal pro Tag kann der Zwergenring einen Zauberspruch der 4. Stufe oder niedriger in seinen Ringstab einbringen, indem er einen Zauberplatz ausgibt, der dem Zauber entspricht, der durchdrungen wird."
     },
     {
-      "name": "Spellcasting",
-      "text": "The mage is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). The mage has the following wizard spells prepared:\n\nCantrips (at will): fire bolt, mage hand, shocking grasp, true strike\n\n1st level (4 slots): expeditious retreat, magic missile, shield, thunderwave\n\n2nd level (3 slots): misty step, web\n\n3rd level (3 slots): counterspell, fireball, fly\n\n4th level (3 slots): greater invisibility, ice storm\n\n5th level (1 slot): cone of cold",
+      "name": "Zauberwirken",
+      "text": "Der Magier ist ein Zauberer der 9. Stufe. Seine Zaubereifähigkeit ist Intelligenz (Zauberrettungswurf SG 15, +7 to Treffer with Zauberangriffe).\n\nCantrips (nach Belieben): Feuerbolzen, Magierhand, schockierender Griff, wahrer Schlag\n\n1. Ebene (4 Slots): schnelle Rückzug, magische Rakete, Schild, Gewitterwelle\n\n2. Ebene (3 Slots): nebliger Schritt, Web\n\n3. Ebene (3 Slots): Gegenspell, Feuerball, Fliegen\n\n4. Ebene (3 Slots): größere Unsichtbarkeit, Eissturm\n\n5. Ebene (1 Slot): Kegel der Kälte",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -74,14 +74,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The dwarven ringmage makes two melee attacks."
+      "text": "Der Zwergenring macht zwei Nahkampfangriffe."
     },
     {
-      "name": "Ring-Staff",
+      "name": "Ring-Staffel",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft, one target. Hit: 3 (1d6) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +3, Reichweite 1,5 m, ein Ziel. Treffer: 3 (1W6) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -103,10 +103,11 @@
     }
   ],
   "source": "creature",
-  "ac_note": "breastplate",
+  "ac_note": "Brustplatte",
   "saving_throws": "Int +7, Con +4, Wis +4",
-  "senses": "darkvision 60 ft., passive Perception 11",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 11",
   "damage_resistances": [
-    "poison"
-  ]
+    "Gift"
+  ],
+  "rules_language": "de"
 }

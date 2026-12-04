@@ -1,25 +1,26 @@
 {
   "id": "sengender-strahl",
-  "name": "Scorching Ray",
+  "name": "Sengender Strahl",
   "level": 2,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You hurl three fiery rays. You can hurl them at one target within range or at several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 Fire damage.\n\nUsing a Higher-Level Spell Slot. You create one additional ray for each spell slot level above 2.",
+  "text": "Man schleudert drei feurige Strahlen. Man kann sie auf ein Ziel in Reichweite oder auf mehrere werfen. Machen Sie für jeden Strahl einen Fernzauberangriff. Bei einem Treffer nimmt das Ziel 2W6 Feuerschaden.\n\nVerwenden eines höheren Zauberschlitzes, Sie erzeugen einen zusätzlichen Strahl für jede Zauberschlitzstufe über 2.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 313,
   "aliases": [
-    "Sengender Strahl"
+    "Sengender Strahl",
+    "Scorching Ray"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "type": "fire",
       "dice": "2d6",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 2d6 Fire damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 2W6 Feuerschaden.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. You create one additional ray for each spell slot level above 2.",
+      "text": "Verwenden eines höheren Zauberschlitzes, Sie erzeugen einen zusätzlichen Strahl für jede Zauberschlitzstufe über 2.",
       "inferred_from_text": true
     }
   ],
@@ -65,5 +66,9 @@
     "damage",
     "damage-fire",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Scorching Ray"
   ]
 }

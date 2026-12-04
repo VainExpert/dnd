@@ -1,30 +1,31 @@
 {
   "id": "ruestung-von-agathys",
-  "name": "Armor of Agathys",
+  "name": "Rüstung von Agathys",
   "level": 1,
-  "school": "Abjuration",
-  "casting_time": "1 Bonus Action",
-  "range": "Self",
-  "components": "V, S, M (a shard of blue glass)",
-  "duration": "1 hour",
+  "school": "Bannmagie",
+  "casting_time": "1 Bonusaktion",
+  "range": "Selbst",
+  "components": "V, G, M (Scherbe aus blauem Glas)",
+  "duration": "1 Stunde",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Warlock"
   ],
-  "text": "Protective magical frost surrounds you. You gain 5 Temporary Hit Points. If a creature hits you with a melee attack roll before the spell ends, the creature takes 5 Cold damage. The spell ends early if you have no Temporary Hit Points.\n\nUsing a Higher-Level Spell Slot. The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.",
+  "text": "Schutzmagischer Frost umgibt dich. Du erhältst 5 temporäre Trefferpunkte. Wenn eine Kreatur dich mit einem Nahkampfschlag trifft, bevor der Zauber endet, nimmt die Kreatur 5 Kälteschaden. Der Zauber endet früh, wenn du keine temporären Trefferpunkte hast.\n\nDie temporären Trefferpunkte und der Kälteschaden erhöhen sich für jede Zauberplatzstufe über 1 um 5",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 243,
   "aliases": [
-    "Rüstung von Agathys"
+    "Rüstung von Agathys",
+    "Armor of Agathys"
   ],
   "damage": [
     {
       "type": "cold",
       "amount": 5,
-      "text": "If a creature hits you with a melee attack roll before the spell ends, the creature takes 5 Cold damage.",
+      "text": "Wenn eine Kreatur dich mit einem Nahkampfschlag trifft, bevor der Zauber endet, nimmt die Kreatur 5 Kälteschaden.",
       "inferred_from_text": true
     }
   ],
@@ -33,7 +34,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.",
+      "text": "Die temporären Trefferpunkte und der Kälteschaden erhöhen sich für jede Zauberplatzstufe über 1 um 5",
       "inferred_from_text": true
     }
   ],
@@ -50,5 +51,9 @@
     "damage",
     "damage-cold",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Armor of Agathys"
   ]
 }

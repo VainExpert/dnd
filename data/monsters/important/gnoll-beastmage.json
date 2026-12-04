@@ -1,5 +1,5 @@
 {
-  "name": "Gnoll Beastmage",
+  "name": "Gnollbeastmage",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -42,29 +42,29 @@
   },
   "traits": [
     {
-      "name": "Bestial Affinity",
-      "text": "The gnoll can comprehend and verbally\ncommunicate with beasts, and it has advantage on\nWisdom (Perception) checks that rely on smell."
+      "name": "Bestial Affinität",
+      "text": "Der Gnoll kann verstehen und verbal mit Tieren kommunizieren, und er hat einen Vorteil bei Weisheits- (Wahrnehmungs-) Kontrollen, die auf Geruch angewiesen sind."
     },
     {
-      "name": "Pack Tactics",
-      "text": "While the gnoll is in a beast form, it has\nadvantage on an attack roll against a creature if at least\none of the gnoll's allies is within 5 feet of the creature\nand the ally isn't incapacitated."
+      "name": "Rudeltaktik",
+      "text": "Während der gnoll in einer tierform ist, hat er vorteil bei einem Angriffswurf gegen eine kreatur, wenn mindestens einer der verbündeten des gnolls innerhalb von 1,5 m von der kreatur entfernt ist und der verbündete nicht außer handlungsunfähig ist."
     },
     {
-      "name": "Rampage",
-      "text": "When the gnoll reduces a creature to O hit\npoints with a melee attack on its turn, the gnoll can\ntake a bonus action to move up to half its speed and\nmake a bite attack."
+      "name": "Abplatzung",
+      "text": "Wenn der Gnoll eine Kreatur mit einem Nahkampfangriff auf O-Hitpunkte reduziert, kann der Gnoll einen Bonusvorgang ausführen, um sich bis zur Hälfte seiner Geschwindigkeit zu bewegen und einen Bissangriff durchzuführen."
     },
     {
-      "name": "Shapechanger",
-      "text": "The gnoll can use its action to polymorph\ninto a giant hyena, a hyena, a jackal, a rat, or a vulture, or\nback into its true form. Its statistics, other than its size\nand speed, are the same in each form. Any equipment it\nis wearing or carrying is transformed along with it. It\nreverts to its true form if it dies."
+      "name": "Formwechselvorrichtung",
+      "text": "Der Gnoll kann seine Wirkung nutzen, um sich in eine riesige Hyäne zu verwandeln, eine Hyäne, einen Schakal, eine Ratte oder einen Geier, oder zurück in seine wahre Form. Seine Statistiken, abgesehen von seiner Größe und Geschwindigkeit, sind in jeder Form gleich. Jede Ausrüstung, die er trägt oder trägt, wird mit ihm transformiert. Es kehrt zu seiner wahren Form zurück, wenn es stirbt."
     },
     {
-      "name": "Spellcasting",
-      "text": "The gnoll is a 4th-level spellcaster. Its\nspellcasting ability is Wisdom (spell save DC 12, +4 to\nhit with spell attacks). It has the following druid spells\nprepared.\n* Cantrips (at-will): <i>druidcraft, guidance, resistance</i>\n* lst level (4 slots): <i>animal friendship, cure wounds</i>\n* 2nd level (3 slots): <i>animal messenger, locate animals or plants, pass without trace</i>",
+      "name": "Zauberwirken",
+      "text": "Der Zauberer ist ein Zauberer der 4. Stufe. Seine Zauberfähigkeit ist Weisheit (Zaubern Sie SG 12, +4, um mit Zauberangriffen zu treffen).\n* Cantrips (nach Belieben): <i>Druiden, Führung, Widerstand</i>\n* lst level (4 Slots): <i>Tierfreundschaft, Heilung von Wunden</i>\n* 2. Ebene (3 Slots): <i>Tierbote, Tiere oder Pflanzen lokalisieren, spurlos durchgehen</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 12,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -72,9 +72,9 @@
   ],
   "actions": [
     {
-      "name": "Bite (Beak in Vulture Form)",
+      "name": "Biss (Schnabel in Geierform)",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (l d6 + 2) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 5 (l d6 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -86,9 +86,9 @@
       ]
     },
     {
-      "name": "Spear (Gnoll Form Only)",
+      "name": "Speer (nur Gnollform)",
       "type": "special",
-      "text": "Melee or Ranged Weapon\nAttack: +4 to hit, reach 5 ft. or range 20/60 ft., one\ntarget. Hit: 5 (l d6 + 2) piercing damage, or 6 (l d8 + 2)\npiercing damage if used with two hands to make a\nmelee attack.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m oder Reichweite 6/18 m, ein Ziel; Treffer: 5 (l d6 + 2) Stichschaden oder 6 (l d8 + 2) Stichschaten, wenn mit zwei Händen verwendet, um einen Nahkampfangriff zu machen.",
       "rolls": [
         {
           "kind": "attack",
@@ -100,9 +100,9 @@
       ]
     },
     {
-      "name": "Longbow (Gnoll Form Only)",
+      "name": "Langbogen (nur Gnollform)",
       "type": "special",
-      "text": "Ranged Weapon Attack: + 3\nto hit, range l 50/600 ft., one target. Hit: 5 (l d8 + l)\npiercing damage.",
+      "text": "Fernkampfwaffenangriff: + 3 zu treffen, Bereich l 15/180 m, ein Ziel. Treffer: 5 (l d8 + l) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -114,12 +114,13 @@
       ]
     },
     {
-      "name": "Wild Cackle (1/Day)",
+      "name": "Wild Cackle (1 Pro Tag)",
       "type": "special",
-      "text": "The gnoll laughs madly and swirls\nwith primal magic, inspiring each allied gnoll and beast\nwithin 30 feet ofit that can hear it. Affected creatures have their speed increased by l 0 feet and have advantage on attack rolls made using natural weapons. The gnoll can then make one bite attack as a bonus action."
+      "text": "Der Gnoll lacht wahnsinnig und wirbelt vor Urmagie, inspiriert jeden alliierten Gnoll und jedes Biest innerhalb von 9 m, das es hören kann. Betroffene Kreaturen haben ihre Geschwindigkeit um 0 Meter erhöht und haben einen Vorteil bei Angriffswurf, die mit natürlichen Waffen hergestellt werden. Der Gnoll kann dann einen Bissangriff als Bonusaktion ausführen."
     }
   ],
   "source": "creature",
   "ac_note": "hide armor, shield",
-  "senses": "darkvision 60 ft., passive Perception 14"
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 14",
+  "rules_language": "de"
 }

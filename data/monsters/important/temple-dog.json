@@ -1,5 +1,5 @@
 {
-  "name": "Temple Dog",
+  "name": "Tempelhund",
   "size": "Medium",
   "type": {
     "type": "celestial",
@@ -31,7 +31,7 @@
     "Perception": 5
   },
   "languages": [
-    "understands Celestial and Common but can't speak"
+    "versteht Celestial und Common, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "5",
@@ -40,23 +40,23 @@
   },
   "traits": [
     {
-      "name": "Magic Resistance",
-      "text": "The temple dog has advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Tempelhund hat den Vorteil, Würfe gegen Zauber und andere magische Effekte zu retten."
     },
     {
-      "name": "Protector's Initiative",
-      "text": "If the temple dog is entering combat against a clear threat to its temple, it has advantage on its initiative roll."
+      "name": "Initiative des Schützers",
+      "text": "Wenn der Tempelhund in den Kampf gegen eine klare Bedrohung seines Tempels eintritt, hat er einen Vorteil auf seiner Initiative."
     },
     {
       "name": "Rushing Slam",
-      "text": "If the temple dog moves at least 10 feet straight toward a target and then makes a slam attack against that target, it can make an additional slam attack against a second creature within 5 feet of the first target as a bonus action."
+      "text": "Wenn sich der Tempelhund mindestens 3 m gerade auf ein Ziel zubewegt und dann einen Slam-Angriff gegen dieses Ziel durchführt, kann er als Bonusaktion einen zusätzlichen Slam-Angriff auf eine zweite Kreatur innerhalb von 1,5 m vom ersten Ziel ausführen."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 17 (3d8 + 4) piercing damage plus 9 (2d4 + 4) bludgeoning damage, and the target is grappled (escape DC 14). The target must also make a successful DC 15 Constitution saving throw or be stunned until the end of its next turn.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 17 (3W8 + 4) Stichschaden plus 9 (2W4 + 4) Wuchtschaden, und das Ziel wird erwischt (Flucht SG 14), das Ziel muss ebenfalls einen erfolgreichen SG-15-Konstitutionsrettungswurf machen oder bis zum Ende seines nächsten Zuges betäubt werden.",
       "rolls": [
         {
           "kind": "save",
@@ -73,7 +73,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -98,7 +98,7 @@
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (3d6 + 4) bludgeoning damage, and the target must succeed on a DC 15 Strength saving throw or be knocked prone and pushed 5 feet. The temple dog can immediately enter the position the target was pushed out of, if it chooses to.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 14 (3W6 + 4) Wuchtschaden, und das Ziel muss auf einem SG-15-Stärkerettungswurf erfolgreich sein oder anfällig geschlagen und 1,5 m gestoßen werden. Der Tempelhund kann sofort in die Position eintreten, aus der das Ziel geschoben wurde, wenn er es wünscht.",
       "rolls": [
         {
           "kind": "save",
@@ -126,10 +126,11 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Str +7, Con +5, Int +2, Wis +5",
-  "senses": "darkvision 60 ft., passive Perception 15",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 15",
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical weapons"
-  ]
+    "Prügeln, Stich und Hieb von nicht-magischen Waffen"
+  ],
+  "rules_language": "de"
 }

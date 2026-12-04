@@ -1,5 +1,5 @@
 {
-  "name": "Bomb Automaton",
+  "name": "Bombenautomat",
   "size": "Small",
   "type": {
     "type": "construct",
@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "understands one language known by its creator but can't speak"
+    "versteht eine Sprache, die ihrem Schöpfer bekannt ist, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "1",
@@ -38,8 +38,8 @@
   },
   "traits": [
     {
-      "name": "Animated Explosive",
-      "text": "When it takes fire damage, or as\nan action on its turn, the automaton's fuse lights. At\nthe start of each of the automaton's turns, roll a d4.\nOn a result of 1, the automaton explodes in a 15-\nfoot radius fireball at the start of its next turn,\nforcing each creature in the area to make a DC 12\nDexterity saving throw, taking 4 (1d8) fire damage\nplus 4 (1d8) bludgeoning damage on a failed save, or\nhalf as much on a successful one.\n\nIf the automaton is killed, the fuse remains lit,\npotentially setting off the explosion after its death. If\nanother creature hits the automaton with an\nunarmed strike attack, the creature can choose to\nsnuff out the fuse instead of dealing damage.",
+      "name": "Animierte Sprengstoffe",
+      "text": "Wenn Feuerschaden oder als Aktion an der Reihe leuchtet die Zündschnur des Automaten. Zu Beginn jeder Drehung des Automaten wird ein d4 gerollt. Als Ergebnis von 1 explodiert der Automat in einem 4,5-m-Radius-Feuerball zu Beginn seiner nächsten Runde, was jede Kreatur in der Gegend zwingt, einen SG-12-Geschicklichkeitsrettungswurf zu machen, wobei 4 (1W8) Feuerschaden plus 4 (1W8) Wuchtschaden auf eine fehlgeschlagene oder halb so viel auf eine erfolgreiche gespeichert werden.\n\nWenn der Automat getötet wird, bleibt die Sicherung brennend und löst möglicherweise nach ihrem Tod die Explosion aus. Wenn eine andere Kreatur mit einem unbewaffneten Angriff auf den Automaten trifft, kann die Kreatur wählen, die Sicherung auszulöschen, anstatt Schaden zu verursachen.",
       "rolls": [
         {
           "kind": "save",
@@ -68,19 +68,19 @@
       ]
     },
     {
-      "name": "Immutable Form",
-      "text": "The automaton is immune to any spell or\neffect that would alter its form."
+      "name": "Unveränderliche Form",
+      "text": "Der Automat ist immun gegen jeden Zauberspruch oder Effekt, der seine Form verändern würde."
     },
     {
-      "name": "Siege Monster",
-      "text": "The automaton deals double damage to\nobjects and structures."
+      "name": "Belagerungsmonster",
+      "text": "Der Automat verursacht doppelten Schaden an Objekten und Strukturen."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one\ntarget. Hit: 4 (1d6 + 1) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W6 + 1) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -102,15 +102,16 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 12",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 12",
   "damage_immunities": [
-    "poison, psychic"
+    "Gift, Psyche"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical attacks that aren't adamantine"
-  ]
+    "Prügeln, Stich und Hieb von nicht-magischen Angriffen, die nicht unnachgiebig sind"
+  ],
+  "rules_language": "de"
 }

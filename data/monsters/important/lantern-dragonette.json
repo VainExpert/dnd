@@ -1,5 +1,5 @@
 {
-  "name": "Lantern Dragonette",
+  "name": "Laternendrachen",
   "size": "Tiny",
   "type": {
     "type": "dragon",
@@ -36,10 +36,10 @@
     "Religion": 5
   },
   "languages": [
-    "Common",
-    "Draconic",
-    "Elvish",
-    "Primordial; telepathy 60 ft."
+    "Gemeinsprache",
+    "Drakonisch",
+    "Elfisch",
+    "Primordial; Telepathie 18 m."
   ],
   "challenge": {
     "cr": "1/2",
@@ -48,17 +48,17 @@
   },
   "traits": [
     {
-      "name": "Lantern Belly (1/Day)",
-      "text": "If the dragonette has eaten 8 ounces of candle wax in the last 24 hours, it can emit a continual flame for 3d20 minutes. The continual flame can be dispelled, but the dragonette can resume it with a bonus action except in areas of magical darkness, if the time limit hasn't expired."
+      "name": "Laternenbauch (1 pro Tag)",
+      "text": "Wenn die Dragonette in den letzten 24 Stunden 8 Unzen Kerzenwachs gegessen hat, kann sie eine kontinuierliche Flamme für 3W20 Minuten aussenden. Die kontinuierliche Flamme kann zerstreut werden, aber die Dragonette kann sie mit einer Bonusaktion fortsetzen, außer in Bereichen magischer Dunkelheit, wenn das Zeitlimit nicht abgelaufen ist."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The lantern dragonette's innate spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* 1/day each: <i>burning hands, color spray, scorching ray</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die angeborene Zauberei der Laternendrachenette ist Intelligenz (Zauberrettungswurf SG 13, +5, um mit Zauberangriffen zu treffen).\n\n* jeweils 1/Tag: <i>Hände verbrennen, Farbspray, sengender Strahl</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -70,8 +70,8 @@
       ]
     },
     {
-      "name": "Vulnerable to Magical Darkness",
-      "text": "A lantern dragonette in an area of magical darkness loses its lantern belly ability and its ability to fly. It also suffers 1d6 radiant damage for every minute of exposure.",
+      "name": "Verwundbar für magische Dunkelheit",
+      "text": "Eine Laternendrache in einem Gebiet magischer Dunkelheit verliert ihre Fähigkeit zum Laternenbauch und ihre Fähigkeit zu fliegen. Sie erleidet außerdem 1W6 Glättungsschaden für jede Minute der Belichtung.",
       "damage": [
         {
           "type": "radiant",
@@ -83,9 +83,9 @@
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +3, Reichweite 1,5 m, ein Ziel. Treffer: 3 (1W4 + 1) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -107,11 +107,12 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +3, Wis +3, Cha +3",
-  "senses": "darkvision 60 ft., passive Perception 13",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
   "condition_immunities": [
-    "paralyzed, unconscious"
+    "Gelähmt, bewusstlos"
   ],
-  "speed_note": "15 ft., fly 40 ft. (hover)"
+  "speed_note": "4,5 m, Fly 12 m (Hover)",
+  "rules_language": "de"
 }

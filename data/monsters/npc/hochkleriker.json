@@ -3,25 +3,25 @@
   "src": "chat://custom/collection",
   "name": "Modular cult servers of Olympus",
   "quellen": {
-    "primarquellen": "OpenRPG runs German SRD pages for clerics/Paladin as well as the SRD index/sitemap. :contentReference[oaicite:0]{index=0}",
-    "basis_akolyth": "Acolyth base values and standard spells. :contentReference[oaicite:1]{index=1}",
-    "basis_paladin_kaempfergeruest": "Veteran as martial framework for the modular Paladine variant. :contentReference[oaicite:2]{index=2}",
-    "basis_hochkleriker": "Kuo-toa archpriest as a template for a more advanced clerical NPC with prepared spells. :contentReference[oaicite:3]{index=3}"
+    "primarquellen": "OpenRPG führt deutsche SRD-Seiten für Kleriker/Paladin sowie den SRD-Index/Sitemap. :contentReference[oaicite:0]{index=0}",
+    "basis_akolyth": "Akolyth-Basiswerte und Standardzauber. :contentReference[oaicite:1]{index=1}",
+    "basis_paladin_kaempfergeruest": "Veteran als martialisches Grundgerüst für die modulare Paladin-Variante. :contentReference[oaicite:2]{index=2}",
+    "basis_hochkleriker": "Kuo-toa-Archpriest als Vorlage für einen hochstufigeren Kleriker-NPC mit vorbereiteten Zaubern. :contentReference[oaicite:3]{index=3}"
   },
   "anwendung": {
     "reihenfolge": [
-      "1. Copy a base template.",
-      "2. Replace the name and title using the appropriate entry in titelvarianten.",
-      "3. Add the languages, traits, spells, and signature actions from the corresponding gottmodule.",
-      "4. If the module contains 'ersetzt_standardzauber', use that spell list for the base template.",
-      "5. If the module contains 'zusaetzliche_merkmale' or 'signaturaktion', add those fields to the template."
+      "1. Kopiere eine Basisschablone.",
+      "2. Ersetze Name und Titel durch den passenden Eintrag aus titelvarianten.",
+      "3. Ergänze Sprachen, Merkmale, Zauber und Signaturaktionen aus dem passenden gottmodul.",
+      "4. Wenn ein Modul 'ersetzt_standardzauber' enthält, nutze diese Zauberliste statt der Basisschablone.",
+      "5. Wenn ein Modul 'zusaetzliche_merkmale' oder 'signaturaktion' enthält, füge diese Felder der Schablone hinzu."
     ]
   },
   "basisschablonen": {
     "hochkleriker": {
       "id": "template-hochkleriker-olymp",
       "src": "chat://custom",
-      "name": "The high clerics of Olympus",
+      "name": "Hochkleriker des Olymps",
       "size": "Medium",
       "type": "Humanoid (beliebige Abstammung)",
       "alignment": "meist neutral",
@@ -38,17 +38,17 @@
       },
       "attributes": [
         {
-          "class": "str",
+          "class": "Str.",
           "value": "10",
           "modifier": "+0"
         },
         {
-          "class": "dex",
+          "class": "Dex",
           "value": "12",
           "modifier": "+1"
         },
         {
-          "class": "con",
+          "class": "Kontamin",
           "value": "14",
           "modifier": "+2"
         },
@@ -58,12 +58,12 @@
           "modifier": "+2"
         },
         {
-          "class": "wis",
+          "class": "w",
           "value": "16",
           "modifier": "+3"
         },
         {
-          "class": "cha",
+          "class": "Cham",
           "value": "14",
           "modifier": "+2"
         }
@@ -82,20 +82,20 @@
         "Passive Wahrnehmung 13"
       ],
       "languages": [
-        "Common",
-        "Celestisch"
+        "Gemeinsprache",
+        "Celestic"
       ],
       "challenge": "2",
       "xp": "450",
       "traits": [
         {
-          "name": "Spellcasting",
-          "value": "The high cleric is a spell caster, and his attribute to spell casting is wisdom (spell save DC 13, +5 to hit with spell attacks).",
+          "name": "Zauberwirken",
+          "value": "Der Hochkleriker ist ein Zauberwirker. Sein Attribut zum Zauberwirken ist Weisheit (Zauberrettungswurf-SG 13, +5 auf Treffer mit Zauberangriffen).",
           "rolls": [
             {
               "kind": "save",
               "dc": 13,
-              "label": "Spellcasting",
+              "label": "Zauberwirken",
               "inferred_from_text": true
             },
             {
@@ -107,8 +107,8 @@
           ]
         },
         {
-          "name": "High Cultist",
-          "value": "Allied creatures of the same deity within 9 m of the uproar cleric have advantage in saving throws against the state scared."
+          "name": "Hochkultist",
+          "value": "Verbündete Kreaturen der gleichen Gottheit innerhalb von 9 m um den Hochkleriker haben Vorteil bei Rettungswürfen gegen den Zustand verängstigt."
         }
       ],
       "spellcasting": {
@@ -123,7 +123,7 @@
           ],
           "level_1": [
             "Detect Magic",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ],
           "level_2": [
@@ -138,8 +138,8 @@
       },
       "actions": [
         {
-          "name": "Quarterstaff",
-          "value": "Melee Weapon Attack: +2 to hit, reach 1.5 m, one target. Hit: 3 (1d6) Bludgeoning damage.",
+          "name": "Kampfstab",
+          "value": "Nahkampfwaffenangriff: +2 auf Treffer, Reichweite 1,5 m, ein Ziel. Treffer: 3 (1W6) Wuchtschaden.",
           "rolls": [
             {
               "kind": "attack",
@@ -167,7 +167,7 @@
     "kleriker": {
       "id": "template-kleriker-olymp",
       "src": "chat://custom",
-      "name": "Clerics of Olympus",
+      "name": "Kleriker des Olymps",
       "size": "Medium",
       "type": "Humanoid (beliebige Abstammung)",
       "alignment": "meist neutral",
@@ -184,17 +184,17 @@
       },
       "attributes": [
         {
-          "class": "str",
+          "class": "Str.",
           "value": "10",
           "modifier": "+0"
         },
         {
-          "class": "dex",
+          "class": "Dex",
           "value": "12",
           "modifier": "+1"
         },
         {
-          "class": "con",
+          "class": "Kontamin",
           "value": "12",
           "modifier": "+1"
         },
@@ -204,12 +204,12 @@
           "modifier": "+1"
         },
         {
-          "class": "wis",
+          "class": "w",
           "value": "16",
           "modifier": "+3"
         },
         {
-          "class": "cha",
+          "class": "Cham",
           "value": "12",
           "modifier": "+1"
         }
@@ -224,20 +224,20 @@
         "Passive Wahrnehmung 13"
       ],
       "languages": [
-        "Common",
-        "Celestisch"
+        "Gemeinsprache",
+        "Celestic"
       ],
       "challenge": "1",
       "xp": "200",
       "traits": [
         {
-          "name": "Spellcasting",
-          "value": "The cleric is a spell caster, and his attribute to spell casting is wisdom (spell save DC 13, +5 to hit with spell attacks).",
+          "name": "Zauberwirken",
+          "value": "Der Kleriker ist ein Zauberwirker. Sein Attribut zum Zauberwirken ist Weisheit (Zauberrettungswurf-SG 13, +5 auf Treffer mit Zauberangriffen).",
           "rolls": [
             {
               "kind": "save",
               "dc": 13,
-              "label": "Spellcasting",
+              "label": "Zauberwirken",
               "inferred_from_text": true
             },
             {
@@ -262,7 +262,7 @@
           "level_1": [
             "Healing Word",
             "Segen",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ],
           "level_2": [
             "Mental Weapon",
@@ -272,8 +272,8 @@
       },
       "actions": [
         {
-          "name": "Mace",
-          "value": "Melee Weapon Attack: +2 to hit, reach 1.5 m, one target. Hit: 3 (1d6) Bludgeoning damage.",
+          "name": "Streitkolben",
+          "value": "Nahkampfwaffenangriff: +2 auf Treffer, Reichweite 1,5 m, ein Ziel. Treffer: 3 (1W6) Wuchtschaden.",
           "rolls": [
             {
               "kind": "attack",
@@ -301,7 +301,7 @@
     "akolyth": {
       "id": "template-akolyth-olymp",
       "src": "chat://custom",
-      "name": "Acolyte of Olympus",
+      "name": "Akolyth des Olymps",
       "size": "Medium",
       "type": "Humanoid (beliebige Abstammung)",
       "alignment": "meist neutral",
@@ -318,17 +318,17 @@
       },
       "attributes": [
         {
-          "class": "str",
+          "class": "Str.",
           "value": "10",
           "modifier": "+0"
         },
         {
-          "class": "dex",
+          "class": "Dex",
           "value": "10",
           "modifier": "+0"
         },
         {
-          "class": "con",
+          "class": "Kontamin",
           "value": "10",
           "modifier": "+0"
         },
@@ -338,12 +338,12 @@
           "modifier": "+0"
         },
         {
-          "class": "wis",
+          "class": "w",
           "value": "14",
           "modifier": "+2"
         },
         {
-          "class": "cha",
+          "class": "Cham",
           "value": "11",
           "modifier": "+0"
         }
@@ -357,19 +357,19 @@
         "Passive Wahrnehmung 12"
       ],
       "languages": [
-        "Common"
+        "Gemeinsprache"
       ],
       "challenge": "1/4",
       "xp": "50",
       "traits": [
         {
-          "name": "Spellcasting",
-          "value": "The acolyte is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks).",
+          "name": "Zauberwirken",
+          "value": "Der Akolyth ist ein Zauberwirker der 1. Stufe. Sein Attribut zum Zauberwirken ist Weisheit (Zauberrettungswurf-SG 12, +4 auf Treffer mit Zauberangriffen).",
           "rolls": [
             {
               "kind": "save",
               "dc": 12,
-              "label": "Spellcasting",
+              "label": "Zauberwirken",
               "inferred_from_text": true
             },
             {
@@ -400,8 +400,8 @@
       },
       "actions": [
         {
-          "name": "Club",
-          "value": "Melee Weapon Attack: +2 to hit, reach 1.5 m, one target. Hit: 2 (1d4) Bludgeoning damage.",
+          "name": "Keule",
+          "value": "Nahkampfwaffenangriff: +2 auf Treffer, Reichweite 1,5 m, ein Ziel. Treffer: 2 (1W4) Wuchtschaden.",
           "rolls": [
             {
               "kind": "attack",
@@ -429,7 +429,7 @@
     "paladin": {
       "id": "template-paladin-olymp",
       "src": "chat://custom",
-      "name": "Paladin of Olympus",
+      "name": "Paladin des Olymps",
       "size": "Medium",
       "type": "Humanoid (beliebige Abstammung)",
       "alignment": "meist rechtschaffen",
@@ -446,17 +446,17 @@
       },
       "attributes": [
         {
-          "class": "str",
+          "class": "Str.",
           "value": "16",
           "modifier": "+3"
         },
         {
-          "class": "dex",
+          "class": "Dex",
           "value": "12",
           "modifier": "+1"
         },
         {
-          "class": "con",
+          "class": "Kontamin",
           "value": "14",
           "modifier": "+2"
         },
@@ -466,12 +466,12 @@
           "modifier": "+0"
         },
         {
-          "class": "wis",
+          "class": "w",
           "value": "12",
           "modifier": "+1"
         },
         {
-          "class": "cha",
+          "class": "Cham",
           "value": "14",
           "modifier": "+2"
         }
@@ -490,23 +490,23 @@
         "Passive Wahrnehmung 11"
       ],
       "languages": [
-        "Common",
-        "Celestisch"
+        "Gemeinsprache",
+        "Celestic"
       ],
       "challenge": "1",
       "xp": "200",
       "traits": [
         {
-          "name": "Brave",
-          "value": "The paladin has frightened advantage in saving throws against the condition."
+          "name": "Tapfer",
+          "value": "Der Paladin hat Vorteil bei Rettungswürfen gegen den Zustand verängstigt."
         },
         {
-          "name": "Lay on Hands",
-          "value": "The paladin has a healing reserve of 15 hit points, which is renewed after a long rest."
+          "name": "Handauflegen",
+          "value": "Der Paladin verfügt über einen Heilungsvorrat von 15 Trefferpunkten, der nach einer langen Rast erneuert wird."
         },
         {
-          "name": "Divine Smite",
-          "value": "When the paladin hits a creature with a melee weapon attack, it can deal an extra 2d8 radiant damage.",
+          "name": "Göttlicher Smite",
+          "value": "Wenn der Paladin eine Kreatur mit einem Nahkampfwaffenangriff trifft, kann er zusätzliche 2W8 gleißenden Schaden verursachen.",
           "damage": [
             {
               "type": "radiant",
@@ -523,14 +523,14 @@
         "spells": {
           "level_1": [
             "Command",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ]
         }
       },
       "actions": [
         {
-          "name": "Longsword",
-          "value": "Melee Weapon Attack: +5 to hit, reach 1.5 m, one target. Hit: 7 (1d8+3) Slashing damage or 8 (1d10+3) Slashing damage, if wielded with two hands.",
+          "name": "Langschwert",
+          "value": "Nahkampfwaffenangriff: +5 auf Treffer, Reichweite 1,5 m, ein Ziel. Treffer: 7 (1W8+3) Hiebschaden oder 8 (1W10+3) Hiebschaden, wenn es zweihändig geführt wird.",
           "rolls": [
             {
               "kind": "attack",
@@ -559,8 +559,8 @@
           ]
         },
         {
-          "name": "Javelin",
-          "value": "Melee or Ranged Weapon Attack: +5 to hit, reach 1.5 m or range 9/36 m, one target. Hit: 6 (1d6+3) Piercing damage.",
+          "name": "Wurfspeer",
+          "value": "Nah- oder Fernkampfwaffenangriff: +5 auf Treffer, Reichweite 1,5 m oder Distanz 9/36 m, ein Ziel. Treffer: 6 (1W6+3) Stichschaden.",
           "rolls": [
             {
               "kind": "attack",
@@ -585,7 +585,7 @@
       "reactions": [
         {
           "name": "Parry",
-          "value": "The paladin increases his RK by 2 against a melee attack that would hit him, provided he can see the attacker and wields a melee weapon."
+          "value": "Der Paladin erhöht seine RK um 2 gegen einen Nahkampfangriff, der ihn treffen würde, sofern er den Angreifer sehen kann und eine Nahkampfwaffe führt."
         }
       ],
       "legendary-actions": []
@@ -594,18 +594,18 @@
   "gottmodule": {
     "zeus": {
       "titelvarianten": {
-        "hochkleriker": "The Clerics of Zeus",
-        "kleriker": "Clerics of Zeus",
-        "akolyth": "Acolyte of Zeus",
-        "paladin": "Paladin of Zeus"
+        "hochkleriker": "Hochkleriker des Zeus",
+        "kleriker": "Kleriker des Zeus",
+        "akolyth": "Akolyth des Zeus",
+        "paladin": "Paladin des Zeus"
       },
       "zusatzsprachen": [
         "Primordial (Auran)"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Voice of Heaven",
-          "value": "The cult servant has an advantage in throwing charisma (intimidation) as long as thunder is audible or he is outdoors under the open sky."
+          "name": "Stimme des Himmels",
+          "value": "Der Kultdiener hat Vorteil bei Charismawürfen (Einschüchtern), solange Donner hörbar ist oder er sich im Freien unter freiem Himmel befindet."
         }
       ],
       "ersetzt_standardzauber": {
@@ -618,7 +618,7 @@
           "level_1": [
             "Command",
             "Thunderwave",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ]
         },
         "kleriker": {
@@ -630,7 +630,7 @@
           "level_1": [
             "Command",
             "Thunderwave",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ],
           "level_2": [
             "Hold Person",
@@ -646,7 +646,7 @@
           "level_1": [
             "Command",
             "Thunderwave",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ],
           "level_2": [
             "Hold Person",
@@ -654,7 +654,7 @@
           ],
           "level_3": [
             "Lightning to call",
-            "The Magician"
+            "Der Zauberer"
           ]
         },
         "paladin": {
@@ -665,8 +665,8 @@
         }
       },
       "signaturaktion": {
-        "name": "Thunder Strike (1/day)",
-        "value": "One creature the cultist can see within 18 m must succeed on a DC 13 Dexterity saving throw or take 7 (2d6) Lightning damage.",
+        "name": "Thunder Strike (1 Pro Tag)",
+        "value": "Eine Kreatur innerhalb von 18 m, die der Kultdiener sehen kann, muss einen SG-13-Geschicklichkeitsrettungswurf bestehen oder 7 (2W6) Blitzschaden erleiden.",
         "rolls": [
           {
             "kind": "save",
@@ -688,18 +688,18 @@
     },
     "hades": {
       "titelvarianten": {
-        "hochkleriker": "The Clerics of Hades",
-        "kleriker": "Clerics of Hades",
-        "akolyth": "Acolyte of Hades",
-        "paladin": "Paladin of Hades"
+        "hochkleriker": "Hochkleriker des Hades",
+        "kleriker": "Kleriker von Hades",
+        "akolyth": "Akolyth des Hades",
+        "paladin": "Paladin von Hades"
       },
       "zusatzsprachen": [
         "Undercommon"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "View of the Underworld",
-          "value": "The cult servant has an advantage in wisdom throws (recognizing motif) against frightened or intimidated creatures."
+          "name": "Blick der Unterwelt",
+          "value": "Der Kultdiener hat Vorteil bei Weisheitswürfen (Motiv erkennen) gegen verängstigte oder eingeschüchterte Kreaturen."
         }
       ],
       "ersetzt_standardzauber": {
@@ -707,11 +707,11 @@
           "cantrips_at_will": [
             "Cold grip",
             "Thaumaturgy",
-            "The Rescue of the Dying"
+            "Verschonung der Sterbenden"
           ],
           "level_1": [
             "Command",
-            "Protection from Evil and Good",
+            "Schutz vor Gut und Böse",
             "Zuflucht"
           ]
         },
@@ -719,11 +719,11 @@
           "cantrips_at_will": [
             "Cold grip",
             "Thaumaturgy",
-            "The Rescue of the Dying"
+            "Verschonung der Sterbenden"
           ],
           "level_1": [
             "Command",
-            "Protection from Evil and Good",
+            "Schutz vor Gut und Böse",
             "Zuflucht"
           ],
           "level_2": [
@@ -735,11 +735,11 @@
           "cantrips_at_will": [
             "Cold grip",
             "Thaumaturgy",
-            "The Rescue of the Dying"
+            "Verschonung der Sterbenden"
           ],
           "level_1": [
             "Command",
-            "Protection from Evil and Good",
+            "Schutz vor Gut und Böse",
             "Zuflucht"
           ],
           "level_2": [
@@ -748,19 +748,19 @@
           ],
           "level_3": [
             "Fluch",
-            "Talking to the Dead"
+            "Mit Toten sprechen"
           ]
         },
         "paladin": {
           "level_1": [
             "Command",
-            "Protection from Evil and Good"
+            "Schutz vor Gut und Böse"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Call of Shadows (1/day)",
-        "value": "A creature within 9 m must pass a DC 13 Wisdom Saving Throw or be terrified until the end of its next turn.",
+        "name": "Call of Shadows (1 Pro Tag)",
+        "value": "Eine Kreatur innerhalb von 9 m muss einen SG-13-Weisheitsrettungswurf bestehen oder bis zum Ende ihres nächsten Zuges verängstigt sein.",
         "rolls": [
           {
             "kind": "save",
@@ -773,18 +773,18 @@
     },
     "poseidon": {
       "titelvarianten": {
-        "hochkleriker": "The Poseidon's Clerics",
-        "kleriker": "Clerics of Poseidon",
-        "akolyth": "Acolyte of Poseidon",
-        "paladin": "Paladin of Poseidon"
+        "hochkleriker": "Hochkleriker des Poseidon",
+        "kleriker": "Kleriker des Poseidon",
+        "akolyth": "Akolyth des Poseidon",
+        "paladin": "Paladin des Poseidon"
       },
       "zusatzsprachen": [
         "Primordial (Aquan)"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Child of the Sea",
-          "value": "The cult server has an advantage in casting strength (athletics) to move in the water or fight against currents."
+          "name": "Kind des Meeres",
+          "value": "Der Kultdiener hat Vorteil bei Stärkewürfen (Athletik), um sich im Wasser zu bewegen oder gegen Strömungen anzukämpfen."
         }
       ],
       "ersetzt_standardzauber": {
@@ -796,8 +796,8 @@
           ],
           "level_1": [
             "Fog Cloud",
-            "Shield of Faith",
-            "Create or Destroy Water"
+            "Schild des Glaubens",
+            "Wasser erschaffen oder zerstören"
           ]
         },
         "kleriker": {
@@ -808,8 +808,8 @@
           ],
           "level_1": [
             "Fog Cloud",
-            "Shield of Faith",
-            "Create or Destroy Water"
+            "Schild des Glaubens",
+            "Wasser erschaffen oder zerstören"
           ],
           "level_2": [
             "Hold Person",
@@ -824,8 +824,8 @@
           ],
           "level_1": [
             "Fog Cloud",
-            "Shield of Faith",
-            "Create or Destroy Water"
+            "Schild des Glaubens",
+            "Wasser erschaffen oder zerstören"
           ],
           "level_2": [
             "Hold Person",
@@ -838,14 +838,14 @@
         },
         "paladin": {
           "level_1": [
-            "Shield of Faith",
-            "Create or Destroy Water"
+            "Schild des Glaubens",
+            "Wasser erschaffen oder zerstören"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Tidal shock (1/day)",
-        "value": "A creature within 4.5 m must pass a DC 13 strength saving throw or be pushed away 3 m and go to the ground.",
+        "name": "Gezeitenstoß (1/Tag)",
+        "value": "Eine Kreatur innerhalb von 4,5 m muss einen SG-13-Stärkerettungswurf bestehen oder 3 m weit weggeschoben werden und zu Boden gehen.",
         "rolls": [
           {
             "kind": "save",
@@ -858,18 +858,18 @@
     },
     "hera": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of Hera",
-        "kleriker": "Cleric of Hera",
-        "akolyth": "Acolyte of Hera",
-        "paladin": "Paladin of Hera"
+        "hochkleriker": "Hochklerikerin des Hera",
+        "kleriker": "Klerikerin des Hera",
+        "akolyth": "Akolythin des Hera",
+        "paladin": "Paladin von Hera"
       },
       "zusatzsprachen": [
         "Celestisch"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Royal dignity",
-          "value": "The cult servant has an advantage in charisma throws (persuasions) in formal audiences, oaths and marriage oaths."
+          "name": "Königliche Würde",
+          "value": "Der Kultdiener hat Vorteil bei Charismawürfen (Überreden) in formellen Audienzen, Eiden und Eheschwüren."
         }
       ],
       "ersetzt_standardzauber": {
@@ -881,7 +881,7 @@
           ],
           "level_1": [
             "Segen",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ]
         },
@@ -893,12 +893,12 @@
           ],
           "level_1": [
             "Segen",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ],
           "level_2": [
             "Calm Emotions",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ]
         },
         "hochkleriker": {
@@ -909,28 +909,28 @@
           ],
           "level_1": [
             "Segen",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ],
           "level_2": [
             "Calm Emotions",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ],
           "level_3": [
-            "Beacons of hope",
-            "The Magician"
+            "Leuchtfeuer der Hoffnung",
+            "Der Zauberer"
           ]
         },
         "paladin": {
           "level_1": [
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Commanding Rebuke (1/day)",
-        "value": "An enemy creature within 9 m must pass a DC 13 Wisdom saving throw or fail to perform an Opportunity Attack until the end of its next turn.",
+        "name": "Gebieterischer Tadel (1/Tag)",
+        "value": "Eine feindliche Kreatur innerhalb von 9 m muss einen SG-13-Weisheitsrettungswurf bestehen oder bis zum Ende ihres nächsten Zuges keinen Gelegenheitsangriff ausführen können.",
         "rolls": [
           {
             "kind": "save",
@@ -943,18 +943,18 @@
     },
     "demeter": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of Demeter",
-        "kleriker": "Cleric of Demeter",
-        "akolyth": "Acolythin of Demeter",
-        "paladin": "Paladin of Demeter"
+        "hochkleriker": "Hochklerikerin der Demeter",
+        "kleriker": "Klerikerin der Demeter",
+        "akolyth": "Akolythin der Demeter",
+        "paladin": "Paladin der Demeter"
       },
       "zusatzsprachen": [
         "Sylvan"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Blessings of the harvest",
-          "value": "During a short rest, the cult server can bless simple food for up to 6 creatures; each creature receives 1 temporary hit point."
+          "name": "Segen der Ernte",
+          "value": "Während einer kurzen Rast kann der Kultdiener einfache Nahrung für bis zu 6 Kreaturen segnen; jede Kreatur erhält 1 temporären Trefferpunkt."
         }
       ],
       "ersetzt_standardzauber": {
@@ -966,7 +966,7 @@
           ],
           "level_1": [
             "Gute Beere",
-            "Create or Destroy Water",
+            "Wasser erschaffen oder zerstören",
             "Cure Wounds"
           ]
         },
@@ -978,7 +978,7 @@
           ],
           "level_1": [
             "Gute Beere",
-            "Create or Destroy Water",
+            "Wasser erschaffen oder zerstören",
             "Cure Wounds"
           ],
           "level_2": [
@@ -994,7 +994,7 @@
           ],
           "level_1": [
             "Gute Beere",
-            "Create or Destroy Water",
+            "Wasser erschaffen oder zerstören",
             "Cure Wounds"
           ],
           "level_2": [
@@ -1002,7 +1002,7 @@
             "Lesser Restoration"
           ],
           "level_3": [
-            "Creating food and water",
+            "Nahrung und Wasser erschaffen",
             "Pflanzenwachstum"
           ]
         },
@@ -1014,8 +1014,8 @@
         }
       },
       "signaturaktion": {
-        "name": "Vine Grasp (1/day)",
-        "value": "A creature on the ground within 9 m must pass a DC 13 strength saving throw or be fixed until the end of its next turn.",
+        "name": "Weinbau (1 pro Tag)",
+        "value": "Eine Kreatur auf dem Boden innerhalb von 9 m muss einen SG-13-Stärkerettungswurf bestehen oder bis zum Ende ihres nächsten Zuges festgesetzt sein.",
         "rolls": [
           {
             "kind": "save",
@@ -1028,18 +1028,18 @@
     },
     "aphrodite": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of Aphrodite",
-        "kleriker": "Cleric of Aphrodite",
-        "akolyth": "Acolythin of aphrodites",
-        "paladin": "Paladine of Aphrodite"
+        "hochkleriker": "Hochklerikerin der Aphrodite",
+        "kleriker": "Klerikerin der Aphrodite",
+        "akolyth": "Akolythin der Aphrodite",
+        "paladin": "Paladin der Aphrodite"
       },
       "zusatzsprachen": [
         "Sylvan"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Unearthly charm",
-          "value": "The cult servant has an advantage in charisma throws (persuasions) against creatures that can see and hear him."
+          "name": "Überirdischer Charme",
+          "value": "Der Kultdiener hat Vorteil bei Charismawürfen (Überreden) gegen Kreaturen, die ihn sehen und hören können."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1094,13 +1094,13 @@
         "paladin": {
           "level_1": [
             "Heroism",
-            "Protection from Evil and Good"
+            "Schutz vor Gut und Böse"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Angry Look (1/day)",
-        "value": "A creature within 9 m must pass a DC 13 Wisdom Saving Throw or be charmed until the end of the cult server's next turn.",
+        "name": "Betörender Blick (1/Tag)",
+        "value": "Eine Kreatur innerhalb von 9 m muss einen SG-13-Weisheitsrettungswurf bestehen oder bis zum Ende des nächsten Zuges des Kultdieners bezaubert sein.",
         "rolls": [
           {
             "kind": "save",
@@ -1113,18 +1113,18 @@
     },
     "athene": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of Athena",
-        "kleriker": "Cleric of Athena",
-        "akolyth": "Acolythin of Athena",
-        "paladin": "Paladin of Athena"
+        "hochkleriker": "Hochklerikerin der Athene",
+        "kleriker": "Klerikerin der Athene",
+        "akolyth": "Akolythin der Athene",
+        "paladin": "Paladin der Athene"
       },
       "zusatzsprachen": [
         "Celestisch"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Tactical Insight",
-          "value": "The cult server can choose an allied creature within 9m as a bonus action; the next attack roll of this creature before the start of the next turn of the cult server will be +1d4."
+          "name": "Taktische Einsicht",
+          "value": "Der Kultdiener kann als Bonusaktion eine verbündete Kreatur innerhalb von 9 m wählen; der nächste Angriffswurf dieser Kreatur vor Beginn des nächsten Zuges des Kultdieners erhält +1W4."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1137,7 +1137,7 @@
           "level_1": [
             "Command",
             "Detect Magic",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ]
         },
         "kleriker": {
@@ -1149,11 +1149,11 @@
           "level_1": [
             "Command",
             "Detect Magic",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ],
           "level_2": [
             "Locate Object",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ]
         },
         "hochkleriker": {
@@ -1165,35 +1165,35 @@
           "level_1": [
             "Command",
             "Detect Magic",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ],
           "level_2": [
             "Locate Object",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ],
           "level_3": [
-            "The Magician",
+            "Der Zauberer",
             "Zungen"
           ]
         },
         "paladin": {
           "level_1": [
             "Command",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Edict of Wisdom (1/day)",
-        "value": "An allied creature within 9 m is allowed to immediately use its response to move up to half of its movement rate."
+        "name": "Edikt der Weisheit (1 pro Tag)",
+        "value": "Eine verbündete Kreatur innerhalb von 9 m darf sofort ihre Reaktion verwenden, um sich bis zur Hälfte ihrer Bewegungsrate zu bewegen."
       }
     },
     "hephaistos": {
       "titelvarianten": {
-        "hochkleriker": "High clerics of Hephaestus",
-        "kleriker": "Clerics of Hephaestus",
-        "akolyth": "Acolyte of Hephaestus",
-        "paladin": "Paladin of Hephaestus"
+        "hochkleriker": "Hochkleriker des Hephaistos",
+        "kleriker": "Kleriker des Hephaistos",
+        "akolyth": "Akolyth des Hephaistos",
+        "paladin": "Paladin des Hephaistos"
       },
       "zusatzsprachen": [
         "Primordial (Ignan)"
@@ -1201,7 +1201,7 @@
       "zusaetzliche_merkmale": [
         {
           "name": "Forge Blessing",
-          "value": "The cult server has an advantage in intelligence throws with forging tools and can repair damaged metal objects in 1 minute."
+          "value": "Der Kultdiener hat Vorteil bei Intelligenzwürfen mit Schmiedewerkzeugen und kann beschädigte Metallgegenstände in 1 Minute notdürftig reparieren."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1213,7 +1213,7 @@
           ],
           "level_1": [
             "Burning Hands",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ]
         },
@@ -1225,7 +1225,7 @@
           ],
           "level_1": [
             "Burning Hands",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ],
           "level_2": [
@@ -1241,7 +1241,7 @@
           ],
           "level_1": [
             "Burning Hands",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ],
           "level_2": [
@@ -1249,20 +1249,20 @@
             "Heat Metal"
           ],
           "level_3": [
-            "The Magician",
+            "Der Zauberer",
             "Protection against energy"
           ]
         },
         "paladin": {
           "level_1": [
             "Heroism",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Glowing stroke (1/day)",
-        "value": "A weapon attack by the cult server causes an additional 7 (2d6) Fire damage.",
+        "name": "Glühender Schlag (1/Tag)",
+        "value": "Ein Waffenangriff des Kultdieners verursacht zusätzlich 7 (2W6) Feuerschaden.",
         "damage": [
           {
             "type": "fire",
@@ -1275,9 +1275,9 @@
     },
     "ares": {
       "titelvarianten": {
-        "hochkleriker": "The high clerics of the Ares",
-        "kleriker": "Clerics of the Ares",
-        "akolyth": "Acolyte of Ares",
+        "hochkleriker": "Hochkleriker des Ares",
+        "kleriker": "Kleriker der Ares",
+        "akolyth": "Akolyth des Ares",
         "paladin": "Paladin des Ares"
       },
       "zusatzsprachen": [
@@ -1286,7 +1286,7 @@
       "zusaetzliche_merkmale": [
         {
           "name": "War Cry",
-          "value": "Allies within 3 m of the cult servant have advantage on their first saving throw against Frightened in any fight."
+          "value": "Verbündete innerhalb von 3 m um den Kultdiener haben Vorteil auf ihren ersten Rettungswurf gegen Verängstigt in jedem Kampf."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1299,7 +1299,7 @@
           "level_1": [
             "Command",
             "Divine Favor",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ]
         },
         "kleriker": {
@@ -1311,7 +1311,7 @@
           "level_1": [
             "Command",
             "Divine Favor",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ],
           "level_2": [
             "Mental Weapon",
@@ -1327,14 +1327,14 @@
           "level_1": [
             "Command",
             "Divine Favor",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ],
           "level_2": [
             "Mental Weapon",
             "Magic Weapon"
           ],
           "level_3": [
-            "The Magician",
+            "Der Zauberer",
             "Protection against energy"
           ]
         },
@@ -1346,24 +1346,24 @@
         }
       },
       "signaturaktion": {
-        "name": "Warrior’s Impulse (1/day)",
-        "value": "The cult server is allowed to carry out an additional weapon attack immediately."
+        "name": "Kriegerischer Antrieb (1/Tag)",
+        "value": "Der Kultdiener darf sofort einen zusätzlichen Waffenangriff ausführen."
       }
     },
     "apollo": {
       "titelvarianten": {
-        "hochkleriker": "The Apollo Cleric",
-        "kleriker": "Clerics of Apollo",
-        "akolyth": "Acolyte of Apollo",
-        "paladin": "Paladin of Apollo"
+        "hochkleriker": "Hochkleriker des Apollo",
+        "kleriker": "Kleriker des Apollo",
+        "akolyth": "Akolyth des Apollo",
+        "paladin": "Paladin von Apollo"
       },
       "zusatzsprachen": [
         "Celestisch"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Solar Oracle",
-          "value": "The cult servant has an advantage in intelligence throws (history) and wisdom throws (recognizing motif) that have to do with prophecies, songs or prophecies."
+          "name": "Solarorchester",
+          "value": "Der Kultdiener hat Vorteil bei Intelligenzwürfen (Geschichte) und Weisheitswürfen (Motiv erkennen), die mit Weissagungen, Liedern oder Prophezeiungen zu tun haben."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1411,7 +1411,7 @@
             "Lesser Restoration"
           ],
           "level_3": [
-            "Beacons of hope",
+            "Leuchtfeuer der Hoffnung",
             "Tageslicht"
           ]
         },
@@ -1423,8 +1423,8 @@
         }
       },
       "signaturaktion": {
-        "name": "Sunbeam of the singer (1/day)",
-        "value": "One creature within 18 m must succeed on a DC 13 Dexterity saving throw or take 7 (2d6) Radiant damage.",
+        "name": "Sonnenstrahl des Sängers (1/Tag)",
+        "value": "Eine Kreatur innerhalb von 18 m muss einen SG-13-Geschicklichkeitsrettungswurf bestehen oder 7 (2W6) gleißenden Schaden erleiden.",
         "rolls": [
           {
             "kind": "save",
@@ -1446,18 +1446,18 @@
     },
     "artemis": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of Artemis",
-        "kleriker": "Cleric of Artemis",
-        "akolyth": "Acolythin of Artemis",
-        "paladin": "Paladine of Artemis"
+        "hochkleriker": "Hochklerikerin der Artemis",
+        "kleriker": "Klerikerin der Artemis",
+        "akolyth": "Akolythin der Artemis",
+        "paladin": "Paladin der Artemis"
       },
       "zusatzsprachen": [
         "Sylvan"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Hunters' eyes",
-          "value": "The cult servant has an advantage in wisdom throws (perception) and survival throws that involve tracks, hunting or wilderness."
+          "name": "Jägerblick",
+          "value": "Der Kultdiener hat Vorteil bei Weisheitswürfen (Wahrnehmung) und Überlebenswürfen, die Spuren, Jagd oder Wildnis betreffen."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1468,7 +1468,7 @@
             "Widerstand"
           ],
           "level_1": [
-            "Speak with Animals",
+            "Mit Tieren sprechen",
             "Fog Cloud",
             "Animal Friendship"
           ]
@@ -1480,7 +1480,7 @@
             "Widerstand"
           ],
           "level_1": [
-            "Speak with Animals",
+            "Mit Tieren sprechen",
             "Fog Cloud",
             "Animal Friendship"
           ],
@@ -1496,7 +1496,7 @@
             "Widerstand"
           ],
           "level_1": [
-            "Speak with Animals",
+            "Mit Tieren sprechen",
             "Fog Cloud",
             "Animal Friendship"
           ],
@@ -1517,8 +1517,8 @@
         }
       },
       "signaturaktion": {
-        "name": "Moon Hunter (1/day)",
-        "value": "Until the end of the next turn of the cult servant, his next weapon attack causes an additional 4 (1d8) radiant damage.",
+        "name": "Mondjägerin (1/Tag)",
+        "value": "Bis zum Ende des nächsten Zuges des Kultdieners verursacht sein nächster Waffenangriff zusätzlich 4 (1W8) gleißenden Schaden.",
         "damage": [
           {
             "type": "radiant",
@@ -1531,18 +1531,18 @@
     },
     "dionysos": {
       "titelvarianten": {
-        "hochkleriker": "The Cleric of Dionysus",
-        "kleriker": "Clerics of Dionysus",
-        "akolyth": "Acolyte of Dionysus",
-        "paladin": "Paladin of Dionysus"
+        "hochkleriker": "Hochkleriker des Dionysos",
+        "kleriker": "Kleriker des Dionysos",
+        "akolyth": "Akolyth des Dionysos",
+        "paladin": "Paladin von Dionysos"
       },
       "zusatzsprachen": [
         "Sylvan"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Preacher of Revelry",
-          "value": "The cult servant has an advantage in charisma throws (deception) and (performances) when music, wine or celebrations are in play."
+          "name": "Preacher von Revelry",
+          "value": "Der Kultdiener hat Vorteil bei Charismawürfen (Täuschung) und (Auftreten), wenn Musik, Wein oder Feierlichkeiten im Spiel sind."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1602,8 +1602,8 @@
         }
       },
       "signaturaktion": {
-        "name": "The Day of the Feast (1/day)",
-        "value": "A creature within 9 m must pass a DC 13 Wisdom saving throw or be at a disadvantage for attack throws until the end of its next turn.",
+        "name": "Taumel des Festes (1/Tag)",
+        "value": "Eine Kreatur innerhalb von 9 m muss einen SG-13-Weisheitsrettungswurf bestehen oder bis zum Ende ihres nächsten Zuges Nachteil auf Angriffswürfe haben.",
         "rolls": [
           {
             "kind": "save",
@@ -1616,9 +1616,9 @@
     },
     "thanatos": {
       "titelvarianten": {
-        "hochkleriker": "The High Clerics of the Thanatos",
-        "kleriker": "Clerics of Thanatos",
-        "akolyth": "Akolyth of the Thanatos",
+        "hochkleriker": "Hochkleriker des Thanatos",
+        "kleriker": "Kleriker des Thanatos",
+        "akolyth": "Akolyth des Thanatos",
         "paladin": "Paladin des Thanatos"
       },
       "zusatzsprachen": [
@@ -1626,8 +1626,8 @@
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Incorruptible Judge",
-          "value": "The cult servant has an advantage in wisdom throws (recognizing motif) against the undead and creatures who speak to the dead or act necromancy."
+          "name": "Unbestechlicher Richter",
+          "value": "Der Kultdiener hat Vorteil bei Weisheitswürfen (Motiv erkennen) gegen Untote und Kreaturen, die mit Toten sprechen oder Nekromantie wirken."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1635,11 +1635,11 @@
           "cantrips_at_will": [
             "Cold grip",
             "Thaumaturgy",
-            "The Rescue of the Dying"
+            "Verschonung der Sterbenden"
           ],
           "level_1": [
             "Command",
-            "Protection from Evil and Good",
+            "Schutz vor Gut und Böse",
             "Zuflucht"
           ]
         },
@@ -1647,11 +1647,11 @@
           "cantrips_at_will": [
             "Cold grip",
             "Thaumaturgy",
-            "The Rescue of the Dying"
+            "Verschonung der Sterbenden"
           ],
           "level_1": [
             "Command",
-            "Protection from Evil and Good",
+            "Schutz vor Gut und Böse",
             "Zuflucht"
           ],
           "level_2": [
@@ -1663,11 +1663,11 @@
           "cantrips_at_will": [
             "Cold grip",
             "Thaumaturgy",
-            "The Rescue of the Dying"
+            "Verschonung der Sterbenden"
           ],
           "level_1": [
             "Command",
-            "Protection from Evil and Good",
+            "Schutz vor Gut und Böse",
             "Zuflucht"
           ],
           "level_2": [
@@ -1676,19 +1676,19 @@
           ],
           "level_3": [
             "Fluch",
-            "Talking to the Dead"
+            "Mit Toten sprechen"
           ]
         },
         "paladin": {
           "level_1": [
             "Command",
-            "Protection from Evil and Good"
+            "Schutz vor Gut und Böse"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Hand of the End (1/day)",
-        "value": "A creature within 4.5 m suffers an additional 7 (2d6) Necrotic damage if it is hit by an attack before the end of the cult servant’s turn.",
+        "name": "Hand des Endes (1/Tag)",
+        "value": "Eine Kreatur innerhalb von 4,5 m erleidet zusätzlich 7 (2W6) nekrotischen Schaden, wenn sie vor dem Ende des Zuges des Kultdieners von einem Angriff getroffen wird.",
         "damage": [
           {
             "type": "necrotic",
@@ -1701,18 +1701,18 @@
     },
     "hestia": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of Hestia",
-        "kleriker": "Cleric of Hestia",
-        "akolyth": "Acolyte of the Hestia",
-        "paladin": "Paladin of Hestia"
+        "hochkleriker": "Hochklerikerin der Hestia",
+        "kleriker": "Klerikerin der Hestia",
+        "akolyth": "Akolythin der Hestia",
+        "paladin": "Paladin der Hestia"
       },
       "zusatzsprachen": [
         "Celestisch"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Hearthfire",
-          "value": "Allies who complete a short rest within 3m of the cult servant will receive 1 additional hit point healing per hit cube."
+          "name": "Feuerfeuer",
+          "value": "Verbündete, die eine kurze Rast innerhalb von 3 m um den Kultdiener beenden, erhalten 1 zusätzlichen Trefferpunkt Heilung pro Trefferwürfel."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1724,7 +1724,7 @@
           ],
           "level_1": [
             "Healing Word",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ]
         },
@@ -1736,12 +1736,12 @@
           ],
           "level_1": [
             "Healing Word",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ],
           "level_2": [
             "Lesser Restoration",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ]
         },
         "hochkleriker": {
@@ -1752,44 +1752,44 @@
           ],
           "level_1": [
             "Healing Word",
-            "Shield of Faith",
+            "Schild des Glaubens",
             "Zuflucht"
           ],
           "level_2": [
             "Lesser Restoration",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ],
           "level_3": [
-            "Beacons of hope",
+            "Leuchtfeuer der Hoffnung",
             "Schutzkreis"
           ]
         },
         "paladin": {
           "level_1": [
             "Heroism",
-            "Shield of Faith"
+            "Schild des Glaubens"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Protective Flame (1/day)",
-        "value": "Until the start of the next turn of the cult servant, an allied creature receives within 9 m +2 RK."
+        "name": "Schutzflamme (1 pro Tag)",
+        "value": "Bis zum Beginn des nächsten Zuges des Kultdieners erhält eine verbündete Kreatur innerhalb von 9 m +2 RK."
       }
     },
     "herkules": {
       "titelvarianten": {
-        "hochkleriker": "The High Clerics of Hercules",
-        "kleriker": "Clerics of Hercules",
-        "akolyth": "Acolyte of Hercules",
-        "paladin": "Paladine of Hercules"
+        "hochkleriker": "Hochkleriker des Herkules",
+        "kleriker": "Kleriker des Herkules",
+        "akolyth": "Akolyth des Herkules",
+        "paladin": "Paladin des Herkules"
       },
       "zusatzsprachen": [
         "Celestisch"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Heroic Strength",
-          "value": "The cult server has an advantage in strength throws (athletics) to jump, climb or grab creatures."
+          "name": "Heroische Stärke",
+          "value": "Der Kultdiener hat Vorteil bei Stärkewürfen (Athletik), um zu springen, zu klettern oder Kreaturen zu packen."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1837,7 +1837,7 @@
             "Magic Weapon"
           ],
           "level_3": [
-            "The Magician",
+            "Der Zauberer",
             "Protection against energy"
           ]
         },
@@ -1849,24 +1849,24 @@
         }
       },
       "signaturaktion": {
-        "name": "Heroic Leap (1/day)",
-        "value": "The cult server jumps up to 6 m far to a free field without provoking attacks of opportunity."
+        "name": "Heroischer Satz (1/Tag)",
+        "value": "Der Kultdiener springt bis zu 6 m weit zu einem freien Feld, ohne Gelegenheitsangriffe zu provozieren."
       }
     },
     "tyche": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of the Tyche",
-        "kleriker": "Cleric of the Tyche",
-        "akolyth": "Acolythin of the Tyche",
-        "paladin": "Paladin of the Tyche"
+        "hochkleriker": "Hochklerikerin der Tyche",
+        "kleriker": "Klerikerin der Tyche",
+        "akolyth": "Akolythin der Tyche",
+        "paladin": "Paladin der Tyche"
       },
       "zusatzsprachen": [
         "Celestisch"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Wink of luck",
-          "value": "Once per long rest, the cult server can repeat a failed attack throw, ability throw or saving throw."
+          "name": "Glückszwinker",
+          "value": "Einmal pro langer Rast kann der Kultdiener einen misslungenen Angriffswurf, Fähigkeitswurf oder Rettungswurf wiederholen."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1895,7 +1895,7 @@
           ],
           "level_2": [
             "Locate Object",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ]
         },
         "hochkleriker": {
@@ -1911,10 +1911,10 @@
           ],
           "level_2": [
             "Locate Object",
-            "Zone of Truth"
+            "Zone der Wahrheit"
           ],
           "level_3": [
-            "The Magician",
+            "Der Zauberer",
             "Zungen"
           ]
         },
@@ -1926,16 +1926,16 @@
         }
       },
       "signaturaktion": {
-        "name": "Turn of Destiny (1/day)",
-        "value": "If a creature misses an attack roll within 9 m, the cult server can modify this throw by +2; thus the attack can hit."
+        "name": "Wendung des Schicksals (1/Tag)",
+        "value": "Wenn eine Kreatur innerhalb von 9 m einen Angriffswurf verfehlt, kann der Kultdiener diesen Wurf um +2 modifizieren; dadurch kann der Angriff treffen."
       }
     },
     "hecate": {
       "titelvarianten": {
-        "hochkleriker": "High cleric of Hecate",
-        "kleriker": "Cleric of Hecate",
-        "akolyth": "Acolyte of hecate",
-        "paladin": "Paladine of Hecate"
+        "hochkleriker": "Hochklerikerin der Hecate",
+        "kleriker": "Klerikerin der Hecate",
+        "akolyth": "Akolythin der Hecate",
+        "paladin": "Paladin der Hecate"
       },
       "zusatzsprachen": [
         "Sylvan",
@@ -1943,8 +1943,8 @@
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Lady of the Thresholds",
-          "value": "The cult servant has an advantage over intelligence throws (arkane customer) and wisdom throws (perception), which have to do with portals, crossroads or witchcraft."
+          "name": "Herrin der Schwellen",
+          "value": "Der Kultdiener hat Vorteil auf Intelligenzwürfe (Arkane Kunde) und Weisheitswürfe (Wahrnehmung), die mit Portalen, Kreuzwegen oder Hexerei zu tun haben."
         }
       ],
       "ersetzt_standardzauber": {
@@ -1957,7 +1957,7 @@
           "level_1": [
             "Detect Magic",
             "Fog Cloud",
-            "Protection from Evil and Good"
+            "Schutz vor Gut und Böse"
           ]
         },
         "kleriker": {
@@ -1969,7 +1969,7 @@
           "level_1": [
             "Detect Magic",
             "Fog Cloud",
-            "Protection from Evil and Good"
+            "Schutz vor Gut und Böse"
           ],
           "level_2": [
             "Hold Person",
@@ -1985,43 +1985,43 @@
           "level_1": [
             "Detect Magic",
             "Fog Cloud",
-            "Protection from Evil and Good"
+            "Schutz vor Gut und Böse"
           ],
           "level_2": [
             "Hold Person",
             "Spiegelbild"
           ],
           "level_3": [
-            "The Magician",
+            "Der Zauberer",
             "Schutzkreis"
           ]
         },
         "paladin": {
           "level_1": [
             "Detect Magic",
-            "Protection from Evil and Good"
+            "Schutz vor Gut und Böse"
           ]
         }
       },
       "signaturaktion": {
-        "name": "Witch’s Shadow (1/day)",
-        "value": "The cult servant is easily veiled until the beginning of his next turn; attack throws against him are at a disadvantage."
+        "name": "Witch’s Shadow (1 Pro Tag)",
+        "value": "Der Kultdiener wird bis zum Beginn seines nächsten Zuges leicht verschleiert; Angriffswürfe gegen ihn haben Nachteil."
       }
     },
     "pan": {
       "titelvarianten": {
-        "hochkleriker": "The Pan's high-class clerics",
-        "kleriker": "Clerics of the Pan",
-        "akolyth": "Acolyte of the Pan",
-        "paladin": "Paladin of the Pan"
+        "hochkleriker": "Hochkleriker des Pan",
+        "kleriker": "Kleriker des Pan",
+        "akolyth": "Akolyth des Pan",
+        "paladin": "Paladin der Pan"
       },
       "zusatzsprachen": [
         "Sylvan"
       ],
       "zusaetzliche_merkmale": [
         {
-          "name": "Wild Song",
-          "value": "The cult servant has an advantage in charisma throws (performances) with flutes, horns or nature singing."
+          "name": "Wildes Lied",
+          "value": "Der Kultdiener hat Vorteil bei Charismawürfen (Auftreten) mit Flöten, Hörnern oder Naturgesang."
         }
       ],
       "ersetzt_standardzauber": {
@@ -2032,7 +2032,7 @@
             "Thaumaturgy"
           ],
           "level_1": [
-            "Speak with Animals",
+            "Mit Tieren sprechen",
             "Charm Person",
             "Animal Friendship"
           ]
@@ -2044,7 +2044,7 @@
             "Thaumaturgy"
           ],
           "level_1": [
-            "Speak with Animals",
+            "Mit Tieren sprechen",
             "Charm Person",
             "Animal Friendship"
           ],
@@ -2060,7 +2060,7 @@
             "Thaumaturgy"
           ],
           "level_1": [
-            "Speak with Animals",
+            "Mit Tieren sprechen",
             "Charm Person",
             "Animal Friendship"
           ],
@@ -2081,8 +2081,8 @@
         }
       },
       "signaturaktion": {
-        "name": "Cry of Panic (1/day)",
-        "value": "A creature within 9 m must pass a DC 13 Wisdom Saving Throw or be terrified until the end of its next turn.",
+        "name": "Panischer Aufschrei (1/Tag)",
+        "value": "Eine Kreatur innerhalb von 9 m muss einen SG-13-Weisheitsrettungswurf bestehen oder bis zum Ende ihres nächsten Zuges verängstigt sein.",
         "rolls": [
           {
             "kind": "save",
@@ -2093,5 +2093,6 @@
         ]
       }
     }
-  }
+  },
+  "rules_language": "de"
 }

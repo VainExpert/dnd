@@ -1,12 +1,12 @@
 {
   "id": "feenfeuer",
-  "name": "Faerie Fire",
+  "name": "Feenfeuer",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
   "components": "V",
-  "duration": "Concentration, up to 1 minute",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Bard",
     "Druid"
   ],
-  "text": "Objects in a 20-foot Cube within range are outlined in blue, green, or violet light (your choice). Each creature in the Cube is also outlined if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed Dim Light in a 10-foot radius and can't benefit from the Invisible condition.\n\nAttack rolls against an affected creature or object have Advantage if the attacker can see it.",
+  "text": "Gegenstände innerhalb eines Würfels mit sechs Metern Kantenlänge in Reichweite werden von blauem, grünem oder violettem Licht (nach deiner Wahl) umrahmt. Auch Kreaturen im Würfel werden umrahmt, es sei denn, sie bestehen einen Geschicklichkeitsrettungswurf. Betroffene Gegenstände und Kreaturen spenden für die Wirkungsdauer in einem Radius von drei Metern dämmriges Licht und profitieren nicht von Unsichtbarkeit. Angreifer sind bei Angriffswürfen gegen betroffene Kreaturen oder Gegenstände im Vorteil, sofern sie ihr Ziel sehen können.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 271,
   "aliases": [
-    "Feenfeuer"
+    "Feenfeuer",
+    "Faerie Fire"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
   "effects": [
     {
       "kind": "light",
-      "text": "For the duration, objects and affected creatures shed Dim Light in a 10-foot radius and can't benefit from the Invisible condition.",
+      "text": "Für die Dauer, Objekte und betroffene Kreaturen Schuppen Dim Light in einem 3-m-Radius und kann nicht von den Zustand Unsichtbar profitieren.",
       "inferred_from_text": true
     }
   ],
@@ -59,5 +60,9 @@
     "light",
     "area",
     "area-cube"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Faerie Fire"
   ]
 }

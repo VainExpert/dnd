@@ -151,7 +151,15 @@ export function planPublication(root = projectRoot, policy = readJson(root, "pub
       add(relative, jsonBytes(projected));
       published.push({ file, record: projected });
     }
-    add(`${collection.directory}/index.json`, jsonBytes(collectionIndex(published)));
+    const index = collectionIndex(published.map(({ file, record }) => ({
+      file,
+      record: { ...record, aliases: [...(record.aliases ?? []), ...(record.public_aliases ?? [])] }
+    })));
+    // Display aliases also live on index entries, where they are values rather than field names.
+    const aliases = Object.entries(index.aliases ?? {}).filter(([alias]) => !privateKey(alias));
+    if (aliases.length) index.aliases = Object.fromEntries(aliases);
+    else delete index.aliases;
+    add(`${collection.directory}/index.json`, jsonBytes(index));
   }
 
   for (const catalog of policy.assetCatalogs) {

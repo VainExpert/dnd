@@ -31,6 +31,9 @@
       mod,
       normalizeMonster,
       monsterSizeLabels,
+      formatSpeedList,
+      skillLabel,
+      rulesSourceLabel,
       normalizeSpell,
       linkifyRefs,
       renderRichText,
@@ -68,25 +71,6 @@
     async function loadSpellLookup() {
       const entries = await loadCollectionMetadata("../../data/spells").catch(() => []);
       return buildLookupIndex(entries);
-    }
-
-    function formatSpeed(speed) {
-      if (!speed || typeof speed !== "object") return "—";
-      const order = ["walk", "fly", "swim", "climb", "burrow"];
-      const labels = {
-        walk: "Laufen",
-        fly: "Fliegen",
-        swim: "Schwimmen",
-        climb: "Klettern",
-        burrow: "Graben"
-      };
-      const parts = [];
-      for (const key of order) {
-        const value = speed[key];
-        if (value == null || value === "") continue;
-        parts.push(typeof value === "number" ? `${labels[key]} ${value} ft.` : `${labels[key]} ${value}`);
-      }
-      return parts.length ? parts.join(", ") : "—";
     }
 
     function renderHitDice(value) {
@@ -157,8 +141,8 @@
       if (catalogCampaign) return `<a class="select" href="${escapeHtml(catalogEditorUrl(catalogCampaign, "monsters", id))}">JSON bearbeiten</a>`;
       const currentId = encodeURIComponent(m.id || id || m.name || "");
       return `<div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;">
-        <a class="select" href="monster.html?id=${currentId}&view=${isPublicSite ? "player" : isPlayerView ? "gm" : "player"}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
-        <a class="select" href="../werkzeuge/creature-builder.html?monster=${currentId}">Im Builder bearbeiten</a>
+        <a class="select" href="monster.html?id=${currentId}&view=${isPublicSite ? "player" : isPlayerView ? "gm" : "player"}">${isPublicSite ? "Spielerlink" : isPlayerView ? "Ansicht für die Spielleitung" : "Spielerlink"}</a>
+        <a class="select" href="../werkzeuge/creature-builder.html?monster=${currentId}">Kreatur bearbeiten</a>
       </div>`;
     }
 
@@ -212,7 +196,9 @@
       if (cimm) defenses.push(`<div class="mini"><b>Statusimmunität:</b> ${renderRichText(cimm, { lookups: { spell: spellLookup }, inlineOnly: true })}</div>`);
 
       const savesLine = formatList(m.saving_throws);
-      const skillsLine = formatList(m.skills);
+      const skillsLine = m.skills && !Array.isArray(m.skills) && typeof m.skills === "object"
+        ? Object.entries(m.skills).map(([skill, bonus]) => `${skillLabel(skill)} ${fmtSigned(bonus)}`).join(", ")
+        : formatList(m.skills);
       const sensesLine = formatList(m.senses);
       const languagesLine = Array.isArray(m.languages) ? m.languages.join(", ") : formatList(m.languages);
 
@@ -242,7 +228,7 @@
         <span class="section-eyebrow">Das Bestiarium</span>
         <h1>${escapeHtml(m.name)}</h1>
         <p class="muted">${escapeHtml(typeLine)}</p>
-        ${m.stat_block_name ? `<p class="muted">Statblock: ${escapeHtml(m.stat_block_name)}</p>` : ""}
+        ${m.stat_block_name && m.stat_block_name !== m.name ? `<p class="muted">Wertekasten ${escapeHtml(m.stat_block_name)}</p>` : ""}
 
         <div class="mini-box">
           <div class="mini-box-title">Werte</div>
@@ -250,14 +236,14 @@
             <div><b>RK:</b> ${escapeHtml(m.ac)}${m.ac_note ? ` <span class="muted">(${linkifyRefs(m.ac_note, { lookups: { spell: spellLookup } })})</span>` : ""}</div>
             ${Number.isFinite(m.initiative?.bonus) && Number.isFinite(m.initiative?.score) ? `<div><b>Initiative:</b> ${fmtSigned(m.initiative.bonus)} (${escapeHtml(m.initiative.score)})</div>` : ""}
             <div><b>TP:</b> ${escapeHtml(m.hp?.average)}${m.hp?.formula ? ` <span class="muted">(${renderHitDice(m.hp.formula)})</span>` : ""}</div>
-            <div><b>Bewegung:</b> ${escapeHtml(formatSpeed(m.speed))}</div>
+            <div><b>Bewegungsrate:</b> ${escapeHtml(formatSpeedList(m.speed, "ft") || "—")}</div>
             <div style="margin-top:8px;">
-              <b>STR</b> ${escapeHtml(ab.str ?? "—")} (${fmtSigned(mod(ab.str ?? 10))}) •
-              <b>DEX</b> ${escapeHtml(ab.dex ?? "—")} (${fmtSigned(mod(ab.dex ?? 10))}) •
-              <b>CON</b> ${escapeHtml(ab.con ?? "—")} (${fmtSigned(mod(ab.con ?? 10))}) •
-              <b>INT</b> ${escapeHtml(ab.int ?? "—")} (${fmtSigned(mod(ab.int ?? 10))}) •
-              <b>WIS</b> ${escapeHtml(ab.wis ?? "—")} (${fmtSigned(mod(ab.wis ?? 10))}) •
-              <b>CHA</b> ${escapeHtml(ab.cha ?? "—")} (${fmtSigned(mod(ab.cha ?? 10))})
+              <b>Stä</b> ${escapeHtml(ab.str ?? "—")} (${fmtSigned(mod(ab.str ?? 10))}) •
+              <b>Ges</b> ${escapeHtml(ab.dex ?? "—")} (${fmtSigned(mod(ab.dex ?? 10))}) •
+              <b>Kon</b> ${escapeHtml(ab.con ?? "—")} (${fmtSigned(mod(ab.con ?? 10))}) •
+              <b>Int</b> ${escapeHtml(ab.int ?? "—")} (${fmtSigned(mod(ab.int ?? 10))}) •
+              <b>Wei</b> ${escapeHtml(ab.wis ?? "—")} (${fmtSigned(mod(ab.wis ?? 10))}) •
+              <b>Cha</b> ${escapeHtml(ab.cha ?? "—")} (${fmtSigned(mod(ab.cha ?? 10))})
             </div>
           </div>
         </div>
@@ -288,7 +274,7 @@
           ${m.challenge?.cr != null && m.challenge.cr !== "" ? `<b>HG:</b> ${escapeHtml(m.challenge.cr)}` : ""}
           ${m.challenge?.proficiency_bonus != null ? ` • <b>ÜB:</b> ${escapeHtml(fmtSigned(m.challenge.proficiency_bonus))}` : ""}
           ${m.xp != null && m.xp !== "" ? ` • <b>EP:</b> ${escapeHtml(m.xp)}` : ""}
-          ${m.source ? ` • <b>Quelle:</b> ${escapeHtml(typeof m.source === "string" ? m.source : "homebrew")}` : ""}
+          ${m.source ? ` • <b>Quelle:</b> ${escapeHtml(rulesSourceLabel(m.source))}` : ""}
         </p>
       `;
       const extraFields = Object.fromEntries(Object.entries(rawMonster).filter(([key]) => !["id","name","sourceFile","size","size_options","type","alignment","ac","ac_note","initiative","stat_block_name","hp","speed","abilities","saving_throws","skills","senses","languages","damage_vulnerabilities","damage_resistances","damage_immunities","condition_immunities","spellcasting","traits","actions","bonus_actions","reactions","legendary_actions","lair_actions","mythic_actions","legendary_actions_intro","challenge","xp","source"].includes(key.replaceAll("-", "_"))));

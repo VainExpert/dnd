@@ -1,5 +1,5 @@
 {
-  "name": "Fanged Sea Serpent",
+  "name": "Seeschlange",
   "size": "Large",
   "type": {
     "type": "dragon",
@@ -34,7 +34,7 @@
   },
   "languages": [
     "Aquan",
-    "Draconic"
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "5",
@@ -43,15 +43,15 @@
   },
   "traits": [
     {
-      "name": "Amphibious",
-      "text": "The fanged serpent can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Die aufgefächerte Schlange kann Luft und Wasser atmen."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10\n(1d12 + 4) piercing damage plus 7 (2d6) poison damage, and the target is\ngrappled (escape DC 15). Until this grapple ends, the target is restrained\nand the sea serpent cannot grapple another target. While the fanged serpent\nhas a creature grappled in its bite, it cannot bite a different creature, and\nhas advantage on bite attacks against the grappled creature.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 10 (1W12 + 4) Stichschaden plus 7 (2W6) Giftschaden, und das Ziel wird mitgenommen (Flucht SG 15). Bis zum Ende dieses Greifers wird das Ziel zurückgehalten und die Seeschlange kann kein anderes Ziel mitnehmen. Während die Fächerschlange eine Kreatur in ihrem Biss hat, kann sie keine andere Kreatur beißen und hat einen Vorteil bei Bissangriffen gegen die mitgerissene Kreatur.",
       "rolls": [
         {
           "kind": "attack",
@@ -62,7 +62,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 15,
           "inferred_from_text": true
         }
@@ -85,9 +85,9 @@
       ]
     },
     {
-      "name": "Roll",
+      "name": "Rollroll",
       "type": "special",
-      "text": "One target that the fanged serpent has grappled takes 21 (6d6)\nslashing damage as the fanged serpent rolls quickly. After this damage is\ndealt, the target is no longer grappled.",
+      "text": "Ein Ziel, das die Fächerschlange ergriffen hat, nimmt 21 (6W6) Hiebschaden, während die Fächerschlange schnell rollt.",
       "damage": [
         {
           "type": "slashing",
@@ -99,12 +99,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 13",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned, prone"
-  ]
+    "vergiftet, anfällig"
+  ],
+  "rules_language": "de"
 }

@@ -1,12 +1,12 @@
 {
   "id": "totenlaeuten",
-  "name": "Toll the Dead",
+  "name": "Totenläuten",
   "level": 0,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You point at one creature you can see within range, and the single chime of a dolorous bell is audible within 10 feet of the target. The target must succeed on a Wisdom saving throw or take 1d8 Necrotic damage. If the target is missing any of its Hit Points, it instead takes 1d12 Necrotic damage.\n\nCantrip Upgrade. The damage increases by one die when you reach levels 5 (2d8 or 2d12), 11 (3d8 or 3d12), and 17 (4d8 or 4d12).",
+  "text": "Man zeigt auf eine Kreatur, die man in Reichweite sehen kann, und das einzelne Glockenspiel einer lähmenden Glocke ist innerhalb von 3 m vom Ziel hörbar. Das Ziel muss mit einem Weisheits-Rettungswurf erfolgreich sein oder 1W8 nekrotischen Schaden nehmen. Wenn das Ziel einen seiner Trefferpunkte vermisst, nimmt es stattdessen 1W12 nekrotischen Schäden.\n\nZaubertrick-Aufwertung. Der Schaden steigt um einen Würfel, wenn Sie die Stufen 5 (2W8 oder 2W12), 11 (3W8 oder 3W12) und 17 (4W8 oder 4W12) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 334,
   "aliases": [
-    "Totenläuten"
+    "Totenläuten",
+    "Toll the Dead"
   ],
   "rolls": [
     {
@@ -35,13 +36,13 @@
       "type": "necrotic",
       "dice": "1d8",
       "timing": "failed-save",
-      "text": "The target must succeed on a Wisdom saving throw or take 1d8 Necrotic damage.",
+      "text": "Das Ziel muss bei einem Weisheits-Sparwurf gelingen oder 1W8 nekrotischen Schaden nehmen.",
       "inferred_from_text": true
     },
     {
       "type": "necrotic",
       "dice": "1d12",
-      "text": "If the target is missing any of its Hit Points, it instead takes 1d12 Necrotic damage.",
+      "text": "Fehlt dem Ziel einer seiner Trefferpunkte, nimmt es stattdessen 1W12 nekrotischen Schaden.",
       "inferred_from_text": true
     }
   ],
@@ -50,7 +51,7 @@
   "scaling": [
     {
       "basis": "character-level",
-      "text": "Cantrip Upgrade. The damage increases by one die when you reach levels 5 (2d8 or 2d12), 11 (3d8 or 3d12), and 17 (4d8 or 4d12).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um einen Würfel, wenn Sie die Stufen 5 (2W8 oder 2W12), 11 (3W8 oder 3W12) und 17 (4W8 oder 4W12) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -71,5 +72,9 @@
     "damage",
     "damage-necrotic",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Toll the Dead"
   ]
 }

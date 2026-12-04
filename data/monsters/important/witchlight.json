@@ -1,5 +1,5 @@
 {
-  "name": "Witchlight",
+  "name": "Hexenlicht",
   "size": "Tiny",
   "type": {
     "type": "construct",
@@ -31,7 +31,7 @@
     "Perception": 3
   },
   "languages": [
-    "understands the language of its creator but can't speak"
+    "versteht die Sprache seines Schöpfers, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "1/4",
@@ -40,23 +40,23 @@
   },
   "traits": [
     {
-      "name": "Dispel Magic Weakness",
-      "text": "Casting dispel magic on a witchlight paralyzes it for 1d10 rounds."
+      "name": "Magier Schwäche ausräumen",
+      "text": "Die Magie auf einer Hexenlampe zu zerstreuen, lähmt sie für 1W10 Runden."
     },
     {
-      "name": "Luminance",
-      "text": "A witchlight normally glows as brightly as a torch. The creature can dim itself to the luminosity of a candle, but it cannot extinguish its light. Because of its glow, the witchlight has disadvantage on Dexterity (Stealth) checks."
+      "name": "Leuchtdichte",
+      "text": "Eine Hexenlampe leuchtet normalerweise so hell wie eine Fackel. Die Kreatur kann sich selbst auf die Leuchtkraft einer Kerze dimmen, aber sie kann ihr Licht nicht auslöschen. Wegen ihres Glühens hat die Hexenlampen Nachteile bei der Geschicklichkeit (Stealth) Kontrollen."
     },
     {
-      "name": "Thin As Light",
-      "text": "While a witchlight is not incorporeal, it can pass through any opening that light can."
+      "name": "Dünn wie Licht",
+      "text": "Während eine Hexenlampe nicht unkörperlich ist, kann sie durch jede Öffnung hindurchgehen, die das Licht kann."
     }
   ],
   "actions": [
     {
-      "name": "Light Ray",
+      "name": "Lichtstrahl",
       "type": "special",
-      "text": "Ranged Weapon Attack: +6 to hit, range 30 ft., one target. Hit: 6 (1d4 + 4) radiant damage.",
+      "text": "Fernkampfwaffenangriff: +6, Reichweite 9 m, ein Ziel. Treffer: 6 (1W4 + 4) gleißender Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -77,9 +77,9 @@
       ]
     },
     {
-      "name": "Flash (Recharge 5-6)",
+      "name": "Flash (Aufladung 5-6)",
       "type": "special",
-      "text": "The witchlight emits a bright burst of light that blinds all sighted creatures within 30 feet for 1d4 rounds unless they succeed on a DC 10 Constitution saving throw.",
+      "text": "Die Hexenlampe strahlt einen hellen Lichtstoß aus, der alle sehenden Kreaturen innerhalb von 9 m für 1 W4-Runden blendet, es sei denn, sie haben Erfolg auf einem SG-10-Konstitutionsrettungswurf.",
       "rolls": [
         {
           "kind": "save",
@@ -91,11 +91,12 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60 ft., passive Perception 13",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
   "damage_immunities": [
-    "poison, radiant"
+    "Gift, strahlend"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
-  ]
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
+  ],
+  "rules_language": "de"
 }

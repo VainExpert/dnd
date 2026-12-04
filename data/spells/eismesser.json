@@ -1,12 +1,12 @@
 {
   "id": "eismesser",
-  "name": "Ice Knife",
+  "name": "Eismesser",
   "level": 1,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "S, M (a drop of water or a piece of ice)",
-  "duration": "Instantaneous",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "S, M (ein Tropfen Wasser oder ein Stück Eis)",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You create a shard of ice and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Piercing damage. Hit or miss, the shard then explodes. The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 2d6 Cold damage.\n\nUsing a Higher-Level Spell Slot. The Cold damage increases by 1d6 for each spell slot level above 1.",
+  "text": "Man erschafft eine Scherbe aus Eis und wirft sie auf eine Kreatur in Reichweite. Führen Sie einen Fernzauberangriff gegen das Ziel aus. Bei einem Treffer nimmt das Ziel 1W10 Stichschaden. Trefft oder verfehlt, die Scherbe explodiert dann. Das Ziel und jede Kreatur innerhalb von 1,5 m muss mit einem Geschicklichkeits-Sparwurf erfolgreich sein oder 2W6 Kälteschaden nehmen.\n\nMit einem höheren Zauberplatz erhöht sich der Kälteschaden um 1W6 für jede Zauberschlitzstufe über 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 287,
   "aliases": [
-    "Eismesser"
+    "Eismesser",
+    "Ice Knife"
   ],
   "rolls": [
     {
@@ -42,14 +43,14 @@
       "type": "piercing",
       "dice": "1d10",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d10 Piercing damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W10 Stichschaden.",
       "inferred_from_text": true
     },
     {
       "type": "cold",
       "dice": "2d6",
       "timing": "failed-save",
-      "text": "The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 2d6 Cold damage.",
+      "text": "Das Ziel und jede Kreatur innerhalb von 1,5 m davon muss auf einem Geschicklichkeits-Sparwurf erfolgreich sein oder 2W6 Kälteschaden nehmen.",
       "inferred_from_text": true
     }
   ],
@@ -64,7 +65,7 @@
         "dice": "1d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The Cold damage increases by 1d6 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Kälteschaden um 1W6 für jede Zauberschlitzstufe über 1.",
       "inferred_from_text": true
     }
   ],
@@ -91,5 +92,9 @@
     "damage-piercing",
     "damage-cold",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Ice Knife"
   ]
 }

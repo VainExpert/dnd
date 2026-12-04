@@ -1,12 +1,12 @@
 {
   "id": "tashas-fuerchterlicher-lachanfall",
-  "name": "Tasha's Hideous Laughter",
+  "name": "Tashas Fürchterlicher Lachanfall",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S, M (a tart and a feather)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G, M (eine Torte und eine Feder)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "One creature of your choice that you can see within range makes a Wisdom saving throw. On a failed save, it has the Prone and Incapacitated conditions for the duration. During that time, it laughs uncontrollably if it's capable of laughter, and it can't end the Prone condition on itself.\n\nAt the end of each of its turns and each time it takes damage, it makes another Wisdom saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "text": "Eine Kreatur deiner Wahl, die du in Reichweite sehen kannst, macht einen Weisheits-Ersparniswurf. Bei einem gescheiterten Speichern hat sie für die Dauer die anfälligen und unfähig gemachten Bedingungen. Während dieser Zeit lacht sie unkontrolliert, wenn sie lachen kann, und sie kann den Zustand Liegend nicht von selbst beenden.\n\nAm Ende jeder seiner Drehungen und jedes Mal, wenn es Schaden nimmt, macht es einen weiteren Weisheits-Ersparniswurf. Das Ziel hat einen Vorteil beim Speichern, wenn das Speichern durch Schaden ausgelöst wird. Bei einem erfolgreichen Speichern endet der Zauber.\n\nVerwenden eines höheren Zauberschlitzes. Du kannst eine zusätzliche Kreatur für jede Zauberschlitzstufe oben anvisieren 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 331,
   "aliases": [
-    "Tashas Fürchterlicher Lachanfall"
+    "Tashas Fürchterlicher Lachanfall",
+    "Tasha's Hideous Laughter"
   ],
   "rolls": [
     {
@@ -37,14 +38,14 @@
       "kind": "condition",
       "condition": "prone",
       "operation": "apply",
-      "text": "On a failed save, it has the Prone and Incapacitated conditions for the duration.",
+      "text": "Bei einem fehlgeschlagenen Speicher hat es die Prone und Incapacitated Bedingungen für die Dauer.",
       "inferred_from_text": true
     },
     {
       "kind": "condition",
       "condition": "prone",
       "operation": "remove",
-      "text": "During that time, it laughs uncontrollably if it's capable of laughter, and it can't end the Prone condition on itself.",
+      "text": "Während dieser Zeit lacht es unkontrolliert, wenn es lachen kann, und es kann den Zustand Liegend nicht von selbst beenden.",
       "inferred_from_text": true
     }
   ],
@@ -56,7 +57,7 @@
         "amount": 1
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "text": "Verwenden eines höheren Zauberschlitzes. Du kannst eine zusätzliche Kreatur für jede Zauberschlitzstufe oben anvisieren 1.",
       "inferred_from_text": true
     }
   ],
@@ -79,5 +80,9 @@
     "condition",
     "condition-prone",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Tasha's Hideous Laughter"
   ]
 }

@@ -1,12 +1,12 @@
 {
   "id": "spiegelbilder",
-  "name": "Mirror Image",
+  "name": "Spiegelbilder",
   "level": 2,
-  "school": "Illusion",
-  "casting_time": "1 Action",
-  "range": "Self",
-  "components": "V, S",
-  "duration": "1 minute",
+  "school": "Illusionsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst",
+  "components": "V, G",
+  "duration": "1 Minute",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it's impossible to track which image is real.\n\nEach time a creature hits you with an attack roll during the spell's duration, roll a d6 for each of your remaining duplicates. If any of the d6s rolls a 3 or higher, one of the duplicates is hit instead of you, and the duplicate is destroyed. The duplicates otherwise ignore all other damage and effects. The spell ends when all three duplicates are destroyed.\n\nA creature is unaffected by this spell if it has the Blinded condition, Blindsight, or Truesight.",
+  "text": "Drei illusorische Duplikate von dir selbst erscheinen in deinem Raum. Bis zum Ende des Zaubers bewegen sich die Duplikate mit dir und imitieren deine Handlungen, wodurch sich die Position ändert, so dass es unmöglich ist zu verfolgen, welches Bild real ist.\n\nJedes Mal, wenn eine Kreatur dich während der Dauer des Zaubers mit einem Angriffswurf trifft, rolle einen d6 für jedes deiner verbleibenden Duplikate. Wenn einer der d6s eine 3 oder höher würfelt, wird eines der Duplikate anstelle von dir getroffen und das Duplikat wird zerstört.\n\nEine Kreatur ist von diesem Zauber nicht betroffen, wenn sie den Zustand Blind, Blindsicht oder Wahren Blick hat.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 299,
   "aliases": [
-    "Spiegelbilder"
+    "Spiegelbilder",
+    "Mirror Image"
   ],
   "damage": [],
   "healing": [],
@@ -30,7 +31,7 @@
       "kind": "condition",
       "condition": "blinded",
       "operation": "apply",
-      "text": "A creature is unaffected by this spell if it has the Blinded condition, Blindsight, or Truesight.",
+      "text": "Eine Kreatur ist von diesem Zauber nicht betroffen, wenn sie den Zustand Blind, Blindsicht oder Wahren Blick hat.",
       "inferred_from_text": true
     }
   ],
@@ -46,5 +47,9 @@
     "school-illusion",
     "condition",
     "condition-blinded"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Mirror Image"
   ]
 }

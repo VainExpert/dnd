@@ -1,24 +1,25 @@
 {
   "id": "gravitation-verstaerken",
-  "name": "Magnify Gravity",
+  "name": "Gravitation verstärken",
   "level": 1,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "1 round",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "1 Runde",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Wizard"
   ],
-  "text": "The gravity in a 10-foot-radius sphere centered on a point you can see within range increases for a moment. Each creature in the sphere on the turn when you cast the spell must make a Constitution saving throw. On a failed save, a creature takes 2d8 force damage, and its speed is halved until the end of its next turn. On a successful save, a creature takes half as much damage and suffers no reduction to its speed.\n\nUntil the start of your next turn, any object that isn't being worn or carried in the sphere requires a successful Strength check against your spell save DC to pick up or move.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 2d8 for each slot level above 1st.",
+  "text": "Die Schwerkraft in einer 3-m-Radius-Kugel, die auf einen Punkt zentriert ist, den man innerhalb der Reichweite sehen kann, nimmt für einen Moment zu. Jede Kreatur in der Sphäre beim Wenden des Zaubers muss einen konstitutionellen Rettungswurf machen. Bei einem gescheiterten Save nimmt eine Kreatur 2W8 Energieschaden und ihre Geschwindigkeit wird bis zum Ende ihres nächsten Turns halbiert. Bei einem erfolgreichen Save nimmt eine Kreation halb so viel Schaden und erleidet keine Reduzierung ihrer Geschwindigkeit.\n\nBis zum Beginn deiner nächsten Runde erfordert jedes Objekt, das nicht in der Kugel getragen oder getragen wird, eine erfolgreiche Kraftprüfung gegen deinen Zauberspruch Save DC, um es aufzunehmen oder sich zu bewegen.\n\nAuf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher auswerfen, erhöht sich der Schaden um 2W8 für jede Slot-Ebene über dem 1.",
   "source": "EGW",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-egw.json",
   "source_page_number": 188,
   "aliases": [
-    "Gravitation verstärken"
+    "Gravitation verstärken",
+    "Magnify Gravity"
   ],
   "rolls": [
     {
@@ -33,7 +34,7 @@
       "type": "force",
       "dice": "2d8",
       "timing": "failed-save",
-      "text": "On a failed save, a creature takes 2d8 force damage, and its speed is halved until the end of its next turn.",
+      "text": "Bei einem gescheiterten Save nimmt eine Kreatur 2W8 Energieschaden und ihre Geschwindigkeit wird bis zum Ende ihrer nächsten Runde halbiert.",
       "inferred_from_text": true
     }
   ],
@@ -47,7 +48,7 @@
         "dice": "2d8"
       },
       "base_level": 1,
-      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 2d8 for each slot level above 1st.",
+      "text": "Auf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher auswerfen, erhöht sich der Schaden um 2W8 für jede Slot-Ebene über dem 1.",
       "inferred_from_text": true,
       "verification_required": true
     }
@@ -73,5 +74,9 @@
     "scaling",
     "area",
     "area-sphere"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Magnify Gravity"
   ]
 }

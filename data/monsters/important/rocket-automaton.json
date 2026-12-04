@@ -1,5 +1,5 @@
 {
-  "name": "Rocket Automaton",
+  "name": "Raketenautomat",
   "size": "Small",
   "type": {
     "type": "construct",
@@ -32,7 +32,7 @@
     "Perception": 4
   },
   "languages": [
-    "understands one language known by its creator but can't speak"
+    "versteht eine Sprache, die ihrem Schöpfer bekannt ist, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "1",
@@ -41,8 +41,8 @@
   },
   "traits": [
     {
-      "name": "Animated Explosive",
-      "text": "When it takes fire damage, or as\nan action on its turn, the automaton's fuse lights. At\nthe start of each of the automaton's turns, roll a d4.\nOn a result of 1, the automaton explodes in a 15-\nfoot radius fireball at the start of its next turn,\nforcing each creature in the area to make a DC 12\nDexterity saving throw, taking 4 (1d8) fire damage\nplus 4 (1d8) bludgeoning damage on a failed save, or\nhalf as much on a successful one.\n\nIf the automaton is killed, the fuse remains lit,\npotentially setting off the explosion after its death. If\nanother creature hits the automaton with an\nunarmed strike attack, the creature can choose to\nsnuff out the fuse instead of dealing damage.",
+      "name": "Animierte Sprengstoffe",
+      "text": "Wenn Feuerschaden oder als Aktion an der Reihe leuchtet die Zündschnur des Automaten. Zu Beginn jeder Drehung des Automaten wird ein d4 gerollt. Als Ergebnis von 1 explodiert der Automat in einem 4,5-m-Radius-Feuerball zu Beginn seiner nächsten Runde, was jede Kreatur in der Gegend zwingt, einen SG-12-Geschicklichkeitsrettungswurf zu machen, wobei 4 (1W8) Feuerschaden plus 4 (1W8) Wuchtschaden auf eine fehlgeschlagene oder halb so viel auf eine erfolgreiche gespeichert werden.\n\nWenn der Automat getötet wird, bleibt die Sicherung brennend und löst möglicherweise nach ihrem Tod die Explosion aus. Wenn eine andere Kreatur mit einem unbewaffneten Angriff auf den Automaten trifft, kann die Kreatur wählen, die Sicherung auszulöschen, anstatt Schaden zu verursachen.",
       "rolls": [
         {
           "kind": "save",
@@ -72,26 +72,26 @@
     },
     {
       "name": "Flyby",
-      "text": "The automaton doesn't provoke opportunity\nattacks when it flies out of an enemy's reach."
+      "text": "Der Automat provoziert keine Gelegenheitsangriffe, wenn er außerhalb der Reichweite eines Feindes fliegt."
     },
     {
-      "name": "Immutable Form",
-      "text": "The automaton is immune to any spell or\neffect that would alter its form."
+      "name": "Unveränderliche Form",
+      "text": "Der Automat ist immun gegen jeden Zauberspruch oder Effekt, der seine Form verändern würde."
     },
     {
-      "name": "Siege Monster",
-      "text": "The automaton deals double damage to\nobjects and structures."
+      "name": "Belagerungsmonster",
+      "text": "Der Automat verursacht doppelten Schaden an Objekten und Strukturen."
     },
     {
-      "name": "Rocket Flight",
-      "text": "The automaton can only use its fly\nspeed once the rocket on its back is ignited. Once it\nlifts off, the automaton must use at least half of its\nflying speed on each of its turns, unless something\nprevents it from doing so.\n\n1 minute after its rocket has been ignited, roll a\nd10 at the end of each of the automaton's turns. On\na result of 1, the rocket's fuel is spent, and the\nautomaton immediately begins to fall."
+      "name": "Raketenflug",
+      "text": "Der Automat kann seine Fluggeschwindigkeit nur dann nutzen, wenn die Rakete auf dem Rücken gezündet ist; wenn er abhebt, muss er mindestens die Hälfte seiner Fluggeschwindigkeit in jeder seiner Windungen verwenden, es sei denn, etwas hindert ihn daran.\n\n1 Minute nach dem Zünden der Rakete wird am Ende jeder Umdrehung des Automaten ein d10 gerollt. Als Ergebnis von 1 wird der Treibstoff der Rakete verbraucht und der Automat beginnt sofort zu fallen."
     }
   ],
   "actions": [
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 5 (1d4 + 3) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 5 (1W4 + 3) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -113,15 +113,16 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 14",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 14",
   "damage_immunities": [
-    "poison, psychic"
+    "Gift, Psyche"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical attacks that aren't adamantine"
-  ]
+    "Prügeln, Stich und Hieb von nicht-magischen Angriffen, die nicht unnachgiebig sind"
+  ],
+  "rules_language": "de"
 }

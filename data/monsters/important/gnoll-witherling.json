@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "understands Gnoll but can't speak"
+    "versteht Gnoll, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "1/4",
@@ -38,20 +38,20 @@
   },
   "traits": [
     {
-      "name": "Rampage",
-      "text": "When the witherling reduces a creature to 0 hit points with a melee attack on its turn, it can take a bonus action to move up to half its speed and make a bite attack."
+      "name": "Abplatzung",
+      "text": "Wenn der Welke eine Kreatur mit einem Nahkampfangriff auf den Zug auf 0 Trefferpunkte reduziert, kann sie eine Bonusaktion ausführen, um sich bis zur Hälfte ihrer Geschwindigkeit zu bewegen und einen Bissangriff durchzuführen."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The witherling makes two attacks: one with its bite and one with its club, or two with its club."
+      "text": "Der Welker macht zwei Angriffe: einen mit seinem Biss und einen mit seinem Schläger oder zwei mit seinem Schläger."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W4+2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -72,9 +72,9 @@
       ]
     },
     {
-      "name": "Club",
+      "name": "Keule",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W4+2) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -96,18 +96,19 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 7",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 7",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion, poisoned"
+    "Erschöpfung, vergiftet"
   ],
   "reactions": [
     {
-      "name": "Vengeful Strike",
-      "text": "In response to a gnoll being reduced to 0 hit points within 30 feet of the witherling, the witherling makes a melee attack."
+      "name": "Rachsüchtiger Streik",
+      "text": "Als Reaktion auf eine Gnoll, die auf 0 Trefferpunkte innerhalb von 9 m des Welkens reduziert wird, macht der Welken einen Nahkampfangriff."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

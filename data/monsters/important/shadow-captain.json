@@ -1,5 +1,5 @@
 {
-  "name": "Shadow Captain",
+  "name": "Schattenkapitän",
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -32,7 +32,7 @@
     "Stealth": 10
   },
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "12",
@@ -41,36 +41,36 @@
   },
   "traits": [
     {
-      "name": "Alter Self",
-      "text": "The shadow captain\ncan assume a different form at will.\nThe magic that provides the shadow\ncaptain with this ability is so powerful\nthat only a true seeing spell can discern\nwhat lies under the illusion."
+      "name": "Gestalt verändern",
+      "text": "Der Schattenkapitän kann nach Belieben eine andere Form annehmen. Die Magie, die dem Schattenkapitäne diese Fähigkeit verleiht, ist so mächtig, dass nur ein wahrer Sehzauber erkennen kann, was unter der Illusion liegt."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The shadow captain’s spellcasting\nability is Wisdom (spell save DC 15, +7 to hit with spell\nattacks). The shadow captain can innately cast the\nfollowing spells, requiring no material components:\n\n* At will: <i>alter self, resistance, sacred flame</i>\n\n* 3/day each: <i>bane, inflict wounds, shield of faith</i>\n\n* 1/day each: <i>animate dead, contagion</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Zaubereifähigkeit des Schattenkapitäns ist Weisheit (Zaubern Sie SG 15, +7, um mit Zauberangriffen zu treffen) Der Schattenkapitäne kann von Natur aus die folgenden Zauber wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Nach Belieben: <i>sich selbst verändern, Widerstand, heilige Flamme</i>\n\n* jeweils 3/Tag: <i>Fluch, Wunden zufügen, Schild des Glaubens</i>\n\n* jeweils 1/Tag: <i>Animate Tote, Ansteckung</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
       "name": "Regeneration",
-      "text": "The shadow captain regains 10 hit points at the start of\nits turn. If the shadow captain takes acid or fire damage, this trait doesn’t\nfunction at the start of its next turn. The shadow captain dies only if it\nstarts its turn with 0 hit points and doesn’t regenerate."
+      "text": "Der Schattenkapitän gewinnt 10 Trefferpunkte zu Beginn seines Zuges zurück. Nimmt der Schattenkapitäne Säure oder Feuerschaden, funktioniert diese Eigenschaft nicht zu Beginn des nächsten Zuges. Der Schattenkapitänen stirbt nur, wenn er mit 0 Trefferpunkten an den Zug kommt und sich nicht regeneriert."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The shadow captain makes two longsword attacks."
+      "text": "Der Schattenkapitän macht zwei Longsword-Angriffe."
     },
     {
-      "name": "Longsword",
+      "name": "Langschwert",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit:\n15 (2d10 + 4) slashing damage plus 22 (4d10) cold damage.",
+      "text": "Nahkampfwaffenangriff: +8 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 15 (2W10 + 4) Hiebschaden plus 22 (4W10) Kälteschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -98,9 +98,9 @@
       ]
     },
     {
-      "name": "Draining Touch",
+      "name": "Ablassen von Berührung",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\ntarget. Hit: 15 (3d8 + 2) cold damage. The target must succeed on a DC\n14 Constitution saving throw or its hit point maximum is reduced by an\namount equal to the damage taken. This reduction lasts until the target\nfinishes a long rest. The target dies if this effect reduces its hit point\nmaximum to 0.",
+      "text": "Nahkampfwaffenangriff: +6 Treffer, Reichweite 1,5 m, ein Ziel Treffer: 15 (3W8 + 2) Kälteschaden. Das Ziel muss auf einem SG-14-Konstitutionsrettungswurf erfolgreich sein oder sein Trefferpunktmaximum wird um den aufgenommenen Schaden reduziert. Diese Reduktion dauert bis zum Ende einer langen Ruhezeit des Ziels. Das Ziel stirbt, wenn dieser Effekt sein TrefferpunktMaximum auf 0 reduziert.",
       "rolls": [
         {
           "kind": "save",
@@ -130,14 +130,15 @@
   "source": "creature",
   "ac_note": "half plate, shield",
   "saving_throws": "Str +8, Wis +7",
-  "senses": "darkvision 60 ft., passive Perception 21",
+  "senses": "Dunkelsicht 18 m, Passive Wahrnehmung 21",
   "damage_immunities": [
-    "cold, necrotic, poison"
+    "kalt, nekrotisch, Gift"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, poisoned, unconscious"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, vergiftet, bewusstlos"
   ],
   "damage_resistances": [
-    "lightning; bludgeoning, piercing, and slashing from nonmagical weapons"
-  ]
+    "Blitze; Prügeln, Stich und Hieb von nicht-magischen Waffen"
+  ],
+  "rules_language": "de"
 }

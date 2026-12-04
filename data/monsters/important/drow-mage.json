@@ -1,5 +1,5 @@
 {
-  "name": "Drow Mage",
+  "name": "Drow-Magier",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -42,10 +42,10 @@
     "Stealth": 9
   },
   "languages": [
-    "Common",
-    "Thieves' cant"
+    "Gemeinsprache",
+    "Diebessprache"
   ],
-  "senses": "Passive Perception 14",
+  "senses": "Passive Wahrnehmung 14",
   "challenge": {
     "cr": "7",
     "xp": 2900,
@@ -54,12 +54,12 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The bandit makes three Dagger attacks."
+      "name": "Mehrfachangriff",
+      "text": "Der Bandit macht drei Dagger-Angriffe."
     },
     {
-      "name": "Dagger",
-      "text": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 20/60 ft. Hit: 8 (2d4 + 3) Piercing damage plus 10 (3d6) Poison damage.",
+      "name": "Dolch",
+      "text": "Nah- oder Fernkampfangriffswurf: +6, Reichweite 1,5 m oder Reichweite 6/18 m. Treffer: 8 (2W4 + 3) Stichschaden plus 10 (3W6) Giftschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -87,8 +87,8 @@
       ]
     },
     {
-      "name": "Blinding Flash (Recharge 4–6)",
-      "text": "Constitution Saving Throw: DC 14, each creature in a 10-foot-radius Sphere centered on a point the bandit can see within 120 feet. Failure: 13 (3d6 + 3) Radiant damage, and the target has the Blinded condition until the start of the bandit's next turn. Success: Half damage only.",
+      "name": "Blendungsblitz (Aufladung 4–6)",
+      "text": "Konstitutionsrettungswurf: SG 14, jede Kreatur in einer 3-m-Radius-Sphäre, die auf einen Punkt zentriert ist, den der Bandit innerhalb von 36 m sehen kann. Misserfolg: 13 (3W6 + 3) gleißenden Schaden, und das Ziel hat den Zustand Blind bis zum Beginn des nächsten Zuges des Banditen. Erfolg: nur halber Schaden.",
       "rolls": [
         {
           "kind": "save",
@@ -109,19 +109,19 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The bandit casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 14):\n\nAt Will: Disguise Self, Mage Hand, Minor Illusion\n\n1/Day Each: Hold Person (level 4 version), Mage Armor (included in AC), Major Image",
+      "name": "Zauberwirken",
+      "text": "Der Bandit wirft einen der folgenden Zaubersprüche aus, wobei er Intelligenz als Zaubereifähigkeit verwendet (Zauberrettungswurf SG 14):\n\nBeliebig: Verkleidung des Selbst, Magierhand, Einfache Illusion\n\n1 Pro Tag Jeder: Person festhalten (Level 4 Version), Magierrüstung (inklusive AC), Major Image",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     }
   ],
-  "stat_block_name": "Bandit Deceiver",
+  "stat_block_name": "Banditen-Betrüger",
   "size_options": [
     "Small",
     "Medium"
@@ -131,16 +131,17 @@
     "int": 6
   },
   "gear": [
-    "Dagger ×6",
+    "Dolch × 6",
     "Wand"
   ],
   "habitat": [
-    "Any"
+    "Beliebig"
   ],
   "treasure": [
-    "Any"
+    "Beliebig"
   ],
   "aliases": [
     "Bandit Deceiver"
-  ]
+  ],
+  "rules_language": "de"
 }

@@ -1,24 +1,25 @@
 {
   "id": "chaos-pfeil",
-  "name": "Chaos Bolt",
+  "name": "Chaos Pfeil",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer"
   ],
-  "text": "You hurl an undulating, warbling mass of chaotic energy at one creature in range. Make a ranged spell attack against the target. On a hit, the target takes 2d8 + 1d6 damage. Choose one of the d8s. The number rolled on that die determines the attack's damage type, as shown below.\n\nChaos Bolt\nd8 | Damage Type\n1 | Acid\n2 | Cold\n3 | Fire\n4 | Force\n5 | Lightning\n6 | Poison\n7 | Psychic\n8 | Thunder\n\nIf you roll the same number on both d8s, the chaotic energy leaps from the target to a different creature of your choice within 30 feet of it. Make a new attack roll against the new target, and make a new damage roll, which could cause the chaotic energy to leap again.\n\nA creature can be targeted only once by each casting of this spell.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, each target takes 2d8 + 1d6 extra damage of the type rolled for each slot level above 1st.",
+  "text": "Man wirft eine hügelige, kriegerische Masse chaotischer Energie auf eine Kreatur in Reichweite. Führen Sie einen Fernzauberangriff gegen das Ziel aus. Bei einem Treffer nimmt das Ziel 2W8 + 1W6 Schaden. Wählen Sie einen der d8s. Die Zahl, die auf diesem Würfel gerollt wird, bestimmt den Schadenstyp des Angriffs, wie unten gezeigt.\n\nChaos Pfeil\nd8 | Schaden Type\n1 | Säure\n2 | Kalt\n3 | Feuer\n4 | Gewalt\n5 | Blitze\n6 Gift\n7 | Psychisch\n8 Thunder\n\nWenn du die gleiche Zahl auf beiden d8s würfelst, springt die chaotische Energie vom Ziel zu einer anderen Kreatur deiner Wahl innerhalb von 9 m. Führen Sie einen neuen Angriffswurf gegen das neue Ziel und machen Sie einen neuen Schadenswurf, der dazu führen könnte, dass die chaotische Energie wieder springt.\n\nEine Kreatur kann nur einmal durch jedes Ausspielen dieses Zaubers ins Visier genommen werden.\n\nAuf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher auswerfen, nimmt jedes Ziel 2W8 + 1W6 zusätzlichen Schaden des Typs, der für jede Slot-Ebene über dem 1. gerollt wurde.",
   "source": "XGE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
   "source_page_number": 151,
   "aliases": [
-    "Chaos Pfeil"
+    "Chaos Pfeil",
+    "Chaos Bolt"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "type": "varies",
       "dice": "2d8+1d6",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 2d8 + 1d6 damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 2W8 + 1W6 Schaden.",
       "inferred_from_text": true
     }
   ],
@@ -43,7 +44,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, each target takes 2d8 + 1d6 extra damage of the type rolled for each slot level above 1st.",
+      "text": "Auf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher auswerfen, nimmt jedes Ziel 2W8 + 1W6 zusätzlichen Schaden des Typs, der für jede Slot-Ebene über dem 1. gerollt wurde.",
       "inferred_from_text": true
     }
   ],
@@ -64,5 +65,9 @@
     "damage",
     "damage-varies",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Chaos Bolt"
   ]
 }

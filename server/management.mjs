@@ -37,8 +37,8 @@ export function changeManagement(db, campaign, actingUser, root, body) {
     const { username, id } = body;
     switch (body.action) {
       case "invite": {
-        requireValue(typeof username === "string" && safeId.test(username), "Use a valid lowercase username.");
-        requireValue(!db.prepare("SELECT 1 FROM members WHERE campaign_id = ? AND username = ?").get(campaign.id, username), "This person is already a campaign member.", 422);
+        requireValue(typeof username === "string" && safeId.test(username), "Gib einen gültigen Benutzernamen in Kleinbuchstaben ein.");
+        requireValue(!db.prepare("SELECT 1 FROM members WHERE campaign_id = ? AND username = ?").get(campaign.id, username), "Diese Person ist bereits Mitglied der Kampagne.", 422);
         const code = randomBytes(32).toString("base64url");
         db.prepare(`INSERT INTO invitations VALUES (?, ?, ?, ?, ?)
           ON CONFLICT(campaign_id, username) DO UPDATE SET id = excluded.id, token_hash = excluded.token_hash, expires = excluded.expires`)
@@ -46,12 +46,12 @@ export function changeManagement(db, campaign, actingUser, root, body) {
         return { code };
       }
       case "cancel-invite":
-        requireValue(typeof id === "string", "Invalid invitation ID.");
+        requireValue(typeof id === "string", "Ungültige Einladungs-ID.");
         db.prepare("DELETE FROM invitations WHERE campaign_id = ? AND id = ?").run(campaign.id, id);
         return { ok: true };
       case "remove-player": {
         requireValue(typeof username === "string" && db.prepare("SELECT role FROM members WHERE campaign_id = ? AND username = ?")
-          .get(campaign.id, username)?.role === "player", "Choose a player in this campaign.", 404);
+          .get(campaign.id, username)?.role === "player", "Wähle einen Spieler aus dieser Kampagne.", 404);
         db.prepare("UPDATE characters SET owner = ?, revision = revision + 1 WHERE campaign_id = ? AND owner = ?")
           .run(actingUser, campaign.id, username);
         db.prepare("DELETE FROM members WHERE campaign_id = ? AND username = ?").run(campaign.id, username);
@@ -61,56 +61,56 @@ export function changeManagement(db, campaign, actingUser, root, body) {
       case "assign":
       case "register-character": {
         requireValue(typeof body.owner === "string" && db.prepare("SELECT 1 FROM members WHERE campaign_id = ? AND username = ?")
-          .get(campaign.id, body.owner), "Choose a campaign member.");
-        requireValue(typeof id === "string" && safeId.test(id), "Invalid character ID.");
+          .get(campaign.id, body.owner), "Wähle ein Kampagnenmitglied.");
+        requireValue(typeof id === "string" && safeId.test(id), "Ungültige Charakter-ID.");
         if (body.action === "assign") {
           const result = db.prepare("UPDATE characters SET owner = ?, revision = revision + 1 WHERE campaign_id = ? AND id = ? AND owner = ?")
             .run(body.owner, campaign.id, id, typeof body.previousOwner === "string" ? body.previousOwner : "");
-          requireValue(result.changes, "Character assignment changed. Reload before saving.", 409);
+          requireValue(result.changes, "Die Charakterzuordnung wurde geändert. Lade die Seite vor dem Speichern neu.", 409);
         } else {
           const character = publishedCharacters(root).find(entry => entry.id === id);
-          requireValue(character && isHp(body.hp), "Choose a published character and valid starting HP.");
+          requireValue(character && isHp(body.hp), "Wähle einen veröffentlichten Charakter und gib gültige Starttrefferpunkte an.");
           const result = db.prepare("INSERT OR IGNORE INTO characters (campaign_id, id, name, owner, hp) VALUES (?, ?, ?, ?, ?)")
             .run(campaign.id, id, character.name, body.owner, body.hp);
-          requireValue(result.changes, "Character is already assigned.", 409);
+          requireValue(result.changes, "Der Charakter ist bereits zugeordnet.", 409);
         }
         return { ok: true };
       }
       case "register-map": {
         const map = publishedMaps(root).find(entry => entry.id === id);
-        requireValue(map, "Choose a published map.");
+        requireValue(map, "Wähle eine veröffentlichte Karte.");
         const result = db.prepare("INSERT OR IGNORE INTO maps (campaign_id, id, name) VALUES (?, ?, ?)").run(campaign.id, map.id, map.name);
-        requireValue(result.changes, "Map is already in this campaign.", 409);
+        requireValue(result.changes, "Die Karte gehört bereits zu dieser Kampagne.", 409);
         return { ok: true };
       }
       default:
-        requireValue(false, "Unknown campaign management action.");
+        requireValue(false, "Unbekannte Aktion in der Kampagnenverwaltung.");
     }
   });
 }
 
 export async function acceptInvitation(db, signedIn, { code, password }) {
-  requireValue(typeof code === "string" && /^[\w-]{43}$/.test(code), "Invalid or expired invitation.", 404);
+  requireValue(typeof code === "string" && /^[\w-]{43}$/.test(code), "Die Einladung ist ungültig oder abgelaufen.", 404);
   const hash = hashToken(code);
   const lookup = () => db.prepare("SELECT campaign_id, username FROM invitations WHERE token_hash = ? AND expires > ?").get(hash, nowSeconds());
   const invite = lookup();
-  requireValue(invite, "Invalid or expired invitation.", 404);
+  requireValue(invite, "Die Einladung ist ungültig oder abgelaufen.", 404);
 
   let credentials;
   if (signedIn) {
-    requireValue(signedIn === invite.username, "Sign in as the username named in the invitation.", 403);
+    requireValue(signedIn === invite.username, "Melde dich mit dem Benutzernamen aus der Einladung an.", 403);
   } else {
     const existing = db.prepare("SELECT 1 FROM accounts WHERE username = ?").get(invite.username);
-    requireValue(!existing, "Sign in to your existing account before accepting this invitation.", 422);
-    requireValue(isText(password, 256) && password.length >= 12, "Use a password of at least 12 characters.");
+    requireValue(!existing, "Melde dich bei deinem bestehenden Konto an, bevor du die Einladung annimmst.", 422);
+    requireValue(isText(password, 256) && password.length >= 12, "Verwende ein Passwort mit mindestens 12 Zeichen.");
     credentials = await passwordCredentials(password);
   }
 
   return transaction(db, () => {
     const current = lookup();
-    requireValue(current, "Invalid or expired invitation.", 404);
+    requireValue(current, "Die Einladung ist ungültig oder abgelaufen.", 404);
     if (credentials) {
-      requireValue(!db.prepare("SELECT 1 FROM accounts WHERE username = ?").get(current.username), "Sign in to your existing account first.", 422);
+      requireValue(!db.prepare("SELECT 1 FROM accounts WHERE username = ?").get(current.username), "Melde dich zuerst bei deinem bestehenden Konto an.", 422);
       insertAccount(db, current.username, credentials);
     }
     db.prepare("INSERT OR IGNORE INTO members VALUES (?, ?, 'player')").run(current.campaign_id, current.username);

@@ -1,39 +1,40 @@
 {
   "id": "tier-beschwoeren",
-  "name": "Summon Beast",
+  "name": "Tier beschwören",
   "level": 2,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "90 feet",
-  "components": "V, S, M (a feather, tuft of fur, and fish tail inside a gilded acorn worth 200+ GP)",
-  "duration": "Concentration, up to 1 hour",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "27 m",
+  "components": "V, G, M (eine Feder, ein Fellbüschel und ein Fischschwanz in einer vergoldeten Eichel im Wert von 200+ GP)",
+  "duration": "Konzentration bis zu 1 Stunde",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Druid",
     "Ranger"
   ],
-  "text": "You call forth a bestial spirit. It manifests in an unoccupied space that you can see within range and uses the Bestial Spirit stat block. When you cast the spell, choose an environment: Air, Land, or Water. The creature resembles an animal of your choice that is native to the chosen environment, which determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n\nThe creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.\n\nUsing a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+  "text": "Du rufst einen bestialischen Geist hervor. Er manifestiert sich in einem unbesetzten Raum, den du in Reichweite sehen kannst und benutzt den Bestial Spirit-Statblock. Wenn du den Zauber ausgibst, wähle eine Umgebung: Luft, Land oder Wasser. Die Kreatur ähnelt einem Tier deiner Wahl, das in der gewählten Umgebung beheimatet ist, was bestimmte Details in seinem Zustandsblock bestimmt. Die Kreatur verschwindet, wenn sie auf 0 Trefferpunkte fällt oder wenn der Zauber endet.\n\nDie Kreatur ist ein Verbündeter für dich und deine Verbündeten. Im Kampf teilt die Kreatur deine Initiative, aber sie nimmt ihre Reihe unmittelbar nach deiner. Sie gehorcht deinen verbalen Befehlen (keine Handlung, die von dir verlangt wird). Wenn du keine ausgibst, nimmt sie die Dodge-Aktion und benutzt ihre Bewegung, um Gefahren zu vermeiden.\n\nVerwenden eines Zauberschlitzes mit höherer Stufe. Verwenden Sie die Ebene des Zauberschlitzes für die Ebene des Zaubers im Stat-Block.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 322,
   "aliases": [
-    "Tier beschwören"
+    "Tier beschwören",
+    "Summon Beast"
   ],
   "damage": [],
   "healing": [],
   "effects": [
     {
       "kind": "summon",
-      "text": "You call forth a bestial spirit.",
+      "text": "Du rufst einen bestialischen Geist hervor.",
       "inferred_from_text": true
     }
   ],
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. Use the spell slot's level for the spell's level in the stat block.",
+      "text": "Verwenden eines Zauberschlitzes mit höherer Stufe. Verwenden Sie die Ebene des Zauberschlitzes für die Ebene des Zaubers im Stat-Block.",
       "inferred_from_text": true
     }
   ],
@@ -50,5 +51,9 @@
     "concentration",
     "summon",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Summon Beast"
   ]
 }

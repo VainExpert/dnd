@@ -1,12 +1,12 @@
 {
   "id": "tierfreundschaft",
-  "name": "Animal Friendship",
+  "name": "Tierfreundschaft",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S, M (a morsel of food)",
-  "duration": "24 hours",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G, M (ein Bissen Essen)",
+  "duration": "24 Stunden",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Druid",
     "Ranger"
   ],
-  "text": "Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. If you or one of your allies deals damage to the target, the spell ends.\n\nUsing a Higher-Level Spell Slot. You can target one additional Beast for each spell slot level above 1.",
+  "text": "Ziel ein Tier, das du in Reichweite sehen kannst. Das Ziel muss mit einem Weisheits-Rettungswurf erfolgreich sein oder den Zustand Bezaubert für die Dauer haben. Wenn du oder einer deiner Verbündeten dem Ziel Schaden zufügt, endet der Zauberspruch.\n\nVerwenden Sie einen Zauberplatz auf höherer Ebene. Sie können ein zusätzliches Biest für jeden Zauberplatz über 1 anvisieren.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 239,
   "aliases": [
-    "Tierfreundschaft"
+    "Tierfreundschaft",
+    "Animal Friendship"
   ],
   "rolls": [
     {
@@ -37,14 +38,14 @@
       "kind": "condition",
       "condition": "charmed",
       "operation": "apply",
-      "text": "The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration.",
+      "text": "Das Ziel muss auf einem Weisheits-Sparwurf gelingen oder den Zustand Bezaubert für die Dauer haben.",
       "inferred_from_text": true
     }
   ],
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. You can target one additional Beast for each spell slot level above 1.",
+      "text": "Verwenden Sie einen Zauberplatz auf höherer Ebene. Sie können ein zusätzliches Biest für jeden Zauberplatz über 1 anvisieren.",
       "inferred_from_text": true
     }
   ],
@@ -65,5 +66,9 @@
     "condition",
     "condition-charmed",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Animal Friendship"
   ]
 }

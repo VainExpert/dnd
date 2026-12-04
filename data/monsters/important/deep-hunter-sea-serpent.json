@@ -1,5 +1,5 @@
 {
-  "name": "Deep Hunter Sea Serpent",
+  "name": "Tiefseeschlange",
   "size": "Gargantuan",
   "type": {
     "type": "dragon",
@@ -34,7 +34,7 @@
   },
   "languages": [
     "Aquan",
-    "Draconic"
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "21",
@@ -43,24 +43,24 @@
   },
   "traits": [
     {
-      "name": "Amphibious",
-      "text": "The deep hunter serpent can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Die tiefe Jägerschlange kann Luft und Wasser atmen."
     },
     {
-      "name": "Siege Monster",
-      "text": "The deep hunter serpent deals double damage to objects\nand structures."
+      "name": "Belagerungsmonster",
+      "text": "Die tiefe Jägerschlange verursacht doppelten Schaden an Objekten und Strukturen."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "A deep hunter serpent attacks once with its tail and either\nbites or uses its swallow attack."
+      "text": "Eine tiefe Jägerschlange greift einmal mit ihrem Schwanz an und beißt entweder oder benutzt ihren Schwalbenangriff."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +15 to hit, reach 10 ft., one target. Hit: 34\n(4d12 + 8) piercing damage plus 22 (4d10) poison damage, and the target\nis grappled (escape DC 23) and restrained. The deep sea hunter can’t make\na bit attack while it has a creature grappled with its bite.",
+      "text": "Nahkampfwaffenangriff: +15 zu treffen, Reichweite 3 m, ein Ziel. Treffer: 34 (4W12 + 8) Stichschaden plus 22 (4W10) Giftschaden, und das Ziel wird erwischt (Flucht SG 23) und zurückgehalten. Der Tiefseejäger kann kein bisschen angreifen, während er eine Kreatur mit seinem Biss hat.",
       "rolls": [
         {
           "kind": "attack",
@@ -71,7 +71,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 23,
           "inferred_from_text": true
         }
@@ -94,9 +94,9 @@
       ]
     },
     {
-      "name": "Tail Slap",
+      "name": "Schwanzschlag",
       "type": "special",
-      "text": "Melee Weapon Attack: +15 to hit, reach 20 ft., one target. Hit:\n30 (4d10 + 8) bludgeoning damage and the target is pushed 15 feet away\nand knocked prone.",
+      "text": "Nahkampfwaffenangriff: +15 zu treffen, Reichweite 6 m, ein Ziel. Treffer: 30 (4W10 + 8) Wuchtschaden und das Ziel wird 4,5 m weggeschoben und anfällig geschlagen.",
       "rolls": [
         {
           "kind": "attack",
@@ -117,9 +117,9 @@
       ]
     },
     {
-      "name": "Swallow",
+      "name": "Schwalbe",
       "type": "special",
-      "text": "A Large or smaller target grappled by the serpent’s bite attack\nis swallowed and the grapple ends. While swallowed, the creature is\nblinded and restrained, it has total cover against attacks and other effects\noutside the deep hunter serpent, and it takes 42 (12d6) acid damage at the\nstart of each of the deep hunter serpent’s turns. If the deep hunter takes\n30 damage or more on a single turn from a creature inside it, the serpent\nmust succeed on a DC 25 Constitution saving throw at the end of that\nturn or regurgitate all swallowed creatures, which fall prone in a space\nwithin 10 feet of the serpent. If the serpent dies, a swallowed creature is\nno longer restrained by it and can escape from the corpse using 15 feet of\nmovement, exiting prone.",
+      "text": "Ein großes oder kleineres Ziel, das vom Bissangriff der Schlange angepackt wird, wird verschluckt und der Greifer endet. Während sie verschluckt wird, ist die Kreatur geblendet und zurückgehalten, sie hat eine totale Deckung gegen Angriffe und andere Effekte außerhalb der tiefen Jägerschlange und benötigt 42 (12W6) Säureschaden am Anfang jeder Runde der tiefen Jägerschlangen. Wenn der tiefe Jäger 30 oder mehr Schaden von einer Kreatur in einem einzigen Zug nimmt, muss die Schlange am Ende dieses Zuges einen SG-25-Konstitutionsrettungswurf erfolgreich machen oder alle verschluckten Kreaturen erbrechen, die in einem Raum innerhalb von 3 m um die Schlange anfällig sind. Wenn die Schlange stirbt, wird ein verschlucktes Geschöpf nicht mehr von ihr zurückgehalten und kann mit 4,5 m Bewegung aus der Leiche entkommen und anfällig austreten.",
       "rolls": [
         {
           "kind": "save",
@@ -144,23 +144,23 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Str +15, Dex +10, Con +14",
-  "senses": "darkvision 60 ft., passive Perception 18",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 18",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned, prone"
+    "vergiftet, anfällig"
   ],
   "legendary_actions": [
     {
       "name": "Tail Attack",
-      "text": "The deep hunter serpent uses its Tail Slap."
+      "text": "Die tiefe Jägerschlange benutzt ihren Tail Slap."
     },
     {
-      "name": "Coiling Maneuver (Costs 2 Actions)",
-      "text": "The deep hunter sea serpent\nattempts to grapple a Huge or smaller target. The target must make a DC\n23 Strength saving throw or be grappled and restrained. The sea serpent\ncan’t use its other legendary actions or its Tail Slap if it’s grappling a\ntarget. At the beginning of each of the brine serpent’s turns, the grappled\ntarget takes 30 (4d10 + 8) bludgeoning damage.",
+      "name": "Wickelmanöver (Kosten 2 Aktionen)",
+      "text": "Die Tiefenjäger-Seeschlange versucht, ein riesiges oder kleineres Ziel zu erwischen. Das Ziel muss einen SG-23-Stärkerettungswurf machen oder muss erwischt und zurückgehalten werden. Die Seeschlange kann ihre anderen legendären Aktionen oder ihren Schwanzschlag nicht anwenden, wenn sie ein Ziel ergreift. Am Anfang jeder Drehung der Soleschlange nimmt das erwischte Ziel 30 (4W10 + 8) Wuchtschaden.",
       "rolls": [
         {
           "kind": "save",
@@ -179,9 +179,10 @@
       ]
     },
     {
-      "name": "Unhinge Jaw (Costs 3 Actions)",
-      "text": "The deep hunter uses its bite attack\non all creatures of Large size or smaller in a 10-foot cube within 15 feet\nof the deep hunter. If the attack hits on any of the creatures, it can use its\nswallow ability."
+      "name": "Unhinge Jaw (Kosten 3 Aktionen)",
+      "text": "Der tiefe Jäger benutzt seinen Bissangriff auf alle Kreaturen von großer Größe oder kleiner in einem Würfel von 3 m innerhalb von 4,5 m vom tiefen Jäger. Wenn der Angriff auf eine der Kreaturen trifft, kann er seine Schwalbefähigkeit nutzen."
     }
   ],
-  "legendary_actions_intro": "The deep hunter sea serpent can take up to 3 legendary actions, choosing\nfrom the options below. Only one legendary action option can be used at\na time and only at the end of another creature’s turn. The serpent regains\nspent legendary actions at the start of its turn."
+  "legendary_actions_intro": "Die Tiefenjäger-Seeschlange kann bis zu 3 legendäre Aktionen ausführen, wobei aus den folgenden Optionen ausgewählt werden kann. Nur eine legendäre Aktionsoption kann gleichzeitig und nur am Ende des Zuges einer anderen Kreatur verwendet werden.",
+  "rules_language": "de"
 }

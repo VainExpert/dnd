@@ -1,12 +1,12 @@
 {
   "id": "furcht",
-  "name": "Fear",
+  "name": "Furcht",
   "level": 3,
-  "school": "Illusion",
-  "casting_time": "1 Action",
-  "range": "Self (30-foot Cone)",
-  "components": "V, S, M (a white feather)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Illusionsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Kegel von 9 m)",
+  "components": "V, G, M (weiße Feder)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the Frightened condition for the duration.\n\nA Frightened creature takes the Dash action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends its turn in a space where it doesn't have line of sight to you, the creature makes a Wisdom saving throw. On a successful save, the spell ends on that creature.",
+  "text": "Jedes Geschöpf in einem Kegel von 9 m muss auf einem Weisheits-Ersparnis-Wurf oder -Drop erfolgreich sein, was es hält und den Zustand Verängstigt für die Dauer haben.\n\nEine verängstigte Kreatur nimmt die Dash-Aktion und bewegt sich auf dem sichersten Weg von dir weg, es sei denn, sie kann sich nicht bewegen. Wenn die Kreatur ihre Wendung in einem Raum beendet, in dem sie keine Sichtlinie für dich hat, macht die Kreatur einen Weisheits-Ersparniswurf. Bei einer erfolgreichen Rettung endet der Zauber auf dieser Kreatur.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 271,
   "aliases": [
-    "Furcht"
+    "Furcht",
+    "Fear"
   ],
   "rolls": [
     {
@@ -38,7 +39,7 @@
       "kind": "condition",
       "condition": "frightened",
       "operation": "apply",
-      "text": "Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the Frightened condition for the duration.",
+      "text": "Jedes Geschöpf in einem Kegel von 9 m muss auf einem Weisheits-Ersparnis-Wurf oder -Drop erfolgreich sein, was es hält und den Zustand Verängstigt für die Dauer haben.",
       "inferred_from_text": true
     }
   ],
@@ -64,5 +65,9 @@
     "condition-frightened",
     "area",
     "area-cone"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Fear"
   ]
 }

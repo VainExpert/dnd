@@ -1,5 +1,5 @@
 {
-  "name": "Giant Ant",
+  "name": "Riesenameise",
   "size": "Large",
   "type": {
     "type": "beast",
@@ -38,20 +38,20 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The giant ant has advantage on Wisdom (Perception) checks that rely on smell."
+      "name": "Scharfer Geruchssinn",
+      "text": "Die Riesenameise hat einen Vorteil auf Weisheit (Wahrnehmung) Kontrollen, die auf Geruch angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The giant ant makes one bite attack and one sting attack."
+      "text": "Die Riesenameise macht einen Bissangriff und einen Stichangriff."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage and the target is grappled (escape DC 12). Until this grapple ends, the target is restrained and the giant ant can't bite a different target.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W8 + 2) Wuchtschaden und das Ziel wird mitgenommen (Flucht SG 12). Bis dieses Ende ist das Ziel zurückgehalten und die Riesenameise kann kein anderes Ziel beißen.",
       "rolls": [
         {
           "kind": "attack",
@@ -62,7 +62,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 12,
           "inferred_from_text": true
         }
@@ -78,9 +78,9 @@
       ]
     },
     {
-      "name": "Sting",
+      "name": "Stachel",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage plus 22 (4d10) poison damage, or half as much poison damage with a successful DC 12 Constitution saving throw.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W8 + 2) Stichschaden plus 22 (4W10) Giftschaden, oder halb so viel Giftschaden mit einem erfolgreichen SG-12-Verfassungsrettungswurf.",
       "rolls": [
         {
           "kind": "save",
@@ -115,6 +115,7 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "blindsight 60 ft., passive Perception 9"
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Blindsicht 18 m, passive Wahrnehmung 9",
+  "rules_language": "de"
 }

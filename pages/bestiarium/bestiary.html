@@ -77,7 +77,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, mod, fmtSigned, normalizeMonster, monsterSizeLabels, renderRichText, renderRollExpressionHtml, renderEntityArtwork, setupCatalog } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, loadIndex, loadMany, mod, fmtSigned, normalizeMonster, monsterSizeLabels, renderRichText, renderRollExpressionHtml, renderEntityArtwork, setupCatalog, formatDistanceInMetres, formatSpeedList, rulesSourceLabel } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -89,10 +89,10 @@
       if (!s) return "";
       if (typeof s === "string") return s;
       const parts = [];
-      if (s.blindsight != null) parts.push(`Blindsicht ${s.blindsight} ft.`);
-      if (s.darkvision != null) parts.push(`Dunkelsicht ${s.darkvision} ft.`);
-      if (s.tremorsense != null) parts.push(`Erschütterungssinn ${s.tremorsense} ft.`);
-      if (s.truesight != null) parts.push(`Wahrsicht ${s.truesight} ft.`);
+      if (s.blindsight != null) parts.push(`Blindsicht ${formatDistanceInMetres(s.blindsight)}`);
+      if (s.darkvision != null) parts.push(`Dunkelsicht ${formatDistanceInMetres(s.darkvision)}`);
+      if (s.tremorsense != null) parts.push(`Erschütterungssinn ${formatDistanceInMetres(s.tremorsense)}`);
+      if (s.truesight != null) parts.push(`Wahrer Blick ${formatDistanceInMetres(s.truesight)}`);
       if (s.passive_perception != null) parts.push(`Passive Wahrnehmung ${s.passive_perception}`);
       return parts.join(", ");
     }
@@ -118,24 +118,6 @@
       return String(x);
     }
 
-    function formatSpeed(speed){
-      if (!speed || typeof speed !== "object") return "—";
-      const order = ["walk", "fly", "swim", "climb", "burrow"];
-      const labels = {
-        walk: "Laufen",
-        fly: "Fliegen",
-        swim: "Schwimmen",
-        climb: "Klettern",
-        burrow: "Graben"
-      };
-      const parts = [];
-      for (const key of order){
-        if (speed[key] == null || speed[key] === "") continue;
-        parts.push(`${labels[key]} ${speed[key]} ft.`);
-      }
-      return parts.length ? parts.join(", ") : "—";
-    }
-
     function card(m){
       if (window.DND_PUBLICATION) {
         return `<div class="mini-card">${renderEntityArtwork(m, "monster")}<div class="mini-head">
@@ -146,7 +128,7 @@
       const ab = m.abilities || {};
       const cr = m.challenge?.cr ?? "—";
       const pb = m.challenge?.proficiency_bonus != null ? fmtSigned(m.challenge.proficiency_bonus) : "—";
-      const speed = formatSpeed(m.speed);
+      const speed = formatSpeedList(m.speed, "ft") || "—";
       const typeLine = `${monsterSizeLabels(m).join(" oder ") || "—"} ${m.type?.type ?? "—"}, ${m.alignment ?? "—"}`;
 
       const traits = (m.traits || []).slice(0, 2)
@@ -224,7 +206,7 @@
 
             ${legBox}
 
-            <div class="mini-footer muted">${m.source ? `Quelle: ${escapeHtml(typeof m.source === "string" ? m.source : "homebrew")}` : ""}</div>
+            <div class="mini-footer muted">${m.source ? `Quelle: ${escapeHtml(rulesSourceLabel(m.source))}` : ""}</div>
           </div>
           <a class="catalog-open" href="./monster.html?id=${encodeURIComponent(m.id || m.name || "")}">Alle Kreaturendetails <span aria-hidden="true">↗</span></a>
         </div>

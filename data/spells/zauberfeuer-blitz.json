@@ -1,25 +1,26 @@
 {
   "id": "zauberfeuer-blitz",
-  "name": "Spellfire Flare",
+  "name": "Zauberfeuer-Blitz",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You unleash a blast of brilliant fire. Make a ranged spell attack against a target within range; a target gains no benefit from Half Cover or Three-Quarters Cover for this attack roll. On a hit, the target takes 2d10 Radiant damage.\n\nUsing a Higher-Level Spell Slot. You create an additional blast for each spell slot level above 1. You can direct the blasts at the same target or at different ones. Make a separate attack roll for each blast.",
+  "text": "Du entfesselst eine Explosion von glänzendem Feuer. Führe einen Fernzauberangriff gegen ein Ziel in Reichweite aus; ein Ziel profitiert nicht von Halbdeckung oder Dreivierteldeckung für diesen Angriffswurf. Bei einem Treffer nimmt das Ziel 2W10 Glättungsschaden.\n\nVerwenden eines Zauberschlitzes mit höherer Stufe. Sie erzeugen einen zusätzlichen Schlag für jede Zauberschlitzstufe über 1. Sie können die Schläge auf dasselbe Ziel oder auf verschiedene richten. Machen Sie für jeden Schlag einen separaten Angriffswurf.",
   "source": "FRHoF",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-frhof.json",
   "source_page_number": 146,
   "aliases": [
-    "Zauberfeuer-Blitz"
+    "Zauberfeuer-Blitz",
+    "Spellfire Flare"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "type": "radiant",
       "dice": "2d10",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 2d10 Radiant damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 2W10 gleißenden Schaden.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. You create an additional blast for each spell slot level above 1. You can direct the blasts at the same target or at different ones. Make a separate attack roll for each blast.",
+      "text": "Verwenden eines Zauberschlitzes mit höherer Stufe. Sie erzeugen einen zusätzlichen Schlag für jede Zauberschlitzstufe über 1. Sie können die Schläge auf dasselbe Ziel oder auf verschiedene richten. Machen Sie für jeden Schlag einen separaten Angriffswurf.",
       "inferred_from_text": true
     }
   ],
@@ -65,5 +66,9 @@
     "damage",
     "damage-radiant",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Spellfire Flare"
   ]
 }

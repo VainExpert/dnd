@@ -1,12 +1,12 @@
 {
   "id": "gedankensplitter",
-  "name": "Mind Sliver",
+  "name": "Gedankensplitter",
   "level": 0,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "60 feet",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
   "components": "V",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You try to temporarily sliver the mind of one creature you can see within range. The target must succeed on an Intelligence saving throw or take 1d6 Psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "text": "Du versuchst, den Geist einer Kreatur, die du in Reichweite sehen kannst, vorübergehend zu teilen. Das Ziel muss bei einem Intelligenz-Sparwurf erfolgreich sein oder 1W6 psychischen Schaden nehmen und 1W4 vom nächsten Sparwurf abziehen, den es vor dem Ende deines nächsten Zuges macht.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 298,
   "aliases": [
-    "Gedankensplitter"
+    "Gedankensplitter",
+    "Mind Sliver"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "type": "psychic",
       "dice": "1d6",
       "timing": "failed-save",
-      "text": "The target must succeed on an Intelligence saving throw or take 1d6 Psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.",
+      "text": "Das Ziel muss bei einem Intelligenz-Sparwurf erfolgreich sein oder 1W6 psychischen Schaden nehmen und 1W4 vom nächsten Sparwurf abziehen, den es vor dem Ende Ihres nächsten Zuges macht.",
       "inferred_from_text": true
     }
   ],
@@ -59,7 +60,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -80,5 +81,9 @@
     "damage",
     "damage-psychic",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Mind Sliver"
   ]
 }

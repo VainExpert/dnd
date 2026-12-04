@@ -18,19 +18,19 @@ export function readAssetLabels(db, campaignId, mapIds, icons) {
 export function changeAssetLabels(db, campaign, body, mapIds, icons) {
   requireDm(campaign);
   const { kind, id, revision } = body;
-  requireValue((kind === "map" || kind === "icon") && typeof id === "string" && isRevision(revision), "Invalid asset or revision.");
-  requireValue((kind === "map" ? mapIds : icons).has(id), "Catalog entry not found.", 404);
+  requireValue((kind === "map" || kind === "icon") && typeof id === "string" && isRevision(revision), "Ungültiger Katalogeintrag oder Versionsstand.");
+  requireValue((kind === "map" ? mapIds : icons).has(id), "Katalogeintrag nicht gefunden.", 404);
   const labels = normalizeAssetLabels(body.title, body.tags);
-  requireValue(labels, "Use a title of 1–160 characters and up to 60 tags of 1–48 characters each.");
+  requireValue(labels, "Der Titel muss 1 bis 160 Zeichen lang sein. Verwende höchstens 60 Schlagwörter mit je 1 bis 48 Zeichen.");
   return transaction(db, () => {
     if (kind === "map") {
       requireValue(db.prepare("SELECT 1 FROM maps WHERE campaign_id = ? AND id = ?").get(campaign.id, id),
-        "Map not found in this campaign.", 404);
+        "Karte in dieser Kampagne nicht gefunden.", 404);
     }
     const previous = db.prepare(`
       SELECT revision FROM campaign_asset_labels WHERE campaign_id = ? AND kind = ? AND asset_id = ?
     `).get(campaign.id, kind, id);
-    requireValue((previous?.revision ?? 0) === revision, "Catalog labels changed. Reload before saving.", 409);
+    requireValue((previous?.revision ?? 0) === revision, "Die Katalogbeschriftungen wurden geändert. Lade die Seite vor dem Speichern neu.", 409);
     const next = revision + 1;
     db.prepare(`
       INSERT INTO campaign_asset_labels (campaign_id, kind, asset_id, title, tags, revision) VALUES (?, ?, ?, ?, ?, ?)

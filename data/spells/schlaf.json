@@ -1,12 +1,12 @@
 {
   "id": "schlaf",
-  "name": "Sleep",
+  "name": "Schlaf",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a pinch of sand or rose petals)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (eine Prise Sand oder Rosenblätter)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the Incapacitated condition until the end of its next turn, at which point it must repeat the save. If the target fails the second save, the target has the Unconscious condition for the duration. The spell ends on a target if it takes damage or someone within 5 feet of it takes an action to shake it out of the spell's effect.\n\nCreatures that don't sleep, such as elves, or that have Immunity to the Exhaustion condition automatically succeed on saves against this spell.",
+  "text": "Jedes Geschöpf deiner Wahl in einer 1,5-m-Radius-Sphäre, die auf einen Punkt in Reichweite zentriert ist, muss bis zum Ende seiner nächsten Runde erfolgreich sein oder den Zustand Kampfunfähig haben, an dem es das Save wiederholen muss. Wenn das Ziel beim zweiten Save fehlschlägt, hat das Ziel den Zustand Bewusstlos für die Dauer. Der Zauber endet auf einem Ziel, wenn es Schaden nimmt oder jemand innerhalb von 1,5 m davon eine Aktion unternimmt, um es aus der Wirkung des Zaubers zu schütteln.\n\nKreaturen, die nicht schlafen, wie Elfen, oder die Immunität haben, um den Zustand Erschöpfung automatisch erfolgreich auf Saves gegen diesen Zauber.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 317,
   "aliases": [
-    "Schlaf"
+    "Schlaf",
+    "Sleep"
   ],
   "rolls": [
     {
@@ -37,21 +38,21 @@
       "kind": "condition",
       "condition": "incapacitated",
       "operation": "apply",
-      "text": "Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the Incapacitated condition until the end of its next turn, at which point it must repeat the save.",
+      "text": "Jedes Geschöpf deiner Wahl in einer 1,5-m-Radius-Sphäre, die auf einen Punkt in Reichweite zentriert ist, muss bis zum Ende seiner nächsten Runde mit einem Weisheits-Rettungswurf erfolgreich sein oder den Zustand Kampfunfähig haben, an dem es das Save wiederholen muss.",
       "inferred_from_text": true
     },
     {
       "kind": "condition",
       "condition": "unconscious",
       "operation": "apply",
-      "text": "If the target fails the second save, the target has the Unconscious condition for the duration.",
+      "text": "Wenn das Ziel beim zweiten Save fehlschlägt, hat das Ziel den Zustand Bewusstlos für die Dauer.",
       "inferred_from_text": true
     },
     {
       "kind": "condition",
       "condition": "exhaustion",
       "operation": "immunity",
-      "text": "Creatures that don't sleep, such as elves, or that have Immunity to the Exhaustion condition automatically succeed on saves against this spell.",
+      "text": "Kreaturen, die nicht schlafen, wie Elfen, oder die Immunität haben, um den Zustand Erschöpfung automatisch erfolgreich auf Saves gegen diesen Zauber.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "condition-exhaustion",
     "area",
     "area-sphere"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Sleep"
   ]
 }

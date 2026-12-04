@@ -56,19 +56,19 @@ function advanceTurn(state) {
 }
 
 function addCombatant(db, campaignId, state, body) {
-  requireValue(state.combatants.length < 60 && isInteger(body.initiative, -100, 100), "Invalid initiative or roster is full.");
+  requireValue(state.combatants.length < 60 && isInteger(body.initiative, -100, 100), "Die Initiative ist ungültig oder die Teilnehmerliste ist voll.");
   let name;
   let characterId = null;
   let hp = 0;
   if (body.characterId) {
-    requireValue(typeof body.characterId === "string", "Invalid character.");
+    requireValue(typeof body.characterId === "string", "Ungültiger Charakter.");
     const character = db.prepare("SELECT id, name FROM characters WHERE campaign_id = ? AND id = ?").get(campaignId, body.characterId);
-    requireValue(character && !state.combatants.some(actor => actor.characterId === character.id), "Character is unavailable or already in combat.");
+    requireValue(character && !state.combatants.some(actor => actor.characterId === character.id), "Der Charakter ist nicht verfügbar oder nimmt bereits am Kampf teil.");
     characterId = character.id;
     name = character.name;
   } else {
-    name = textValue(body.name, "Combatant name", 100);
-    requireValue(isHp(body.hp), "Invalid HP.");
+    name = textValue(body.name, "Der Name des Kampfteilnehmers", 100);
+    requireValue(isHp(body.hp), "Ungültige Trefferpunkte.");
     hp = body.hp;
   }
   state.combatants.push({
@@ -79,24 +79,24 @@ function addCombatant(db, campaignId, state, body) {
 
 function changeCombatant(db, campaignId, state, body, root) {
   const actor = state.combatants.find(row => row.id === body.id);
-  requireValue(actor, "Combatant not found.", 404);
+  requireValue(actor, "Kampfteilnehmer nicht gefunden.", 404);
   switch (body.action) {
     case "remove":
-      requireValue(!state.active || state.turnId !== actor.id, "Advance the turn or end combat before removing this combatant.", 422);
+      requireValue(!state.active || state.turnId !== actor.id, "Wechsle zum nächsten Zug oder beende den Kampf, bevor du den Teilnehmer entfernst.", 422);
       state.combatants = state.combatants.filter(row => row !== actor);
       return;
     case "initiative":
-      requireValue(isInteger(body.initiative, -100, 100), "Invalid initiative.");
+      requireValue(isInteger(body.initiative, -100, 100), "Ungültige Initiative.");
       actor.initiative = body.initiative;
       return;
     case "roll-initiative": {
       const bonus = body.bonus ?? (actor.characterId ? initiativeForCharacter(db, campaignId, actor.characterId, root) : null);
-      requireValue(isInteger(bonus, -50, 50), "No automatic initiative bonus is available. Enter it manually.", 422);
+      requireValue(isInteger(bonus, -50, 50), "Für diesen Teilnehmer ist kein Initiativebonus hinterlegt. Gib ihn von Hand ein.", 422);
       actor.initiative = randomInt(1, 21) + bonus;
       return;
     }
     case "visibility":
-      requireValue(typeof body.visible === "boolean", "Invalid combatant visibility.");
+      requireValue(typeof body.visible === "boolean", "Ungültige Sichtbarkeit des Kampfteilnehmers.");
       actor.visible = body.visible;
       return;
     case "damage":
@@ -104,17 +104,17 @@ function changeCombatant(db, campaignId, state, body, root) {
       let hp = body.hp;
       let temp_hp = body.temp_hp;
       if (body.action === "damage") {
-        requireValue(isInteger(body.amount, 1, 9999), "Invalid damage amount.");
+        requireValue(isInteger(body.amount, 1, 9999), "Ungültiger Schadenswert.");
         const current = actor.characterId ? db.prepare("SELECT hp, temp_hp FROM characters WHERE campaign_id = ? AND id = ?")
           .get(campaignId, actor.characterId) : actor;
         hp = Math.max(0, current.hp - Math.max(0, body.amount - current.temp_hp));
         temp_hp = Math.max(0, current.temp_hp - body.amount);
       }
-      requireValue(isHp(hp) && isHp(temp_hp), "Invalid HP.");
+      requireValue(isHp(hp) && isHp(temp_hp), "Ungültige Trefferpunkte.");
       if (actor.characterId) {
-        requireValue(Number.isSafeInteger(body.hpRevision) && body.hpRevision >= 0, "Invalid character revision.");
+        requireValue(Number.isSafeInteger(body.hpRevision) && body.hpRevision >= 0, "Ungültiger Versionsstand des Charakters.");
         const updated = updateCharacter(db, campaignId, actor.characterId, { hp, temp_hp, revision: body.hpRevision });
-        requireValue(updated, "Character HP changed. Reload before saving.", 409);
+        requireValue(updated, "Die Trefferpunkte des Charakters wurden geändert. Lade die Seite vor dem Speichern neu.", 409);
       } else {
         actor.hp = hp;
         actor.temp_hp = temp_hp;
@@ -123,9 +123,9 @@ function changeCombatant(db, campaignId, state, body, root) {
     }
     case "effect": {
       const { unit, remaining, concentration } = body;
-      requireValue(["manual", "turn", "round"].includes(unit) && actor.effects.length < 32, "Invalid effect or too many effects.");
-      requireValue(unit === "manual" || isInteger(remaining, 1, 100), "Invalid effect duration.");
-      const label = textValue(body.label, "Effect", 100);
+      requireValue(["manual", "turn", "round"].includes(unit) && actor.effects.length < 32, "Der Effekt ist ungültig oder die Höchstzahl der Effekte ist erreicht.");
+      requireValue(unit === "manual" || isInteger(remaining, 1, 100), "Ungültige Effektdauer.");
+      const label = textValue(body.label, "Die Effektbezeichnung", 100);
       if (concentration === true) actor.effects = actor.effects.filter(effect => !effect.concentration);
       actor.effects.push({ id: randomUUID(), label, unit, remaining: unit === "manual" ? null : remaining, concentration: concentration === true });
       return;
@@ -134,7 +134,7 @@ function changeCombatant(db, campaignId, state, body, root) {
       actor.effects = actor.effects.filter(effect => effect.id !== body.effectId);
       return;
     default:
-      requireValue(false, "Unknown encounter action.");
+      requireValue(false, "Unbekannte Begegnungsaktion.");
   }
 }
 
@@ -142,22 +142,22 @@ export function changeEncounter(db, campaign, username, body, root) {
   requireDm(campaign);
   return transaction(db, () => {
     const { revision, ...state } = encounterState(db, campaign.id);
-    requireValue(body.revision === revision, "Encounter changed. Reload before saving.", 409);
+    requireValue(body.revision === revision, "Die Begegnung wurde geändert. Lade die Seite vor dem Speichern neu.", 409);
     switch (body.action) {
       case "setup":
-        state.name = textValue(body.name, "Encounter name", 120);
+        state.name = textValue(body.name, "Der Name der Begegnung", 120);
         requireValue(typeof body.mapId === "string" && (!body.mapId || db.prepare("SELECT 1 FROM maps WHERE campaign_id = ? AND id = ?")
-          .get(campaign.id, body.mapId)), "Invalid campaign map.");
+          .get(campaign.id, body.mapId)), "Ungültige Kampagnenkarte.");
         state.mapId = body.mapId;
         break;
       case "start":
-        requireValue(!state.active && state.name && state.combatants.length, "Name the encounter and add a combatant first.", 422);
+        requireValue(!state.active && state.name && state.combatants.length, "Gib der Begegnung einen Namen und füge einen Kampfteilnehmer hinzu.", 422);
         state.active = true;
         state.round = 1;
         state.turnId = sortedCombatants(state.combatants)[0].id;
         break;
       case "next":
-        requireValue(state.active, "Start combat first.", 422);
+        requireValue(state.active, "Starte zuerst den Kampf.", 422);
         advanceTurn(state);
         break;
       case "finish":
@@ -165,7 +165,7 @@ export function changeEncounter(db, campaign, username, body, root) {
         state.turnId = null;
         break;
       case "reset":
-        requireValue(!state.active, "End combat before clearing the roster.", 422);
+        requireValue(!state.active, "Beende den Kampf, bevor du die Teilnehmerliste leerst.", 422);
         Object.assign(state, { combatants: [], round: 0, turnId: null, name: "", mapId: "" });
         break;
       case "add":

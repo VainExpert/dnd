@@ -82,6 +82,8 @@ for (const [directory, category] of Object.entries({
     const target = sourceFile(projectRoot, `${directory}/${file}`);
     const original = fs.readFileSync(target, "utf8");
     const record = JSON.parse(original);
+    // Translated catalog records carry their verified mechanics from the source record.
+    if (record.rules_language === "de") continue;
     const before = JSON.stringify(record);
     if (category === "item" && !privateRecord(record) && safeText(record.text)) fixCatalogText(record);
     if (category === "creature") annotateCreature(record);

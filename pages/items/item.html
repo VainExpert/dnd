@@ -22,7 +22,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeItem, buildLookupIndex, renderRichText, renderEntityArtwork, renderRecordFields, renderCompleteRecord, itemKindLabel, renderRuleRolls } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeItem, buildLookupIndex, renderRichText, renderEntityArtwork, renderRecordFields, renderCompleteRecord, itemKindLabel, renderRuleRolls, rulesSourceLabel } from "../../lib.js?v=codex-20261008";
     import { campaignCatalogRecord, campaignError, catalogEditorUrl } from "../../campaign-client.js";
 
     const view = document.getElementById("view");
@@ -110,7 +110,7 @@
           ${item.price ? `<div><b>Preis:</b> ${escapeHtml(item.price)}</div>` : ""}
           ${weight ? `<div><b>Gewicht:</b> ${weight}</div>` : ""}
           ${vendors ? `<div><b>Händler:</b> ${vendors}</div>` : ""}
-          ${item.source ? `<div><b>Quelle:</b> ${escapeHtml(item.source)}</div>` : ""}
+          ${item.source ? `<div><b>Quelle:</b> ${escapeHtml(rulesSourceLabel(item.source))}</div>` : ""}
           ${item.equip_slot ? `<div><b>Ausrüstung:</b> ${escapeHtml({ armor: "Rüstung", shield: "Schild", hand: item.hands_required === 2 ? "Beide Hände" : "Hand", ring: "Finger", head: "Kopf", eyes: "Augen", neck: "Hals", chest: "Brust", cloak: "Umhang", wrists: "Handgelenke", hands: "Hände", feet: "Füße", waist: "Taille", back: "Rücken", body: "Kleidung" }[item.equip_slot] || item.equip_slot)}</div>` : ""}
           ${checks ? `<div>${checks}</div>` : ""}
         </div>

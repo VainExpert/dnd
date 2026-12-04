@@ -1,12 +1,12 @@
 {
   "id": "gedanken-wahrnehmen",
-  "name": "Detect Thoughts",
+  "name": "Gedanken wahrnehmen",
   "level": 2,
-  "school": "Divination",
-  "casting_time": "1 Action",
-  "range": "Self",
-  "components": "V, S, M (1 Copper Piece)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Erkenntnismagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst",
+  "components": "V, G, M (1 Kupferstück)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You activate one of the effects below. Until the spell ends, you can activate either effect as a Magic action on your later turns.\n\nSense Thoughts. You sense the presence of thoughts within 30 feet of yourself that belong to creatures that know languages or are telepathic. You don't read the thoughts, but you know that a thinking creature is present.\n\nThe spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.\n\nRead Thoughts. Target one creature you can see within 30 feet of yourself or one creature within 30 feet of yourself that you detected with the Sense Thoughts option. You learn what is most on the target's mind right now. If the target doesn't know any languages and isn't telepathic, you learn nothing.\n\nAs a Magic action on your next turn, you can try to probe deeper into the target's mind. If you probe deeper, the target makes a Wisdom saving throw. On a failed save, you discern the target's reasoning, emotions, and something that looms large in its mind (such as a worry, love, or hate). On a successful save, the spell ends. Either way, the target knows that you are probing into its mind, and until you shift your attention away from the target's mind, the target can take an action on its turn to make an Intelligence (Arcana) check against your spell save DC, ending the spell on a success.",
+  "text": "Du aktivierst einen der nachstehenden Effekte. Bis der Zauber endet, kannst du jeweils einen der Effekte als magische Aktion in deinen folgenden Zügen aktivieren. Gedanken spüren: Du spürst Gedanken von Kreaturen im Abstand von bis zu neun Metern von dir, die Sprachen oder Telepathie beherrschen. Du kannst die Gedanken zwar nicht lesen, weißt aber, dass eine denkende Kreatur anwesend ist. Der Zauber wird von 30 Zentimetern Stein, Erde oder Holz sowie von 2,5 Zentimetern Metall oder einer dünnen Bleischicht blockiert. Gedanken lesen: Ziele auf eine Kreatur im Abstand von bis zu neun Metern von dir, die du sehen kannst oder mit der Option Gedanken spüren entdeckt hast. Du erfährst, was die Kreatur im",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 262,
   "aliases": [
-    "Gedanken wahrnehmen"
+    "Gedanken wahrnehmen",
+    "Detect Thoughts"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
   "effects": [
     {
       "kind": "detection",
-      "text": "You sense the presence of thoughts within 30 feet of yourself that belong to creatures that know languages or are telepathic.",
+      "text": "Du spürst die Anwesenheit von Gedanken innerhalb von 9 m von dir selbst, die zu Kreaturen gehören, die Sprachen kennen oder telepathisch sind.",
       "inferred_from_text": true
     }
   ],
@@ -55,5 +56,9 @@
     "saving-throw",
     "save-wis",
     "detection"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Detect Thoughts"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Dragon Knight",
+  "name": "Drachenritter",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,9 +34,9 @@
     "Perception": 4
   },
   "languages": [
-    "Common",
-    "Draconic",
-    "and the languages of the race of the knight"
+    "Gemeinsprache",
+    "Drakonisch",
+    "und die Sprachen der Rasse des Ritters"
   ],
   "challenge": {
     "cr": "6",
@@ -45,24 +45,24 @@
   },
   "traits": [
     {
-      "name": "Draconic Worship",
-      "text": "The dragon knight worships a\nmetallic or chromatic dragon and uses abilities that\ncorrespond to the dragon’s breath weapon damage.\nThe knight also has resistance to that type of damage.\nThis worship is made obvious in the knight’s armor and\nweaponry."
+      "name": "Drakonie-Verehrung",
+      "text": "Der Drachenritter verehrt einen metallischen oder chromatischen Drachen und benutzt Fähigkeiten, die dem Schaden der Drachenatmwaffe entsprechen. Der Ritter hat auch Widerstand gegen diese Art von Schaden. Diese Anbetung wird in der Rüstung und den Waffen des Ritters deutlich."
     },
     {
-      "name": "Draconic Insight",
-      "text": "The knight automatically succeeds on\nsaving throws against breath weapons."
+      "name": "Drakonic Insight",
+      "text": "Dem Ritter gelingt es automatisch, Würfe gegen Atemwaffen zu retten."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The knight makes three attacks: two with\nits longsword and one with its shield slam."
+      "text": "Der Ritter macht drei Angriffe: zwei mit seinem Langschwert und einer mit seinem Schild-Slam."
     },
     {
-      "name": "Longsword",
+      "name": "Langschwert",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5ft.,\none target. Hit: 8 (1d8 + 4) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 1,5 m, ein Ziel. Treffer: 8 (1W8 + 4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -83,9 +83,9 @@
       ]
     },
     {
-      "name": "Shield Slam",
+      "name": "Schildknall",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5ft.,\none target. Hit: 6 (1d4 + 4) bludgeoning damage and\nthe target must succeed on a DC 14 Strength saving\nthrow or be pushed 5ft.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W4 + 4) Wuchtschaden und das Ziel muss auf einem SG-14-Stärkerettungswurf erfolgreich sein oder 1,5 m geschoben werden.",
       "rolls": [
         {
           "kind": "attack",
@@ -106,9 +106,9 @@
       ]
     },
     {
-      "name": "Shield Flare (Recharge 5-6)",
+      "name": "Shield Flare (Aufladung 5-6)",
       "type": "special",
-      "text": "The knight holds up its\nshield and channels magical energy through it to\nrelease a burst of power in a 15 foot cone. Each enemy\nin that area must make a DC 14 Dexterity saving throw,\ntaking 27 (6d8) damage (corresponding to the type of\ndragon the knight worships).",
+      "text": "Der Ritter hält seinen Schild hoch und kanalisiert magische Energie durch ihn, um einen Machtstoß in einem Kegel von 4,5 m freizusetzen. Jeder Feind in diesem Bereich muss einen SG-14-Geschicklichkeitsrettungswurf machen, der 27 (6W8) Schaden nimmt (entspricht dem Drachentyp, den die Ritter verehren).",
       "rolls": [
         {
           "kind": "save",
@@ -127,16 +127,17 @@
       ]
     },
     {
-      "name": "Dragon’s Fury (1/Day)",
+      "name": "Dragon’s Fury (1 Pro Tag)",
       "type": "special",
-      "text": "The knight makes four longsword\nattacks this turn and the attacks are considered\nmagical."
+      "text": "Der Ritter macht vier Langschwert-Angriffe in dieser Runde und die Angriffe gelten als magisch."
     }
   ],
   "source": "creature",
   "ac_note": "splint mail, shield",
   "saving_throws": "Str +7, Con +6",
-  "senses": "passive Perception 14",
+  "senses": "passive Wahrnehmung 14",
   "damage_resistances": [
-    "see <i>Draconic Worship</i> below"
-  ]
+    "sehen <i>Drakonie-Verehrung</i> unten"
+  ],
+  "rules_language": "de"
 }

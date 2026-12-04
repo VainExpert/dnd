@@ -34,8 +34,8 @@
     "Persuasion": 5
   },
   "languages": [
-    "Common",
-    "Draconic"
+    "Gemeinsprache",
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "1/2",
@@ -44,13 +44,13 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The drake's innate casting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>friends, vicious mockery</i>\n\n* 5/day each: <i>calm emotions, dissonant whispers, ray of sickness, hideous laughter</i>\n\n* 3/day each: <i>confusion, invisibility</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die angeborene Fähigkeit des Drakes ist Charisma (Zauberrettungswurf SG 13, +5, um mit Zauberattacken zu treffen) und kann von Natur aus die folgenden Zauber wirken, ohne dass es materielle Komponenten gibt:\n\n* Nach Belieben: <i>Freunde, bösartiger Spott</i>\n\n* jeweils 5 pro Tag: <i>ruhige Emotionen, dissonantes Flüstern, Krankheitsstrahl, abscheuliches Lachen</i>\n\n* jeweils 3/Tag: <i>Verwirrung, Unsichtbarkeit</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -62,15 +62,15 @@
       ]
     },
     {
-      "name": "Forgetful Spellcasting",
-      "text": "When a creature fails an Intelligence, Wisdom, or Charisma saving throw against a spell cast by an alehouse drake, the creature immediately forgets the source of the spellcasting."
+      "name": "Vergessliche Spellcasting",
+      "text": "Wenn eine Kreatur einen Intelligenz-, Weisheits- oder Charisma-Sparwurf gegen einen Zauber eines Alehouse-Drakes ausfällt, vergisst die Kreatur sofort die Quelle des Zauberspruchs."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W6 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -91,9 +91,9 @@
       ]
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 8 (2W4 + 3) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -114,9 +114,9 @@
       ]
     },
     {
-      "name": "Breath Weapon (Recharge 5-6)",
+      "name": "Atemwaffe (Aufladung 5-6)",
       "type": "special",
-      "text": "An alehouse drake can burp a cloud of intoxicating gas in a 15-foot cone. A creature caught in the cloud becomes poisoned for 1 minute and must make a successful DC 14 Constitution saving throw or become stunned for 1d6 rounds.",
+      "text": "Ein Alehouse-Drake kann eine Wolke aus berauschendem Gas in einem Kegel von 4,5 m rülpsen. Eine in der Wolke gefangene Kreatur wird für 1 Minute vergiftet und muss einen erfolgreichen SG-14-Konstitutionsrettungswurf machen oder für 1 W6 Runden betäubt werden.",
       "rolls": [
         {
           "kind": "save",
@@ -127,9 +127,9 @@
       ]
     },
     {
-      "name": "Discombobulating Touch",
+      "name": "Disombobierende Berührung",
       "type": "special",
-      "text": "An alehouse drake can make a touch attack that grants its target +3 to Dexterity-based skill checks and melee attacks but also induces confusion as per the spell. This effect lasts for 1d4 rounds. A successful DC 13 Charisma saving throw negates this effect.",
+      "text": "Ein Alehouse-Drake kann einen Touch-Angriff ausführen, der sein Ziel +3 für Geschicklichkeitsüberprüfungen und Nahkampfangriffe gewährt, aber auch Verwirrung gemäß dem Zauber induziert. Dieser Effekt dauert 1 W4-Runden. Ein erfolgreicher SG-13-Charismarettungswurf negiert diesen Effekt.",
       "rolls": [
         {
           "kind": "save",
@@ -142,12 +142,13 @@
   ],
   "source": "creature",
   "saving_throws": "Dex +5",
-  "senses": "darkvision 60 ft., passive Perception 11",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 11",
   "condition_immunities": [
-    "paralyzed, unconscious"
+    "Gelähmt, bewusstlos"
   ],
   "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/alehouse-drake",
   "aliases": [
     "Drake's Bierstube"
-  ]
+  ],
+  "rules_language": "de"
 }

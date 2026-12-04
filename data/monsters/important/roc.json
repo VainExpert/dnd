@@ -1,5 +1,5 @@
 {
-  "name": "Roc",
+  "name": "Roch",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -40,7 +40,7 @@
     "Perception": 8
   },
   "languages": [],
-  "senses": "Passive Perception 18",
+  "senses": "Passive Wahrnehmung 18",
   "challenge": {
     "cr": "11",
     "xp": 7200,
@@ -49,12 +49,12 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The roc makes two Beak attacks. It can replace one attack with a Talons attack."
+      "name": "Mehrfachangriff",
+      "text": "Der Roc macht zwei Beak-Angriffe. Er kann einen Angriff durch einen Talons-Angriff ersetzen."
     },
     {
-      "name": "Beak",
-      "text": "Melee Attack Roll: +13, reach 10 ft. Hit: 28 (3d12 + 9) Piercing damage.",
+      "name": "Schnabel",
+      "text": "Nahkampfangriffswurf: +13, Reichweite 3 m. Treffer: 28 (3W12 + 9) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -75,8 +75,8 @@
       ]
     },
     {
-      "name": "Talons",
-      "text": "Melee Attack Roll: +13, reach 5 ft. Hit: 23 (4d6 + 9) Slashing damage. If the target is a Huge or smaller creature, it has the Grappled condition (escape DC 19) from both talons, and it has the Restrained condition until the grapple ends.",
+      "name": "Täler",
+      "text": "Nahkampfangriffswurf: +13, Reichweite 1,5 m. Treffer: 23 (4W6 + 9) Hiebschaden. Wenn das Ziel eine riesige oder kleinere Kreatur ist, hat es den Zustand Gepackt (Flucht SG 19) aus beiden Krallen und es hat den Zustand Festgesetzt, bis der Greifer endet.",
       "rolls": [
         {
           "kind": "attack",
@@ -87,7 +87,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 19,
           "inferred_from_text": true
         }
@@ -109,18 +109,19 @@
   },
   "bonus_actions": [
     {
-      "name": "Swoop (Recharge 5–6)",
-      "text": "If the roc has a creature Grappled, the roc flies up to half its Fly Speed without provoking Opportunity Attacks and drops that creature."
+      "name": "Swoop (Aufladung 5–6)",
+      "text": "Wenn der Roc eine Kreatur erfasst hat, fliegt der Roc bis zur Hälfte seiner Fluggeschwindigkeit, ohne Gelegenheitsangriffe zu provozieren, und lässt diese Kreatur fallen."
     }
   ],
   "habitat": [
-    "Arctic",
-    "Coastal",
-    "Desert",
-    "Hill",
-    "Mountain"
+    "Arktis",
+    "Küste",
+    "Wüste",
+    "Hügelland",
+    "Gebirge"
   ],
   "treasure": [
-    "Any"
-  ]
+    "Beliebig"
+  ],
+  "rules_language": "de"
 }

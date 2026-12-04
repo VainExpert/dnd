@@ -1,5 +1,5 @@
 {
-  "name": "Wind Goblin",
+  "name": "Wind Gon",
   "size": "Small",
   "type": {
     "type": "humanoid",
@@ -33,9 +33,9 @@
     "Investigation": 7
   },
   "languages": [
-    "Common",
-    "Goblin",
-    "Sylvan"
+    "Gemeinsprache",
+    "Goblinisch",
+    "Sylvanisch"
   ],
   "challenge": {
     "cr": "4",
@@ -44,13 +44,13 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The wind goblin’s spellcasting ability is\nIntelligence (spell save DC 15, +7 to hit with spell attacks). The wind\ngoblin can innately cast the following spells, requiring no material\ncomponents:\n\n* At will: <i>dancing lights, mage hand, prestidigitation, shocking grasp</i>\n\n* 3/day each: <i>detect magic, eldritch blast, faerie fire, gust of wind, identify</i>\n\n* 1/day: <i>wind wall, call lightning</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Zauberei des Windkobolds ist Intelligenz (Zauberrettungswurf SG 15, +7, um mit Zauberangriffen zu treffen). Der Windkoblin kann von Natur aus die folgenden Zauber wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Nach Belieben: <i>Tanzlichter, Magierhand, Prestidigitation, schockierender Griff</i>\n\n* jeweils 3/Tag: <i>Erkennen Sie Magie, Ellenbogen, Feenfeuer, Windböen, identifizieren</i>\n\n* 1/Tag: <i>Windwand, Blitzruf</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -62,13 +62,13 @@
       ]
     },
     {
-      "name": "Scientific Spellcasting",
-      "text": "Wind goblins have a strange relationship\nwith science and are able to use what they sincerely believe is scientific\ninvention to mimic the abilities of spellcasters. They also describe arcane\nconcepts in science-like jargon.\n\nThe following is a typical allocation of “scientific”, gadget-based spells\nthat a wind goblin might be able to cast, but specific spells vary from\ngoblin to goblin. Wind goblin “science” magic never requires a verbal\nor material component. Instead, all spells require a gadget focus and the\nsomatic component of turning the cranks and working the levers (etc.) on\nsaid focus. The process is usually loud and often smelly or smoky, with\nsuperfluous electrical arcing.\n\nThe wind goblin is a 4th level spellcaster. Its spellcasting ability is\nIntelligence (spell save DC 15, +7 to hit with spell attacks). It can cast the\nfollowing spells, requiring only somatic components:\n\n* Cantrips (at will): <i>fire bolt, light, mending, message, minor illusion</i>\n\n* 1st level (4/day\\*): <i>expeditious retreat, fog cloud, thunderwave</i>\n\n* 2nd level (3/day\\*): <i>hold person, knock</i>\n\n\\* The uses per day represent fuel-related limitations.",
+      "name": "Wissenschaftliche Spellcasting",
+      "text": "Windkobolde haben eine seltsame Beziehung zur Wissenschaft und können wissenschaftliche Erfindungen nutzen, um die Fähigkeiten von Zauberern nachzuahmen. Sie beschreiben auch arkane Konzepte in wissenschaftsähnlichem Jargon.\n\nDas Folgende ist eine typische Zuordnung von \"wissenschaftlichen\", Gadget-basierten Zaubern, die ein Windkoblin möglicherweise wirken kann, aber bestimmte Zauber variieren von Kobold zu Kobold. Windkoblin-Magie \"Wissenschaft\" erfordert niemals eine verbale oder materielle Komponente. Stattdessen erfordern alle Zauber einen Gadget-Fokus und die somatische Komponente des Drehens der Kurbeln und des Betätigens der Hebel usw. auf diesen Fokus. Der Prozess ist normalerweise laut und oft stinkend oder rauchig, mit überflüssigem elektrischen Lichtbogen.\n\nDer Wind-Kobold ist ein Zauberer der 4. Stufe. Seine Zaubereifähigkeit ist Intelligenz (Zauberrettungswurf SG 15, +7, um mit Zauberangriffen zu treffen). Er kann die folgenden Zauber wirken, wobei nur somatische Komponenten erforderlich sind:\n\n* Cantrips (nach Belieben): <i>Feuerbolzen, Licht, Ausbesserung, Nachricht, kleine Illusion</i>\n\n* 1. Ebene (4/Tag \\*): <i>Schneller Rückzug, Nebelwolke, Gewitterwelle</i>\n\n* 2. Ebene (3/Tag \\*): <i>Halten Sie die Person, Klopfen</i>\n\n\\* Die Verwendungen pro Tag stellen kraftstoffbedingte Einschränkungen dar.",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -82,9 +82,9 @@
   ],
   "actions": [
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or 20/60\nft., one target. Hit: 6 (1d4 + 4) piercing damage.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m oder 6/18 m, ein Ziel; Treffer: 6 (1W4 + 4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -105,9 +105,9 @@
       ]
     },
     {
-      "name": "Hand Crossbow",
+      "name": "Handarmbrust",
       "type": "special",
-      "text": "Ranged Weapon Attack: +6 to\nhit, range 30/120 ft., one target. Hit: 7 (1d6 + 4)\npiercing damage.",
+      "text": "Fernkampfwaffenangriff: +6, Reichweite 9/36 m, ein Ziel. Treffer: 7 (1W6 + 4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -130,14 +130,15 @@
   ],
   "source": "creature",
   "saving_throws": "Int +7, Wis +3",
-  "senses": "darkvision 120 ft., passive Perception 11",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 11",
   "damage_immunities": [
-    "lightning"
+    "Blitz"
   ],
   "damage_resistances": [
-    "poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+    "Gift; Prügeln, Stich und Zerkleinern von nicht-magischen Waffen"
   ],
   "damage_vulnerabilities": [
-    "acid"
-  ]
+    "Säure"
+  ],
+  "rules_language": "de"
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Spider Thief",
+  "name": "Spinnendieb",
   "size": "Small",
   "type": {
     "type": "construct",
@@ -32,7 +32,7 @@
     "Stealth": 3
   },
   "languages": [
-    "understands Common but can't speak"
+    "versteht Common, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "2",
@@ -41,28 +41,28 @@
   },
   "traits": [
     {
-      "name": "Immutable Form",
-      "text": "The spider thief is immune to any spell or effect that would alter its form."
+      "name": "Unveränderliche Form",
+      "text": "Der Spinnendieb ist immun gegen jeden Zauber oder Effekt, der seine Form verändern würde."
     },
     {
-      "name": "Magic Resistance",
-      "text": "The spider thief has advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Spinnendieb hat den Vorteil, Würfe gegen Zauber und andere magische Effekte zu retten."
     },
     {
-      "name": "Wire-Assisted Jump",
-      "text": "If its razor line attack is available, a spider thief can use its movement to leap 20 feet in any direction by launching the wire like a spider's web so that it spears or snags an object, then immediately reeling it back in. It can carry up to 25 lb. of additional weight while moving this way. Moving this way doesn't expend its razor line attack."
+      "name": "Drahtunterstützter Sprung",
+      "text": "Wenn der Angriff mit der Rasierlinie verfügbar ist, kann ein Spinnendieb seine Bewegung nutzen, um 6 m in jede Richtung zu springen, indem er den Draht wie ein Spinnennetz startet, so dass er ein Objekt speert oder fängt, und es dann sofort wieder aufrollt. Er kann bis zu 25 Pfund zusätzliches Gewicht tragen, während er sich auf diese Weise bewegt."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The spider thief makes two sickle claw attacks."
+      "text": "Der Spinnendieb macht zwei Sichelkrallenangriffe."
     },
     {
-      "name": "Sickle Claw",
+      "name": "Sickle-Claue",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 10 (2d8 + 1) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +3, Reichweite 1,5 m, ein Ziel. Treffer: 10 (2W8 + 1) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -83,9 +83,9 @@
       ]
     },
     {
-      "name": "Razor Line (Recharge 5-6)",
+      "name": "Razor Line (Aufladung 5-6)",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 15 ft., one target. Hit: 3 (1d4 + 1) slashing damage, and the target is grappled (escape DC 10). Instead of moving, the spider thief can retract the razor line and pull itself onto the grappled creature (the spider thief enters and remains in the target's space). The spider thief's sickle claw attacks have advantage against a grappled creature in the same space. If the grappled creature escapes, the spider thief immediately displaces into an unoccupied space within 5 feet.",
+      "text": "Nahkampfwaffenangriff: +3 zu treffen, Reichweite 4,5 m, ein Ziel. Treffer: 3 (1W4 + 1) Hiebschaden, und das Ziel wird mitgenommen (Flucht SG 10). Anstatt sich zu bewegen, kann der Spinnendieb die Rasierlinie zurückziehen und sich auf die mitgenommene Kreatur ziehen (der Spinnendieb tritt in den Raum des Ziels ein und bleibt dort). Die Sichelkrallenangriffe der Spinnendiebe haben Vorteile gegen eine mitgenommene Kreation im gleichen Raum. Wenn die mitgenommene kreatur entkommt, verdrängt sich der Spinnendieber sofort in einen unbesetzten Raum innerhalb von 1,5 m.",
       "rolls": [
         {
           "kind": "attack",
@@ -96,7 +96,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 10,
           "inferred_from_text": true
         }
@@ -113,15 +113,16 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 10",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 10",
   "damage_immunities": [
-    "poison, psychic"
+    "Gift, Psyche"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
   ],
   "damage_resistances": [
-    "fire"
-  ]
+    "Feuer"
+  ],
+  "rules_language": "de"
 }

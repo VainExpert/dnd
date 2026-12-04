@@ -1,12 +1,12 @@
 {
   "id": "drachenodem",
-  "name": "Dragon's Breath",
+  "name": "Drachenodem",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Bonus Action",
-  "range": "Touch",
-  "components": "V, S, M (a hot pepper)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Bonusaktion",
+  "range": "Berührung",
+  "components": "V, G, M (a hot pepper)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You touch one willing creature, and choose Acid, Cold, Fire, Lightning, or Poison. Until the spell ends, the target can take a Magic action to exhale a 15-foot Cone. Each creature in that area makes a Dexterity saving throw, taking 3d6 damage of the chosen type on a failed save or half as much damage on a successful one.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+  "text": "Du berührst eine bereitwillige Kreatur und wählst Blitz, Feuer, Gift, Kälte oder Säure aus. Bis der Zauber endet, kann das Ziel eine magische Aktion ausführen, um einen Kegel von 4,5 Metern auszuatmen. Jede Kreatur in diesem Bereich führt einen Geschicklichkeitsrettungswurf aus. Misslingt der Wurf, so erleidet sie 3W6 Schaden der ausgewählten Art, anderenfalls die Hälfte.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 2. wird der Schaden um 1W6 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 266,
   "aliases": [
-    "Drachenodem"
+    "Drachenodem",
+    "Dragon's Breath"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "dice": "3d6",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "Each creature in that area makes a Dexterity saving throw, taking 3d6 damage of the chosen type on a failed save or half as much damage on a successful one.",
+      "text": "Jede Kreatur in diesem Bereich macht einen Geschicklichkeits-Sparwurf und nimmt 3W6 Schaden des gewählten Typs bei einem fehlgeschlagenen Save oder halb so viel Schaden bei einem erfolgreichen.",
       "inferred_from_text": true
     }
   ],
@@ -50,7 +51,7 @@
         "dice": "1d6"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 2.",
       "inferred_from_text": true
     }
   ],
@@ -77,5 +78,9 @@
     "scaling",
     "area",
     "area-cone"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Dragon's Breath"
   ]
 }

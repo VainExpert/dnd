@@ -1,24 +1,25 @@
 {
   "id": "mondstrahl",
-  "name": "Moonbeam",
+  "name": "Mondstrahl",
   "level": 2,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S, M (a moonseed leaf)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G, M (ein Mondsaatblatt)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Druid"
   ],
-  "text": "A silvery beam of pale light shines down in a 5-foot-radius, 40-foot-high Cylinder centered on a point within range. Until the spell ends, Dim Light fills the Cylinder, and you can take a Magic action on later turns to move the Cylinder up to 60 feet.\n\nWhen the Cylinder appears, each creature in it makes a Constitution saving throw. On a failed save, a creature takes 2d10 Radiant damage, and if the creature is shape-shifted (as a result of the Polymorph spell, for example), it reverts to its true form and can't shape-shift until it leaves the Cylinder. On a successful save, a creature takes half as much damage only. A creature also makes this save when the spell's area moves into its space and when it enters the spell's area or ends its turn there. A creature makes this save only once per turn.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 2.",
+  "text": "In einem zwölf Meter hohen Zylinder mit einem Radius von bis zu 1,5 Metern um einen Punkt in Reichweite scheint ein silbriger Strahl fahlen Lichts herab. Für die Wirkungsdauer ist der Zylinder von dämmrigem Licht erfüllt, und du kannst in deinen folgenden Zügen eine magische Aktion ausführen, um den Zylinder bis zu 18 Meter weit zu bewegen. Wenn der Zylinder erscheint, führt jede Kreatur darin einen Konstitutionsrettungswurf aus. Misslingt der Wurf, so erleidet eine Kreatur 2W10 gleißenden Schaden. Wenn ihre Gestalt gewandelt ist (beispielsweise infolge des Zaubers Verwandlung), nimmt sie außerdem ihre wahre Gestalt an und kann sich erst wieder verwandeln, wenn sie den Zylinder verlässt. Bei einem erfolgreichen Rettungswurf erleidet die Kreatur nur halb so viel Schaden. Eine Kreatur führt diesen Rettungswurf auch dann aus, wenn der Bereich des Zaubers sich in ihren Bereich bewegt, wenn die Kreatur den Bereich des Zaubers betritt oder ihren Zug darin beendet. Eine Kreatur kann diesen Rettungswurf nur einmal pro Zug ausführen.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 2. wird der Schaden um 1W10 erhöht. Monster beherrschen",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 300,
   "aliases": [
-    "Mondstrahl"
+    "Mondstrahl",
+    "Moonbeam"
   ],
   "rolls": [
     {
@@ -33,7 +34,7 @@
       "type": "radiant",
       "dice": "2d10",
       "timing": "failed-save",
-      "text": "On a failed save, a creature takes 2d10 Radiant damage, and if the creature is shape-shifted (as a result of the Polymorph spell, for example), it reverts to its true form and can't shape-shift until it leaves the Cylinder.",
+      "text": "Bei einem fehlgeschlagenen Save nimmt eine Kreatur 2W10 gleißenden Schaden, und wenn die Kreatur (z. B. infolge des Polymorph-Zaubers) formverschoben ist, kehrt sie zu ihrer wahren Form zurück und kann sich nicht formverschiebbar machen, bis sie den Zylinder verlässt.",
       "inferred_from_text": true
     }
   ],
@@ -47,7 +48,7 @@
         "dice": "1d10"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W10 für jeden Zauberplatz über 2.",
       "inferred_from_text": true
     }
   ],
@@ -70,5 +71,9 @@
     "damage",
     "damage-radiant",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Moonbeam"
   ]
 }

@@ -44,8 +44,8 @@
   },
   "traits": [
     {
-      "name": "Lindwurm Fever",
-      "text": "A creature infected with this disease by a lindwurm's bite gains one level of exhaustion an hour after being infected. The creature must make a DC 14 Constitution saving throw after each long rest. On a failure, the creature gains one level of exhaustion and recovers no hit dice from the long rest. On a success, the creature recovers from one level of exhaustion and regains hit dice normally. If the infected creature reduces itself to zero exhaustion by making successful saving throws, the disease is cured.",
+      "name": "Lindwurm-Fieber",
+      "text": "Eine Kreatur, die mit einem Lindenwurm-Biss infiziert ist, erhält eine Erschöpfungsstufe pro Stunde nach der Infektion. Die Kreatur muss nach jeder langen Pause einen SG-14-Konstitutionsrettungswurf machen. Bei einem Ausfall gewinnt die Kreatur eine Erschöpfungsstufen und erholt sich von der langen Ruhe keine Trefferwürfel. Bei einem Erfolg erholt sich die Kreatur von einer Erschöpfungsstufe und gewinnt wieder Trefferwürfel normal. Wenn sich die infizierte Kreatur durch erfolgreiche Rettungswürfe auf Null reduziert, ist die Krankheit geheilt.",
       "rolls": [
         {
           "kind": "save",
@@ -57,23 +57,23 @@
     },
     {
       "name": "Skittering Skater",
-      "text": "Lindwurms suffer no penalties from difficult terrain on ice and are immune to the effects of the grease spell."
+      "text": "Lindwurms erleiden keine Strafen aus schwierigem Gelände auf Eis und sind immun gegen die Auswirkungen des Fettzaubers."
     },
     {
       "name": "Snake Belly",
-      "text": "When lying with its sensitive stomach on the ice, a lindwurm can sense approaching creatures by the vibrations they cause, granting them tremorsense."
+      "text": "Wenn er mit seinem empfindlichen Magen auf dem Eis liegt, kann ein Lindwürm nahende Kreaturen durch die von ihnen verursachten Vibrationen spüren und ihnen Erschütterungssinn gewähren."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The lindwurm makes one bite attack, one claw attack, and one constrict attack."
+      "text": "Der Lindwurm macht einen Bissangriff, einen Krallenangriff und einen Engpassangriff."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 13 (2d8 + 4) piercing damage, and the target must succeed on a DC 14 Constitution saving throw or contract lindwurm fever.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 3 m, ein Ziel Treffer: 13 (2W8 + 4) Stichschaden, und das Ziel muss auf einem SG-14-Konstitutionsrettungswurf oder Vertragslindwurmfieber erfolgreich sein.",
       "rolls": [
         {
           "kind": "save",
@@ -100,9 +100,9 @@
       ]
     },
     {
-      "name": "Claws",
+      "name": "Klauen",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 17 (3d8 + 4) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 3 m, ein Ziel. Treffer: 17 (3W8 + 4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -123,9 +123,9 @@
       ]
     },
     {
-      "name": "Constrict",
+      "name": "Einschnürung",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 14). Until this grapple ends, the target is restrained, and the lindwurm can constrict only this target.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 3 m, ein Ziel Treffer: 13 (2W8 + 4) Wuchtschaden, und das Ziel wird erwischt (Flucht SG 14), bis dieser Kampf endet, wird das Ziel zurückgehalten und der Lindenwurm kann nur dieses Ziel verengen.",
       "rolls": [
         {
           "kind": "attack",
@@ -136,7 +136,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -154,14 +154,15 @@
   ],
   "source": "creature",
   "saving_throws": "Str +7, Dex +8, Con +6",
-  "senses": "darkvision 60 ft., tremorsense 120 ft. on ice, passive Perception 14",
+  "senses": "Dunkelsicht 18 m, Erschütterungssinn 36 m auf Eis, Passive Wahrnehmung 14",
   "damage_immunities": [
-    "cold"
+    "Kälte"
   ],
   "condition_immunities": [
-    "paralyzed, prone, unconscious"
+    "Gelähmt, anfällig, bewusstlos"
   ],
   "damage_vulnerabilities": [
-    "fire"
-  ]
+    "Feuer"
+  ],
+  "rules_language": "de"
 }

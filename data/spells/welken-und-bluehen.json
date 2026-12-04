@@ -1,12 +1,12 @@
 {
   "id": "welken-und-bluehen",
-  "name": "Wither and Bloom",
+  "name": "Welken und Blühen",
   "level": 2,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a withered vine twisted into a loop)",
-  "duration": "Instantaneous",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein verwelkter Weinstock, der in eine Schleife gedreht wird)",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You invoke both death and life in a 10-foot-radius Sphere centered on a point within range. Each creature of your choice in that area makes a Constitution saving throw, taking 3d6 Necrotic damage on a failed save or half as much damage on a successful one. Nonmagical plants in that area that aren't creatures, such as trees and shrubs, wither.\n\nIn addition, one creature of your choice in that area can roll one of its unexpended Hit Point Dice and regain a number of Hit Points equal to the roll plus your spellcasting ability modifier. That die is then expended.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2. The number of Hit Point Dice that can be rolled and expended increases by one for each spell slot level above 2. You add your spellcasting modifier to the number of Hit Points regained by this spell only once, regardless of the number of Hit Point Dice rolled and expended.",
+  "text": "Du beschwört Tod und Leben in einer 3-m-Radius-Sphäre, die auf einen Punkt in Reichweite zentriert ist. Jede Kreatur deiner Wahl in diesem Bereich macht einen konstitutionellen Rettungswurf, indem sie 3W6 nekrotischen Schaden bei einem gescheiterten Rettungsvorgang oder halb so viel Schaden bei einem erfolgreichen verursacht. Nichtmagische Pflanzen in diesem Bereich, die keine Kreaturen sind, wie Bäume und Sträucher, verdorren.\n\nZusätzlich kann eine Kreatur deiner Wahl in diesem Bereich eines ihrer nicht verbrauchten Trefferpunkte würfeln und eine Anzahl von Trefferpunkten zurückgewinnen, die der Rolle entsprechen, plus deinen Zauberkraft-Modifikator.\n\nVerwenden eines Zauber-Slots höherer Stufe. Der Schaden steigt um 1W6 für jede Zauber-Slotstufe über 2. Die Anzahl der Trefferpunktwürfel, die gerollt und ausgegeben werden können, erhöht sich um eins für jede Zauber-Steckplatzstufe über 2. Sie fügen Ihren Zauber-Modifikator der Anzahl der Trefferpunkte hinzu, die dieser Zauber nur einmal wiedergewonnen hat, unabhängig von der Anzahl der gerollten und ausgegebenen Trefferpunktwürfe.",
   "source": "AU",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-au.json",
   "source_page_number": 45,
   "aliases": [
-    "Welken und Blühen"
+    "Welken und Blühen",
+    "Wither and Bloom"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "dice": "3d6",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "Each creature of your choice in that area makes a Constitution saving throw, taking 3d6 Necrotic damage on a failed save or half as much damage on a successful one.",
+      "text": "Jede Kreatur Ihrer Wahl in diesem Bereich macht einen Verfassungs-Sparwurf, wobei 3W6 nekrotischen Schaden auf einem gescheiterten Save oder halb so viel Schaden auf einem erfolgreichen genommen wird.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
   "effects": [
     {
       "kind": "healing",
-      "text": "In addition, one creature of your choice in that area can roll one of its unexpended Hit Point Dice and regain a number of Hit Points equal to the roll plus your spellcasting ability modifier.",
+      "text": "Zusätzlich kann eine Kreatur deiner Wahl in diesem Bereich eines ihrer nicht verbrauchten Treffer Point-Würfel rollen und eine Anzahl von Trefferpunkten zurückgewinnen, die der Rolle entsprechen, plus deinen Zauberkraftmodifikator.",
       "inferred_from_text": true
     }
   ],
@@ -56,7 +57,7 @@
         "dice": "1d6"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2. The number of Hit Point Dice that can be rolled and expended increases by one for each spell slot level above 2. You add your spellcasting modifier to the number of Hit Points regained by this spell only once, regardless of the number of Hit Point Dice rolled and expended.",
+      "text": "Verwenden eines Zauber-Slots höherer Stufe. Der Schaden steigt um 1W6 für jede Zauber-Slotstufe über 2. Die Anzahl der Trefferpunktwürfel, die gerollt und ausgegeben werden können, erhöht sich um eins für jede Zauber-Steckplatzstufe über 2. Sie fügen Ihren Zauber-Modifikator der Anzahl der Trefferpunkte hinzu, die dieser Zauber nur einmal wiedergewonnen hat, unabhängig von der Anzahl der gerollten und ausgegebenen Trefferpunktwürfe.",
       "inferred_from_text": true
     }
   ],
@@ -83,5 +84,9 @@
     "scaling",
     "area",
     "area-sphere"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Wither and Bloom"
   ]
 }

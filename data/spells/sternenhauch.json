@@ -1,19 +1,19 @@
 {
   "id": "sternenhauch",
-  "name": "Starry Wisp",
+  "name": "Sternenhauch",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Bard",
     "Druid"
   ],
-  "text": "You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.\n\nCantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+  "text": "Man schießt einen Lichtteil auf eine Kreatur oder ein Objekt in Reichweite. Führen Sie einen Fernzauberangriff gegen das Ziel aus. Bei einem Treffer nimmt das Ziel 1W8 Glätten Schaden und bis zum Ende des nächsten Zuges sendet es Dim Light in einem Radius von 3 m aus und kann nicht von den Zustand Unsichtbar profitieren.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W8, wenn Sie die Stufen 5 (2W8), 11 (3W8) und 17 (4W8) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
@@ -35,7 +35,7 @@
       "type": "radiant",
       "dice": "1d8",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W8 Glissenden Schaden, und bis zum Ende der nächsten Runde strahlt es Dim Light in einem Radius von 3 m aus und kann nicht von den Zustand Unsichtbar profitieren.",
       "inferred_from_text": true
     }
   ],
@@ -43,7 +43,7 @@
   "effects": [
     {
       "kind": "light",
-      "text": "On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W8 Glätten Schaden, und bis zum Ende der nächsten Runde strahlt es Dim Light in einem Radius von 3 m aus und kann nicht von den Zustand Unsichtbar profitieren.",
       "inferred_from_text": true
     }
   ],
@@ -65,7 +65,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W8, wenn Sie die Stufen 5 (2W8), 11 (3W8) und 17 (4W8) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -88,5 +88,6 @@
     "damage-radiant",
     "light",
     "scaling"
-  ]
+  ],
+  "rules_language": "de"
 }

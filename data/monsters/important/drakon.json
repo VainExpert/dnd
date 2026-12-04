@@ -43,8 +43,8 @@
   },
   "traits": [
     {
-      "name": "Dissolving Gaze",
-      "text": "When a creature that can see the drakon's eyes starts its turn within 30 feet of the drakon, the drakon can force it to make a DC 13 Constitution saving throw if the drakon isn't incapacitated and can see the creature. On a failed saving throw, the creature takes 3 (1d6) acid damage, its hit point maximum is reduced by an amount equal to the acid damage it takes (which ends after a long rest), and it's paralyzed until the start of its next turn. Unless surprised, a creature can avert its eyes at the start of its turn to avoid the saving throw. If the creature does so, it can't see the drakon until the start of its next turn, when it chooses again whether to avert its eyes. If the creature looks at the drakon before then, it must immediately make the saving throw.",
+      "name": "Lösender Blick",
+      "text": "Wenn eine Kreatur, die die Augen des Drakons sehen kann, innerhalb von 9 m um den Drakon herumläuft, kann der Drakon sie zwingen, einen SG-13-Konstitutionsrettungswurf zu machen, wenn der Drakon nicht handlungsunfähig ist und die Kreatur sehen kann. Bei einem fehlgeschlagenen Rettungswurf nimmt die Kreatur 3 (1W6) Säureschaden, ihr Trefferpunktmaximum wird um einen Betrag reduziert, der dem Säureschaden entspricht, den sie nimmt (der nach einer langen Pause endet), und sie ist bis zum Beginn ihrer nächsten Runde gelähmt. Wenn es nicht überrascht ist, kann eine Kreatur ihre Augen zu Beginn ihrer Wende abwenden, um den Rettungswurf zu vermeiden. Wenn die Kreatur dies tut, kann sie den Drakon erst am Anfang ihrer nächsten Runde sehen, wenn sie wieder entscheidet, ob sie ihre Augen abwenden soll. Wenn die Kreatur vorher auf den Drakon schaut, muss sie sofort den Rettungswurf machen.",
       "rolls": [
         {
           "kind": "save",
@@ -65,14 +65,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The drakon makes one bite attack and one tail attack."
+      "text": "Der Drakon macht einen Bissangriff und einen Schwanzangriff."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage plus 10 (4d4) acid damage.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 11 (2W6 + 4) Stichschaden plus 10 (4W4) Säureschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -100,9 +100,9 @@
       ]
     },
     {
-      "name": "Tail",
+      "name": "Schwanz",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 8 (1d8 + 4) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 3 m, ein Ziel. Treffer: 8 (1W8 + 4) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -123,9 +123,9 @@
       ]
     },
     {
-      "name": "Acid Breath (Recharge 5-6)",
+      "name": "Säureatmung (Aufladung 5-6)",
       "type": "special",
-      "text": "The drakon exhales acidic vapors in a 15-foot cone. Each creature in that area takes 28 (8d6) acid damage, or half damage with a successful DC 13 Constitution saving throw.",
+      "text": "Der Drakon atmet saure Dämpfe in einem Kegel von 4,5 m aus. Jede Kreatur in diesem Bereich nimmt 28 (8W6) Säureschaden oder einen halben Schaden mit einem erfolgreichen SG-13-Konstitutionsrettungswurf.",
       "rolls": [
         {
           "kind": "save",
@@ -145,12 +145,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 14",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 14",
   "condition_immunities": [
-    "paralyzed"
+    "Gelähmt"
   ],
   "damage_resistances": [
-    "acid"
-  ]
+    "Säure"
+  ],
+  "rules_language": "de"
 }

@@ -30,6 +30,10 @@
     .sheet-control-row{display:flex;flex-wrap:wrap;gap:6px;align-items:end}
     .sheet-control-row label{display:grid;gap:3px}
     .sheet-control-row input[type=number]{width:75px}
+    .pc-rule-dialog{width:min(720px,94vw);max-height:92vh;margin:auto 0 auto auto;color:inherit;background:var(--panel,#161821);border:1px solid currentColor;border-radius:8px}
+    .pc-rule-dialog iframe{display:block;width:100%;height:72vh;border:0;margin-top:8px}
+    .pc-rule-bar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    @media print{.pc-rule-dialog,#pcRollRequests{display:none!important}}
     .sheet-control-row input:not([type]){max-width:180px}
     .sheet-notes{margin:0 0 12px}
     .sheet-notes textarea{width:100%;min-height:110px;box-sizing:border-box;resize:vertical}
@@ -78,11 +82,20 @@
   </main>
 
   <script src="../../nav.js?v=codex-20261008"></script>
+  <dialog id="pcRuleDialog" class="pc-rule-dialog" aria-labelledby="pcRuleTitle">
+    <div class="pc-rule-bar">
+      <strong id="pcRuleTitle">Regeln</strong>
+      <a id="pcRuleTab" target="_blank" rel="noopener">Vollständige Seite öffnen</a>
+      <form method="dialog"><button class="select" type="submit">Schließen</button></form>
+    </div>
+    <iframe id="pcRuleFrame" title="Regeltext"></iframe>
+  </dialog>
   <script type="module">
     import {
       escapeHtml,
       safeContentUrl,
       fetchJson,
+      findEntity,
       loadCollection,
       loadCollectionMetadata,
       loadRecord,
@@ -99,10 +112,12 @@
       buildLookupIndex,
       resolveEntityRef,
       entityLinkHtml,
+      ruleTermLabel,
       renderCompleteRecord
     } from "../../lib.js?v=codex-20261008";
     import { applySheetProgress } from "../../character-sheet.js";
     import { loadEditableSheet, mountEditableSheet } from "../../character-sheet-controls.js";
+    import { campaignEndpoint, campaignError, campaignRequest } from "../../campaign-client.js";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
@@ -143,24 +158,50 @@
       throw new Error("SC nicht gefunden");
     }
 
-    const [itemEntries, spellEntries, classEntries, featEntries] = await (isPlayerView ? Promise.all([
-      loadCollectionMetadata("../../data/items").catch(() => []),
-      loadCollectionMetadata("../../data/spells").catch(() => []),
-      Promise.resolve([]),
-      Promise.resolve([])
-    ]) : Promise.all([
-      loadCollection("../../data/items", { normalize: normalizeItem }).catch(() => []),
-      loadCollection("../../data/spells", { normalize: normalizeSpell }).catch(() => []),
-      loadCollection("../../data/classes").catch(() => []),
-      loadCollection("../../data/feats").catch(() => [])
-    ]));
+    const [itemEntries, spellEntries, classEntries, featEntries, raceEntries] = await Promise.all([
+      (isPlayerView ? loadCollectionMetadata("../../data/items") : loadCollection("../../data/items", { normalize: normalizeItem })).catch(() => []),
+      (isPlayerView ? loadCollectionMetadata("../../data/spells") : loadCollection("../../data/spells", { normalize: normalizeSpell })).catch(() => []),
+      (isPlayerView ? loadCollectionMetadata("../../data/classes") : loadCollection("../../data/classes")).catch(() => []),
+      (isPlayerView ? loadCollectionMetadata("../../data/feats") : loadCollection("../../data/feats")).catch(() => []),
+      loadCollectionMetadata("../../data/races").catch(() => [])
+    ]);
     const itemLookup = buildLookupIndex(itemEntries);
     const spellLookup = buildLookupIndex(spellEntries);
 
     titleEl.textContent = p.name || "SC";
 
-    const subtitle = [p.race, p.class, p.subclass ? `(${p.subclass})` : null, p.level ? `Lv ${p.level}` : null]
+    const classRule = findEntity(classEntries, p.class) ||
+      (textKey(p.class) === "kunstfertiger" ? findEntity(classEntries, "artificer") : null);
+    const raceAliases = { tiefland: "tiefling", hochelfen: "elf", tiefennom: "gnom", "halb-orc": "halb-ork" };
+    const raceRule = findEntity(raceEntries, p.race) || findEntity(raceEntries, Object.hasOwn(raceAliases, textKey(p.race)) ? raceAliases[textKey(p.race)] : "");
+    const subclassAliases = { "schwur-des-ruhmes": "eid-der-herrlichkeit", "zirkel-des-landes": "kreis-des-landes",
+      "schule-des-wissens": "hochschule-fur-uberlieferungen", lebensdomane: "lebensbereich", "schwur-der-hingabe": "eid-der-hingabe" };
+    const classRecord = isPlayerView && classRule?.sourceFile && p.subclass
+      ? await fetchJson(`../../data/classes/${classRule.sourceFile}`).catch(() => null) : classRule;
+    const subclasses = classRecord?.subclasses ?? [];
+    const subclassKey = textKey(p.subclass);
+    const subclassRule = findEntity(subclasses, p.subclass) || findEntity(subclasses, Object.hasOwn(subclassAliases, subclassKey) ? subclassAliases[subclassKey] : "");
+    const ruleRefs = { class: classRule, race: raceRule, subclass: subclassRule };
+    const raceText = ruleLink("race", raceRule, p.race);
+    const classText = ruleLink("class", classRule, p.class);
+    const subclassText = ruleLink("subclass", subclassRule, p.subclass);
+    const subtitle = [raceText, classText, subclassText ? `(${subclassText})` : "", p.level ? `Lv ${escapeHtml(p.level)}` : ""]
       .filter(Boolean).join(" &bull; ");
+
+    function ruleLink(type, entry, name, feature){
+      if (!name || !entry?.id) return escapeHtml(name || "");
+      const query = new URLSearchParams({ type, id: entry.id });
+      if (feature) query.set("feature", feature);
+      return `<a data-pc-rule href="../charakteroptionen/option.html?${escapeHtml(query)}">${escapeHtml(name)}</a>`;
+    }
+
+    function featureLink(group, value){
+      const name = typeof value === "string" ? value : value?.name || value?.title;
+      if (!name) return "";
+      if (group === "feats") return ruleLink("feat", findEntity(featEntries, value) || findEntity(featEntries, name), name);
+      const type = group === "racial" ? "race" : group;
+      return Object.hasOwn(ruleRefs, type) ? ruleLink(type, ruleRefs[type], name, name) : escapeHtml(name);
+    }
 
     const portraitUrl = safeContentUrl(p.portrait, { image: true });
     const portrait = portraitUrl
@@ -196,7 +237,7 @@
         if (slug && !classLookup.has(slug)) classLookup.set(slug, entry);
       }
     }
-    const selectedClassData = classLookup.get(textKey(p.class)) || classLookup.get(String(p.class || "").toLowerCase()) || null;
+    const selectedClassData = classRecord || classLookup.get(textKey(p.class)) || null;
     const sortedFeats = featEntries.filter(Boolean).sort((a, b) => displayName(a).localeCompare(displayName(b), "de"));
     const sortedSpells = [...spellEntries].sort((a, b) => displayName(a).localeCompare(displayName(b), "de"));
 
@@ -754,7 +795,7 @@
           <div class="mini-box-text">
             <div class="pillbar">
               <span class="pill"><b>Anzahl</b> ${escapeHtml(entry.qty)}</span>
-              ${entry.item?.tags?.length ? `<span class="pill"><b>Tags</b> ${escapeHtml(entry.item.tags.slice(0, 5).join(", "))}</span>` : ""}
+              ${entry.item?.tags?.length ? `<span class="pill"><b>Schlagwörter</b> ${escapeHtml(entry.item.tags.slice(0, 5).map(ruleTermLabel).join(", "))}</span>` : ""}
             </div>
             ${entry.item?.text ? `<div style="margin-top:8px;">${renderMarkdownText(entry.item.text, { lookups: { spell: spellLookup, item: itemLookup }, inlineOnly: true })}</div>` : ""}
           </div>
@@ -1197,6 +1238,7 @@
       }
 
       const trimmed = text.trim();
+      if (key === "feats" || Object.hasOwn(ruleRefs, key) || key === "racial") return featureLink(key, trimmed);
       const spellHit = spellLookup.get(slugFromText(trimmed));
       const itemHit = itemLookup.get(slugFromText(trimmed));
 
@@ -1395,7 +1437,7 @@
       return [normalizeResource({
         id: resourceId("hit-dice", hitDice.die),
         type: "hit_dice",
-        name: `Trefferwuerfel W${hitDice.die}`,
+        name: `Trefferwürfel W${hitDice.die}`,
         max: hitDice.max,
         recovery: { long_rest: true },
         recoveryAmount,
@@ -1434,7 +1476,7 @@
         const name = value.name || value.source || value.type || "";
         if (max && name) {
           resources.push(normalizeResource({
-            id: resourceId("feature", ...path, name),
+            id: resourceId("feature", ...path, value.resource_key || name),
             type: "feature",
             name,
             max,
@@ -1459,7 +1501,7 @@
           const max = firstNumber(spell.uses);
           if (!max) continue;
           resources.push(normalizeResource({
-            id: resourceId("special-spell", section.source, spell.id || spell.name),
+            id: resourceId("special-spell", section.source, spell.id || spell.resource_key || spell.name),
             type: "feature",
             name: spell.name || spell.id || "Zauber",
             max,
@@ -1829,7 +1871,7 @@
       if (!addCantripRows && !addSpellRows && !replaceRows) return "";
       return `
         <div style="margin-bottom:10px;">
-          <b>Zauber beim Level-up</b>
+          <b>Zauber beim Stufenaufstieg</b>
           <div class="muted" style="margin-top:4px;">Ziel laut Klassentabelle: ${progress.cantripCount ?? "-"} Zaubertricks, ${progress.preparedCount ?? "-"} vorbereitete/bekannte Zauber. Höchster Slot: ${progress.maxSpellLevel || "-"}.</div>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:8px;">
             ${addCantripRows}
@@ -1856,7 +1898,7 @@
 
       return `
         <div class="mini-box" id="levelUpPanel" style="margin-top:12px;">
-          <div class="mini-box-title">Level-up: Stufe ${escapeHtml(nextLevel)}</div>
+          <div class="mini-box-title">Aufstieg auf Stufe ${escapeHtml(nextLevel)}</div>
           <div class="mini-box-text">
             <div class="pillbar" style="margin-bottom:10px;">
               <span class="pill"><b>Klasse</b> ${escapeHtml(displayClassName(entry))}</span>
@@ -1889,7 +1931,7 @@
                 <summary>Automatisch gelesene Klassentabelle</summary>
                 ${renderDefinitionList(details.map(detail => [detail.label, detail.value]))}
               </details>
-            ` : `<div class="muted">Keine Level-Zeile in den Klassendaten gefunden.</div>`}
+            ` : `<div class="muted">Keine Angaben zu dieser Stufe in den Klassendaten gefunden.</div>`}
           </div>
         </div>
       `;
@@ -1969,7 +2011,7 @@
       });
 
       document.getElementById("saveLevelChoices")?.addEventListener("click", event => {
-        saveDraft(event.currentTarget, Number.NaN, "Level-up-Auswahl");
+        saveDraft(event.currentTarget, Number.NaN, "Auswahl für den Stufenaufstieg");
       });
     }
 
@@ -2003,8 +2045,8 @@
       const sheetUrl = `pc.html?${new URLSearchParams({ id, sheet: "1", ...(activeCampaign ? { campaign: activeCampaign } : {}) })}`;
       return `
         <div class="pc-actions">
-          <a class="pc-action" href="${escapeHtml(isPublicSite ? playerUrl : isPlayerView ? gmUrl : playerUrl)}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
-          <a class="pc-action" href="../werkzeuge/character-builder.html?pc=${currentId}">Im Builder bearbeiten</a>
+          <a class="pc-action" href="${escapeHtml(isPublicSite ? playerUrl : isPlayerView ? gmUrl : playerUrl)}">${isPublicSite ? "Spielerlink" : isPlayerView ? "Ansicht für die Spielleitung" : "Spielerlink"}</a>
+          <a class="pc-action" href="../werkzeuge/character-builder.html?pc=${currentId}">Charakter bearbeiten</a>
           <a class="pc-action" href="${escapeHtml(sheetUrl)}">Charactersheet exportieren</a>
           ${isSheetView ? `<button class="pc-action" type="button" id="printSheet">Drucken / PDF</button>` : ""}
         </div>
@@ -2020,7 +2062,7 @@
           ${portrait}
           <div style="flex:1;min-width:260px;">
             <h1 style="margin:0;">${escapeHtml(p.name)}</h1>
-            <p class="muted" style="margin:6px 0 0 0;">${escapeHtml(subtitle || (p.player ? `Spieler: ${p.player}` : ""))}</p>
+            <p class="muted" style="margin:6px 0 0 0;">${subtitle || escapeHtml(p.player ? `Spieler: ${p.player}` : "")}</p>
             <div class="mini-box" style="margin-top:12px;">
               <div class="mini-box-title">Werte</div>
               <div class="mini-box-text">
@@ -2073,6 +2115,11 @@
       return sheetLines(features?.[group] || [], max);
     }
 
+    function featureRuleList(group, max = 8){
+      return publicList(features?.[group] || []).slice(0, max).map(entry =>
+        `<li>${featureLink(group, entry) || escapeHtml(scalar(entry))}</li>`).join("");
+    }
+
     function itemRows(values, max = 18){
       return publicList(values).slice(0, max).map(item => ({
         name: item.name || item.item_ref?.name || item.ref?.name || item.id || "",
@@ -2115,10 +2162,10 @@
           <article class="sheet-page sheet-template">
             <div class="sheet-title">
               <div class="sheet-box"><h3>Name</h3><div class="sheet-value">${escapeHtml(p.name || "")}</div></div>
-              <div class="sheet-box"><h3>Klasse</h3><div>${escapeHtml([p.class, p.subclass].filter(Boolean).join(" / "))}</div></div>
-              <div class="sheet-box"><h3>Level</h3><div class="sheet-value">${escapeHtml(p.level || "")}</div></div>
+              <div class="sheet-box"><h3>Klasse</h3><div>${[classText, subclassText].filter(Boolean).join(" / ")}</div></div>
+              <div class="sheet-box"><h3>Stufe</h3><div class="sheet-value">${escapeHtml(p.level || "")}</div></div>
               <div class="sheet-box"><h3>Spieler</h3><div>${escapeHtml(p.player || "")}</div></div>
-              <div class="sheet-box"><h3>Spezies</h3><div>${escapeHtml(p.race || "")}</div></div>
+              <div class="sheet-box"><h3>Spezies</h3><div>${raceText}</div></div>
               <div class="sheet-box"><h3>Hintergrund</h3><div>${escapeHtml(p.background || "")}</div></div>
               <div class="sheet-box"><h3>Uebungsbonus</h3><div class="sheet-value">${proficiency === "" ? "" : fmtSigned(Number(proficiency) || 0)}</div></div>
               <div class="sheet-box"><h3>Weitere Sinne</h3><div>${escapeHtml(scalar(combat.senses || ""))}</div></div>
@@ -2141,10 +2188,10 @@
               <div class="sheet-box span-6"><h3>Aktionen</h3><div class="sheet-lines">${escapeHtml([`Standard: ${scalar(actionText.standard || "Angriff, Ausweichen, Helfen, Magie")}`, `Bonusaktionen: ${scalar(actionText.bonus_actions || "")}`, `Reaktionen: ${scalar(actionText.reactions || "Gelegenheitsangriff")}`, `Spezial: ${scalar(actionText.special || "")}`].join("\n"))}</div></div>
               <div class="sheet-box span-6"><h3>Angriffe / Zaubertricks</h3><div class="sheet-lines">${escapeHtml(attacks.join("\n"))}</div></div>
               <div class="sheet-box span-12"><h3>Merkmale</h3><div class="sheet-grid">
-                <div class="span-3"><div class="sheet-muted">Klasse</div><ul class="sheet-list">${featureLines("class", 5).map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul></div>
-                <div class="span-3"><div class="sheet-muted">Spezies</div><ul class="sheet-list">${featureLines("racial", 5).map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul></div>
+                <div class="span-3"><div class="sheet-muted">Klasse</div><ul class="sheet-list">${featureRuleList("class", 5)}</ul></div>
+                <div class="span-3"><div class="sheet-muted">Spezies</div><ul class="sheet-list">${featureRuleList("racial", 5)}</ul></div>
                 <div class="span-3"><div class="sheet-muted">Hintergrund</div><ul class="sheet-list">${featureLines("background", 5).map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul></div>
-                <div class="span-3"><div class="sheet-muted">Talente / Magie</div><ul class="sheet-list">${featureLines("feats", 5).concat(featureLines("talents_and_magic_items_text", 5)).map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul></div>
+                <div class="span-3"><div class="sheet-muted">Talente / Magie</div><ul class="sheet-list">${featureRuleList("feats", 5)}${featureLines("talents_and_magic_items_text", 5).map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul></div>
               </div></div>
             </div>
           </article>
@@ -2153,7 +2200,7 @@
             <div class="sheet-title">
               <div class="sheet-box"><h3>Name</h3><div class="sheet-value">${escapeHtml(p.name || "")}</div></div>
               <div class="sheet-box"><h3>Klasse</h3><div>${escapeHtml(p.class || "")}</div></div>
-              <div class="sheet-box"><h3>Level</h3><div>${escapeHtml(p.level || "")}</div></div>
+              <div class="sheet-box"><h3>Stufe</h3><div>${escapeHtml(p.level || "")}</div></div>
               <div class="sheet-box"><h3>Spieler</h3><div>${escapeHtml(p.player || "")}</div></div>
             </div>
             <div class="sheet-grid">
@@ -2169,11 +2216,11 @@
             <div class="sheet-title">
               <div class="sheet-box"><h3>Name</h3><div class="sheet-value">${escapeHtml(p.name || "")}</div></div>
               <div class="sheet-box"><h3>Klasse</h3><div>${escapeHtml(p.class || "")}</div></div>
-              <div class="sheet-box"><h3>Level</h3><div>${escapeHtml(p.level || "")}</div></div>
+              <div class="sheet-box"><h3>Stufe</h3><div>${escapeHtml(p.level || "")}</div></div>
               <div class="sheet-box"><h3>Spieler</h3><div>${escapeHtml(p.player || "")}</div></div>
             </div>
             <div class="sheet-grid">
-              <div class="sheet-box span-4"><h3>Zusaetzliche Merkmale</h3><div class="sheet-lines">${escapeHtml(featureLines("subclass", 8).join("\n"))}</div></div>
+              <div class="sheet-box span-4"><h3>Zusaetzliche Merkmale</h3><ul class="sheet-list">${featureRuleList("subclass")}</ul></div>
               <div class="sheet-box span-4"><h3>Weitere Eigenschaften</h3><div class="sheet-lines">${escapeHtml(featureLines("racial", 8).join("\n"))}</div></div>
               <div class="sheet-box span-4"><h3>Weitere Talente</h3><div class="sheet-lines">${escapeHtml(featureLines("feats", 8).concat(featureLines("talents_and_magic_items_text", 8)).join("\n"))}</div></div>
               <div class="sheet-box span-12"><h3>Notizen</h3><div class="sheet-lines">${escapeHtml(notes)}</div></div>
@@ -2235,9 +2282,9 @@
           <div class="sheet-grid">
             <div class="sheet-box span-4"><h3>Name</h3><div class="sheet-value">${escapeHtml(p.name || "")}</div></div>
             <div class="sheet-box span-2"><h3>Spieler</h3><div>${escapeHtml(p.player || "")}</div></div>
-            <div class="sheet-box span-2"><h3>Volk</h3><div>${escapeHtml(p.race || "")}</div></div>
+            <div class="sheet-box span-2"><h3>Volk</h3><div>${raceText}</div></div>
             <div class="sheet-box span-2"><h3>Hintergrund</h3><div>${escapeHtml(p.background || "")}</div></div>
-            <div class="sheet-box span-2"><h3>Klasse</h3><div>${escapeHtml([p.class, p.subclass].filter(Boolean).join(" / "))}</div><div>Stufe ${escapeHtml(p.level || "")}</div></div>
+            <div class="sheet-box span-2"><h3>Klasse</h3><div>${[classText, subclassText].filter(Boolean).join(" / ")}</div><div>Stufe ${escapeHtml(p.level || "")}</div></div>
             ${["str","dex","con","int","wis","cha"].map(key => `<div class="sheet-box span-2"><h3>${key.toUpperCase()}</h3><div class="sheet-value">${escapeHtml(ab[key] ?? "")}</div><div>${fmtSigned(mod(ab[key] ?? 10))}</div></div>`).join("")}
             <div class="sheet-box span-2"><h3>Übungsbonus</h3><div class="sheet-value">${proficiency === "" ? "" : fmtSigned(Number(proficiency) || 0)}</div></div>
             <div class="sheet-box span-2"><h3>RK</h3><div class="sheet-value">${escapeHtml(p.ac ?? "")}</div></div>
@@ -2325,82 +2372,4 @@
         ${portrait}
         <div style="flex:1;min-width:260px;">
           <h1 style="margin:0;">${escapeHtml(p.name)}</h1>
-          <p class="muted" style="margin:6px 0 0 0;">${escapeHtml(subtitle || (p.player ? `Spieler: ${p.player}` : ""))}</p>
-
-          <div class="mini-box" style="margin-top:12px;">
-            <div class="mini-box-title">Werte</div>
-            <div class="mini-box-text">
-              ${p.ac != null ? `<div><b>AC:</b> ${escapeHtml(p.ac)}</div>` : ""}
-              ${p.hp != null ? `<div><b>HP:</b> <span data-live-sheet-hp>${escapeHtml(p.hp)}</span></div>` : ""}
-              ${p.hit_dice ? `<div><b>Trefferwürfel:</b> ${formatScalar(p.hit_dice, "hit_dice")}</div>` : ""}
-              ${p.speed != null ? `<div><b>Bewegung:</b> ${escapeHtml(p.speed)}</div>` : ""}
-              ${p.player ? `<div><b>Spieler:</b> ${escapeHtml(p.player)}</div>` : ""}
-            </div>
-          </div>
-
-          ${resourceTrackerHtml}
-
-          ${characterInventoryEditorHtml}
-
-          ${levelUpHtml}
-
-          ${showAbilities ? `
-            <div class="mini-box" style="margin-top:12px;">
-              <div class="mini-box-title">Attribute</div>
-              <div class="mini-box-text">
-                <div>
-                  <b>STR</b> ${escapeHtml(ab.str ?? "-")} (${fmtSigned(mod(ab.str ?? 10))}) &bull;
-                  <b>DEX</b> ${escapeHtml(ab.dex ?? "-")} (${fmtSigned(mod(ab.dex ?? 10))}) &bull;
-                  <b>CON</b> ${escapeHtml(ab.con ?? "-")} (${fmtSigned(mod(ab.con ?? 10))}) &bull;
-                  <b>INT</b> ${escapeHtml(ab.int ?? "-")} (${fmtSigned(mod(ab.int ?? 10))}) &bull;
-                  <b>WIS</b> ${escapeHtml(ab.wis ?? "-")} (${fmtSigned(mod(ab.wis ?? 10))}) &bull;
-                  <b>CHA</b> ${escapeHtml(ab.cha ?? "-")} (${fmtSigned(mod(ab.cha ?? 10))})
-                </div>
-              </div>
-            </div>
-          ` : ""}
-
-          ${spellSections.length ? `
-            <div class="mini-box" style="margin-top:12px;">
-              <div class="mini-box-title">Zauber</div>
-              <div class="mini-box-text">
-                ${renderSectionList("spell", spellSections, "../zauber/")}
-              </div>
-            </div>
-          ` : ""}
-
-          ${itemSections.length ? `
-            <div class="mini-box" style="margin-top:12px;">
-              <div class="mini-box-title">Gegenstände</div>
-              <div class="mini-box-text">
-                ${renderSectionList("item", itemSections, "../items/")}
-              </div>
-            </div>
-          ` : ""}
-
-          ${p.notes ? `
-            <div class="mini-box" style="margin-top:12px;">
-              <div class="mini-box-title">Notizen</div>
-              <div class="mini-box-text">${renderMarkdownText(p.notes, { lookups: { spell: spellLookup, item: itemLookup } })}</div>
-            </div>
-          ` : ""}
-        </div>
-      </div>
-
-      <div style="margin-top:20px;">
-        <h2>Alle Charakterdaten</h2>
-        ${rawSections.map(([sectionTitle, html]) => renderInfoBox(sectionTitle, html)).join("")}
-      </div>
-    `;
-      view.insertAdjacentHTML("beforeend", renderCompleteRecord(rawPc, { lookups:{spell:spellLookup, item:itemLookup} }));
-      bindLevelUpPanel();
-      bindResourceTracker(resourceList);
-      bindCharacterInventoryEditor();
-    }
-
-    if (editorEnabled) {
-      mountEditableSheet(document.getElementById("characterEditor"), { id, campaign: activeCampaign, raw: basePc, initial: editableSheet });
-    }
-  </script>
-</body>
-</html>
+          <p cla

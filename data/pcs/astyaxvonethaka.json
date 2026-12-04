@@ -6,10 +6,10 @@
       "class": {
         "name": "Paladin",
         "level": 3,
-        "subclass": "Oath of Glory"
+        "subclass": "Schwur des Ruhmes"
       },
-      "race": "Human",
-      "background": "Noble",
+      "race": "Mensch",
+      "background": "Adeliger",
       "alignment": "Lawful Good",
       "deity": "Athena",
       "gender": "Male",
@@ -24,8 +24,8 @@
         "hair": "Blonde curls"
       },
       "organizations": [
-        "The Principality of Ethaka on the Southern Islands",
-        "Adventure troupe with Ludwig and Abraxas"
+        "Das Fürstentum von Ethaka auf den südlichen Inseln",
+        "Abenteuertruppe mit Ludwig und Abraxas"
       ]
     },
     "ability_scores": {
@@ -100,7 +100,7 @@
       "heroic_inspiration": 1,
       "attacks_and_cantrips": [
         {
-          "name": "Longsword",
+          "name": "Langschwert",
           "attack_bonus": 4,
           "damage": "1d8+2 stroke",
           "properties": [
@@ -109,7 +109,7 @@
             "sap"
           ],
           "notes": [
-            "Weapons mastery: weaknesses (see Talents)"
+            "Waffenmeisterung: Schwächen (siehe Talente)"
           ],
           "item_ref": {
             "id": "langschwert",
@@ -127,11 +127,11 @@
             "slow"
           ],
           "notes": [
-            "Weapons Mastery: Slowing Down (see Talents)"
+            "Waffenmeisterung: Verlangsamen (siehe Talente)"
           ],
           "item_ref": {
             "id": "wurfspeer",
-            "name": "Wurfspeer"
+            "name": "Speerpeier"
           }
         },
         {
@@ -145,8 +145,8 @@
             "Specialised"
           ],
           "notes": [
-            "Special: 2 hands needed if you are not riding; disadvantage on attacks against targets at a distance of 1.5 m.",
-            "Mount: Battle steed \"Trakan\" (see Talents/Notes)."
+            "Spezial: 2 Hände nötig, wenn du nicht reitest; Nachteil auf Angriffe gegen Ziele in 1,5 m Abstand.",
+            "Reittier: Schlachtross „Trakan“ (siehe Talente/Notizen)."
           ],
           "item_ref": {
             "id": "lanze",
@@ -177,15 +177,15 @@
           "Vorbereiten"
         ],
         "bonus_actions": [
-          "Focusing on Divine Power: Divine Feeling",
-          "Focusing on Divine Power: Limitless Athlete",
+          "Göttliche Macht fokussieren: Göttliches Gespür",
+          "Göttliche Macht fokussieren: Grenzenloser Athlet",
           "Hand auflegen: Heilen",
           "Hand auflegen: Entgiften"
         ],
         "reactions": [
-          "Attack of opportunity",
-          "Focusing Divine Power: Inspiring Downstretch",
-          "Interception"
+          "Gelegenheitsangriff",
+          "Göttliche Macht fokussieren: Inspirierendes Niederstrecken",
+          "Abhörmaßnahmen"
         ]
       }
     },
@@ -198,15 +198,15 @@
       ],
       "weapons": [
         "Simple Weapons",
-        "Weapons of war"
+        "Kriegswaffen"
       ],
       "tools": [
         "Dice set ()5d6)"
       ],
       "languages": [
-        "Common",
-        "Elvish",
-        "Dwarvish"
+        "Gemeinsprache",
+        "Elfisch",
+        "Zwergisch"
       ]
     },
     "spellcasting": {
@@ -224,31 +224,31 @@
       "level_1_spells_listed": [
         {
           "id": "erzwungenes-duell",
-          "name": "Compelled Duel"
+          "name": "Gezwungenes Duell"
         },
         {
           "id": "heldenmut",
-          "name": "Heroism"
+          "name": "Heldentum"
         },
         {
           "id": "goettliche-gunst",
-          "name": "Divine Favor"
+          "name": "Göttliche Gunst"
         },
         {
           "id": "goettliches-niederstrecken",
-          "name": "Divine Smite"
+          "name": "Göttliches Niederstrecken"
         },
         {
           "id": "lenkendes-geschoss",
-          "name": "Guiding Bolt"
+          "name": "Führungsbolzen"
         },
         {
           "id": "segnen",
-          "name": "Bless"
+          "name": "Segnung"
         },
         {
           "id": "wunden-heilen",
-          "name": "Cure Wounds"
+          "name": "Wundheilung"
         }
       ],
       "always_prepared": [
@@ -257,11 +257,11 @@
           "spells": [
             {
               "id": "lenkendes-geschoss",
-              "name": "Guiding Bolt"
+              "name": "Führungsbolzen"
             },
             {
               "id": "heldenmut",
-              "name": "Heroism"
+              "name": "Heldentum"
             }
           ]
         },
@@ -270,11 +270,11 @@
           "spells": [
             {
               "id": "goettliches-niederstrecken",
-              "name": "Divine Smite"
+              "name": "Göttliches Niederstrecken"
             }
           ],
           "notes": [
-            "Always prepared; 1/Long rest without magic spot effective."
+            "Immer vorbereitet; 1/Lange Rast ohne Zauberplatz wirkbar."
           ]
         }
       ]
@@ -282,12 +282,12 @@
     "features": {
       "class": [
         {
-          "name": "Spellcasting",
-          "description": "You get all the spells back after a long rest, and after each long rest you can exchange your spells except for your always prepared spells."
+          "name": "Zauberwirken",
+          "description": "Du bekommst alle Zauberplätze nach einer Langen Rast zurück. Nach jeder Langen Rast kannst du deine Zauber austauschen, außer deine immer vorbereiteten Zauber."
         },
         {
           "name": "Paladins Niederstrecken",
-          "description": "You have always prepared “Divine Downstretch”.",
+          "description": "Du hast immer „Göttliches Niederstrecken“ vorbereitet.",
           "uses": 1,
           "recovery": {
             "long_rest": true
@@ -296,28 +296,29 @@
         {
           "name": "Hand auflegen",
           "resource": {
-            "name": "Heilungspool",
+            "name": "Heilspool",
             "max_hp": 15,
             "recovery": {
               "long_rest": true
-            }
+            },
+            "resource_key": "Heilungspool"
           },
           "options": [
             {
               "name": "Heilen",
               "activation": "Bonus action",
-              "effect": "Touch a creature (including yourself) to heal TP up to the maximum remaining healing pool."
+              "effect": "Berühre eine Kreatur (auch dich selbst), um TP bis maximal zum verbleibenden Heilungspool zu heilen."
             },
             {
-              "name": "Entgiften",
+              "name": "Entgifte",
               "activation": "Bonus action",
-              "cost": "5 TP from pool",
-              "effect": "Cures a disease or neutralizes a poison (no TP cure)."
+              "cost": "5 TP aus dem Pool",
+              "effect": "Heilt eine Krankheit oder neutralisiert ein Gift (keine TP-Heilung)."
             }
           ]
         },
         {
-          "name": "Focus on Divine Power",
+          "name": "Göttliche Macht fokussieren",
           "resource": {
             "name": "Aufladungen",
             "max": 2,
@@ -328,83 +329,83 @@
           },
           "options": [
             {
-              "name": "Divine sense",
+              "name": "Göttliches Gespür",
               "activation": "Bonus action",
-              "duration": "10 minutes (or until you become incapacitated)",
-              "effect": "You can feel the position of heavenly, diabolical and undead as well as consecrated/defiled places/objects at 18 m, unless they are completely in cover."
+              "duration": "10 Minuten (oder bis du kampfunfähig wirst)",
+              "effect": "Du spürst die Position von Himmlischen, Teuflischen und Untoten sowie geweihter/entweihter Orte/Gegenstände in 18 m, sofern sie nicht vollständig in Deckung sind."
             },
             {
               "name": "Inspirierendes Niederstrecken",
               "activation": "Reaction",
               "trigger": "Immediately after using \"Divine Downstreet\"",
-              "effect": "Enter creatures you have chosen within 9 meters of temporary TP at the height of 2d8 + your level; you divide the total result freely."
+              "effect": "Gib an von dir gewählte Kreaturen in 9 m Umkreis temporäre TP in Höhe von 2W8 + dein Level; du teilst das Gesamtergebnis frei auf."
             },
             {
               "name": "Grenzenloser Athlet",
               "activation": "Bonus action",
               "duration": "1 Stunde",
-              "effect": "Advantage on athletic and acrobatics throws; jump distance increases by 3 m."
+              "effect": "Vorteil auf Athletik- und Akrobatik-Würfe; Sprungdistanz erhöht sich um 3 m."
             }
           ]
         }
       ],
       "subclass": [
         {
-          "name": "Oath-magic",
+          "name": "Eidmagie",
           "always_prepared_spells": [
             {
               "id": "lenkendes-geschoss",
-              "name": "Guiding Bolt"
+              "name": "Führungsbolzen"
             },
             {
               "id": "heldenmut",
-              "name": "Heroism"
+              "name": "Heldentum"
             }
           ]
         }
       ],
       "racial": [
         {
-          "name": "Einfallsreich",
-          "description": "After each long rest, you get 1 Heroic Inspiration."
+          "name": "Einfallreich",
+          "description": "Nach jeder Langen Rast bekommst du 1 Heroische Inspiration."
         }
       ],
       "background": [
         {
           "name": "Privilegierte Stellung",
-          "description": "People think only the best about you through your noble lineage; you are welcome everywhere, the normal people support you, and you can be guaranteed an audience with local nobles (if necessary)."
+          "description": "Leute denken durch deine adlige Abstammung nur das Beste über dich; du bist überall willkommen, das normale Volk unterstützt dich, und du kannst eine Audienz mit lokalen Adligen garantiert bekommen (falls nötig)."
         }
       ],
       "talents": [
         {
-          "name": "Interception",
+          "name": "Abhörmaßnahmen",
           "activation": "Reaction",
-          "effect": "If a creature you can see hits a target 1.5 meters away from you with an attack, you reduce the damage by 1d10 + Practice bonus. You have to hold a shield or simple/war weapon."
+          "effect": "Wenn eine Kreatur, die du sehen kannst, ein Ziel in 1,5 m Abstand zu dir mit einem Angriff trifft, reduzierst du den Schaden um 1W10 + Übungsbonus. Du musst ein Schild oder eine einfache/kriegswaffe halten."
         },
         {
           "name": "Wilder Angreifer",
-          "effect": "Once per turn, if you hit a target with a weapon, you can roll the damage die twice and use one of the two throws."
+          "effect": "Einmal pro Zug, wenn du ein Ziel mit einer Waffe triffst, kannst du den Schadenswürfel zweimal würfeln und einen der beiden Würfe verwenden."
         },
         {
-          "name": "Weapons masters",
-          "effect": "You have mastered 2 types of weapons of your choice, and you can trade one of the masteries on each long rest.",
+          "name": "Waffenführer",
+          "effect": "Du hast 2 Arten von Waffen deiner Wahl gemeistert. Du kannst eine der Meisterungen bei jeder Langen Rast tauschen.",
           "masteries": [
             {
-              "name": "Weaknesses (long sword)",
-              "trigger": "When you meet a creature with your long sword",
-              "effect": "The target has a disadvantage on his next attack throw before the start of your next turn."
+              "name": "Schwächen (Langschwert)",
+              "trigger": "Wenn du eine Kreatur mit deinem Langschwert triffst",
+              "effect": "Das Ziel hat Nachteil auf seinen nächsten Angriffswurf vor dem Beginn deines nächsten Zuges."
             },
             {
               "name": "Verlangsamen (Wurfspeer)",
-              "trigger": "When you meet a creature with your throw spear",
-              "effect": "Target speed of movement is reduced by 3 m until the start of your next turn (non-stackable)."
+              "trigger": "Wenn du eine Kreatur mit deinem Wurfspeer triffst",
+              "effect": "Bewegungsgeschwindigkeit des Ziels wird um 3 m bis zum Beginn deines nächsten Zuges reduziert (nicht stapelbar)."
             }
           ]
         },
         {
           "name": "Lanze (Spezial)",
-          "description": "2 hands needed if you are not riding; disadvantage on attacks against targets at a distance of 1.5 m.",
-          "mount_notes": "You have a battlehorse called Trakan, which has a war saddle (advantage of staying on the horse) and simple leather armor (RK = 11 + DEX modifier)."
+          "description": "2 Hände nötig, wenn du nicht reitest; Nachteil auf Angriffe gegen Ziele in 1,5 m Abstand.",
+          "mount_notes": "Du hast ein Schlachtross namens „Trakan“. Es hat einen Kriegssattel (Vorteil darauf, auf dem Pferd zu bleiben) und eine einfache Lederrüstung (RK = 11 + DEX-Modifikator)."
         }
       ]
     },
@@ -422,7 +423,7 @@
       },
       "items": [
         {
-          "name": "Longsword",
+          "name": "Langschwert",
           "quantity": 1,
           "weight": 1.5,
           "item_ref": {
@@ -431,7 +432,7 @@
           }
         },
         {
-          "name": "Chain Tank (heavy, RK = 16, secrecy disadvantage)",
+          "name": "Kettenpanzer (Schwer, RK = 16, Heimlichkeit-Nachteil)",
           "quantity": 1,
           "weight": 25,
           "item_ref": {
@@ -440,12 +441,12 @@
           }
         },
         {
-          "name": "Javelin",
+          "name": "Wurfspeer",
           "quantity": 3,
           "weight": 3,
           "item_ref": {
             "id": "wurfspeer",
-            "name": "Wurfspeer"
+            "name": "Speerpeier"
           }
         },
         {
@@ -458,7 +459,7 @@
           }
         },
         {
-          "name": "Fine Clothes",
+          "name": "Feine Kleidung",
           "quantity": 1,
           "weight": 3,
           "item_ref": {
@@ -467,12 +468,12 @@
           }
         },
         {
-          "name": "Insignia: ring with olive branch emblem",
+          "name": "Insignien: Ring mit Olivenzweig-Emblem",
           "quantity": 1,
           "weight": null
         },
         {
-          "name": "Necklace with owl pendant (Holy symbol)",
+          "name": "Halskette mit Eule-Anhänger (Heiliges Symbol)",
           "quantity": 1,
           "weight": null
         },
@@ -491,7 +492,7 @@
               }
             },
             {
-              "name": "Blanket",
+              "name": "Decke",
               "quantity": 1,
               "weight": 1.5,
               "item_ref": {
@@ -500,7 +501,7 @@
               }
             },
             {
-              "name": "Tinderbox",
+              "name": "Zunderkästchen",
               "quantity": 1,
               "weight": 0.5,
               "item_ref": {
@@ -518,7 +519,7 @@
               }
             },
             {
-              "name": "Holy Water",
+              "name": "Heiliges Wasser",
               "quantity": 2,
               "weight": 1,
               "item_ref": {
@@ -527,17 +528,17 @@
               }
             },
             {
-              "name": "Dice set (d)5d6)",
+              "name": "Würfelset (5W6)",
               "quantity": 1,
               "weight": null
             },
             {
-              "name": "Prayer Scripture Scrolls",
+              "name": "Schriftrollen für Gebete",
               "quantity": 3,
               "weight": null
             },
             {
-              "name": "Ancestral typeface",
+              "name": "Schriftart der Vorfahren",
               "quantity": 1,
               "weight": null
             }
@@ -550,7 +551,7 @@
       ],
       "attuned_magic_items_listed": [
         {
-          "name": "Shield, +1 with olive branch emblem (RK +3 if in your hand)",
+          "name": "Schild, +1 mit Olivenzweig-Emblem (RK +3, wenn in deiner Hand)",
           "quantity": 1,
           "weight": 3
         }
@@ -562,28 +563,28 @@
         "type": "Warhorse",
         "img": "../../assets/icons/pcs/Trakan.png",
         "gear": [
-          "War saddles (advantage of staying on the horse)",
-          "Simple leather armor (RK = 11 + DEX modifier)"
+          "Kriegssattel (Vorteil darauf, auf dem Pferd zu bleiben)",
+          "Einfache Lederrüstung (RK = 11 + DEX-Modifikator)"
         ],
         "statblock_reference": "Warhorse"
       }
     ],
     "personality": {
       "traits": [
-        "People who need help will get it from you as long as you can help under the law."
+        "Menschen, die Hilfe benötigen, werden sie von dir bekommen, solange du im Rahmen des Gesetzes helfen kannst."
       ],
       "ideals": [
-        "The law must be respected by everyone."
+        "Das Gesetz muss von allen eingehalten werden."
       ],
       "motivation": [
-        "You want to become, like your father before you, a famous adventurer and make him proud."
+        "Du willst, wie dein Vater vor dir, ein berühmter Abenteuerer werden und ihn stolz machen."
       ],
       "flaws": [
-        "You are very naive and trust anyone who does not actively threaten you."
+        "Du bist sehr naiv und vertraust jedem, der dich nicht aktiv bedroht."
       ]
     },
     "backstory": {
-      "summary": "Your father, the famous Odysseus of Ethaka (hero of the last great battle of the kingdom), raised you after his example and made you a Paladine of Athena. When you grew up, he sent you out into the world to make a name for yourself."
+      "summary": "Dein Vater, der berühmte Odysseus von Ethaka (Held der letzten großen Schlacht des Königreichs), hat dich nach seinem Vorbild aufgezogen und dich zu einem Paladin der Athene gemacht. Als du erwachsen wurdest, schickte er dich in die Welt, damit du dir selbst einen Namen machst. Beim Abschied floßen keine Tränen; er meinte, irgendwann werdet ihr euch wiedersehen."
     }
   },
   "id": "astyaxvonethaka"

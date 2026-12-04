@@ -1,5 +1,5 @@
 {
-  "name": "Drow House Captain",
+  "name": "Kapitän von Drow House",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,8 +33,8 @@
     "Stealth": 8
   },
   "languages": [
-    "Elvish",
-    "Undercommon"
+    "Elfisch",
+    "Untergemeinsprache"
   ],
   "challenge": {
     "cr": "9",
@@ -43,40 +43,40 @@
   },
   "traits": [
     {
-      "name": "Battle Command",
-      "text": "As a bonus action, the drow targets one ally he can see within 30 feet of him. If the target can see or hear the drow, the target can use its reaction to make one melee attack or to take the Dodge or Hide action."
+      "name": "Battle Command (Befehlshaber)",
+      "text": "Als Bonusaktion zielt der Drow auf einen Verbündeten, den er innerhalb von 9 m um sich sehen kann. Wenn das Ziel den Drow sehen oder hören kann, kann das Ziel seine Reaktion nutzen, um einen Nahkampfangriff zu machen oder die Dodge- oder Hide-Aktion zu ergreifen."
     },
     {
       "name": "Fey Ancestry",
-      "text": "The drow has advantage on saving throws against being charmed, and magic can't put the drow to sleep."
+      "text": "Die Drow hat den Vorteil, Würfe zu retten, um bezaubert zu werden, und Magie kann die Drow nicht einschlafen lassen."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The drow's innate spellcasting ability is Charisma (spell save DC 13). He can innately cast the following spells, requiring no material components:\n\n* At will: <i>dancing lights</i>\n\n* 1/day each: <i>darkness, faerie fire , levitate </i>(self only)",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Fähigkeit des Drows, sich zu zaubern, ist Charisma (Zauberrettungswurf SG 13), er kann von Natur aus die folgenden Zauber wirken, ohne dass es materielle Bestandteile braucht:\n\n* Nach Belieben: <i>Tanzlichter</i>\n\n* jeweils 1/Tag: <i>Dunkelheit, Feenfeuer, Schwevitat </i>(nur selbst)",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat die Drow Nachteil auf Angriffswurf, sowie auf Weisheit (Wahrnehmung) Kontrollen, die auf Sicht angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The drow makes three attacks: two with his scimitar and one with his whip or his hand crossbow."
+      "text": "Der Drow macht drei Angriffe: zwei mit seinem Simitar und einer mit seiner Peitsche oder seiner Handarmbrust."
     },
     {
-      "name": "Scimitar",
+      "name": "Krummsäbel",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage plus 14 (4d6) poison damage.",
+      "text": "Nahkampfwaffenangriff: +8 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 7 (1W6 + 4) Hiebschaden plus 14 (4W6) Giftschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -104,9 +104,9 @@
       ]
     },
     {
-      "name": "Whip",
+      "name": "Peitsche",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 6 (1d4 + 4) slashing damage. If the target is an ally, it has advantage on attack rolls until the end of its next turn.",
+      "text": "Nahkampfwaffenangriff: +8 zu treffen, Reichweite 3 m, ein Ziel. Treffer: 6 (1W4 + 4) Hiebschaden. Wenn das Ziel ein Verbündeter ist, hat es bis zum Ende seiner nächsten Runde einen Vorteil auf Angriffswürfen.",
       "rolls": [
         {
           "kind": "attack",
@@ -127,9 +127,9 @@
       ]
     },
     {
-      "name": "Hand Crossbow",
+      "name": "Handarmbrust",
       "type": "special",
-      "text": "Ranged Weapon Attack: +8 to hit, range 30/120 ft., one target. Hit: 7 (1d6 + 4) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 hour. If the saving throw fails by 5 or more, the target is also unconscious while poisoned in this way. The target regains consciousness if it takes damage or if another creature takes an action to shake it.",
+      "text": "Fernkampfwaffenangriff: +8 zu treffen, Reichweite 9/36 m, ein Ziel. Treffer: 7 (1W6 + 4) Stichschaden, und das Ziel muss auf einem SG-13-Verfassungsschutzwurf erfolgreich sein oder 1 Stunde lang vergiftet werden. Fällt der Rettungswurf um 5 oder mehr aus, ist das Ziel auch unbewusst während dieser Vergiftung. Das Ziel gewinnt wieder Bewusstsein, wenn es Schaden nimmt oder wenn eine andere Kreatur eine Aktion unternimmt, um es zu erschüttern.",
       "rolls": [
         {
           "kind": "save",
@@ -158,13 +158,14 @@
   ],
   "source": "creature",
   "source_page_number": 184,
-  "ac_note": "chain mail",
+  "ac_note": "Kettenrüstung",
   "saving_throws": "Dex +8, Con +6, Wis +6",
-  "senses": "darkvision 120 ft., passive Perception 16",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 16",
   "reactions": [
     {
       "name": "Parry",
-      "text": "The drow adds 3 to his AC against one melee attack that would hit him. To do so, the drow must see the attacker and be wielding a melee weapon."
+      "text": "Der Drow fügt 3 zu seinem AC hinzu, gegen einen Nahkampfangriff, der ihn treffen würde."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

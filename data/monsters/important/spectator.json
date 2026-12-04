@@ -1,5 +1,5 @@
 {
-  "name": "Spectator",
+  "name": "Zuschauer",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -41,10 +41,10 @@
     "Perception": 6
   },
   "languages": [
-    "Deep Speech",
-    "Undercommon; telepathy 120 ft."
+    "Tiefensprache",
+    "Undercommon; telepathy 36 m."
   ],
-  "senses": "Darkvision 120 ft.; Passive Perception 16",
+  "senses": "Dunkelsicht 36 m; Passive Wahrnehmung 16",
   "challenge": {
     "cr": "3",
     "xp": 700,
@@ -53,12 +53,12 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The spectator uses Eye Rays twice."
+      "name": "Mehrfachangriff",
+      "text": "Der Zuschauer benutzt Eye Rays zweimal."
     },
     {
-      "name": "Bite",
-      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.",
+      "name": "Biss",
+      "text": "Nahkampfangriffswurf: +4, Reichweite 1,5 m. Treffer: 5 (1W6 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -79,8 +79,8 @@
       ]
     },
     {
-      "name": "Eye Rays",
-      "text": "The spectator randomly shoots one of the following magical rays at a target it can see within 90 feet of itself (roll 1d4; reroll if the spectator has already used that ray during this turn):\n\n1: Confusion Ray. Wisdom Saving Throw: DC 12. Failure: 5 (2d4) Psychic damage, and the target can't take Reactions until the end of its next turn. On its next turn, the target can't move, and it uses its action to make a melee or ranged attack against a randomly determined creature within range. If the target can't attack, it does nothing on that turn.\n2: Paralyzing Ray. Constitution Saving Throw: DC 12. Failure: The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.\n3: Fear Ray. Wisdom Saving Throw: DC 12. Failure: 5 (2d4) Psychic damage, and the target has the Frightened condition until the end of its next turn.\n4: Wounding Ray. Constitution Saving Throw: DC 12. Failure: 16 (3d10) Necrotic damage. Success: Half damage.",
+      "name": "Augenstrahlen",
+      "text": "Der Zuschauer schießt zufällig einen der folgenden magischen Strahlen auf ein Ziel, das er innerhalb von 27 m von sich selbst sehen kann (Rolle 1W4; erneutes Rollen, wenn der Zuschauer diesen Strahl während dieses Zuges bereits verwendet hat):\n\n1: Confusion Ray. Weisheits-Sparwurf: SG 12. Misserfolg: 5 (2W4) psychischer Schaden, und das Ziel kann Reactions erst am Ende seiner nächsten Runde nehmen. Bei seinem nächsten Zug kann sich das Ziel nicht bewegen, und es nutzt seine Aktion, um einen Nahkampf- oder Fernangriff gegen eine zufällig bestimmte Kreatur in Reichweite zu machen. Wenn das Ziel nicht angreifen kann, tut es nichts in dieser Runde. 2: Lähmender Ray. Verfassungsrettung: SG 12. Misserfolg: Das Ziel hat den Zustand Gelähmt und wiederholt das Save am Ende jeder seiner Runden, wodurch die Wirkung auf sich selbst auf einen Erfolg beendet wird. Nach 1 Minute gelingt es automatisch. 3: Fear Ray. Weisheits-Sparwurf: SG 12. Fehlschlag: 5 (2W4Psychische Schäden, und das Ziel hat den Zustand Verängstigt bis zum Ende seiner nächsten Runde. 4: Verwundender Strahl. Verfassungsrettung: SG 12. Misserfolg: 16 (3W10) nekrotischen Schaden. Erfolg: Halbschaden.",
       "rolls": [
         {
           "kind": "save",
@@ -121,15 +121,15 @@
       ]
     }
   ],
-  "speed_note": "Fly 30 ft. (hover)",
+  "speed_note": "Fly 9 m (Hover)",
   "condition_immunities": [
-    "exhaustion",
-    "prone"
+    "Erschöpfung",
+    "Liegend"
   ],
   "reactions": [
     {
-      "name": "Spell Reflection",
-      "text": "Trigger: The spectator succeeds on a saving throw against a spell, or a spell's attack roll misses it. Response:Dexterity Saving Throw: DC 12, one creature the spectator can see within 120 feet. Failure: 10 (3d6) Force damage.",
+      "name": "Spell Reflexion",
+      "text": "Trigger: Dem Zuschauer gelingt ein Rettungswurf gegen einen Zauber, oder der Angriffswurf eines Zaubers verfehlt ihn. Antwort:Geschicklichkeitsrettung: SG 12, eine Kreatur, die der Zuschauer innerhalb von 36 m sehen kann. Misserfolg: 10 (3W6) Energieschaden.",
       "rolls": [
         {
           "kind": "save",
@@ -150,9 +150,10 @@
     }
   ],
   "habitat": [
-    "Underdark"
+    "Unterreich"
   ],
   "treasure": [
-    "Any"
-  ]
+    "Beliebig"
+  ],
+  "rules_language": "de"
 }

@@ -1,12 +1,12 @@
 {
   "id": "flammenkugel",
-  "name": "Flaming Sphere",
+  "name": "Flammenkugel",
   "level": 2,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a ball of wax)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein Wachsballen)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You create a 5-foot-diameter sphere of fire in an unoccupied space on the ground within range. It lasts for the duration. Any creature that ends its turn within 5 feet of the sphere makes a Dexterity saving throw, taking 2d6 Fire damage on a failed save or half as much damage on a successful one.\n\nAs a Bonus Action, you can move the sphere up to 30 feet, rolling it along the ground. If you move the sphere into a creature's space, that creature makes the save against the sphere, and the sphere stops moving for the turn.\n\nWhen you move the sphere, you can direct it over barriers up to 5 feet tall and jump it across pits up to 10 feet wide. Flammable objects that aren't being worn or carried start burning if touched by the sphere, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+  "text": "Man erschafft eine Feuerkugel mit einem Durchmesser von 1,5 m in einem unbesetzten Raum auf dem Boden innerhalb der Reichweite. Sie hält für die Dauer. Jedes Geschöpf, das seine Wende innerhalb von 1,5 m um die Kugel beendet, macht einen Geschicklichkeits-Sparwurf und nimmt 2W6 Feuerschaden bei einem gescheiterten Save oder halb so viel Schaden bei einem erfolgreichen.\n\nAls Bonusaktion kannst du die Kugel bis zu 9 m hoch bewegen und sie entlang des Bodens rollen. Wenn du die Kugel in den Raum einer Kreatur bewegst, macht diese Kreatur das Save gegen die Kugel und die Kugel hört auf sich zu bewegen.\n\nWenn man die Kugel bewegt, kann man sie über Barrieren von bis zu 1,5 m Höhe lenken und sie über Gruben von bis zu 3 m Breite springen. Entflammbare Objekte, die nicht getragen oder getragen werden, beginnen zu brennen, wenn sie von der Kugel berührt werden, und sie werfen helles Licht in einem Radius von 6 m und schwaches Licht für weitere 6 m ab.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 2.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 275,
   "aliases": [
-    "Flammenkugel"
+    "Flammenkugel",
+    "Flaming Sphere"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "dice": "2d6",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "Any creature that ends its turn within 5 feet of the sphere makes a Dexterity saving throw, taking 2d6 Fire damage on a failed save or half as much damage on a successful one.",
+      "text": "Jede Kreatur, die ihren Zug innerhalb von 1,5 m um die Kugel beendet, macht einen Geschicklichkeits-Sparwurf und nimmt 2W6 Feuerschaden bei einem gescheiterten Save oder halb so viel Schaden bei einem erfolgreichen.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
   "effects": [
     {
       "kind": "light",
-      "text": "Flammable objects that aren't being worn or carried start burning if touched by the sphere, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
+      "text": "Entzündbare Objekte, die nicht getragen oder getragen werden, beginnen zu brennen, wenn sie von der Kugel berührt werden, und es wirft helles Licht in einem Radius von 6 m und schwaches Licht für weitere 6 m ab.",
       "inferred_from_text": true
     }
   ],
@@ -56,7 +57,7 @@
         "dice": "1d6"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 2.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "damage-fire",
     "light",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Flaming Sphere"
   ]
 }

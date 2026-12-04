@@ -1,12 +1,12 @@
 {
   "id": "nathairs-niedertracht",
-  "name": "Nathair's Mischief",
+  "name": "Nathairs Niedertracht",
   "level": 2,
-  "school": "Illusion",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "S, M (a piece of crust from an apple pie)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Illusionsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "S, M (ein Stück Kruste aus einem Apfelkuchen)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You fill a 20-foot cube you can see within range with fey and draconic magic. Roll on the Mischievous Surge table to determine the magical effect produced, and roll again at the start of each of your turns until the spell ends. You can move the cube up to 10 feet before you roll.\n\nMischievous Surge\nd4 | Effect\n1 | The smell of apple pie fills the air, and each creature in the cube must succeed on a Wisdom saving throw or become charmed by you until the start of your next turn.\n2 | Bouquets of flowers appear all around, and each creature in the cube must succeed on a Dexterity saving throw or be blinded until the start of your next turn as the flowers spray water in their faces.\n3 | Each creature in the cube must succeed on a Wisdom saving throw or begin giggling until the start of your next turn. A giggling creature is incapacitated and uses all its movement to move in a random direction.\n4 | Drops of molasses hover in the cube, making it difficult terrain until the start of your next turn.",
+  "text": "Man füllt einen Würfel von 6 m, den man in Reichweite sehen kann, mit fey und drakonischer Magie. Rollen Sie auf dem Mischievous Surge Tisch, um den magischen Effekt zu bestimmen, und rollen Sie wieder am Anfang jeder Ihrer Drehungen, bis der Zauber endet. Sie können den Würfel bis zu 3 m vor dem Rollen bewegen.\n\nMischievo-Anstieg\nd4 | Wirkung\n1 | Der Geruch von Apfelkuchen füllt die Luft, und jede Kreatur im Würfel muss auf einem Weisheits-Ersparniswurf erfolgreich sein oder von dir bis zum Beginn deiner nächsten Runde verzaubert werden.\n2 | Blumenbrüschen erscheinen überall, und jede Kreatur im Würfel muss auf einem Geschicklichkeits-Sparwurf erfolgreich sein oder bis zum Beginn Ihrer nächsten Runde geblendet werden, wenn die Blumen Wasser in ihre Gesichter sprühen.\n3 | Jede Kreatur im Würfel muss mit einem Weisheits-Ersparniswurf erfolgreich sein oder bis zum Beginn der nächsten Runde kichern. Eine kichernde Kreatur ist handlungsunfähig und bewegt sich mit ihrer ganzen Bewegung in eine zufällige Richtung.\n4 | Melassetropfen schweben im Würfel, was es schwierig macht, bis zum Beginn Ihrer nächsten Runde zu landen.",
   "source": "FTD",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-ftd.json",
   "source_page_number": 20,
   "aliases": [
-    "Nathairs Niedertracht"
+    "Nathairs Niedertracht",
+    "Nathair's Mischief"
   ],
   "rolls": [
     {
@@ -43,14 +44,14 @@
       "kind": "condition",
       "condition": "charmed",
       "operation": "apply",
-      "text": "Mischievous Surge\nd4 | Effect\n1 | The smell of apple pie fills the air, and each creature in the cube must succeed on a Wisdom saving throw or become charmed by you until the start of your next turn.",
+      "text": "Mischievo-Anstieg\nd4 | Wirkung\n1 | Der Geruch von Apfelkuchen füllt die Luft, und jede Kreatur im Würfel muss auf einem Weisheits-Ersparniswurf erfolgreich sein oder von dir bis zum Beginn deiner nächsten Runde verzaubert werden.",
       "inferred_from_text": true
     },
     {
       "kind": "condition",
       "condition": "incapacitated",
       "operation": "apply",
-      "text": "A giggling creature is incapacitated and uses all its movement to move in a random direction.",
+      "text": "Eine kichernde Kreatur ist handlungsunfähig und benutzt ihre ganze Bewegung, um sich in eine zufällige Richtung zu bewegen.",
       "inferred_from_text": true
     }
   ],
@@ -80,5 +81,9 @@
     "condition-incapacitated",
     "area",
     "area-cube"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Nathair's Mischief"
   ]
 }

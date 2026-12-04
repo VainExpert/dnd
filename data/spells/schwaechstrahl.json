@@ -1,25 +1,26 @@
 {
   "id": "schwaechstrahl",
-  "name": "Ray of Enfeeblement",
+  "name": "Schwächstrahl",
   "level": 2,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Warlock",
     "Wizard"
   ],
-  "text": "A beam of enervating energy shoots from you toward a creature within range. The target must make a Constitution saving throw. On a successful save, the target has Disadvantage on the next attack roll it makes until the start of your next turn.\n\nOn a failed save, the target has Disadvantage on Strength-based D20 Tests for the duration. During that time, it also subtracts 1d8 from all its damage rolls. The target repeats the save at the end of each of its turns, ending the spell on a success.",
+  "text": "Ein Strahl aus Energie schießt von dir auf eine Kreatur in Reichweite. Das Ziel muss einen konstitutionellen Rettungswurf machen. Bei einem erfolgreichen Save hat das Ziel Nachteile beim nächsten Angriffswurf, den es macht, bis zum Beginn des nächsten Zuges.\n\nBei einem fehlgeschlagenen Save hat das Ziel Nachteile bei stärkebasierten W20-Prüfungen für die Dauer. Während dieser Zeit subtrahiert es auch 1W8 von allen Schadenswürfen. Das Ziel wiederholt das Save am Ende jeder seiner Umdrehungen und beendet den Zauber eines Erfolgs.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 311,
   "aliases": [
-    "Schwächstrahl"
+    "Schwächstrahl",
+    "Ray of Enfeeblement"
   ],
   "rolls": [
     {
@@ -39,7 +40,7 @@
       "targets": [
         "damage-roll"
       ],
-      "text": "During that time, it also subtracts 1d8 from all its damage rolls.",
+      "text": "Während dieser Zeit subtrahiert es auch 1W8 von all seinen Schadensrollen.",
       "inferred_from_text": true
     }
   ],
@@ -59,5 +60,9 @@
     "saving-throw",
     "save-con",
     "roll-modifier"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Ray of Enfeeblement"
   ]
 }

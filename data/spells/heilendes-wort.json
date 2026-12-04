@@ -1,12 +1,12 @@
 {
   "id": "heilendes-wort",
-  "name": "Healing Word",
+  "name": "Heilendes Wort",
   "level": 1,
-  "school": "Abjuration",
-  "casting_time": "1 Bonus Action",
-  "range": "60 feet",
+  "school": "Bannmagie",
+  "casting_time": "1 Bonusaktion",
+  "range": "18 m",
   "components": "V",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,20 +14,21 @@
     "Cleric",
     "Druid"
   ],
-  "text": "A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier.\n\nUsing a Higher-Level Spell Slot. The healing increases by 2d4 for each spell slot level above 1.",
+  "text": "Eine Kreatur deiner Wahl in Reichweite, die du sehen kannst, erhält Trefferpunkte in Höhe von 2W4 plus deinem Zauberwirken-Attributsmodifikator zurück.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. wird die Heilung um 2W4 Trefferpunkte erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 284,
   "aliases": [
-    "Heilendes Wort"
+    "Heilendes Wort",
+    "Healing Word"
   ],
   "damage": [],
   "healing": [
     {
       "dice": "2d4",
       "add_ability_modifier": true,
-      "text": "A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier.",
+      "text": "Eine Kreatur deiner Wahl, die du in Reichweite sehen kannst, erhält Trefferpunkte von 2W4 plus deinen Zauber-Fähigkeits-Modifikator zurück.",
       "inferred_from_text": true
     }
   ],
@@ -40,7 +41,7 @@
         "dice": "2d4"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The healing increases by 2d4 for each spell slot level above 1.",
+      "text": "Die Heilung steigt um 2W4 für jede Zauberschlitzstufe über 1.",
       "inferred_from_text": true
     }
   ],
@@ -55,5 +56,9 @@
     "school-abjuration",
     "healing",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Healing Word"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Fly Dragon",
+  "name": "Fliegendrache",
   "size": "Tiny",
   "type": {
     "type": "dragon",
@@ -37,8 +37,8 @@
     "Stealth": 16
   },
   "languages": [
-    "Common",
-    "Draconic"
+    "Gemeinsprache",
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "18",
@@ -47,21 +47,21 @@
   },
   "traits": [
     {
-      "name": "Legendary Resistance (3/day)",
-      "text": "If the fly dragon fails a saving throw, it\ncan choose to succeed instead."
+      "name": "Legendärer Widerstand (3/Tag)",
+      "text": "Wenn der Fliegendrache einen Rettungswurf nicht schafft, kann er stattdessen Erfolg haben."
     },
     {
-      "name": "Magic Resistance",
-      "text": "The fly dragon has advantage on saving throws\nagainst spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Fliegendrache hat den Vorteil, dass er Würfe gegen Zaubersprüche und andere magische Effekte rettet."
     },
     {
-      "name": "Spellcasting",
-      "text": "The fly dragon is a 20th level spellcaster. Its spellcasting\nability is Charisma (spell save DC 18, +10 to hit with spell attacks). The\nfly dragon’s spells require no material components, and individual fly\ndragons know different sets of spells. A typical list is provided below:\n\n* Cantrips (at will): <i>fire bolt, mage hand, message, minor illusion, prestidigitation, shocking grasp</i>\n\n* 1st level (4/day): <i>detect magic</i>\n\n* 2nd level (3/day): <i>darkness, suggestion</i>\n\n* 3rd level (3/day): <i>haste</i>\n\n* 4th level (3/day): <i>confusion, greater invisibility, wall of fire</i>\n\n* 5th level (3/day): <i>hold monster, telekinesis</i>\n\n* 6th level (2/day): <i>chain lightning, globe of invulnerability</i>\n\n* 7th level (2/day): <i>plane shift, teleport</i>\n\n* 8th level (1/day): <i>dominate monster</i>\n\n* 9th level (1/day): <i>time stop</i>",
+      "name": "Zauberwirken",
+      "text": "Der Fliegendrache ist ein Zauberer der 20. Stufe. Seine Zaubereifähigkeit ist Charisma (Zauberrettungswurf SG 18, +10, um mit Zauberangriffen zu treffen). Die Zaubersprüche des Fliegendrachen erfordern keine materiellen Komponenten und einzelne Fliegendrachen kennen verschiedene Zaubersätze. Eine typische Liste finden Sie unten:\n\n* Cantrips (nach Belieben): <i>Feuerbolzen, Magierhand, Nachricht, kleinere Illusion, Prestidigition, schockierender Griff</i>\n\n* 1. Ebene (4/Tag): <i>Erkennt die Magie</i>\n\n* 2. Ebene (3/Tag): <i>Dunkelheit, Suggestion</i>\n\n* 3. Ebene (3/Tag): <i>Eile</i>\n\n* 4. Stufe (3/Tag): <i>Verwirrung, größere Unsichtbarkeit, Feuermauer</i>\n\n* 5. Stufe (3/Tag): <i>hold monster, telekinesis</i>\n\n* 6. Stufe (2/Tag): <i>Kettenblitze, Globus der Unverwundbarkeit</i>\n\n* 7. Stufe (2/Tag): <i>plane shift, teleport</i>\n\n* 8. Stufe (1/Tag): <i>Dominantes Monster</i>\n\n* 9. Stufe (1/Tag): <i>Zeitstopp</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 18,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -75,14 +75,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The dragon uses its Frightful Presence and makes three\nattacks: one with its bite and two with its claws."
+      "text": "Der Drache benutzt seine schreckliche Präsenz und macht drei Angriffe: einen mit seinem Biss und zwei mit seinen Krallen."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +16 to hit, reach 5 ft., one target. Hit: 12\n(1d4 + 10) piercing damage plus 7 (2d6) fire damage.",
+      "text": "Nahkampfwaffenangriff: +16 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 12 (1W4 + 10) Stichschaden plus 7 (2W6) Feuerschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -110,9 +110,9 @@
       ]
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +16 to hit, reach 5 ft., one target. Hit: 13\n(1d6 + 10) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +16, Reichweite 1,5 m, ein Ziel. Treffer: 13 (1W6 + 10) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -133,9 +133,9 @@
       ]
     },
     {
-      "name": "Frightful Presence",
+      "name": "Schreckliche Präsenz",
       "type": "special",
-      "text": "Each creature of the dragon’s choice that is within\n60 feet of the fly dragon and aware of it must succeed on a DC 19 Wisdom\nsaving throw or become Frightened for 1 minute. A creature can repeat\nthe saving throw at the end of each of its turns, ending the effect on itself\non a success. If a creature’s saving throw is successful or the effect ends\nfor it, the creature is immune to the fly dragon’s Frightful Presence for the\nnext 24 hours.",
+      "text": "Jede Kreatur der Drachenwahl, die sich innerhalb von 18 m vom Fliegendrachen befindet und sich dessen bewusst ist, muss auf einem SG-19-Weisheitsrettungswurf erfolgreich sein oder für 1 Minute Angst haben. Eine Kreatur kann den Rettungswurf am Ende jeder ihrer Drehungen wiederholen und die Wirkung auf sich selbst bei einem Erfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur für die nächsten 24 Stunden immun gegen die schreckliche Präsenz des Fliegendrachens.",
       "rolls": [
         {
           "kind": "save",
@@ -146,9 +146,9 @@
       ]
     },
     {
-      "name": "Fire Breath (Recharge 5–6)",
+      "name": "Feueratmung (Aufladung 5–6)",
       "type": "special",
-      "text": "The dragon exhales fire in a 40-foot cone.\nCreatures in the area must make a DC 19 Dexterity saving throw, taking\n63 (18d6) fire damage, or half as much damage on a successful one. Being\nunderwater doesn’t grant resistance to this damage.",
+      "text": "Der Drache atmet Feuer in einem Kegel von 12 m aus. Kreaturen in der Gegend müssen einen SG-19-Geschicklichkeitsrettungswurf machen, 63 (18W6) Feuerschaden nehmen, oder halb so viel Schaden an einem erfolgreichen. Unter Wasser zu sein, gewährt diesem Schaden keinen Widerstand.",
       "rolls": [
         {
           "kind": "save",
@@ -171,30 +171,30 @@
   ],
   "source": "creature",
   "saving_throws": "Dex +16, Con +13, Wis +9",
-  "senses": "truesight 120 ft., passive Perception 19",
+  "senses": "Wahrer Blick 36 m, Passive Wahrnehmung 19",
   "legendary_actions": [
     {
-      "name": "Move",
-      "text": "The fly dragon moves up to its speed without provoking\nopportunity attacks."
+      "name": "Bewegung",
+      "text": "Der Fliegendrache bewegt sich auf seine Geschwindigkeit, ohne Gelegenheitsangriffe zu provozieren."
     },
     {
-      "name": "Cantrip",
-      "text": "The fly dragon casts a cantrip."
+      "name": "Zaubertrick",
+      "text": "Der Fliegendrache wirft einen Cantrip."
     },
     {
-      "name": "Detect",
-      "text": "The fly dragon makes a Wisdom (Perception) check."
+      "name": "Detekte",
+      "text": "Der Fliegendrache macht einen Weisheits- (Wahrnehmungs-)Check."
     },
     {
-      "name": "Cast a Spell (Costs 3 Actions)",
-      "text": "The fly dragon casts a spell from its list\nof prepared spells, using a spell slot as normal."
+      "name": "Zauber wirken (kostet 3 Aktionen)",
+      "text": "Der Fliegendrache wirft einen Zauber aus seiner Liste der vorbereiteten Zaubersprüche, wobei er wie üblich einen Zauberplatz verwendet."
     }
   ],
-  "legendary_actions_intro": "The fly dragon can take 3 legendary actions, choosing from the options\nbelow. Only one legendary action option can be used at a time and only at\nthe end of another creature’s turn. The fly dragon regains spent legendary\nactions at the start of its turn.",
+  "legendary_actions_intro": "Der Fliegendrache kann 3 legendäre Aktionen ausführen, wobei er aus den folgenden Optionen auswählen kann. Nur eine legendäre Aktionsoption kann gleichzeitig und nur am Ende des Zuges einer anderen Kreatur verwendet werden. Der Fliegendrage gewinnt zu Beginn seines Zuges die verbrachten legendären Aktionen zurück.",
   "lair_actions": [
     {
-      "name": "Searing Wind",
-      "text": "Super-heated air erupts from one or more passages the\nfly dragon can see, filling one or more entire chambers of no more than\na 20-foot radius total with a searing wind. Each creature in the area must\nmake a DC 16 Constitution save, taking 21 (6d6) fire damage on a failed\nsave, or half as much damage on a successful one.",
+      "name": "Siegelwind",
+      "text": "Überhitzte Luft bricht aus einer oder mehreren Passagen aus, die der Fliegendrache sehen kann, und füllt eine oder mehrere ganze Kammern von nicht mehr als einem Radius von 6 m mit einem sengenden Wind. Jedes Geschöpf in der Gegend muss eine SG 16-Konstitution retten, wobei 21 (6W6) Feuerschaden auf eine gescheiterte Rettung oder halb so viel Schaden auf eine erfolgreiche genommen werden.",
       "damage": [
         {
           "type": "fire",
@@ -205,8 +205,8 @@
       ]
     },
     {
-      "name": "Unstable Footing",
-      "text": "A tremor shakes the lair in a 40-foot radius around\nthe fly dragon. Each creature other than the fly dragon in contact with the\nground, walls, or ceilings in that area must succeed on a DC 16 Dexterity\nsaving throw or be knocked prone.",
+      "name": "Instabiler Fußboden",
+      "text": "Ein Zittern schüttelt die Höhle in einem Radius von 12 m um den Fliegendrachen. Jedes andere Geschöpf als der Fliegendrache, das mit dem Boden, den Wänden oder Decken in diesem Bereich in Berührung kommt, muss auf einem SG-16-Geschicklichkeitsrettungswurf erfolgreich sein oder anfällig geschlagen werden.",
       "rolls": [
         {
           "kind": "save",
@@ -217,8 +217,8 @@
       ]
     },
     {
-      "name": "Noxious Fumes",
-      "text": "Volcanic gases form a cloud in a 20-foot radius sphere\ncentered on a point the fly dragon can see within 120 feet of it. The sphere\nspreads around corners, and its area is lightly obscured. It lasts until the\ninitiative count 20 on the next round. Each creature that starts its turn\nin the cloud must succeed on a DC 16 Constitution saving throw or be\npoisoned until the end of its turn. While poisoned in this way, a creature\nis incapacitated.",
+      "name": "Schädliche Dämpfe",
+      "text": "Vulkanische Gase bilden eine Wolke in einer Kugel mit einem Radius von 6 m, die auf einen Punkt zentriert ist, den der Fliegendrache im Umkreis von 36 m sehen kann. Die Kugel breitet sich um Ecken aus und ihr Bereich ist leicht verdeckt. Sie dauert bis zur Initiativeszahl von 20 in der nächsten Runde. Jede Kreatur, die ihre Wende in der Wolke beginnt, muss auf einem SG-16-Konstitutionsrettungswurf erfolgreich sein oder bis zum Ende ihrer Wende vergiftet werden. Während sie auf diese Weise vergiftet wird, ist eine Kreatur handlungsunfähig.",
       "rolls": [
         {
           "kind": "save",
@@ -229,5 +229,6 @@
       ]
     }
   ],
-  "lair_actions_intro": "At an initiative of 20, losing to ties, a fly dragon defending its lair can\ntake a lair action to cause one of the following effects. The fly dragon can’t\nuse the same effect two rounds in a row."
+  "lair_actions_intro": "Auf Initiative von 20 verliert ein Fliegendrache, der seine Höhle verteidigt, die Verbindung.\nEine Höhlenaktion, um einen der folgenden Effekte zu verursachen.\nVerwenden Sie den gleichen Effekt zwei Runden in einer Reihe.",
+  "rules_language": "de"
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Mage Hunter",
+  "name": "Magierjäger",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -35,7 +35,7 @@
     "Insight": 3
   },
   "languages": [
-    "Any two languages"
+    "Zwei beliebige Sprachen"
   ],
   "challenge": {
     "cr": "3",
@@ -44,8 +44,8 @@
   },
   "traits": [
     {
-      "name": "Divine Smite",
-      "text": "When the hunter hits with a melee\nweapon attack, it can expend a spell slot to deal an\naddition 9 (2d8) radiant damage, in addition to the\nweapon's damage. This damage increases by 1d8\nradiant damage per spell slot level above 1st.",
+      "name": "Göttlicher Smite",
+      "text": "Wenn der Jäger mit einem Nahkampfwaffenangriff trifft, kann er einen Zauberplatz aufwenden, um zusätzlich zum Waffenschaden einen Zusatz 9 (2W8) gleißenden Schaden zu verursachen, der pro Zauberschlitzstufe über dem 1. um 1W8 gleißenden Schäden steigt.",
       "damage": [
         {
           "type": "radiant",
@@ -61,17 +61,17 @@
       ]
     },
     {
-      "name": "Great Weapon Fighting Style",
-      "text": "When the hunter rolls a\n1 or 2 on a damage die for an attack with its pike, it\ncan reroll that die and take the second result."
+      "name": "Great Weapon Fighting Style (Deutsche Übersetzung)",
+      "text": "Wenn der Jäger eine 1 oder 2 auf einem Schadenswürfel für einen Angriff mit seinem Hecht rollt, kann er diesen Würfel neu rollen und das zweite Ergebnis nehmen."
     },
     {
-      "name": "Spellcasting",
-      "text": "The hunter is a 6th-level spellcaster. Its\nspellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). The hunter has the\nfollowing paladin spells prepared:\n\n* 1st level (4 slots): <i>bane, detect magic, hunter's mark, shield of faith</i>\n\n* 2nd level (2 slots): <i>hold person, magic weapon, misty step</i>",
+      "name": "Zauberwirken",
+      "text": "Der Jäger ist ein Zauberer der 6. Stufe. Seine Zaubereifähigkeit ist Charisma (Zauberrettungswurf SG 14, +6 to Treffer with Zauberangriffe).\n\n* 1. Ebene (4 Slots): <i>Fluch, entdecken Magie, Jägers Malzeichen, Schild des Glaubens</i>\n\n* 2. Ebene (2 Slots): <i>Halten Sie Person, magische Waffe, nebligen Schritt</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -83,20 +83,20 @@
       ]
     },
     {
-      "name": "Vow of Enmity (1/Day)",
-      "text": "As a bonus action, the\nhunter utters a vow against a creature it can see\nwithin 10 feet. The hunter has advantage on attack\nrolls against that creature for 1 minute or until the\ncreature falls to 0 hit points or falls unconscious."
+      "name": "Gelübde der Feindschaft (1 pro Tag)",
+      "text": "Als Bonusaktion gibt der Jäger ein Gelübde gegen eine Kreatur ab, die er innerhalb von 3 m sehen kann. Der Jäger hat einen Vorteil beim Angriff, wenn er 1 Minute gegen diese Kreatur rollt oder bis die Kreatur auf 0 Trefferpunkte fällt oder bewusstlos wird."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The hunter makes two attacks with its\npike."
+      "text": "Der Jäger macht zwei Angriffe mit seinem Hecht."
     },
     {
       "name": "Pike",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft.,\none target. Hit: 8 (1d10 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +6, Reichweite 3 m, ein Ziel. Treffer: 8 (1W10 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -117,19 +117,20 @@
       ]
     },
     {
-      "name": "Lay on Hands (2/Day)",
+      "name": "Lay on Hands (2 pro Tag)",
       "type": "special",
-      "text": "The hunter touches a creature\nand restores 15 hit points to it."
+      "text": "Der Jäger berührt eine Kreatur und stellt 15 Trefferpunkte wieder her."
     }
   ],
   "source": "creature",
-  "ac_note": "splint mail",
+  "ac_note": "Schienenpost",
   "saving_throws": "Str +3, Dex +2, Con +5, Int +4, Wis +6, Cha +9",
-  "senses": "passive Perception 10",
+  "senses": "Passive Wahrnehmung 10",
   "reactions": [
     {
       "name": "Spell Slash",
-      "text": "When a creature within 10 feet of the\nhunter casts a spell, it can use its reaction to make\na weapon attack against that creature. If that\ncreature is concentrating on a spell, it has\ndisadvantage on the saving throw to maintain its\nconcentration."
+      "text": "Wenn eine Kreatur innerhalb von 3 m vom Jäger einen Zauber ausspricht, kann sie ihre Reaktion nutzen, um einen Waffenangriff gegen diese Kreatur zu machen."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

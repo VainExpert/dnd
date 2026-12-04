@@ -1,5 +1,5 @@
 {
-  "name": "Enchanter",
+  "name": "Verzauberer",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,7 +33,7 @@
     "History": 6
   },
   "languages": [
-    "any four languages"
+    "Vier beliebige Sprachen"
   ],
   "challenge": {
     "cr": "5",
@@ -42,13 +42,13 @@
   },
   "traits": [
     {
-      "name": "Spellcasting",
-      "text": "The enchanter is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). The enchanter has the following wizard spells prepared:\n\n* Cantrips (at will): <i>friends, mage hand, mending, message</i>\n\n* 1st level (4 slots): <i>charm person\\*, mage armor, magic missile</i>\n\n* 2nd level (3 slots): <i>hold person\\*, invisibility, suggestion* </i>\n\n* 3rd level (3 slots): <i>fireball, haste, tongues</i>\n\n* 4th level (3 slots): <i>dominate beast\\*, stoneskin</i>\n\n* 5th level (2 slots): <i>hold monster* </i>\n\n*Enchantment spell of 1st level or higher",
+      "name": "Zauberwirken",
+      "text": "Der Zauberer ist ein Zauberer der 9. Stufe. Seine Zaubereifähigkeit ist Intelligenz (Zauberrettungswurf SG 14, +6, um mit Zauberangriffen zu treffen).\n\n* Cantrips (nach Belieben): <i>Freunde, Magierhand, Ausbessern, Nachricht</i>\n\n* 1. Ebene (4 Slots): <i>Person bezaubern*, Magierrüstung, magische Rakete</i>\n\n* 2. Ebene (3 Slots): <i>Halten Sie Person*, Unsichtbarkeit, Suggestion* </i>\n\n* 3. Ebene (3 Slots): <i>Feuerball, Eile, Zungen</i>\n\n* 4. Ebene (3 Slots): <i>Dominieren Biest*, Steinfell</i>\n\n* 5. Ebene (2 Slots): <i>Haltemonster* </i>\n\n*Verzauberungszauber der 1. Stufe oder höher",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -62,9 +62,9 @@
   ],
   "actions": [
     {
-      "name": "Quarterstaff",
+      "name": "Kampfstab",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d6-1) bludgeoning damage, or 3 (1d8-1) bludgeoning damage if used with two hands.",
+      "text": "Nahkampfwaffenangriff: +2 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 2 (1W6-1) Wuchtschaden oder 3 (1W8-1) Wuchtschader, wenn mit zwei Händen verwendet.",
       "rolls": [
         {
           "kind": "attack",
@@ -94,12 +94,12 @@
     }
   ],
   "source": "creature",
-  "ac_note": "15 with mage armor",
+  "ac_note": "15 mit Magierrüstung",
   "saving_throws": "Int +6, Wis +4",
   "reactions": [
     {
-      "name": "Instinctive Charm (Recharges after the Enchanter Casts an Enchantment Spell of 1st level or Higher)",
-      "text": "The enchanter tries to magically divert an attack made against it, provided that the attacker is within 30 feet of it and visible to it. The enchanter must decide to do so before the attack hits or misses.\n\nThe attacker must make a DC 14 Wisdom saving throw. On a failed save, the attacker targets the creature closest to it, other than the enchanter or itself. If multiple creatures are closest, the attacker chooses which one to target.",
+      "name": "Instinktiver Charme (Ladung nach dem Zauber der Verzauberung von 1st Level oder Höher)",
+      "text": "Der Verzauberer versucht, einen Angriff gegen ihn magisch abzulenken, vorausgesetzt, der Angreifer ist innerhalb von 9 m davon und für ihn sichtbar.\n\nDer Angreifer muss einen SG-14-Weisheitsrettungswurf machen. Bei einem fehlgeschlagenen Save zielt der Angreifer auf die Kreatur, die ihm am nächsten ist, außer dem Verzauberer oder sich selbst.",
       "rolls": [
         {
           "kind": "save",
@@ -110,5 +110,6 @@
       ]
     }
   ],
-  "senses": "passive Perception 11"
+  "senses": "passive Wahrnehmung 11",
+  "rules_language": "de"
 }

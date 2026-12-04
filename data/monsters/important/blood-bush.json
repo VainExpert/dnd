@@ -1,5 +1,5 @@
 {
-  "name": "Blood Bush",
+  "name": "Blutbock",
   "size": "Small",
   "type": {
     "type": "plant",
@@ -38,8 +38,8 @@
   },
   "traits": [
     {
-      "name": "Germinate",
-      "text": "Creatures that are implanted with a blood bush seed begin to suffer\nthe effects of it rapidly germinating inside of them. Once implanted, the\nseed quickly begins to grow and expand. For every 24 hours that elapse,\nthe target must repeat the DC 14 Constitution saving throw, reducing\nits hit point maximum by 5 (1d10) on a failure. The germinating seed\nis destroyed by the immune system on a success. The target dies if this\nreduces its hit point maximum to 0. This reduction to the target’s hit point\nmaximum lasts until the blood bush seed is removed.",
+      "name": "Germinat",
+      "text": "Kreaturen, denen ein Blutbuschsamen implantiert wird, beginnen unter deren rascher Keimung in sich zu leiden. Nach der Implantation beginnt der Samen schnell zu wachsen und sich auszudehnen. Alle 24 Stunden muss das Ziel den SG-14-Konstitutionsrettungswurf wiederholen, wobei sein Trefferpunktmaximum bei einem Ausfall um 5 (1W10) reduziert wird. Der keimende Same wird bei einem Erfolg vom Immunsystem zerstört. Das Ziel stirbt, wenn es sein TrefferpunktMaximum auf 0 reduziert. Diese Reduktion auf das Trefferpunktmaximall des Ziels dauert bis zur Entfernung des Blutbuschsames.",
       "rolls": [
         {
           "kind": "save",
@@ -52,14 +52,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The blood bush makes one attack with its flower darts and\ntwo attacks with its tendrils."
+      "text": "Der Blutbusch macht einen Angriff mit seinen Blumenpfeilen und zwei Angriffe mit seinen Ranken."
     },
     {
       "name": "Tendril",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4\n(1d4 + 2) slashing damage. If the target is a Medium or smaller creature,\nit is grappled (escape DC 12) and restrained, and the blood bush cannot\ngrapple another target.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W4 + 2) Hiebschaden. Wenn das Ziel eine mittlere oder kleinere Kreatur ist, wird es ausgefochten (Flucht SG 12) und zurückgehalten, und der Blutbusch kann kein anderes Ziel bekämpfen.",
       "rolls": [
         {
           "kind": "attack",
@@ -70,7 +70,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 12,
           "inferred_from_text": true
         }
@@ -86,9 +86,9 @@
       ]
     },
     {
-      "name": "Flower Dart",
+      "name": "Blumenpfeifen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +4 to hit, reach 5 ft., one target.\nHit: 5 (1d6 + 2) piercing damage, and the target must succeed on a DC\n14 Constitution saving throw or be implanted with a blood bush seed (see\nGerminate).",
+      "text": "Fernkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 5 (1W6 + 2) Stichschaden, und das Ziel muss auf einem SG-14-Konstitutionsrettungswurf erfolgreich sein oder mit einem Blutbuschsamen implantiert werden (siehe Germinate).",
       "rolls": [
         {
           "kind": "save",
@@ -116,19 +116,20 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "blindsight 30 ft., passive Perception 11",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Blindsicht 9 m, passive Wahrnehmung 11",
   "damage_immunities": [
-    "lightning"
+    "Blitz"
   ],
   "damage_resistances": [
-    "cold, fire"
+    "kalt, Feuer"
   ],
   "damage_vulnerabilities": [
-    "thunder"
+    "Schall"
   ],
   "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/blood-bush",
   "aliases": [
     "Blutbusch"
-  ]
+  ],
+  "rules_language": "de"
 }

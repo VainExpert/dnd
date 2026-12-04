@@ -1,5 +1,5 @@
 {
-  "name": "Beholder Zombie",
+  "name": "Betrachter Zombie",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -38,9 +38,9 @@
   },
   "skills": {},
   "languages": [
-    "understands Deep Speech and Undercommon but can't speak"
+    "Deep Speech und Undercommon versteht, aber nicht sprechen kann"
   ],
-  "senses": "Darkvision 60 ft.; Passive Perception 9",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 9",
   "challenge": {
     "cr": "5",
     "xp": 1800,
@@ -48,8 +48,8 @@
   },
   "traits": [
     {
-      "name": "Undead Fortitude",
-      "text": "If damage reduces the zombie to 0 Hit Points, it makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, the zombie drops to 1 Hit Point instead.",
+      "name": "Untote Stärke",
+      "text": "Wenn der Schaden den Zombie reduziert 0 Trefferpunkte, macht es einen Verfassung sparen Wurf (DC) 5 Wenn der Zombie nicht auf einen erfolgreichen Save trifft, wird er strahlend oder von einem kritischen Treffer getroffen. 1 Stattdessen Point schlagen.",
       "rolls": [
         {
           "kind": "save",
@@ -62,12 +62,12 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The zombie uses Eye Rays twice."
+      "name": "Mehrfachangriff",
+      "text": "Der Zombie benutzt Eye Rays zweimal."
     },
     {
-      "name": "Bite",
-      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 16 (4d6 + 2) Piercing damage.",
+      "name": "Biss",
+      "text": "Nahkampfangriffswurf: +5, Reichweite 1,5 m. Treffer: 16 (4W6 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -88,8 +88,8 @@
       ]
     },
     {
-      "name": "Eye Rays",
-      "text": "The zombie randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll 1d4; reroll if the zombie has already used that ray during this turn):\n\n1: Paralyzing Ray. Constitution Saving Throw: DC 14. Failure: The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.\n2: Fear Ray. Wisdom Saving Throw: DC 14. Failure: 13 (3d8) Psychic damage, and the target has the Frightened condition until the end of its next turn.\n3: Enervation Ray. Constitution Saving Throw: DC 14. Failure: 10 (3d6) Necrotic damage, and the target has the Poisoned condition until the end of its next turn. While Poisoned, the target can't regain Hit Points. Success: Half damage only.\n4: Disintegration Ray. Dexterity Saving Throw: DC 14. Failure: 27 (5d10) Force damage. If the target is a nonmagical object or a creation of magical force, a 10-foot Cube of it disintegrates into dust. Success: Half damage. Failure or Success: If the target is a creature and this damage reduces it to 0 Hit Points, it disintegrates into dust.",
+      "name": "Augenstrahlen",
+      "text": "Der Zombie schießt zufällig einen der folgenden magischen Strahlen auf ein Ziel, das er innerhalb von 36 m von sich selbst sehen kann (Rolle 1W4; erneutes Rollen, wenn der Zombie diesen Strahl während dieses Zuges bereits verwendet hat):\n\n1: Paralysierender Strahl. Verfassungsrettung: SG 14. Misserfolg: Das Ziel hat den Zustand Gelähmt und wiederholt das Save am Ende jeder seiner Runden, wodurch die Wirkung auf sich selbst auf einen Erfolg beendet wird. Nach 1 Minute gelingt es automatisch. 2: Fear Ray. Weisheits-Sparwurf: SG 14. Fehlschlag: 13 (3W8Psychische Schäden, und das Ziel hat den Zustand Verängstigt bis zum Ende seiner nächsten Runde. 3Enervation Ray. Verfassungsrettung: SG 14. Misserfolg: 10 (3W6) nekrotischen Schaden, und das Ziel hat den Zustand Vergiftet bis zum Ende seiner nächsten Runde. Während Poisoned, kann das Ziel nicht wieder Trefferpunkte. Erfolg: Nur halber Schaden. 4: Zerfallstrahl. Geschicklichkeitsersparnis: SG 14. Misserfolg: 27 (5W10) Energieschaden. Wenn das Ziel ein nicht-magisches Objekt oder eine Schöpfung von magischer Kraft ist, zerfällt ein Würfel von 3 m davon in Staub. Erfolg: Halbschaden. Erfolg oder Misserfolg: Wenn das Ziel eine Kreatur ist und dieser Schaden es auf 0 Trefferpunkte reduziert, zerfällt es in Staub.",
       "rolls": [
         {
           "kind": "save",
@@ -137,24 +137,25 @@
       ]
     }
   ],
-  "speed_note": "Fly 20 ft. (hover)",
+  "speed_note": "Fly 6 m (Hover)",
   "saving_throws": {
     "wis": 2
   },
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion",
-    "poisoned",
-    "prone"
+    "Erschöpfung",
+    "Vergiftet",
+    "Liegend"
   ],
   "habitat": [
     "Planar, Shadowfell",
-    "Underdark",
-    "Urban"
+    "Unterreich",
+    "Stadt"
   ],
   "aliases": [
     "Behälter Zombie"
-  ]
+  ],
+  "rules_language": "de"
 }

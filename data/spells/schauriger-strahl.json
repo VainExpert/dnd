@@ -1,24 +1,25 @@
 {
   "id": "schauriger-strahl",
-  "name": "Eldritch Blast",
+  "name": "Schauriger Strahl",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Warlock"
   ],
-  "text": "You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage.\n\nCantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.",
+  "text": "Du schleuderst einen Strahl aus knisternder Energie. Führe einen Fernkampf-Zauberangriff gegen eine Kreatur oder einen Gegenstand in Reichweite aus. Bei einem Treffer erleidet das Ziel 1W10 Energieschaden.\n\nZaubertrick-Aufwertung: Der Zauber erzeugt mehr Strahlen, wenn du die 5. (zwei Strahlen), die 11. (drei Strahlen) und die 17. (vier Strahlen) Stufe erreichst. Du kannst die Strahlen alle auf dasselbe Ziel oder auf jeweils unterschiedliche Ziele lenken. Führe für jeden Strahl einen eigenen Angriffswurf aus. Scheingelände",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 267,
   "aliases": [
-    "Schauriger Strahl"
+    "Schauriger Strahl",
+    "Eldritch Blast"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "type": "force",
       "dice": "1d10",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d10 Force damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W10 Energieschaden.",
       "inferred_from_text": true
     }
   ],
@@ -43,7 +44,7 @@
   "scaling": [
     {
       "basis": "character-level",
-      "text": "Cantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.",
+      "text": "Zaubertrick-Aufwertung. Der Zauber erzeugt zwei Strahlen auf Level 5, drei Strahlen auf Level 11 und vier Strahlen auf Level 17. Ihr könnt die Strahlen auf dasselbe Ziel oder auf verschiedene richten.",
       "inferred_from_text": true
     }
   ],
@@ -64,5 +65,9 @@
     "damage",
     "damage-force",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Eldritch Blast"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Howler",
+  "name": "Brüller",
   "size": "Large",
   "type": {
     "type": "fiend",
@@ -31,7 +31,7 @@
     "Perception": 8
   },
   "languages": [
-    "understands Abyssal but can't speak"
+    "versteht Abyssal, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "8",
@@ -40,20 +40,20 @@
   },
   "traits": [
     {
-      "name": "Pack Tactics",
-      "text": "A howler has advantage on attack rolls against a creature if at least one of the howler's allies is within 5 feet of the creature and the ally isn't incapacitated."
+      "name": "Rudeltaktik",
+      "text": "Ein Brüller hat einen Vorteil beim Angriff gegen eine Kreatur, wenn sich mindestens einer der Verbündeten des Brüllers innerhalb von 1,5 m um die Kreatur befindet und der Verbündete nicht handlungsunfähig ist."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The howler makes two bite attacks."
+      "text": "Der Brüller macht zwei Bissattacken."
     },
     {
       "name": "Rending Bite",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is frightened it takes an additional 22 (4d10) psychic damage. This attack ignores damage resistance.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 10 (2W6 + 3) Stichschaden. Wenn das Ziel erschreckt ist, braucht es zusätzliche 22 (4W10) psychische Schäden. Dieser Angriff ignoriert die Schadenssicherheit.",
       "rolls": [
         {
           "kind": "attack",
@@ -80,9 +80,9 @@
       ]
     },
     {
-      "name": "Mind-Breaking Howl (Recharge 6)",
+      "name": "Mind-Breaking Howl (Aufladung 6)",
       "type": "special",
-      "text": "The howler emits a keening howl in a 60-foot cone. Each creature in that area that isn't deafened must succeed on a DC 16 Wisdom saving throw or be frightened until the end of the howler's next turn. While a creature is frightened in this way, its speed is halved, and it is incapacitated. A target that successfully saves is immune to the Mind-Breaking Howl of all howlers for the next 24 hours.",
+      "text": "Der Brüller strahlt ein scharfes Heulen in einem Kegel von 18 m aus. Jede Kreatur in diesem Bereich, die nicht taub ist, muss auf einem SG-16-Weisheitsrettungswurf erfolgreich sein oder bis zum Ende des nächsten Zuges des Brüllers erschreckt sein. Während eine Kreatur auf diese Weise erschreckt ist, wird ihre Geschwindigkeit halbiert und sie ist außer Gefecht gesetzt. Ein Ziel, das erfolgreich rettet, ist immun gegen das Mind-Breaking-Heulen aller Brüller für die nächsten 24 Stunden.",
       "rolls": [
         {
           "kind": "save",
@@ -95,12 +95,13 @@
   ],
   "source": "creature",
   "source_page_number": 210,
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 15",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 15",
   "condition_immunities": [
-    "frightened"
+    "Verängstigt"
   ],
   "damage_resistances": [
-    "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
-  ]
+    "Kälte, Feuer, Blitz; Prügeln, Stich und Zerkleinern von nicht-magischen Angriffen"
+  ],
+  "rules_language": "de"
 }

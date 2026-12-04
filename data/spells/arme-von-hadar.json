@@ -1,24 +1,25 @@
 {
   "id": "arme-von-hadar",
-  "name": "Arms of Hadar",
+  "name": "Arme von Hadar",
   "level": 1,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "Self (10-foot Emanation)",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Ausstrahlung von 3 m)",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Warlock"
   ],
-  "text": "Invoking Hadar, you cause tendrils to erupt from yourself. Each creature in a 10-foot Emanation originating from you makes a Strength saving throw. On a failed save, a target takes 2d6 Necrotic damage and can't take Reactions until the start of its next turn. On a successful save, a target takes half as much damage only.\n\nUsing a Higher-Level Spell Slot. The damage increases by 2d6 for each spell slot level above 1.",
+  "text": "Wenn du Hadar anrufst, verursachst du Ranken aus dir selbst. Jede Kreatur in einer 3-m-Emanation, die von dir stammt, macht einen Kraftrettungswurf. Bei einem gescheiterten Save nimmt ein Ziel 2W6 nekrotischen Schaden und kann keine Reaktionen bis zum Beginn seiner nächsten Runde nehmen. Bei einem erfolgreichen Save nimmt ein Ziel nur halb so viel Schaden.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 2W6 für jeden Zauberplatz über 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 243,
   "aliases": [
-    "Arme von Hadar"
+    "Arme von Hadar",
+    "Arms of Hadar"
   ],
   "rolls": [
     {
@@ -33,7 +34,7 @@
       "type": "necrotic",
       "dice": "2d6",
       "timing": "failed-save",
-      "text": "On a failed save, a target takes 2d6 Necrotic damage and can't take Reactions until the start of its next turn.",
+      "text": "Bei einem fehlgeschlagenen Save nimmt ein Ziel 2W6 nekrotischen Schaden und kann Reactions erst zum Start seiner nächsten Runde nehmen.",
       "inferred_from_text": true
     }
   ],
@@ -47,7 +48,7 @@
         "dice": "2d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 2d6 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 2W6 für jeden Zauberplatz über 1.",
       "inferred_from_text": true,
       "verification_required": true
     }
@@ -73,5 +74,9 @@
     "scaling",
     "area",
     "area-emanation"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Arms of Hadar"
   ]
 }

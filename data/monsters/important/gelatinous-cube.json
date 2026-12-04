@@ -1,5 +1,5 @@
 {
-  "name": "Gelatinous Cube",
+  "name": "Gallertwürfel",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -37,7 +37,7 @@
   },
   "skills": {},
   "languages": [],
-  "senses": "Blindsight 60 ft.; Passive Perception 8",
+  "senses": "Blindsicht 18 m; Passive Wahrnehmung 8",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -46,7 +46,7 @@
   "traits": [
     {
       "name": "Ooze Cube",
-      "text": "The cube fills its entire space and is transparent. Other creatures can enter that space, but a creature that does so is subjected to the cube's Engulf and has Disadvantage on the saving throw.\n\nCreatures inside the cube have Total Cover, and the cube can hold one Large creature or up to four Medium or Small creatures inside itself at a time.\n\nAs an action, a creature within 5 feet of the cube can pull a creature or an object out of the cube by succeeding on a DC 12 Strength (Athletics) check, and the puller takes 10 (3d6) Acid damage.",
+      "text": "Der Würfel füllt seinen gesamten Raum aus und ist transparent. Andere Kreaturen können diesen Raum betreten, aber eine Kreatur, die das tut, wird dem Engulf des Würfels ausgesetzt und hat Nachteile beim Rettungswurf.\n\nKreaturen im Würfel haben eine totale Abdeckung, und der Würfel kann eine große Kreatur oder bis zu vier mittlere oder kleine Kreaturen gleichzeitig in sich halten.\n\nAls Aktion kann eine Kreatur innerhalb von 1,5 m des Würfels eine Kreatur oder ein Objekt aus dem Würfel ziehen, indem sie auf einem SG 12 Stärke (Athletik) Check erfolgreich ist, und der Puller nimmt 10 (3W6) Säureschaden.",
       "rolls": [
         {
           "kind": "check",
@@ -67,7 +67,7 @@
     },
     {
       "name": "Transparent",
-      "text": "Even when the cube is in plain sight, a creature must succeed on a DC 15 Wisdom (Perception) check to notice the cube if the creature hasn't witnessed the cube move or otherwise act.",
+      "text": "Selbst wenn der Würfel in Sichtweite ist, muss eine Kreatur bei einer SG 15 Weisheit (Wahrnehmung) erfolgreich sein, um den Würfel zu bemerken, wenn die Kreatur nicht Zeuge der Bewegung des Würfels oder einer anderen Handlung geworden ist.",
       "rolls": [
         {
           "kind": "check",
@@ -81,8 +81,8 @@
   ],
   "actions": [
     {
-      "name": "Pseudopod",
-      "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 12 (3d6 + 2) Acid damage.",
+      "name": "Scheinfuß",
+      "text": "Nahkampfangriffswurf: +4, Reichweite 1,5 m. Treffer: 12 (3W6 + 2) Säureschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -103,8 +103,8 @@
       ]
     },
     {
-      "name": "Engulf",
-      "text": "The cube moves up to its Speed without provoking Opportunity Attacks. The cube can move through the spaces of Large or smaller creatures if it has room inside itself to contain them (see the Ooze Cube trait). Dexterity Saving Throw: DC 12, each creature whose space the cube enters for the first time during this move. Failure: 10 (3d6) Acid damage, and the target is engulfed. An engulfed target is suffocating, can't cast spells with a Verbal component, has the Restrained condition, and takes 10 (3d6) Acid damage at the start of each of the cube's turns. When the cube moves, the engulfed target moves with it. An engulfed target can try to escape by taking an action to make a DC 12 Strength (Athletics) check. On a successful check, the target escapes and enters the nearest unoccupied space. Success: Half damage, and the target moves to an unoccupied space within 5 feet of the cube. If there is no unoccupied space, the target fails the save instead.",
+      "name": "Engulfat",
+      "text": "Der Würfel bewegt sich auf seine Geschwindigkeit, ohne Gelegenheitsangriffe zu provozieren. Der Würfel kann sich durch die Räume großer oder kleinerer Kreaturen bewegen, wenn er in sich selbst Platz hat, um sie zu enthalten (siehe Ooze Cube-Merkmal). Geschicklichkeits-Sparwurf: SG 12, jede Kreatur, deren Raum der Würfel während dieses Umzugs zum ersten Mal betritt. Misserfolg: 10 (3W6) Säureschaden, und das Ziel ist verschlungen. Ein verschlungenes Ziel erstickt, kann keine Zauber mit einer verbalen Komponente wirken, hat den Zustand Festgesetzt und nimmt 10 (3W6) Säureschaden zu Beginn jeder Runde des Würfels. Wenn sich der Würfel bewegt, bewegt sich das verschlungene Ziel mit ihm. Ein verschlungenes Ziel kann versuchen zu entkommen, indem es eine Aktion ausführt, um einen SG 12 Strength (Athletics) Check durchzuführen. Bei erfolgreicher Überprüfung entweicht das Ziel und betritt den nächstgelegenen unbesetzten Raum. Erfolg: Halber Schaden, und das Ziel bewegt sich in einen unbesetzten Raum innerhalb von 1,5 m um den Würfel. Wenn es keinen unbesetzten Platz gibt, schlägt das Ziel stattdessen den Speicher fehl.",
       "rolls": [
         {
           "kind": "save",
@@ -138,20 +138,21 @@
     }
   ],
   "damage_immunities": [
-    "acid"
+    "Säure"
   ],
   "condition_immunities": [
-    "blinded",
-    "charmed",
-    "deafened",
-    "exhaustion",
-    "frightened",
-    "prone"
+    "Blind",
+    "Bezaubert",
+    "Taub",
+    "Erschöpfung",
+    "Verängstigt",
+    "Liegend"
   ],
   "habitat": [
-    "Underdark"
+    "Unterreich"
   ],
   "treasure": [
-    "Any"
-  ]
+    "Beliebig"
+  ],
+  "rules_language": "de"
 }

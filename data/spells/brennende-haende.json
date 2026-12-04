@@ -1,25 +1,26 @@
 {
   "id": "brennende-haende",
-  "name": "Burning Hands",
+  "name": "Brennende Hände",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "Self (15-foot Cone)",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Kegel von 4,5 m)",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer",
     "Wizard"
   ],
-  "text": "A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.\n\nFlammable objects in the Cone that aren't being worn or carried start burning.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+  "text": "Du verschießt ein dünnes Flammenband. Jede Kreatur in einem Kegel von 4,5 Metern führt einen Geschicklichkeitsrettungswurf aus. Misslingt der Wurf, so erleidet sie 3W6 Feuerschaden, anderenfalls die Hälfte. Brennbare Gegenstände im Kegel, die nicht getragen oder gehalten werden, beginnen zu brennen.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. wird der Schaden um 1W6 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 248,
   "aliases": [
-    "Brennende Hände"
+    "Brennende Hände",
+    "Burning Hands"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "dice": "3d6",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.",
+      "text": "Jede Kreatur in einem Kegel von 4,5 m macht einen Geschicklichkeit sparenden Wurf, 3W6 Feuerschaden auf einem gescheiterten retten oder halb so viel Schaden auf einem erfolgreichen.",
       "inferred_from_text": true
     }
   ],
@@ -49,7 +50,7 @@
         "dice": "1d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 1.",
       "inferred_from_text": true
     }
   ],
@@ -74,5 +75,9 @@
     "scaling",
     "area",
     "area-cone"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Burning Hands"
   ]
 }

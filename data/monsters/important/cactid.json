@@ -29,8 +29,8 @@
   },
   "skills": {},
   "languages": [
-    "understands Sylvan",
-    "but can't speak"
+    "versteht Sylvan",
+    "Aber kann nicht sprechen"
   ],
   "challenge": {
     "cr": "3",
@@ -39,8 +39,8 @@
   },
   "traits": [
     {
-      "name": "Hail of Needles (1/Day)",
-      "text": "When reduced below 10 hp (even below 0 hp), the cactid releases a hail of needles as a reaction. All creatures within 15 feet take 21 (6d6) piercing damage, or half damage with a successful DC 14 Dexterity saving throw.",
+      "name": "Hail of Needles (1 Pro Tag)",
+      "text": "Bei einer Reduktion unter 10 PS (auch unter 0 PS) setzt die Kakteide als Reaktion einen Nadelhagel frei. Alle Kreaturen innerhalb von 4,5 m nehmen 21 (6W6) Stichschaden oder einen halben Schaden mit einem erfolgreichen SG-14-Geschicklichkeitsrettungswurf.",
       "rolls": [
         {
           "kind": "save",
@@ -61,14 +61,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The cactid makes two attacks with its tendrils and uses Reel."
+      "text": "Die Kakteide macht zwei Angriffe mit ihren Ranken und verwendet Reel."
     },
     {
       "name": "Tendril",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 15 ft., one creature. Hit: 10 (2d6 + 3) bludgeoning damage plus 3 (1d6) piercing damage, and a Medium or smaller target is grappled (escape DC 13). Until this grapple ends, the target is restrained. If the target is neither undead nor a construct, the cactid drains the target's body fluids; at the start of each of the target's turns, the target must make a DC 13 Constitution saving throw. On a failed save, the creature's hit point maximum is reduced by 3 (1d6). If a creature's hit point maximum is reduced to 0 by this effect, the creature dies. This reduction lasts until the creature finishes a long rest and drinks abundant water or until it receives a greater restoration spell or comparable magic. The cactid has two tendrils, each of which can grapple one target at a time.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 4,5 m, eine Kreatur. Treffer: 10 (2W6 + 3) Wuchtschaden plus 3 (1W6) Stichschaden, und ein mittleres oder kleineres Ziel wird erwischt (Flucht SG 13). Bis dieses Greiferende endet, wird das Ziel zurückgehalten. Wenn das Ziel weder ein Untoter noch ein Konstrukt ist, entleert die Kakteide die Körperflüssigkeiten des Ziels; zu Beginn jeder Drehung des Ziels muss das Ziel einen SG-13-Konstitutionsrettungswurf machen. Bei einem fehlgeschlagenen Save wird das Maximum des Trefferpunktes der Kreatur um 3 (1W6) reduziert. Wenn das Maximum eines Kreaturentreffpunktes durch diesen Effekt auf 0 reduziert wird, stirbt die Kreatur. Diese Reduktion dauert, bis die Kreatur eine lange Pause beendet und reichlich Wasser trinkt oder bis sie einen größeren Restaurierungszauber oder vergleichbare Magie erhält. Die Kakteide hat zwei Ranken, von denen jede ein Ziel auf einmal bekämpfen kann.",
       "rolls": [
         {
           "kind": "save",
@@ -85,7 +85,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -108,21 +108,22 @@
       ]
     },
     {
-      "name": "Reel",
+      "name": "Haspel",
       "type": "special",
-      "text": "Each creature grappled by the cactid is pulled up to 5 feet straight toward the cactid."
+      "text": "Jede Kreatur, die von der Kaktide umkämpft wird, wird bis zu 1,5 m gerade in Richtung der Kaktide gezogen."
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 10",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Blindsicht 18 m (blind über diesen Radius hinaus), passive Wahrnehmung 10",
   "condition_immunities": [
-    "blinded, deafened"
+    "geblendet, ohrenbetäubt"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing"
+    "Plüschlingen, Stich"
   ],
   "damage_vulnerabilities": [
-    "fire"
-  ]
+    "Feuer"
+  ],
+  "rules_language": "de"
 }

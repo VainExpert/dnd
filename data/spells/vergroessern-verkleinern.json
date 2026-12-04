@@ -1,12 +1,12 @@
 {
   "id": "vergroessern-verkleinern",
-  "name": "Enlarge/Reduce",
+  "name": "Vergrößern / Verkleinern",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S, M (a pinch of powdered iron)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G, M (eine Prise Eisenpulver)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -16,13 +16,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below). A targeted object must be neither worn nor carried. If the target is an unwilling creature, it can make a Constitution saving throw. On a successful save, the spell has no effect.\n\nEverything that a targeted creature is wearing and carrying changes size with it. Any item it drops returns to normal size at once. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target.\n\nEnlarge. The target's size increases by one category—from Medium to Large, for example. The target also has Advantage on Strength checks and Strength saving throws. The target's attacks with its enlarged weapons or Unarmed Strikes deal an extra 1d4 damage on a hit.\n\nReduce. The target's size decreases by one category—from Medium to Small, for example. The target also has Disadvantage on Strength checks and Strength saving throws. The target's attacks with its reduced weapons or Unarmed Strikes deal 1d4 less damage on a hit (this can't reduce the damage below 1).",
+  "text": "Während der Dauer vergrößert oder reduziert der Zauber ein Geschöpf oder einen Gegenstand, den man in Reichweite sehen kann (siehe unten den gewählten Effekt). Ein Zielobjekt darf weder getragen noch getragen werden.\n\nAlles, was ein Zieltier trägt und trägt, ändert seine Größe. Jeder Gegenstand, den es fallen lässt, kehrt sofort zur normalen Größe zurück. Eine geworfene Waffe oder ein Stück Munition kehrt sofort nach dem Auftreffen oder Verfehlen eines Ziels wieder in die normale Größe zurück.\n\nDas Ziel vergrößert sich um eine Kategorie, von mittelgroß bis groß, zum Beispiel. Das Ziel hat auch Vorteile bei Stärkeprüfungen und Krafteinsparungswürfen. Die Angriffe des Ziels mit seinen vergrößerten Waffen oder unbewaffneten Schlägen verursachen einen zusätzlichen 1W4-Schaden bei einem Treffer.\n\nReduzieren. Die Zielgröße nimmt um eine Kategorie ab, von mittel bis klein, zum Beispiel. Das Ziel hat auch Nachteile bei Stärkeprüfungen und Krafteinsparungswürfen. Die Angriffe des Ziels mit reduzierten Waffen oder unbewaffneten Schlägen verursachen 1W4 weniger Schaden bei einem Treffer (das kann den Schaden nicht unter 1 reduzieren).",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 268,
   "aliases": [
-    "Vergrößern / Verkleinern"
+    "Vergrößern / Verkleinern",
+    "Enlarge/Reduce"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
     {
       "type": "varies",
       "dice": "1d4",
-      "text": "The target's attacks with its enlarged weapons or Unarmed Strikes deal an extra 1d4 damage on a hit.",
+      "text": "Die Angriffe des Ziels mit seinen vergrößerten Waffen oder unbewaffneten Streiks verursachen bei einem Treffer einen zusätzlichen 1W4-Schaden.",
       "inferred_from_text": true
     }
   ],
@@ -60,5 +61,9 @@
     "save-con",
     "damage",
     "damage-varies"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Enlarge/Reduce"
   ]
 }

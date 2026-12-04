@@ -1,12 +1,12 @@
 {
   "id": "erdruetteln",
-  "name": "Earth Tremor",
+  "name": "Erdrütteln",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "10 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "3 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You cause a tremor in the ground within range. Each creature other than you in that area must make a Dexterity saving throw. On a failed save, a creature takes 1d6 bludgeoning damage and is knocked prone. If the ground in that area is loose earth or stone, it becomes difficult terrain until cleared, with each 5-foot-diameter portion requiring at least 1 minute to clear by hand.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.",
+  "text": "Du verursachst ein Zittern im Boden in Reichweite. Jede andere Kreatur als du in diesem Bereich muss einen Geschicklichkeits-Sparwurf machen. Bei einem gescheiterten Save nimmt eine Kreatur 1W6 Wuchtschaden und wird anfällig geschlagen. Wenn der Boden in diesem Bereich lose Erde oder Stein ist, wird es schwierig Terrain bis zur Räumung, wobei jeder 1,5-m-Durchmesser-Abschnitt mindestens 1 Minute benötigt, um von Hand zu löschen.\n\nAuf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher auswerfen, erhöht sich der Schaden um 1W6 für jede Slot-Ebene über dem 1.",
   "source": "XGE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
   "source_page_number": 155,
   "aliases": [
-    "Erdrütteln"
+    "Erdrütteln",
+    "Earth Tremor"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "type": "bludgeoning",
       "dice": "1d6",
       "timing": "failed-save",
-      "text": "On a failed save, a creature takes 1d6 bludgeoning damage and is knocked prone.",
+      "text": "Bei einem gescheiterten Save nimmt eine Kreatur 1W6 Wuchtschaden und wird anfällig geschlagen.",
       "inferred_from_text": true
     }
   ],
@@ -50,7 +51,7 @@
         "dice": "1d6"
       },
       "base_level": 1,
-      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.",
+      "text": "Auf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher auswerfen, erhöht sich der Schaden um 1W6 für jede Slot-Ebene über dem 1.",
       "inferred_from_text": true
     }
   ],
@@ -71,5 +72,9 @@
     "damage",
     "damage-bludgeoning",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Earth Tremor"
   ]
 }

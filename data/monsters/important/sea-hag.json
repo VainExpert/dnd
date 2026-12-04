@@ -1,5 +1,5 @@
 {
-  "name": "Sea Hag",
+  "name": "Seevettel",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -38,11 +38,11 @@
   },
   "skills": {},
   "languages": [
-    "Common",
-    "Giant",
+    "Gemeinsprache",
+    "Riesisch",
     "Primordial (Aquan)"
   ],
-  "senses": "Darkvision 60 ft.; Passive Perception 11",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 11",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -50,12 +50,12 @@
   },
   "traits": [
     {
-      "name": "Amphibious",
-      "text": "The hag can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Die Hag kann Luft und Wasser atmen."
     },
     {
-      "name": "Vile Appearance",
-      "text": "Wisdom Saving Throw: DC 11, any Beast or Humanoid that starts its turn within 30 feet of the hag and can see the hag's true form. Failure: The target has the Frightened condition until the start of its next turn. Success: The target is immune to this hag's Vile Appearance for 24 hours.",
+      "name": "Vile Aussehen",
+      "text": "Weisheitsrettungswurf: SG 11, jedes Tier oder Humanoid, das innerhalb von 9 m um den Hag an der Reihe ist und die wahre Form des Hag sehen kann. Misserfolg: Das Ziel hat den Zustand Verängstigt bis zum Beginn seiner nächsten Runde. Erfolg: Das Ziel ist 24 Stunden lang immun gegen das Vile-Erscheinen dieses Hags.",
       "rolls": [
         {
           "kind": "save",
@@ -67,12 +67,12 @@
     },
     {
       "name": "Coven Magic",
-      "text": "While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save DC 11): Augury, Find Familiar, Identify, Locate Object, Scrying, or Unseen Servant. The hag must finish a Long Rest before using this trait to cast that spell again.",
+      "text": "Während innerhalb von 9 m von mindestens zwei hag Verbündeten, kann die hag einen der folgenden Zauber wirken, keine Materialkomponenten erfordern, mit dem Zauberspruch normale Casting-Zeit, und Intelligenz als Zauberei Fähigkeit verwenden (Zauberrettungswurf SG 11): Augury, Vertrauten finden, Identifizieren, Objekt lokalisieren, Scrying oder Unsichtbar Diener.",
       "rolls": [
         {
           "kind": "save",
           "dc": 11,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -80,8 +80,8 @@
   ],
   "actions": [
     {
-      "name": "Claw",
-      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage.",
+      "name": "Klaue",
+      "text": "Nahkampfangriffswurf: +5, Reichweite 1,5 m. Treffer: 10 (2W6 + 3) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -102,8 +102,8 @@
       ]
     },
     {
-      "name": "Death Glare (Recharge 5–6)",
-      "text": "Wisdom Saving Throw: DC 11, one Frightened creature the hag can see within 30 feet. Failure: If the target has 20 Hit Points or fewer, it drops to 0 Hit Points. Otherwise, the target takes 13 (3d8) Psychic damage.",
+      "name": "Death Glare (Aufladung 5-6)",
+      "text": "Weisheitsrettungswurf: SG 11, eine verängstigte Kreatur, die der Hag innerhalb von 9 m sehen kann. Misserfolg: Wenn das Ziel 20 Trefferpunkte oder weniger hat, fällt es auf 0 Trefferpunkte. Andernfalls nimmt das Ziel 13 (3W8) psychische Schäden.",
       "rolls": [
         {
           "kind": "save",
@@ -122,23 +122,24 @@
       ]
     },
     {
-      "name": "Illusory Appearance",
-      "text": "The hag casts Disguise Self, using Constitution as the spellcasting ability (spell save DC 13). The spell's duration is 24 hours.",
+      "name": "Illusorisches Aussehen",
+      "text": "Die Hag wirft Selbstverkleidung, mit Verfassung als Zauberei Fähigkeit (Zauberrettungswurf-SG) 13Die Dauer des Zaubers ist 24 Stunden.",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     }
   ],
   "habitat": [
-    "Coastal",
-    "Underwater"
+    "Küste",
+    "Unter Wasser"
   ],
   "treasure": [
-    "Arcana"
-  ]
+    "Arkane Kunde"
+  ],
+  "rules_language": "de"
 }

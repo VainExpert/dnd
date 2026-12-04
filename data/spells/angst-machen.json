@@ -1,25 +1,26 @@
 {
   "id": "angst-machen",
-  "name": "Cause Fear",
+  "name": "Angst machen",
   "level": 1,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "60 feet",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
   "components": "V",
-  "duration": "Concentration, up to 1 minute",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Warlock",
     "Wizard"
   ],
-  "text": "You awaken the sense of mortality in one creature you can see within range. A construct or an undead is immune to this effect. The target must succeed on a Wisdom saving throw or become frightened of you until the spell ends. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.",
+  "text": "Du weckst das Gefühl der Sterblichkeit in einem Geschöpf, das du in Reichweite sehen kannst. Ein Konstrukt oder ein Untoter ist immun gegen diesen Effekt. Das Ziel muss auf einem Weisheits-Rettungswurf erfolgreich sein oder sich vor dir fürchten, bis der Zauber endet. Das verängstigte Ziel kann den Rettungswurf am Ende jeder seiner Drehungen wiederholen und die Wirkung auf sich selbst auf einen Erfolg beenden.\n\nAuf höheren Ebenen. Wenn du diesen Zauber mit einem Zauberplatz von 2nd Level oder höher, du kannst eine zusätzliche Kreatur für jede Slot-Ebene oben anvisieren 1Die Kreaturen müssen innerhalb sein 9 m voneinander, wenn du sie anvisierst.",
   "source": "XGE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
   "source_page_number": 151,
   "aliases": [
-    "Angst machen"
+    "Angst machen",
+    "Cause Fear"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "kind": "condition",
       "condition": "frightened",
       "operation": "apply",
-      "text": "The target must succeed on a Wisdom saving throw or become frightened of you until the spell ends.",
+      "text": "Das Ziel muss auf einem Weisheits-Erlösungswurf erfolgreich sein oder sich vor dir fürchten, bis der Zauber endet.",
       "inferred_from_text": true
     }
   ],
@@ -48,7 +49,7 @@
         "amount": 1
       },
       "base_level": 1,
-      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.",
+      "text": "Auf höheren Ebenen. Wenn du diesen Zauber mit einem Zauberplatz von 2nd Level oder höher, du kannst eine zusätzliche Kreatur für jede Slot-Ebene oben anvisieren 1Die Kreaturen müssen innerhalb sein 9 m voneinander, wenn du sie anvisierst.",
       "inferred_from_text": true
     }
   ],
@@ -71,5 +72,9 @@
     "condition",
     "condition-frightened",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Cause Fear"
   ]
 }

@@ -36,11 +36,11 @@
     "Stealth": 10
   },
   "languages": [
-    "Abyssal",
-    "Celestial",
-    "Common",
-    "Gnomish",
-    "telepathy 60 ft."
+    "Abyssisch",
+    "Celestisch",
+    "Gemeinsprache",
+    "Gnomisch",
+    "Telepathie 18 m."
   ],
   "challenge": {
     "cr": "11",
@@ -49,13 +49,13 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The jester's spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). It can innately cast the following spells requiring no components:\n\nAt will: disguise self, grease, inflict wounds, magic mouth, misty step\n\n3/day each: contagion, mirror image\n\n1/day each: delayed blast fireball, finger of death, mislead, seeming",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Zauberei des Narren ist Charisma (Zauberrettungswurf SG 17, +9, um mit Zauberattacken zu treffen) und kann von Natur aus die folgenden Zauber wirken, die keine Komponenten erfordern:\n\nBeliebig: Verkleiden Sie sich, Fett, Wunden zufügen, magischer Mund, nebliger Schritt\n\n3 pro Tag jeweils: Ansteckung, Spiegelbild\n\n1 pro Tag jeder: verzögerte Explosion Feuerball, Finger des Todes, irreführen, scheinen",
       "rolls": [
         {
           "kind": "save",
           "dc": 17,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -67,23 +67,23 @@
       ]
     },
     {
-      "name": "Last Laugh",
-      "text": "Unless it is destroyed in a manner amusing to the god of death that created it, the grim jester is brought back after 1d20 days in a place of the god's choosing."
+      "name": "Letztes Lachen",
+      "text": "Wenn es nicht in einer Weise zerstört wird, die dem Gott des Todes amüsant ist, der es geschaffen hat, wird der grimmige Narr nach 1W20 Tagen an einem Ort der Wahl Gottes zurückgebracht."
     },
     {
-      "name": "Mock the Dying",
-      "text": "Death saving throws made within 60 feet of the jester have disadvantage."
+      "name": "Mock The Dying auf",
+      "text": "Tod rettende würfe, die innerhalb von 18 m des jesters gemacht werden, haben nachteil."
     },
     {
-      "name": "Turn Resistance",
-      "text": "The jester has advantage on saving throws against any effect that turns undead."
+      "name": "Abbiegewiderstand",
+      "text": "Der Narr hat den Vorteil, wenn er Würfe gegen jeden Effekt spart, der Untote werden lässt."
     }
   ],
   "actions": [
     {
-      "name": "Joker's Shuffle (recharge 6)",
+      "name": "Joker's Shuffle (Aufladung 6)",
       "type": "special",
-      "text": "The jester forces one Medium or Small humanoid within 60 feet to make a DC 17 Charisma saving throw. If the saving throw fails, the jester and the target exchange locations via teleportation and an illusion causes them to swap appearance: the jester looks and sounds like the target, and the target looks and sounds like the jester. The illusion lasts for 1 hour unless it is dismissed earlier by the jester as a bonus action, or dispelled (DC 17).",
+      "text": "Der Narr zwingt einen mittleren oder kleinen Humanoiden innerhalb von 18 m, um einen SG-17-Charismarettungswurf zu machen. Wenn der Rettungswurf fehlschlägt, tauschen der Narr und das Ziel über Teleportation und eine Illusion den Ort aus, wo sie ihren Auftritt austauschen: Der Narr sieht aus und klingt wie das Ziel, und das Ziel sieht aus und klingt nach dem Narr. Die Illusion dauert 1 Stunde, es sei denn, er wird früher vom Narr als Bonusaktion abgetan oder zerstreut (SG 17).",
       "rolls": [
         {
           "kind": "save",
@@ -94,9 +94,9 @@
       ]
     },
     {
-      "name": "Killing Joke (recharge 6)",
+      "name": "Killing Joke (Aufladung 6)",
       "type": "special",
-      "text": "The jester performs an ancient, nihilistic joke of necromantic power. This joke has no effect on undead or constructs. All other creatures within 60 feet of the jester must make a DC 17 Wisdom saving throw. Those that fail fall prone in a fit of deadly laughter. The laughter lasts 1d4 rounds, during which time the victim is incapacitated and unable to stand up from prone. At the end of its turn each round, an incapacitated victim must make a successful DC 17 Constitution saving throw or be reduced to 0 hit points. The laughter can be ended early by rendering the victim unconscious or with greater restoration or comparable magic.",
+      "text": "Der Narr führt einen alten nihilistischen Witz nekromantischer Macht aus. Dieser Witz hat keine Auswirkungen auf Untote oder Konstrukte. Alle anderen Kreaturen innerhalb von 18 m um den Narr müssen einen SG-17-Weisheitsrettungswurf machen. Diejenigen, die scheitern, fallen anfällig in einem Anfall tödlichen Gelächters. Das Lachen dauert 1W4 Runden, während derer das Opfer unfähig ist, sich von der Neigung abzuheben. Am Ende jeder Runde muss ein handlungsunfähiges Opfer einen erfolgreichen SG-17 -Verfassungsrettungsschlag machen oder auf 0 Trefferpunkte reduziert werden. Das Lachen kann vorzeitig beendet werden, indem man das Opfer bewusstlos macht oder mit größerer Wiederherstellung oder vergleichbarer Magie.",
       "rolls": [
         {
           "kind": "save",
@@ -114,22 +114,23 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +10, Con +8, Cha +9",
-  "senses": "darkvision 60 ft., passive Perception 17",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 17",
   "damage_immunities": [
-    "necrotic, poison; bludgeoning, piercing, and slashing from nonmagical weapons"
+    "Nekrotisches, Gift; Prügeln, Stich und Zerkleinern von nicht-magischen Waffen"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, poisoned"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, vergiftet"
   ],
   "damage_resistances": [
-    "cold"
+    "Kälte"
   ],
   "reactions": [
     {
-      "name": "Ridicule Hope (recharge 4-6)",
-      "text": "When a spell that restores hit points is cast within 60 feet of the jester, the jester can cause that spell to inflict damage instead of curing it. The damage equals the hit points the spell would have cured."
+      "name": "Lächerliche Hoffnung (Aufladung 4-6)",
+      "text": "Wenn ein Zauber, der Trefferpunkte wiederherstellt, innerhalb von 18 m vom Narr geworfen wird, kann der Narr dazu führen, dass dieser Zauber Schaden verursacht, anstatt ihn zu heilen. Der Schaden entspricht den Trefferpunkten, die der Zauber geheilt hätte."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

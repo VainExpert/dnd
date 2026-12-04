@@ -1,5 +1,5 @@
 {
-  "name": "Cave Fisher",
+  "name": "Höhlenfischer",
   "size": "Medium",
   "type": {
     "type": "monstrosity",
@@ -40,8 +40,8 @@
   },
   "traits": [
     {
-      "name": "Adhesive Filament",
-      "text": "The cave fisher can use its action to extend a sticky filament up to 60 feet, and the filament adheres to anything that touches it. A creature adhered to the filament is grappled by the cave fisher (escape DC 13), and ability checks made to escape this grapple have disadvantage. The filament can be attacked (AC 15; 5 hit points; immunity to poison and psychic damage), but a weapon that fails to sever it becomes stuck to it, requiring an action and a successful DC 13 Strength check to pull free. Destroying the filament causes no damage to the cave fisher, which can extrude a replacement filament on its next turn",
+      "name": "Klebfasern",
+      "text": "Der Höhlenfischer kann seine Wirkung nutzen, um ein klebriges Filament bis zu 18 m auszudehnen, und das Filament haftet an allem, was es berührt. Eine Kreatur, die am Filament haftet, wird vom Höhlenfischer erfasst (Flucht SG 13), und Fähigkeitenüberprüfungen, die durchgeführt werden, um diesem Greifer zu entkommen, haben Nachteile. Das Filament kann angegriffen werden (AC 15; 5 Trefferpunkte; Immunität gegen Gift und psychische Schäden), aber eine Waffe, die es nicht durchtrennt, wird daran haften bleiben, was eine Aktion und eine erfolgreiche SG 13-Stärkeprüfung erfordert, um freizuziehen. Die Zerstörung des Filaments verursacht keinen Schaden für den Höhlenfischer, der bei seinem nächsten Zug ein Ersatzfilament extrudieren kann",
       "rolls": [
         {
           "kind": "check",
@@ -51,31 +51,31 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Flammable Blood",
-      "text": "If the cave fisher drops to half its hit points or fewer, it gains vulnerability to fire damage."
+      "name": "Entzündbares Blut",
+      "text": "Wenn der Höhlenfischer auf die Hälfte oder weniger seiner Trefferpunkte fällt, gewinnt er an Anfälligkeit für Feuerschaden."
     },
     {
-      "name": "Spider Climb",
-      "text": "The cave fisher can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      "name": "Spinnenklettern",
+      "text": "Der Höhlenfischer kann schwierige Oberflächen klettern, auch kopfüber an Decken, ohne eine Fähigkeitsprüfung durchführen zu müssen."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The cave fisher makes two attacks with its claws."
+      "text": "Der Höhlenfischer macht zwei Angriffe mit seinen Klauen."
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 it, one target. Hit: 10 (2d6+3) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 5 es, ein Ziel. Treffer: 10 (2W6+3) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -98,7 +98,7 @@
     {
       "name": "Filament",
       "type": "special",
-      "text": "One creature grappled by the cave fisher's adhesive filament must make a DC 13 Strength saving throw, provided that the target weighs 200 pounds or less. On a failure, the target is pulled into an unoccupied space within 5 feet of the cave fisher, and the cave fisher makes a claw attack against it as a bonus action. Reeling up the target releases anyone else who was attached to the filament. Until the grapple ends on the target, the cave fisher can't extrude another filament.",
+      "text": "Eine Kreatur, die vom Klebefaden des Höhlenfischers gepackt wird, muss einen SG-13-Stärkerettungswurf machen, vorausgesetzt, dass das Ziel 200 Pfund oder weniger wiegt. Bei einem Ausfall wird das Ziel in einen unbesetzten Raum innerhalb von 1,5 m um den Höhlenfischer gezogen und der Höhlenfischer macht einen Krallenangriff gegen ihn als Bonusaktion. Das Aufrollen des Ziels setzt jeden anderen frei, der am Filament befestigt war. Bis der Greifer am Ziel endet, kann der Höhlenfische kein anderes Filament extrudieren.",
       "rolls": [
         {
           "kind": "save",
@@ -110,6 +110,7 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "blindsight 60 ft., passive Perception 12"
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Blindsicht 18 m, passive Wahrnehmung 12",
+  "rules_language": "de"
 }

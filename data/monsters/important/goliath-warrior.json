@@ -1,5 +1,5 @@
 {
-  "name": "Goliath Warrior",
+  "name": "Goliath-Krieger",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,8 +33,8 @@
     "Survival": 2
   },
   "languages": [
-    "Common",
-    "Giant"
+    "Gemeinsprache",
+    "Riesisch"
   ],
   "challenge": {
     "cr": "3",
@@ -44,14 +44,14 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The goliath makes two attacks with\neither its battleaxe or javelin."
+      "text": "Der Goliath macht zwei Angriffe mit entweder seiner Battleaxe oder Spevelin."
     },
     {
-      "name": "Battleaxe",
+      "name": "Streitaxt",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8\n(1d10 + 3) slashing damage if used with two hands.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 7 (1W8 + 3) Hiebschaden oder 8 (1W10 + 3) Hiegschaden, wenn mit zwei Händen verwendet.",
       "rolls": [
         {
           "kind": "attack",
@@ -80,9 +80,9 @@
       ]
     },
     {
-      "name": "Javelin",
+      "name": "Wurfspeer",
       "type": "special",
-      "text": "Melee or Ranged Weap on Attack: +5 to hit,\nreach 5 ft. or range 30/120 feet, one target. Hit: 6\n(1d6 + 3) piercing damage.",
+      "text": "Nahkampf oder Fernkampf Weap on Attack: +5 to Treffer, Reichweite 1,5 m oder Reichweite 9/36 m, ein Ziel. Treffer: 6 (1W6 + 3) Stichschaden.",
       "damage": [
         {
           "type": "piercing",
@@ -95,12 +95,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "hide armor",
-  "senses": "passive Perception 10",
+  "ac_note": "Versteckpanzerung",
+  "senses": "Passive Wahrnehmung 10",
   "reactions": [
     {
       "name": "Stone’s Endurance",
-      "text": "If the goliath takes damage and\nremains above 0 hit points, it can make a\nConstitution saving throw with a DC of 5 + the\ndamage taken. On a success, it gains 5 temporary\nhit points."
+      "text": "Wenn der Goliath Schaden nimmt und oben bleibt 0 Trefferpunkte, kann es eine Verfassung sparen werfen mit einem DC von 5 + der Schaden genommen. Bei einem Erfolg gewinnt es 5 temporäre Trefferpunkte."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

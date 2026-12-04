@@ -1,12 +1,12 @@
 {
   "id": "schmieren",
-  "name": "Grease",
+  "name": "Schmieren",
   "level": 1,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a bit of pork rind or butter)",
-  "duration": "1 minute",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein Stück Schweineschwarte oder Butter)",
+  "duration": "1 Minute",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "Nonflammable grease covers the ground in a 10-foot square centered on a point within range and turns it into Difficult Terrain for the duration.\n\nWhen the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the Prone condition. A creature that enters the area or ends its turn there must also succeed on that save or fall Prone.",
+  "text": "In einem quadratischen Bereich mit drei Metern Kantenlänge um einen Punkt in Reichweite bedeckt nichtbrennbares Fett den Boden und macht ihn für die Wirkungsdauer zu schwierigem Gelände. Wenn das Schmierfett erscheint, muss jede Kreatur in diesem Bereich einen Geschicklichkeitsrettungswurf bestehen, oder sie rutscht aus und stürzt hin, sodass sie den Zustand Liegend hat. Auch Kreaturen, die den Bereich betreten oder ihren Zug darin beginnen, müssen diesen Rettungswurf bestehen, um nicht auszurutschen. Schneesturm",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 280,
   "aliases": [
-    "Schmieren"
+    "Schmieren",
+    "Grease"
   ],
   "rolls": [
     {
@@ -37,7 +38,7 @@
       "kind": "condition",
       "condition": "prone",
       "operation": "apply",
-      "text": "When the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or have the Prone condition.",
+      "text": "Wenn das Fett erscheint, muss jede Kreatur, die in ihrem Bereich steht, einen Geschicklichkeits-Sparwurf erfolgreich machen oder den Zustand Liegend haben.",
       "inferred_from_text": true
     }
   ],
@@ -57,5 +58,9 @@
     "save-dex",
     "condition",
     "condition-prone"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Grease"
   ]
 }

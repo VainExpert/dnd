@@ -1,12 +1,12 @@
 {
   "id": "blitzkoeder",
-  "name": "Lightning Lure",
+  "name": "Blitzköder",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "Self (15-foot-radius)",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Radius 4,5 m)",
   "components": "V",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You create a lash of lightning energy that strikes at one creature of your choice that you can see within 15 feet of you. The target must succeed on a Strength saving throw or be pulled up to 10 feet in a straight line toward you and then take 1d8 lightning damage if it is within 5 feet of you.\n\nThis spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
+  "text": "Du erschaffst eine Blitzenergie, die auf ein Geschöpf deiner Wahl trifft, das du in einem Umkreis von 4,5 m um dich sehen kannst. Das Ziel muss mit einem Kraft-Ersparnis-Wurf erfolgreich sein oder bis zu 3 m in einer geraden Linie auf dich gezogen werden und dann 1W8 Blitzschaden nehmen, wenn es sich innerhalb von 1,5 m von dir befindet.\n\nDer Schaden dieses Zaubers erhöht sich um 1W8, wenn du die 5. Stufe (2W8), die 11. Stufe (3W8) und die 17. Stufe (4W8) berücksichtigst.",
   "source": "TCE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-tce.json",
   "source_page_number": 107,
   "aliases": [
-    "Blitzköder"
+    "Blitzköder",
+    "Lightning Lure"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
     {
       "type": "lightning",
       "dice": "1d8",
-      "text": "The target must succeed on a Strength saving throw or be pulled up to 10 feet in a straight line toward you and then take 1d8 lightning damage if it is within 5 feet of you.",
+      "text": "Das Ziel muss mit einem Kraftsparwurf erfolgreich sein oder bis zu 3 m in einer geraden Linie auf dich zu gezogen werden und dann 1W8 Blitzschaden nehmen, wenn es sich innerhalb von 1,5 m von dir befindet.",
       "inferred_from_text": true
     }
   ],
@@ -59,7 +60,7 @@
         }
       ],
       "target": "damage",
-      "text": "This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
+      "text": "Der Schaden dieses Zaubers erhöht sich um 1W8, wenn du die 5. Stufe (2W8), die 11. Stufe (3W8) und die 17. Stufe (4W8) berücksichtigst.",
       "inferred_from_text": true
     }
   ],
@@ -80,5 +81,9 @@
     "damage",
     "damage-lightning",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Lightning Lure"
   ]
 }

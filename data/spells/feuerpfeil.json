@@ -1,12 +1,12 @@
 {
   "id": "feuerpfeil",
-  "name": "Fire Bolt",
+  "name": "Feuerpfeil",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Fire damage. A flammable object hit by this spell starts burning if it isn't being worn or carried.\n\nCantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).",
+  "text": "Du schleuderst einen Feuerfunken auf eine Kreatur oder einen Gegenstand in Reichweite. Führe einen Fernkampf-Zauberangriff gegen das Ziel aus. Bei einem Treffer erleidet das Ziel 1W10 Feuerschaden. Der Zauber setzt brennbare Gegenstände in Brand, die er trifft und die nicht getragen oder gehalten werden.\n\nZaubertrick-Aufwertung: Der Schaden wird um jeweils 1W10 erhöht, wenn du die 5. (2W10), die 11. (3W10) und die 17. (4W10) Stufe erreichst. Feuerschild",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 274,
   "aliases": [
-    "Feuerpfeil"
+    "Feuerpfeil",
+    "Fire Bolt"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "type": "fire",
       "dice": "1d10",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d10 Fire damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W10 Feuerschaden.",
       "inferred_from_text": true
     }
   ],
@@ -60,7 +61,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W10, wenn Sie die Stufen 5 (2W10), 11 (3W10) und 17 (4W10) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "damage",
     "damage-fire",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Fire Bolt"
   ]
 }

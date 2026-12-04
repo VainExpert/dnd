@@ -1,5 +1,5 @@
 {
-  "name": "Goblin War Shaman",
+  "name": "Goblin-Kriegsschamane",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -30,8 +30,8 @@
   },
   "skills": {},
   "languages": [
-    "Common",
-    "Goblin"
+    "Gemeinsprache",
+    "Goblinisch"
   ],
   "challenge": {
     "cr": "2",
@@ -40,13 +40,13 @@
   },
   "traits": [
     {
-      "name": "Spellcasting",
-      "text": "The shaman is a 3rd-level spellcaster.\nHis spellcasting ability is Intelligence (spell save DC\n12, +4 to hit with spell attacks). He has the\nfollowing Wizard spells prepared:\n\n* Cantrips (at will): <i>fire bolt, minor illusion</i>\n\n* 1st level (4 slots): <i>color spray, grease, mage armor</i>\n\n* 2nd level (2 slots): <i>blindness/deafness, enlarge/reduce</i>",
+      "name": "Zauberwirken",
+      "text": "Der Schamane ist ein Zauberer der 3. Ebene. Seine Zaubereifähigkeit ist Intelligenz (Zauberrettungswurf SG 12, +4, um mit Zauberangriffen zu treffen).\n\n* Cantrips (nach Belieben): <i>Feuerbolzen, kleine Illusion</i>\n\n* 1. Ebene (4 Slots): <i>Farbspray, Fett, Magierpanzerung</i>\n\n* 2. Ebene (2 Slots): <i>Blindheit/Blattheit, vergrößern/reduzieren</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 12,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -60,14 +60,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The goblin makes two attacks with its\nscimitar."
+      "text": "Der Goblin macht zwei Angriffe mit seinem Simitar."
     },
     {
-      "name": "Scimitar",
+      "name": "Krummsäbel",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5\nft., one target. Hit: 5 (1d6 + 2) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 5 (1W6 + 2) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -89,5 +89,6 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60 ft., passive Perception 10"
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 10",
+  "rules_language": "de"
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Shield Guardian",
+  "name": "Schildwächter",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -37,9 +37,9 @@
   },
   "skills": {},
   "languages": [
-    "understands commands given in any language but can't speak"
+    "versteht Befehle, die in jeder Sprache gegeben werden, kann aber nicht sprechen"
   ],
-  "senses": "Blindsight 10 ft.; Darkvision 60 ft.; Passive Perception 10",
+  "senses": "Blindsicht 3 m; Dunkelsicht 18 m; Passive Wahrnehmung 10",
   "challenge": {
     "cr": "7",
     "xp": 2900,
@@ -47,26 +47,26 @@
   },
   "traits": [
     {
-      "name": "Bound",
-      "text": "The guardian is magically bound to an amulet. While the guardian and its amulet are on the same plane of existence, the amulet's wearer can telepathically call the guardian to travel to it, and the guardian knows the distance and direction to the amulet. If the guardian is within 60 feet of the amulet's wearer, half of any damage the wearer takes (round up) is transferred to the guardian."
+      "name": "gebunden",
+      "text": "Der Wächter ist magisch an ein Amulett gebunden. Während der Wächter und sein Amulett auf derselben Existenzebene sind, kann der Träger des Amuletts den Wächter telepathisch anrufen, um zu ihm zu reisen, und der Wächter kennt die Entfernung und Richtung zum Amulett. Wenn der Wächter innerhalb von 18 m vom Träger des Amulets ist, wird die Hälfte des Schadens, den der Träger nimmt (aufgerundet) auf den Wächter übertragen."
     },
     {
       "name": "Regeneration",
-      "text": "The guardian regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point."
+      "text": "Der Wächter gewinnt 10 Trefferpunkte zu Beginn jedes seiner Züge zurück, wenn er mindestens 1 Trefferpunkt hat."
     },
     {
-      "name": "Spell Storing",
-      "text": "A spellcaster who wears the guardian's amulet can cause the guardian to store one spell of level 4 or lower. To do so, the wearer must cast the spell on the guardian while within 5 feet of it. The spell has no effect but is stored within the guardian. Any previously stored spell is lost when a new spell is stored. The guardian can cast the spell stored with any parameters set by the original caster, requiring no spell components and using the caster's spellcasting ability. The stored spell is then lost."
+      "name": "Spellspeicherung",
+      "text": "Ein Zauberkundiger, der das Amulett des Wächters trägt, kann bewirken, dass der Wächter einen Zauberspruch der Stufe 4 oder niedriger speichert. Dazu muss der Träger den Zauberspruch auf den Wächter werfen, während er sich nicht weiter als 1,5 m davon entfernt befindet. Der Zauberspruch hat keine Wirkung, wird aber im Wächter gespeichert. Jeder zuvor gespeicherte Zauberspruch geht verloren, wenn ein neuer Zauberspruch gespeichert wird. Der Wächter kann den gespeicherten Zauberspruch mit allen vom ursprünglichen Zauberkundigen festgelegten Parametern ausstrahlen, wobei keine Zauberkomponenten erforderlich sind und die Zauberwirkfähigkeit des Zauberkundigen verwendet wird. Der gespeicherte Zauberspruch ist dann verloren."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The guardian makes two Fist attacks."
+      "name": "Mehrfachangriff",
+      "text": "Der Wächter macht zwei Faustangriffe."
     },
     {
-      "name": "Fist",
-      "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Bludgeoning damage plus 7 (2d6) Force damage.",
+      "name": "Faust",
+      "text": "Nahkampfangriffswurf: +7, Reichweite 3 m. Treffer: 11 (2W6 + 4) Wuchtschaden plus 7 (2W6) Energieschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -95,23 +95,24 @@
     }
   ],
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "charmed",
-    "exhaustion",
-    "frightened",
-    "paralyzed",
-    "petrified",
-    "poisoned"
+    "Bezaubert",
+    "Erschöpfung",
+    "Verängstigt",
+    "Gelähmt",
+    "Versteinert",
+    "Vergiftet"
   ],
   "reactions": [
     {
-      "name": "Protection",
-      "text": "Trigger: An attack roll hits the wearer of the guardian's amulet while the wearer is within 5 feet of the guardian. Response: The wearer gains a +5 bonus to AC, including against the triggering attack and possibly causing it to miss, until the start of the guardian's next turn."
+      "name": "Schutz",
+      "text": "Trigger: Ein Angriffswurf trifft den Träger des Amuletts des Wächters, während der Träger sich innerhalb von 1,5 m vom Wächter befindet. Antwort: Der Träger erhält einen +5-Bonus auf AC, einschließlich gegen den auslösenden Angriff und möglicherweise dessen Fehlschlag, bis zum Beginn des nächsten Zugs des Wächtern."
     }
   ],
   "habitat": [
-    "Urban"
-  ]
+    "Stadt"
+  ],
+  "rules_language": "de"
 }

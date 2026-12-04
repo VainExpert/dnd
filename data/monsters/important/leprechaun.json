@@ -35,8 +35,8 @@
     "Stealth": 7
   },
   "languages": [
-    "Common",
-    "Sylvan"
+    "Gemeinsprache",
+    "Sylvanisch"
   ],
   "challenge": {
     "cr": "2",
@@ -45,13 +45,13 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The leprechaun’s innate spellcasting ability is\nIntelligence (spell save DC 13, +5 to hit with spell attacks). It can innately\ncast the following spells, requiring no material components:\n\n* At will: <i>dancing lights, hideous laughter, invisibility </i>(self only)<i>, mage hand, magic mouth, major image, minor illusion</i>\n\n* 1/day each: <i>hypnotic pattern, major image</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die angeborene Zauberei des Leprechauns ist Intelligenz (Zauberrettungswurf SG 13, +5, um mit Zauberangriffen zu treffen).\n\n* Nach Belieben: <i>Tanzlichter, abscheuliches Lachen, Unsichtbarkeit </i>(nur selbst)<i>, Magierhand, Zaubermaul, Hauptbild, kleine Illusion</i>\n\n* jeweils 1/Tag: <i>Hypnotisches Muster, Hauptbild</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -63,8 +63,8 @@
       ]
     },
     {
-      "name": "Sneak Attack (1/turn)",
-      "text": "The leprechaun deals an extra 3 (1d6) damage\nwhen it hits a target with a weapon attack and has advantage on the attack\nroll, or when the target is within 5 feet of an ally of the leprechaun that\nisn’t incapacitated and the leprechaun doesn’t have disadvantage on the\nattack roll.",
+      "name": "Sneak Attack (1/Turn)",
+      "text": "Der Leprechaun verursacht zusätzlichen Schaden von 3 (1W6), wenn er ein Ziel mit einem Waffenangriff trifft und einen Vorteil auf dem Angriffswurf hat oder wenn das Ziel innerhalb von 1,5 m von einem Verbündeten des Leprechaun liegt, der nicht handlungsunfähig ist und der Leprechaun keinen Nachteil auf dem Angriffsschlag hat.",
       "damage": [
         {
           "type": "varies",
@@ -77,9 +77,9 @@
   ],
   "actions": [
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range\n20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +5, Reichweite 1,5 m oder Reichweite 6/18 m, ein Ziel. Treffer: 5 (1W4 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -101,11 +101,12 @@
     }
   ],
   "source": "creature",
-  "senses": "passive Perception 16",
+  "senses": "Passive Wahrnehmung 16",
   "condition_immunities": [
-    "charmed"
+    "Bezaubert"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical weapons"
-  ]
+    "Prügeln, Stich und Hieb von nicht-magischen Waffen"
+  ],
+  "rules_language": "de"
 }

@@ -1,25 +1,26 @@
 {
   "id": "gefuehle-besaenftigen",
-  "name": "Calm Emotions",
+  "name": "Gefühle besänftigen",
   "level": 2,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Bard",
     "Cleric"
   ],
-  "text": "Each Humanoid in a 20-foot-radius Sphere centered on a point you choose within range must succeed on a Charisma saving throw or be affected by one of the following effects (choose for each creature):\n\n- The creature has Immunity to the Charmed and Frightened conditions until the spell ends. If the creature was already Charmed or Frightened, those conditions are suppressed for the duration.\n- The creature becomes Indifferent about creatures of your choice that it's Hostile toward. This indifference ends if the target takes damage or witnesses its allies taking damage. When the spell ends, the creature's attitude returns to normal.",
+  "text": "Jeder Humanoide innerhalb einer Kugel mit einem Radius von sechs Metern um einen Punkt deiner Wahl in Reichweite muss einen Charismarettungswurf bestehen, oder einer der folgenden Effekte wirkt auf ihn (wähle für jede Kreatur einen Effekt aus): • Die Kreatur ist für die Wirkungsdauer gegen die Zustände Bezaubert und Verängstigt immun. Wenn die Kreatur bereits bezaubert oder verängstigt war, werden diese Zustände für die Wirkungsdauer unterdrückt. • Die Kreatur wird Kreaturen deiner Wahl gegenüber gleichgültig, denen es feindlich gesinnt war. Diese Gleichgültigkeit endet, wenn das Ziel Schaden erleidet oder sieht, dass seine Verbündeten Schaden erleiden. Wenn der Zauber endet, wird die Haltung der Kreatur wieder normal. Gegenstand aufspüren",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 249,
   "aliases": [
-    "Gefühle besänftigen"
+    "Gefühle besänftigen",
+    "Calm Emotions"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "kind": "condition",
       "condition": "charmed",
       "operation": "immunity",
-      "text": "- The creature has Immunity to the Charmed and Frightened conditions until the spell ends.",
+      "text": "Die Kreatur hat Immunität gegen die bezauberten und verängstigten Bedingungen, bis der Zauber endet.",
       "inferred_from_text": true
     }
   ],
@@ -62,5 +63,9 @@
     "condition-charmed",
     "area",
     "area-sphere"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Calm Emotions"
   ]
 }

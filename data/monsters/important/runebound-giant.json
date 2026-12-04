@@ -1,5 +1,5 @@
 {
-  "name": "Runebound Giant",
+  "name": "Runengebundener Riese",
   "size": "Huge",
   "type": {
     "type": "giant",
@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "Giant"
+    "Riesisch"
   ],
   "challenge": {
     "cr": "8",
@@ -38,8 +38,8 @@
   },
   "traits": [
     {
-      "name": "Runebound",
-      "text": "The giant's body is coated in magical\nrunes granted by a runespeaker that provide it with\nadditional strength. The giant gains one of the\nfollowing runic bonuses:\n* Rune of Destruction – The giant's greatclub\nattacks deal double damage to objects and\nstructures. In addition, when the giant hits a\ncreature with its greatclub, that creature must\nsucceed on a DC 17 Strength saving throw or be\npushed up to 15 feet in a straight line and\nknocked prone.\n* Rune of Immortality – The giant's maximum hit\npoints is increased by 20. In addition, if damage\nreduces the giant to 0 hit points, it must make a\nConstitution saving throw with a DC of 5 + the\ndamage taken, unless the damage was from a\ncritical hit. On a success, the giant drops to 1 hit\npoint instead.\n* Rune of Warding – The giant has advantage on\nsaving throws against spells and other magical\neffects.",
+      "name": "Runengebunden",
+      "text": "Der Riese ist mit magischen Runen überzogen, die ihm von einem Runensprecher verliehen werden und ihm zusätzliche Kraft verleihen.\nRune of Destruction – Die Großklub-Angriffe des Riesen richten doppelten Schaden an Objekten und Strukturen aus. Wenn der Riese mit seinem Großklub eine Kreatur trifft, muss diese Kreatur auf einem SG-17-Stärkerettungswurf erfolgreich sein oder bis zu 4,5 m in einer geraden Linie gestoßen und anfällig geschlagen werden.\nRune of Immortality – Die maximalen Trefferpunkte des Riesen werden erhöht durch 20. Zusätzlich, wenn der Schaden den Riesen auf 0 Trefferpunkte, muss es einen Verfassungs-Sparwurf mit einem DC von 5 + der Schaden genommen, es sei denn, der Schaden war von einem kritischen Treffer. 1 Trefferpunkt stattdessen.\nRune of Warding – Der Riese hat den Vorteil, Würfe gegen Zauber und andere magische Effekte zu retten.",
       "rolls": [
         {
           "kind": "save",
@@ -50,8 +50,8 @@
       ]
     },
     {
-      "name": "Runic Weapon",
-      "text": "The giant's greatclub is imbued with\npowerful arcane runes, causing attacks with that\nweapon to deal an additional 4 (1d8) force damage\n(included in the attack).",
+      "name": "Runenwaffe",
+      "text": "Der große Club des Riesen ist mit mächtigen arkanen Runen durchdrungen, was dazu führt, dass Angriffe mit dieser Waffe zusätzliche 4 (1W8) Energieschaden (im Angriff enthalten) verursachen.",
       "damage": [
         {
           "type": "force",
@@ -64,14 +64,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The giant makes two greatclub attacks."
+      "text": "Der Riese macht zwei Greatclub-Angriffe."
     },
     {
       "name": "Runic Greatclub",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit,\nreach 10 ft., one target. Hit: 19 (3d8 + 6)\nbludgeoning damage plus 4 (1d8) force damage.",
+      "text": "Nahkampfwaffenangriff: +9 zu treffen, Reichweite 3 m, ein Ziel; Treffer: 19 (3W8 + 6) Wuchtschaden plus 4 (1W8) Energieschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -101,7 +101,7 @@
     {
       "name": "Rock",
       "type": "special",
-      "text": "Ranged Weapon Attack: +9 to hit, range\n60/240 ft., one target. Hit: 22 (3d10) + 6)\nbludgeoning damage.",
+      "text": "Fernkampfwaffenangriff: +9 zu treffen, Reichweite 18/72 m, ein Ziel; Treffer: 22 (3W10) + 6 Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -114,9 +114,10 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "passive Perception 9",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Passive Wahrnehmung 9",
   "condition_immunities": [
-    "charmed"
-  ]
+    "Bezaubert"
+  ],
+  "rules_language": "de"
 }

@@ -1,24 +1,25 @@
 {
   "id": "pfeilspalier",
-  "name": "Cordon of Arrows",
+  "name": "Pfeilspalier",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "Touch",
-  "components": "V, S, M (four or more arrows or bolts)",
-  "duration": "8 hours",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Berührung",
+  "components": "V, G, M (vier oder mehr Pfeile oder Bolzen)",
+  "duration": "8 Stunden",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Ranger"
   ],
-  "text": "You touch up to four nonmagical Arrows or Bolts and plant them in the ground in your space. Until the spell ends, the ammunition can't be physically uprooted, and whenever a creature other than you enters a space within 30 feet of the ammunition for the first time on a turn or ends its turn there, one piece of ammunition flies up to strike it. The creature must succeed on a Dexterity saving throw or take 2d4 Piercing damage. The piece of ammunition is then destroyed. The spell ends when none of the ammunition remains planted in the ground.\n\nWhen you cast this spell, you can designate any creatures you choose, and the spell ignores them.\n\nUsing a Higher-Level Spell Slot. The amount of ammunition that can be affected increases by two for each spell slot level above 2.",
+  "text": "Man berührt bis zu vier nicht-magische Pfeile oder Schrauben und pflanzt sie in den Boden in seinem Raum. Bis der Zauber endet, kann die Munition nicht physisch entwurzelt werden, und wenn eine andere Kreatur zum ersten Mal innerhalb von 9 m um die Munition herum in einen Raum eintritt oder dort ihre Wende beendet, fliegt ein Stück Munition hoch, um sie zu treffen. Die Kreatur muss mit einem Geschicklichkeits-Rettungswurf erfolgreich sein oder 2W4 Stichschaden nehmen. Das Stück Munition wird dann zerstört. Der Zauber endet, wenn keine der Munition im Boden gepflanzt bleibt.\n\nWenn du diesen Zauber ausübst, kannst du alle Kreaturen benennen, die du wählst, und der Zauber ignoriert sie.\n\nDie Menge der Munition, die betroffen sein kann, erhöht sich um zwei für jede Zauberschlitzstufe über 2.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 258,
   "aliases": [
-    "Pfeilspalier"
+    "Pfeilspalier",
+    "Cordon of Arrows"
   ],
   "rolls": [
     {
@@ -33,7 +34,7 @@
       "type": "piercing",
       "dice": "2d4",
       "timing": "failed-save",
-      "text": "The creature must succeed on a Dexterity saving throw or take 2d4 Piercing damage.",
+      "text": "Die Kreatur muss auf einem Geschicklichkeits-Sparwurf erfolgreich sein oder 2W4 Stichschaden nehmen.",
       "inferred_from_text": true
     }
   ],
@@ -42,7 +43,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. The amount of ammunition that can be affected increases by two for each spell slot level above 2.",
+      "text": "Die Menge der Munition, die betroffen sein kann, erhöht sich um zwei für jede Zauberschlitzstufe über 2.",
       "inferred_from_text": true
     }
   ],
@@ -63,5 +64,9 @@
     "damage",
     "damage-piercing",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Cordon of Arrows"
   ]
 }

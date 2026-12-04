@@ -1,12 +1,12 @@
 {
   "id": "spruehende-farben",
-  "name": "Color Spray",
+  "name": "Sprühende Farben",
   "level": 1,
-  "school": "Illusion",
-  "casting_time": "1 Action",
-  "range": "Self (15-foot Cone)",
-  "components": "V, S, M (a pinch of colorful sand)",
-  "duration": "Instantaneous",
+  "school": "Illusionsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Kegel von 4,5 m)",
+  "components": "V, G, M (eine Prise bunten Sandes)",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You launch a dazzling array of flashing, colorful light. Each creature in a 15-foot Cone originating from you must succeed on a Constitution saving throw or have the Blinded condition until the end of your next turn.",
+  "text": "Du entfesselst schillernde bunte Lichter. Jede Kreatur in einem von dir ausgehenden Kegel von 4,5 Metern muss einen Konstitutionsrettungswurf bestehen, oder sie ist bis zum Ende deines nächsten Zugs blind. Sprung",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 251,
   "aliases": [
-    "Sprühende Farben"
+    "Sprühende Farben",
+    "Color Spray"
   ],
   "rolls": [
     {
@@ -37,7 +38,7 @@
       "kind": "condition",
       "condition": "blinded",
       "operation": "apply",
-      "text": "Each creature in a 15-foot Cone originating from you must succeed on a Constitution saving throw or have the Blinded condition until the end of your next turn.",
+      "text": "Jede Kreatur in einem Kegel von 4,5 m, die von dir stammt, muss bis zum Ende deines nächsten Zuges einen Verfassungsschutzwurf erfolgreich sein oder den Zustand Blind haben.",
       "inferred_from_text": true
     }
   ],
@@ -61,5 +62,9 @@
     "condition-blinded",
     "area",
     "area-cone"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Color Spray"
   ]
 }

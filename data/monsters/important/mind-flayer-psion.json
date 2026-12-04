@@ -36,9 +36,9 @@
     "Stealth": 4
   },
   "languages": [
-    "Deep Speech",
-    "Undercommon",
-    "telepathy 120 ft."
+    "Tiefensprache",
+    "Untergemeinsprache",
+    "Telepathie 36 m."
   ],
   "challenge": {
     "cr": "8",
@@ -47,17 +47,17 @@
   },
   "traits": [
     {
-      "name": "Magic Resistance",
-      "text": "The mind flayer has advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Mind Flayer hat den Vorteil, Würfe gegen Zaubersprüche und andere magische Effekte zu retten."
     },
     {
-      "name": "Innate Spellcasting (Psionics)",
-      "text": "The mind flayer is a 10th-level spellcaster. Its innate spellcasting ability is Intelligence (spell save DC 15; +7 to hit with spell attacks). It can innately cast the following spells, requiring no components:\n\n* At will: <i>guidance, mage hand, vicious mockery, true strike</i>\n\n* 1st level (4 slots): <i>charm person, command, comprehend languages, sanctuary</i>\n\n* 2nd level (3 slots): <i>crown of madness, phantasmal force, see invisibility</i>\n\n* 3rd level (3 slots): <i>clairvoyance, fear, meld into stone</i>\n\n* 4th level (3 slots): <i>confusion, stone shape</i>\n\n* 5th level (2 slots): <i>scrying, telekinesis</i>",
+      "name": "Angeborene Spellcasting (Psionics)",
+      "text": "Der Mind Flayer ist ein Zauberer der 10. Stufe. Seine angeborene Zauberei ist Intelligenz (Zauberrettungswurf SG 15; +7, um mit Zauberangriffen zu treffen). Er kann von Natur aus die folgenden Zauber wirken, ohne dass Komponenten erforderlich sind:\n\n* Nach Belieben: <i>Führung, Magierhand, bösartiger Spott, wahrer Schlag</i>\n\n* 1. Ebene (4 Slots): <i>Person bezaubern, Kommando, Sprachen verstehen, Heiligtum</i>\n\n* 2. Ebene (3 Slots): <i>Krone des Wahnsinns, phantasmale Kraft, sehen Unsichtbarkeit</i>\n\n* 3. Ebene (3 Slots): <i>Hellsehen, Angst, Verschmelzung zu Stein</i>\n\n* 4. Ebene (3 Slots): <i>Verwechslung, Steinform</i>\n\n* 5. Ebene (2 Slots): <i>Scrying, Telekinese</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -71,9 +71,9 @@
   ],
   "actions": [
     {
-      "name": "Tentacles",
+      "name": "Tentakel",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 15 (2dl0+4) psychic damage. If the target is Medium or smaller, it is grappled (escape DC 15) and must succeed on a DC 15 Intelligence saving throw or be stunned until this grapple ends.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Geschöpf. Treffer: 15 (2dl0+4) psychischer Schaden. Ist das Ziel mittel oder kleiner, wird es erwischt (Flucht SG 15) und muss auf einem SG-15-Intelligenzrettungswurf erfolgreich sein oder bis zum Ende dieses Kampfes betäubt werden.",
       "rolls": [
         {
           "kind": "save",
@@ -90,16 +90,16 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 15,
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Extract Brain",
+      "name": "Extrahieren Gehirn",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one incapacitated humanoid grappled by the mind flayer. Hit: The target takes 55 (10d10) piercing damage. If this damage reduces the target to 0 hit points, the mind flayer kills the target by extracting and devouring its brain.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein unfähiger Humanoider, der vom Mind Flayer angepackt wird. Treffer: Das Ziel erleidet 55 (10W10) Stichschaden. Wenn dieser Schaden das Ziel auf 0 Trefferpunkte reduziert, tötet der Mind Flayer das Ziel, indem er sein Gehirn extrahiert und verschlingt.",
       "rolls": [
         {
           "kind": "attack",
@@ -120,9 +120,9 @@
       ]
     },
     {
-      "name": "Mind Blast (Recharge 5-6)",
+      "name": "Mind Blast (Aufladung 5-6)",
       "type": "special",
-      "text": "The mind flayer magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a DC 15 Intelligence saving throw or take 22 (4d8+4) psychic damage and be stunned for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "text": "Der Geist-Schläger strahlt auf magische Weise psychische Energie in einem Kegel von 18 m aus. Jedes Geschöpf in diesem Bereich muss mit einem SG-15-Intelligenzrettungswurf erfolgreich sein oder 22 (4W8+4) psychische Schäden nehmen und 1 Minute lang betäubt werden. Ein Geschöpf kann den Rettungswurf am Ende jeder seiner Umdrehungen wiederholen, was die Wirkung auf sich selbst auf einen Erfolg beendet.",
       "rolls": [
         {
           "kind": "save",
@@ -143,7 +143,8 @@
     }
   ],
   "source": "creature",
-  "ac_note": "breastplate",
+  "ac_note": "Brustplatte",
   "saving_throws": "Int +7, Wis +6, Cha +6",
-  "senses": "darkvision 120 ft., passive Perception 16"
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 16",
+  "rules_language": "de"
 }

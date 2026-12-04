@@ -1,5 +1,5 @@
 {
-  "name": "Goblin Brute",
+  "name": "Goblinschläger",
   "size": "Small",
   "type": {
     "type": "humanoid",
@@ -32,8 +32,8 @@
     "Athletics": 5
   },
   "languages": [
-    "Common",
-    "Goblin"
+    "Gemeinsprache",
+    "Goblinisch"
   ],
   "challenge": {
     "cr": "2",
@@ -42,8 +42,8 @@
   },
   "traits": [
     {
-      "name": "Slamming Charge",
-      "text": "If the goblin moves at least 15\nfeet straight toward a creature and then hits it with\na battleaxe attack on the same turn, that target\nmust succeed on a DC 13 Strength saving throw or\nbe knocked prone.",
+      "name": "Schlagladung",
+      "text": "Wenn sich der Goblin mindestens 4,5 m gerade auf eine Kreatur zubewegt und sie dann mit einem Kampfaxtangriff in derselben Kurve trifft, muss dieses Ziel auf einem SG-13-Stärkerettungswurf erfolgreich sein oder anfällig geschlagen werden.",
       "rolls": [
         {
           "kind": "save",
@@ -54,20 +54,20 @@
       ]
     },
     {
-      "name": "Relentless Bloodlust",
-      "text": "As long as the goblin has 20\nhit points or fewer, it makes its first attack on each\nturn with advantage and has resistance to\nbludgeoning, piercing, and slashing damage from\nnonmagical weapons."
+      "name": "Unerbittlicher Blutdurst",
+      "text": "Solange der Goblin 20 Trefferpunkte oder weniger hat, macht er seinen ersten Angriff auf jede Runde mit Vorteil und hat Widerstand gegen Prügeln, Stich und Hiebschaden von nicht-magischen Waffen."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The goblin makes two attacks with its\nbattleaxe."
+      "text": "Der Goblin macht zwei Angriffe mit seiner Battleaxe."
     },
     {
-      "name": "Battleaxe",
+      "name": "Streitaxt",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5\nft., one target. Hit: 7 (1d8 + 3) slashing damage, or\n8 (1d10 +3) slashing damage if used with two\nhands.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 7 (1W8 + 3) Hiebschaden oder 8 (1W10 +3) Hiebschaden, wenn mit zwei Händen verwendet.",
       "rolls": [
         {
           "kind": "attack",
@@ -98,7 +98,7 @@
     {
       "name": "Handaxe",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to\nhit, range 20/60 ft., one target. Hit: 7 (1d6 + 3)\nslashing damage.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +5, Reichweite 6/18 m, ein Ziel. Treffer: 7 (1W6 + 3) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -120,5 +120,6 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60ft., passive Perception 9"
+  "senses": "Dunkelsicht 18 m, Passive Wahrnehmung 9",
+  "rules_language": "de"
 }

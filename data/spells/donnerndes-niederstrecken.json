@@ -1,24 +1,25 @@
 {
   "id": "donnerndes-niederstrecken",
-  "name": "Thunderous Smite",
+  "name": "Donnerndes Niederstrecken",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike",
-  "range": "Self",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Bonusaktion, die du unmittelbar nach dem Auftreffen eines Ziels mit einer Melee-Waffe oder einem unbewaffneten Schlag ausführst",
+  "range": "Selbst",
   "components": "V",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "Your strike rings with thunder that is audible within 300 feet of you, and the target takes an extra 2d6 Thunder damage from the attack. Additionally, if the target is a creature, it must succeed on a Strength saving throw or be pushed 10 feet away from you and have the Prone condition.\n\nUsing a Higher-Level Spell Slot. The damage increases by 2d6 for each spell slot level above 1.",
+  "text": "Dein Schlag klingelt mit Donner, der innerhalb von 90 m um dich hörbar ist, und das Ziel nimmt einen zusätzlichen 2W6 Schallschaden vom Angriff. Wenn das Ziel eine Kreatur ist, muss es auf einem Kraftrettungswurf erfolgreich sein oder 3 m von dir weggeschoben werden und den Zustand Liegend haben.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 2W6 für jeden Zauberplatz über 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 334,
   "aliases": [
-    "Donnerndes Niederstrecken"
+    "Donnerndes Niederstrecken",
+    "Thunderous Smite"
   ],
   "rolls": [
     {
@@ -32,7 +33,7 @@
     {
       "type": "thunder",
       "dice": "2d6",
-      "text": "Your strike rings with thunder that is audible within 300 feet of you, and the target takes an extra 2d6 Thunder damage from the attack.",
+      "text": "Dein Schlag klingelt mit einem Donner, der innerhalb von 90 m um dich hörbar ist, und das Ziel nimmt einen zusätzlichen 2W6 Schallschaden vom Angriff.",
       "inferred_from_text": true
     }
   ],
@@ -42,7 +43,7 @@
       "kind": "condition",
       "condition": "prone",
       "operation": "apply",
-      "text": "Additionally, if the target is a creature, it must succeed on a Strength saving throw or be pushed 10 feet away from you and have the Prone condition.",
+      "text": "Wenn das Ziel eine Kreatur ist, muss es außerdem auf einem Kraftrettungswurf erfolgreich sein oder 3 m von dir weggeschoben werden und den Zustand Liegend haben.",
       "inferred_from_text": true
     }
   ],
@@ -54,7 +55,7 @@
         "dice": "2d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 2d6 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 2W6 für jeden Zauberplatz über 1.",
       "inferred_from_text": true,
       "verification_required": true
     }
@@ -80,5 +81,9 @@
     "condition",
     "condition-prone",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Thunderous Smite"
   ]
 }

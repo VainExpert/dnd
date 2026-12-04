@@ -22,7 +22,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, renderCompleteRecord, renderRecordFields, renderRuleRolls, renderRollExpressionHtml } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, findEntity, fetchJson, loadCollectionMetadata, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, renderCompleteRecord, renderRecordFields, renderRuleRolls, renderRollExpressionHtml, damageTypeLabel, characterClassLabel } from "../../lib.js?v=codex-20261008";
 
     const view = document.getElementById("view");
     const titleEl = document.getElementById("title");
@@ -49,7 +49,7 @@
     titleEl.textContent = spell.name || "Zauber";
 
     const level = Number(spell.level ?? 0);
-    const levelLabel = level === 0 ? "Zaubertrick" : `Level ${level}`;
+    const levelLabel = level === 0 ? "Zaubertrick" : `Grad ${level}`;
     const tags = [
       spell.school || null,
       spell.ritual ? "Ritual" : null,
@@ -63,7 +63,7 @@
     const numberSummary = (field, entries) => (Array.isArray(entries) ? entries : []).map(entry => {
       const base = entry.dice ? renderRollExpressionHtml(entry.dice) : escapeHtml(entry.amount ?? "");
       const modifier = entry.add_ability_modifier ? " + Zauberattributsmodifikator" : "";
-      const type = entry.type_choices?.length ? entry.type_choices.join(" / ") : entry.type === "varies" ? "" : entry.type;
+      const type = entry.type_choices?.length ? entry.type_choices.map(damageTypeLabel).join(" / ") : entry.type === "varies" ? "" : damageTypeLabel(entry.type);
       return base ? `<div><b>${field}:</b> ${base}${modifier}${type ? ` · ${escapeHtml(type)}` : ""}</div>` : "";
     }).join("");
 
@@ -93,7 +93,7 @@
       </div>` : ""}
 
       ${(spell.classes && spell.classes.length) ? `<p class="muted" style="margin-top:12px;">
-        <b>Klassen:</b> ${escapeHtml(spell.classes.join(", "))}
+        <b>Klassen:</b> ${escapeHtml(spell.classes.map(characterClassLabel).join(", "))}
       </p>` : ""}
       ${Object.keys(rawSpell).some(key => !["id","name","level","school","casting_time","time","range","components","duration","ritual","concentration","classes","text","html","description","description_html"].includes(key)) ? `<div class="mini-box"><div class="mini-box-title">Weitere Zauberangaben</div>${renderRecordFields(rawSpell, { includeEmpty:false, omit:["id","name","level","school","casting_time","time","range","components","duration","ritual","concentration","classes","text","html","description","description_html"], lookups:{spell:spellLookup} })}</div>` : ""}
       ${renderCompleteRecord(rawSpell, { lookups:{spell:spellLookup} })}

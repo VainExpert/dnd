@@ -1,5 +1,5 @@
 {
-  "name": "Clockwork Hound",
+  "name": "Uhrwerkshund",
   "size": "Medium",
   "type": {
     "type": "construct",
@@ -32,7 +32,7 @@
     "Perception": 4
   },
   "languages": [
-    "understands Common"
+    "versteht Common"
   ],
   "challenge": {
     "cr": "2",
@@ -41,23 +41,23 @@
   },
   "traits": [
     {
-      "name": "Immutable Form",
-      "text": "The clockwork hound is immune to any spell or effect that would alter its form."
+      "name": "Unveränderliche Form",
+      "text": "Der Uhrwerkhund ist immun gegen jeden Zauberspruch oder Effekt, der seine Form verändern würde."
     },
     {
-      "name": "Magic Resistance",
-      "text": "The clockwork hound has advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Uhrwerkhund hat den Vorteil, Würfe gegen Zauber und andere magische Effekte zu retten."
     },
     {
-      "name": "Diligent Tracker",
-      "text": "Clockwork hounds are designed to guard areas and track prey. They have advantage on all Wisdom (Perception) and Wisdom (Survival) checks when tracking."
+      "name": "Diligenter Tracker",
+      "text": "Uhrwerkhunde sind so konzipiert, dass sie die Gebiete schützen und Beute verfolgen. Sie haben bei der Verfolgung Vorteile bei allen Weisheits- (Wahrnehmung) und Weisheits- (Überlebens-) Kontrollen."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 16 (2d10 + 5) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 16 (2W10 + 5) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -78,9 +78,9 @@
       ]
     },
     {
-      "name": "Tripping Tongue",
+      "name": "Zunge ausfahren",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 15 ft., one target. Hit: 9 (1d8 + 5) slashing damage, and the target must succeed on a DC 13 Strength saving throw or be knocked prone.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 4,5 m, ein Ziel. Treffer: 9 (1W8 + 5) Hiebschaden, und das Ziel muss auf einem SG-13-Stärkerettungswurf erfolgreich sein oder anfällig geschlagen werden.",
       "rolls": [
         {
           "kind": "save",
@@ -107,9 +107,9 @@
       ]
     },
     {
-      "name": "Explosive Core",
+      "name": "Sprengstoffkern",
       "type": "special",
-      "text": "The mechanism that powers the hound explodes when the construct is destroyed. All creatures within 5 feet of the hound take 7 (2d6) fire damage, or half damage with a successful DC 12 Dexterity saving throw.",
+      "text": "Der Mechanismus, der den Hund antreibt, explodiert, wenn das Konstrukt zerstört wird. Alle Kreaturen innerhalb von 1,5 m um den Hund nehmen 7 (2W6) Feuerschaden oder halben Schaden mit einem erfolgreichen SG-12-Geschicklichkeitsrettungswurf.",
       "rolls": [
         {
           "kind": "save",
@@ -129,13 +129,14 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +4, Con +4",
-  "senses": "darkvision 60 ft., passive Perception 14",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 14",
   "damage_immunities": [
-    "poison, psychic"
+    "Gift, Psyche"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
-  ]
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
+  ],
+  "rules_language": "de"
 }

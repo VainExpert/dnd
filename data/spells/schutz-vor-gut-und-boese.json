@@ -1,12 +1,12 @@
 {
   "id": "schutz-vor-gut-und-boese",
-  "name": "Protection from Evil and Good",
+  "name": "Schutz vor Gut und Böse",
   "level": 1,
-  "school": "Abjuration",
-  "casting_time": "1 Action",
-  "range": "Touch",
-  "components": "V, S, M (a flask of Holy Water worth 25+ GP, which the spell consumes)",
-  "duration": "Concentration, up to 10 minutes",
+  "school": "Bannmagie",
+  "casting_time": "1 Aktion",
+  "range": "Berührung",
+  "components": "V, G, M (eine Flasche Weihwasser im Wert von 25+ GP, die der Zauber konsumiert)",
+  "duration": "Konzentration bis zu 10 Minuten",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -16,13 +16,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can't be possessed by or gain the Charmed or Frightened conditions from them. If the target is already possessed, Charmed, or Frightened by such a creature, the target has Advantage on any new saving throw against the relevant effect.",
+  "text": "Bis zum Ende des Zaubers ist eine willige Kreatur, die du berührst, gegen Kreaturen geschützt, die Aberrationen, Himmlische Wesen, Elementare, Fey, Fiends oder Untote sind. Der Schutz gewährt mehrere Vorteile. Kreaturen dieser Art haben Nachteile bei Angriffswurf gegen das Ziel. Das Ziel kann auch nicht von ihnen besessen werden oder die bezauberten oder verängstigten Bedingungen gewinnen. Wenn das Ziel bereits von einer solchen Kreatur besessen, bezaubert oder verängstigt ist, hat das Ziel einen Vorteil bei jedem neuen Rettungswurf gegenüber dem relevanten Effekt.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 309,
   "aliases": [
-    "Schutz vor Gut und Böse"
+    "Schutz vor Gut und Böse",
+    "Protection from Evil and Good"
   ],
   "damage": [],
   "healing": [],
@@ -31,7 +32,7 @@
       "kind": "condition",
       "condition": "charmed",
       "operation": "apply",
-      "text": "The target also can't be possessed by or gain the Charmed or Frightened conditions from them.",
+      "text": "Das Ziel kann auch nicht von ihnen besessen sein oder die bezauberten oder verängstigten Bedingungen von ihnen gewinnen.",
       "inferred_from_text": true
     }
   ],
@@ -49,5 +50,9 @@
     "concentration",
     "condition",
     "condition-charmed"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Protection from Evil and Good"
   ]
 }

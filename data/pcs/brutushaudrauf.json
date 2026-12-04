@@ -5,12 +5,12 @@
       "name": "Brutus Haudrauf",
       "player_name": "Martin",
       "class": {
-        "name": "Barbarian",
+        "name": "Barbar",
         "level": 3,
-        "subclass": "Path of the Berserker"
+        "subclass": "Pfad des Berserkers"
       },
-      "race": "Half-Orc",
-      "background": "Pirate",
+      "race": "Halb-Orc",
+      "background": "Pirat",
       "alignment": "Chaotic Neutral",
       "deity": null,
       "gender": "Male",
@@ -108,7 +108,7 @@
       },
       "attacks_and_cantrips": [
         {
-          "name": "Malignant large axe*",
+          "name": "Bösartige Großaxt*",
           "attack_bonus": 5,
           "damage": "1d12+3 stroke",
           "properties": [
@@ -119,8 +119,8 @@
             "*-effect"
           ],
           "notes": [
-            "A magical item tuned.",
-            "*-Effect: If you hit critically with this weapon, you will do +7 extra damage of the weapon type."
+            "Eingestimmtes magisches Item.",
+            "*-Effekt: Bei kritischem Treffer mit dieser Waffe machst du +7 Extraschaden des Waffentyps."
           ]
         },
         {
@@ -135,7 +135,7 @@
             "Torture"
           ],
           "notes": [
-            "Weapons mastery: torment (see talents)."
+            "Waffenmeisterung: Peinigen (siehe Talente)."
           ],
           "item_ref": {
             "id": "handaxt",
@@ -143,7 +143,7 @@
           }
         },
         {
-          "name": "Club",
+          "name": "Knüppel",
           "attack_bonus": 5,
           "damage": "1d4+3 Force",
           "properties": [
@@ -180,10 +180,10 @@
         ],
         "bonus_actions": [
           "Wut (siehe Merkmale)",
-          "Prolong anger (see features)"
+          "Wut verlängern (siehe Merkmale)"
         ],
         "reactions": [
-          "Attack of opportunity"
+          "Gelegenheitsangriff"
         ],
         "special": [
           "Persistence (see characteristics)"
@@ -198,14 +198,14 @@
       ],
       "weapons": [
         "Simple Weapons",
-        "Weapons of war"
+        "Kriegswaffen"
       ],
       "tools": [
         "Navigator's Tools",
         "Wasserfahrzeuge"
       ],
       "languages": [
-        "Common",
+        "Gemeinsprache",
         "Orcic"
       ]
     },
@@ -213,8 +213,8 @@
     "features": {
       "class": [
         {
-          "name": "Unprotected defence",
-          "description": "Without armor, your RK = 10 + your DEX modifier + your CON modifier+ a shield bonus (if worn)."
+          "name": "Ungeschützte Verteidigung",
+          "description": "Ohne Rüstung ist deine RK = 10 + dein DEX-Modifikator + dein CON-Modifikator + ein Schild-Bonus (falls getragen)."
         },
         {
           "name": "Wut",
@@ -225,106 +225,107 @@
             "short_rest": 1
           },
           "requirements": [
-            "You must not wear heavy armor."
+            "Du darfst keine schwere Rüstung tragen."
           ],
-          "duration": "Until the end of your next train; extendable per train up to a maximum of 10 minutes",
+          "duration": "Bis zum Ende deines nächsten Zuges; verlängerbar pro Zug bis max. 10 Minuten",
           "effects": [
-            "Damage resistance to blowing, punching and balancing damage",
-            "In the case of STR attacks: +2 extra damage of the weapon type",
-            "Advantage in all STR-throws",
-            "No concentration for spells or spells work"
+            "Schadensresistenz gegen Hieb-, Stich- und Wuchtschaden",
+            "Bei STR-Angriffen: +2 Extraschaden des Waffentyps",
+            "Vorteil bei allen STR-Würfen",
+            "Keine Konzentration für Zauber oder Zauber wirken"
           ],
           "rage_ends_if": [
-            "You finish your turn without having made an attack against an opponent since your last move, or without forcing an opponent to make a rescue throw",
-            "You will be incapable of fighting",
-            "You are wearing heavy armor"
+            "Du beendest deinen Zug, ohne seit deinem letzten Zug einen Angriff gegen einen Gegner gemacht zu haben, oder ohne einen Gegner zu einem Rettungswurf gezwungen zu haben",
+            "Du wirst kampfunfähig",
+            "Du ziehst eine schwere Rüstung an"
           ],
           "rage_extend_methods": [
             "Make an attack against an opponent",
-            "Forcing an opponent to make a rescue throw",
+            "Einen Gegner zu einem Rettungswurf zwingen",
             "Use Bonus Action to Prolong Anger"
           ]
         },
         {
-          "name": "Reckless attacks",
-          "description": "You can make a reckless decision on your first attack on your turn, and you get an advantage on all the attack rolls with STR until the start of your next move."
+          "name": "Rücksichtslose Angriffe",
+          "description": "Bei deinem ersten Angriff in deinem Zug kannst du dich rücksichtlos entscheiden. Du bekommst Vorteil auf alle Angriffswürfe mit STR bis zum Beginn deines nächsten Zuges. Angriffe gegen dich haben solange auch Vorteil."
         },
         {
-          "name": "Hazard detection",
-          "description": "Advantage on DEX rescue throws if you are not incapable of fighting."
+          "name": "Gefahrengespür",
+          "description": "Vorteil auf DEX-Rettungswürfe, wenn du nicht kampfunfähig bist."
         },
         {
-          "name": "Weapons masters",
-          "description": "See the talents."
+          "name": "Waffenführer",
+          "description": "Sehen Sie die Talente."
         }
       ],
       "subclass": [
         {
           "name": "Urwissen",
-          "description": "While your anger is active, you can use your STR modifier to make the following skill checks instead of the actual modifier: acrobatics, intimidation, secrecy, survival, perception.",
+          "description": "Während deine Wut aktiv ist, kannst du folgende Fertigkeitswürfe mit deinem STR-Modifikator machen, anstelle des eigentlichen Modifikators: Akrobatik, Einschüchtern, Heimlichkeit, Überlebenskunst, Wahrnehmung.",
           "always_prepared_spells": []
         },
         {
           "name": "Raserei",
-          "trigger": "If you use “reckless attacks” while your “anger” is active",
-          "effect": "You do 2d6 Extra damage of the weapon type to your first target, which you hit with a STR attack.",
+          "trigger": "Wenn du „Rücksichtslose Angriffe“ verwendest, während deine „Wut“ aktiv ist",
+          "effect": "Du machst 2W6 Extraschaden des Waffentyps zu deinem ersten Ziel, das du mit einem STR-Angriff triffst.",
           "always_prepared_spells": []
         }
       ],
       "racial": [
         {
-          "name": "Darkvision",
-          "description": "18 m (grey stages)."
+          "name": "Dunkelsicht",
+          "description": "18 m (graue Etappen)."
         },
         {
-          "name": "Intimidating",
-          "description": "Competence in “intimidation”."
+          "name": "Einschüchternd",
+          "description": "Kompetenz in „Einschüchtern“."
         },
         {
-          "name": "Persistence",
+          "name": "Durchhaltevermögen",
           "uses": "1",
           "recovery": {
             "long_rest": true
           },
-          "description": "If your TP drops to 0 but you are not killed directly, your TP will instead only drop to 1."
+          "description": "Wenn deine TP auf 0 sinken, du aber nicht direkt getötet wirst, fallen deine TP stattdessen nur auf 1.",
+          "resource_key": "Persistence"
         },
         {
-          "name": "Wild attacks",
-          "description": "If you throw a critical hit in a weapon attack, you can toss one of the dice again and add the result to the damage."
+          "name": "Wilde Angriffe",
+          "description": "Wenn du einen kritischen Treffer bei einem Waffenangriff wirfst, kannst du einen der Würfel nochmal werfen und das Ergebnis zum Schaden addieren."
         }
       ],
       "background": [
         {
           "name": "Schiffspassage",
-          "description": "If needed, you can secure a free passage on a ship for yourself and your fellow passengers, but you are expected to help on the ship, but you cannot determine the route and schedule."
+          "description": "Falls benötigt, kannst du für dich und deine Mitreisenden eine kostenlose Passage auf einem Schiff sichern. Eure Mithilfe auf dem Schiff wird aber erwartet. Die Route und den Zeitplan kannst du aber nicht bestimmen."
         }
       ],
       "talents": [
         {
-          "name": "Weapons masters",
-          "description": "You have mastered 2 types of simple or close combat weapons of your choice, and you can trade one of the masteries on each long rest.",
+          "name": "Waffenführer",
+          "description": "Du hast 2 Arten von Einfachen oder Kriegs-Nahkampfwaffen deiner Wahl gemeistert. Du kannst eine der Meisterungen bei jeder Langen Rast tauschen.",
           "masteries": [
             {
-              "name": "Columns (large axe)",
+              "name": "Spalten (Großaxt)",
               "cost": "1 Aktion",
-              "trigger": "Once per turn if you meet a creature with a large axe in close combat",
-              "effect": "You can make another melee attack with the Grand Axe against another creature at a distance of 1.5 meters to the first target."
+              "trigger": "Einmal pro Zug, wenn du eine Kreatur mit einer Großaxt im Nahkampf triffst",
+              "effect": "Du kannst einen weiteren Nahkampfangriff mit der Großaxt gegen eine weitere Kreatur in 1,5 m Abstand zum ersten Ziel machen. Bei einem Treffer nimmt die zweite Kreatur den Großaxt-Schaden ohne deinen STR-Modifikator."
             },
             {
               "name": "Peinigen (Handaxt)",
               "cost": "1 Aktion",
-              "trigger": "When you hit a creature with the handaxe and cause damage",
-              "effect": "You have an advantage on your next attack throw against the creature until the end of your next turn."
+              "trigger": "Wenn du eine Kreatur mit der Handaxt triffst und Schaden verursachst",
+              "effect": "Du hast Vorteil auf deinen nächsten Angriffswurf gegen die Kreatur bis zum Ende deines nächsten Zuges."
             }
           ]
         }
       ],
       "attuned_magic_items_text": [
         {
-          "name": "Malignant large axe",
+          "name": "Bösartige Großaxt",
           "type": "Magic object (constrained)",
           "effects": [
-            "If you hit critically with this weapon, you will do +7 extra damage of the weapon type."
+            "Bei kritischem Treffer mit dieser Waffe machst du +7 Extraschaden des Waffentyps."
           ]
         }
       ]
@@ -343,7 +344,7 @@
       },
       "items": [
         {
-          "name": "Malignant large axe",
+          "name": "Bösartige Großaxt",
           "quantity": 1,
           "weight": 3.5
         },
@@ -357,7 +358,7 @@
           }
         },
         {
-          "name": "Club",
+          "name": "Knüppel",
           "quantity": 1,
           "weight": 1,
           "item_ref": {
@@ -371,16 +372,16 @@
           "weight": 1.5
         },
         {
-          "name": "Shark tooth (lucky charm)",
+          "name": "Haifischzahn (Glücksbringer)",
           "quantity": 1,
           "weight": null
         },
         {
-          "name": "Portable Ram",
+          "name": "Tragbarer Rampe",
           "quantity": 1,
           "weight": 17.5,
           "notes": [
-            "When used: +4 on STR-flips"
+            "Bei Nutzung: +4 auf STR-Würfe"
           ],
           "item_ref": {
             "id": "mobile-ramme",
@@ -398,7 +399,7 @@
               "weight": 2.5
             },
             {
-              "name": "Oil",
+              "name": "Öl",
               "quantity": 2,
               "weight": 1,
               "item_ref": {
@@ -407,7 +408,7 @@
               }
             },
             {
-              "name": "Tinderbox",
+              "name": "Zunderkästchen",
               "quantity": 1,
               "weight": 0.5,
               "item_ref": {
@@ -430,7 +431,7 @@
               "weight": 1
             },
             {
-              "name": "Bedroll",
+              "name": "Bettwäsche",
               "quantity": 1,
               "weight": 3.5,
               "item_ref": {
@@ -447,29 +448,29 @@
       ],
       "attuned_magic_items_listed": [
         {
-          "name": "Malignant large axe",
+          "name": "Bösartige Großaxt",
           "quantity": 1
         }
       ]
     },
     "personality": {
       "traits": [
-        "You like to brag about (slightly decorated) stories of your adventurers at sea."
+        "Du prahlst gerne mit (leicht ausgeschmückten) Geschichten von deinen Abenteurn zu See."
       ],
       "ideals": [
-        "Courage is very important to you. You don't want to be seen as a coward."
+        "Mut ist dir sehr wichtig. Du willst nicht als Feigling gesehen werden."
       ],
       "motivation": [
-        "You are always loyal to your crew."
+        "Deiner Crew gegenüber bist du immer loyal."
       ],
       "flaws": [
-        "You’d rather take too much risk than stand there as a coward."
+        "Du gehst lieber ein zu hohes Risiko ein, als als Feigling da zu stehen."
       ]
     },
     "backstory": {
-      "summary": "Your parents were pirates, like their parents before them. You joined the family business, of course, but at some point you had to admit that you got seasick with the smallest wave, so you switched to jobs on the mainland. You're endlessly embarrassed about why you hanged up piracy. To compensate, you like to tell stories of your time at sea, often easily decorated.",
+      "summary": "Deine Eltern waren schon Piraten, wie ihre Eltern vor ihnen. Du bist natürlich ins Familiengeschäft mit eingestiegen. Irgendwann musstest du dir aber leider eingestehen, dass du beim kleinsten Wellengang seekrank wirst. Deswegen bist du auf Jobs auf dem Festland umgestiegen. Es ist dir unendlich peinlich, warum du die Piraterie an den Nagel gehängt hast. Um etwas zu kompensieren, erzählst du gern und oft leicht ausgeschmückte Geschichten von deiner Zeit zur See.",
       "allies": [
-        "Sam helped you get smuggled goods to land while you were sailing, and you became friends quickly, and he introduced you to Tybald and his troop."
+        "Sam hat dir damals, als du noch zur See gefahren bist, geholfen Schmuggelware an Land zu bringen. Dabei habt ihr euch schnell angefreundet. Er hat dir auch Tybald und seine Truppe vorgestellt."
       ]
     }
   },

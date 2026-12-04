@@ -32,8 +32,8 @@
     "Perception": 3
   },
   "languages": [
-    "Common",
-    "Deep Speech"
+    "Gemeinsprache",
+    "Tiefensprache"
   ],
   "challenge": {
     "cr": "3",
@@ -42,20 +42,20 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The transposer’s\ninnate spellcasting ability is Charisma\n(spell save DC 11, +3 to hit with spell\nattacks). It can innately cast <i>alter self</i> at\nwill requiring no material components.",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die angeborene Zauberei des Transposers ist Charisma (Zauberrettungswurf SG 11, +3 um mit Zauberangriffen zu treffen). <i>Altern selbst</i> nach Belieben keine wesentlichen Bestandteile erfordern.",
       "rolls": [
         {
           "kind": "save",
           "dc": 11,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Transposition",
-      "text": "An opponent hit by a transposer’s slam attack must make\na DC 13 Constitution saving throw or become linked to the transposer.\nA transposer can have no more than 4 linked creatures at a time. While\nlinked, the transposer knows the exact location of the target as long as\nit is on the same plane of existence.\n\nWhile the transposer remains linked to a target, any damage the\ntransposer takes is halved, and each linked target takes an equal\namount. If a transposer’s linked target regain hit points, the\namount received by the target is halved, and the transposer\nregains an equal amount of hit points.\n\nA <i>remove curse</i> or <i>dispel magic</i> cast on the linked target can\nend the link. If <i>dispel magic</i> is cast on the transposer, one random link\nis severed. Otherwise the link lasts until the targert dies or the transposer\nchooses to end the link.",
+      "name": "Umsetzung",
+      "text": "Ein Gegner, der von einem Transposer-Slam-Angriff getroffen wird, muss einen SG-13-Konstitutionsrettungswurf machen oder mit dem Transposer verbunden werden. Ein Transposer kann nicht mehr als 4 miteinander verbundene Kreaturen gleichzeitig haben. Während er verknüpft ist, kennt der Transposer die genaue Position des Ziels, solange es sich auf derselben Existenzebene befindet.\n\nWährend der Transposer mit einem Ziel verbunden bleibt, wird jeder Schaden, den der Transposer nimmt, halbiert und jedes verknüpfte Ziel nimmt einen gleichen Betrag ein.\n\nA <i>Verfluchung entfernen</i> oder <i>Magie zerstreuen</i> geworfen auf das verknüpfte Ziel kann den Link beenden. <i>Magie zerstreuen</i> auf den Transposer gegossen wird, wird eine zufällige Verbindung abgetrennt, andernfalls bleibt die Verbindung bestehen, bis der Targert stirbt oder der Transposer sich entscheidet, die Verbindung zu beenden.",
       "rolls": [
         {
           "kind": "save",
@@ -68,14 +68,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The transposer makes two attacks with its slam."
+      "text": "Der Transposer macht mit seinem Slam zwei Angriffe."
     },
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9\n(2d6 + 2) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 9 (2W6 + 2) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -97,6 +97,7 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 13"
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
+  "rules_language": "de"
 }

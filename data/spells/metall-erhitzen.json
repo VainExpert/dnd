@@ -1,12 +1,12 @@
 {
   "id": "metall-erhitzen",
-  "name": "Heat Metal",
+  "name": "Metall erhitzen",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a piece of iron and a flame)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein Stück Eisen und eine Flamme)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Bard",
     "Druid"
   ],
-  "text": "Choose a manufactured metal object, such as a metal weapon or a suit of Heavy or Medium metal armor, that you can see within range. You cause the object to glow red-hot. Any creature in physical contact with the object takes 2d8 Fire damage when you cast the spell. Until the spell ends, you can take a Bonus Action on each of your later turns to deal this damage again if the object is within range.\n\nIf a creature is holding or wearing the object and takes the damage from it, the creature must succeed on a Constitution saving throw or drop the object if it can. If it doesn't drop the object, it has Disadvantage on attack rolls and ability checks until the start of your next turn.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 2.",
+  "text": "Wähle einen verarbeiteten Gegenstand aus Metall in Reichweite aus, den du sehen kannst – beispielsweise eine metallene Waffe oder eine schwere oder mittelschwere metallene Rüstung. Du lässt den Gegenstand glühend heiß werden. Wenn du den Zauber wirkst, erleiden alle Kreaturen in physischem Kontakt mit dem Gegenstand 2W8 Feuerschaden. Für die Wirkungsdauer kannst du in jedem deiner folgenden Züge eine Bonusaktion ausführen, um diesen Schaden erneut zu bewirken, sofern der Gegenstand sich in Reichweite befindet. Trägt eine Kreatur den Gegenstand oder hält ihn in der Hand, während sie den Schaden erleidet, so muss sie einen Konstitutionsrettungswurf bestehen, um den Gegenstand fallenzulassen, falls möglich. Wenn sie den Gegenstand nicht fallen lässt, ist sie bis zum Beginn deines nächsten Zugs bei Angriffs- und Attributswürfen im Nachteil.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 2. wird der Schaden um 1W8 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 284,
   "aliases": [
-    "Metall erhitzen"
+    "Metall erhitzen",
+    "Heat Metal"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
     {
       "type": "fire",
       "dice": "2d8",
-      "text": "Any creature in physical contact with the object takes 2d8 Fire damage when you cast the spell.",
+      "text": "Jede Kreatur, die in physischem Kontakt mit dem Objekt steht, nimmt 2W8 Feuerschaden, wenn Sie den Zauber wirken.",
       "inferred_from_text": true
     }
   ],
@@ -48,7 +49,7 @@
         "dice": "1d8"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W8 für jeden Zauberplatz über 2.",
       "inferred_from_text": true
     }
   ],
@@ -71,5 +72,9 @@
     "damage",
     "damage-fire",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Heat Metal"
   ]
 }

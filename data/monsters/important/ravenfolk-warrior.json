@@ -1,5 +1,5 @@
 {
-  "name": "Ravenfolk Warrior",
+  "name": "Rabenvölkischer Krieger",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,8 +33,8 @@
     "Stealth": 5
   },
   "languages": [
-    "Common",
-    "Feather Speech",
+    "Gemeinsprache",
+    "Federrede",
     "Huginn"
   ],
   "challenge": {
@@ -44,24 +44,24 @@
   },
   "traits": [
     {
-      "name": "Rune Weapons",
-      "text": "Kept keen with runic magic, runespears and runestaves are two-handed weapons that count as magical, though they provide no bonus to attack. Their magic must be renewed each week by a doom croaker or by Odin's own hand."
+      "name": "Runenwaffen",
+      "text": "Runenzauberer sind zweihändige Runespeare und Runestaves, die als magische Waffen gelten, obwohl sie keinen Bonus für Angriffe bieten."
     },
     {
-      "name": "Mimicry",
-      "text": "Ravenfolk warriors can mimic the voices of others with uncanny accuracy. They have advantage on Charisma (Deception) checks involving audible mimicry."
+      "name": "Mimik",
+      "text": "Ravenfolk-Krieger können die Stimmen anderer mit unheimlicher Genauigkeit nachahmen. Sie haben Vorteile bei Charisma (Täuschung) -Kontrollen, die hörbare Mimikry beinhalten."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "A ravenfolk warrior makes two runespear attacks, or two longbow attacks, or one ghost wings attack and one runespear attack. It can substitute one peck attack for any other attack."
+      "text": "Ein Rabenfolk-Krieger macht zwei Runespear-Angriffe, oder zwei Langbogen-Angriffe, ein Geisterflügel-Angriff und ein Runespearangriff. Es kann einen Pick-Angriff durch jeden anderen Angriff ersetzen."
     },
     {
-      "name": "Ghost Wings",
+      "name": "Geisterflügel",
       "type": "special",
-      "text": "The ravenfolk warrior furiously \"beats\" a set of phantasmal wings. Every creature within 5 feet of the ravenfolk must make a successful DC 13 Dexterity saving throw or be blinded until the start of the ravenfolk's next turn.",
+      "text": "Der Rabenfolk-Krieger \"schlägt\" wütend eine Reihe von Phantasmalflügeln. Jedes Geschöpf innerhalb von 1,5 m um den Rabenfolk muss einen erfolgreichen SG-13-Geschicklichkeitsrettungswurf machen oder bis zum Beginn der nächsten Runde des Rabenfolks geblendet werden.",
       "rolls": [
         {
           "kind": "save",
@@ -72,9 +72,9 @@
       ]
     },
     {
-      "name": "Longbow",
+      "name": "Langbogen",
       "type": "special",
-      "text": "Ranged Weapon Attack. +5 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
+      "text": "Reichweitenwaffenangriff. +5 zu treffen, Reichweite 45/180 m, ein Ziel. Treffer: 7 (1W8 + 3) Stichschaden.",
       "damage": [
         {
           "type": "piercing",
@@ -86,9 +86,9 @@
       ]
     },
     {
-      "name": "Peck",
+      "name": "Hals",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 5 (1W4 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -109,9 +109,9 @@
       ]
     },
     {
-      "name": "Radiant Runespear",
+      "name": "Strahlender Runespear",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 10 ft., one target. Hit: 7 (1d12 + 1) piercing damage plus 2 (1d4) radiant damage.",
+      "text": "Nahkampfwaffenangriff: +3 zu treffen, Reichweite 3 m, ein Ziel; Treffer: 7 (1W12 + 1) Stichschaden plus 2 (1W4) gleißenden Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -141,7 +141,7 @@
     {
       "name": "Rapier",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 7 (1W8 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -163,13 +163,14 @@
     }
   ],
   "source": "creature",
-  "ac_note": "studded leather armor",
+  "ac_note": "Beschlagene Lederrüstung",
   "saving_throws": "Dex+5, Wis +3, Cha +2",
-  "senses": "darkvision 120 ft., passive Perception 15",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 15",
   "reactions": [
     {
-      "name": "Odin's Call",
-      "text": "A ravenfolk warrior can disengage after an attack reduces it to 10 hp or less."
+      "name": "Odins Anruf",
+      "text": "Ein Rabenfolk-Krieger kann sich nach einem Angriff lösen und reduziert ihn auf 10 PS oder weniger."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

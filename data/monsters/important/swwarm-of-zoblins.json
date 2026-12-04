@@ -1,5 +1,5 @@
 {
-  "name": "Swwarm of Zoblins",
+  "name": "Zoblinschwarm",
   "size": "Large",
   "type": {
     "type": "swarm",
@@ -30,7 +30,7 @@
   },
   "skills": {},
   "languages": [
-    "understands the languages it knew in life but can’t speak"
+    "versteht die Sprachen, die es im Leben kannte, aber nicht sprechen kann"
   ],
   "challenge": {
     "cr": "3",
@@ -39,16 +39,16 @@
   },
   "traits": [
     {
-      "name": "Undead Swarm Fortitude",
-      "text": "The swarm fights at full\nstrength until it is completely destroyed."
+      "name": "Untote Schwarmstärke",
+      "text": "Der Schwarm kämpft mit voller Kraft, bis er vollständig zerstört ist."
     },
     {
-      "name": "Swarm",
-      "text": "The swarm can occupy another creature's\nspace and vice versa, and the swarm can move\nthrough any opening large enough for a Small\ngoblin. The swarm can't regain hit points or gain\ntemporary hit points."
+      "name": "Schwarm",
+      "text": "Der Schwarm kann den Raum einer anderen Kreatur einnehmen und umgekehrt, und der Schwarm kann sich durch jede Öffnung bewegen, die groß genug für einen kleinen Kobold ist."
     },
     {
-      "name": "Plagued",
-      "text": "When the swarm hits with an attack, it\ndeals an extra 10 (3d6) necrotic damage (included\nin the attack).",
+      "name": "Geplagt",
+      "text": "Wenn der Schwarm mit einem Angriff trifft, verursacht er einen zusätzlichen 10 (3W6) nekrotischen Schaden (im Angriff enthalten).",
       "damage": [
         {
           "type": "necrotic",
@@ -61,14 +61,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The swarm uses its pull under ability if\nable, then uses its gnaw and claw attack."
+      "text": "Der Schwarm nutzt seine Fähigkeit, wenn möglich, dann benutzt er seinen Nagen und Krallenangriff."
     },
     {
-      "name": "Gnaw and Claw",
+      "name": "Nass und Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit,\nreach 0 ft., one target in the swarm’s space. Hit: 11\n(2d6 + 4) piercing damage plus 10 (3d6) necrotic\ndamage, and the target must succeed a DC 12\nConstitution saving throw or become poisoned\nuntil the end of their next turn.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 0 m, ein Ziel im Schwarmraum. Treffer: 11 (2W6 + 4) Stichschaden plus 10 (3W6) nekrotischen Schaden, und das Ziel muss einen SG-12-Konstitutionsrettungswurf nachfolgen oder bis zum Ende ihres nächsten Zuges vergiftet werden.",
       "rolls": [
         {
           "kind": "save",
@@ -104,7 +104,7 @@
     {
       "name": "Pull Under",
       "type": "special",
-      "text": "The swarm attempts to envelope a\ncreature within its space. The target must succeed\non a DC 12 Strength saving throw or be knocked\nprone and considered grappled (escape DC 12) as\nthey are pinned to the ground under a sea of\nzombies. This ability can only be used if the swarm\nis above half of its maximum hit points.",
+      "text": "Der Schwarm versucht, eine Kreatur in seinem Raum zu umhüllen. Das Ziel muss auf einem SG-12-Stärkerettungswurf erfolgreich sein oder als ausgeknockt und als ausgegraben gelten (Flucht SG 12), da sie unter einem Meer von Zombies am Boden festgenagelt sind. Diese Fähigkeit kann nur verwendet werden, wenn der Schwarm über der Hälfte seiner maximalen Trefferpunkte liegt.",
       "rolls": [
         {
           "kind": "save",
@@ -114,7 +114,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 12,
           "inferred_from_text": true
         }
@@ -122,14 +122,15 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60 ft., passive Perception 9",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 9",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned, charmed, frightened, paralyzed, petrified, prone, restrained, stunned"
+    "vergiftet, bezaubert, verängstigt, gelähmt, versteinert, anfällig, zurückhaltend, betäubt"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, slashing"
-  ]
+    "Prügeln, Stich, Aufschneiden"
+  ],
+  "rules_language": "de"
 }

@@ -1,31 +1,32 @@
 {
   "id": "dornenwuchs",
-  "name": "Spike Growth",
+  "name": "Dornenwuchs",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "150 feet",
-  "components": "V, S, M (seven thorns)",
-  "duration": "Concentration, up to 10 minutes",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "45 m",
+  "components": "V, G, M (sieben Dornen)",
+  "duration": "Konzentration bis zu 10 Minuten",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Druid",
     "Ranger"
   ],
-  "text": "The ground in a 20-foot-radius Sphere centered on a point within range sprouts hard spikes and thorns. The area becomes Difficult Terrain for the duration. When a creature moves into or within the area, it takes 2d4 Piercing damage for every 5 feet it travels.\n\nThe transformation of the ground is camouflaged to look natural. Any creature that can't see the area when the spell is cast must take a Search action and succeed on a Wisdom (Perception or Survival) check against your spell save DC to recognize the terrain as hazardous before entering it.",
+  "text": "In einem Radius von sechs Metern um einen Punkt in Reichweite wird der Boden von harten Stacheln und Dornen überwuchert. Der Bereich wird für die Wirkungsdauer zu schwierigem Gelände. Bewegt sich eine Kreatur in oder durch den Bereich, so erleidet sie pro zurückgelegten 1,5 Metern 2W4 Stichschaden. Die Verwandlung des Bodens ist als natürlich getarnt. Jede Kreatur, die den Bereich beim Wirken des Zaubers nicht sehen kann, muss die Suchen-Aktion ausführen und einen Weisheitswurf (Überlebenskunst oder Wahrnehmung) gegen deinen Zauberrettungswurf-SG ausführen. Bei einem Erfolg erkennt sie das Gelände vor dem Betreten als gefährlich.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 319,
   "aliases": [
-    "Dornenwuchs"
+    "Dornenwuchs",
+    "Spike Growth"
   ],
   "damage": [
     {
       "type": "piercing",
       "dice": "2d4",
-      "text": "When a creature moves into or within the area, it takes 2d4 Piercing damage for every 5 feet it travels.",
+      "text": "Wenn sich eine Kreatur in oder innerhalb des Gebiets bewegt, benötigt sie 2W4 Stichschaden für alle 1,5 m, die sie zurücklegt.",
       "inferred_from_text": true
     }
   ],
@@ -49,5 +50,9 @@
     "damage-piercing",
     "area",
     "area-sphere"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Spike Growth"
   ]
 }

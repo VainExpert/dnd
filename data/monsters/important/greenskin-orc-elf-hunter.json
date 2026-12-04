@@ -1,5 +1,5 @@
 {
-  "name": "Greenskin Orc Elf Hunter",
+  "name": "Grünhautork-Elfenjäger",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -36,10 +36,10 @@
     "Survival": 5
   },
   "languages": [
-    "Common",
-    "Elvish",
-    "Orc",
-    "Sylvan"
+    "Gemeinsprache",
+    "Elfisch",
+    "Orkisch",
+    "Sylvanisch"
   ],
   "challenge": {
     "cr": "5",
@@ -48,16 +48,16 @@
   },
   "traits": [
     {
-      "name": "Arboreal Hunter",
-      "text": "The greenskin orc has advantage on Dexterity\n(Stealth) checks when in temperate or warm forests."
+      "name": "Arboreale Jäger",
+      "text": "Der Grünhaut-Orc hat Vorteile bei Geschicklichkeitskontrollen (Stealth), wenn er in gemäßigten oder warmen Wäldern liegt."
     },
     {
-      "name": "Favored Enemy",
-      "text": "The elfhunter has advantage on Wisdom (Perception)\nand Wisdom (Survival) checks to track or notice any variety of elf or fey\ncreature."
+      "name": "Begünstigter Feind",
+      "text": "Der Elefantenjäger hat einen Vorteil bei Weisheits- (Wahrnehmung) und Weisheits- (Überlebens-)Schecks, um eine Vielzahl von Elfen- oder Feenkreaturen zu verfolgen oder zu bemerken."
     },
     {
-      "name": "Forest Hunter",
-      "text": "When the elfhunter hits a creature with a weapon attack,\nthe creature takes an extra 3 (1d6) damage (included in the weapon damage).",
+      "name": "Waldjäger",
+      "text": "Wenn der Elefantenjäger eine Kreatur mit einem Waffenangriff trifft, nimmt die Kreatur einen zusätzlichen Schaden von 3 (1W6) (inklusive des Waffenschadens).",
       "damage": [
         {
           "type": "varies",
@@ -68,17 +68,17 @@
       ]
     },
     {
-      "name": "Land Stride",
-      "text": "The elfhunter can move through nonmagical difficult\nterrain without using extra movement and can pass through nonmagical\nplants without being slowed by them and without taking damage from\nthem even if they have thorns, spines, or a similar hazard."
+      "name": "Landstreicher",
+      "text": "Der Elefantenjäger kann sich durch nicht magisches schwieriges Gelände bewegen, ohne zusätzliche Bewegung zu verwenden, und kann durch nicht magische Pflanzen gehen, ohne von ihnen verlangsamt zu werden und ohne Schaden von ihnen zu nehmen, selbst wenn sie Dornen, Stacheln oder eine ähnliche Gefahr haben."
     },
     {
-      "name": "Spellcasting",
-      "text": "The elfhunter is an 8th level spellcaster. Its spellcasting\nability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It has\nthe following ranger spells prepared:\n\n* 1st level (4 slots): <i>cure wounds, detect magic, jump, longstrider</i>\n\n* 2nd level (3 slots): <i>find traps, pass without trace, silence</i>",
+      "name": "Zauberwirken",
+      "text": "Der Elefjäger ist ein Zauberer der 8. Stufe. Seine Zaubereifähigkeit ist Weisheit (Zauberrettungswurf SG 13, +5, um mit Zauberangriffen zu treffen).\n\n* 1. Ebene (4 Slots): <i>Wunden heilen, Magie entdecken, springen, Langstreckenläufer</i>\n\n* 2. Ebene (3 Slots): <i>Fallen finden, spurlos vorbeigehen, Stille</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -92,14 +92,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The green orc elfhunter makes two attacks with its\nlongsword or two with its longbow."
+      "text": "Der grüne Ork macht zwei Angriffe mit seinem Langschwert oder zwei mit seinem Langbogen."
     },
     {
-      "name": "Longsword",
+      "name": "Langschwert",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit:\n11 (1d8 + 1d6 + 3) slashing damage or 12 (1d10 + 1d6 + 3) slashing damage when used\nwith two hands.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 11 (1W8 + 1W6 + 3) Hiebschaden oder 12 (1W10 + 1W6+ 3) Hiebschäden bei Verwendung mit zwei Händen.",
       "rolls": [
         {
           "kind": "attack",
@@ -128,9 +128,9 @@
       ]
     },
     {
-      "name": "Longbow",
+      "name": "Langbogen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +8 to hit, range 150/600 ft., one\ntarget. Hit: 13 (1d8 +1d6 + 5) piercing damage.",
+      "text": "Fernkampfwaffenangriff: +8 zu treffen, Reichweite 45/180 m, ein Ziel. Treffer: 13 (1W8 +1W6 + 5) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -152,7 +152,8 @@
     }
   ],
   "source": "creature",
-  "ac_note": "studded leather",
+  "ac_note": "Stippleder",
   "saving_throws": "Str +6, Dex +8",
-  "senses": "darkvision 60 ft., passive Perception 15"
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 15",
+  "rules_language": "de"
 }

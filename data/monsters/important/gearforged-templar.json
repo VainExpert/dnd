@@ -1,5 +1,5 @@
 {
-  "name": "Gearforged Templar",
+  "name": "Zahnschmiedetempler",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "6",
@@ -38,24 +38,24 @@
   },
   "traits": [
     {
-      "name": "Defensive Zone",
-      "text": "The gearforged templar can make an opportunity attack when a creature enters its reach."
+      "name": "Verteidigungszone",
+      "text": "Der geschmiedete Templer kann einen Gelegenheitsangriff machen, wenn eine Kreatur in ihre Reichweite kommt."
     },
     {
-      "name": "Onslaught",
-      "text": "As a bonus action, the gearforged can make a Shove attack."
+      "name": "Anfall",
+      "text": "Als Bonusaktion kann das Getriebe einen Shove-Angriff ausführen."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The gearforged templar makes three attacks with its glaive."
+      "text": "Der geschmiedete Templer macht drei Angriffe mit seiner glänzenden."
     },
     {
-      "name": "Glaive",
+      "name": "Schauspiel",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 10 (1d10 + 5) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +8, Reichweite 3 m, ein Ziel. Treffer: 10 (1W10 + 5) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -76,9 +76,9 @@
       ]
     },
     {
-      "name": "Javelin",
+      "name": "Wurfspeer",
       "type": "special",
-      "text": "Ranged Weapon Attack: +8 to hit, range 30/120 ft., one target. Hit: 8 (1d6 + 5) piercing damage.",
+      "text": "Fernkampfwaffenangriff: +8, Reichweite 9/36 m, ein Ziel. Treffer: 8 (1W6 + 5) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -99,9 +99,9 @@
       ]
     },
     {
-      "name": "Whirlwind (recharge 5-6)",
+      "name": "Wirbelwind (Aufladung 5-6)",
       "type": "special",
-      "text": "The gearforged templar whirls its glaive in a great arc. Every creature within 10 feet of the gearforged takes 16 (3d10) slashing damage, or half damage with a successful DC 16 Dexterity saving throw.",
+      "text": "Der geschmiedete Tempel wirbelt seine Glätte in einem großen Bogen. Jede Kreatur innerhalb von 3 m um den geschmiedeten Zahnkranz nimmt 16 (3W10) Hiebschaden oder einen halben Schaden mit einem erfolgreichen SG-16-Geschicklichkeitsrettungswurf.",
       "rolls": [
         {
           "kind": "save",
@@ -121,22 +121,23 @@
     }
   ],
   "source": "creature",
-  "ac_note": "plate armor",
+  "ac_note": "Plattenpanzerung",
   "saving_throws": "Dex +2, Con +5",
-  "senses": ", passive Perception 13",
+  "senses": "passive Wahrnehmung 13",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "charmed, frightened, exhaustion, poisoned"
+    "bezaubert, verängstigt, Erschöpfung, vergiftet"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
+    "Prügeln, Stich und Zerkleinern von Schäden durch nicht-magische Waffen"
   ],
   "reactions": [
     {
       "name": "Parry",
-      "text": "The gearforged templar raises its AC by 3 against one melee attack that would hit it. To do so, the gearforged must be able to see the attacker and must be wielding a melee weapon."
+      "text": "Der geschmiedete Templer hebt seinen Wechselstrom um 3 gegen einen Nahkampfangriff, der ihn treffen würde."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

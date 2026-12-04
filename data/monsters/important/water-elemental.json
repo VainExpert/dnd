@@ -1,5 +1,5 @@
 {
-  "name": "Water Elemental",
+  "name": "Wasserelementar",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -40,7 +40,7 @@
   "languages": [
     "Primordial (Aquan)"
   ],
-  "senses": "Darkvision 60 ft.; Passive Perception 10",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 10",
   "challenge": {
     "cr": "5",
     "xp": 1800,
@@ -48,22 +48,22 @@
   },
   "traits": [
     {
-      "name": "Freeze",
-      "text": "If the elemental takes Cold damage, its Speed decreases by 20 feet until the end of its next turn."
+      "name": "Gefrierpunkt",
+      "text": "Nimmt das Elemental Kälteschaden ein, nimmt seine Geschwindigkeit bis zum Ende seiner nächsten Runde um 6 m ab."
     },
     {
-      "name": "Water Form",
-      "text": "The elemental can enter an enemy's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
+      "name": "Wasserform",
+      "text": "Das Elementar kann in den Raum eines Feindes eindringen und dort anhalten. Es kann sich durch einen Raum bewegen, der so schmal wie 1 Zoll ist, ohne dafür zusätzliche Bewegung aufzuwenden."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The elemental makes two Slam attacks."
+      "name": "Mehrfachangriff",
+      "text": "Das Elemental macht zwei Slam-Angriffe."
     },
     {
       "name": "Slam",
-      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition.",
+      "text": "Nahkampfangriffswurf: +7, Reichweite 1,5 m. Treffer: 13 (2W8 + 4) Wuchtschaden. Wenn das Ziel ein mittleres oder kleineres Geschöpf ist, hat es den Zustand Liegend.",
       "rolls": [
         {
           "kind": "attack",
@@ -84,8 +84,8 @@
       ]
     },
     {
-      "name": "Whelm (Recharge 4–6)",
-      "text": "Strength Saving Throw: DC 15, each creature in the elemental's space. Failure: 22 (4d8 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14). Until the grapple ends, the target has the Restrained condition, is suffocating unless it can breathe water, and takes 9 (2d8) Bludgeoning damage at the start of each of the elemental's turns. The elemental can grapple one Large creature or up to two Medium or smaller creatures at a time with Whelm. As an action, a creature within 5 feet of the elemental can pull a creature out of it by succeeding on a DC 14 Strength (Athletics) check. Success: Half damage only.",
+      "name": "Whelm (Aufladung 4–6)",
+      "text": "Stärkerettungswurf: SG 15, jede Kreatur im Raum des Elements. Misserfolg: 22 (4W8 + 4) Wuchtschaden. Wenn das Ziel eine große oder kleinere Kreatur ist, hat es den Zustand Gepackt (SG 14). Bis zum Ende des Greifers hat das Ziel den Zustand Festgesetzt, erstickt, wenn es nicht Wasser atmen kann, und nimmt 9 (2W8) Wuchtschaden am Anfang jeder Drehung des Elements. Das Elemental kann eine große Kreatur oder bis zu zwei mittlere oder kleinere Kreaturen gleichzeitig mit Whelm bekämpfen. Als Aktion kann eine Kreatur innerhalb von 1,5 m vom Elemental eine Kreatur herausziehen, indem sie auf einem SG 14 Stärke (Athletik) Check erfolgreich ist. Erfolg: nur halber Schaden.",
       "rolls": [
         {
           "kind": "save",
@@ -102,7 +102,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -125,26 +125,27 @@
     }
   ],
   "damage_resistances": [
-    "acid",
-    "fire"
+    "Säure",
+    "Feuer"
   ],
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion",
-    "grappled",
-    "paralyzed",
-    "petrified",
-    "poisoned",
-    "prone",
-    "restrained",
-    "unconscious"
+    "Erschöpfung",
+    "Gepackt",
+    "Gelähmt",
+    "Versteinert",
+    "Vergiftet",
+    "Liegend",
+    "Festgesetzt",
+    "Bewusstlos"
   ],
   "habitat": [
-    "Coastal",
-    "Planar, Water",
-    "Swamp",
-    "Underwater"
-  ]
+    "Küste",
+    "Planar, Wasser",
+    "Sumpf",
+    "Unter Wasser"
+  ],
+  "rules_language": "de"
 }

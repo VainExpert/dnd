@@ -30,7 +30,7 @@ function baseEntry(root, sourceRoot, group, entry, id) {
     }
   }
   const record = source ?? optionalCatalog(file, root);
-  requireValue(record, "Catalog record not found.", 404);
+  requireValue(record, "Katalogdatensatz nicht gefunden.", 404);
   return { id, revision: 0, record: { ...record, id, name: record.name || entry.name } };
 }
 
@@ -59,7 +59,7 @@ function recordName(record, id) {
 export function campaignCatalog(db, campaign, root, sourceRoot, kind, id, body) {
   requireDm(campaign);
   const group = groups.get(kind);
-  requireValue(group, "Catalog collection not found.", 404);
+  requireValue(group, "Katalogsammlung nicht gefunden.", 404);
   const bases = new Map();
   for (const entry of optionalCatalog(`${group}/index.json`, root)?.entries ?? []) {
     const key = slugify(entry.id);
@@ -80,7 +80,7 @@ export function campaignCatalog(db, campaign, root, sourceRoot, kind, id, body) 
   if (!body) {
     const row = existing();
     if (row) return { id, revision: row.revision, record: JSON.parse(row.record) };
-    requireValue(base, "Catalog record not found.", 404);
+    requireValue(base, "Katalogdatensatz nicht gefunden.", 404);
     return baseEntry(root, sourceRoot, group, base, id);
   }
   requireValue(isRevision(body.revision) && typeof body.create === "boolean", "Ungültiger Speicherstand.");
@@ -89,7 +89,7 @@ export function campaignCatalog(db, campaign, root, sourceRoot, kind, id, body) 
   return transaction(db, () => {
     const row = existing();
     if (body.create) requireValue(!base && !row, "Diese ID ist bereits vergeben. Öffne den vorhandenen Eintrag.", 409);
-    else requireValue(base || row, "Catalog record not found.", 404);
+    else requireValue(base || row, "Katalogdatensatz nicht gefunden.", 404);
     requireValue((row?.revision ?? 0) === body.revision, "Dieser Datensatz wurde inzwischen bearbeitet. Lade ihn neu.", 409);
     const revision = body.revision + 1;
     db.prepare(`INSERT INTO campaign_catalog (campaign_id, kind, id, name, record, revision) VALUES (?, ?, ?, ?, ?, ?)

@@ -1,12 +1,12 @@
 {
   "id": "person-bezaubern",
-  "name": "Charm Person",
+  "name": "Person bezaubern",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S",
-  "duration": "1 hour",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G",
+  "duration": "1 Stunde",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -16,13 +16,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "One Humanoid you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "text": "Ein Humanoid, den du in Reichweite sehen kannst, macht einen Weisheits-Ersparniswurf. Er tut dies mit Vorteil, wenn du oder deine Verbündeten dagegen kämpfen. Bei einem gescheiterten Save hat das Ziel den Zustand Bezaubert, bis der Zauber endet oder bis du oder deine Verbündeten ihn beschädigen. Die bezauberte Kreatur ist freundlich zu dir. Wenn der Zauber endet, weiß das Ziel, dass es von dir bezaubert wurde.\n\nVerwenden eines höheren Zauberschlitzes. Du kannst eine zusätzliche Kreatur für jede Zauberschlitzstufe oben anvisieren 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 249,
   "aliases": [
-    "Person bezaubern"
+    "Person bezaubern",
+    "Charm Person"
   ],
   "rolls": [
     {
@@ -39,7 +40,7 @@
       "kind": "condition",
       "condition": "charmed",
       "operation": "apply",
-      "text": "On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it.",
+      "text": "Bei einem gescheiterten Save hat das Ziel den Zustand Bezaubert, bis der Zauber endet oder bis Sie oder Ihre Verbündeten ihn beschädigen.",
       "inferred_from_text": true
     }
   ],
@@ -51,7 +52,7 @@
         "amount": 1
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "text": "Verwenden eines höheren Zauberschlitzes. Du kannst eine zusätzliche Kreatur für jede Zauberschlitzstufe oben anvisieren 1.",
       "inferred_from_text": true
     }
   ],
@@ -72,5 +73,9 @@
     "condition",
     "condition-charmed",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Charm Person"
   ]
 }

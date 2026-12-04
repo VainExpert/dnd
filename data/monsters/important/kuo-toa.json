@@ -40,9 +40,9 @@
     "Perception": 4
   },
   "languages": [
-    "Undercommon"
+    "Untergemeinsprache"
   ],
-  "senses": "Darkvision 120 ft.; Truesight 30 ft.; Passive Perception 14",
+  "senses": "Dunkelsicht 36 m; Wahrer Blick 9 m; Passive Wahrnehmung 14",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -50,18 +50,18 @@
   },
   "traits": [
     {
-      "name": "Amphibious",
-      "text": "The kuo-toa can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Die Kuo-toa kann Luft und Wasser atmen."
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kuo-toa has Disadvantage on ability checks and attack rolls."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat die Kuo-toa Nachteil auf Fähigkeitsüberprüfungen und Angriffswurf."
     }
   ],
   "actions": [
     {
-      "name": "Spear",
-      "text": "Melee or Ranged Attack Roll: +3, reach 5 ft. or range 20/60 ft. Hit: 5 (1d8 + 1) Piercing damage.",
+      "name": "Speer",
+      "text": "Nah- oder Fernkampfangriffswurf: +3, Reichweite 1,5 m oder Reichweite 6/18 m. Treffer: 5 (1W8 + 1) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -82,8 +82,8 @@
       ]
     },
     {
-      "name": "Sticky Net (1/Day)",
-      "text": "Dexterity Saving Throw: DC 10, one Large or smaller creature the kuo-toa can see within 15 feet. Failure: The target has the Restrained condition until the net is destroyed (AC 10; HP 5; Immunity to Bludgeoning, Poison, and Psychic damage). A creature can take an action to make a DC 10 Strength (Athletics) check to free itself or another creature in a net within 5 feet, destroying the net on a success.",
+      "name": "Sticky Net (1 Pro Tag)",
+      "text": "Geschicklichkeitsrettungswurf: SG 10, eine große oder kleinere Kreatur, die der Kuo-toa innerhalb von 4,5 m sehen kann. Misserfolg: Das Ziel hat den Zustand Festgesetzt, bis das Netz zerstört ist (AC 10; HP 5; Immunität gegen Wucht, Gift und psychische Schäden). Eine Kreatur kann eine Aktion durchführen, um einen SG 10 Stärke (Athletik) Check durchzuführen, um sich selbst oder eine andere Kreatur in einem Netz innerhalb von 1,5 m zu befreien und das Netz bei einem Erfolg zu zerstören.",
       "rolls": [
         {
           "kind": "save",
@@ -104,8 +104,8 @@
   "stat_block_name": "Kuo-toa",
   "reactions": [
     {
-      "name": "Sticky Shield",
-      "text": "Trigger: A creature misses the kuo-toa with a melee attack roll using a weapon. Response:Strength Saving Throw: DC 11, the triggering creature. Failure: The attack's weapon sticks to the kuo-toa's shield. If the target doesn't let go of the weapon, the target has the Grappled condition while the weapon is stuck (escape DC 11). While stuck, the weapon can't be used. The target can take an action to make a DC 11 Strength (Athletics) check, freeing the weapon on a success.",
+      "name": "Sticky Shield (Klebeschild)",
+      "text": "Trigger: Eine Kreatur verpasst den Kuo-toa mit einem Nahkampfangriff mit einer Waffe. Antwort:Kraftrettung: SG 11, die auslösende Kreatur. Angriff: Die Waffe des Angriffs bleibt am Schild der Kuo-toas hängen. Wenn das Ziel die Waffe nicht loslässt, hat das Ziel den Zustand Gepackt, während die Waffe stecken bleibt (Flucht aus SG 11). Während sie stecken bleibt, kann die Waffe nicht benutzt werden. Das Ziel kann eine Aktion durchführen, um eine SG 11 Stärke (Athletik) zu überprüfen, wodurch die Waffe bei einem Erfolg befreit wird.",
       "rolls": [
         {
           "kind": "save",
@@ -122,7 +122,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 11,
           "inferred_from_text": true
         }
@@ -130,13 +130,14 @@
     }
   ],
   "gear": [
-    "Spear"
+    "Speer"
   ],
   "habitat": [
-    "Coastal",
-    "Underdark"
+    "Küste",
+    "Unterreich"
   ],
   "treasure": [
-    "Relics"
-  ]
+    "Reliquien"
+  ],
+  "rules_language": "de"
 }

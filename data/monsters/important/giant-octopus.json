@@ -1,5 +1,5 @@
 {
-  "name": "Giant Octopus",
+  "name": "Riesenoktopus",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -41,7 +41,7 @@
     "Stealth": 5
   },
   "languages": [],
-  "senses": "Darkvision 60 ft.; Passive Perception 14",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 14",
   "challenge": {
     "cr": "1",
     "xp": 200,
@@ -49,14 +49,14 @@
   },
   "traits": [
     {
-      "name": "Water Breathing",
-      "text": "The octopus can breathe only underwater. It can hold its breath for 1 hour outside water."
+      "name": "Wasseratmung",
+      "text": "Der Oktopus kann nur unter Wasser atmen. 1 Stunde außerhalb des Wassers."
     }
   ],
   "actions": [
     {
-      "name": "Tentacles",
-      "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from all eight tentacles. While Grappled, the target has the Restrained condition.",
+      "name": "Tentakel",
+      "text": "Nahkampfangriffswurf: +5, Reichweite 3 m. Treffer: 10 (2W6 + 3) Wuchtschaden. Wenn das Ziel ein mittleres oder kleineres Wesen ist, hat es den Zustand Gepackt (Flucht SG 13) aus allen acht Tentakeln. Während ergriffen wurde, hat das Ziel den Zustand Festgesetzt.",
       "rolls": [
         {
           "kind": "attack",
@@ -67,7 +67,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -85,11 +85,12 @@
   ],
   "reactions": [
     {
-      "name": "Ink Cloud (1/Day)",
-      "text": "Trigger: The octopus takes damage while underwater. Response: The octopus releases ink that fills a 10-foot Cube centered on itself, and the octopus moves up to its Swim Speed. The Cube is Heavily Obscured for 1 minute or until a strong current or similar effect disperses the ink."
+      "name": "Ink Cloud (1/Tag)",
+      "text": "Trigger: Der Oktopus nimmt Schaden, während er unter Wasser ist. Antwort: Der Oktopos gibt Tinte frei, die einen Würfel von 3 m mit sich selbst füllt und der Oktopus bewegt sich bis zu seiner Schwimmgeschwindigkeit. Der Würfel wird für 1 Minute stark verdeckt oder bis ein starker Strom oder ein ähnlicher Effekt die Tinte verteilt."
     }
   ],
   "habitat": [
-    "Underwater"
-  ]
+    "Unter Wasser"
+  ],
+  "rules_language": "de"
 }

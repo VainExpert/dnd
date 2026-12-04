@@ -34,9 +34,9 @@ export function initiativeForCharacter(db, campaignId, id, root) {
 }
 
 export function characterCheckOptions(db, campaign, username, id, root) {
-  requireValue(typeof id === "string", "Invalid character ID.");
+  requireValue(typeof id === "string", "Ungültige Charakter-ID.");
   const record = readCharacter(db, campaign, id, username);
-  requireValue(record, "Character not found.", 404);
+  requireValue(record, "Charakter nicht gefunden.", 404);
   const { raw, pc, character, inventory, feats, itemRecord } = characterRules(db, campaign.id, id, root);
   const stats = characterRollStats(raw, inventory, feats);
   const checks = [];
@@ -157,21 +157,21 @@ export function resolveCharacterCheck(db, campaign, username, check, root) {
   const { characterId, optionId } = check;
   const options = characterCheckOptions(db, campaign, username, characterId, root);
   const option = options.checks.find(entry => entry.id === optionId);
-  requireValue(option, "This check is not available for the character.", 404);
+  requireValue(option, "Dieser Wurf ist für den Charakter nicht verfügbar.", 404);
   const die = check.mode === "advantage" ? "2d20kh1" : check.mode === "disadvantage" ? "2d20kl1" : "1d20";
   if (option.kind === "dc") {
     const target = characterCheckOptions(db, campaign, username, check.targetId, root);
     const ability = rollAbility(option.ability ?? check.ability);
     const id = option.test === "check" ? option.skill ? `skill-${option.skill}` : `ability-${ability}` : `save-${ability}`;
     const targetRoll = target.checks.find(entry => entry.id === id);
-    requireValue(targetRoll, "The character has no recorded bonus for this check.", 422);
+    requireValue(targetRoll, "Für diesen Wurf ist kein Bonus hinterlegt.", 422);
     return { label: `${target.character} · ${targetRoll.label} · ${option.label}`.slice(0, 240), expression: `${die}${fmtSigned(targetRoll.bonus)}`, dc: option.dc };
   }
   const dc = check.dc ?? null;
-  requireValue(dc === null || (["save", "check"].includes(option.kind) && isInteger(dc, 1, 99)), "Invalid DC.");
+  requireValue(dc === null || (["save", "check"].includes(option.kind) && isInteger(dc, 1, 99)), "Ungültiger Schwierigkeitsgrad.");
   let expression = option.expression ?? `${die}${fmtSigned(option.bonus)}`;
   if (check.slotLevel != null) {
-    requireValue(option.slot && isInteger(check.slotLevel, option.slot.base, 9), "Invalid spell slot level.");
+    requireValue(option.slot && isInteger(check.slotLevel, option.slot.base, 9), "Ungültiger Zauberplatzgrad.");
     for (let level = option.slot.base; level < check.slotLevel; level++) expression += `+${option.slot.increment}`;
   }
   return { label: `${options.character} · ${option.label}`.slice(0, 240), expression, dc };

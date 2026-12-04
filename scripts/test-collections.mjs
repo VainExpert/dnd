@@ -4,7 +4,7 @@ import path from "node:path";
 import vm from "node:vm";
 import { test } from "node:test";
 import { collectionIndex, collectionIssues, identityKey } from "./collection-identities.mjs";
-import { planPublication, projectRoot } from "./publication-policy.mjs";
+import { planPublication, privateKey, projectRoot } from "./publication-policy.mjs";
 
 // lib.js is also used by the actual detail pages and character importer.
 globalThis.location = { hostname: "localhost" };
@@ -99,11 +99,11 @@ test("all canonical IDs, merged aliases and filename links resolve to the intend
 
 test("copy errors now open distinct existing item payloads", () => {
   const expected = [
-    ["hoopak", "Hoopak", 25, "Special"], ["schleuder", "Sling", 1, ""],
-    ["verbrannte-othurendaempfe", "Burnt Othur Fumes", 500, "3d6"], ["niedertracht", "Malice", 250, "Blinded"],
-    ["wyvern-gift", "Wyvern Poison", 1200, "7d6"], ["schlangengift", "Serpent Venom", 200, "3d6"],
-    ["zauberstab-des-feuerwerks", "Wand of Fireworks", 50, "7 charges"],
-    ["zauberstab-des-dirigierens", "Wand of Conducting", 50, "3 charges"]
+    ["hoopak", "Hoopak", 25, "Speziell"], ["schleuder", "Schleuder", 1, ""],
+    ["verbrannte-othurendaempfe", "Verbrannte Othurendämpfe", 500, "3W6"], ["niedertracht", "Niedertracht", 250, "Zustand Blind"],
+    ["wyvern-gift", "Wyvern-Gift", 1200, "7W6"], ["schlangengift", "Schlangengift", 200, "3W6"],
+    ["zauberstab-des-feuerwerks", "Zauberstab des Feuerwerks", 50, "7 Ladungen"],
+    ["zauberstab-des-dirigierens", "Zauberstab des Dirigierens", 50, "3 Ladungen"]
   ];
   for (const [id, name, price, text] of expected) {
     const raw = read(`data/items/${id}.json`);
@@ -120,7 +120,10 @@ test("publication keeps aliases and excludes merged duplicate files; duplicate I
   for (const collection of ["items", "classes", "classes/subclasses", "races", "feats"]) {
     const directory = `data/${collection}`;
     const publicIndex = JSON.parse(plan.files.get(`${directory}/index.json`).content);
-    assert.deepEqual(publicIndex, read(`${directory}/index.json`));
+    const localIndex = read(`${directory}/index.json`);
+    assert.deepEqual(publicIndex.files, localIndex.files);
+    assert.deepEqual(publicIndex.entries, localIndex.entries);
+    assert.deepEqual(publicIndex.aliases ?? {}, Object.fromEntries(Object.entries(localIndex.aliases ?? {}).filter(([alias]) => !privateKey(alias))));
     for (const { file, record } of entries(directory)) {
       const published = JSON.parse(plan.files.get(`${directory}/${file}`).content);
       assert.deepEqual(published.aliases, record.aliases);
@@ -128,8 +131,10 @@ test("publication keeps aliases and excludes merged duplicate files; duplicate I
   }
   assert(!plan.files.has("data/classes/waldlaufer.json"));
   assert(!plan.files.has("data/races/drachenbluetig.json"));
+  const spells = JSON.parse(plan.files.get("data/spells/index.json").content);
+  assert.equal(findEntity(spells.entries, "Fire Bolt")?.name, "Feuerpfeil");
   const archer = JSON.parse(plan.files.get("data/classes/subclasses/arcane-archer.json").content);
-  assert(archer.levels.some(row => row.level === 10 && row.features.includes("Ever-Ready Shot")));
+  assert(archer.levels.some(row => row.level === 10 && row.features.includes("Allzeit bereiter Schuss")));
   const dragonborn = JSON.parse(plan.files.get("data/races/drachenbluetige.json").content);
   assert(dragonborn.choice_sets.some(choice => choice.options?.length === 10));
   policy.collections.find(entry => entry.directory === "data/items").files.push("hoopak.json");

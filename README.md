@@ -2,6 +2,10 @@
 
 A dnd website with various tools from bestiary, spells to session-logs and such.
 
+## Quellenangabe
+
+Dieses Werk enthält Material aus dem Systemreferenzdokument 5.2.1 („SRD 5.2.1“) von Wizards of the Coast LLC, verfügbar unter [D&D Beyond](https://www.dndbeyond.com/srd). Das SRD 5.2.1 ist lizenziert gemäß [Creative Commons Namensnennung 4.0 International Public License](https://creativecommons.org/licenses/by/4.0/legalcode.de).
+
 ## Collection identities
 
 Each indexed collection has one record per canonical ID. Spelling and translation

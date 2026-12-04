@@ -1,12 +1,12 @@
 {
   "id": "kalte-hand",
-  "name": "Chill Touch",
+  "name": "Kalte Hand",
   "level": 0,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "Touch",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "Berührung",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "Channeling the chill of the grave, make a melee spell attack against a target within reach. On a hit, the target takes 1d10 Necrotic damage, and it can't regain Hit Points until the end of your next turn.\n\nCantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).",
+  "text": "Die Kälte des Grabes kanalisieren, einen Nahkampf-Falschangriff gegen ein Ziel in Reichweite machen. Bei einem Treffer nimmt das Ziel 1W10 nekrotischen Schaden und kann erst am Ende der nächsten Runde Trefferpunkte zurückgewinnen.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W10, wenn Sie die Stufen 5 (2W10), 11 (3W10) und 17 (4W10) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 249,
   "aliases": [
-    "Kalte Hand"
+    "Kalte Hand",
+    "Chill Touch"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "type": "necrotic",
       "dice": "1d10",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d10 Necrotic damage, and it can't regain Hit Points until the end of your next turn.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W10 nekrotischen Schaden und kann erst am Ende des nächsten Zuges Trefferpunkte zurückgewinnen.",
       "inferred_from_text": true
     }
   ],
@@ -60,7 +61,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W10, wenn Sie die Stufen 5 (2W10), 11 (3W10) und 17 (4W10) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "damage",
     "damage-necrotic",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Chill Touch"
   ]
 }

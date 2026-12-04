@@ -1,25 +1,26 @@
 {
   "id": "heldenmut",
-  "name": "Heroism",
+  "name": "Heldenmut",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "Touch",
-  "components": "V, S",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Berührung",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Bard",
     "Paladin"
   ],
-  "text": "A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "text": "Du berührst eine bereitwillige Kreatur und erfüllst sie mit Tapferkeit. Für die Wirkungsdauer ist die Kreatur gegen den Zustand Verängstigt immun und erhält zu Beginn jedes ihrer Züge temporäre Trefferpunkte in Höhe deines Zauberwirken- Attributsmodifikators.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. kannst du auf eine weitere Kreatur zielen. Hellsehen",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 285,
   "aliases": [
-    "Heldenmut"
+    "Heldenmut",
+    "Heroism"
   ],
   "damage": [],
   "healing": [],
@@ -28,7 +29,7 @@
       "kind": "condition",
       "condition": "frightened",
       "operation": "immunity",
-      "text": "Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.",
+      "text": "Bis zum Ende des Zaubers ist die Kreatur immun gegen den Zustand Verängstigt und erhält temporäre Trefferpunkte, die dem Modifikator für die Zauberei am Anfang jedes ihrer Züge entsprechen.",
       "inferred_from_text": true
     }
   ],
@@ -40,7 +41,7 @@
         "amount": 1
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "text": "Verwenden eines höheren Zauberschlitzes. Du kannst eine zusätzliche Kreatur für jede Zauberschlitzstufe oben anvisieren 1.",
       "inferred_from_text": true
     }
   ],
@@ -59,5 +60,9 @@
     "condition",
     "condition-frightened",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Heroism"
   ]
 }

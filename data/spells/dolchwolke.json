@@ -1,12 +1,12 @@
 {
   "id": "dolchwolke",
-  "name": "Cloud of Daggers",
+  "name": "Dolchwolke",
   "level": 2,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a sliver of glass)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein Glasband)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -15,19 +15,20 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You conjure spinning daggers in a 5-foot Cube centered on a point within range. Each creature in that area takes 4d4 Slashing damage. A creature also takes this damage if it enters the Cube or ends its turn there or if the Cube moves into its space. A creature takes this damage only once per turn.\n\nOn your later turns, you can take a Magic action to teleport the Cube up to 30 feet.\n\nUsing a Higher-Level Spell Slot. The damage increases by 4d4 for each spell slot level above 2.",
+  "text": "Man beschwört Spinndolche in einem 1,5 m großen Würfel, der auf einen Punkt in Reichweite zentriert ist. Jede Kreatur in diesem Bereich nimmt 4W4 Hiebschaden. Eine Kreatur nimmt auch diesen Schaden, wenn sie in den Würfel eintritt oder dort ihre Wende beendet oder wenn sich der Würfel in ihren Raum bewegt. Eine Kreatur erleidet diesen Schaden nur einmal pro Runde.\n\nIn deinen späteren Zügen kannst du eine magische Aktion ausführen, um den Würfel bis zu 9 m zu teleportieren.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 4W4 für jeden Zauberplatz über 2.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 251,
   "aliases": [
-    "Dolchwolke"
+    "Dolchwolke",
+    "Cloud of Daggers"
   ],
   "damage": [
     {
       "type": "slashing",
       "dice": "4d4",
-      "text": "Each creature in that area takes 4d4 Slashing damage.",
+      "text": "Jede Kreatur in diesem Bereich nimmt 4W4 Hiebschaden.",
       "inferred_from_text": true
     }
   ],
@@ -41,7 +42,7 @@
         "dice": "4d4"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 4d4 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 4W4 für jeden Zauberplatz über 2.",
       "inferred_from_text": true,
       "verification_required": true
     }
@@ -65,5 +66,9 @@
     "scaling",
     "area",
     "area-cube"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Cloud of Daggers"
   ]
 }

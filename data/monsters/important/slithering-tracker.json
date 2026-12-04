@@ -33,7 +33,7 @@
     "Stealth": 8
   },
   "languages": [
-    "understands languages it knew in its previous form but can't speak"
+    "versteht Sprachen, die es in seiner vorherigen Form kannte, aber nicht sprechen kann"
   ],
   "challenge": {
     "cr": "3",
@@ -42,16 +42,16 @@
   },
   "traits": [
     {
-      "name": "Ambusher",
-      "text": "In the first round of a combat, the slithering tracker has advantage on attack rolls against any creature it surprised."
+      "name": "Hinterhalt",
+      "text": "In der ersten Runde eines Kampfes hat der gleitende Tracker einen Vorteil bei Angriffswurf gegen jede Kreatur, die er überrascht hat."
     },
     {
-      "name": "Damage Transfer",
-      "text": "While grappling a creature, the slithering tracker takes only haIf the damage dealt to it, and the creature it is grappling takes the other half."
+      "name": "Schadensübertragung",
+      "text": "Während er eine Kreatur packt, nimmt der gleitende Tracker nur haWenn der Schaden an ihr angerichtet wird und die Kreatur, die sie packt, die andere Hälfte nimmt."
     },
     {
-      "name": "False Appearance",
-      "text": "While the slithering tracker remains motionless, it is indistinguishable from a puddle, unless an observer succeeds on a DC 18 Intelligence (Investigation) check.",
+      "name": "Falscher Schein",
+      "text": "Während der gleitende Tracker bewegungslos bleibt, ist er von einer Pfütze nicht zu unterscheiden, es sei denn, ein Beobachter ist bei einer SG 18 Intelligence (Untersuchung) erfolgreich.",
       "rolls": [
         {
           "kind": "check",
@@ -64,26 +64,26 @@
     },
     {
       "name": "Keen Tracker",
-      "text": "The slithering tracker has advantage on Wisdom checks to track prey."
+      "text": "Der glitschige Tracker hat Vorteile bei Weisheitschecks, um Beute zu verfolgen."
     },
     {
-      "name": "Liquid Form",
-      "text": "The slithering tracker can enter an enemy's space and stop there. It can also move through a space as narrow as 1 inch wide without squeezing."
+      "name": "Flüssigform",
+      "text": "Der gleitende Tracker kann in den Raum eines Feindes eindringen und dort anhalten. Er kann sich auch durch einen Raum von nur 1 Zoll Breite bewegen, ohne zu drücken."
     },
     {
-      "name": "Spider Climb",
-      "text": "The slithering tracker can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      "name": "Spinnenklettern",
+      "text": "Der glittige Tracker kann schwierige Oberflächen klettern, einschließlich kopfüber an Decken, ohne eine Fähigkeitsprüfung durchführen zu müssen."
     },
     {
-      "name": "Watery Stealth",
-      "text": "While underwater, the slithering tracker has advantage on Dexterity (Stealth) checks made to hide, and it can take the Hide action as a bonus action."
+      "name": "Wässrige Stealth",
+      "text": "Während unter Wasser hat der gleitende Tracker einen Vorteil bei Geschicklichkeitskontrollen (Stealth), die zum Verstecken durchgeführt werden, und er kann die Hide-Aktion als Bonusaktion nehmen."
     }
   ],
   "actions": [
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10+3) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 8 (1W10+3) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -104,9 +104,9 @@
       ]
     },
     {
-      "name": "Life Leech",
+      "name": "Leben Leech",
       "type": "special",
-      "text": "One Large or smaller creature that the slithering tracker can see within 5 feet of it must succeed on a DC 13 Dexterity saving throw or be grappled (escape DC 13). Until this grapple ends, the target is restrained and unable to breathe unless it can breathe water. In addition, the grappled target takes 16 (3d10) necrotic damage at the start of each of its turns. The slithering tracker can grapple only one target at a time.",
+      "text": "Ein großes oder kleineres Geschöpf, das der gleitende Tracker innerhalb von 1,5 m sehen kann, muss auf einem SG-13-Geschicklichkeitsrettungswurf erfolgreich sein oder erwischt werden (Flucht SG 13), bis dieser Gürtel endet, ist das Ziel zurückgehalten und außerstande zu atmen, wenn es nicht Wasser atmen kann. Außerdem nimmt das gerappte Ziel 16 (3W10) nekrotische Schäden am Anfang jeder seiner Drehungen ein. Der gleitende Trackers kann nur ein Ziel gleichzeitig bekämpfen.",
       "rolls": [
         {
           "kind": "save",
@@ -116,7 +116,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -132,14 +132,15 @@
     }
   ],
   "source": "creature",
-  "senses": "blindsight 120 ft., passive Perception 12",
+  "senses": "Blindsicht 36 m, passive Wahrnehmung 12",
   "condition_immunities": [
-    "blinded, deafened, exhaustion, grappled, paralyzed, petrified, prone, restrained, unconscious"
+    "geblendet, betäubt, Erschöpfung, ausgegraben, gelähmt, versteinert, anfällig, zurückhaltend, bewusstlos"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical attacks"
+    "Prügeln, Stich und Hieb von nicht-magischen Angriffen"
   ],
   "damage_vulnerabilities": [
-    "cold, fire"
-  ]
+    "kalt, Feuer"
+  ],
+  "rules_language": "de"
 }

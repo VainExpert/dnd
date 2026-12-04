@@ -23,548 +23,548 @@ export const TABLE_DATA_BY_FILE = {
   "abenteuergilde-auftraege-bronze.json": {
     "1": {
       "id": "AG-001",
-      "titel": "Milk that bites",
+      "titel": "Milch, die beißt",
       "tier": "Bronze",
-      "hook": "A dairy company reports that cows, goats and a farm dog suddenly become aggressive and injure milkers.",
-      "briefing": "The guild is to secure the animals without slaughtering the herd.The farmer swears there was no wolf, no poison, no strife - only 'sudden madness'.",
+      "hook": "Eine Molkerei meldet, dass Kühe, Ziegen und ein Hofhund plötzlich aggressiv werden und Melker verletzen.",
+      "briefing": "Die Gilde soll die Tiere sichern, ohne die Herde zu schlachten. Der Bauer schwört, es gab keinen Wolf, kein Gift, keinen Streit – nur 'plötzlichen Wahnsinn'.",
       "objectives": [
-        "Calm/isolate animals (non-fatal preferred).",
-        "Take samples of food, water, house litter, milk.",
-        "Collect traces of the origin of aggression (wind direction, watercourse, supply chain)."
+        "Tiere beruhigen/isolieren (nicht-tödlich bevorzugt).",
+        "Proben von Futter, Wasser, Stallstreu, Milch nehmen.",
+        "Spuren zum Ursprung der Aggression (Windrichtung, Wasserlauf, Lieferkette) sammeln."
       ],
       "complications": [
-        "An injured servant is convinced that it is a curse and calls for a priest – which escalates the situation.",
-        "The animals react particularly to sound/metal (unconscious trigger of the substance)."
+        "Ein verletzter Knecht ist überzeugt, es sei ein Fluch und ruft nach einem Priester – was die Lage eskaliert.",
+        "Die Tiere reagieren besonders auf Klang/Metall (unbewusster Trigger der Substanz)."
       ],
       "clues": [
-        "Food smells normal, but in the potion a short \"film of oil\" shimmers by candlelight.",
-        "Fish are dead on the creek above the court, but no one noticed."
+        "Futter riecht normal, aber in der Tränke schimmert bei Kerzenlicht kurz ein 'Ölfilm'.",
+        "Am Bach oberhalb des Hofs sind Fische tot, doch niemand hat es bemerkt."
       ],
       "outcomes": {
-        "success": "Herd survives, first track leads to the stream.",
-        "partial": "An animal dies, Bauer turns against the guild.",
-        "failure": "Herd breaks out, city guard is switched on."
+        "success": "Herde überlebt, erste Spur führt zum Bachlauf.",
+        "partial": "Ein Tier stirbt, Bauer wendet sich gegen die Gilde.",
+        "failure": "Herde bricht aus, Stadtwache wird eingeschaltet."
       }
     },
     "2": {
       "id": "AG-002",
-      "titel": "Barking at night",
+      "titel": "Bellen in der Nacht",
       "tier": "Bronze",
-      "hook": "In a residential neighborhood, dogs attack their owners; the city guard wants to \"clean out all mutts\".",
-      "briefing": "The guild is supposed to de-escalate the situation before there is a massacre.",
+      "hook": "In einem Wohnviertel greifen Hunde ihre Besitzer an; die Stadtwache will 'alle Köter räumen'.",
+      "briefing": "Die Gilde soll die Lage deeskalieren, bevor es ein Massaker gibt.",
       "objectives": [
-        "Circling and killing dogs without killing.",
-        "Witnesses question: first outbreak, weather, smells, supplies.",
-        "Bring an affected dog safely for examination."
+        "Hundemeute einkreisen und ohne Töten ausschalten.",
+        "Zeugen befragen: erster Ausbruch, Wetter, Gerüche, Lieferungen.",
+        "Einen betroffenen Hund sicher zur Untersuchung bringen."
       ],
       "complications": [
-        "A stray network is suspected, although it is only accidentally affected.",
-        "Barde spreads a song about 'dog demons' that causes panic."
+        "Ein Streuner-Netzwerk wird verdächtigt, obwohl es nur zufällig betroffen ist.",
+        "Barde verbreitet ein Lied über 'Hundedämonen', das Panik auslöst."
       ],
       "clues": [
-        "The aggression occurs in waves, as if something is “pulling” through the street.",
-        "Nearby is a barrel of harmless lamp oil – but it comes from an unknown source."
+        "Die Aggression tritt in Wellen auf, als ob etwas durch die Straße 'zieht'.",
+        "In der Nähe steht ein Fass mit harmlos wirkendem Lampenöl – aber es stammt aus unbekannter Quelle."
       ],
       "outcomes": {
-        "success": "The guard is holding back; the quartermaster owes the guild a favor.",
-        "partial": "A child is injured; reputation of the guild suffers.",
-        "failure": "The guard slaughters the animals, traces are lost."
+        "success": "Die Wache hält sich zurück; der Quartiermeister schuldet der Gilde einen Gefallen.",
+        "partial": "Ein Kind wird verletzt; Ruf der Gilde leidet.",
+        "failure": "Die Wache schlachtet die Tiere, Spuren gehen verloren."
       }
     },
     "3": {
       "id": "AG-003",
-      "titel": "The Silent Track",
+      "titel": "Die stille Spur",
       "tier": "Bronze",
-      "hook": "Hunters report deer attacking without warning – and then fleeing as if they had ‘become awake’.",
-      "briefing": "The forester does not want to panic in the village, but there are already deaths.",
+      "hook": "Jäger berichten von Rehen, die ohne Warnung angreifen – und dann fliehen, als wären sie 'wach geworden'.",
+      "briefing": "Der Förster will keine Panik im Dorf, aber es gibt schon Tote.",
       "objectives": [
-        "Map forest area: hotspots, wind, water, nests.",
-        "Catch live animals for observation.",
-        "locate the origin of the substance (source, fungal field, ruin)."
+        "Waldgebiet kartieren: Hotspots, Wind, Wasser, Nester.",
+        "Lebendes Tier zur Beobachtung fangen.",
+        "Ursprung der Substanz lokalisieren (Quelle, Pilzfeld, Ruine)."
       ],
       "complications": [
-        "A monster uses the chaos (e.g. Ettercap, Werewolf Cult, Goblins) – but is not the cause.",
-        "Traces are blurred by rain; the substance still remains effective."
+        "Ein Monster nutzt das Chaos (z.B. Ettercap, Werwolfkult, Goblins) – ist aber nicht die Ursache.",
+        "Spuren werden durch Regen verwischt; die Substanz bleibt dennoch wirksam."
       ],
       "clues": [
-        "Moss glows for seconds when metal is pulled over it.",
-        "An abandoned wagon path leads to a collapsed mine."
+        "Moos leuchtet für Sekunden, wenn Metall darübergezogen wird.",
+        "Ein verlassener Wagenweg führt zu einer eingestürzten Mine."
       ],
       "outcomes": {
-        "success": "Indication of mine/underground as source.",
-        "partial": "Monster escapes; villagers blame him.",
-        "failure": "Further attacks; hunting ban, conflict with foresters."
+        "success": "Hinweis auf Mine/Untergrund als Quelle.",
+        "partial": "Monster entkommt; Dorfbewohner geben ihm die Schuld.",
+        "failure": "Weitere Angriffe; Jagdverbot, Konflikt mit Förstern."
       }
     },
     "4": {
       "id": "AG-010",
-      "titel": "Small paws, big effect",
+      "titel": "Kleine Pfoten, große Wirkung",
       "tier": "Bronze",
-      "hook": "A children’s home asks for help: cats become aggressive, children no longer dare to sleep in bedrooms.",
-      "briefing": "Emotional mission. Ideal to carry animal madness into civilian populations.",
+      "hook": "Ein Kinderheim bittet um Hilfe: Katzen werden aggressiv, Kinder trauen sich nicht mehr in Schlafräume.",
+      "briefing": "Emotionaler Auftrag. Ideal, um den Tier-Wahnsinn in die Zivilbevölkerung zu tragen.",
       "objectives": [
-        "Protect children, capture cats, calm down.",
-        "Find out if there is a source in the building (cellar, kitchen, toy donations).",
-        "Retrace suspicious donation/delivery."
+        "Kinder schützen, Katzen einfangen, beruhigen.",
+        "Herausfinden, ob eine Quelle im Gebäude ist (Keller, Küche, Spielzeugspenden).",
+        "Verdächtige Spende/Lieferung zurückverfolgen."
       ],
       "complications": [
-        "Donations came from a 'charity foundation' (front organization).",
-        "A teacher is falsely accused; social escalation."
+        "Spenden kamen von einer 'Wohltätigkeitsstiftung' (Frontorganisation).",
+        "Ein Lehrer wird fälschlich beschuldigt; soziale Eskalation."
       ],
       "clues": [
-        "In new toys is a harmless-looking filler that carries the film.",
-        "On the boxes: a neutral trademark, not a stray logo."
+        "In neuen Spielzeugen ist ein harmlos wirkender Füllstoff, der den Film trägt.",
+        "Auf den Kisten: ein neutrales Händlerzeichen, kein Streuner-Logo."
       ],
       "outcomes": {
-        "success": "Track to Foundation/Supply Route.",
-        "partial": "Public scandal; Barde uses it.",
-        "failure": "Children injured; city calls for tough action."
+        "success": "Spur zu Stiftung/Lieferroute.",
+        "partial": "Öffentlicher Skandal; Barde nutzt ihn.",
+        "failure": "Kinder verletzt; Stadt fordert harte Maßnahmen."
       }
     },
     "5": {
       "id": "AG-011",
-      "titel": "Lost cart",
+      "titel": "Verlorener Wagen",
       "tier": "Bronze",
-      "hook": "A merchant cart with tool steel and wage fund has disappeared on the country road.",
-      "briefing": "The guild is supposed to find the cart before the goods end up on the black market.",
+      "hook": "Ein Händlerkarren mit Werkzeugstahl und Lohnkasse ist auf der Landstraße verschwunden.",
+      "briefing": "Die Gilde soll den Karren finden, bevor die Ware auf dem Schwarzmarkt landet.",
       "objectives": [
-        "Tracing along the route (wheel lanes, campsites, witnesses).",
-        "Invading or recovering goods.",
-        "Return delivery discreetly (protect the merchant's call)."
+        "Spurensuche entlang der Route (Radspuren, Lagerplätze, Zeugen).",
+        "Überfallende stellen oder Ware bergen.",
+        "Lieferung diskret zurückbringen (Ruf des Händlers schützen)."
       ],
       "complications": [
-        "The 'robbers' are dismissed journeymen with real hardship.",
-        "A guarded squad of town guards demand bribery."
+        "Die 'Räuber' sind entlassene Gesellen mit echter Notlage.",
+        "Ein wachhabender Trupp Stadtwache verlangt Bestechung."
       ],
       "rewards": [
-        "Gold + discount for forging",
-        "Contacts in the Trade Guild"
+        "Gold + Rabatt bei Schmieden",
+        "Kontakte in der Handelsgilde"
       ]
     },
     "6": {
       "id": "AG-012",
-      "titel": "The haunted house at the Brunnen",
+      "titel": "Das Spukhaus am Brunnen",
       "tier": "Bronze",
-      "hook": "Residents report voices and clanging chains from an empty house.",
-      "briefing": "No one was hurt, but fear paralyzes the neighborhood.",
+      "hook": "Bewohner melden Stimmen und klirrende Ketten aus einem leerstehenden Haus.",
+      "briefing": "Niemand wurde verletzt, aber Angst lähmt das Viertel.",
       "objectives": [
-        "Examine house, find source (mind, fraud, creature).",
-        "Banish danger or expose fraudsters.",
-        "Reassuring residents."
+        "Haus untersuchen, Quelle finden (Geist, Betrug, Kreatur).",
+        "Gefahr bannen oder Betrüger entlarven.",
+        "Beruhigende Bewohner."
       ],
       "complications": [
-        "It is an elaborate smuggling tunnel under the house.",
-        "A real, bound restless being was abused as a deterrent."
+        "Es ist ein ausgeklügelter Schmugglertunnel unter dem Haus.",
+        "Ein echtes, gebundenes Ruheloses Wesen wurde als Abschreckung missbraucht."
       ],
       "rewards": [
-        "Thanks to the neighborhood (Safehouse)",
-        "Access to smuggling tunnel information"
+        "Dank der Nachbarschaft (Safehouse)",
+        "Zugang zu Schmugglertunnel-Infos"
       ]
     },
     "7": {
       "id": "AG-014",
-      "titel": "The Vanished Novize",
+      "titel": "Der verschwundene Novize",
       "tier": "Bronze",
-      "hook": "A temple asks: A novice has been gone since the night’s watch.",
-      "briefing": "The rotating religious council does not want a scandal.",
+      "hook": "Ein Tempel bittet: Ein Novize ist seit der Nachtwache weg.",
+      "briefing": "Der rotierende Religionsrat will keinen Skandal.",
       "objectives": [
-        "Reconstructing the last ways.",
-        "Finding novices alive.",
-        "Keeping truth discreet or specifically revealing it."
+        "Letzte Wege rekonstruieren.",
+        "Novizen lebend finden.",
+        "Wahrheit diskret halten oder gezielt offenlegen."
       ],
       "complications": [
-        "The novice was not kidnapped, but wanted to collect evidence of corruption.",
-        "A rival cult offers ‘help’ against favors."
+        "Der Novize ist nicht entführt, sondern wollte Beweise für Korruption sammeln.",
+        "Ein rivalisierender Kult bietet 'Hilfe' gegen Gefallen."
       ],
       "rewards": [
-        "Temple healing/accommodation",
-        "A Letter of Audience for the Religious Council"
+        "Tempelheilung/Unterkunft",
+        "Ein Audienzbrief für den Religionsrat"
       ]
     },
     "8": {
       "id": "AG-015",
-      "titel": "Tournament of the Three Banners",
+      "titel": "Turnier der drei Banner",
       "tier": "Bronze",
-      "hook": "Three guilds donate a city tournament; the guild is to act as neutral referees.",
-      "briefing": "Officially, festival and sport. Unofficially, there is a threat of beatings and political provocations.",
+      "hook": "Drei Gilden stiften ein Stadtturnier; die Gilde soll als neutrale Schiedsrichter auftreten.",
+      "briefing": "Offiziell Fest und Sport. Inoffiziell drohen Prügeleien und politische Provokationen.",
       "objectives": [
-        "Insure competition (not fatal).",
-        "Prevent sabotage (poisoning, stolen equipment).",
-        "Settle a dispute before it escalates."
+        "Wettkämpfe absichern (nicht tödlich).",
+        "Sabotage verhindern (Vergiftung, gestohlene Ausrüstung).",
+        "Einen Streit schlichten, bevor er eskaliert."
       ],
       "complications": [
-        "One participant is a disguised nobleman.",
-        "A scandal is to be deliberately provoked in order to discredit a guild."
+        "Ein Teilnehmer ist ein verkleideter Adliger.",
+        "Ein Skandal soll absichtlich provoziert werden, um eine Gilde zu diskreditieren."
       ],
       "rewards": [
-        "Renowned by urban population",
-        "A Personal Favor of a Guild Master"
+        "Renommee bei Stadtbevölkerung",
+        "Ein persönlicher Gefallen eines Gildenmeisters"
       ]
     },
     "9": {
       "id": "AG-019",
-      "titel": "Feathers over the tannery",
+      "titel": "Federn ueber der Gerberei",
       "tier": "Bronze",
-      "aushang": "Wanted: reliable adventurers for a surging but resolvable plague over the suedgery. Crows, Moewen and two large ravens attack workers and steal leather marks. Pay for securing the court and returning the stamps.",
-      "auftraggeber": "Gerbermaster Halven Trask",
-      "briefing": "One order for the blackboard: the animals must be expelled or captured, the cause found and further fades in the tannery prevented.",
+      "aushang": "Gesucht: verlaessliche Abenteurer fuer eine stoerende, aber loesbare Plage ueber der Suedgerberei. Kraehen, Moewen und zwei grosse Raben greifen Arbeiter an und stehlen Lederzeichen. Bezahlung nach Sicherung des Hofs und Rueckgabe der Marken.",
+      "auftraggeber": "Gerbermeister Halven Trask",
+      "briefing": "Ein Auftrag fuer das schwarze Brett: Die Tiere muessen vertrieben oder eingefangen, die Ursache gefunden und weitere Ausfaelle in der Gerberei verhindert werden. Der Auftraggeber wuenscht moeglichst wenig Aufsehen und keine Beschaedigung der Ware.",
       "objectives": [
-        "Secure the roof and the yard without killing animals unnecessarily.",
-        "Find stolen leather marks or nests.",
-        "check the roof pitch, rainfather and waste paths on ruckstaende."
+        "Dach und Hof sichern, ohne unnoetig Tiere zu toeten.",
+        "Gestohlene Lederzeichen oder Nester ausfindig machen.",
+        "Dachpech, Regenfaesser und Abfallwege auf Rueckstaende pruefen."
       ],
       "complications": [
-        "The Gerbergesellen already accuse a rival workshop.",
-        "Street children collect falling brands and sell them on."
+        "Die Gerbergesellen beschuldigen bereits eine rivalisierende Werkstatt.",
+        "Strassenkinder sammeln herabfallende Marken ein und verkaufen sie weiter."
       ],
       "clues": [
-        "On the roof pitch lies a violet shimmering film.",
-        "Several stamps appeared in a pigeonhole near the Faerbergasse."
+        "Auf dem Dachfeld liegt ein violetter Schimmerfilm.",
+        "Mehrere Marken tauchten in einem Taubenschlag nahe der Faerbergasse auf."
       ],
       "rewards": [
-        "35 GP",
-        "Permanent discount for the Suedgerberei",
-        "1 set of robust leather goods or leather sheaths of choice"
+        "35 GM",
+        "Dauerhafter Rabatt bei der Suedgerberei",
+        "1 Satz robustes Lederzeug oder Lederscheide nach Wahl"
       ],
       "outcomes": {
-        "success": "The tannery resumes operations and a new track leads to the Faerbergasse.",
-        "partial": "The yard is secured, but several batches have become unusable.",
-        "failure": "The Gerbergilde publicly makes mood against incompetent adventurers."
+        "success": "Die Gerberei nimmt den Betrieb wieder auf und eine neue Spur fuehrt in die Faerbergasse.",
+        "partial": "Der Hof ist gesichert, aber mehrere Chargen sind unbrauchbar geworden.",
+        "failure": "Die Gerbergilde macht oeffentlich Stimmung gegen unfähige Abenteurer."
       }
     },
     "10": {
       "id": "AG-020",
-      "titel": "Night shift in the mooring",
+      "titel": "Nachtschicht in der Muehle",
       "tier": "Bronze",
-      "aushang": "Wanted: Night watch for the East Muehle, rats, a cat and all kinds of small animals tear up flour sacks and attack workers, who finds the cause and keeps the Muehle open, is paid.",
+      "aushang": "Gesucht: Nachtwache fuer die Ostmuehle. Ratten, ein Kater und allerlei Kleingetier zerreissen Mehlsaecke und greifen Arbeiter an. Wer die Ursache findet und die Muehle offen haelt, wird entlohnt.",
       "auftraggeber": "Muellerin Sera Halm",
-      "briefing": "The order is small enough for black board, but urgent: keep a layer long guard, prevent shade and check whether grain, axle lubricants or water have been manipulated.",
+      "briefing": "Der Auftrag ist klein genug fuers schwarze Brett, aber dringend: Eine Schicht lang Wache halten, Schaeden verhindern und pruefen, ob Korn, Achsenschmiere oder Wasser manipuliert wurden.",
       "objectives": [
-        "Secure a full night shift in the groehle.",
-        "Secure at least one rat or sample alive or undamaged.",
-        "grinder, grain storage and lubricant."
+        "Eine volle Nachtschicht in der Muehle absichern.",
+        "Mindestens eine Ratte oder Probe lebend bzw. unbeschaedigt sichern.",
+        "Mahlwerk, Kornlager und Schmiermittel untersuchen."
       ],
       "complications": [
-        "The Mueller has concealed a cheap, questionable supplier.",
-        "The motorcycle on full load seems to irritate the animals additionally."
+        "Der Mueller hat einen billigen, fragwuerdigen Lieferanten verschwiegen.",
+        "Das Muehlrad auf Volllast scheint die Tiere zusaetzlich zu reizen."
       ],
       "clues": [
-        "In the axle lubricant there is fine violet dust.",
-        "A sack of grain carries a false trademark."
+        "In der Achsenschmiere befindet sich feiner violetter Staub.",
+        "Ein Sack Korn traegt ein gefaelschtes Handelszeichen."
       ],
       "rewards": [
-        "30 GP",
-        "Free meals for one week in the East Muehle",
-        "A sack of good flour or provisions for travel"
+        "30 GM",
+        "Kostenlose Verpflegung fuer eine Woche in der Ostmuehle",
+        "Ein Sack gutes Mehl oder Proviant fuer Reisen"
       ],
       "outcomes": {
-        "success": "The torment remains open and a trail leads to an intermediate camp.",
-        "partial": "The farm is saved, but a whole meal is lost.",
-        "failure": "The torment closes for days and the neighborhood loses trust."
+        "success": "Die Muehle bleibt offen und eine Spur fuehrt zu einem Zwischenlager.",
+        "partial": "Der Betrieb wird gerettet, aber ein ganzer Mahlgang ist verloren.",
+        "failure": "Die Muehle schliesst fuer Tage und die Nachbarschaft verliert Vertrauen."
       }
     },
     "11": {
       "id": "AG-021",
-      "titel": "The Mass of Little Wonders",
+      "titel": "Die Messe der kleinen Wunder",
       "tier": "Bronze",
-      "aushang": "Urgent: help sought for the temple market at the Morgensternplatz, pigeons, rabbits and a blessing lamb behave wildly, children and stadiums must be protected, friendly treatment is desired.",
-      "auftraggeber": "Temple Servant Emina",
-      "briefing": "This poster is aimed at calm, reliable people. The celebration should not end in panic; sought-after helpers should calm animals, check donations and incense and act discreetly as possible.",
+      "aushang": "Dringend: Hilfe fuer den Tempelmarkt am Morgensternplatz gesucht. Brieftauben, Kaninchen und ein Segnungslamm verhalten sich wild. Kinder und Staende muessen geschuetzt werden. Freundlicher Umgang erwuenscht.",
+      "auftraggeber": "Tempeldienerin Emina",
+      "briefing": "Dieser Aushang richtet sich an ruhige, verlaessliche Leute. Die Feier soll nicht in Panik enden; gesuchte Helfer sollen Tiere beruhigen, Spenden und Weihrauch pruefen und moeglichst diskret handeln.",
       "objectives": [
-        "Bringing children and visitors to safety.",
-        "Affected animals calm or capture.",
-        "Test the powders, incense and feed."
+        "Kinder und Besucher in Sicherheit bringen.",
+        "Betroffene Tiere beruhigen oder einfangen.",
+        "Segnungspulver, Weihrauch und Futterspenden pruefen."
       ],
       "complications": [
-        "A showman unintentionally increases panic with illusions.",
-        "A priest speaks prematurely of evil signs."
+        "Ein Schausteller vergroessert mit Illusionen unbeabsichtigt die Panik.",
+        "Ein Priester spricht vorschnell von boesen Vorzeichen."
       ],
       "clues": [
-        "Only the new cones of incense trigger strong reactions.",
-        "Several donation boxes bear the same neutral merchant's mark."
+        "Nur die neuen Weihrauchkegel loesen starke Reaktionen aus.",
+        "Mehrere Spendenkisten tragen dasselbe neutrale Haendlerzeichen."
       ],
       "rewards": [
-        "25 GP",
-        "Temple blessings or free healing of minor injuries",
-        "A Letter of Recommendation to the Religious Council"
+        "25 GM",
+        "Tempelsegen oder kostenlose Heilung kleiner Verletzungen",
+        "Ein Empfehlungsschreiben an den Religionsrat"
       ],
       "outcomes": {
-        "success": "The celebration is saved and the donation delivery is secured as a trace.",
-        "partial": "The animals are calmed down, but the market is broken off.",
-        "failure": "The incident becomes a public scandal."
+        "success": "Die Feier wird gerettet und die Spendenlieferung wird als Spur gesichert.",
+        "partial": "Die Tiere werden beruhigt, aber der Markt wird abgebrochen.",
+        "failure": "Der Vorfall wird zum oeffentlichen Skandal."
       }
     },
     "12": {
       "id": "AG-022",
-      "titel": "The Apprentice in the Reed",
+      "titel": "Der Lehrling im Schilf",
       "tier": "Bronze",
-      "aushang": "Reward for finding a missing apprentice fisherman at the North Pond, geese and frogs attacking the reed frog, and those who find the boy alive and make the shore safe again will be paid.",
+      "aushang": "Belohnung fuer die Suche nach einem vermissten Fischerlehrling am Nordteich. Gänse und Froesche greifen am Schilfufer an. Wer den Jungen lebend findet und die Ufer wieder sicher macht, wird bezahlt.",
       "auftraggeber": "Fishermen's Association Nordteich",
-      "briefing": "A typical boarding order: someone is being searched, the area is dangerous but not deadly enough for a major alarm, and contractors are to search the shore and at the same time check whether cowhedrons or water have been manipulated.",
+      "briefing": "Ein typischer Bretterauftrag: Jemand wird gesucht, das Gebiet ist gefaehrlich, aber nicht toedlich genug fuer einen Grossalarm. Auftragnehmer sollen das Ufer absuchen und zugleich pruefen, ob Koeder oder Wasser manipuliert wurden.",
       "objectives": [
-        "Finding the apprentice alive.",
-        "Map and secure the reed area.",
-        "Checking the cods, water and hidden passages."
+        "Den Lehrling lebend finden.",
+        "Das Schilfgebiet kartieren und sichern.",
+        "Koeder, Wasser und verborgene Durchlaesse ueberpruefen."
       ],
       "complications": [
-        "Smugglers use the same reed paths and distract themselves.",
-        "The apprentice has violated rules himself and conceals something."
+        "Schmuggler nutzen dieselben Schilfpfade und lenken von sich ab.",
+        "Der Lehrling hat selbst gegen Regeln verstossen und verschweigt etwas."
       ],
       "clues": [
-        "The Koederwuermer smell of alchemical brine.",
-        "Near a hidden passage, a violet film shimmers."
+        "Die Koederwuermer riechen nach alchemistischer Salzlake.",
+        "Nahe eines verborgenen Durchlasses schimmert ein violetter Film."
       ],
       "rewards": [
-        "40 GP",
-        "Free fish and raeucherware for several trips",
-        "Access to fishing boats at later arrivals"
+        "40 GM",
+        "Freier Fisch und Raeucherware fuer mehrere Reisen",
+        "Zugang zu Booten des Fischerbunds bei spaeteren Einsaetzen"
       ],
       "outcomes": {
-        "success": "The apprentice survives and the passage is marked as a new track.",
-        "partial": "The apprentice is saved, but the smugglers disappear.",
-        "failure": "The shore becomes a closed area and the track is lost."
+        "success": "Der Lehrling ueberlebt und der Durchlass wird als neue Spur markiert.",
+        "partial": "Der Lehrling wird gerettet, aber die Schmuggler verschwinden.",
+        "failure": "Das Ufer wird zum Sperrgebiet und die Spur versandet."
       }
     },
     "13": {
       "id": "AG-034",
-      "titel": "The disappeared bell",
+      "titel": "Die verschwundene Glocke",
       "tier": "Bronze",
-      "aushang": "Reward for the quick recovery of the small bronze bell of the market chapel. Without it, the morning ritual for the feast cannot take place. Discretion is desired.",
-      "auftraggeber": "Sister Alke from the market chapel",
-      "briefing": "A simple black board order: the bell was stolen or hidden at night, and it is sought by adventurers who secure tracks, bring back the piece and, if possible, do not cause any public scandal.",
+      "aushang": "Belohnung fuer die schnelle Wiederbeschaffung der kleinen Bronzeglocke der Marktkapelle. Ohne sie kann das Morgenritual zum Festtag nicht stattfinden. Diskretion erwuenscht.",
+      "auftraggeber": "Schwester Alke von der Marktkapelle",
+      "briefing": "Ein einfacher Schwarzes-Brett-Auftrag: Die Glocke wurde in der Nacht gestohlen oder versteckt. Gesucht werden Abenteurer, die Spuren sichern, das Stueck zurueckbringen und moeglichst keinen oeffentlichen Skandal verursachen.",
       "objectives": [
-        "Investigate the location of theft.",
-        "Recreate the bell before sunrise or at least before the pageant.",
-        "Claims, whether it was simple theft, blackmail or sabotage."
+        "Den Diebstahlort untersuchen.",
+        "Die Glocke vor Sonnenaufgang oder wenigstens vor dem Festzug wiederbeschaffen.",
+        "Klaeren, ob es schlichter Diebstahl, Erpressung oder Sabotage war."
       ],
       "complications": [
-        "A poor ex-novize is wrongly suspected.",
-        "Several children know more than they want to admit, but have only resold the bell."
+        "Ein bettelarmer Ex-Novize steht zu Unrecht im Verdacht.",
+        "Mehrere Kinder wissen mehr, als sie zugeben wollen, haben die Glocke aber nur weiterverkauft."
       ],
       "clues": [
-        "On the bell rope is glued red wax from a truck mark.",
-        "A scrap hendler was offered a heavy package in the night."
+        "Am Glockenseil klebt rotes Wachs von einer Lastkarrenmarke.",
+        "Ein Schrotthaendler bekam in der Nacht ein auffaellig schweres Paket angeboten."
       ],
       "rewards": [
-        "22 GP",
-        "A temple blessing for the group",
-        "Accommodation and simple healing in the market chapel"
+        "22 GM",
+        "Ein Tempelsegen fuer die Gruppe",
+        "Unterkunft und einfache Heilung in der Marktkapelle"
       ],
       "outcomes": {
-        "success": "The bell is returned in time and the culprit or principal is identified.",
-        "partial": "The bell is found, but only after the feast day.",
-        "failure": "The ritual is falling and the market community makes the guild jointly responsible."
+        "success": "Die Glocke wird rechtzeitig zurueckgebracht und der Schuldige oder Auftraggeber identifiziert.",
+        "partial": "Die Glocke wird gefunden, aber erst nach dem Festtag.",
+        "failure": "Das Ritual faellt aus und die Marktgemeinde macht die Gilde mitverantwortlich."
       }
     },
     "14": {
       "id": "AG-035",
-      "titel": "Gaense at the city gate",
+      "titel": "Gaense am Stadttor",
       "tier": "Bronze",
-      "aushang": "Wanted: quiet helpers at the East Gate. A flock of Gaense has been blocking the passage since dawn, biting Haendlern and confusing load animals, who are to be driven out or captured without further cripples market traffic.",
-      "auftraggeber": "Head of the Goals Rul Tann",
-      "briefing": "A small black board order with time pressure: The group is to clear the gate, find out why the Gaense stay there, and prevent guard or Haendler from brutally solve the matter.",
+      "aushang": "Gesucht: ruhige Helfer am Osttor. Eine Schar Gaense blockiert seit dem Morgengrauen den Durchgang, beisst nach Haendlern und bringt Lasttiere durcheinander. Die Tiere sollen vertrieben oder eingefangen werden, ohne den Marktverkehr weiter lahmzulegen.",
+      "auftraggeber": "Torhauptmann Rul Tann",
+      "briefing": "Ein kleiner Schwarzes-Brett-Auftrag mit Zeitdruck: Die Gruppe soll das Tor freimachen, herausfinden, warum die Gaense ausgerechnet dort bleiben, und verhindern, dass Wache oder Haendler die Sache brutal loesen.",
       "objectives": [
-        "Then, take the gaenses from the gate or catch them safely.",
-        "Injured hands, draughts and passers-by calm down.",
-        "Check food scraps, water thighs and carts at the gate on Ausloeser."
+        "Die Gaenseschar vom Tor weglocken oder sicher einfangen.",
+        "Verletzte Haendler, Zugtiere und Passanten beruhigen.",
+        "Futterreste, Wasserpfuetzen und Karren am Tor auf Ausloeser pruefen."
       ],
       "complications": [
-        "An impatient driver just wants to break through with his car.",
-        "One boy claims that the Gaense belonged to him, but conceals where the new food came from."
+        "Ein ungeduldiger Fuhrmann will mit seinem Wagen einfach durchbrechen.",
+        "Ein Junge behauptet, die Gaense gehoerten ihm, verschweigt aber, woher das neue Futter kam."
       ],
       "clues": [
-        "In a food bag, violet shimmering dust sticks between oats and bread crumbs.",
-        "The animals calm down as soon as they are removed from the metal-fogged trapping grid."
+        "In einem Futterbeutel klebt violett schimmernder Staub zwischen Hafer und Brotkrumen.",
+        "Die Tiere beruhigen sich, sobald sie vom metallbeschlagenen Fallgitter entfernt sind."
       ],
       "rewards": [
-        "28 GP",
-        "Free passage for the city gates for smaller messengers",
-        "A grateful contact among the gatekeepers"
+        "28 GM",
+        "Freier Stadttordurchlass fuer kleinere Botengaenge",
+        "Ein dankbarer Kontakt unter den Torwaechtern"
       ],
       "outcomes": {
-        "success": "The gate is opened again and the track leads to a feeder near the Ostgasse.",
-        "partial": "The Gaense are driven out, but a cart accident damages goods and reputation.",
-        "failure": "The guard kills several animals, the traffic collapses and hints are lost."
+        "success": "Das Tor wird wieder geoeffnet und die Spur fuehrt zu einem Futterhaendler nahe der Ostgasse.",
+        "partial": "Die Gaense werden vertrieben, aber ein Karrenunfall beschaedigt Ware und Ruf.",
+        "failure": "Die Wache erschlaegt mehrere Tiere, der Verkehr bricht zusammen und Hinweise gehen verloren."
       }
     },
     "15": {
       "id": "AG-036",
-      "titel": "Copper coins wrong",
+      "titel": "Kupfermünzen falsch",
       "tier": "Bronze",
-      "aushang": "Several people are looking for help: bad copper coins circulating cause disputes, false exchanges and threats.",
-      "auftraggeber": "South Lane Merchants' Association",
-      "briefing": "A small investigation mission for the blackboard, to track a few verified coins, check the orbits and, if possible, find the false preachers or distributors.",
+      "aushang": "Mehrere Haendler suchen Hilfe: In Umlauf geraten auffaellig schlechte Kupfermuenzen sorgen fuer Streit, falsche Wechsel und Drohungen. Gesucht wird, wer sie praegt und verteilt.",
+      "auftraggeber": "Haendlerring der Suedgasse",
+      "briefing": "Ein kleiner Ermittlungsauftrag fuer das schwarze Brett. Die Gruppe soll ein paar verdaechtige Muenzen verfolgen, die Umlaufwege pruefen und moeglichst die Falschpraeger oder Verteiler ausfindig machen.",
       "objectives": [
-        "Secure at least three verdaeige coins or payers.",
-        "Track the orbital path from the market to a source.",
-        "Uncover a false message board or distributor."
+        "Mindestens drei verdaechtige Muenzen oder Zahler sichern.",
+        "Den Umlaufweg vom Markt zu einer Quelle zurueckverfolgen.",
+        "Eine Falschpraegerstaette oder einen Verteiler aufdecken."
       ],
       "complications": [
-        "An honest shopkeeper has passed the coins unknowingly and fears for his reputation.",
-        "The fake merchants work with children as runners."
+        "Ein ehrlicher Ladenbesitzer hat die Muenzen unwissentlich weitergegeben und fuerchtet um seinen Ruf.",
+        "Die Falschmuenzer arbeiten mit Kindern als Laufboten."
       ],
       "clues": [
-        "The coins sound more blunt and carry tiny edge errors.",
-        "Several pieces lead over the same inn and a backyard to the Gerbergasse."
+        "Die Muenzen klingen stumpfer und tragen winzige Randfehler.",
+        "Mehrere Stuecke fuehren ueber dieselbe Schenke und einen Hinterhof zur Gerbergasse."
       ],
       "rewards": [
-        "20 GP",
-        "A gift voucher or discount on goods from Merchants' Lane",
-        "A small contact with informants in the market district"
+        "20 GM",
+        "Ein Geschenkgutschein oder Warenrabatt der Haendlergasse",
+        "Ein kleiner Informantenkontakt im Marktviertel"
       ],
       "outcomes": {
-        "success": "The source of the false coins is discovered and the handsome calm down.",
-        "partial": "The distribution stops for the time being, but the Praeger escape.",
-        "failure": "The dispute in the market escalates and the guard locks several stadiums."
+        "success": "Die Quelle der Falschmuenzen wird entdeckt und die Haendler beruhigen sich.",
+        "partial": "Die Verteilung stoppt vorerst, doch die Praeger entkommen.",
+        "failure": "Der Streit auf dem Markt eskaliert und die Wache sperrt mehrere Staende."
       }
     },
     "16": {
       "id": "AG-037",
-      "titel": "Lights in the old bathhouse",
+      "titel": "Lichter im alten Badehaus",
       "tier": "Bronze",
-      "aushang": "The abandoned bathhouse on the east canal shows light, steam and voices again at night, the neighborhood is afraid of haunting or smugglers, and those who clear the matter are paid.",
-      "auftraggeber": "Homeowners' Association East Channel",
-      "briefing": "A typical black board job for brave curious people, the bathhouse is to be investigated, possible dangers are to be banished and the inhabitants of the area reassured.",
+      "aushang": "Das stillgelegte Badehaus am Ostkanal zeigt nachts wieder Licht, Dampf und Stimmen. Die Nachbarschaft fuerchtet Spuk oder Schmuggler. Wer die Sache klaert, wird entlohnt.",
+      "auftraggeber": "Hausbesitzerverband Ostkanal",
+      "briefing": "Ein typischer schwarzes-Brett-Auftrag fuer mutige Neugierige. Das Badehaus soll untersucht, moegliche Gefahren sollen gebannt und die Bewohner der Umgebung beruhigt werden.",
       "objectives": [
-        "Enter the bathhouse and find the origin of light and voices.",
-        "eliminate or dispel hazards or intruders.",
-        "Claim whether it is smuggling, magic or simple taeuschung."
+        "Das Badehaus betreten und den Ursprung von Licht und Stimmen finden.",
+        "Gefahren oder Eindringlinge beseitigen oder vertreiben.",
+        "Klaeren, ob dort Schmuggel, Magie oder einfache Taeuschung betrieben wird."
       ],
       "complications": [
-        "A part of the building is in danger of collapse.",
-        "The supposed ghosts are partly refined mirror and lamp tricks."
+        "Ein Teil des Gebaeudes ist einsturzgefaehrdet.",
+        "Die angeblichen Geister sind teilweise raffinierte Spiegel- und Lampentricks."
       ],
       "clues": [
-        "Under the boiler house, a hidden dock leads into old supply gage.",
-        "Fresh coal dust shows that it was only recently reheated."
+        "Unter dem Kesselhaus fuehrt eine verborgene Tuer in alte Versorgungsgaenge.",
+        "Frischer Kohlenstaub zeigt, dass erst kuerzlich wieder geheizt wurde."
       ],
       "rewards": [
-        "24 GP",
-        "Access to a secret basement or channel access",
-        "Benevolence of the residents on the East Canal"
+        "24 GM",
+        "Zugang zu einem geheimen Keller- oder Kanalzugang",
+        "Wohlwollen der Anwohner am Ostkanal"
       ],
       "outcomes": {
-        "success": "The cause is cleared and the bathhouse loses its terror.",
-        "partial": "The danger is gone, but the backers remain unclear.",
-        "failure": "The bathhouse becomes a restricted area and the population continues to increase."
+        "success": "Die Ursache wird geklaert und das Badehaus verliert seinen Schrecken.",
+        "partial": "Die Gefahr ist weg, aber die Hintermaenner bleiben unklar.",
+        "failure": "Das Badehaus wird zum Sperrgebiet und die Geruechte nehmen weiter zu."
       }
     },
     "17": {
       "id": "AG-038",
-      "titel": "Lock lock lock",
+      "titel": "Schluessel zur Schleuse",
       "tier": "Bronze",
-      "aushang": "Wanted: reliable helpers for the North Armed Forces. The main lock to the secondary lock has disappeared, and heavy rain is expected. Whoever finds locks or thief gets a reward.",
-      "auftraggeber": "Military Master Della Korn",
-      "briefing": "A small, clear mission for the blackboard: The group is to find the lost or stolen lock, secure the lock if necessary and clarify whether there has been sabotage.",
+      "aushang": "Gesucht: zuverlaessige Helfer fuer das Nordwehr. Der Hauptschluessel zur Nebenschleuse ist verschwunden, und starker Regen wird erwartet. Wer Schluessel oder Dieb findet, erhaelt Lohn.",
+      "auftraggeber": "Wehrmeisterin Della Korn",
+      "briefing": "Ein kleiner, klarer Auftrag fuer das schwarze Brett. Die Gruppe soll den verlorenen oder gestohlenen Schluessel finden, die Schleuse notfalls sichern und klaeren, ob Sabotage vorliegt.",
       "objectives": [
-        "Reconstruct the path of the locksmith.",
-        "Securing the lock until it is closed.",
-        "Claims, whether it is loss, theft or targeted sabotage."
+        "Den Weg des Schluessels rekonstruieren.",
+        "Schleuse bis zur Klaerung sichern.",
+        "Klaeren, ob es sich um Verlust, Diebstahl oder gezielte Sabotage handelt."
       ],
       "complications": [
-        "Several workers have lied for fear of punishment.",
-        "A pickpocket stole the lockstool and then passed it on to someone."
+        "Mehrere Arbeiter haben aus Angst vor Strafe gelogen.",
+        "Ein Taschendieb hat den Schluessel erst gestohlen und dann an jemanden weitergegeben."
       ],
       "clues": [
-        "A broken bronze ridge on the lock plate only fits this lockchair.",
-        "A pawnbroker was offered a bleeding leather bag in the night."
+        "Ein abgebrochener Bronzegrat an der Schlossplatte passt nur zu diesem Schluessel.",
+        "Ein Pfandleiher bekam in der Nacht eine verdaechtige Ledertasche angeboten."
       ],
       "rewards": [
-        "26 GP",
-        "Free passage of weir or locks for future journeys",
-        "Contact with the waterproofing systems"
+        "26 GM",
+        "Freier Wehr- oder Schleusendurchlass fuer kuenftige Reisen",
+        "Kontakt zu den Wasserhuetern"
       ],
       "outcomes": {
-        "success": "The lock is recovered and the lock remains controllable.",
-        "partial": "The lock is secured, but the lock remains disappeared.",
-        "failure": "The weir must be broken up and part of the equipment is damaged."
+        "success": "Der Schluessel wird geborgen und die Schleuse bleibt kontrollierbar.",
+        "partial": "Die Schleuse wird gesichert, aber der Schluessel bleibt verschwunden.",
+        "failure": "Das Wehr muss aufgebrochen werden, und ein Teil der Ausruestung wird beschaedigt."
       }
     },
     "18": {
       "id": "AG-040",
-      "titel": "The seven signatures",
+      "titel": "Die sieben Unterschriften",
       "tier": "Bronze",
-      "aushang": "A short but urgent messenger service for reliable adventurers: a building contract today still needs seven guild signatures in different quarters, otherwise deadlines and payments expire.",
-      "auftraggeber": "Writer Mevia Toll",
-      "briefing": "A seemingly simple blackboard assignment that needs good time management, some persuasion and local knowledge, and the group must find the signatories in time and return the document validly.",
+      "aushang": "Kurzer, aber dringender Botendienst fuer verlaessliche Abenteurer. Ein Bauvertrag braucht heute noch sieben gueltige Unterschriften in verschiedenen Vierteln, sonst verfallen Fristen und Zahlungen.",
+      "auftraggeber": "Schreiberin Mevia Toll",
+      "briefing": "Ein scheinbar einfacher Auftrag vom schwarzen Brett, der gutes Zeitmanagement, etwas Ueberredung und Ortskenntnis braucht. Die Gruppe soll die Unterzeichner rechtzeitig finden und das Dokument gueltig zurueckbringen.",
       "objectives": [
-        "All seven signatories arrive before evening.",
-        "Return the document undamaged and valid.",
-        "Recognize and avoid possible intentional delays."
+        "Alle sieben Unterzeichner vor Abend erreichen.",
+        "Das Dokument unbeschaedigt und gueltig zurueckbringen.",
+        "Moegliche absichtliche Verzoegerungen erkennen und umgehen."
       ],
       "complications": [
-        "A master will only sign when a small favor is done.",
-        "A competitor tries to have the document stolen or exchanged at short notice."
+        "Ein Meister will erst unterschreiben, wenn ein kleiner Gefallen erledigt wird.",
+        "Ein Konkurrent versucht, das Dokument kurzfristig stehlen oder austauschen zu lassen."
       ],
       "clues": [
-        "Two of the signatories were deliberately ordered to wrong places.",
-        "The document almost imperceptibly lacks an appendix with an important clause."
+        "Zwei der Unterzeichner wurden bewusst an falsche Orte bestellt.",
+        "Im Dokument fehlt fast unmerklich ein Anhang mit wichtiger Klausel."
       ],
       "rewards": [
-        "18 GP",
-        "Notarial contact",
-        "An officially sealed messenger ID for the city"
+        "18 GM",
+        "Notarieller Kontakt",
+        "Ein offiziell gesiegelter Botenausweis fuer die Stadt"
       ],
       "outcomes": {
-        "success": "The document comes back in time and prevents an expensive dispute.",
-        "partial": "The deadline is tight, but an appendix remains questionable.",
-        "failure": "The Treaty expires and several groups are angry."
+        "success": "Das Dokument kommt rechtzeitig zurueck und verhindert einen teuren Streit.",
+        "partial": "Die Frist wird knapp gehalten, aber ein Anhang bleibt fraglich.",
+        "failure": "Der Vertrag verfällt und mehrere Fraktionen sind veraergert."
       }
     },
     "19": {
       "id": "AG-041",
-      "titel": "The Singing Fountain",
+      "titel": "Der singende Brunnen",
       "tier": "Bronze",
-      "aushang": "At the old Lindenbrunnen, voices, songs and flustered names are heard at night. The neighborhood is no longer asleep, and nobody dares to go out after sunset.",
-      "auftraggeber": "Neighbourhood Council Lindenplatz",
-      "briefing": "A manageable mission for the black board: The group is to keep a night watch at the well, find the source of the song and eliminate possible dangers.",
+      "aushang": "Am alten Lindenbrunnen werden nachts Stimmen, Gesang und gefluesterte Namen gehoert. Die Nachbarschaft schlaeft nicht mehr, und niemand traut sich nach Sonnenuntergang hinaus. Wer den Spuk klaert, wird bezahlt.",
+      "auftraggeber": "Nachbarschaftsrat Lindenplatz",
+      "briefing": "Ein ueberschaubarer Auftrag fuers schwarze Brett: Die Gruppe soll eine Nachtwache am Brunnen halten, die Quelle des Gesangs finden und moegliche Gefahren beseitigen.",
       "objectives": [
-        "Watch a night at the Lindenbrunnen.",
-        "Uncover the source of singing or voices.",
-        "It is magic, mechanics or fraud behind it."
+        "Eine Nacht am Lindenbrunnen beobachten.",
+        "Die Quelle von Gesang oder Stimmen aufdecken.",
+        "Klaeren, ob Magie, Mechanik oder Betrug dahintersteckt."
       ],
       "complications": [
-        "Several residents have thrown in small offerings and blurred traces out of superstition.",
-        "A juggler uses the fountain sound as cover for secret meetings."
+        "Mehrere Bewohner haben aus Aberglauben kleine Opfergaben eingeworfen und Spuren verwischt.",
+        "Ein Gaukler nutzt den Brunnenklang als Deckung fuer heimliche Treffen."
       ],
       "clues": [
-        "Below the well edge are hidden fine resonance tubes.",
-        "The singing begins only in a certain wind direction."
+        "Unter dem Brunnenrand sind feine Resonanzrohre verborgen.",
+        "Der Gesang beginnt nur bei bestimmter Windrichtung."
       ],
       "rewards": [
-        "21 GP",
-        "Thanks and help from the neighbourhood on Lindenplatz",
-        "A small secret path through adjacent Hauser"
+        "21 GM",
+        "Dank und Hilfe der Nachbarschaft am Lindenplatz",
+        "Ein kleiner Geheimweg durch angrenzende Hauser"
       ],
       "outcomes": {
-        "success": "The fountain is disenchanted or exposed and the place becomes calm again.",
-        "partial": "The singing ends, but the actual user escapes.",
-        "failure": "The place is considered cursed and the inhabitants make the situation worse."
+        "success": "Der Brunnen wird entzaubert oder enttarnt und der Platz wird wieder ruhig.",
+        "partial": "Der Gesang endet, aber der eigentliche Nutzer entkommt.",
+        "failure": "Der Platz gilt als verflucht und die Bewohner machen die Lage schlimmer."
       }
     },
     "20": {
       "id": "AG-017",
-      "titel": "The Lost Contract",
+      "titel": "Der verlorene Vertrag",
       "tier": "Bronze",
-      "hook": "A notarially sealed contract for a large construction project was stolen.",
-      "briefing": "Without a contract, there is a threat of legal dispute between guilds and nobility.",
+      "hook": "Ein notariell versiegelter Vertrag für ein großes Bauprojekt wurde gestohlen.",
+      "briefing": "Ohne Vertrag droht ein Rechtsstreit zwischen Gilden und Adel.",
       "objectives": [
-        "Investigate the location of theft (who had access?).",
-        "Retrieve the contract or have a copy legally confirmed.",
-        "Identify the thief (without public embarrassment, if desired)."
+        "Diebstahlort untersuchen (wer hatte Zugang?).",
+        "Den Vertrag wiederbeschaffen oder eine Kopie legal bestätigen lassen.",
+        "Den Dieb identifizieren (ohne öffentliche Blamage, falls gewünscht)."
       ],
       "complications": [
-        "The contract contains a secret clause for financing the succession to the throne.",
-        "The thief does not want money, but extortion."
+        "Der Vertrag enthält eine geheime Klausel zur Thronfolgefinanzierung.",
+        "Der Dieb will nicht Geld, sondern Erpressung."
       ],
       "rewards": [
-        "Gold + Legal Contacts",
-        "A seal that opens doors"
+        "Gold + juristische Kontakte",
+        "Ein Siegel, das Türen öffnet"
       ]
     },
     "id": "abenteuergilde-auftraege-bronze",
-    "titel": "Adventurers' Guild Jobs (Bronze)",
-    "description": "Bronze contracts of the Adventurer Guild as a peculiar random table with full order entries.",
+    "titel": "Abenteuergilde-Auftraege Bronze",
+    "description": "Bronze-Auftraege der Abenteurergilde als eigenstaendige Zufallstabelle mit vollstaendigen Auftragseintraegen.",
     "tier": "Bronze",
     "dice": 20,
     "parts": false
@@ -572,1829 +572,1829 @@ export const TABLE_DATA_BY_FILE = {
   "abenteuergilde-auftraege-gold.json": {
     "1": {
       "id": "AG-007",
-      "titel": "The smell that no one smells",
+      "titel": "Der Duft, den keiner riecht",
       "tier": "Gold",
-      "hook": "Several quarters report aggressive animals at the same time, as if a wave is passing through the city.",
-      "briefing": "The guild is given special powers to quickly find the cause before the general has the city sealed off.",
+      "hook": "Mehrere Viertel melden aggressive Tiere gleichzeitig, als ob eine Welle durch die Stadt zieht.",
+      "briefing": "Die Gilde erhält Sondervollmacht, die Ursache schnell zu finden, bevor der General die Stadt abriegeln lässt.",
       "objectives": [
-        "Triangulate hotspots (times, wind, noise, water lines).",
-        "Identify a 'trigger' that activates the substance (bells, forging hammers, fireworks).",
-        "Localize and stop source without mass panic."
+        "Hotspots triangulieren (Zeitpunkte, Wind, Geräusche, Wasserleitungen).",
+        "Einen 'Trigger' identifizieren, der die Substanz aktiviert (Glocken, Schmiedehämmer, Feuerwerk).",
+        "Quelle lokalisieren und stoppen, ohne Massenpanik."
       ],
       "complications": [
-        "Strays spread deliberately false hotspots to bind SC.",
-        "The puppeteer offers 'help' - against favors."
+        "Streuner verbreiten gezielt falsche Hotspots, um SC zu binden.",
+        "Der Puppenspieler bietet 'Hilfe' an – gegen Gefallen."
       ],
       "clues": [
-        "The waves correlate with a van that travels routes in the morning.",
-        "An inconspicuous powder is distributed when paving the streets."
+        "Die Wellen korrelieren mit einem Lieferwagen, der morgens Routen fährt.",
+        "Ein unscheinbares Pulver wird beim Pflastern der Straßen verteilt."
       ],
       "outcomes": {
-        "success": "Source/distributor identified; access to main plot possible.",
-        "partial": "Source known, but perpetrator escapes.",
-        "failure": "Curfew; Guild under suspicion."
+        "success": "Quelle/Verteiler identifiziert; Zugriff auf Hauptplot möglich.",
+        "partial": "Quelle bekannt, aber Täter entkommt.",
+        "failure": "Ausgangssperre; Gilde unter Verdacht."
       }
     },
     "2": {
       "id": "AG-008",
-      "titel": "The Invisible Pranke",
+      "titel": "Die unsichtbare Pranke",
       "tier": "Gold",
-      "hook": "A monster (e.g. Manticore, Basilisk, Owlbear) becomes unusually aggressive near the city and draws other animals with him.",
-      "briefing": "The guard wants to hunt it, and the guild has to find out if it is being 'hunted' or something is doing it.",
+      "hook": "Ein Monster (z.B. Manticore, Basilisk, Owlbear) wird in der Nähe der Stadt ungewöhnlich aggressiv und zieht andere Tiere mit.",
+      "briefing": "Die Wache will es jagen. Die Gilde soll herausfinden, ob es 'gejagt' wird oder etwas es treibt.",
       "objectives": [
-        "Monsters do not kill, but expel/catch to investigate cause.",
-        "Collect traces of substance on claws/fur.",
-        "Find connection between Monsterroute and city hotspots."
+        "Monster nicht töten, sondern vertreiben/fangen, um Ursache zu untersuchen.",
+        "Spuren von Substanz an Krallen/Fell sammeln.",
+        "Verbindung zwischen Monsterroute und Stadt-Hotspots finden."
       ],
       "complications": [
-        "Monsters react to magic especially strongly; spells can escalate it.",
-        "The King's bodyguard urges rapid execution."
+        "Monster reagiert auf Magie besonders stark; Zauber können es eskalieren.",
+        "Leibgardist des Königs drängt auf schnelle Exekution."
       ],
       "clues": [
-        "The fur is covered by the same invisible film as on the ponds.",
-        "The monster avoids certain stones/metals (indication of antidotes)."
+        "Am Fell klebt derselbe unsichtbare Film wie an den Teichen.",
+        "Das Monster meidet bestimmte Steine/Metalle (Hinweis auf Gegenmittel)."
       ],
       "outcomes": {
-        "success": "Antidote/shield material discovered.",
-        "partial": "Monster escapes injured; becomes even more dangerous.",
-        "failure": "Monster killed; most important sample lost."
+        "success": "Antidot-/Abschirmmaterial entdeckt.",
+        "partial": "Monster entkommt verletzt; wird noch gefährlicher.",
+        "failure": "Monster getötet; wichtigste Probe verloren."
       }
     },
     "3": {
       "id": "AG-028",
-      "titel": "The Song of the Quiet City",
+      "titel": "Das Lied der stillen Stadt",
       "tier": "Gold",
-      "aushang": "Special order: several quarters report aggressive animals at the bell and clock beats on the same night. The guild is looking for experienced teams to quietly enlighten a possible city-wide release system. High pay.",
-      "auftraggeber": "The Adventurer Guild itself, with special power of attorney",
-      "briefing": "This is a real black board gold order: several clues must be checked in parallel, sound sources compared and a possible release system localized before the city tips into a state of emergency.",
+      "aushang": "Sonderauftrag. Mehrere Viertel melden in derselben Nacht aggressive Tiere im Takt bestimmter Glocken und Spieluhren. Die Gilde sucht erfahrene Teams zur stillen Aufklaerung eines moeglichen stadtweiten Ausloesersystems. Hohe Bezahlung.",
+      "auftraggeber": "Die Abenteurergilde selbst, mit Sondervollmacht",
+      "briefing": "Dies ist ein echter Schwarzes-Brett-Goldauftrag: Mehrere Hinweise muessen parallel geprueft, Klangquellen verglichen und ein moegliches Ausloesesystem lokalisiert werden, bevor die Stadt in den Ausnahmezustand kippt.",
       "objectives": [
-        "Matching time points, sound sources and hotspots.",
-        "Identify the triggering melody or frequency.",
-        "Shut down the transmitting system without creating mass panic."
+        "Zeitpunkte, Klangquellen und Hotspots abgleichen.",
+        "Die ausloesende Melodie oder Frequenz identifizieren.",
+        "Das Sendesystem stilllegen, ohne Massenpanik zu erzeugen."
       ],
       "complications": [
-        "False melodies are deliberately circulated.",
-        "Influential citizens refuse access to their doors or halls."
+        "Falsche Melodien werden absichtlich in Umlauf gebracht.",
+        "Einflussreiche Buerger verweigern Zugang zu ihren Tuermen oder Hallen."
       ],
       "clues": [
-        "The same four-note sequence appears in several quarters.",
-        "Several sound bodies come from the same foundry."
+        "Dieselbe Vier-Noten-Folge taucht in mehreren Vierteln auf.",
+        "Mehrere Klangkoerper stammen aus derselben Giesserei."
       ],
       "rewards": [
-        "220 GP",
-        "Special priority for future guild contracts",
-        "A favour of the quartermaster of the guild"
+        "220 GM",
+        "Sondervorrang bei kuenftigen Gildenauftraegen",
+        "Ein Gefallen des Quartiermeisters der Gilde"
       ],
       "outcomes": {
-        "success": "The acoustic release system is located and decommissioned.",
-        "partial": "The melody is known, but the mobile transmitter escapes.",
-        "failure": "A curfew comes into effect and others benefit from it."
+        "success": "Das akustische Ausloesersystem wird lokalisiert und stillgelegt.",
+        "partial": "Die Melodie ist bekannt, aber der mobile Sender entkommt.",
+        "failure": "Eine Ausgangssperre tritt in Kraft und andere ziehen Nutzen daraus."
       }
     },
     "4": {
       "id": "AG-029",
-      "titel": "Hunting for the distributor",
+      "titel": "Jagd auf den Verteiler",
       "tier": "Gold",
-      "aushang": "Special search: a courier is sought with delivery lists for oil, dust, feed batches and road materials. Target person caught alive is preferred. High reward and confidentiality guaranteed.",
-      "auftraggeber": "Adventurer Guild in agreement with confidential bodies",
-      "briefing": "A gold order for the board: The courier must be identified, tracked and captured as much as possible alive before other factions silence him.",
+      "aushang": "Sonderfahndung. Gesucht wird ein Kurier mit Lieferlisten zu Oelen, Staub, Futterchargen und Strassenmaterial. Zielperson lebend gefangen bevorzugt. Hohe Belohnung und Verschwiegenheit garantiert.",
+      "auftraggeber": "Abenteurergilde im Einvernehmen mit vertraulichen Stellen",
+      "briefing": "Ein Goldauftrag fuers Brett: Der Kurier muss identifiziert, verfolgt und moeglichst lebend gefasst werden, bevor andere Fraktionen ihn zum Schweigen bringen.",
       "objectives": [
-        "Identify and track the courier.",
-        "Secure documents, cover names and money flows.",
-        "Designate the closest contact point or contracting entity."
+        "Den Kurier identifizieren und verfolgen.",
+        "Unterlagen, Decknamen und Geldfluesse sichern.",
+        "Naechste Kontaktstelle oder Auftraggeber bestimmen."
       ],
       "complications": [
-        "Several groups want to kill the courier instead of questioning.",
-        "There are luggage bags and intentionally false lists."
+        "Mehrere Gruppen wollen den Kurier toeten statt befragen.",
+        "Es gibt Locktaschen und absichtlich falsche Listen."
       ],
       "clues": [
-        "A waterproof notebook works with color codes instead of names.",
-        "Several harmless city services appear on the same lists."
+        "Ein wasserfestes Notizbuch arbeitet mit Farbcodes statt Namen.",
+        "Mehrere harmlose Stadtdienste tauchen auf denselben Listen auf."
       ],
       "rewards": [
-        "240 GP",
-        "Access to small-scale confiscated equipment",
-        "Priority treatment by the guild management on political issues"
+        "240 GM",
+        "Zugriff auf beschlagnahmte Ausruestung im kleinen Umfang",
+        "Vorrangige Behandlung durch die Gildenleitung bei politischen Fragen"
       ],
       "outcomes": {
-        "success": "A resilient distribution network is uncovered.",
-        "partial": "The courier dies, but his documents are preserved.",
-        "failure": "The courier disappears, and all hotspots change abruptly."
+        "success": "Ein belastbares Verteilernetz wird aufgedeckt.",
+        "partial": "Der Kurier stirbt, aber seine Unterlagen bleiben erhalten.",
+        "failure": "Der Kurier verschwindet, und alle Hotspots wechseln schlagartig."
       }
     },
     "5": {
       "id": "AG-030",
-      "titel": "The False Decree",
+      "titel": "Der falsche Erlass",
       "tier": "Gold",
-      "aushang": "Urgent review of an alleged royal decree: animal culls, Quarantaene and special guard powers were ordered, and reliable investigators are sought to verify authenticity and prevent unlawful execution.",
-      "auftraggeber": "Adventurer Guild, noted by the seal of the chief writer",
-      "briefing": "This is a board order with political explosive power: paper, seal and chain of messengers must be checked, enforcement must be delayed if necessary and the Faelscher or beneficiary must be found.",
+      "aushang": "Dringende Pruefung eines angeblich koeniglichen Erlasses: Tierkeulungen, Quarantaene und Sondergewalt der Wache wurden angeordnet. Gesucht werden verlaessliche Ermittler zur Echtheitspruefung und Unterbindung unrechtmaessiger Vollstreckung.",
+      "auftraggeber": "Abenteurergilde, vermerkt durch das Siegel des Hauptschreibers",
+      "briefing": "Das ist ein Brettauftrag mit politischer Sprengkraft. Papier, Siegel und Botenkette muessen geprueft, die Vollstreckung notfalls verzoegert und der Faelscher oder Nutzniesser gefunden werden.",
       "objectives": [
-        "Check seals, wax, paper and messenger chain.",
-        "Stop or delay enforcement.",
-        "identifying faelschers or political beneficiaries."
+        "Siegel, Wachs, Papier und Botenkette pruefen.",
+        "Die Vollstreckung stoppen oder verzoegern.",
+        "Faelscher oder politischen Nutzniesser identifizieren."
       ],
       "complications": [
-        "Some function carriers want to use the decree unchecked.",
-        "Too open a course of action makes the guild appear as an enemy of the state."
+        "Einige Funktionstraeger wollen den Erlass ungeprueft nutzen.",
+        "Zu offenes Vorgehen laesst die Gilde als Staatsfeind erscheinen."
       ],
       "clues": [
-        "The wax is not in line with archival pieces.",
-        "The messenger route leads over an abandoned law firm."
+        "Das Wachs stimmt nicht mit Archivstuecken ueberein.",
+        "Die Botenroute fuehrt ueber eine verlassene Kanzlei."
       ],
       "rewards": [
-        "230 GP",
-        "Archive access or notarial assistance through contacts with law firms",
-        "An official discharge letter for later conflict situations"
+        "230 GM",
+        "Archivzugang oder notarielle Hilfe durch koenigliche Kanzleikontakte",
+        "Ein offizielles Entlastungsschreiben fuer spaetere Konfliktlagen"
       ],
       "outcomes": {
-        "success": "The falsehood is proven and a cleansing action is prevented.",
-        "partial": "The enforcement stops, but the backmenen elude.",
-        "failure": "The false provision comes into effect and creates fait accompli."
+        "success": "Die Faelschung wird bewiesen und eine Saeuberungsaktion verhindert.",
+        "partial": "Die Vollstreckung stoppt, aber die Hintermaenner entziehen sich.",
+        "failure": "Die falsche Verfuegung tritt in Kraft und schafft vollendete Tatsachen."
       }
     },
     "6": {
       "id": "AG-031",
-      "titel": "Under the pavement",
+      "titel": "Unter dem Pflaster",
       "tier": "Gold",
-      "aushang": "Special command for underground mixing chambers, hints of secret lines under the streets carrying back shores in wells, canals and warehouses, only experienced teams are available.",
-      "auftraggeber": "Adventurer Guild with Special Access Right",
-      "briefing": "A black board for big projects: find access, secure the facility, check Geraete and Faesser and bring as much as possible reliable evidence on clients and distribution routes.",
+      "aushang": "Sonderkommando fuer unterirdische Mischkammer gesucht. Hinweise deuten auf geheime Leitungen unter den Strassen hin, die Rueckstaende in Brunnen, Kanaele und Lagerkeller tragen. Nur erfahrene Teams melden sich.",
+      "auftraggeber": "Abenteurergilde mit Sonderrecht zum Zugriff",
+      "briefing": "Ein schwarzes Brett fuer grosse Auftraege: Zugang finden, Anlage sichern, Geraete und Faesser pruefen und moeglichst belastbare Beweise auf Auftraggeber und Verteilwege bergen.",
       "objectives": [
-        "Find access to the main chamber.",
-        "Fiber, pipes and mixed devices.",
-        "Collect evidence on client, logistics and triggers."
+        "Zugang zur Hauptkammer finden.",
+        "Faesser, Leitungen und Mischgeraete sichern.",
+        "Beweise auf Auftraggeber, Logistik und Trigger sammeln."
       ],
       "complications": [
-        "The plant can flood itself or explode.",
-        "Some workers act under compulsion and should be secured as much as possible alive."
+        "Die Anlage kann sich selbst fluten oder verraeuchern.",
+        "Einige Arbeiter handeln unter Zwang und sollten moeglichst lebend gesichert werden."
       ],
       "clues": [
-        "Bronze pipes connect known hotspots.",
-        "Faessers are grouped by animal species and Ausloeser."
+        "Bronzerohre verbinden bekannte Hotspots.",
+        "Faesser sind nach Tierart und Ausloeser gruppiert."
       ],
       "rewards": [
-        "260 GP",
-        "Percentage of confiscated goods or material worth 40 GP",
-        "Greater reputation within the guild"
+        "260 GM",
+        "Anteil an beschlagnahmter Ware oder Material im Wert von 40 GM",
+        "Groesseres Ansehen innerhalb der Gilde"
       ],
       "outcomes": {
-        "success": "The main source is switched off and the network is exposed.",
-        "partial": "The source is destroyed, but the quilts behind it remain in the dark.",
-        "failure": "The chamber is flooded and almost all evidence is lost."
+        "success": "Die Hauptquelle wird abgeschaltet und das Netz offengelegt.",
+        "partial": "Die Quelle ist vernichtet, aber die Koepfe dahinter bleiben im Dunkeln.",
+        "failure": "Die Kammer wird geflutet und fast alle Beweise gehen verloren."
       }
     },
     "7": {
       "id": "AG-032",
-      "titel": "The Black Audience",
+      "titel": "Die schwarze Audienz",
       "tier": "Gold",
-      "aushang": "Covert deployment. There is evidence of a secret meeting involving guild, temple, guard and underworld representatives being manipulated at the same time, seeking discreet, resilient teams for infiltration and evidence-keeping.",
-      "auftraggeber": "Secret Committee of the Adventurer Guild",
-      "briefing": "A gold order for the blackboard, but only for guarded people: intrusion, securing names and distinguishing who is Taeter and who is merely blackmailed.",
+      "aushang": "Verdeckter Einsatz. Es gibt Hinweise auf ein geheimes Treffen, bei dem Vertreter aus Gilden, Tempeln, Wache und Unterwelt zugleich manipuliert werden. Gesucht werden diskrete, belastbare Teams fuer Infiltration und Beweissicherung.",
+      "auftraggeber": "Verdeckter Ausschuss der Abenteurergilde",
+      "briefing": "Ein Goldauftrag fuer das schwarze Brett, aber nur fuer bewaehrte Leute: Eindringen, Namen sichern und unterscheiden, wer Taeter und wer nur erpresst ist.",
       "objectives": [
-        "Infiltrate or eavesdrop on the meeting.",
-        "Differentiate the guilty from the merely blackmailed.",
-        "Escape with names, documents or evidence."
+        "Das Treffen infiltrieren oder belauschen.",
+        "Schuldige von bloß Erpressten unterscheiden.",
+        "Mit Namen, Dokumenten oder Beweisen entkommen."
       ],
       "complications": [
-        "Not all participants are there voluntarily.",
-        "A broker in the background works with charity fronts."
+        "Nicht alle Teilnehmer sind freiwillig dort.",
+        "Ein Broker im Hintergrund arbeitet mit wohltätigen Fronten."
       ],
       "clues": [
-        "Each faction received a different disaster story as an invitation.",
-        "Several delivery and donation routes result in the same strawmenner."
+        "Jede Fraktion erhielt eine andere Katastrophengeschichte als Einladung.",
+        "Mehrere Liefer- und Spendenwege laufen auf dieselben Strohmaenner hinaus."
       ],
       "rewards": [
-        "250 GP",
-        "Political protection by the guild",
-        "Unique access to a secret whistleblower network"
+        "250 GM",
+        "Politische Schutzdeckung durch die Gilde",
+        "Einmaliger Zugriff auf ein geheimes Informantennetz"
       ],
       "outcomes": {
-        "success": "The political structure behind the plot is becoming visible.",
-        "partial": "Some names are secured, but the locksmith figure remains hidden.",
-        "failure": "The guild itself is compromised."
+        "success": "Die politische Struktur hinter dem Komplott wird sichtbar.",
+        "partial": "Einige Namen werden gesichert, die Schluesselfigur bleibt aber verdeckt.",
+        "failure": "Die Gilde wird selbst kompromittiert."
       }
     },
     "8": {
       "id": "AG-033",
-      "titel": "The King's Chest",
+      "titel": "Der Kaefig des Koenigs",
       "tier": "Gold",
-      "aushang": "Special assignment. A rare beast showcase is to be secretly moved to a secure facility after a pet keeper disappears and several cages are manipulated, only experienced teams come forward.",
-      "auftraggeber": "Adventurer Guild on behalf of a kingly stable master",
-      "briefing": "A gold order with political weight: The group is to secure the beast facility, find the missing caretaker, examine the baffle mechanics and clarify whether someone wants to abuse the animals as a distributor for a farm scandal.",
+      "aushang": "Sonderauftrag. Ein koenigliches Schaustueck mit seltenen Bestien soll heimlich in eine sichere Anlage verlegt werden, nachdem ein Tierpfleger verschwand und mehrere Kaefige manipuliert wurden. Nur erfahrene Teams melden sich.",
+      "auftraggeber": "Abenteurergilde im Auftrag eines koeniglichen Stallmeisters",
+      "briefing": "Ein Goldauftrag mit politischem Gewicht: Die Gruppe soll die Bestienanlage sichern, den verschwundenen Pfleger finden, die Kaefigmechanik untersuchen und klaeren, ob jemand die Tiere als Ausloeser fuer einen Hofskandal missbrauchen will.",
       "objectives": [
-        "Secure porous, locks and calming protocols.",
-        "Find the missing nurse or his records.",
-        "Identify manipulated care oils, food or sound signs.",
-        "Prevent an escalation in the court or a public animal hunt."
+        "Kaefige, Schleusen und Beruhigungsprotokolle sichern.",
+        "Den verschwundenen Pfleger oder seine Aufzeichnungen finden.",
+        "Manipulierte Pflegeoele, Futter oder Klangzeichen identifizieren.",
+        "Eine Eskalation am Hof oder eine oeffentliche Tierjagd verhindern."
       ],
       "complications": [
-        "A royal guardian wants to kill the most dangerous animals immediately.",
-        "A court official tries to seal the plant in front of the guild.",
-        "At least one animal has not been conditioned badly, but specifically for certain signals."
+        "Ein koeniglicher Leibgardist will die gefaehrlichsten Tiere sofort toeten lassen.",
+        "Ein Hofbeamter versucht, die Anlage vor der Gilde zu versiegeln.",
+        "Mindestens ein Tier ist nicht boese, sondern gezielt auf bestimmte Signale konditioniert worden."
       ],
       "clues": [
-        "Multiple bowl bars carry the same reactive oil as previous hotspots.",
-        "In the notebook of the caregiver are delivery marks, which also appear in feed and road material lists.",
-        "A bell sequence from the court garden dispels unrest, although it officially serves only ceremonies."
+        "Mehrere Kaefigriegel tragen dasselbe reaktive Oel wie fruehere Hotspots.",
+        "Im Notizbuch des Pflegers stehen Lieferzeichen, die auch in Futter- und Strassenmateriallisten auftauchen.",
+        "Eine Glockenfolge aus dem Hofgarten loest Unruhe aus, obwohl sie offiziell nur Zeremonien dient."
       ],
       "rewards": [
-        "270 GP",
-        "Ensure access to the house or farm for later investigations",
-        "A Discreet Favor of an Influential Court Contact"
+        "270 GM",
+        "Koeniglicher Stall- oder Hofzugang fuer spaetere Ermittlungen",
+        "Ein diskreter Gefallen eines einflussreichen Hofkontakts"
       ],
       "outcomes": {
-        "success": "The facility remains under control, the caretaker or his evidence is secured and a court trail leads deeper into the plot.",
-        "partial": "The animals are rescued, but a responsible person escapes with important documents.",
-        "failure": "An outbreak forces a public hunt and the court uses disaster against the guild."
+        "success": "Die Anlage bleibt unter Kontrolle, der Pfleger oder seine Beweise werden gesichert und eine Hofspur fuehrt tiefer ins Komplott.",
+        "partial": "Die Tiere werden gerettet, aber ein Verantwortlicher entkommt mit wichtigen Unterlagen.",
+        "failure": "Ein Ausbruch erzwingt eine oeffentliche Jagd und der Hof nutzt die Katastrophe gegen die Gilde."
       }
     },
     "9": {
       "id": "AG-046",
-      "titel": "The Red Register",
+      "titel": "Das rote Register",
       "tier": "Gold",
-      "aushang": "Special order only for experienced teams: a hidden book guide on food, oils and protection funds is to be salvaged in a secure warehouse.",
-      "auftraggeber": "Adventurer Guild, on the direction of the leadership",
-      "briefing": "A black board gold order with clear objectives: intrusion, securing registers, stating living witnesses if possible and protecting the contents before underworld or guard cleansing the matter.",
+      "aushang": "Sonderauftrag nur fuer erfahrene Teams: Eine versteckte Buchfuehrung zu Futter, Oelen und Schutzgeldern soll in einem gesicherten Lagerhaus geborgen werden. Diskretion, Geschwindigkeit und belastbare Beweise sind zwingend.",
+      "auftraggeber": "Abenteurergilde, auf Anweisung der Leitung",
+      "briefing": "Ein Schwarzes-Brett-Goldauftrag mit klarer Zielsetzung: Eindringen, Register sichern, lebende Zeugen wenn moeglich festsetzen und den Inhalt schuetzen, bevor Unterwelt oder Wache die Sache bereinigen.",
       "objectives": [
-        "Enter the warehouse.",
-        "keep registers, payment lists and samples.",
-        "Identify or determine at least one responsible person."
+        "In das Lagerhaus eindringen.",
+        "Register, Zahlungslisten und Proben sichern.",
+        "Mindestens einen Verantwortlichen identifizieren oder festsetzen."
       ],
       "complications": [
-        "The warehouse is double-secured: against thieves and against betrayals from within.",
-        "A fire plan is designed to destroy evidence in danger."
+        "Das Lagerhaus ist doppelt abgesichert: gegen Diebe und gegen Verrat von innen.",
+        "Ein Feuerplan soll Beweise bei Gefahr vernichten."
       ],
       "clues": [
-        "Several lists link seemingly harmless handslers to a ring.",
-        "A red column indicates special destinations and target animals."
+        "Mehrere Listen verknuepfen scheinbar harmlose Haendler zu einem Ring.",
+        "Eine rot markierte Spalte verweist auf besondere Ausloeser und Zieltiere."
       ],
       "rewards": [
-        "245 GP",
-        "Confiscated goods worth 30 GP",
-        "A direct favor of the guild management"
+        "245 GM",
+        "Beschlagnahmte Ware im Wert von 30 GM",
+        "Ein direkter Gefallen der Gildenleitung"
       ],
       "outcomes": {
-        "success": "The register provides hard evidence and names.",
-        "partial": "The lists are secured, but those responsible escape.",
-        "failure": "The warehouse burns out and the evidence is almost completely lost."
+        "success": "Das Register liefert harte Beweise und Namen.",
+        "partial": "Die Listen werden gesichert, aber die Verantwortlichen entkommen.",
+        "failure": "Das Lagerhaus brennt aus und die Beweise sind fast voellig verloren."
       }
     },
     "10": {
       "id": "AG-047",
-      "titel": "The mask of the chamberer",
+      "titel": "Die Maske des Kaemmerers",
       "tier": "Gold",
-      "aushang": "A special commission: At a court mask festival, accounts, seals and extortion material are to change hands. An experienced group is sought for silent observation, securing and uncovering of the mastermind.",
-      "auftraggeber": "Adventurer Guild over a hidden court contact",
-      "briefing": "A gold order for discreet specialists, the group is to infiltrate a mask festival, prevent or control the handover and obtain as robust information as possible about clients and recipients.",
+      "aushang": "Grosser Sonderauftrag: Bei einem Hofmaskenfest sollen Abrechnungen, Siegel und Erpressungsmaterial den Besitzer wechseln. Gesucht wird eine erfahrene Gruppe zur stillen Beobachtung, Sicherung und Aufdeckung des Drahtziehers.",
+      "auftraggeber": "Abenteurergilde ueber einen verdeckten Hofkontakt",
+      "briefing": "Ein Goldauftrag fuer diskrete Spezialisten. Die Gruppe soll ein Maskenfest infiltrieren, die Uebergabe verhindern oder kontrollieren und moeglichst belastbare Hinweise auf Auftraggeber und Empfaenger gewinnen.",
       "objectives": [
-        "They are given access to the feast or its servant paths.",
-        "Identify the documents, seals or lists to be submitted.",
-        "Expose the mastermind or the recipient and secure evidence."
+        "Zugang zum Fest oder zu seinen Dienerwegen erhalten.",
+        "Die zu uebergebenden Unterlagen, Siegel oder Listen identifizieren.",
+        "Den Drahtzieher oder den Empfaenger entlarven und Beweise sichern."
       ],
       "complications": [
-        "Several guests wear identical masks and double roles.",
-        "A harmless scandal can cover up the actual business.",
-        "Early intervention makes the crucial connection disappear."
+        "Mehrere Gaeste tragen identische Masken und Doppelrollen.",
+        "Ein harmloser Skandal kann das eigentliche Geschaeft ueberdecken.",
+        "Zu fruehes Eingreifen laesst die entscheidende Verbindung verschwinden."
       ],
       "clues": [
-        "The Kemmerer uses a second, unofficial signet ring for secret accounts.",
-        "A serving route through the conservatory is only opened for very specific guests."
+        "Der Kaemmerer nutzt einen zweiten, inoffiziellen Siegelring fuer geheime Abrechnungen.",
+        "Eine Servierroute durch den Wintergarten wird nur fuer ganz bestimmte Gaeste geoeffnet."
       ],
       "rewards": [
-        "255 GP",
-        "A court passport for later investigations",
-        "Goodwill or debt letter of an important court contact"
+        "255 GM",
+        "Ein Hofpass fuer spaetere Ermittlungen",
+        "Wohlwollen oder Schuldbrief eines wichtigen Hofkontakts"
       ],
       "outcomes": {
-        "success": "The transfer is controlled or prevented, and an important court track is ensured.",
-        "partial": "Evidence is recovered, but the chief mastermind escapes.",
-        "failure": "The festival ends in political scandal and the group is judged under suspicion."
+        "success": "Die Uebergabe wird kontrolliert oder verhindert, und eine wichtige Hofspur wird gesichert.",
+        "partial": "Beweise werden geborgen, aber der Hauptdrahtzieher entkommt.",
+        "failure": "Das Fest endet im politischen Skandal und die Gruppe geraet unter Verdacht."
       }
     },
     "id": "abenteuergilde-auftraege-gold",
-    "titel": "Adventurers' Guild Jobs (Gold)",
-    "description": "Gold contracts of the Adventurer Guild as a peculiar random table with full order entries.",
+    "titel": "Abenteuergilde-Auftraege Gold",
+    "description": "Gold-Auftraege der Abenteurergilde als eigenstaendige Zufallstabelle mit vollstaendigen Auftragseintraegen.",
     "tier": "Gold",
     "dice": 10,
     "parts": false
   },
   "abenteuergilde-auftraege-nach-tier.json": {
     "id": "abenteuergilde-auftraege-nach-tier",
-    "titel": "Adventurers' Guild Jobs by Rank",
-    "description": "Roll on the appropriate rank table for a complete Adventurers' Guild job.",
+    "titel": "Abenteuergilde-Auftraege nach Tier",
+    "description": "Sammlung der tierbasierten Auftragstabellen der Abenteurergilde. Jede Tabellenzeile enthaelt vollstaendige Auftragseintraege statt reiner IDs.",
     "tiers": {
       "Bronze": {
         "1": {
           "id": "AG-001",
-          "titel": "Milk that bites",
+          "titel": "Milch, die beißt",
           "tier": "Bronze",
-          "hook": "A dairy company reports that cows, goats and a farm dog suddenly become aggressive and injure milkers.",
-          "briefing": "The guild is to secure the animals without slaughtering the herd.The farmer swears there was no wolf, no poison, no strife - only 'sudden madness'.",
+          "hook": "Eine Molkerei meldet, dass Kühe, Ziegen und ein Hofhund plötzlich aggressiv werden und Melker verletzen.",
+          "briefing": "Die Gilde soll die Tiere sichern, ohne die Herde zu schlachten. Der Bauer schwört, es gab keinen Wolf, kein Gift, keinen Streit - nur 'plötzlichen Wahnsinn'.",
           "objectives": [
-            "Calm/isolate animals (non-fatal preferred).",
-            "Take samples of food, water, house litter, milk.",
-            "Collect traces of the origin of aggression (wind direction, watercourse, supply chain)."
+            "Tiere beruhigen/isolieren (nicht-tödlich bevorzugt).",
+            "Proben von Futter, Wasser, Stallstreu, Milch nehmen.",
+            "Spuren zum Ursprung der Aggression (Windrichtung, Wasserlauf, Lieferkette) sammeln."
           ],
           "complications": [
-            "A wounded servant is convinced it is a curse and calls for a priest - which escalates the situation.",
-            "The animals react particularly to sound/metal (unconscious trigger of the substance)."
+            "Ein verletzter Knecht ist überzeugt, es sei ein Fluch und ruft nach einem Priester - was die Lage eskaliert.",
+            "Die Tiere reagieren besonders auf Klang/Metall (unbewusster Trigger der Substanz)."
           ],
           "clues": [
-            "Food smells normal, but in the potion a short \"film of oil\" shimmers by candlelight.",
-            "Fish are dead on the creek above the court, but no one noticed."
+            "Futter riecht normal, aber in der Tränke schimmert bei Kerzenlicht kurz ein 'Ölfilm'.",
+            "Am Bach oberhalb des Hofs sind Fische tot, doch niemand hat es bemerkt."
           ],
           "outcomes": {
-            "success": "Herd survives, first track leads to the stream.",
-            "partial": "An animal dies, Bauer turns against the guild.",
-            "failure": "Herd breaks out, city guard is switched on."
+            "success": "Herde überlebt, erste Spur führt zum Bachlauf.",
+            "partial": "Ein Tier stirbt, Bauer wendet sich gegen die Gilde.",
+            "failure": "Herde bricht aus, Stadtwache wird eingeschaltet."
           }
         },
         "2": {
           "id": "AG-002",
-          "titel": "Barking at night",
+          "titel": "Bellen in der Nacht",
           "tier": "Bronze",
-          "hook": "In a residential neighborhood, dogs attack their owners; the city guard wants to \"clean out all mutts\".",
-          "briefing": "The guild is supposed to de-escalate the situation before there is a massacre.",
+          "hook": "In einem Wohnviertel greifen Hunde ihre Besitzer an; die Stadtwache will 'alle Köter räumen'.",
+          "briefing": "Die Gilde soll die Lage deeskalieren, bevor es ein Massaker gibt.",
           "objectives": [
-            "Circling and killing dogs without killing.",
-            "Witnesses question: first outbreak, weather, smells, supplies.",
-            "Bring an affected dog safely for examination."
+            "Hundemeute einkreisen und ohne Töten ausschalten.",
+            "Zeugen befragen: erster Ausbruch, Wetter, Gerüche, Lieferungen.",
+            "Einen betroffenen Hund sicher zur Untersuchung bringen."
           ],
           "complications": [
-            "A stray network is suspected, although it is only accidentally affected.",
-            "Barde spreads a song about 'dog demons' that causes panic."
+            "Ein Streuner-Netzwerk wird verdächtigt, obwohl es nur zufällig betroffen ist.",
+            "Barde verbreitet ein Lied über 'Hundedämonen', das Panik auslöst."
           ],
           "clues": [
-            "The aggression occurs in waves, as if something is “pulling” through the street.",
-            "Nearby is a barrel of harmless lamp oil - but it comes from an unknown source."
+            "Die Aggression tritt in Wellen auf, als ob etwas durch die Straße 'zieht'.",
+            "In der Nähe steht ein Fass mit harmlos wirkendem Lampenöl - aber es stammt aus unbekannter Quelle."
           ],
           "outcomes": {
-            "success": "The guard is holding back; the quartermaster owes the guild a favor.",
-            "partial": "A child is injured; reputation of the guild suffers.",
-            "failure": "The guard slaughters the animals, traces are lost."
+            "success": "Die Wache hält sich zurück; der Quartiermeister schuldet der Gilde einen Gefallen.",
+            "partial": "Ein Kind wird verletzt; Ruf der Gilde leidet.",
+            "failure": "Die Wache schlachtet die Tiere, Spuren gehen verloren."
           }
         },
         "3": {
           "id": "AG-003",
-          "titel": "The Silent Track",
+          "titel": "Die stille Spur",
           "tier": "Bronze",
-          "hook": "Hunters report deer attacking without warning – and then fleeing as if they had ‘become awake’.",
-          "briefing": "The forester does not want to panic in the village, but there are already deaths.",
+          "hook": "Jäger berichten von Rehen, die ohne Warnung angreifen - und dann fliehen, als wären sie 'wach geworden'.",
+          "briefing": "Der Förster will keine Panik im Dorf, aber es gibt schon Tote.",
           "objectives": [
-            "Map forest area: hotspots, wind, water, nests.",
-            "Catch live animals for observation.",
-            "locate the origin of the substance (source, fungal field, ruin)."
+            "Waldgebiet kartieren: Hotspots, Wind, Wasser, Nester.",
+            "Lebendes Tier zur Beobachtung fangen.",
+            "Ursprung der Substanz lokalisieren (Quelle, Pilzfeld, Ruine)."
           ],
           "complications": [
-            "A monster uses the chaos (e.g. Ettercap, Werewolf Cult, Goblins) - but is not the cause.",
-            "Traces are blurred by rain; the substance still remains effective."
+            "Ein Monster nutzt das Chaos (z.B. Ettercap, Werwolfkult, Goblins) - ist aber nicht die Ursache.",
+            "Spuren werden durch Regen verwischt; die Substanz bleibt dennoch wirksam."
           ],
           "clues": [
-            "Moss glows for seconds when metal is pulled over it.",
-            "An abandoned wagon path leads to a collapsed mine."
+            "Moos leuchtet für Sekunden, wenn Metall darübergezogen wird.",
+            "Ein verlassener Wagenweg führt zu einer eingestürzten Mine."
           ],
           "outcomes": {
-            "success": "Indication of mine/underground as source.",
-            "partial": "Monster escapes; villagers blame him.",
-            "failure": "Further attacks; hunting ban, conflict with foresters."
+            "success": "Hinweis auf Mine/Untergrund als Quelle.",
+            "partial": "Monster entkommt; Dorfbewohner geben ihm die Schuld.",
+            "failure": "Weitere Angriffe; Jagdverbot, Konflikt mit Förstern."
           }
         },
         "4": {
           "id": "AG-010",
-          "titel": "Small paws, big effect",
+          "titel": "Kleine Pfoten, große Wirkung",
           "tier": "Bronze",
-          "hook": "A children’s home asks for help: cats become aggressive, children no longer dare to sleep in bedrooms.",
-          "briefing": "Emotional mission. Ideal to carry animal madness into civilian populations.",
+          "hook": "Ein Kinderheim bittet um Hilfe: Katzen werden aggressiv, Kinder trauen sich nicht mehr in Schlafräume.",
+          "briefing": "Emotionaler Auftrag. Ideal, um den Tier-Wahnsinn in die Zivilbevölkerung zu tragen.",
           "objectives": [
-            "Protect children, capture cats, calm down.",
-            "Find out if there is a source in the building (cellar, kitchen, toy donations).",
-            "Retrace suspicious donation/delivery."
+            "Kinder schützen, Katzen einfangen, beruhigen.",
+            "Herausfinden, ob eine Quelle im Gebäude ist (Keller, Küche, Spielzeugspenden).",
+            "Verdächtige Spende/Lieferung zurückverfolgen."
           ],
           "complications": [
-            "Donations came from a 'charity foundation' (front organization).",
-            "A teacher is falsely accused; social escalation."
+            "Spenden kamen von einer 'Wohltätigkeitsstiftung' (Frontorganisation).",
+            "Ein Lehrer wird fälschlich beschuldigt; soziale Eskalation."
           ],
           "clues": [
-            "In new toys is a harmless-looking filler that carries the film.",
-            "On the boxes: a neutral trademark, not a stray logo."
+            "In neuen Spielzeugen ist ein harmlos wirkender Füllstoff, der den Film trägt.",
+            "Auf den Kisten: ein neutrales Händlerzeichen, kein Streuner-Logo."
           ],
           "outcomes": {
-            "success": "Track to Foundation/Supply Route.",
-            "partial": "Public scandal; Barde uses it.",
-            "failure": "Children injured; city calls for tough action."
+            "success": "Spur zu Stiftung/Lieferroute.",
+            "partial": "Öffentlicher Skandal; Barde nutzt ihn.",
+            "failure": "Kinder verletzt; Stadt fordert harte Maßnahmen."
           }
         },
         "5": {
           "id": "AG-011",
-          "titel": "Lost cart",
+          "titel": "Verlorener Wagen",
           "tier": "Bronze",
-          "hook": "A merchant cart with tool steel and wage fund has disappeared on the country road.",
-          "briefing": "The guild is supposed to find the cart before the goods end up on the black market.",
+          "hook": "Ein Händlerkarren mit Werkzeugstahl und Lohnkasse ist auf der Landstraße verschwunden.",
+          "briefing": "Die Gilde soll den Karren finden, bevor die Ware auf dem Schwarzmarkt landet.",
           "objectives": [
-            "Tracing along the route (wheel lanes, campsites, witnesses).",
-            "Invading or recovering goods.",
-            "Return delivery discreetly (protect the merchant's call)."
+            "Spurensuche entlang der Route (Radspuren, Lagerplätze, Zeugen).",
+            "Überfallende stellen oder Ware bergen.",
+            "Lieferung diskret zurückbringen (Ruf des Händlers schützen)."
           ],
           "complications": [
-            "The 'robbers' are dismissed journeymen with real hardship.",
-            "A guarded squad of town guards demand bribery."
+            "Die 'Räuber' sind entlassene Gesellen mit echter Notlage.",
+            "Ein wachhabender Trupp Stadtwache verlangt Bestechung."
           ],
           "rewards": [
-            "Gold + discount for forging",
-            "Contacts in the Trade Guild"
+            "Gold + Rabatt bei Schmieden",
+            "Kontakte in der Handelsgilde"
           ]
         },
         "6": {
           "id": "AG-012",
-          "titel": "The haunted house at the Brunnen",
+          "titel": "Das Spukhaus am Brunnen",
           "tier": "Bronze",
-          "hook": "Residents report voices and clanging chains from an empty house.",
-          "briefing": "No one was hurt, but fear paralyzes the neighborhood.",
+          "hook": "Bewohner melden Stimmen und klirrende Ketten aus einem leerstehenden Haus.",
+          "briefing": "Niemand wurde verletzt, aber Angst lähmt das Viertel.",
           "objectives": [
-            "Examine house, find source (mind, fraud, creature).",
-            "Banish danger or expose fraudsters.",
-            "Reassuring residents."
+            "Haus untersuchen, Quelle finden (Geist, Betrug, Kreatur).",
+            "Gefahr bannen oder Betrüger entlarven.",
+            "Beruhigende Bewohner."
           ],
           "complications": [
-            "It is an elaborate smuggling tunnel under the house.",
-            "A real, bound restless being was abused as a deterrent."
+            "Es ist ein ausgeklügelter Schmugglertunnel unter dem Haus.",
+            "Ein echtes, gebundenes Ruheloses Wesen wurde als Abschreckung missbraucht."
           ],
           "rewards": [
-            "Thanks to the neighborhood (Safehouse)",
-            "Access to smuggling tunnel information"
+            "Dank der Nachbarschaft (Safehouse)",
+            "Zugang zu Schmugglertunnel-Infos"
           ]
         },
         "7": {
           "id": "AG-014",
-          "titel": "The Vanished Novize",
+          "titel": "Der verschwundene Novize",
           "tier": "Bronze",
-          "hook": "A temple asks: A novice has been gone since the night’s watch.",
-          "briefing": "The rotating religious council does not want a scandal.",
+          "hook": "Ein Tempel bittet: Ein Novize ist seit der Nachtwache weg.",
+          "briefing": "Der rotierende Religionsrat will keinen Skandal.",
           "objectives": [
-            "Reconstructing the last ways.",
-            "Finding novices alive.",
-            "Keeping truth discreet or specifically revealing it."
+            "Letzte Wege rekonstruieren.",
+            "Novizen lebend finden.",
+            "Wahrheit diskret halten oder gezielt offenlegen."
           ],
           "complications": [
-            "The novice was not kidnapped, but wanted to collect evidence of corruption.",
-            "A rival cult offers ‘help’ against favors."
+            "Der Novize ist nicht entführt, sondern wollte Beweise für Korruption sammeln.",
+            "Ein rivalisierender Kult bietet 'Hilfe' gegen Gefallen."
           ],
           "rewards": [
-            "Temple healing/accommodation",
-            "A Letter of Audience for the Religious Council"
+            "Tempelheilung/Unterkunft",
+            "Ein Audienzbrief für den Religionsrat"
           ]
         },
         "8": {
           "id": "AG-015",
-          "titel": "Tournament of the Three Banners",
+          "titel": "Turnier der drei Banner",
           "tier": "Bronze",
-          "hook": "Three guilds donate a city tournament; the guild is to act as neutral referees.",
-          "briefing": "Officially, festival and sport. Unofficially, there is a threat of beatings and political provocations.",
+          "hook": "Drei Gilden stiften ein Stadtturnier; die Gilde soll als neutrale Schiedsrichter auftreten.",
+          "briefing": "Offiziell Fest und Sport. Inoffiziell drohen Prügeleien und politische Provokationen.",
           "objectives": [
-            "Insure competition (not fatal).",
-            "Prevent sabotage (poisoning, stolen equipment).",
-            "Settle a dispute before it escalates."
+            "Wettkämpfe absichern (nicht tödlich).",
+            "Sabotage verhindern (Vergiftung, gestohlene Ausrüstung).",
+            "Einen Streit schlichten, bevor er eskaliert."
           ],
           "complications": [
-            "One participant is a disguised nobleman.",
-            "A scandal is to be deliberately provoked in order to discredit a guild."
+            "Ein Teilnehmer ist ein verkleideter Adliger.",
+            "Ein Skandal soll absichtlich provoziert werden, um eine Gilde zu diskreditieren."
           ],
           "rewards": [
-            "Renowned by urban population",
-            "A Personal Favor of a Guild Master"
+            "Renommee bei Stadtbevölkerung",
+            "Ein persönlicher Gefallen eines Gildenmeisters"
           ]
         },
         "9": {
           "id": "AG-019",
-          "titel": "Feathers over the tannery",
+          "titel": "Federn ueber der Gerberei",
           "tier": "Bronze",
-          "aushang": "Wanted: reliable adventurers for a surging but resolvable plague over the suedgery. Crows, Moewen and two large ravens attack workers and steal leather marks. Pay for securing the court and returning the stamps.",
-          "auftraggeber": "Gerbermaster Halven Trask",
-          "briefing": "One order for the blackboard: the animals must be expelled or captured, the cause found and further fades in the tannery prevented.",
+          "aushang": "Gesucht: verlaessliche Abenteurer fuer eine stoerende, aber loesbare Plage ueber der Suedgerberei. Kraehen, Moewen und zwei grosse Raben greifen Arbeiter an und stehlen Lederzeichen. Bezahlung nach Sicherung des Hofs und Rueckgabe der Marken.",
+          "auftraggeber": "Gerbermeister Halven Trask",
+          "briefing": "Ein Auftrag fuer das schwarze Brett: Die Tiere muessen vertrieben oder eingefangen, die Ursache gefunden und weitere Ausfaelle in der Gerberei verhindert werden. Der Auftraggeber wuenscht moeglichst wenig Aufsehen und keine Beschaedigung der Ware.",
           "objectives": [
-            "Secure the roof and the yard without killing animals unnecessarily.",
-            "Find stolen leather marks or nests.",
-            "check the roof pitch, rainfather and waste paths on ruckstaende."
+            "Dach und Hof sichern, ohne unnoetig Tiere zu toeten.",
+            "Gestohlene Lederzeichen oder Nester ausfindig machen.",
+            "Dachpech, Regenfaesser und Abfallwege auf Rueckstaende pruefen."
           ],
           "complications": [
-            "The Gerbergesellen already accuse a rival workshop.",
-            "Street children collect falling brands and sell them on."
+            "Die Gerbergesellen beschuldigen bereits eine rivalisierende Werkstatt.",
+            "Strassenkinder sammeln herabfallende Marken ein und verkaufen sie weiter."
           ],
           "clues": [
-            "On the roof pitch lies a violet shimmering film.",
-            "Several stamps appeared in a pigeonhole near the Faerbergasse."
+            "Auf dem Dachfeld liegt ein violetter Schimmerfilm.",
+            "Mehrere Marken tauchten in einem Taubenschlag nahe der Faerbergasse auf."
           ],
           "rewards": [
-            "35 GP",
-            "Permanent discount for the Suedgerberei",
-            "1 set of robust leather goods or leather sheaths of choice"
+            "35 GM",
+            "Dauerhafter Rabatt bei der Suedgerberei",
+            "1 Satz robustes Lederzeug oder Lederscheide nach Wahl"
           ],
           "outcomes": {
-            "success": "The tannery resumes operations and a new track leads to the Faerbergasse.",
-            "partial": "The yard is secured, but several batches have become unusable.",
-            "failure": "The Gerbergilde publicly makes mood against incompetent adventurers."
+            "success": "Die Gerberei nimmt den Betrieb wieder auf und eine neue Spur fuehrt in die Faerbergasse.",
+            "partial": "Der Hof ist gesichert, aber mehrere Chargen sind unbrauchbar geworden.",
+            "failure": "Die Gerbergilde macht oeffentlich Stimmung gegen unfähige Abenteurer."
           }
         },
         "10": {
           "id": "AG-020",
-          "titel": "Night shift in the mooring",
+          "titel": "Nachtschicht in der Muehle",
           "tier": "Bronze",
-          "aushang": "Wanted: Night watch for the East Muehle, rats, a cat and all kinds of small animals tear up flour sacks and attack workers, who finds the cause and keeps the Muehle open, is paid.",
+          "aushang": "Gesucht: Nachtwache fuer die Ostmuehle. Ratten, ein Kater und allerlei Kleingetier zerreissen Mehlsaecke und greifen Arbeiter an. Wer die Ursache findet und die Muehle offen haelt, wird entlohnt.",
           "auftraggeber": "Muellerin Sera Halm",
-          "briefing": "The order is small enough for black board, but urgent: keep a layer long guard, prevent shade and check whether grain, axle lubricants or water have been manipulated.",
+          "briefing": "Der Auftrag ist klein genug fuers schwarze Brett, aber dringend: Eine Schicht lang Wache halten, Schaeden verhindern und pruefen, ob Korn, Achsenschmiere oder Wasser manipuliert wurden.",
           "objectives": [
-            "Secure a full night shift in the groehle.",
-            "Secure at least one rat or sample alive or undamaged.",
-            "grinder, grain storage and lubricant."
+            "Eine volle Nachtschicht in der Muehle absichern.",
+            "Mindestens eine Ratte oder Probe lebend bzw. unbeschaedigt sichern.",
+            "Mahlwerk, Kornlager und Schmiermittel untersuchen."
           ],
           "complications": [
-            "The Mueller has concealed a cheap, questionable supplier.",
-            "The motorcycle on full load seems to irritate the animals additionally."
+            "Der Mueller hat einen billigen, fragwuerdigen Lieferanten verschwiegen.",
+            "Das Muehlrad auf Volllast scheint die Tiere zusaetzlich zu reizen."
           ],
           "clues": [
-            "In the axle lubricant there is fine violet dust.",
-            "A sack of grain carries a false trademark."
+            "In der Achsenschmiere befindet sich feiner violetter Staub.",
+            "Ein Sack Korn traegt ein gefaelschtes Handelszeichen."
           ],
           "rewards": [
-            "30 GP",
-            "Free meals for one week in the East Muehle",
-            "A sack of good flour or provisions for travel"
+            "30 GM",
+            "Kostenlose Verpflegung fuer eine Woche in der Ostmuehle",
+            "Ein Sack gutes Mehl oder Proviant fuer Reisen"
           ],
           "outcomes": {
-            "success": "The torment remains open and a trail leads to an intermediate camp.",
-            "partial": "The farm is saved, but a whole meal is lost.",
-            "failure": "The torment closes for days and the neighborhood loses trust."
+            "success": "Die Muehle bleibt offen und eine Spur fuehrt zu einem Zwischenlager.",
+            "partial": "Der Betrieb wird gerettet, aber ein ganzer Mahlgang ist verloren.",
+            "failure": "Die Muehle schliesst fuer Tage und die Nachbarschaft verliert Vertrauen."
           }
         },
         "11": {
           "id": "AG-021",
-          "titel": "The Mass of Little Wonders",
+          "titel": "Die Messe der kleinen Wunder",
           "tier": "Bronze",
-          "aushang": "Urgent: help sought for the temple market at the Morgensternplatz, pigeons, rabbits and a blessing lamb behave wildly, children and stadiums must be protected, friendly treatment is desired.",
-          "auftraggeber": "Temple Servant Emina",
-          "briefing": "This poster is aimed at calm, reliable people. The celebration should not end in panic; sought-after helpers should calm animals, check donations and incense and act discreetly as possible.",
+          "aushang": "Dringend: Hilfe fuer den Tempelmarkt am Morgensternplatz gesucht. Brieftauben, Kaninchen und ein Segnungslamm verhalten sich wild. Kinder und Staende muessen geschuetzt werden. Freundlicher Umgang erwuenscht.",
+          "auftraggeber": "Tempeldienerin Emina",
+          "briefing": "Dieser Aushang richtet sich an ruhige, verlaessliche Leute. Die Feier soll nicht in Panik enden; gesuchte Helfer sollen Tiere beruhigen, Spenden und Weihrauch pruefen und moeglichst diskret handeln.",
           "objectives": [
-            "Bringing children and visitors to safety.",
-            "Affected animals calm or capture.",
-            "Test the powders, incense and feed."
+            "Kinder und Besucher in Sicherheit bringen.",
+            "Betroffene Tiere beruhigen oder einfangen.",
+            "Segnungspulver, Weihrauch und Futterspenden pruefen."
           ],
           "complications": [
-            "A showman unintentionally increases panic with illusions.",
-            "A priest speaks prematurely of evil signs."
+            "Ein Schausteller vergroessert mit Illusionen unbeabsichtigt die Panik.",
+            "Ein Priester spricht vorschnell von boesen Vorzeichen."
           ],
           "clues": [
-            "Only the new cones of incense trigger strong reactions.",
-            "Several donation boxes bear the same neutral merchant's mark."
+            "Nur die neuen Weihrauchkegel loesen starke Reaktionen aus.",
+            "Mehrere Spendenkisten tragen dasselbe neutrale Haendlerzeichen."
           ],
           "rewards": [
-            "25 GP",
-            "Temple blessings or free healing of minor injuries",
-            "A Letter of Recommendation to the Religious Council"
+            "25 GM",
+            "Tempelsegen oder kostenlose Heilung kleiner Verletzungen",
+            "Ein Empfehlungsschreiben an den Religionsrat"
           ],
           "outcomes": {
-            "success": "The celebration is saved and the donation delivery is secured as a trace.",
-            "partial": "The animals are calmed down, but the market is broken off.",
-            "failure": "The incident becomes a public scandal."
+            "success": "Die Feier wird gerettet und die Spendenlieferung wird als Spur gesichert.",
+            "partial": "Die Tiere werden beruhigt, aber der Markt wird abgebrochen.",
+            "failure": "Der Vorfall wird zum oeffentlichen Skandal."
           }
         },
         "12": {
           "id": "AG-022",
-          "titel": "The Apprentice in the Reed",
+          "titel": "Der Lehrling im Schilf",
           "tier": "Bronze",
-          "aushang": "Reward for finding a missing apprentice fisherman at the North Pond, geese and frogs attacking the reed frog, and those who find the boy alive and make the shore safe again will be paid.",
+          "aushang": "Belohnung fuer die Suche nach einem vermissten Fischerlehrling am Nordteich. Gänse und Froesche greifen am Schilfufer an. Wer den Jungen lebend findet und die Ufer wieder sicher macht, wird bezahlt.",
           "auftraggeber": "Fishermen's Association Nordteich",
-          "briefing": "A typical boarding order: someone is being searched, the area is dangerous but not deadly enough for a major alarm, and contractors are to search the shore and at the same time check whether cowhedrons or water have been manipulated.",
+          "briefing": "Ein typischer Bretterauftrag: Jemand wird gesucht, das Gebiet ist gefaehrlich, aber nicht toedlich genug fuer einen Grossalarm. Auftragnehmer sollen das Ufer absuchen und zugleich pruefen, ob Koeder oder Wasser manipuliert wurden.",
           "objectives": [
-            "Finding the apprentice alive.",
-            "Map and secure the reed area.",
-            "Checking the cods, water and hidden passages."
+            "Den Lehrling lebend finden.",
+            "Das Schilfgebiet kartieren und sichern.",
+            "Koeder, Wasser und verborgene Durchlaesse ueberpruefen."
           ],
           "complications": [
-            "Smugglers use the same reed paths and distract themselves.",
-            "The apprentice has violated rules himself and conceals something."
+            "Schmuggler nutzen dieselben Schilfpfade und lenken von sich ab.",
+            "Der Lehrling hat selbst gegen Regeln verstossen und verschweigt etwas."
           ],
           "clues": [
-            "The Koederwuermer smell of alchemical brine.",
-            "Near a hidden passage, a violet film shimmers."
+            "Die Koederwuermer riechen nach alchemistischer Salzlake.",
+            "Nahe eines verborgenen Durchlasses schimmert ein violetter Film."
           ],
           "rewards": [
-            "40 GP",
-            "Free fish and raeucherware for several trips",
-            "Access to fishing boats at later arrivals"
+            "40 GM",
+            "Freier Fisch und Raeucherware fuer mehrere Reisen",
+            "Zugang zu Booten des Fischerbunds bei spaeteren Einsaetzen"
           ],
           "outcomes": {
-            "success": "The apprentice survives and the passage is marked as a new track.",
-            "partial": "The apprentice is saved, but the smugglers disappear.",
-            "failure": "The shore becomes a closed area and the track is lost."
+            "success": "Der Lehrling ueberlebt und der Durchlass wird als neue Spur markiert.",
+            "partial": "Der Lehrling wird gerettet, aber die Schmuggler verschwinden.",
+            "failure": "Das Ufer wird zum Sperrgebiet und die Spur versandet."
           }
         },
         "13": {
           "id": "AG-034",
-          "titel": "The disappeared bell",
+          "titel": "Die verschwundene Glocke",
           "tier": "Bronze",
-          "aushang": "Reward for the quick recovery of the small bronze bell of the market chapel. Without it, the morning ritual for the feast cannot take place. Discretion is desired.",
-          "auftraggeber": "Sister Alke from the market chapel",
-          "briefing": "A simple black board order: the bell was stolen or hidden at night, and it is sought by adventurers who secure tracks, bring back the piece and, if possible, do not cause any public scandal.",
+          "aushang": "Belohnung fuer die schnelle Wiederbeschaffung der kleinen Bronzeglocke der Marktkapelle. Ohne sie kann das Morgenritual zum Festtag nicht stattfinden. Diskretion erwuenscht.",
+          "auftraggeber": "Schwester Alke von der Marktkapelle",
+          "briefing": "Ein einfacher Schwarzes-Brett-Auftrag: Die Glocke wurde in der Nacht gestohlen oder versteckt. Gesucht werden Abenteurer, die Spuren sichern, das Stueck zurueckbringen und moeglichst keinen oeffentlichen Skandal verursachen.",
           "objectives": [
-            "Investigate the location of theft.",
-            "Recreate the bell before sunrise or at least before the pageant.",
-            "Claims, whether it was simple theft, blackmail or sabotage."
+            "Den Diebstahlort untersuchen.",
+            "Die Glocke vor Sonnenaufgang oder wenigstens vor dem Festzug wiederbeschaffen.",
+            "Klaeren, ob es schlichter Diebstahl, Erpressung oder Sabotage war."
           ],
           "complications": [
-            "A poor ex-novize is wrongly suspected.",
-            "Several children know more than they want to admit, but have only resold the bell."
+            "Ein bettelarmer Ex-Novize steht zu Unrecht im Verdacht.",
+            "Mehrere Kinder wissen mehr, als sie zugeben wollen, haben die Glocke aber nur weiterverkauft."
           ],
           "clues": [
-            "On the bell rope is glued red wax from a truck mark.",
-            "A scrap hendler was offered a heavy package in the night."
+            "Am Glockenseil klebt rotes Wachs von einer Lastkarrenmarke.",
+            "Ein Schrotthaendler bekam in der Nacht ein auffaellig schweres Paket angeboten."
           ],
           "rewards": [
-            "22 GP",
-            "A temple blessing for the group",
-            "Accommodation and simple healing in the market chapel"
+            "22 GM",
+            "Ein Tempelsegen fuer die Gruppe",
+            "Unterkunft und einfache Heilung in der Marktkapelle"
           ],
           "outcomes": {
-            "success": "The bell is returned in time and the culprit or principal is identified.",
-            "partial": "The bell is found, but only after the feast day.",
-            "failure": "The ritual is falling and the market community makes the guild jointly responsible."
+            "success": "Die Glocke wird rechtzeitig zurueckgebracht und der Schuldige oder Auftraggeber identifiziert.",
+            "partial": "Die Glocke wird gefunden, aber erst nach dem Festtag.",
+            "failure": "Das Ritual faellt aus und die Marktgemeinde macht die Gilde mitverantwortlich."
           }
         },
         "14": {
           "id": "AG-035",
-          "titel": "Gaense at the city gate",
+          "titel": "Gaense am Stadttor",
           "tier": "Bronze",
-          "aushang": "Wanted: quiet helpers at the East Gate. A flock of Gaense has been blocking the passage since dawn, biting Haendlern and confusing load animals, who are to be driven out or captured without further cripples market traffic.",
-          "auftraggeber": "Head of the Goals Rul Tann",
-          "briefing": "A small black board order with time pressure: The group is to clear the gate, find out why the Gaense stay there, and prevent guard or Haendler from brutally solve the matter.",
+          "aushang": "Gesucht: ruhige Helfer am Osttor. Eine Schar Gaense blockiert seit dem Morgengrauen den Durchgang, beisst nach Haendlern und bringt Lasttiere durcheinander. Die Tiere sollen vertrieben oder eingefangen werden, ohne den Marktverkehr weiter lahmzulegen.",
+          "auftraggeber": "Torhauptmann Rul Tann",
+          "briefing": "Ein kleiner Schwarzes-Brett-Auftrag mit Zeitdruck: Die Gruppe soll das Tor freimachen, herausfinden, warum die Gaense ausgerechnet dort bleiben, und verhindern, dass Wache oder Haendler die Sache brutal loesen.",
           "objectives": [
-            "Then, take the gaenses from the gate or catch them safely.",
-            "Injured hands, draughts and passers-by calm down.",
-            "Check food scraps, water thighs and carts at the gate on Ausloeser."
+            "Die Gaenseschar vom Tor weglocken oder sicher einfangen.",
+            "Verletzte Haendler, Zugtiere und Passanten beruhigen.",
+            "Futterreste, Wasserpfuetzen und Karren am Tor auf Ausloeser pruefen."
           ],
           "complications": [
-            "An impatient driver just wants to break through with his car.",
-            "One boy claims that the Gaense belonged to him, but conceals where the new food came from."
+            "Ein ungeduldiger Fuhrmann will mit seinem Wagen einfach durchbrechen.",
+            "Ein Junge behauptet, die Gaense gehoerten ihm, verschweigt aber, woher das neue Futter kam."
           ],
           "clues": [
-            "In a food bag, violet shimmering dust sticks between oats and bread crumbs.",
-            "The animals calm down as soon as they are removed from the metal-fogged trapping grid."
+            "In einem Futterbeutel klebt violett schimmernder Staub zwischen Hafer und Brotkrumen.",
+            "Die Tiere beruhigen sich, sobald sie vom metallbeschlagenen Fallgitter entfernt sind."
           ],
           "rewards": [
-            "28 GP",
-            "Free passage for the city gates for smaller messengers",
-            "A grateful contact among the gatekeepers"
+            "28 GM",
+            "Freier Stadttordurchlass fuer kleinere Botengaenge",
+            "Ein dankbarer Kontakt unter den Torwaechtern"
           ],
           "outcomes": {
-            "success": "The gate is opened again and the track leads to a feeder near the Ostgasse.",
-            "partial": "The Gaense are driven out, but a cart accident damages goods and reputation.",
-            "failure": "The guard kills several animals, the traffic collapses and hints are lost."
+            "success": "Das Tor wird wieder geoeffnet und die Spur fuehrt zu einem Futterhaendler nahe der Ostgasse.",
+            "partial": "Die Gaense werden vertrieben, aber ein Karrenunfall beschaedigt Ware und Ruf.",
+            "failure": "Die Wache erschlaegt mehrere Tiere, der Verkehr bricht zusammen und Hinweise gehen verloren."
           }
         },
         "15": {
           "id": "AG-036",
-          "titel": "Copper coins wrong",
+          "titel": "Kupfermünzen falsch",
           "tier": "Bronze",
-          "aushang": "Several people are looking for help: bad copper coins circulating cause disputes, false exchanges and threats.",
-          "auftraggeber": "South Lane Merchants' Association",
-          "briefing": "A small investigation mission for the blackboard, to track a few verified coins, check the orbits and, if possible, find the false preachers or distributors.",
+          "aushang": "Mehrere Haendler suchen Hilfe: In Umlauf geraten auffaellig schlechte Kupfermuenzen sorgen fuer Streit, falsche Wechsel und Drohungen. Gesucht wird, wer sie praegt und verteilt.",
+          "auftraggeber": "Haendlerring der Suedgasse",
+          "briefing": "Ein kleiner Ermittlungsauftrag fuer das schwarze Brett. Die Gruppe soll ein paar verdaechtige Muenzen verfolgen, die Umlaufwege pruefen und moeglichst die Falschpraeger oder Verteiler ausfindig machen.",
           "objectives": [
-            "Secure at least three verdaeige coins or payers.",
-            "Track the orbital path from the market to a source.",
-            "Uncover a false message board or distributor."
+            "Mindestens drei verdaechtige Muenzen oder Zahler sichern.",
+            "Den Umlaufweg vom Markt zu einer Quelle zurueckverfolgen.",
+            "Eine Falschpraegerstaette oder einen Verteiler aufdecken."
           ],
           "complications": [
-            "An honest shopkeeper has passed the coins unknowingly and fears for his reputation.",
-            "The fake merchants work with children as runners."
+            "Ein ehrlicher Ladenbesitzer hat die Muenzen unwissentlich weitergegeben und fuerchtet um seinen Ruf.",
+            "Die Falschmuenzer arbeiten mit Kindern als Laufboten."
           ],
           "clues": [
-            "The coins sound more blunt and carry tiny edge errors.",
-            "Several pieces lead over the same inn and a backyard to the Gerbergasse."
+            "Die Muenzen klingen stumpfer und tragen winzige Randfehler.",
+            "Mehrere Stuecke fuehren ueber dieselbe Schenke und einen Hinterhof zur Gerbergasse."
           ],
           "rewards": [
-            "20 GP",
-            "A gift voucher or discount on goods from Merchants' Lane",
-            "A small contact with informants in the market district"
+            "20 GM",
+            "Ein Geschenkgutschein oder Warenrabatt der Haendlergasse",
+            "Ein kleiner Informantenkontakt im Marktviertel"
           ],
           "outcomes": {
-            "success": "The source of the false coins is discovered and the handsome calm down.",
-            "partial": "The distribution stops for the time being, but the Praeger escape.",
-            "failure": "The dispute in the market escalates and the guard locks several stadiums."
+            "success": "Die Quelle der Falschmuenzen wird entdeckt und die Haendler beruhigen sich.",
+            "partial": "Die Verteilung stoppt vorerst, doch die Praeger entkommen.",
+            "failure": "Der Streit auf dem Markt eskaliert und die Wache sperrt mehrere Staende."
           }
         },
         "16": {
           "id": "AG-037",
-          "titel": "Lights in the old bathhouse",
+          "titel": "Lichter im alten Badehaus",
           "tier": "Bronze",
-          "aushang": "The abandoned bathhouse on the east canal shows light, steam and voices again at night, the neighborhood is afraid of haunting or smugglers, and those who clear the matter are paid.",
-          "auftraggeber": "Homeowners' Association East Channel",
-          "briefing": "A typical black board job for brave curious people, the bathhouse is to be investigated, possible dangers are to be banished and the inhabitants of the area reassured.",
+          "aushang": "Das stillgelegte Badehaus am Ostkanal zeigt nachts wieder Licht, Dampf und Stimmen. Die Nachbarschaft fuerchtet Spuk oder Schmuggler. Wer die Sache klaert, wird entlohnt.",
+          "auftraggeber": "Hausbesitzerverband Ostkanal",
+          "briefing": "Ein typischer schwarzes-Brett-Auftrag fuer mutige Neugierige. Das Badehaus soll untersucht, moegliche Gefahren sollen gebannt und die Bewohner der Umgebung beruhigt werden.",
           "objectives": [
-            "Enter the bathhouse and find the origin of light and voices.",
-            "eliminate or dispel hazards or intruders.",
-            "Claim whether it is smuggling, magic or simple taeuschung."
+            "Das Badehaus betreten und den Ursprung von Licht und Stimmen finden.",
+            "Gefahren oder Eindringlinge beseitigen oder vertreiben.",
+            "Klaeren, ob dort Schmuggel, Magie oder einfache Taeuschung betrieben wird."
           ],
           "complications": [
-            "A part of the building is in danger of collapse.",
-            "The supposed ghosts are partly refined mirror and lamp tricks."
+            "Ein Teil des Gebaeudes ist einsturzgefaehrdet.",
+            "Die angeblichen Geister sind teilweise raffinierte Spiegel- und Lampentricks."
           ],
           "clues": [
-            "Under the boiler house, a hidden dock leads into old supply gage.",
-            "Fresh coal dust shows that it was only recently reheated."
+            "Unter dem Kesselhaus fuehrt eine verborgene Tuer in alte Versorgungsgaenge.",
+            "Frischer Kohlenstaub zeigt, dass erst kuerzlich wieder geheizt wurde."
           ],
           "rewards": [
-            "24 GP",
-            "Access to a secret basement or channel access",
-            "Benevolence of the residents on the East Canal"
+            "24 GM",
+            "Zugang zu einem geheimen Keller- oder Kanalzugang",
+            "Wohlwollen der Anwohner am Ostkanal"
           ],
           "outcomes": {
-            "success": "The cause is cleared and the bathhouse loses its terror.",
-            "partial": "The danger is gone, but the backers remain unclear.",
-            "failure": "The bathhouse becomes a restricted area and the population continues to increase."
+            "success": "Die Ursache wird geklaert und das Badehaus verliert seinen Schrecken.",
+            "partial": "Die Gefahr ist weg, aber die Hintermaenner bleiben unklar.",
+            "failure": "Das Badehaus wird zum Sperrgebiet und die Geruechte nehmen weiter zu."
           }
         },
         "17": {
           "id": "AG-038",
-          "titel": "Lock lock lock",
+          "titel": "Schluessel zur Schleuse",
           "tier": "Bronze",
-          "aushang": "Wanted: reliable helpers for the North Armed Forces. The main lock to the secondary lock has disappeared, and heavy rain is expected. Whoever finds locks or thief gets a reward.",
-          "auftraggeber": "Military Master Della Korn",
-          "briefing": "A small, clear mission for the blackboard: The group is to find the lost or stolen lock, secure the lock if necessary and clarify whether there has been sabotage.",
+          "aushang": "Gesucht: zuverlaessige Helfer fuer das Nordwehr. Der Hauptschluessel zur Nebenschleuse ist verschwunden, und starker Regen wird erwartet. Wer Schluessel oder Dieb findet, erhaelt Lohn.",
+          "auftraggeber": "Wehrmeisterin Della Korn",
+          "briefing": "Ein kleiner, klarer Auftrag fuer das schwarze Brett. Die Gruppe soll den verlorenen oder gestohlenen Schluessel finden, die Schleuse notfalls sichern und klaeren, ob Sabotage vorliegt.",
           "objectives": [
-            "Reconstruct the path of the locksmith.",
-            "Securing the lock until it is closed.",
-            "Claims, whether it is loss, theft or targeted sabotage."
+            "Den Weg des Schluessels rekonstruieren.",
+            "Schleuse bis zur Klaerung sichern.",
+            "Klaeren, ob es sich um Verlust, Diebstahl oder gezielte Sabotage handelt."
           ],
           "complications": [
-            "Several workers have lied for fear of punishment.",
-            "A pickpocket stole the lockstool and then passed it on to someone."
+            "Mehrere Arbeiter haben aus Angst vor Strafe gelogen.",
+            "Ein Taschendieb hat den Schluessel erst gestohlen und dann an jemanden weitergegeben."
           ],
           "clues": [
-            "A broken bronze ridge on the lock plate only fits this lockchair.",
-            "A pawnbroker was offered a bleeding leather bag in the night."
+            "Ein abgebrochener Bronzegrat an der Schlossplatte passt nur zu diesem Schluessel.",
+            "Ein Pfandleiher bekam in der Nacht eine verdaechtige Ledertasche angeboten."
           ],
           "rewards": [
-            "26 GP",
-            "Free passage of weir or locks for future journeys",
-            "Contact with the waterproofing systems"
+            "26 GM",
+            "Freier Wehr- oder Schleusendurchlass fuer kuenftige Reisen",
+            "Kontakt zu den Wasserhuetern"
           ],
           "outcomes": {
-            "success": "The lock is recovered and the lock remains controllable.",
-            "partial": "The lock is secured, but the lock remains disappeared.",
-            "failure": "The weir must be broken up and part of the equipment is damaged."
+            "success": "Der Schluessel wird geborgen und die Schleuse bleibt kontrollierbar.",
+            "partial": "Die Schleuse wird gesichert, aber der Schluessel bleibt verschwunden.",
+            "failure": "Das Wehr muss aufgebrochen werden, und ein Teil der Ausruestung wird beschaedigt."
           }
         },
         "18": {
           "id": "AG-040",
-          "titel": "The seven signatures",
+          "titel": "Die sieben Unterschriften",
           "tier": "Bronze",
-          "aushang": "A short but urgent messenger service for reliable adventurers: a building contract today still needs seven guild signatures in different quarters, otherwise deadlines and payments expire.",
-          "auftraggeber": "Writer Mevia Toll",
-          "briefing": "A seemingly simple blackboard assignment that needs good time management, some persuasion and local knowledge, and the group must find the signatories in time and return the document validly.",
+          "aushang": "Kurzer, aber dringender Botendienst fuer verlaessliche Abenteurer. Ein Bauvertrag braucht heute noch sieben gueltige Unterschriften in verschiedenen Vierteln, sonst verfallen Fristen und Zahlungen.",
+          "auftraggeber": "Schreiberin Mevia Toll",
+          "briefing": "Ein scheinbar einfacher Auftrag vom schwarzen Brett, der gutes Zeitmanagement, etwas Ueberredung und Ortskenntnis braucht. Die Gruppe soll die Unterzeichner rechtzeitig finden und das Dokument gueltig zurueckbringen.",
           "objectives": [
-            "All seven signatories arrive before evening.",
-            "Return the document undamaged and valid.",
-            "Recognize and avoid possible intentional delays."
+            "Alle sieben Unterzeichner vor Abend erreichen.",
+            "Das Dokument unbeschaedigt und gueltig zurueckbringen.",
+            "Moegliche absichtliche Verzoegerungen erkennen und umgehen."
           ],
           "complications": [
-            "A master will only sign when a small favor is done.",
-            "A competitor tries to have the document stolen or exchanged at short notice."
+            "Ein Meister will erst unterschreiben, wenn ein kleiner Gefallen erledigt wird.",
+            "Ein Konkurrent versucht, das Dokument kurzfristig stehlen oder austauschen zu lassen."
           ],
           "clues": [
-            "Two of the signatories were deliberately ordered to wrong places.",
-            "The document almost imperceptibly lacks an appendix with an important clause."
+            "Zwei der Unterzeichner wurden bewusst an falsche Orte bestellt.",
+            "Im Dokument fehlt fast unmerklich ein Anhang mit wichtiger Klausel."
           ],
           "rewards": [
-            "18 GP",
-            "Notarial contact",
-            "An officially sealed messenger ID for the city"
+            "18 GM",
+            "Notarieller Kontakt",
+            "Ein offiziell gesiegelter Botenausweis fuer die Stadt"
           ],
           "outcomes": {
-            "success": "The document comes back in time and prevents an expensive dispute.",
-            "partial": "The deadline is tight, but an appendix remains questionable.",
-            "failure": "The Treaty expires and several groups are angry."
+            "success": "Das Dokument kommt rechtzeitig zurueck und verhindert einen teuren Streit.",
+            "partial": "Die Frist wird knapp gehalten, aber ein Anhang bleibt fraglich.",
+            "failure": "Der Vertrag verfällt und mehrere Fraktionen sind veraergert."
           }
         },
         "19": {
           "id": "AG-041",
-          "titel": "The Singing Fountain",
+          "titel": "Der singende Brunnen",
           "tier": "Bronze",
-          "aushang": "At the old Lindenbrunnen, voices, songs and flustered names are heard at night. The neighborhood is no longer asleep, and nobody dares to go out after sunset.",
-          "auftraggeber": "Neighbourhood Council Lindenplatz",
-          "briefing": "A manageable mission for the black board: The group is to keep a night watch at the well, find the source of the song and eliminate possible dangers.",
+          "aushang": "Am alten Lindenbrunnen werden nachts Stimmen, Gesang und gefluesterte Namen gehoert. Die Nachbarschaft schlaeft nicht mehr, und niemand traut sich nach Sonnenuntergang hinaus. Wer den Spuk klaert, wird bezahlt.",
+          "auftraggeber": "Nachbarschaftsrat Lindenplatz",
+          "briefing": "Ein ueberschaubarer Auftrag fuers schwarze Brett: Die Gruppe soll eine Nachtwache am Brunnen halten, die Quelle des Gesangs finden und moegliche Gefahren beseitigen.",
           "objectives": [
-            "Watch a night at the Lindenbrunnen.",
-            "Uncover the source of singing or voices.",
-            "It is magic, mechanics or fraud behind it."
+            "Eine Nacht am Lindenbrunnen beobachten.",
+            "Die Quelle von Gesang oder Stimmen aufdecken.",
+            "Klaeren, ob Magie, Mechanik oder Betrug dahintersteckt."
           ],
           "complications": [
-            "Several residents have thrown in small offerings and blurred traces out of superstition.",
-            "A juggler uses the fountain sound as cover for secret meetings."
+            "Mehrere Bewohner haben aus Aberglauben kleine Opfergaben eingeworfen und Spuren verwischt.",
+            "Ein Gaukler nutzt den Brunnenklang als Deckung fuer heimliche Treffen."
           ],
           "clues": [
-            "Below the well edge are hidden fine resonance tubes.",
-            "The singing begins only in a certain wind direction."
+            "Unter dem Brunnenrand sind feine Resonanzrohre verborgen.",
+            "Der Gesang beginnt nur bei bestimmter Windrichtung."
           ],
           "rewards": [
-            "21 GP",
-            "Thanks and help from the neighbourhood on Lindenplatz",
-            "A small secret path through adjacent Hauser"
+            "21 GM",
+            "Dank und Hilfe der Nachbarschaft am Lindenplatz",
+            "Ein kleiner Geheimweg durch angrenzende Hauser"
           ],
           "outcomes": {
-            "success": "The fountain is disenchanted or exposed and the place becomes calm again.",
-            "partial": "The singing ends, but the actual user escapes.",
-            "failure": "The place is considered cursed and the inhabitants make the situation worse."
+            "success": "Der Brunnen wird entzaubert oder enttarnt und der Platz wird wieder ruhig.",
+            "partial": "Der Gesang endet, aber der eigentliche Nutzer entkommt.",
+            "failure": "Der Platz gilt als verflucht und die Bewohner machen die Lage schlimmer."
           }
         },
         "20": {
           "id": "AG-017",
-          "titel": "The Lost Contract",
+          "titel": "Der verlorene Vertrag",
           "tier": "Bronze",
-          "hook": "A notarially sealed contract for a large construction project was stolen.",
-          "briefing": "Without a contract, there is a threat of legal dispute between guilds and nobility.",
+          "hook": "Ein notariell versiegelter Vertrag für ein großes Bauprojekt wurde gestohlen.",
+          "briefing": "Ohne Vertrag droht ein Rechtsstreit zwischen Gilden und Adel.",
           "objectives": [
-            "Investigate the location of theft (who had access?).",
-            "Retrieve the contract or have a copy legally confirmed.",
-            "Identify the thief (without public embarrassment, if desired)."
+            "Diebstahlort untersuchen (wer hatte Zugang?).",
+            "Den Vertrag wiederbeschaffen oder eine Kopie legal bestätigen lassen.",
+            "Den Dieb identifizieren (ohne öffentliche Blamage, falls gewünscht)."
           ],
           "complications": [
-            "The contract contains a secret clause for financing the succession to the throne.",
-            "The thief does not want money, but extortion."
+            "Der Vertrag enthält eine geheime Klausel zur Thronfolgefinanzierung.",
+            "Der Dieb will nicht Geld, sondern Erpressung."
           ],
           "rewards": [
-            "Gold + Legal Contacts",
-            "A seal that opens doors"
+            "Gold + juristische Kontakte",
+            "Ein Siegel, das Türen öffnet"
           ]
         },
         "id": "zufallstabelle-bronze-auftraege-am-schwarzen-brett",
-        "titel": "Random table bronze contracts on the black board",
-        "description": "Table for bronze contracts on the blackboard of the Adventurer Guild. Each line of table contains the full order.",
+        "titel": "Zufallstabelle Bronze-Auftraege am schwarzen Brett",
+        "description": "Tabelle fuer Bronze-Auftraege am schwarzen Brett der Abenteurergilde. Jede Tabellenzeile enthaelt den vollstaendigen Auftrag.",
         "dice": 20,
         "parts": false
       },
       "Silber": {
         "1": {
           "id": "AG-004",
-          "titel": "The barn of screams",
+          "titel": "Die Scheune der Schreie",
           "tier": "Silver",
-          "hook": "A whole court is locked; from the barn you hear noise, but no one dares to enter.",
-          "briefing": "The animals inside are going crazy. The owner has disappeared.",
+          "hook": "Ein ganzer Hof ist verriegelt; aus der Scheune hört man Krachen, aber niemand traut sich hinein.",
+          "briefing": "Die Tiere im Inneren sind am Durchdrehen. Der Besitzer ist verschwunden.",
           "objectives": [
-            "Securing barn, saving animals, avoiding fire.",
-            "Finding the missing owner.",
-            "Connect to supply chains (feed distributors, stable masters)."
+            "Scheune sichern, Tiere retten, Brand vermeiden.",
+            "Den verschwundenen Besitzer finden.",
+            "Verbindung zu Lieferketten (Futterhändler, Stallmeister) herstellen."
           ],
           "complications": [
-            "An alchemical device in the hay soil emits irregular vapor.",
-            "The owner was in debt; underworld interests meddle with."
+            "Ein alchemistisches Gerät im Heuboden stößt unregelmäßig Dampf aus.",
+            "Der Besitzer war verschuldet; Unterweltinteressen mischen mit."
           ],
           "clues": [
-            "An inconspicuous gray dust in cracks - briefly visible under UV/fairy light.",
-            "A delivery note with a false seal."
+            "Ein unscheinbarer grauer Staub in Ritzen - unter UV/Feenlicht kurz sichtbar.",
+            "Ein Lieferschein mit falschem Siegel."
           ],
           "outcomes": {
-            "success": "Equipment/dust secured; trace to feed dealer.",
-            "partial": "Barn damaged; claim for compensation.",
-            "failure": "Fire; City Guard takes over and seals everything."
+            "success": "Gerät/Staub gesichert; Spur zu Futterhändler.",
+            "partial": "Scheune beschädigt; Entschädigungsforderung.",
+            "failure": "Brand; Stadtwache übernimmt und versiegelt alles."
           }
         },
         "2": {
           "id": "AG-005",
-          "titel": "Battlefield of the hooves",
+          "titel": "Schlachtfeld der Hufe",
           "tier": "Silver",
-          "hook": "At the market race day, horses go crazy, run into the crowd, trample stalls.",
-          "briefing": "The guild must protect the crowd and find out why tournament horses are affected.",
+          "hook": "Beim Markt-Renntag drehen Pferde durch, rennen in die Menge, zertrampeln Stände.",
+          "briefing": "Die Gilde muss die Menge schützen und herausfinden, warum ausgerechnet Turnierpferde betroffen sind.",
           "objectives": [
-            "Horses stop (nets, calming, barriers).",
-            "Inspect stables: saddle, water, hay, hoof oil.",
-            "Identify suspects in the crowd (saboteurs, dealers, guard)."
+            "Pferde stoppen (Netze, Beruhigung, Barrieren).",
+            "Stallungen untersuchen: Sattelzeug, Wasser, Heu, Huföl.",
+            "Verdächtige in der Menge identifizieren (Saboteure, Händler, Wache)."
           ],
           "complications": [
-            "The general uses the opportunity for more guard presence and curfews.",
-            "A competitor publicly accuses the craftsman candidate."
+            "Der General nutzt die Gelegenheit für mehr Wachenpräsenz und Ausgangssperren.",
+            "Ein Konkurrent beschuldigt öffentlich den Handwerker-Kandidaten."
           ],
           "clues": [
-            "Husband oil comes from a new batch; odor neutral but temperature dependent.",
-            "A stable boy was bribed to use 'just a little bit of oil'."
+            "Huföl stammt aus einer neuen Charge; Geruch neutral, aber temperaturabhängig.",
+            "Ein Stallbursche wurde bestochen, 'nur ein bisschen Öl' zu verwenden."
           ],
           "outcomes": {
-            "success": "Evidence of manipulated supply chain.",
-            "partial": "Nobles injured; political pressure increases.",
-            "failure": "Market collapses; mistrust of guild."
+            "success": "Beweis für manipulierte Lieferkette.",
+            "partial": "Adliger verletzt; politischer Druck steigt.",
+            "failure": "Markt kollabiert; Misstrauen gegen Gilde."
           }
         },
         "3": {
           "id": "AG-006",
-          "titel": "Fever in the fish pond",
+          "titel": "Fieber im Fischteich",
           "tier": "Silver",
-          "hook": "Fish die in the fish ponds on the outskirts of the city, and water birds attack people.",
-          "briefing": "The water guards fear pestilence; the temple calls for purification.",
+          "hook": "In den Fischteichen am Stadtrand sterben Fische, und Wasservögel greifen Menschen an.",
+          "briefing": "Die Wasserhüter fürchten Seuche; der Tempel ruft nach Reinigung.",
           "objectives": [
-            "Find water source upstream.",
-            "Take samples and deliver them to the magical university.",
-            "They drive wild birds without killing them."
+            "Wasserquelle upstream finden.",
+            "Proben nehmen und an die magische Universität liefern.",
+            "Wildvögel vertreiben, ohne sie zu töten."
           ],
           "complications": [
-            "A mill owner blocks access (fear of guilt).",
-            "The substance is invisible to humanoids, but causes hallucinations in monsters."
+            "Ein Mühlenbesitzer blockiert Zugang (hat Angst vor Schuld).",
+            "Die Substanz ist für Humanoide unsichtbar, aber verursacht Halluzinationen bei Monstern."
           ],
           "clues": [
-            "On the shoreline is an invisible film that reacts to salt.",
-            "An underground drain leads towards old workshop canals."
+            "An der Uferlinie klebt ein unsichtbarer Film, der auf Salz reagiert.",
+            "Ein unterirdischer Abfluss führt Richtung alte Werkstattkanäle."
           ],
           "outcomes": {
-            "success": "Track into sewers/old workshops.",
-            "partial": "University calls for quarantine; trade suffers.",
-            "failure": "Temple declares it a divine wrath; riots."
+            "success": "Spur in die Kanalisation/alte Werkstätten.",
+            "partial": "Universität fordert Quarantäne; Handel leidet.",
+            "failure": "Tempel erklärt es zum göttlichen Zorn; Unruhen."
           }
         },
         "4": {
           "id": "AG-009",
-          "titel": "Masters' examination",
+          "titel": "Prüfung der Meister",
           "tier": "Silver",
-          "hook": "The Craftsman Guild asks the guild for neutral observers for the selection metrics - after sabotage incidents.",
-          "briefing": "Officially, it's about fairness. Unofficially, some masters fear that the strays will hijack the process.",
+          "hook": "Die Handwerkergilde bittet die Gilde um neutrale Beobachter für die Auswahlmetriken - nach Sabotagevorfällen.",
+          "briefing": "Offiziell geht es um Fairness. Inoffiziell fürchten einige Meister, dass die Streuner den Prozess kapern.",
           "objectives": [
-            "Secure test stations (material, tools, orders).",
-            "Document irregularities without taking sides.",
-            "Catch a saboteur in the act."
+            "Prüfstationen sichern (Material, Werkzeuge, Aufträge).",
+            "Unregelmäßigkeiten dokumentieren, ohne Partei zu ergreifen.",
+            "Einen Saboteur auf frischer Tat ertappen."
           ],
           "complications": [
-            "The craftsman candidate is helpful and competent; rivals seem paranoid.",
-            "The general uses every scandal to put the city guard in the guild."
+            "Der Handwerker-Kandidat wirkt hilfsbereit und kompetent; Rivalen wirken paranoid.",
+            "Der General nutzt jeden Skandal, um Stadtwache in die Gilde zu setzen."
           ],
           "clues": [
-            "Sabotage method matches animal precipitation (same substance in lubricating oil/dust).",
-            "An exam room has tiny scratch marks in paw shape, but only as a marker for Dead Drop."
+            "Sabotage-Methode passt zu den Tier-Ausfällen (gleiche Substanz in Schmieröl/Staub).",
+            "Ein Prüfungsraum hat winzige Kratzspuren in Pfotenform, aber nur als Markierung für Dead Drop."
           ],
           "outcomes": {
-            "success": "Evidence of manipulation; political leverage against strays.",
-            "partial": "Evidence is not enough, but suspicion is growing.",
-            "failure": "Guild splits; ceremony becomes riskier."
+            "success": "Beweis für Manipulation; politischer Hebel gegen Streuner.",
+            "partial": "Beweise reichen nicht, aber Verdacht wächst.",
+            "failure": "Gilde spaltet sich; Zeremonie wird riskanter."
           }
         },
         "5": {
           "id": "AG-013",
-          "titel": "Scroll from the University",
+          "titel": "Schriftrolle aus der Universität",
           "tier": "Silver",
-          "hook": "The magical university needs escorts for an artifact transport convoy.",
-          "briefing": "A professor doesn’t want to say anything about the charge, but the route is delicate.",
+          "hook": "Die magische Universität braucht Eskorte für ein Artefakt-Transportkonvoi.",
+          "briefing": "Ein Professor will nichts über die Ladung sagen, aber die Route ist heikel.",
           "objectives": [
-            "Accompanying the convoy inconspicuously.",
-            "Prevent or fend off ambush.",
-            "Find out who betrayed the route."
+            "Konvoi unauffällig begleiten.",
+            "Hinterhalt verhindern oder abwehren.",
+            "Herausfinden, wer die Route verraten hat."
           ],
           "complications": [
-            "A student has secretly traveled (and triggers problems).",
-            "A magic interference impulse temporarily overrides protective spells."
+            "Ein Student ist heimlich mitgereist (und löst Probleme aus).",
+            "Ein magischer Störimpuls setzt Schutzzauber zeitweise außer Kraft."
           ],
           "rewards": [
-            "Access to library resources",
-            "A unique magic service (Identify/Remove Curse etc.)"
+            "Zugang zu Bibliotheksressourcen",
+            "Ein einmaliger magischer Dienst (Identify/Remove Curse etc.)"
           ]
         },
         "6": {
           "id": "AG-016",
-          "titel": "Border fire",
+          "titel": "Grenzbrand",
           "tier": "Silver",
-          "hook": "At the northern border, signal fires burn wrongly; a fort reports infiltration.",
-          "briefing": "The general wants to get a quick clarification before panic arises.",
+          "hook": "An der Nordgrenze brennen Signalfeuer falsch; ein Fort meldet Infiltration.",
+          "briefing": "Der General will schnelle Aufklärung, bevor Panik entsteht.",
           "objectives": [
-            "Travel to the Fort and check the situation.",
-            "Find saboteurs (traces, codes, insiders).",
-            "Repair/secure signal network."
+            "Zum Fort reisen und Lage prüfen.",
+            "Saboteure finden (Spuren, Codes, Insider).",
+            "Signalnetz reparieren/absichern."
           ],
           "complications": [
-            "The commander on the ground is loyal to the general, not the king.",
-            "The 'saboteurs' are refugees seeking protection."
+            "Der Kommandant vor Ort ist loyal zum General, nicht zum König.",
+            "Die 'Saboteure' sind Flüchtlinge, die Schutz suchen."
           ],
           "rewards": [
-            "Military equipment",
-            "A letter of recommendation (or hostility) from the general"
+            "Militärische Ausrüstung",
+            "Ein Empfehlungsschreiben (oder Feindschaft) des Generals"
           ]
         },
         "7": {
           "id": "AG-018",
-          "titel": "Shadows over the Theater",
+          "titel": "Schatten über dem Theater",
           "tier": "Silver",
-          "hook": "A theater director asks: Someone sabotages performances with illusion magic.",
-          "briefing": "The theater is politically important - there opinions are made.",
+          "hook": "Ein Theaterdirektor bittet: Jemand sabotiert Aufführungen mit Illusionsmagie.",
+          "briefing": "Das Theater ist politisch wichtig - dort werden Meinungen gemacht.",
           "objectives": [
-            "Debunk saboteur (backstage, rehearsals, audience space).",
-            "Save the performance without panic.",
-            "Exposing the motive: money, politics, revenge."
+            "Saboteur entlarven (Backstage, Proben, Publikumsraum).",
+            "Aufführung retten, ohne Panik.",
+            "Motiv aufdecken: Geld, Politik, Rache."
           ],
           "complications": [
-            "The saboteur is a celebrated artist with immunity by patron.",
-            "A real, dangerous illusion derailed (panic stamp)."
+            "Der Saboteur ist ein gefeierter Künstler mit Immunität durch Patron.",
+            "Eine echte, gefährliche Illusion entgleist (Panikstempel).\"],"
           ],
           "rewards": [
-            "Influence in the cultural scene",
-            "Information on rumor campaigns (Bard network)"
+            "Einfluss in der Kulturszene",
+            "Hinweise auf Gerüchtekampagnen (Barden-Netzwerk)"
           ]
         },
         "8": {
           "id": "AG-023",
-          "titel": "Smoke over the doors",
+          "titel": "Rauch ueber den Gaerten",
           "tier": "Silver",
-          "aushang": "Wanted: discreet, capable adventurers for the Botanical Garden. Bees, peacocks and ornamentals are out of the way, and from a garage haze rises at night. No public panic, good pay.",
-          "auftraggeber": "Administrator of the Botanical Garden, on behalf of the Foerderkreis",
-          "briefing": "A silver order for people with a steady hand: visitors must be protected, the garage examined and the cause of the haze determined without bringing the powerful donors against the guild.",
+          "aushang": "Gesucht: diskrete, faehige Abenteurer fuer den Botanischen Garten. Bienen, Pfauen und Ziertiere sind ausser Rand und Band, und aus einem Gewaechshaus steigt nachts violetter Dunst auf. Keine oeffentliche Panik, gute Bezahlung.",
+          "auftraggeber": "Verwalterin des Botanischen Gartens, im Namen des Foerderkreises",
+          "briefing": "Ein Silberauftrag fuer Personen mit ruhiger Hand: Besucher muessen geschuetzt, das Gewaechshaus untersucht und die Ursache des Dunsts festgestellt werden, ohne die maechtigen Spender gegen die Gilde aufzubringen.",
           "objectives": [
-            "Secure or evacuate visitors and staff.",
-            "Weakness, watering and duenger testing.",
-            "Secure a haze sample for examination."
+            "Besucher und Personal sichern oder evakuieren.",
+            "Gewaechshaus, Bewaesserung und Duenger pruefen.",
+            "Eine Dunstprobe fuer Untersuchung sichern."
           ],
           "complications": [
-            "The garden management conceals illegal acceleration attempts with plants.",
-            "A beekeeper uses the situation for accusations against rivals."
+            "Die Gartenleitung verschweigt illegale Beschleunigungsversuche mit Pflanzen.",
+            "Ein Bienenzuechter nutzt die Lage fuer Anschuldigungen gegen Rivalen."
           ],
           "clues": [
-            "The reaction is increased under heat and high humidity.",
-            "A hidden pipe system leads to an old herb clove."
+            "Die Reaktion verstaerkt sich bei Waerme und hoher Feuchtigkeit.",
+            "Ein verborgenes Rohrsystem fuehrt zu einer alten Kraeuterkueche."
           ],
           "rewards": [
-            "80 GP",
-            "Rare herbs or seeds worth 25 GP",
-            "A favour of the botanical Foerderkreis"
+            "80 GM",
+            "Seltene Kraeuter oder Saaten im Wert von 25 GM",
+            "Ein Gefallen des botanischen Foerderkreises"
           ],
           "outcomes": {
-            "success": "The herb clove is unmasked as a distribution point.",
-            "partial": "The garden is closed, but those responsible escape for the time being.",
-            "failure": "The evidence is destroyed and the garden is politically sealed."
+            "success": "Die Kraeuterkueche wird als Verteilerstelle entlarvt.",
+            "partial": "Der Garten wird geschlossen, aber die Verantwortlichen entgehen vorerst.",
+            "failure": "Die Beweise werden vernichtet und der Garten wird politisch versiegelt."
           }
         },
         "9": {
           "id": "AG-024",
-          "titel": "The Bell in the Shaft",
+          "titel": "Die Glocke im Schacht",
           "tier": "Silver",
-          "aushang": "Mining order: bats, pit ponies and goats go off when the alarm bell strikes. Resilient people are sought to secure the foerder stollen and clear up in the shaft. Danger allowance included.",
-          "auftraggeber": "Quarry and Ore Community on the Nordgrat",
-          "briefing": "The clients do not want to shut down the company until there is clarity. Adventurers are supposed to protect animals and workers, check sound sources and document possible sabotage.",
+          "aushang": "Bergwerksauftrag: Fledermaeuse, Grubenponys und Lastziegen drehen beim Schlagen der Alarmglocke durch. Gesucht werden belastbare Leute zur Sicherung der Foerderstollen und Aufklaerung im Schacht. Gefahrenzulage inklusive.",
+          "auftraggeber": "Steinbruch- und Erzgemeinschaft am Nordgrat",
+          "briefing": "Die Auftraggeber wollen den Betrieb nicht stilllegen, bevor Klarheit herrscht. Abenteurer sollen Tiere und Arbeiter schuetzen, Klangquellen pruefen und moegliche Sabotage dokumentieren.",
           "objectives": [
-            "Ensure stables and foerder roads.",
-            "Bell, cable pulls and ore dust deposits.",
-            "Soothe animals or remove them from the critical tunnel section."
+            "Stallungen und Foerderwege sichern.",
+            "Glocke, Seilzuege und Erzstaubablagerungen untersuchen.",
+            "Tiere beruhigen oder aus dem kritischen Stollenabschnitt bringen."
           ],
           "complications": [
-            "A foremen is falsifying security reports.",
-            "A secondary shaft is partially enclosed."
+            "Ein Vorarbeiter faelscht Sicherheitsberichte.",
+            "Ein Nebenschacht ist teilweise eingestuerzt."
           ],
           "clues": [
-            "On the bell-joch sits a reactive back stand.",
-            "The most violent reactions occur only in a certain side stroll."
+            "Auf dem Glockenjoch sitzt ein reaktiver Rueckstand.",
+            "Die heftigsten Reaktionen treten nur in einem bestimmten Seitenstollen auf."
           ],
           "rewards": [
-            "90 GP",
-            "Mining allowance in ore or raw metal valued at 20 GP",
-            "Preferential right of transport or accommodation on the Nordgrat"
+            "90 GM",
+            "Bergwerkszulage in Erz oder Rohmetall im Wert von 20 GM",
+            "Vorzugsrecht auf Transport oder Unterkunft am Nordgrat"
           ],
           "outcomes": {
-            "success": "The resonance source is detected and a deeper sabotage trace is secured.",
-            "partial": "Operation is continuing, but the problem has only been contained.",
-            "failure": "A new collapse destroys traces and costs trust."
+            "success": "Die Resonanzquelle wird entdeckt und eine tiefere Sabotagespur gesichert.",
+            "partial": "Der Betrieb laeuft weiter, doch das Problem ist nur eingedaemmt.",
+            "failure": "Ein neuer Einsturz zerstoert Spuren und kostet Vertrauen."
           }
         },
         "10": {
           "id": "AG-025",
-          "titel": "The Weir on the Black Bach",
+          "titel": "Das Wehr am schwarzen Bach",
           "tier": "Silver",
-          "aushang": "Eels, otters and waterbirds behave aggressively, locks jamming and flooding threaten to flood.",
-          "auftraggeber": "West German water clay",
-          "briefing": "This is a task for the board, because speed counts: The weir must be secured, but at the same time water samples and possible feed lines should be documented.",
+          "aushang": "Soforthilfe am Stadtwehr gesucht. Aale, Otter und Wasservoegel verhalten sich aggressiv, die Schleusen klemmen, und Ueberschwemmung droht. Wer Ursache und Mechanik sichert, erhaelt guten Lohn.",
+          "auftraggeber": "Wasserhueter des Westwehrs",
+          "briefing": "Dies ist ein Auftrag fuer das Brett, weil Schnelligkeit zaehlt: Das Wehr muss gesichert werden, aber zugleich sollen Wasserproben und moegliche Zuleitungen dokumentiert werden.",
           "objectives": [
-            "operate locks or stabilize them as necessary.",
-            "Then, the water is turned up and down.",
-            "Compare factory cans and metal contacts."
+            "Schleusen bedienen oder notduerftig stabilisieren.",
+            "Wasserlaeufe ober- und unterhalb des Wehrs pruefen.",
+            "Werkkanaele und Metallkontakte vergleichen."
           ],
           "complications": [
-            "Mueller and Faerber block each other's trains.",
-            "A city council hastily calls for the opening of all locks."
+            "Mueller und Faerber blockieren einander die Zugaenge.",
+            "Ein Stadtrat fordert vorschnell das Oeffnen aller Schleusen."
           ],
           "clues": [
-            "The purple film sits especially where still water touches metal.",
-            "A side channel leads into old workshop wolves."
+            "Der violette Film sitzt besonders dort, wo stilles Wasser Metall beruehrt.",
+            "Ein Seitenkanal fuehrt in alte Werkstattgewoelbe."
           ],
           "rewards": [
-            "85 GP",
-            "Free passage for later travel",
-            "Letter of thanks from the water-creamers"
+            "85 GM",
+            "Freie Faehr- und Wehrpassage fuer spaetere Reisen",
+            "Dankesschreiben der Wasserhueter"
           ],
           "outcomes": {
-            "success": "The workshop wolves are discovered as an important trace.",
-            "partial": "The weir is holding, but the ills and trade are suffering.",
-            "failure": "A quarter is flooded and the evidence sinks into chaos."
+            "success": "Die Werkstattgewoelbe werden als wichtige Spur entdeckt.",
+            "partial": "Das Wehr haelt, doch Muehlen und Handel leiden.",
+            "failure": "Ein Viertel wird ueberschwemmt und die Beweislage versinkt im Chaos."
           }
         },
         "11": {
           "id": "AG-026",
-          "titel": "False feed, false oath",
+          "titel": "Falsches Futter, falscher Eid",
           "tier": "Silver",
-          "aushang": "Discreet assistance in the military depot is sought, unreliable dogs, barn falcons and messenger pigeons are being sought, neutral adventurers who undertake procurement and food testing are expected to remain silent.",
-          "auftraggeber": "Quartermaster Office, unofficially over a warehouse manager",
-          "briefing": "A classic silver order for blackboards with a political note: The depository should remain functional, but someone must check the deliveries and prove possible bribery.",
+          "aushang": "Diskrete Hilfe im Militaerdepot gesucht. Meldehunde, Stallfalken und Botentauben verhalten sich unzuverlaessig. Gesucht werden neutrale Abenteurer, die Beschaffung und Futterpruefung uebernehmen. Schweigepflicht erwartet.",
+          "auftraggeber": "Quartiermeisteramt, inoffiziell ueber einen Lagerverwalter",
+          "briefing": "Ein klassischer Silberauftrag fuers schwarze Brett mit politischer Note: Das Depot soll funktionstuechtig bleiben, aber jemand muss die Lieferungen pruefen und moegliche Bestechung nachweisen.",
           "objectives": [
-            "Test feed stores, water and care oils.",
-            "Secure at least one affected batch.",
-            "Track delivery route and procurement chain."
+            "Futterlager, Wasser und Pflegeoele pruefen.",
+            "Mindestens eine betroffene Charge sichern.",
+            "Lieferweg und Beschaffungskette nachverfolgen."
           ],
           "complications": [
-            "An officer tries to make incriminating evidence disappear.",
-            "Any delay is considered an attack on operational readiness."
+            "Ein Offizier versucht belastende Beweise verschwinden zu lassen.",
+            "Jede Verzoegerung wird als Angriff auf die Einsatzbereitschaft gewertet."
           ],
           "clues": [
-            "Only one new emergency charge is affected.",
-            "Several forms carry the same Faelscherhand."
+            "Nur eine neue Notfallcharge ist betroffen.",
+            "Mehrere Formulare tragen dieselbe Faelscherhand."
           ],
           "rewards": [
-            "95 GP",
-            "Militarizations and arrows or bolts for a group",
-            "A military permit for restricted zones"
+            "95 GM",
+            "Militaerrationen und Pfeile oder Bolzen fuer eine Gruppe",
+            "Ein militaerischer Passierschein fuer eingeschraenkte Zonen"
           ],
           "outcomes": {
-            "success": "Corruption in procurement is proven.",
-            "partial": "The animals are saved, but the office deports guilt.",
-            "failure": "Messenger routes collapse and the depot is closed."
+            "success": "Korruption in der Beschaffung wird belegbar.",
+            "partial": "Die Tiere werden gerettet, doch das Amt schiebt Schuld ab.",
+            "failure": "Botenrouten brechen zusammen und das Depot schottet sich ab."
           }
         },
         "12": {
           "id": "AG-027",
-          "titel": "The Menagerie of the Collector",
+          "titel": "Die Menagerie des Sammlers",
           "tier": "Silver",
-          "aushang": "Discreet use in a collector's home, exotic animals became aggressive during pre-flight, prudent people with experience in beast management are sought, and silence is rewarded.",
-          "auftraggeber": "Administrator of the House of Veler, on behalf of the collector",
-          "briefing": "The order is incredibly fine for a black board, but clear: secure the property, enclose animals and find out whether chest care, food or a guest is responsible.",
+          "aushang": "Diskreter Einsatz im Anwesen eines Sammlers gesucht. Exotische Tiere wurden waehrend einer Vorfuehrung aggressiv. Gesucht werden besonnene Leute mit Erfahrung im Umgang mit Bestien. Schweigen wird zusaetzlich belohnt.",
+          "auftraggeber": "Verwalter des Hauses Veler, im Namen des Sammlers",
+          "briefing": "Der Auftrag ist fuer ein schwarzes Brett ungewoehnlich fein, aber eindeutig: Das Anwesen sichern, Tiere einhegen und herausfinden, ob Kaefigpflege, Futter oder ein Gast verantwortlich ist.",
           "objectives": [
-            "Contain or divert animals that have escaped.",
-            "Inspect the feed chamber, kaefigschloesser and nursing ointments.",
-            "Involuntarily interrogate staff and guests."
+            "Ausgebrochene Tiere eindämmen oder umlenken.",
+            "Futterkammer, Kaefigschloesser und Pflegesalben untersuchen.",
+            "Personal und Gaeste unauffaellig befragen."
           ],
           "complications": [
-            "The collector wants to cover up every scandal.",
-            "A guest in the chaos wants to steal a rare animal."
+            "Der Sammler will jeden Skandal vertuschen.",
+            "Ein Gast moechte im Chaos ein seltenes Tier stehlen."
           ],
           "clues": [
-            "Several kaefigschloesser wear reactive oil.",
-            "A new perfume seems to irritate the animals additionally."
+            "Mehrere Kaefigschloesser tragen reaktives Oel.",
+            "Ein neues Parfum scheint die Tiere zusaetzlich zu reizen."
           ],
           "rewards": [
-            "100 GP",
-            "A valuable but uncritical curiosity from the collection",
-            "Invitation or Nameingang in better circles"
+            "100 GM",
+            "Eine wertvolle, aber unkritische Kuriositaet aus der Sammlung",
+            "Einladung oder Nameingang in besseren Kreisen"
           ],
           "outcomes": {
-            "success": "Care oil and perfume provide a resilient connection route.",
-            "partial": "The property remains quiet, but the client expresses silence.",
-            "failure": "An animal escapes to the city and shifts all attention."
+            "success": "Pflegeoel und Parfum liefern eine belastbare Verbindungsroute.",
+            "partial": "Das Anwesen bleibt ruhig, doch der Auftraggeber drueckt auf Schweigen.",
+            "failure": "Ein Tier entkommt in die Stadt und verschiebt alle Aufmerksamkeit."
           }
         },
         "13": {
           "id": "AG-042",
-          "titel": "The Cold Archive",
+          "titel": "Das kalte Archiv",
           "tier": "Silver",
-          "aushang": "Wanted: reliable adventurers for the city archives; several important files have iced, resorted or disappeared overnight; the archive needs discreet help before advice and guilds find out.",
-          "auftraggeber": "Archivist Tessa Mare",
-          "briefing": "An investigative silver order, which is to secure the archive, find missing files and check whether it is magic, theft or sabotage by an insider.",
+          "aushang": "Gesucht: verlaessliche Abenteurer fuer das Stadtarchiv. Mehrere wichtige Akten sind ueber Nacht vereist, umsortiert oder verschwunden. Das Archiv braucht diskrete Hilfe, bevor Rat und Gilden davon erfahren.",
+          "auftraggeber": "Archivar Tessa Mare",
+          "briefing": "Ein Silberauftrag mit Ermittlungscharakter. Die Gruppe soll das Archiv sichern, fehlende Akten finden und pruefen, ob es sich um Magie, Diebstahl oder Sabotage durch einen Insider handelt.",
           "objectives": [
-            "Secure the affected archive room.",
-            "Identify missing or manipulated files.",
-            "Finding the burglary or magic path."
+            "Die betroffenen Archivraeume sichern.",
+            "Fehlende oder manipulierte Akten identifizieren.",
+            "Den Einbruchs- oder Magiepfad finden."
           ],
           "complications": [
-            "An archivist has covered up mistakes himself and provides false information.",
-            "A frost magic has made protective seals partly unreadable."
+            "Ein Archivar hat selbst Fehler vertuscht und liefert falsche Angaben.",
+            "Ein Frostzauber hat Schutzsiegel teilweise unlesbar gemacht."
           ],
           "clues": [
-            "Only certain rows of cabinets are affected, and all contain construction or delivery contracts.",
-            "On a basement window, residues of alchemical maturation stick."
+            "Nur bestimmte Schrankreihen sind betroffen, und alle enthalten Bau- oder Liefervertraege.",
+            "An einem Kellerfenster kleben Reste alchemischen Reifs."
           ],
           "rewards": [
-            "82 GP",
-            "Archive access for later research",
-            "A certified copy of a rare plan or registry"
+            "82 GM",
+            "Archivzugang fuer spaetere Recherchen",
+            "Eine beglaubigte Kopie eines seltenen Plans oder Registers"
           ],
           "outcomes": {
-            "success": "The files are secured and a theft pattern becomes visible.",
-            "partial": "The damage is limited, but an important file remains.",
-            "failure": "The archive is sealed and the political situation is deteriorating."
+            "success": "Die Akten werden gesichert und ein Diebstahlmuster wird sichtbar.",
+            "partial": "Der Schaden wird begrenzt, aber eine wichtige Akte bleibt weg.",
+            "failure": "Das Archiv wird versiegelt und die politische Lage verhaertet sich."
           }
         },
         "14": {
           "id": "AG-043",
-          "titel": "The Caravan of Silent Hooves",
+          "titel": "Die Karawane der stillen Hufe",
           "tier": "Silver",
-          "aushang": "Wanted: experienced companion for a caravan whose draft animals hardly make sounds since two nights, but then suddenly panic. Goods and animals are valuable; discreet examination is desirable.",
-          "auftraggeber": "Master of Caravan Jara Venn",
-          "briefing": "A silver order between escort and investigation, the group is supposed to take the caravan safely to the nearest transhipment point, find out the cause of the strange animal behavior and decide whether a competitor or a batch of deliveries is behind it.",
+          "aushang": "Gesucht: erfahrene Begleitung fuer eine Karawane, deren Zugtiere seit zwei Naechten kaum noch Laute von sich geben, dann aber ploetzlich panisch ausschlagen. Ware und Tiere sind wertvoll; diskrete Untersuchung erwuenscht.",
+          "auftraggeber": "Karawanenmeisterin Jara Venn",
+          "briefing": "Ein Silberauftrag zwischen Eskorte und Ermittlung. Die Gruppe soll die Karawane sicher bis zum naechsten Umschlagplatz bringen, die Ursache des merkwuerdigen Tierverhaltens finden und klaeren, ob ein Konkurrent oder eine Liefercharge dahintersteckt.",
           "objectives": [
-            "Caravan, drivers and train animals on the risked route.",
-            "feed, hoof care, dishes and water fibers.",
-            "Identify the last transshipment point or a saboteur."
+            "Karawane, Treiber und Zugtiere auf der gefaehrdeten Strecke sichern.",
+            "Futter, Hufpflege, Geschirr und Wasserfaesser untersuchen.",
+            "Den letzten Umschlagplatz oder einen Saboteur identifizieren."
           ],
           "complications": [
-            "A part of the caravan guard secretly works for a rival knight.",
-            "The animals react to certain whistles and metal clays with delayed panic."
+            "Ein Teil der Karawanenwache arbeitet heimlich fuer einen rivalisierenden Haendler.",
+            "Die Tiere reagieren auf bestimmte Pfeifsignale und Metallklirren mit verzogerter Panik."
           ],
           "clues": [
-            "Several husks have an odorless, reactive oil.",
-            "The quietest animals were all trodden at the same well."
+            "An mehreren Hufriemen sitzt ein geruchloses, reaktives Oel.",
+            "Die stillsten Tiere wurden alle am selben Brunnen getraenkt."
           ],
           "rewards": [
-            "98 GP",
-            "Transportation place for a later journey",
-            "Trade contact with caravans and transhipment areas"
+            "98 GM",
+            "Transportplatz fuer eine spaetere Reise",
+            "Handelskontakt zu Karawanen und Umschlagplaetzen"
           ],
           "outcomes": {
-            "success": "The caravan reaches its destination and a transhipment point is digestible as a distribution point.",
-            "partial": "The goods arrive, but an animal is lost and the saboteur escapes.",
-            "failure": "The caravan disperses on the road, and several traces disappear with the cargo."
+            "success": "Die Karawane erreicht ihr Ziel und ein Umschlagplatz wird als Verteilerpunkt belastbar verdaechtig.",
+            "partial": "Die Ware kommt an, aber ein Tier geht verloren und der Saboteur entkommt.",
+            "failure": "Die Karawane zerstreut sich auf der Strasse, und mehrere Spuren verschwinden mit der Ladung."
           }
         },
         "15": {
           "id": "AG-044",
-          "titel": "The red bricks",
+          "titel": "Die roten Ziegel",
           "tier": "Silver",
-          "aushang": "Special order for the bauhuette: a new shipment of red bricks bursts in heat, grows camphouse owners and makes workers sick. Cause unknown. Resilient people are sought for investigation.",
+          "aushang": "Sonderauftrag fuer die Bauhuette: Eine neue Lieferung roter Ziegel zerplatzt bei Hitze, verraeuchert Lagerhaeuser und macht Arbeiter krank. Ursache unbekannt. Gesucht werden belastbare Leute zur Untersuchung.",
           "auftraggeber": "Bauhuette der Stadt",
-          "briefing": "A silver order with a material and sabotage focus, the group is tasked with examining warehouses, kilns and delivery routes, preventing further shales and determining whether the bricks have been intentionally manipulated.",
+          "briefing": "Ein Silberauftrag mit Material- und Sabotagefokus. Die Gruppe soll Lager, Brennofen und Lieferwege untersuchen, weitere Schaeden verhindern und feststellen, ob die Ziegel absichtlich manipuliert wurden.",
           "objectives": [
-            "Securing the bearing and furnace area.",
-            "Compare delivered bricks with old batches.",
-            "Check the delivery route, brands and burning logs."
+            "Lager und Ofenbereich absichern.",
+            "Gelieferte Ziegel mit alten Chargen vergleichen.",
+            "Lieferweg, Brandzeichen und Brennprotokolle pruefen."
           ],
           "complications": [
-            "A construction project for an influential client is waiting for exactly these stones.",
-            "The master of the oven tries to disguise his own negligence as sabotage."
+            "Ein Bauprojekt fuer einen einflussreichen Auftraggeber wartet auf genau diese Steine.",
+            "Der Ofenmeister versucht, eigene Nachlaessigkeit als Sabotage zu tarnen."
           ],
           "clues": [
-            "Only the youngest batches show a violet dark core.",
-            "Several carts were transhipped at the same intermediate station."
+            "Nur die juengsten Chargen zeigen einen violett dunklen Kern.",
+            "Mehrere Karren wurden an derselben Zwischenstation umgeladen."
           ],
           "rewards": [
-            "86 GP",
-            "Building contacts and storage aid",
-            "Building materials or craftsman assistance worth 20 GP"
+            "86 GM",
+            "Baukontakte und Lagerraumhilfe",
+            "Baumaterial oder Handwerkerunterstuetzung im Wert von 20 GM"
           ],
           "outcomes": {
-            "success": "The rotten batches are recognized and the intermediate station is digested.",
-            "partial": "Further disruptions are prevented, but the supply chain remains lukewarm.",
-            "failure": "A warehouse fire or collapse makes the situation worse."
+            "success": "Die faulen Chargen werden erkannt und die Zwischenstation wird verdaechtig.",
+            "partial": "Weitere Schaeden werden verhindert, aber die Lieferkette bleibt lueckenhaft.",
+            "failure": "Ein Lagerhausbrand oder Einsturz verschlimmert die Lage."
           }
         },
         "16": {
           "id": "AG-045",
-          "titel": "In the shadow of the arena",
+          "titel": "Im Schatten der Arena",
           "tier": "Silver",
-          "aushang": "A neutral group is sought to ensure that the preparation and investigation of possible sabotage before the start of the game.",
-          "auftraggeber": "Arena manager Selka Dorn",
-          "briefing": "A silver order with public risk: the arena must not sink into chaos. The contractors should secure back rooms, find saboteurs and save the games or cancel them.",
+          "aushang": "Vor den naechsten Arenaspielen verschwinden Ausruestung, Siegespreise und Startlisten. Gesucht wird eine neutrale Gruppe zur Sicherung der Vorbereitung und Untersuchung moeglicher Sabotage vor Spielbeginn.",
+          "auftraggeber": "Arena-Verwalterin Selka Dorn",
+          "briefing": "Ein Silberauftrag mit oeffentlichem Risiko: Die Arena darf nicht im Chaos versinken. Die Auftragnehmer sollen Hinterraeume sichern, Saboteure finden und die Spiele retten oder gezielt absagen.",
           "objectives": [
-            "Secure the back room, the chambers and price warehouse.",
-            "Missing points and manipulated lists.",
-            "Identify possible saboteurs among staff, bettorship or fighters."
+            "Hinterraeume, Ruestkammern und Preislager absichern.",
+            "Fehlende Gegenstaende und manipulierte Listen aufspueren.",
+            "Moegliche Saboteure unter Personal, Wettmachern oder Kaempfern identifizieren."
           ],
           "complications": [
-            "Bettors are betting on a scandal and sting the investigation.",
-            "A famous gladiator protects a proven weapon master."
+            "Wettmacher setzen auf einen Skandal und stoeren die Ermittlungen.",
+            "Ein beruehmter Gladiator schuetzt einen verdaechtigen Waffenmeister."
           ],
           "clues": [
-            "Several start lists were modified with almost identical handwriting.",
-            "A winning blade appears in the pawn register of a nearby house."
+            "Mehrere Startlisten wurden mit fast identischer Handschrift geaendert.",
+            "Eine Siegerklinge taucht im Pfandregister eines nahegelegenen Hauses auf."
           ],
           "rewards": [
-            "92 GP",
-            "Free Entry and Contacts to the Arena",
-            "Betting vouchers or stadium stamps worth 15 GP"
+            "92 GM",
+            "Freier Eintritt und Kontakte in die Arena",
+            "Wettgutscheine oder Stadionmarken im Wert von 15 GM"
           ],
           "outcomes": {
-            "success": "The games remain controllable and a sabotage path is revealed.",
-            "partial": "The arena remains open, but a public incident damages the guild's reputation.",
-            "failure": "The games end in scandal and the track is bought up by betting makers."
+            "success": "Die Spiele bleiben kontrollierbar und ein Sabotagepfad wird offengelegt.",
+            "partial": "Die Arena bleibt offen, aber ein oeffentlicher Zwischenfall beschaedigt den Ruf der Gilde.",
+            "failure": "Die Spiele enden im Skandal und die Spur wird von Wettmachern aufgekauft."
           }
         },
         "id": "zufallstabelle-silber-auftraege-am-schwarzen-brett",
-        "titel": "Random Table Silver Contracts on the Black Board",
-        "description": "Table for silver contracts on the blackboard of the Adventurer Guild. Each line of table contains the full order.",
+        "titel": "Zufallstabelle Silber-Auftraege am schwarzen Brett",
+        "description": "Tabelle fuer Silber-Auftraege am schwarzen Brett der Abenteurergilde. Jede Tabellenzeile enthaelt den vollstaendigen Auftrag.",
         "dice": 16,
         "parts": false
       },
       "Gold": {
         "1": {
           "id": "AG-007",
-          "titel": "The smell that no one smells",
+          "titel": "Der Duft, den keiner riecht",
           "tier": "Gold",
-          "hook": "Several quarters report aggressive animals at the same time, as if a wave is passing through the city.",
-          "briefing": "The guild is given special powers to quickly find the cause before the general has the city sealed off.",
+          "hook": "Mehrere Viertel melden aggressive Tiere gleichzeitig, als ob eine Welle durch die Stadt zieht.",
+          "briefing": "Die Gilde erhält Sondervollmacht, die Ursache schnell zu finden, bevor der General die Stadt abriegeln lässt.",
           "objectives": [
-            "Triangulate hotspots (times, wind, noise, water lines).",
-            "Identify a 'trigger' that activates the substance (bells, forging hammers, fireworks).",
-            "Localize and stop source without mass panic."
+            "Hotspots triangulieren (Zeitpunkte, Wind, Geräusche, Wasserleitungen).",
+            "Einen 'Trigger' identifizieren, der die Substanz aktiviert (Glocken, Schmiedehämmer, Feuerwerk).",
+            "Quelle lokalisieren und stoppen, ohne Massenpanik."
           ],
           "complications": [
-            "Strays spread deliberately false hotspots to bind SC.",
-            "The puppeteer offers 'help' - against favors."
+            "Streuner verbreiten gezielt falsche Hotspots, um SC zu binden.",
+            "Der Puppenspieler bietet 'Hilfe' an - gegen Gefallen."
           ],
           "clues": [
-            "The waves correlate with a van that travels routes in the morning.",
-            "An inconspicuous powder is distributed when paving the streets."
+            "Die Wellen korrelieren mit einem Lieferwagen, der morgens Routen fährt.",
+            "Ein unscheinbares Pulver wird beim Pflastern der Straßen verteilt."
           ],
           "outcomes": {
-            "success": "Source/distributor identified; access to main plot possible.",
-            "partial": "Source known, but perpetrator escapes.",
-            "failure": "Curfew; Guild under suspicion."
+            "success": "Quelle/Verteiler identifiziert; Zugriff auf Hauptplot möglich.",
+            "partial": "Quelle bekannt, aber Täter entkommt.",
+            "failure": "Ausgangssperre; Gilde unter Verdacht."
           }
         },
         "2": {
           "id": "AG-008",
-          "titel": "The Invisible Pranke",
+          "titel": "Die unsichtbare Pranke",
           "tier": "Gold",
-          "hook": "A monster (e.g. Manticore, Basilisk, Owlbear) becomes unusually aggressive near the city and draws other animals with him.",
-          "briefing": "The guard wants to hunt it, and the guild has to find out if it is being 'hunted' or something is doing it.",
+          "hook": "Ein Monster (z.B. Manticore, Basilisk, Owlbear) wird in der Nähe der Stadt ungewöhnlich aggressiv und zieht andere Tiere mit.",
+          "briefing": "Die Wache will es jagen. Die Gilde soll herausfinden, ob es 'gejagt' wird oder etwas es treibt.",
           "objectives": [
-            "Monsters do not kill, but expel/catch to investigate cause.",
-            "Collect traces of substance on claws/fur.",
-            "Find connection between Monsterroute and city hotspots."
+            "Monster nicht töten, sondern vertreiben/fangen, um Ursache zu untersuchen.",
+            "Spuren von Substanz an Krallen/Fell sammeln.",
+            "Verbindung zwischen Monsterroute und Stadt-Hotspots finden."
           ],
           "complications": [
-            "Monsters react to magic especially strongly; spells can escalate it.",
-            "The King's bodyguard urges rapid execution."
+            "Monster reagiert auf Magie besonders stark; Zauber können es eskalieren.",
+            "Leibgardist des Königs drängt auf schnelle Exekution."
           ],
           "clues": [
-            "The fur is covered by the same invisible film as on the ponds.",
-            "The monster avoids certain stones/metals (indication of antidotes)."
+            "Am Fell klebt derselbe unsichtbare Film wie an den Teichen.",
+            "Das Monster meidet bestimmte Steine/Metalle (Hinweis auf Gegenmittel)."
           ],
           "outcomes": {
-            "success": "Antidote/shield material discovered.",
-            "partial": "Monster escapes injured; becomes even more dangerous.",
-            "failure": "Monster killed; most important sample lost."
+            "success": "Antidot-/Abschirmmaterial entdeckt.",
+            "partial": "Monster entkommt verletzt; wird noch gefährlicher.",
+            "failure": "Monster getötet; wichtigste Probe verloren."
           }
         },
         "3": {
           "id": "AG-028",
-          "titel": "The Song of the Quiet City",
+          "titel": "Das Lied der stillen Stadt",
           "tier": "Gold",
-          "aushang": "Special order: several quarters report aggressive animals at the bell and clock beats on the same night. The guild is looking for experienced teams to quietly enlighten a possible city-wide release system. High pay.",
-          "auftraggeber": "The Adventurer Guild itself, with special power of attorney",
-          "briefing": "This is a real black board gold order: several clues must be checked in parallel, sound sources compared and a possible release system localized before the city tips into a state of emergency.",
+          "aushang": "Sonderauftrag. Mehrere Viertel melden in derselben Nacht aggressive Tiere im Takt bestimmter Glocken und Spieluhren. Die Gilde sucht erfahrene Teams zur stillen Aufklaerung eines moeglichen stadtweiten Ausloesersystems. Hohe Bezahlung.",
+          "auftraggeber": "Die Abenteurergilde selbst, mit Sondervollmacht",
+          "briefing": "Dies ist ein echter Schwarzes-Brett-Goldauftrag: Mehrere Hinweise muessen parallel geprueft, Klangquellen verglichen und ein moegliches Ausloesesystem lokalisiert werden, bevor die Stadt in den Ausnahmezustand kippt.",
           "objectives": [
-            "Matching time points, sound sources and hotspots.",
-            "Identify the triggering melody or frequency.",
-            "Shut down the transmitting system without creating mass panic."
+            "Zeitpunkte, Klangquellen und Hotspots abgleichen.",
+            "Die ausloesende Melodie oder Frequenz identifizieren.",
+            "Das Sendesystem stilllegen, ohne Massenpanik zu erzeugen."
           ],
           "complications": [
-            "False melodies are deliberately circulated.",
-            "Influential citizens refuse access to their doors or halls."
+            "Falsche Melodien werden absichtlich in Umlauf gebracht.",
+            "Einflussreiche Buerger verweigern Zugang zu ihren Tuermen oder Hallen."
           ],
           "clues": [
-            "The same four-note sequence appears in several quarters.",
-            "Several sound bodies come from the same foundry."
+            "Dieselbe Vier-Noten-Folge taucht in mehreren Vierteln auf.",
+            "Mehrere Klangkoerper stammen aus derselben Giesserei."
           ],
           "rewards": [
-            "220 GP",
-            "Special priority for future guild contracts",
-            "A favour of the quartermaster of the guild"
+            "220 GM",
+            "Sondervorrang bei kuenftigen Gildenauftraegen",
+            "Ein Gefallen des Quartiermeisters der Gilde"
           ],
           "outcomes": {
-            "success": "The acoustic release system is located and decommissioned.",
-            "partial": "The melody is known, but the mobile transmitter escapes.",
-            "failure": "A curfew comes into effect and others benefit from it."
+            "success": "Das akustische Ausloesersystem wird lokalisiert und stillgelegt.",
+            "partial": "Die Melodie ist bekannt, aber der mobile Sender entkommt.",
+            "failure": "Eine Ausgangssperre tritt in Kraft und andere ziehen Nutzen daraus."
           }
         },
         "4": {
           "id": "AG-029",
-          "titel": "Hunting for the distributor",
+          "titel": "Jagd auf den Verteiler",
           "tier": "Gold",
-          "aushang": "Special search: a courier is sought with delivery lists for oil, dust, feed batches and road materials. Target person caught alive is preferred. High reward and confidentiality guaranteed.",
-          "auftraggeber": "Adventurer Guild in agreement with confidential bodies",
-          "briefing": "A gold order for the board: The courier must be identified, tracked and captured as much as possible alive before other factions silence him.",
+          "aushang": "Sonderfahndung. Gesucht wird ein Kurier mit Lieferlisten zu Oelen, Staub, Futterchargen und Strassenmaterial. Zielperson lebend gefangen bevorzugt. Hohe Belohnung und Verschwiegenheit garantiert.",
+          "auftraggeber": "Abenteurergilde im Einvernehmen mit vertraulichen Stellen",
+          "briefing": "Ein Goldauftrag fuers Brett: Der Kurier muss identifiziert, verfolgt und moeglichst lebend gefasst werden, bevor andere Fraktionen ihn zum Schweigen bringen.",
           "objectives": [
-            "Identify and track the courier.",
-            "Secure documents, cover names and money flows.",
-            "Designate the closest contact point or contracting entity."
+            "Den Kurier identifizieren und verfolgen.",
+            "Unterlagen, Decknamen und Geldfluesse sichern.",
+            "Naechste Kontaktstelle oder Auftraggeber bestimmen."
           ],
           "complications": [
-            "Several groups want to kill the courier instead of questioning.",
-            "There are luggage bags and intentionally false lists."
+            "Mehrere Gruppen wollen den Kurier toeten statt befragen.",
+            "Es gibt Locktaschen und absichtlich falsche Listen."
           ],
           "clues": [
-            "A waterproof notebook works with color codes instead of names.",
-            "Several harmless city services appear on the same lists."
+            "Ein wasserfestes Notizbuch arbeitet mit Farbcodes statt Namen.",
+            "Mehrere harmlose Stadtdienste tauchen auf denselben Listen auf."
           ],
           "rewards": [
-            "240 GP",
-            "Access to small-scale confiscated equipment",
-            "Priority treatment by the guild management on political issues"
+            "240 GM",
+            "Zugriff auf beschlagnahmte Ausruestung im kleinen Umfang",
+            "Vorrangige Behandlung durch die Gildenleitung bei politischen Fragen"
           ],
           "outcomes": {
-            "success": "A resilient distribution network is uncovered.",
-            "partial": "The courier dies, but his documents are preserved.",
-            "failure": "The courier disappears, and all hotspots change abruptly."
+            "success": "Ein belastbares Verteilernetz wird aufgedeckt.",
+            "partial": "Der Kurier stirbt, aber seine Unterlagen bleiben erhalten.",
+            "failure": "Der Kurier verschwindet, und alle Hotspots wechseln schlagartig."
           }
         },
         "5": {
           "id": "AG-030",
-          "titel": "The False Decree",
+          "titel": "Der falsche Erlass",
           "tier": "Gold",
-          "aushang": "Urgent review of an alleged royal decree: animal culls, Quarantaene and special guard powers were ordered, and reliable investigators are sought to verify authenticity and prevent unlawful execution.",
-          "auftraggeber": "Adventurer Guild, noted by the seal of the chief writer",
-          "briefing": "This is a board order with political explosive power: paper, seal and chain of messengers must be checked, enforcement must be delayed if necessary and the Faelscher or beneficiary must be found.",
+          "aushang": "Dringende Pruefung eines angeblich koeniglichen Erlasses: Tierkeulungen, Quarantaene und Sondergewalt der Wache wurden angeordnet. Gesucht werden verlaessliche Ermittler zur Echtheitspruefung und Unterbindung unrechtmaessiger Vollstreckung.",
+          "auftraggeber": "Abenteurergilde, vermerkt durch das Siegel des Hauptschreibers",
+          "briefing": "Das ist ein Brettauftrag mit politischer Sprengkraft. Papier, Siegel und Botenkette muessen geprueft, die Vollstreckung notfalls verzoegert und der Faelscher oder Nutzniesser gefunden werden.",
           "objectives": [
-            "Check seals, wax, paper and messenger chain.",
-            "Stop or delay enforcement.",
-            "identifying faelschers or political beneficiaries."
+            "Siegel, Wachs, Papier und Botenkette pruefen.",
+            "Die Vollstreckung stoppen oder verzoegern.",
+            "Faelscher oder politischen Nutzniesser identifizieren."
           ],
           "complications": [
-            "Some function carriers want to use the decree unchecked.",
-            "Too open a course of action makes the guild appear as an enemy of the state."
+            "Einige Funktionstraeger wollen den Erlass ungeprueft nutzen.",
+            "Zu offenes Vorgehen laesst die Gilde als Staatsfeind erscheinen."
           ],
           "clues": [
-            "The wax is not in line with archival pieces.",
-            "The messenger route leads over an abandoned law firm."
+            "Das Wachs stimmt nicht mit Archivstuecken ueberein.",
+            "Die Botenroute fuehrt ueber eine verlassene Kanzlei."
           ],
           "rewards": [
-            "230 GP",
-            "Archive access or notarial assistance through contacts with law firms",
-            "An official discharge letter for later conflict situations"
+            "230 GM",
+            "Archivzugang oder notarielle Hilfe durch koenigliche Kanzleikontakte",
+            "Ein offizielles Entlastungsschreiben fuer spaetere Konfliktlagen"
           ],
           "outcomes": {
-            "success": "The falsehood is proven and a cleansing action is prevented.",
-            "partial": "The enforcement stops, but the backmenen elude.",
-            "failure": "The false provision comes into effect and creates fait accompli."
+            "success": "Die Faelschung wird bewiesen und eine Saeuberungsaktion verhindert.",
+            "partial": "Die Vollstreckung stoppt, aber die Hintermaenner entziehen sich.",
+            "failure": "Die falsche Verfuegung tritt in Kraft und schafft vollendete Tatsachen."
           }
         },
         "6": {
           "id": "AG-031",
-          "titel": "Under the pavement",
+          "titel": "Unter dem Pflaster",
           "tier": "Gold",
-          "aushang": "Special command for underground mixing chambers, hints of secret lines under the streets carrying back shores in wells, canals and warehouses, only experienced teams are available.",
-          "auftraggeber": "Adventurer Guild with Special Access Right",
-          "briefing": "A black board for big projects: find access, secure the facility, check Geraete and Faesser and bring as much as possible reliable evidence on clients and distribution routes.",
+          "aushang": "Sonderkommando fuer unterirdische Mischkammer gesucht. Hinweise deuten auf geheime Leitungen unter den Strassen hin, die Rueckstaende in Brunnen, Kanaele und Lagerkeller tragen. Nur erfahrene Teams melden sich.",
+          "auftraggeber": "Abenteurergilde mit Sonderrecht zum Zugriff",
+          "briefing": "Ein schwarzes Brett fuer grosse Auftraege: Zugang finden, Anlage sichern, Geraete und Faesser pruefen und moeglichst belastbare Beweise auf Auftraggeber und Verteilwege bergen.",
           "objectives": [
-            "Find access to the main chamber.",
-            "Fiber, pipes and mixed devices.",
-            "Collect evidence on client, logistics and triggers."
+            "Zugang zur Hauptkammer finden.",
+            "Faesser, Leitungen und Mischgeraete sichern.",
+            "Beweise auf Auftraggeber, Logistik und Trigger sammeln."
           ],
           "complications": [
-            "The plant can flood itself or explode.",
-            "Some workers act under compulsion and should be secured as much as possible alive."
+            "Die Anlage kann sich selbst fluten oder verraeuchern.",
+            "Einige Arbeiter handeln unter Zwang und sollten moeglichst lebend gesichert werden."
           ],
           "clues": [
-            "Bronze pipes connect known hotspots.",
-            "Faessers are grouped by animal species and Ausloeser."
+            "Bronzerohre verbinden bekannte Hotspots.",
+            "Faesser sind nach Tierart und Ausloeser gruppiert."
           ],
           "rewards": [
-            "260 GP",
-            "Percentage of confiscated goods or material worth 40 GP",
-            "Greater reputation within the guild"
+            "260 GM",
+            "Anteil an beschlagnahmter Ware oder Material im Wert von 40 GM",
+            "Groesseres Ansehen innerhalb der Gilde"
           ],
           "outcomes": {
-            "success": "The main source is switched off and the network is exposed.",
-            "partial": "The source is destroyed, but the quilts behind it remain in the dark.",
-            "failure": "The chamber is flooded and almost all evidence is lost."
+            "success": "Die Hauptquelle wird abgeschaltet und das Netz offengelegt.",
+            "partial": "Die Quelle ist vernichtet, aber die Koepfe dahinter bleiben im Dunkeln.",
+            "failure": "Die Kammer wird geflutet und fast alle Beweise gehen verloren."
           }
         },
         "7": {
           "id": "AG-032",
-          "titel": "The Black Audience",
+          "titel": "Die schwarze Audienz",
           "tier": "Gold",
-          "aushang": "Covert deployment. There is evidence of a secret meeting involving guild, temple, guard and underworld representatives being manipulated at the same time, seeking discreet, resilient teams for infiltration and evidence-keeping.",
-          "auftraggeber": "Secret Committee of the Adventurer Guild",
-          "briefing": "A gold order for the blackboard, but only for guarded people: intrusion, securing names and distinguishing who is Taeter and who is merely blackmailed.",
+          "aushang": "Verdeckter Einsatz. Es gibt Hinweise auf ein geheimes Treffen, bei dem Vertreter aus Gilden, Tempeln, Wache und Unterwelt zugleich manipuliert werden. Gesucht werden diskrete, belastbare Teams fuer Infiltration und Beweissicherung.",
+          "auftraggeber": "Verdeckter Ausschuss der Abenteurergilde",
+          "briefing": "Ein Goldauftrag fuer das schwarze Brett, aber nur fuer bewaehrte Leute: Eindringen, Namen sichern und unterscheiden, wer Taeter und wer nur erpresst ist.",
           "objectives": [
-            "Infiltrate or eavesdrop on the meeting.",
-            "Differentiate the guilty from the merely blackmailed.",
-            "Escape with names, documents or evidence."
+            "Das Treffen infiltrieren oder belauschen.",
+            "Schuldige von bloß Erpressten unterscheiden.",
+            "Mit Namen, Dokumenten oder Beweisen entkommen."
           ],
           "complications": [
-            "Not all participants are there voluntarily.",
-            "A broker in the background works with charity fronts."
+            "Nicht alle Teilnehmer sind freiwillig dort.",
+            "Ein Broker im Hintergrund arbeitet mit wohltätigen Fronten."
           ],
           "clues": [
-            "Each faction received a different disaster story as an invitation.",
-            "Several delivery and donation routes result in the same strawmenner."
+            "Jede Fraktion erhielt eine andere Katastrophengeschichte als Einladung.",
+            "Mehrere Liefer- und Spendenwege laufen auf dieselben Strohmaenner hinaus."
           ],
           "rewards": [
-            "250 GP",
-            "Political protection by the guild",
-            "Unique access to a secret whistleblower network"
+            "250 GM",
+            "Politische Schutzdeckung durch die Gilde",
+            "Einmaliger Zugriff auf ein geheimes Informantennetz"
           ],
           "outcomes": {
-            "success": "The political structure behind the plot is becoming visible.",
-            "partial": "Some names are secured, but the locksmith figure remains hidden.",
-            "failure": "The guild itself is compromised."
+            "success": "Die politische Struktur hinter dem Komplott wird sichtbar.",
+            "partial": "Einige Namen werden gesichert, die Schluesselfigur bleibt aber verdeckt.",
+            "failure": "Die Gilde wird selbst kompromittiert."
           }
         },
         "8": {
           "id": "AG-033",
-          "titel": "The King's Chest",
+          "titel": "Der Kaefig des Koenigs",
           "tier": "Gold",
-          "aushang": "Special assignment. A rare beast showcase is to be secretly moved to a secure facility after a pet keeper disappears and several cages are manipulated, only experienced teams come forward.",
-          "auftraggeber": "Adventurer Guild on behalf of a kingly stable master",
-          "briefing": "A gold order with political weight: The group is to secure the beast facility, find the missing caretaker, examine the baffle mechanics and clarify whether someone wants to abuse the animals as a distributor for a farm scandal.",
+          "aushang": "Sonderauftrag. Ein koenigliches Schaustueck mit seltenen Bestien soll heimlich in eine sichere Anlage verlegt werden, nachdem ein Tierpfleger verschwand und mehrere Kaefige manipuliert wurden. Nur erfahrene Teams melden sich.",
+          "auftraggeber": "Abenteurergilde im Auftrag eines koeniglichen Stallmeisters",
+          "briefing": "Ein Goldauftrag mit politischem Gewicht: Die Gruppe soll die Bestienanlage sichern, den verschwundenen Pfleger finden, die Kaefigmechanik untersuchen und klaeren, ob jemand die Tiere als Ausloeser fuer einen Hofskandal missbrauchen will.",
           "objectives": [
-            "Secure porous, locks and calming protocols.",
-            "Find the missing nurse or his records.",
-            "Identify manipulated care oils, food or sound signs.",
-            "Prevent an escalation in the court or a public animal hunt."
+            "Kaefige, Schleusen und Beruhigungsprotokolle sichern.",
+            "Den verschwundenen Pfleger oder seine Aufzeichnungen finden.",
+            "Manipulierte Pflegeoele, Futter oder Klangzeichen identifizieren.",
+            "Eine Eskalation am Hof oder eine oeffentliche Tierjagd verhindern."
           ],
           "complications": [
-            "A royal guardian wants to kill the most dangerous animals immediately.",
-            "A court official tries to seal the plant in front of the guild.",
-            "At least one animal has not been conditioned badly, but specifically for certain signals."
+            "Ein koeniglicher Leibgardist will die gefaehrlichsten Tiere sofort toeten lassen.",
+            "Ein Hofbeamter versucht, die Anlage vor der Gilde zu versiegeln.",
+            "Mindestens ein Tier ist nicht boese, sondern gezielt auf bestimmte Signale konditioniert worden."
           ],
           "clues": [
-            "Multiple bowl bars carry the same reactive oil as previous hotspots.",
-            "In the notebook of the caregiver are delivery marks, which also appear in feed and road material lists.",
-            "A bell sequence from the court garden dispels unrest, although it officially serves only ceremonies."
+            "Mehrere Kaefigriegel tragen dasselbe reaktive Oel wie fruehere Hotspots.",
+            "Im Notizbuch des Pflegers stehen Lieferzeichen, die auch in Futter- und Strassenmateriallisten auftauchen.",
+            "Eine Glockenfolge aus dem Hofgarten loest Unruhe aus, obwohl sie offiziell nur Zeremonien dient."
           ],
           "rewards": [
-            "270 GP",
-            "Ensure access to the house or farm for later investigations",
-            "A Discreet Favor of an Influential Court Contact"
+            "270 GM",
+            "Koeniglicher Stall- oder Hofzugang fuer spaetere Ermittlungen",
+            "Ein diskreter Gefallen eines einflussreichen Hofkontakts"
           ],
           "outcomes": {
-            "success": "The facility remains under control, the caretaker or his evidence is secured and a court trail leads deeper into the plot.",
-            "partial": "The animals are rescued, but a responsible person escapes with important documents.",
-            "failure": "An outbreak forces a public hunt and the court uses disaster against the guild."
+            "success": "Die Anlage bleibt unter Kontrolle, der Pfleger oder seine Beweise werden gesichert und eine Hofspur fuehrt tiefer ins Komplott.",
+            "partial": "Die Tiere werden gerettet, aber ein Verantwortlicher entkommt mit wichtigen Unterlagen.",
+            "failure": "Ein Ausbruch erzwingt eine oeffentliche Jagd und der Hof nutzt die Katastrophe gegen die Gilde."
           }
         },
         "9": {
           "id": "AG-046",
-          "titel": "The Red Register",
+          "titel": "Das rote Register",
           "tier": "Gold",
-          "aushang": "Special order only for experienced teams: a hidden book guide on food, oils and protection funds is to be salvaged in a secure warehouse.",
-          "auftraggeber": "Adventurer Guild, on the direction of the leadership",
-          "briefing": "A black board gold order with clear objectives: intrusion, securing registers, stating living witnesses if possible and protecting the contents before underworld or guard cleansing the matter.",
+          "aushang": "Sonderauftrag nur fuer erfahrene Teams: Eine versteckte Buchfuehrung zu Futter, Oelen und Schutzgeldern soll in einem gesicherten Lagerhaus geborgen werden. Diskretion, Geschwindigkeit und belastbare Beweise sind zwingend.",
+          "auftraggeber": "Abenteurergilde, auf Anweisung der Leitung",
+          "briefing": "Ein Schwarzes-Brett-Goldauftrag mit klarer Zielsetzung: Eindringen, Register sichern, lebende Zeugen wenn moeglich festsetzen und den Inhalt schuetzen, bevor Unterwelt oder Wache die Sache bereinigen.",
           "objectives": [
-            "Enter the warehouse.",
-            "keep registers, payment lists and samples.",
-            "Identify or determine at least one responsible person."
+            "In das Lagerhaus eindringen.",
+            "Register, Zahlungslisten und Proben sichern.",
+            "Mindestens einen Verantwortlichen identifizieren oder festsetzen."
           ],
           "complications": [
-            "The warehouse is double-secured: against thieves and against betrayals from within.",
-            "A fire plan is designed to destroy evidence in danger."
+            "Das Lagerhaus ist doppelt abgesichert: gegen Diebe und gegen Verrat von innen.",
+            "Ein Feuerplan soll Beweise bei Gefahr vernichten."
           ],
           "clues": [
-            "Several lists link seemingly harmless handslers to a ring.",
-            "A red column indicates special destinations and target animals."
+            "Mehrere Listen verknuepfen scheinbar harmlose Haendler zu einem Ring.",
+            "Eine rot markierte Spalte verweist auf besondere Ausloeser und Zieltiere."
           ],
           "rewards": [
-            "245 GP",
-            "Confiscated goods worth 30 GP",
-            "A direct favor of the guild management"
+            "245 GM",
+            "Beschlagnahmte Ware im Wert von 30 GM",
+            "Ein direkter Gefallen der Gildenleitung"
           ],
           "outcomes": {
-            "success": "The register provides hard evidence and names.",
-            "partial": "The lists are secured, but those responsible escape.",
-            "failure": "The warehouse burns out and the evidence is almost completely lost."
+            "success": "Das Register liefert harte Beweise und Namen.",
+            "partial": "Die Listen werden gesichert, aber die Verantwortlichen entkommen.",
+            "failure": "Das Lagerhaus brennt aus und die Beweise sind fast voellig verloren."
           }
         },
         "10": {
           "id": "AG-047",
-          "titel": "The mask of the chamberer",
+          "titel": "Die Maske des Kaemmerers",
           "tier": "Gold",
-          "aushang": "A special commission: At a court mask festival, accounts, seals and extortion material are to change hands. An experienced group is sought for silent observation, securing and uncovering of the mastermind.",
-          "auftraggeber": "Adventurer Guild over a hidden court contact",
-          "briefing": "A gold order for discreet specialists, the group is to infiltrate a mask festival, prevent or control the handover and obtain as robust information as possible about clients and recipients.",
+          "aushang": "Grosser Sonderauftrag: Bei einem Hofmaskenfest sollen Abrechnungen, Siegel und Erpressungsmaterial den Besitzer wechseln. Gesucht wird eine erfahrene Gruppe zur stillen Beobachtung, Sicherung und Aufdeckung des Drahtziehers.",
+          "auftraggeber": "Abenteurergilde ueber einen verdeckten Hofkontakt",
+          "briefing": "Ein Goldauftrag fuer diskrete Spezialisten. Die Gruppe soll ein Maskenfest infiltrieren, die Uebergabe verhindern oder kontrollieren und moeglichst belastbare Hinweise auf Auftraggeber und Empfaenger gewinnen.",
           "objectives": [
-            "They are given access to the feast or its servant paths.",
-            "Identify the documents, seals or lists to be submitted.",
-            "Expose the mastermind or the recipient and secure evidence."
+            "Zugang zum Fest oder zu seinen Dienerwegen erhalten.",
+            "Die zu uebergebenden Unterlagen, Siegel oder Listen identifizieren.",
+            "Den Drahtzieher oder den Empfaenger entlarven und Beweise sichern."
           ],
           "complications": [
-            "Several guests wear identical masks and double roles.",
-            "A harmless scandal can cover up the actual business.",
-            "Early intervention makes the crucial connection disappear."
+            "Mehrere Gaeste tragen identische Masken und Doppelrollen.",
+            "Ein harmloser Skandal kann das eigentliche Geschaeft ueberdecken.",
+            "Zu fruehes Eingreifen laesst die entscheidende Verbindung verschwinden."
           ],
           "clues": [
-            "The Kemmerer uses a second, unofficial signet ring for secret accounts.",
-            "A serving route through the conservatory is only opened for very specific guests."
+            "Der Kaemmerer nutzt einen zweiten, inoffiziellen Siegelring fuer geheime Abrechnungen.",
+            "Eine Servierroute durch den Wintergarten wird nur fuer ganz bestimmte Gaeste geoeffnet."
           ],
           "rewards": [
-            "255 GP",
-            "A court passport for later investigations",
-            "Goodwill or debt letter of an important court contact"
+            "255 GM",
+            "Ein Hofpass fuer spaetere Ermittlungen",
+            "Wohlwollen oder Schuldbrief eines wichtigen Hofkontakts"
           ],
           "outcomes": {
-            "success": "The transfer is controlled or prevented, and an important court track is ensured.",
-            "partial": "Evidence is recovered, but the chief mastermind escapes.",
-            "failure": "The festival ends in political scandal and the group is judged under suspicion."
+            "success": "Die Uebergabe wird kontrolliert oder verhindert, und eine wichtige Hofspur wird gesichert.",
+            "partial": "Beweise werden geborgen, aber der Hauptdrahtzieher entkommt.",
+            "failure": "Das Fest endet im politischen Skandal und die Gruppe geraet unter Verdacht."
           }
         },
         "id": "zufallstabelle-gold-auftraege-am-schwarzen-brett",
-        "titel": "Random table gold contracts on the blackboard",
-        "description": "Table for gold contracts on the blackboard of the Adventurer Guild. Each line of table contains the full order.",
+        "titel": "Zufallstabelle Gold-Auftraege am schwarzen Brett",
+        "description": "Tabelle fuer Gold-Auftraege am schwarzen Brett der Abenteurergilde. Jede Tabellenzeile enthaelt den vollstaendigen Auftrag.",
         "dice": 10,
         "parts": false
       },
       "Platin": {
         "1": {
           "id": "AG-048",
-          "titel": "The Violet Flood",
+          "titel": "Die violette Flut",
           "tier": "Platinum",
-          "aushang": "Platinum application: several neighborhoods, ponds and stables are simultaneously showing outbreaks of aggressive animal behavior, evidence suggesting coordinated release over water, oil and dust. Only experienced teams come forward.",
-          "auftraggeber": "Adventurer Guild with Special Powers of the Crown Council",
-          "briefing": "This is a long and perilous commission from the Blackboard, which includes multiple deployments: securing supply points, reconstructing a release route, decommissioning locket depots, and breaking the city-wide wave before order collapses.",
+          "aushang": "Platinauftrag. Mehrere Stadtviertel, Teiche und Stallungen zeigen gleichzeitig Ausbrueche aggressiven Tierverhaltens. Hinweise deuten auf eine koordinierte Freisetzung ueber Wasser, Oel und Staub hin. Nur erfahrenste Teams melden sich.",
+          "auftraggeber": "Abenteurergilde mit Sondervollmacht des Kronrates",
+          "briefing": "Dies ist ein langer und gefaehrlicher Auftrag vom Schwarzen Brett, der mehrere Einsaetze umfasst: Versorgungspunkte sichern, eine Freisetzungsroute rekonstruieren, Schluesseldepots stilllegen und die stadtweite Welle brechen, bevor die Ordnung kollabiert.",
           "objectives": [
-            "Secure at least three hotspots within a short time.",
-            "Map and compare water, oil and dust sources.",
-            "Localize and shut down a main depot or mixing chamber.",
-            "Save the city from curfew or mass culling."
+            "Mindestens drei Hotspots innerhalb kurzer Zeit absichern.",
+            "Wasser-, Oel- und Staubquellen kartieren und vergleichen.",
+            "Ein Hauptdepot oder eine Mischkammer lokalisieren und abschalten.",
+            "Die Stadt vor Ausgangssperre oder Massenkeulung bewahren."
           ],
           "complications": [
-            "The guard, temple and underworld pursue partly opposite goals.",
-            "Multiple fake depots and false hotspots are intentionally scattered.",
-            "Public panic threatens to stifle any investigation."
+            "Wache, Tempel und Unterwelt verfolgen teils gegensaetzliche Ziele.",
+            "Mehrere Scheindepots und falsche Hotspots werden absichtlich gestreut.",
+            "Oeffentliche Panik droht jede Ermittlung zu ersticken."
           ],
           "clues": [
-            "Bronze pipes and delivery carts connect neighbourhoods that have nothing in common on the surface.",
-            "Certain triggers such as bells, forge hammers or trumpet signals increase the outburst."
+            "Bronzerohre und Lieferkarren verbinden Viertel, die oberflaechlich nichts gemeinsam haben.",
+            "Bestimmte Trigger wie Glocken, Schmiedehaemmer oder Trompetensignale verstaerken die Ausbrueche."
           ],
           "rewards": [
-            "420 GP",
-            "Great reputation within the guild",
-            "Special access to guild resources, healing and informants",
-            "A political favor of medium scope"
+            "420 GM",
+            "Grosses Ansehen innerhalb der Gilde",
+            "Sonderzugriff auf Gildenressourcen, Heilung und Informanten",
+            "Ein politischer Gefallen mittlerer Tragweite"
           ],
           "outcomes": {
-            "success": "The wave is broken and the network behind the release becomes visible.",
-            "partial": "The city remains stable, but the masterminds escape into a second phase.",
-            "failure": "An emergency is declared and the guild is judged itself under suspicion."
+            "success": "Die Welle wird gebrochen und das Netzwerk hinter der Freisetzung wird sichtbar.",
+            "partial": "Die Stadt bleibt stabil, aber die Drahtzieher entkommen in eine zweite Phase.",
+            "failure": "Ein Notstand wird ausgerufen und die Gilde geraet selbst unter Verdacht."
           }
         },
         "2": {
           "id": "AG-049",
-          "titel": "The Faelchung of the Throne of Silence",
+          "titel": "Die Faelschung des Schweigethrons",
           "tier": "Platinum",
-          "aushang": "There is strong evidence that several faked decrees, transport rights and Quarantaene orders are circulating simultaneously, and experienced investigators who can check the archives, law firm and messenger network are wanted.",
-          "auftraggeber": "Adventurer Guild and covert contacts from the law firm",
-          "briefing": "A long-term mission: The group must identify falcons, infiltrate the messenger apparatus, protect real documents and expose the political beneficiary before the city acts under false orders.",
+          "aushang": "Platinauftrag. Belastbare Hinweise deuten darauf hin, dass mehrere gefaelschte koenigliche Erlasse, Transportrechte und Quarantaenebefehle gleichzeitig im Umlauf sind. Erfahrene Ermittler gesucht, die Archiv, Kanzlei und Botennetz pruefen koennen.",
+          "auftraggeber": "Abenteurergilde und verdeckte Kontakte aus der Kanzlei",
+          "briefing": "Ein lang angelegter Auftrag: Die Gruppe muss Faelschungen identifizieren, den Botenapparat infiltrieren, echte Dokumente schuetzen und den politischen Nutzniesser entlarven, bevor die Stadt nach falschen Befehlen handelt.",
           "objectives": [
-            "Reconstruct at least two false remission paths.",
-            "Find the Faelscheratelier or the issuing site.",
-            "Secure robust evidence that stands up to council or crown.",
-            "Prevent the most dangerous cases from being carried out."
+            "Mindestens zwei gefaelschte Erlasswege rekonstruieren.",
+            "Das Faelscheratelier oder die Ausgabestelle finden.",
+            "Belastbare Beweise sichern, die vor Rat oder Krone standhalten.",
+            "Die Vollstreckung der gefaehrlichsten Faelschungen verhindern."
           ],
           "complications": [
-            "Higher names appear in the chain.",
-            "A part of the guard already executes orders of good faith.",
-            "The Faelscher use real archive entries as camouflage."
+            "Hochgestellte Namen tauchen in der Kette auf.",
+            "Ein Teil der Wache vollstreckt Befehle bereits guten Glaubens.",
+            "Die Faelscher nutzen echte Archiveintraege als Tarnung."
           ],
           "clues": [
-            "Wax, paper and border markings differ minimally from real pieces.",
-            "Several messenger routes intersect at an abandoned law firm with concealed access."
+            "Wachs, Papier und Randmarkierungen unterscheiden sich minimal von echten Stuecken.",
+            "Mehrere Botenrouten ueberschneiden sich an einer verlassenen Kanzlei mit verdecktem Zugang."
           ],
           "rewards": [
-            "430 GP",
-            "Temporary access to archives and seals",
-            "A strong letter of recommendation to court or council",
-            "A Resilient Political Favor"
+            "430 GM",
+            "Archiv- und Siegelzugang auf Zeit",
+            "Ein starkes Empfehlungsschreiben an Hof oder Rat",
+            "Ein belastbarer politischer Gefallen"
           ],
           "outcomes": {
-            "success": "The Faelschernetz is exposed and several false commands are cancelled.",
-            "partial": "The flares stop, but the clients remain only partially concealed visible.",
-            "failure": "The group prevents individuals, but the power game continues to tip in favor of the enemies."
+            "success": "Das Faelschernetz wird offengelegt und mehrere Fehlbefehle werden annulliert.",
+            "partial": "Die Faelschungen stoppen, doch die Auftraggeber bleiben nur teilweise verdeckt sichtbar.",
+            "failure": "Die Gruppe verhindert Einzelnes, aber das Machtspiel kippt weiter zu Gunsten der Feinde."
           }
         },
         "3": {
           "id": "AG-050",
-          "titel": "The Three Circles of Audience",
+          "titel": "Die drei Kreise der Audienz",
           "tier": "Platinum",
-          "aushang": "Platinum commission. There are references to three coupled secret meetings of guilds, temples and underworlds. Target: infiltration, evidence-keeping and assignment of files, beneficiaries and blackmailed people.",
-          "auftraggeber": "Secret Committee of the Adventurer Guild",
-          "briefing": "The mission is long and risky: three events in different locations must be observed or infiltrated, the group must link information without being too early to arrive and then bring hard evidence to the right place.",
+          "aushang": "Platinauftrag. Es gibt Hinweise auf drei gekoppelte Geheimtreffen von Gilden, Tempeln und Unterwelt. Ziel: Infiltration, Beweissicherung und Zuordnung von Taetern, Nutzniessern und Erpressten. Nur bewaehrte Teams.",
+          "auftraggeber": "Verdeckter Ausschuss der Abenteurergilde",
+          "briefing": "Der Auftrag ist lang und riskant: Drei Veranstaltungen an unterschiedlichen Orten muessen beobachtet oder infiltriert werden. Die Gruppe muss Informationen verknuepfen, ohne zu frueh aufzufliegen, und anschliessend harte Beweise an den richtigen Ort bringen.",
           "objectives": [
-            "At least two of the three meetings are undetected or infiltrate.",
-            "Connections between subscribers and the supply network.",
-            "Differentiate the guilty from the blackmailed.",
-            "With the secured evidence, escape and take them to a reliable place."
+            "Mindestens zwei der drei Treffen unentdeckt beobachten oder infiltrieren.",
+            "Verbindungen zwischen Teilnehmern und Liefernetz belegen.",
+            "Schuldige von bloss Erpressten unterscheiden.",
+            "Mit den gesicherten Beweisen entkommen und sie an eine verlaessliche Stelle bringen."
           ],
           "complications": [
-            "The meetings use various camouflages: donation evening, small temple ceremony, trade meal.",
-            "Some participants are potential associates if you treat them right.",
-            "The enemies deliberately test for treason in their own ranks."
+            "Die Treffen nutzen verschiedene Tarnungen: Spendenabend, kleine Tempelzeremonie, Handelsmahl.",
+            "Einige Teilnehmer sind potentielle Verbuendete, wenn man sie richtig behandelt.",
+            "Die Feinde testen absichtlich auf Verrat in den eigenen Reihen."
           ],
           "clues": [
-            "The same names never appear directly, but the same money streems and transport signs do.",
-            "Beneficial front organizations link several centers of power together."
+            "Dieselben Namen tauchen nie direkt auf, aber dieselben Geldstroeme und Transportzeichen schon.",
+            "Wohltaetige Frontorganisationen verbinden mehrere Machtzentren miteinander."
           ],
           "rewards": [
-            "440 GP",
-            "Permanent contact with a covert whistleblower network",
-            "Access to a secure Guild House",
-            "A one-time diplomatic or criminal favor"
+            "440 GM",
+            "Dauerhafter Kontakt zu einem verdeckten Informantennetz",
+            "Zugang zu einem sicheren Haus der Gilde",
+            "Ein einmaliger diplomatischer oder krimineller Gefallen"
           ],
           "outcomes": {
-            "success": "The power structure behind the plot is exposed and several opponents become vulnerable at the same time.",
-            "partial": "One circle is blown up, but the others go deeper underground.",
-            "failure": "The group flies up and becomes part of the enemy’s telling."
+            "success": "Die Machtstruktur hinter dem Komplott wird aufgedeckt und mehrere Gegner werden zugleich verwundbar.",
+            "partial": "Ein Kreis wird gesprengt, aber die anderen gehen tiefer in den Untergrund.",
+            "failure": "Die Gruppe fliegt auf und wird selbst Teil der Erzaehlung des Feindes."
           }
         },
         "4": {
           "id": "AG-051",
-          "titel": "Lower Town Zero",
+          "titel": "Untere Stadt Null",
           "tier": "Platinum",
-          "aushang": "Under the lower city, there appears to be a second hidden distribution level with mixing chambers, canals and emergency depots, which aims to explore, secure and shut down this level.",
-          "auftraggeber": "Adventurer Guild with support of the Waterhueter",
-          "briefing": "A longer dungeon and investigation mission: to find a way in, map the underground infrastructure, separate workers and guards, secure samples and shut down the plant without flooding half of the lower city.",
+          "aushang": "Platinauftrag. Unter der Unterstadt existiert offenbar eine zweite, verborgene Verteilebene mit Mischkammern, Kanaelen und Notdepots. Ziel ist die Erkundung, Sicherung und Abschaltung dieser Ebene. Lebensgefahr wahrscheinlich.",
+          "auftraggeber": "Abenteurergilde mit Unterstuetzung der Wasserhueter",
+          "briefing": "Ein laengerer Dungeon- und Ermittlungsauftrag: Einstieg finden, die unterirdische Infrastruktur kartieren, Arbeiter und Wachen voneinander trennen, Proben sichern und die Anlage abschalten, ohne die halbe Unterstadt zu ueberfluten.",
           "objectives": [
-            "Find the entry and main axis of the sub-installation.",
-            "Mixed equipment, pipes and reservoirs.",
-            "Securing forced laborers or bystanders if possible.",
-            "Controlled shutdown or rendering the system unusable."
+            "Einstieg und Hauptachse der Unteranlage finden.",
+            "Mischgeraete, Leitungen und Reservoire dokumentieren.",
+            "Zwangsarbeiter oder Unbeteiligte wenn moeglich lebend sichern.",
+            "Die Anlage kontrolliert abschalten oder unbrauchbar machen."
           ],
           "complications": [
-            "Self-flooding, poisonous dampers and emergency closures make the way back unsafe.",
-            "Armed guards and paid saboteurs know the fee better than any guard.",
-            "A false lever can destroy the evidence."
+            "Selbstflutung, giftige Daempfe und Notverschluesse machen den Rueckweg unsicher.",
+            "Bewaffnete Aufseher und bezahlte Saboteure kennen die Gaenge besser als jede Wache.",
+            "Ein falscher Hebel kann die Beweise vernichten."
           ],
           "clues": [
-            "Several lines correspond to exactly known hotspots on the surface.",
-            "Substance variants are sorted by species, destination and target area."
+            "Mehrere Leitungsstraenge entsprechen exakt bekannten Hotspots an der Oberflaeche.",
+            "Substanzvarianten sind nach Tierart, Ausloeser und Zielviertel sortiert."
           ],
           "rewards": [
-            "450 GP",
-            "Share of confiscated goods worth 60 GP",
-            "Great respect for Guild and Waterguards",
-            "Preferred access to later special contracts"
+            "450 GM",
+            "Anteil an beschlagnahmter Ware im Wert von 60 GM",
+            "Grosser Respekt bei Gilde und Wasserhuetern",
+            "Bevorzugter Zugriff auf spaetere Sonderauftraege"
           ],
           "outcomes": {
-            "success": "The sub-installation is folding, and the logistical heart of the network is broken.",
-            "partial": "The plant is severely damaged, but a branch escapes with core documents.",
-            "failure": "The facility floods and grazes evidence and possible witnesses."
+            "success": "Die Unteranlage faellt, und das logistische Herz des Netzwerks ist gebrochen.",
+            "partial": "Die Anlage wird schwer beschaedigt, doch ein Zweig entkommt mit Kernunterlagen.",
+            "failure": "Die Anlage flutet und begraebt Beweise und moegliche Zeugen."
           }
         },
         "5": {
           "id": "AG-052",
-          "titel": "The courtyard behind the mirror",
+          "titel": "Der Hof hinter dem Spiegel",
           "tier": "Platinum",
-          "aushang": "Platinum commission. A series of traces point to a hidden court circle that steers animal chaos, falconing and policy action at the same time. Experienced teams are sought to unmask the circuit without triggering a state collapse.",
-          "auftraggeber": "Adventurer Guild in strictly confidential agreement with the crown",
-          "briefing": "This mission requires several stages: hoefic infiltration, proof-leading, protection of individual witnesses and access to an inner circle if necessary; open violence can have catastrophic consequences, as well as false rompling.",
+          "aushang": "Platinauftrag. Eine Reihe von Spuren deutet auf einen verdeckten Hofzirkel hin, der Tierchaos, Faelschungen und politische Massnahmen zugleich steuert. Erfahrene Teams werden gesucht, um den Zirkel zu enttarnen, ohne einen Staatskollaps auszuloesen.",
+          "auftraggeber": "Abenteurergilde in streng vertraulicher Absprache mit der Krone",
+          "briefing": "Dieser Auftrag verlangt mehrere Phasen: hoefische Infiltration, Beweisfuehrung, Schutz einzelner Zeugen und gegebenenfalls Zugriff auf einen inneren Kreis. Offene Gewalt kann katastrophale Folgen haben, falsches Zoegern ebenso.",
           "objectives": [
-            "Identify the inner circle.",
-            "Secure robust evidence against at least two high-level stakeholders.",
-            "Protect instruments or documents before cleaning.",
-            "Allowing access without triggering civil war or coup."
+            "Den inneren Zirkel identifizieren.",
+            "Belastbare Beweise gegen mindestens zwei hochrangige Beteiligte sichern.",
+            "Schluesselzeugen oder Dokumente vor Bereinigung schuetzen.",
+            "Einen Zugriff ermoeglichen, ohne Buergerkrieg oder Putsch auszuloesen."
           ],
           "complications": [
-            "Not every nobleman in the circle is Taeter; some are blackmailed or manipulated.",
-            "Several sides want to play the group against each other.",
-            "An exposed opponent could immediately declare the emergency."
+            "Nicht jeder Adlige im Zirkel ist Taeter; manche sind erpresst oder manipuliert.",
+            "Mehrere Seiten wollen die Gruppe gegeneinander ausspielen.",
+            "Ein entlarvter Gegner koennte sofort den Notstand ausrufen lassen."
           ],
           "clues": [
-            "The deliveries and donations all go to the same court households.",
-            "Several seemingly independent decisions together create a pattern of planned crisis."
+            "Liefer- und Spendenwege enden in denselben hoefischen Haushalten.",
+            "Mehrere scheinbar unabhaengige Entscheidungen ergeben zusammen ein Muster geplanter Krise."
           ],
           "rewards": [
-            "460 GP",
-            "Court access and a letter of protection from the crown",
-            "A powerful political favor",
-            "A permanently elevated rank or reputation in the guild"
+            "460 GM",
+            "Hofzugang und ein Schutzbrief der Krone",
+            "Ein maechtiger politischer Gefallen",
+            "Ein dauerhaft erhoehter Rang oder Ruf in der Gilde"
           ],
           "outcomes": {
-            "success": "The court circle is exposed and the crisis politically controllable.",
-            "partial": "Part of the circle falls, but the largest figure escapes direct guilt.",
-            "failure": "The coven lives on and directs the suspicion to others or to the guild."
+            "success": "Der Hofzirkel wird enttarnt und die Krise politisch kontrollierbar.",
+            "partial": "Ein Teil des Zirkels faellt, doch die groesste Figur entzieht sich der direkten Schuld.",
+            "failure": "Der Zirkel ueberlebt und lenkt den Verdacht auf andere oder auf die Gilde."
           }
         },
         "6": {
           "id": "AG-053",
-          "titel": "The Last Parade",
+          "titel": "Die letzte Parade",
           "tier": "Platinum",
-          "aushang": "Platinum commission. Several indications suggest that an upcoming royal parade is to be abused as a final outlet for flat-out animal chaos, mass panic and political cleanup. Immediate readiness required.",
-          "auftraggeber": "Adventurer Guild with Koenlich emergency seal",
-          "briefing": "The mission combines protective mission, investigation closure and possible final access: the parade must be secured, triggers shut down, animals and audiences protected and the masterminds on site or in the background.",
+          "aushang": "Platinauftrag. Mehrere Hinweise deuten darauf hin, dass eine bevorstehende koenigliche Parade als finaler Ausloeser fuer flaechendeckendes Tierchaos, Massenpanik und politische Saeuberung missbraucht werden soll. Sofortige Einsatzbereitschaft erforderlich.",
+          "auftraggeber": "Abenteurergilde mit koeniglicher Notsiegelung",
+          "briefing": "Der Auftrag vereint Schutzmission, Ermittlungsabschluss und moeglichen Endzugriff: Die Parade muss gesichert, Trigger stillgelegt, Tiere und Publikum geschuetzt und die Drahtzieher vor Ort oder im Hintergrund gestellt werden.",
           "objectives": [
-            "Parade trail, animal areas and sound sources check in advance.",
-            "Decommission at least two triggers or sabotage points.",
-            "Preventing panic in the audience and mass culling.",
-            "wire-pulling or exposing the wire-drawing device or its operational line."
+            "Paradeweg, Tierbereiche und Klangquellen im Voraus pruefen.",
+            "Mindestens zwei Trigger oder Sabotagepunkte stilllegen.",
+            "Panik im Publikum und Massenkeulungen verhindern.",
+            "Drahtzieher oder deren Einsatzleitung stellen oder entlarven."
           ],
           "complications": [
-            "The parade itself generates many noises, movements and political attack surfaces.",
-            "Each party of the Reich interprets the event differently and immediately exploits mistakes.",
-            "An open failure could permanently weaken the crown or guild."
+            "Die Parade selbst erzeugt viele Geraeusche, Bewegungen und politische Angriffsflaechen.",
+            "Jede Partei des Reichs deutet das Ereignis anders und nutzt Fehler sofort aus.",
+            "Ein offener Fehlschlag koennte die Krone oder die Gilde dauerhaft schwaechen."
           ],
           "clues": [
-            "Fanfares, bells, animal care and supply chains are intertwined.",
-            "Part of the apparent security measures are themselves part of the plan."
+            "Fanfaren, Glocken, Tierpflege und Lieferketten greifen exakt ineinander.",
+            "Ein Teil der scheinbaren Sicherheitsmassnahmen ist selbst Teil des Plans."
           ],
           "rewards": [
-            "500 GP",
-            "Cooperative recognition or a large letter of protection",
-            "Access to high-level resources of the guild",
-            "A permanent, secular or politically significant favor"
+            "500 GM",
+            "Koenigliche Anerkennung oder grosser Schutzbrief",
+            "Zugang zu hochrangigen Ressourcen der Gilde",
+            "Ein dauerhafter, weltlich oder politisch bedeutsamer Gefallen"
           ],
           "outcomes": {
-            "success": "The parade is saved and the network behind the conspiracy visibly collapses.",
-            "partial": "The disaster is reduced, but not completely prevented; some Koepfe escape.",
-            "failure": "The parade ends in disaster and a new order lays claim to the city."
+            "success": "Die Parade wird gerettet und das Netzwerk hinter der Verschwoerung bricht sichtbar zusammen.",
+            "partial": "Die Katastrophe wird verkleinert, aber nicht voellig verhindert; einige Koepfe entkommen.",
+            "failure": "Die Parade endet im Desaster und eine neue Ordnung erhebt Anspruch auf die Stadt."
           }
         },
         "id": "zufallstabelle-platin-auftraege-am-schwarzen-brett",
-        "titel": "Random table Platinum contracts on the blackboard",
-        "description": "Table for platinum contracts on the blackboard of the Adventurer Guild. Each line of table contains the full order.",
+        "titel": "Zufallstabelle Platin-Auftraege am schwarzen Brett",
+        "description": "Tabelle fuer Platin-Auftraege am schwarzen Brett der Abenteurergilde. Jede Tabellenzeile enthaelt den vollstaendigen Auftrag.",
         "dice": 6,
         "parts": false
       }
@@ -2403,211 +2403,211 @@ export const TABLE_DATA_BY_FILE = {
   "abenteuergilde-auftraege-platin.json": {
     "1": {
       "id": "AG-048",
-      "titel": "The Violet Flood",
+      "titel": "Die violette Flut",
       "tier": "Platinum",
-      "aushang": "Platinum application: several neighborhoods, ponds and stables are simultaneously showing outbreaks of aggressive animal behavior, evidence suggesting coordinated release over water, oil and dust. Only experienced teams come forward.",
-      "auftraggeber": "Adventurer Guild with Special Powers of the Crown Council",
-      "briefing": "This is a long and perilous commission from the Blackboard, which includes multiple deployments: securing supply points, reconstructing a release route, decommissioning locket depots, and breaking the city-wide wave before order collapses.",
+      "aushang": "Platinauftrag. Mehrere Stadtviertel, Teiche und Stallungen zeigen gleichzeitig Ausbrueche aggressiven Tierverhaltens. Hinweise deuten auf eine koordinierte Freisetzung ueber Wasser, Oel und Staub hin. Nur erfahrenste Teams melden sich.",
+      "auftraggeber": "Abenteurergilde mit Sondervollmacht des Kronrates",
+      "briefing": "Dies ist ein langer und gefaehrlicher Auftrag vom Schwarzen Brett, der mehrere Einsaetze umfasst: Versorgungspunkte sichern, eine Freisetzungsroute rekonstruieren, Schluesseldepots stilllegen und die stadtweite Welle brechen, bevor die Ordnung kollabiert.",
       "objectives": [
-        "Secure at least three hotspots within a short time.",
-        "Map and compare water, oil and dust sources.",
-        "Localize and shut down a main depot or mixing chamber.",
-        "Save the city from curfew or mass culling."
+        "Mindestens drei Hotspots innerhalb kurzer Zeit absichern.",
+        "Wasser-, Oel- und Staubquellen kartieren und vergleichen.",
+        "Ein Hauptdepot oder eine Mischkammer lokalisieren und abschalten.",
+        "Die Stadt vor Ausgangssperre oder Massenkeulung bewahren."
       ],
       "complications": [
-        "The guard, temple and underworld pursue partly opposite goals.",
-        "Multiple fake depots and false hotspots are intentionally scattered.",
-        "Public panic threatens to stifle any investigation."
+        "Wache, Tempel und Unterwelt verfolgen teils gegensaetzliche Ziele.",
+        "Mehrere Scheindepots und falsche Hotspots werden absichtlich gestreut.",
+        "Oeffentliche Panik droht jede Ermittlung zu ersticken."
       ],
       "clues": [
-        "Bronze pipes and delivery carts connect neighbourhoods that have nothing in common on the surface.",
-        "Certain triggers such as bells, forge hammers or trumpet signals increase the outburst."
+        "Bronzerohre und Lieferkarren verbinden Viertel, die oberflaechlich nichts gemeinsam haben.",
+        "Bestimmte Trigger wie Glocken, Schmiedehaemmer oder Trompetensignale verstaerken die Ausbrueche."
       ],
       "rewards": [
-        "420 GP",
-        "Great reputation within the guild",
-        "Special access to guild resources, healing and informants",
-        "A political favor of medium scope"
+        "420 GM",
+        "Grosses Ansehen innerhalb der Gilde",
+        "Sonderzugriff auf Gildenressourcen, Heilung und Informanten",
+        "Ein politischer Gefallen mittlerer Tragweite"
       ],
       "outcomes": {
-        "success": "The wave is broken and the network behind the release becomes visible.",
-        "partial": "The city remains stable, but the masterminds escape into a second phase.",
-        "failure": "An emergency is declared and the guild is judged itself under suspicion."
+        "success": "Die Welle wird gebrochen und das Netzwerk hinter der Freisetzung wird sichtbar.",
+        "partial": "Die Stadt bleibt stabil, aber die Drahtzieher entkommen in eine zweite Phase.",
+        "failure": "Ein Notstand wird ausgerufen und die Gilde geraet selbst unter Verdacht."
       }
     },
     "2": {
       "id": "AG-049",
-      "titel": "The Faelchung of the Throne of Silence",
+      "titel": "Die Faelschung des Schweigethrons",
       "tier": "Platinum",
-      "aushang": "There is strong evidence that several faked decrees, transport rights and Quarantaene orders are circulating simultaneously, and experienced investigators who can check the archives, law firm and messenger network are wanted.",
-      "auftraggeber": "Adventurer Guild and covert contacts from the law firm",
-      "briefing": "A long-term mission: The group must identify falcons, infiltrate the messenger apparatus, protect real documents and expose the political beneficiary before the city acts under false orders.",
+      "aushang": "Platinauftrag. Belastbare Hinweise deuten darauf hin, dass mehrere gefaelschte koenigliche Erlasse, Transportrechte und Quarantaenebefehle gleichzeitig im Umlauf sind. Erfahrene Ermittler gesucht, die Archiv, Kanzlei und Botennetz pruefen koennen.",
+      "auftraggeber": "Abenteurergilde und verdeckte Kontakte aus der Kanzlei",
+      "briefing": "Ein lang angelegter Auftrag: Die Gruppe muss Faelschungen identifizieren, den Botenapparat infiltrieren, echte Dokumente schuetzen und den politischen Nutzniesser entlarven, bevor die Stadt nach falschen Befehlen handelt.",
       "objectives": [
-        "Reconstruct at least two false remission paths.",
-        "Find the Faelscheratelier or the issuing site.",
-        "Secure robust evidence that stands up to council or crown.",
-        "Prevent the most dangerous cases from being carried out."
+        "Mindestens zwei gefaelschte Erlasswege rekonstruieren.",
+        "Das Faelscheratelier oder die Ausgabestelle finden.",
+        "Belastbare Beweise sichern, die vor Rat oder Krone standhalten.",
+        "Die Vollstreckung der gefaehrlichsten Faelschungen verhindern."
       ],
       "complications": [
-        "Higher names appear in the chain.",
-        "A part of the guard already executes orders of good faith.",
-        "The Faelscher use real archive entries as camouflage."
+        "Hochgestellte Namen tauchen in der Kette auf.",
+        "Ein Teil der Wache vollstreckt Befehle bereits guten Glaubens.",
+        "Die Faelscher nutzen echte Archiveintraege als Tarnung."
       ],
       "clues": [
-        "Wax, paper and border markings differ minimally from real pieces.",
-        "Several messenger routes intersect at an abandoned law firm with concealed access."
+        "Wachs, Papier und Randmarkierungen unterscheiden sich minimal von echten Stuecken.",
+        "Mehrere Botenrouten ueberschneiden sich an einer verlassenen Kanzlei mit verdecktem Zugang."
       ],
       "rewards": [
-        "430 GP",
-        "Temporary access to archives and seals",
-        "A strong letter of recommendation to court or council",
-        "A Resilient Political Favor"
+        "430 GM",
+        "Archiv- und Siegelzugang auf Zeit",
+        "Ein starkes Empfehlungsschreiben an Hof oder Rat",
+        "Ein belastbarer politischer Gefallen"
       ],
       "outcomes": {
-        "success": "The Faelschernetz is exposed and several false commands are cancelled.",
-        "partial": "The flares stop, but the clients remain only partially concealed visible.",
-        "failure": "The group prevents individuals, but the power game continues to tip in favor of the enemies."
+        "success": "Das Faelschernetz wird offengelegt und mehrere Fehlbefehle werden annulliert.",
+        "partial": "Die Faelschungen stoppen, doch die Auftraggeber bleiben nur teilweise verdeckt sichtbar.",
+        "failure": "Die Gruppe verhindert Einzelnes, aber das Machtspiel kippt weiter zu Gunsten der Feinde."
       }
     },
     "3": {
       "id": "AG-050",
-      "titel": "The Three Circles of Audience",
+      "titel": "Die drei Kreise der Audienz",
       "tier": "Platinum",
-      "aushang": "Platinum commission. There are references to three coupled secret meetings of guilds, temples and underworlds. Target: infiltration, evidence-keeping and assignment of files, beneficiaries and blackmailed people.",
-      "auftraggeber": "Secret Committee of the Adventurer Guild",
-      "briefing": "The mission is long and risky: three events in different locations must be observed or infiltrated, the group must link information without being too early to arrive and then bring hard evidence to the right place.",
+      "aushang": "Platinauftrag. Es gibt Hinweise auf drei gekoppelte Geheimtreffen von Gilden, Tempeln und Unterwelt. Ziel: Infiltration, Beweissicherung und Zuordnung von Taetern, Nutzniessern und Erpressten. Nur bewaehrte Teams.",
+      "auftraggeber": "Verdeckter Ausschuss der Abenteurergilde",
+      "briefing": "Der Auftrag ist lang und riskant: Drei Veranstaltungen an unterschiedlichen Orten muessen beobachtet oder infiltriert werden. Die Gruppe muss Informationen verknuepfen, ohne zu frueh aufzufliegen, und anschliessend harte Beweise an den richtigen Ort bringen.",
       "objectives": [
-        "At least two of the three meetings are undetected or infiltrate.",
-        "Connections between subscribers and the supply network.",
-        "Differentiate the guilty from the blackmailed.",
-        "With the secured evidence, escape and take them to a reliable place."
+        "Mindestens zwei der drei Treffen unentdeckt beobachten oder infiltrieren.",
+        "Verbindungen zwischen Teilnehmern und Liefernetz belegen.",
+        "Schuldige von bloss Erpressten unterscheiden.",
+        "Mit den gesicherten Beweisen entkommen und sie an eine verlaessliche Stelle bringen."
       ],
       "complications": [
-        "The meetings use various camouflages: donation evening, small temple ceremony, trade meal.",
-        "Some participants are potential associates if you treat them right.",
-        "The enemies deliberately test for treason in their own ranks."
+        "Die Treffen nutzen verschiedene Tarnungen: Spendenabend, kleine Tempelzeremonie, Handelsmahl.",
+        "Einige Teilnehmer sind potentielle Verbuendete, wenn man sie richtig behandelt.",
+        "Die Feinde testen absichtlich auf Verrat in den eigenen Reihen."
       ],
       "clues": [
-        "The same names never appear directly, but the same money streems and transport signs do.",
-        "Beneficial front organizations link several centers of power together."
+        "Dieselben Namen tauchen nie direkt auf, aber dieselben Geldstroeme und Transportzeichen schon.",
+        "Wohltaetige Frontorganisationen verbinden mehrere Machtzentren miteinander."
       ],
       "rewards": [
-        "440 GP",
-        "Permanent contact with a covert whistleblower network",
-        "Access to a secure Guild House",
-        "A one-time diplomatic or criminal favor"
+        "440 GM",
+        "Dauerhafter Kontakt zu einem verdeckten Informantennetz",
+        "Zugang zu einem sicheren Haus der Gilde",
+        "Ein einmaliger diplomatischer oder krimineller Gefallen"
       ],
       "outcomes": {
-        "success": "The power structure behind the plot is exposed and several opponents become vulnerable at the same time.",
-        "partial": "One circle is blown up, but the others go deeper underground.",
-        "failure": "The group flies up and becomes part of the enemy’s telling."
+        "success": "Die Machtstruktur hinter dem Komplott wird aufgedeckt und mehrere Gegner werden zugleich verwundbar.",
+        "partial": "Ein Kreis wird gesprengt, aber die anderen gehen tiefer in den Untergrund.",
+        "failure": "Die Gruppe fliegt auf und wird selbst Teil der Erzaehlung des Feindes."
       }
     },
     "4": {
       "id": "AG-051",
-      "titel": "Lower Town Zero",
+      "titel": "Untere Stadt Null",
       "tier": "Platinum",
-      "aushang": "Under the lower city, there appears to be a second hidden distribution level with mixing chambers, canals and emergency depots, which aims to explore, secure and shut down this level.",
-      "auftraggeber": "Adventurer Guild with support of the Waterhueter",
-      "briefing": "A longer dungeon and investigation mission: to find a way in, map the underground infrastructure, separate workers and guards, secure samples and shut down the plant without flooding half of the lower city.",
+      "aushang": "Platinauftrag. Unter der Unterstadt existiert offenbar eine zweite, verborgene Verteilebene mit Mischkammern, Kanaelen und Notdepots. Ziel ist die Erkundung, Sicherung und Abschaltung dieser Ebene. Lebensgefahr wahrscheinlich.",
+      "auftraggeber": "Abenteurergilde mit Unterstuetzung der Wasserhueter",
+      "briefing": "Ein laengerer Dungeon- und Ermittlungsauftrag: Einstieg finden, die unterirdische Infrastruktur kartieren, Arbeiter und Wachen voneinander trennen, Proben sichern und die Anlage abschalten, ohne die halbe Unterstadt zu ueberfluten.",
       "objectives": [
-        "Find the entry and main axis of the sub-installation.",
-        "Mixed equipment, pipes and reservoirs.",
-        "Securing forced laborers or bystanders if possible.",
-        "Controlled shutdown or rendering the system unusable."
+        "Einstieg und Hauptachse der Unteranlage finden.",
+        "Mischgeraete, Leitungen und Reservoire dokumentieren.",
+        "Zwangsarbeiter oder Unbeteiligte wenn moeglich lebend sichern.",
+        "Die Anlage kontrolliert abschalten oder unbrauchbar machen."
       ],
       "complications": [
-        "Self-flooding, poisonous dampers and emergency closures make the way back unsafe.",
-        "Armed guards and paid saboteurs know the fee better than any guard.",
-        "A false lever can destroy the evidence."
+        "Selbstflutung, giftige Daempfe und Notverschluesse machen den Rueckweg unsicher.",
+        "Bewaffnete Aufseher und bezahlte Saboteure kennen die Gaenge besser als jede Wache.",
+        "Ein falscher Hebel kann die Beweise vernichten."
       ],
       "clues": [
-        "Several lines correspond to exactly known hotspots on the surface.",
-        "Substance variants are sorted by species, destination and target area."
+        "Mehrere Leitungsstraenge entsprechen exakt bekannten Hotspots an der Oberflaeche.",
+        "Substanzvarianten sind nach Tierart, Ausloeser und Zielviertel sortiert."
       ],
       "rewards": [
-        "450 GP",
-        "Share of confiscated goods worth 60 GP",
-        "Great respect for Guild and Waterguards",
-        "Preferred access to later special contracts"
+        "450 GM",
+        "Anteil an beschlagnahmter Ware im Wert von 60 GM",
+        "Grosser Respekt bei Gilde und Wasserhuetern",
+        "Bevorzugter Zugriff auf spaetere Sonderauftraege"
       ],
       "outcomes": {
-        "success": "The sub-installation is folding, and the logistical heart of the network is broken.",
-        "partial": "The plant is severely damaged, but a branch escapes with core documents.",
-        "failure": "The facility floods and grazes evidence and possible witnesses."
+        "success": "Die Unteranlage faellt, und das logistische Herz des Netzwerks ist gebrochen.",
+        "partial": "Die Anlage wird schwer beschaedigt, doch ein Zweig entkommt mit Kernunterlagen.",
+        "failure": "Die Anlage flutet und begraebt Beweise und moegliche Zeugen."
       }
     },
     "5": {
       "id": "AG-052",
-      "titel": "The courtyard behind the mirror",
+      "titel": "Der Hof hinter dem Spiegel",
       "tier": "Platinum",
-      "aushang": "Platinum commission. A series of traces point to a hidden court circle that steers animal chaos, falconing and policy action at the same time. Experienced teams are sought to unmask the circuit without triggering a state collapse.",
-      "auftraggeber": "Adventurer Guild in strictly confidential agreement with the crown",
-      "briefing": "This mission requires several stages: hoefic infiltration, proof-leading, protection of individual witnesses and access to an inner circle if necessary; open violence can have catastrophic consequences, as well as false rompling.",
+      "aushang": "Platinauftrag. Eine Reihe von Spuren deutet auf einen verdeckten Hofzirkel hin, der Tierchaos, Faelschungen und politische Massnahmen zugleich steuert. Erfahrene Teams werden gesucht, um den Zirkel zu enttarnen, ohne einen Staatskollaps auszuloesen.",
+      "auftraggeber": "Abenteurergilde in streng vertraulicher Absprache mit der Krone",
+      "briefing": "Dieser Auftrag verlangt mehrere Phasen: hoefische Infiltration, Beweisfuehrung, Schutz einzelner Zeugen und gegebenenfalls Zugriff auf einen inneren Kreis. Offene Gewalt kann katastrophale Folgen haben, falsches Zoegern ebenso.",
       "objectives": [
-        "Identify the inner circle.",
-        "Secure robust evidence against at least two high-level stakeholders.",
-        "Protect instruments or documents before cleaning.",
-        "Allowing access without triggering civil war or coup."
+        "Den inneren Zirkel identifizieren.",
+        "Belastbare Beweise gegen mindestens zwei hochrangige Beteiligte sichern.",
+        "Schluesselzeugen oder Dokumente vor Bereinigung schuetzen.",
+        "Einen Zugriff ermoeglichen, ohne Buergerkrieg oder Putsch auszuloesen."
       ],
       "complications": [
-        "Not every nobleman in the circle is Taeter; some are blackmailed or manipulated.",
-        "Several sides want to play the group against each other.",
-        "An exposed opponent could immediately declare the emergency."
+        "Nicht jeder Adlige im Zirkel ist Taeter; manche sind erpresst oder manipuliert.",
+        "Mehrere Seiten wollen die Gruppe gegeneinander ausspielen.",
+        "Ein entlarvter Gegner koennte sofort den Notstand ausrufen lassen."
       ],
       "clues": [
-        "The deliveries and donations all go to the same court households.",
-        "Several seemingly independent decisions together create a pattern of planned crisis."
+        "Liefer- und Spendenwege enden in denselben hoefischen Haushalten.",
+        "Mehrere scheinbar unabhaengige Entscheidungen ergeben zusammen ein Muster geplanter Krise."
       ],
       "rewards": [
-        "460 GP",
-        "Court access and a letter of protection from the crown",
-        "A powerful political favor",
-        "A permanently elevated rank or reputation in the guild"
+        "460 GM",
+        "Hofzugang und ein Schutzbrief der Krone",
+        "Ein maechtiger politischer Gefallen",
+        "Ein dauerhaft erhoehter Rang oder Ruf in der Gilde"
       ],
       "outcomes": {
-        "success": "The court circle is exposed and the crisis politically controllable.",
-        "partial": "Part of the circle falls, but the largest figure escapes direct guilt.",
-        "failure": "The coven lives on and directs the suspicion to others or to the guild."
+        "success": "Der Hofzirkel wird enttarnt und die Krise politisch kontrollierbar.",
+        "partial": "Ein Teil des Zirkels faellt, doch die groesste Figur entzieht sich der direkten Schuld.",
+        "failure": "Der Zirkel ueberlebt und lenkt den Verdacht auf andere oder auf die Gilde."
       }
     },
     "6": {
       "id": "AG-053",
-      "titel": "The Last Parade",
+      "titel": "Die letzte Parade",
       "tier": "Platinum",
-      "aushang": "Platinum commission. Several indications suggest that an upcoming royal parade is to be abused as a final outlet for flat-out animal chaos, mass panic and political cleanup. Immediate readiness required.",
-      "auftraggeber": "Adventurer Guild with Koenlich emergency seal",
-      "briefing": "The mission combines protective mission, investigation closure and possible final access: the parade must be secured, triggers shut down, animals and audiences protected and the masterminds on site or in the background.",
+      "aushang": "Platinauftrag. Mehrere Hinweise deuten darauf hin, dass eine bevorstehende koenigliche Parade als finaler Ausloeser fuer flaechendeckendes Tierchaos, Massenpanik und politische Saeuberung missbraucht werden soll. Sofortige Einsatzbereitschaft erforderlich.",
+      "auftraggeber": "Abenteurergilde mit koeniglicher Notsiegelung",
+      "briefing": "Der Auftrag vereint Schutzmission, Ermittlungsabschluss und moeglichen Endzugriff: Die Parade muss gesichert, Trigger stillgelegt, Tiere und Publikum geschuetzt und die Drahtzieher vor Ort oder im Hintergrund gestellt werden.",
       "objectives": [
-        "Parade trail, animal areas and sound sources check in advance.",
-        "Decommission at least two triggers or sabotage points.",
-        "Preventing panic in the audience and mass culling.",
-        "wire-pulling or exposing the wire-drawing device or its operational line."
+        "Paradeweg, Tierbereiche und Klangquellen im Voraus pruefen.",
+        "Mindestens zwei Trigger oder Sabotagepunkte stilllegen.",
+        "Panik im Publikum und Massenkeulungen verhindern.",
+        "Drahtzieher oder deren Einsatzleitung stellen oder entlarven."
       ],
       "complications": [
-        "The parade itself generates many noises, movements and political attack surfaces.",
-        "Each party of the Reich interprets the event differently and immediately exploits mistakes.",
-        "An open failure could permanently weaken the crown or guild."
+        "Die Parade selbst erzeugt viele Geraeusche, Bewegungen und politische Angriffsflaechen.",
+        "Jede Partei des Reichs deutet das Ereignis anders und nutzt Fehler sofort aus.",
+        "Ein offener Fehlschlag koennte die Krone oder die Gilde dauerhaft schwaechen."
       ],
       "clues": [
-        "Fanfares, bells, animal care and supply chains are intertwined.",
-        "Part of the apparent security measures are themselves part of the plan."
+        "Fanfaren, Glocken, Tierpflege und Lieferketten greifen exakt ineinander.",
+        "Ein Teil der scheinbaren Sicherheitsmassnahmen ist selbst Teil des Plans."
       ],
       "rewards": [
-        "500 GP",
-        "Cooperative recognition or a large letter of protection",
-        "Access to high-level resources of the guild",
-        "A permanent, secular or politically significant favor"
+        "500 GM",
+        "Koenigliche Anerkennung oder grosser Schutzbrief",
+        "Zugang zu hochrangigen Ressourcen der Gilde",
+        "Ein dauerhafter, weltlich oder politisch bedeutsamer Gefallen"
       ],
       "outcomes": {
-        "success": "The parade is saved and the network behind the conspiracy visibly collapses.",
-        "partial": "The disaster is reduced, but not completely prevented; some Koepfe escape.",
-        "failure": "The parade ends in disaster and a new order lays claim to the city."
+        "success": "Die Parade wird gerettet und das Netzwerk hinter der Verschwoerung bricht sichtbar zusammen.",
+        "partial": "Die Katastrophe wird verkleinert, aber nicht voellig verhindert; einige Koepfe entkommen.",
+        "failure": "Die Parade endet im Desaster und eine neue Ordnung erhebt Anspruch auf die Stadt."
       }
     },
     "id": "abenteuergilde-auftraege-platin",
-    "titel": "Adventurers' Guild Jobs (Platinum)",
-    "description": "Platinum contracts of the Adventurer Guild as a unique random table with full order entries.",
+    "titel": "Abenteuergilde-Auftraege Platin",
+    "description": "Platin-Auftraege der Abenteurergilde als eigenstaendige Zufallstabelle mit vollstaendigen Auftragseintraegen.",
     "tier": "Platin",
     "dice": 6,
     "parts": false
@@ -2615,572 +2615,572 @@ export const TABLE_DATA_BY_FILE = {
   "abenteuergilde-auftraege-silber.json": {
     "1": {
       "id": "AG-004",
-      "titel": "The barn of screams",
+      "titel": "Die Scheune der Schreie",
       "tier": "Silver",
-      "hook": "A whole court is locked; from the barn you hear noise, but no one dares to enter.",
-      "briefing": "The animals inside are going crazy. The owner has disappeared.",
+      "hook": "Ein ganzer Hof ist verriegelt; aus der Scheune hört man Krachen, aber niemand traut sich hinein.",
+      "briefing": "Die Tiere im Inneren sind am Durchdrehen. Der Besitzer ist verschwunden.",
       "objectives": [
-        "Securing barn, saving animals, avoiding fire.",
-        "Finding the missing owner.",
-        "Connect to supply chains (feed distributors, stable masters)."
+        "Scheune sichern, Tiere retten, Brand vermeiden.",
+        "Den verschwundenen Besitzer finden.",
+        "Verbindung zu Lieferketten (Futterhändler, Stallmeister) herstellen."
       ],
       "complications": [
-        "An alchemical device in the hay soil emits irregular vapor.",
-        "The owner was in debt; underworld interests meddle with."
+        "Ein alchemistisches Gerät im Heuboden stößt unregelmäßig Dampf aus.",
+        "Der Besitzer war verschuldet; Unterweltinteressen mischen mit."
       ],
       "clues": [
-        "An inconspicuous gray dust in cracks – briefly visible under UV/fairy light.",
-        "A delivery note with a false seal."
+        "Ein unscheinbarer grauer Staub in Ritzen – unter UV/Feenlicht kurz sichtbar.",
+        "Ein Lieferschein mit falschem Siegel."
       ],
       "outcomes": {
-        "success": "Equipment/dust secured; trace to feed dealer.",
-        "partial": "Barn damaged; claim for compensation.",
-        "failure": "Fire; City Guard takes over and seals everything."
+        "success": "Gerät/Staub gesichert; Spur zu Futterhändler.",
+        "partial": "Scheune beschädigt; Entschädigungsforderung.",
+        "failure": "Brand; Stadtwache übernimmt und versiegelt alles."
       }
     },
     "2": {
       "id": "AG-005",
-      "titel": "Battlefield of the hooves",
+      "titel": "Schlachtfeld der Hufe",
       "tier": "Silver",
-      "hook": "At the market race day, horses go crazy, run into the crowd, trample stalls.",
-      "briefing": "The guild must protect the crowd and find out why tournament horses are affected.",
+      "hook": "Beim Markt-Renntag drehen Pferde durch, rennen in die Menge, zertrampeln Stände.",
+      "briefing": "Die Gilde muss die Menge schützen und herausfinden, warum ausgerechnet Turnierpferde betroffen sind.",
       "objectives": [
-        "Horses stop (nets, calming, barriers).",
-        "Inspect stables: saddle, water, hay, hoof oil.",
-        "Identify suspects in the crowd (saboteurs, dealers, guard)."
+        "Pferde stoppen (Netze, Beruhigung, Barrieren).",
+        "Stallungen untersuchen: Sattelzeug, Wasser, Heu, Huföl.",
+        "Verdächtige in der Menge identifizieren (Saboteure, Händler, Wache)."
       ],
       "complications": [
-        "The general uses the opportunity for more guard presence and curfews.",
-        "A competitor publicly accuses the craftsman candidate."
+        "Der General nutzt die Gelegenheit für mehr Wachenpräsenz und Ausgangssperren.",
+        "Ein Konkurrent beschuldigt öffentlich den Handwerker-Kandidaten."
       ],
       "clues": [
-        "Husband oil comes from a new batch; odor neutral but temperature dependent.",
-        "A stable boy was bribed to use 'just a little bit of oil'."
+        "Huföl stammt aus einer neuen Charge; Geruch neutral, aber temperaturabhängig.",
+        "Ein Stallbursche wurde bestochen, 'nur ein bisschen Öl' zu verwenden."
       ],
       "outcomes": {
-        "success": "Evidence of manipulated supply chain.",
-        "partial": "Nobles injured; political pressure increases.",
-        "failure": "Market collapses; mistrust of guild."
+        "success": "Beweis für manipulierte Lieferkette.",
+        "partial": "Adliger verletzt; politischer Druck steigt.",
+        "failure": "Markt kollabiert; Misstrauen gegen Gilde."
       }
     },
     "3": {
       "id": "AG-006",
-      "titel": "Fever in the fish pond",
+      "titel": "Fieber im Fischteich",
       "tier": "Silver",
-      "hook": "Fish die in the fish ponds on the outskirts of the city, and water birds attack people.",
-      "briefing": "The water guards fear pestilence; the temple calls for purification.",
+      "hook": "In den Fischteichen am Stadtrand sterben Fische, und Wasservögel greifen Menschen an.",
+      "briefing": "Die Wasserhüter fürchten Seuche; der Tempel ruft nach Reinigung.",
       "objectives": [
-        "Find water source upstream.",
-        "Take samples and deliver them to the magical university.",
-        "They drive wild birds without killing them."
+        "Wasserquelle upstream finden.",
+        "Proben nehmen und an die magische Universität liefern.",
+        "Wildvögel vertreiben, ohne sie zu töten."
       ],
       "complications": [
-        "A mill owner blocks access (fear of guilt).",
-        "The substance is invisible to humanoids, but causes hallucinations in monsters."
+        "Ein Mühlenbesitzer blockiert Zugang (hat Angst vor Schuld).",
+        "Die Substanz ist für Humanoide unsichtbar, aber verursacht Halluzinationen bei Monstern."
       ],
       "clues": [
-        "On the shoreline is an invisible film that reacts to salt.",
-        "An underground drain leads towards old workshop canals."
+        "An der Uferlinie klebt ein unsichtbarer Film, der auf Salz reagiert.",
+        "Ein unterirdischer Abfluss führt Richtung alte Werkstattkanäle."
       ],
       "outcomes": {
-        "success": "Track into sewers/old workshops.",
-        "partial": "University calls for quarantine; trade suffers.",
-        "failure": "Temple declares it a divine wrath; riots."
+        "success": "Spur in die Kanalisation/alte Werkstätten.",
+        "partial": "Universität fordert Quarantäne; Handel leidet.",
+        "failure": "Tempel erklärt es zum göttlichen Zorn; Unruhen."
       }
     },
     "4": {
       "id": "AG-009",
-      "titel": "Masters' examination",
+      "titel": "Prüfung der Meister",
       "tier": "Silver",
-      "hook": "The Craftsman Guild asks the guild for neutral observers for the selection metrics – after sabotage incidents.",
-      "briefing": "Officially, it's about fairness. Unofficially, some masters fear that the strays will hijack the process.",
+      "hook": "Die Handwerkergilde bittet die Gilde um neutrale Beobachter für die Auswahlmetriken – nach Sabotagevorfällen.",
+      "briefing": "Offiziell geht es um Fairness. Inoffiziell fürchten einige Meister, dass die Streuner den Prozess kapern.",
       "objectives": [
-        "Secure test stations (material, tools, orders).",
-        "Document irregularities without taking sides.",
-        "Catch a saboteur in the act."
+        "Prüfstationen sichern (Material, Werkzeuge, Aufträge).",
+        "Unregelmäßigkeiten dokumentieren, ohne Partei zu ergreifen.",
+        "Einen Saboteur auf frischer Tat ertappen."
       ],
       "complications": [
-        "The craftsman candidate is helpful and competent; rivals seem paranoid.",
-        "The general uses every scandal to put the city guard in the guild."
+        "Der Handwerker-Kandidat wirkt hilfsbereit und kompetent; Rivalen wirken paranoid.",
+        "Der General nutzt jeden Skandal, um Stadtwache in die Gilde zu setzen."
       ],
       "clues": [
-        "Sabotage method matches animal precipitation (same substance in lubricating oil/dust).",
-        "An exam room has tiny scratch marks in paw shape, but only as a marker for Dead Drop."
+        "Sabotage-Methode passt zu den Tier-Ausfällen (gleiche Substanz in Schmieröl/Staub).",
+        "Ein Prüfungsraum hat winzige Kratzspuren in Pfotenform, aber nur als Markierung für Dead Drop."
       ],
       "outcomes": {
-        "success": "Evidence of manipulation; political leverage against strays.",
-        "partial": "Evidence is not enough, but suspicion is growing.",
-        "failure": "Guild splits; ceremony becomes riskier."
+        "success": "Beweis für Manipulation; politischer Hebel gegen Streuner.",
+        "partial": "Beweise reichen nicht, aber Verdacht wächst.",
+        "failure": "Gilde spaltet sich; Zeremonie wird riskanter."
       }
     },
     "5": {
       "id": "AG-013",
-      "titel": "Scroll from the University",
+      "titel": "Schriftrolle aus der Universität",
       "tier": "Silver",
-      "hook": "The magical university needs escorts for an artifact transport convoy.",
-      "briefing": "A professor doesn’t want to say anything about the charge, but the route is delicate.",
+      "hook": "Die magische Universität braucht Eskorte für ein Artefakt-Transportkonvoi.",
+      "briefing": "Ein Professor will nichts über die Ladung sagen, aber die Route ist heikel.",
       "objectives": [
-        "Accompanying the convoy inconspicuously.",
-        "Prevent or fend off ambush.",
-        "Find out who betrayed the route."
+        "Konvoi unauffällig begleiten.",
+        "Hinterhalt verhindern oder abwehren.",
+        "Herausfinden, wer die Route verraten hat."
       ],
       "complications": [
-        "A student has secretly traveled (and triggers problems).",
-        "A magic interference impulse temporarily overrides protective spells."
+        "Ein Student ist heimlich mitgereist (und löst Probleme aus).",
+        "Ein magischer Störimpuls setzt Schutzzauber zeitweise außer Kraft."
       ],
       "rewards": [
-        "Access to library resources",
-        "A unique magic service (Identify/Remove Curse etc.)"
+        "Zugang zu Bibliotheksressourcen",
+        "Ein einmaliger magischer Dienst (Identify/Remove Curse etc.)"
       ]
     },
     "6": {
       "id": "AG-016",
-      "titel": "Border fire",
+      "titel": "Grenzbrand",
       "tier": "Silver",
-      "hook": "At the northern border, signal fires burn wrongly; a fort reports infiltration.",
-      "briefing": "The general wants to get a quick clarification before panic arises.",
+      "hook": "An der Nordgrenze brennen Signalfeuer falsch; ein Fort meldet Infiltration.",
+      "briefing": "Der General will schnelle Aufklärung, bevor Panik entsteht.",
       "objectives": [
-        "Travel to the Fort and check the situation.",
-        "Find saboteurs (traces, codes, insiders).",
-        "Repair/secure signal network."
+        "Zum Fort reisen und Lage prüfen.",
+        "Saboteure finden (Spuren, Codes, Insider).",
+        "Signalnetz reparieren/absichern."
       ],
       "complications": [
-        "The commander on the ground is loyal to the general, not the king.",
-        "The 'saboteurs' are refugees seeking protection."
+        "Der Kommandant vor Ort ist loyal zum General, nicht zum König.",
+        "Die 'Saboteure' sind Flüchtlinge, die Schutz suchen."
       ],
       "rewards": [
-        "Military equipment",
-        "A letter of recommendation (or hostility) from the general"
+        "Militärische Ausrüstung",
+        "Ein Empfehlungsschreiben (oder Feindschaft) des Generals"
       ]
     },
     "7": {
       "id": "AG-018",
-      "titel": "Shadows over the Theater",
+      "titel": "Schatten über dem Theater",
       "tier": "Silver",
-      "hook": "A theater director asks: Someone sabotages performances with illusion magic.",
-      "briefing": "The theatre is politically important – opinions are made there.",
+      "hook": "Ein Theaterdirektor bittet: Jemand sabotiert Aufführungen mit Illusionsmagie.",
+      "briefing": "Das Theater ist politisch wichtig – dort werden Meinungen gemacht.",
       "objectives": [
-        "Debunk saboteur (backstage, rehearsals, audience space).",
-        "Save the performance without panic.",
-        "Exposing the motive: money, politics, revenge."
+        "Saboteur entlarven (Backstage, Proben, Publikumsraum).",
+        "Aufführung retten, ohne Panik.",
+        "Motiv aufdecken: Geld, Politik, Rache."
       ],
       "complications": [
-        "The saboteur is a celebrated artist with immunity by patron.",
-        "A real, dangerous illusion derailed (panic stamp)."
+        "Der Saboteur ist ein gefeierter Künstler mit Immunität durch Patron.",
+        "Eine echte, gefährliche Illusion entgleist (Panikstempel).\"],"
       ],
       "rewards": [
-        "Influence in the cultural scene",
-        "Information on rumor campaigns (Bard network)"
+        "Einfluss in der Kulturszene",
+        "Hinweise auf Gerüchtekampagnen (Barden-Netzwerk)"
       ]
     },
     "8": {
       "id": "AG-023",
-      "titel": "Smoke over the doors",
+      "titel": "Rauch ueber den Gaerten",
       "tier": "Silver",
-      "aushang": "Wanted: discreet, capable adventurers for the Botanical Garden. Bees, peacocks and ornamentals are out of the way, and from a garage haze rises at night. No public panic, good pay.",
-      "auftraggeber": "Administrator of the Botanical Garden, on behalf of the Foerderkreis",
-      "briefing": "A silver order for people with a steady hand: visitors must be protected, the garage examined and the cause of the haze determined without bringing the powerful donors against the guild.",
+      "aushang": "Gesucht: diskrete, faehige Abenteurer fuer den Botanischen Garten. Bienen, Pfauen und Ziertiere sind ausser Rand und Band, und aus einem Gewaechshaus steigt nachts violetter Dunst auf. Keine oeffentliche Panik, gute Bezahlung.",
+      "auftraggeber": "Verwalterin des Botanischen Gartens, im Namen des Foerderkreises",
+      "briefing": "Ein Silberauftrag fuer Personen mit ruhiger Hand: Besucher muessen geschuetzt, das Gewaechshaus untersucht und die Ursache des Dunsts festgestellt werden, ohne die maechtigen Spender gegen die Gilde aufzubringen.",
       "objectives": [
-        "Secure or evacuate visitors and staff.",
-        "Weakness, watering and duenger testing.",
-        "Secure a haze sample for examination."
+        "Besucher und Personal sichern oder evakuieren.",
+        "Gewaechshaus, Bewaesserung und Duenger pruefen.",
+        "Eine Dunstprobe fuer Untersuchung sichern."
       ],
       "complications": [
-        "The garden management conceals illegal acceleration attempts with plants.",
-        "A beekeeper uses the situation for accusations against rivals."
+        "Die Gartenleitung verschweigt illegale Beschleunigungsversuche mit Pflanzen.",
+        "Ein Bienenzuechter nutzt die Lage fuer Anschuldigungen gegen Rivalen."
       ],
       "clues": [
-        "The reaction is increased under heat and high humidity.",
-        "A hidden pipe system leads to an old herb clove."
+        "Die Reaktion verstaerkt sich bei Waerme und hoher Feuchtigkeit.",
+        "Ein verborgenes Rohrsystem fuehrt zu einer alten Kraeuterkueche."
       ],
       "rewards": [
-        "80 GP",
-        "Rare herbs or seeds worth 25 GP",
-        "A favour of the botanical Foerderkreis"
+        "80 GM",
+        "Seltene Kraeuter oder Saaten im Wert von 25 GM",
+        "Ein Gefallen des botanischen Foerderkreises"
       ],
       "outcomes": {
-        "success": "The herb clove is unmasked as a distribution point.",
-        "partial": "The garden is closed, but those responsible escape for the time being.",
-        "failure": "The evidence is destroyed and the garden is politically sealed."
+        "success": "Die Kraeuterkueche wird als Verteilerstelle entlarvt.",
+        "partial": "Der Garten wird geschlossen, aber die Verantwortlichen entgehen vorerst.",
+        "failure": "Die Beweise werden vernichtet und der Garten wird politisch versiegelt."
       }
     },
     "9": {
       "id": "AG-024",
-      "titel": "The Bell in the Shaft",
+      "titel": "Die Glocke im Schacht",
       "tier": "Silver",
-      "aushang": "Mining order: bats, pit ponies and goats go off when the alarm bell strikes. Resilient people are sought to secure the foerder stollen and clear up in the shaft. Danger allowance included.",
-      "auftraggeber": "Quarry and Ore Community on the Nordgrat",
-      "briefing": "The clients do not want to shut down the company until there is clarity. Adventurers are supposed to protect animals and workers, check sound sources and document possible sabotage.",
+      "aushang": "Bergwerksauftrag: Fledermaeuse, Grubenponys und Lastziegen drehen beim Schlagen der Alarmglocke durch. Gesucht werden belastbare Leute zur Sicherung der Foerderstollen und Aufklaerung im Schacht. Gefahrenzulage inklusive.",
+      "auftraggeber": "Steinbruch- und Erzgemeinschaft am Nordgrat",
+      "briefing": "Die Auftraggeber wollen den Betrieb nicht stilllegen, bevor Klarheit herrscht. Abenteurer sollen Tiere und Arbeiter schuetzen, Klangquellen pruefen und moegliche Sabotage dokumentieren.",
       "objectives": [
-        "Ensure stables and foerder roads.",
-        "Bell, cable pulls and ore dust deposits.",
-        "Soothe animals or remove them from the critical tunnel section."
+        "Stallungen und Foerderwege sichern.",
+        "Glocke, Seilzuege und Erzstaubablagerungen untersuchen.",
+        "Tiere beruhigen oder aus dem kritischen Stollenabschnitt bringen."
       ],
       "complications": [
-        "A foremen is falsifying security reports.",
-        "A secondary shaft is partially enclosed."
+        "Ein Vorarbeiter faelscht Sicherheitsberichte.",
+        "Ein Nebenschacht ist teilweise eingestuerzt."
       ],
       "clues": [
-        "On the bell-joch sits a reactive back stand.",
-        "The most violent reactions occur only in a certain side stroll."
+        "Auf dem Glockenjoch sitzt ein reaktiver Rueckstand.",
+        "Die heftigsten Reaktionen treten nur in einem bestimmten Seitenstollen auf."
       ],
       "rewards": [
-        "90 GP",
-        "Mining allowance in ore or raw metal valued at 20 GP",
-        "Preferential right of transport or accommodation on the Nordgrat"
+        "90 GM",
+        "Bergwerkszulage in Erz oder Rohmetall im Wert von 20 GM",
+        "Vorzugsrecht auf Transport oder Unterkunft am Nordgrat"
       ],
       "outcomes": {
-        "success": "The resonance source is detected and a deeper sabotage trace is secured.",
-        "partial": "Operation is continuing, but the problem has only been contained.",
-        "failure": "A new collapse destroys traces and costs trust."
+        "success": "Die Resonanzquelle wird entdeckt und eine tiefere Sabotagespur gesichert.",
+        "partial": "Der Betrieb laeuft weiter, doch das Problem ist nur eingedaemmt.",
+        "failure": "Ein neuer Einsturz zerstoert Spuren und kostet Vertrauen."
       }
     },
     "10": {
       "id": "AG-025",
-      "titel": "The Weir on the Black Bach",
+      "titel": "Das Wehr am schwarzen Bach",
       "tier": "Silver",
-      "aushang": "Eels, otters and waterbirds behave aggressively, locks jamming and flooding threaten to flood.",
-      "auftraggeber": "West German water clay",
-      "briefing": "This is a task for the board, because speed counts: The weir must be secured, but at the same time water samples and possible feed lines should be documented.",
+      "aushang": "Soforthilfe am Stadtwehr gesucht. Aale, Otter und Wasservoegel verhalten sich aggressiv, die Schleusen klemmen, und Ueberschwemmung droht. Wer Ursache und Mechanik sichert, erhaelt guten Lohn.",
+      "auftraggeber": "Wasserhueter des Westwehrs",
+      "briefing": "Dies ist ein Auftrag fuer das Brett, weil Schnelligkeit zaehlt: Das Wehr muss gesichert werden, aber zugleich sollen Wasserproben und moegliche Zuleitungen dokumentiert werden.",
       "objectives": [
-        "operate locks or stabilize them as necessary.",
-        "Then, the water is turned up and down.",
-        "Compare factory cans and metal contacts."
+        "Schleusen bedienen oder notduerftig stabilisieren.",
+        "Wasserlaeufe ober- und unterhalb des Wehrs pruefen.",
+        "Werkkanaele und Metallkontakte vergleichen."
       ],
       "complications": [
-        "Mueller and Faerber block each other's trains.",
-        "A city council hastily calls for the opening of all locks."
+        "Mueller und Faerber blockieren einander die Zugaenge.",
+        "Ein Stadtrat fordert vorschnell das Oeffnen aller Schleusen."
       ],
       "clues": [
-        "The purple film sits especially where still water touches metal.",
-        "A side channel leads into old workshop wolves."
+        "Der violette Film sitzt besonders dort, wo stilles Wasser Metall beruehrt.",
+        "Ein Seitenkanal fuehrt in alte Werkstattgewoelbe."
       ],
       "rewards": [
-        "85 GP",
-        "Free passage for later travel",
-        "Letter of thanks from the water-creamers"
+        "85 GM",
+        "Freie Faehr- und Wehrpassage fuer spaetere Reisen",
+        "Dankesschreiben der Wasserhueter"
       ],
       "outcomes": {
-        "success": "The workshop wolves are discovered as an important trace.",
-        "partial": "The weir is holding, but the ills and trade are suffering.",
-        "failure": "A quarter is flooded and the evidence sinks into chaos."
+        "success": "Die Werkstattgewoelbe werden als wichtige Spur entdeckt.",
+        "partial": "Das Wehr haelt, doch Muehlen und Handel leiden.",
+        "failure": "Ein Viertel wird ueberschwemmt und die Beweislage versinkt im Chaos."
       }
     },
     "11": {
       "id": "AG-026",
-      "titel": "False feed, false oath",
+      "titel": "Falsches Futter, falscher Eid",
       "tier": "Silver",
-      "aushang": "Discreet assistance in the military depot is sought, unreliable dogs, barn falcons and messenger pigeons are being sought, neutral adventurers who undertake procurement and food testing are expected to remain silent.",
-      "auftraggeber": "Quartermaster Office, unofficially over a warehouse manager",
-      "briefing": "A classic silver order for blackboards with a political note: The depository should remain functional, but someone must check the deliveries and prove possible bribery.",
+      "aushang": "Diskrete Hilfe im Militaerdepot gesucht. Meldehunde, Stallfalken und Botentauben verhalten sich unzuverlaessig. Gesucht werden neutrale Abenteurer, die Beschaffung und Futterpruefung uebernehmen. Schweigepflicht erwartet.",
+      "auftraggeber": "Quartiermeisteramt, inoffiziell ueber einen Lagerverwalter",
+      "briefing": "Ein klassischer Silberauftrag fuers schwarze Brett mit politischer Note: Das Depot soll funktionstuechtig bleiben, aber jemand muss die Lieferungen pruefen und moegliche Bestechung nachweisen.",
       "objectives": [
-        "Test feed stores, water and care oils.",
-        "Secure at least one affected batch.",
-        "Track delivery route and procurement chain."
+        "Futterlager, Wasser und Pflegeoele pruefen.",
+        "Mindestens eine betroffene Charge sichern.",
+        "Lieferweg und Beschaffungskette nachverfolgen."
       ],
       "complications": [
-        "An officer tries to make incriminating evidence disappear.",
-        "Any delay is considered an attack on operational readiness."
+        "Ein Offizier versucht belastende Beweise verschwinden zu lassen.",
+        "Jede Verzoegerung wird als Angriff auf die Einsatzbereitschaft gewertet."
       ],
       "clues": [
-        "Only one new emergency charge is affected.",
-        "Several forms carry the same Faelscherhand."
+        "Nur eine neue Notfallcharge ist betroffen.",
+        "Mehrere Formulare tragen dieselbe Faelscherhand."
       ],
       "rewards": [
-        "95 GP",
-        "Militarizations and arrows or bolts for a group",
-        "A military permit for restricted zones"
+        "95 GM",
+        "Militaerrationen und Pfeile oder Bolzen fuer eine Gruppe",
+        "Ein militaerischer Passierschein fuer eingeschraenkte Zonen"
       ],
       "outcomes": {
-        "success": "Corruption in procurement is proven.",
-        "partial": "The animals are saved, but the office deports guilt.",
-        "failure": "Messenger routes collapse and the depot is closed."
+        "success": "Korruption in der Beschaffung wird belegbar.",
+        "partial": "Die Tiere werden gerettet, doch das Amt schiebt Schuld ab.",
+        "failure": "Botenrouten brechen zusammen und das Depot schottet sich ab."
       }
     },
     "12": {
       "id": "AG-027",
-      "titel": "The Menagerie of the Collector",
+      "titel": "Die Menagerie des Sammlers",
       "tier": "Silver",
-      "aushang": "Discreet use in a collector's home, exotic animals became aggressive during pre-flight, prudent people with experience in beast management are sought, and silence is rewarded.",
-      "auftraggeber": "Administrator of the House of Veler, on behalf of the collector",
-      "briefing": "The order is incredibly fine for a black board, but clear: secure the property, enclose animals and find out whether chest care, food or a guest is responsible.",
+      "aushang": "Diskreter Einsatz im Anwesen eines Sammlers gesucht. Exotische Tiere wurden waehrend einer Vorfuehrung aggressiv. Gesucht werden besonnene Leute mit Erfahrung im Umgang mit Bestien. Schweigen wird zusaetzlich belohnt.",
+      "auftraggeber": "Verwalter des Hauses Veler, im Namen des Sammlers",
+      "briefing": "Der Auftrag ist fuer ein schwarzes Brett ungewoehnlich fein, aber eindeutig: Das Anwesen sichern, Tiere einhegen und herausfinden, ob Kaefigpflege, Futter oder ein Gast verantwortlich ist.",
       "objectives": [
-        "Contain or divert animals that have escaped.",
-        "Inspect the feed chamber, kaefigschloesser and nursing ointments.",
-        "Involuntarily interrogate staff and guests."
+        "Ausgebrochene Tiere eindämmen oder umlenken.",
+        "Futterkammer, Kaefigschloesser und Pflegesalben untersuchen.",
+        "Personal und Gaeste unauffaellig befragen."
       ],
       "complications": [
-        "The collector wants to cover up every scandal.",
-        "A guest in the chaos wants to steal a rare animal."
+        "Der Sammler will jeden Skandal vertuschen.",
+        "Ein Gast moechte im Chaos ein seltenes Tier stehlen."
       ],
       "clues": [
-        "Several kaefigschloesser wear reactive oil.",
-        "A new perfume seems to irritate the animals additionally."
+        "Mehrere Kaefigschloesser tragen reaktives Oel.",
+        "Ein neues Parfum scheint die Tiere zusaetzlich zu reizen."
       ],
       "rewards": [
-        "100 GP",
-        "A valuable but uncritical curiosity from the collection",
-        "Invitation or Nameingang in better circles"
+        "100 GM",
+        "Eine wertvolle, aber unkritische Kuriositaet aus der Sammlung",
+        "Einladung oder Nameingang in besseren Kreisen"
       ],
       "outcomes": {
-        "success": "Care oil and perfume provide a resilient connection route.",
-        "partial": "The property remains quiet, but the client expresses silence.",
-        "failure": "An animal escapes to the city and shifts all attention."
+        "success": "Pflegeoel und Parfum liefern eine belastbare Verbindungsroute.",
+        "partial": "Das Anwesen bleibt ruhig, doch der Auftraggeber drueckt auf Schweigen.",
+        "failure": "Ein Tier entkommt in die Stadt und verschiebt alle Aufmerksamkeit."
       }
     },
     "13": {
       "id": "AG-042",
-      "titel": "The Cold Archive",
+      "titel": "Das kalte Archiv",
       "tier": "Silver",
-      "aushang": "Wanted: reliable adventurers for the city archives; several important files have iced, resorted or disappeared overnight; the archive needs discreet help before advice and guilds find out.",
-      "auftraggeber": "Archivist Tessa Mare",
-      "briefing": "An investigative silver order, which is to secure the archive, find missing files and check whether it is magic, theft or sabotage by an insider.",
+      "aushang": "Gesucht: verlaessliche Abenteurer fuer das Stadtarchiv. Mehrere wichtige Akten sind ueber Nacht vereist, umsortiert oder verschwunden. Das Archiv braucht diskrete Hilfe, bevor Rat und Gilden davon erfahren.",
+      "auftraggeber": "Archivar Tessa Mare",
+      "briefing": "Ein Silberauftrag mit Ermittlungscharakter. Die Gruppe soll das Archiv sichern, fehlende Akten finden und pruefen, ob es sich um Magie, Diebstahl oder Sabotage durch einen Insider handelt.",
       "objectives": [
-        "Secure the affected archive room.",
-        "Identify missing or manipulated files.",
-        "Finding the burglary or magic path."
+        "Die betroffenen Archivraeume sichern.",
+        "Fehlende oder manipulierte Akten identifizieren.",
+        "Den Einbruchs- oder Magiepfad finden."
       ],
       "complications": [
-        "An archivist has covered up mistakes himself and provides false information.",
-        "A frost magic has made protective seals partly unreadable."
+        "Ein Archivar hat selbst Fehler vertuscht und liefert falsche Angaben.",
+        "Ein Frostzauber hat Schutzsiegel teilweise unlesbar gemacht."
       ],
       "clues": [
-        "Only certain rows of cabinets are affected, and all contain construction or delivery contracts.",
-        "On a basement window, residues of alchemical maturation stick."
+        "Nur bestimmte Schrankreihen sind betroffen, und alle enthalten Bau- oder Liefervertraege.",
+        "An einem Kellerfenster kleben Reste alchemischen Reifs."
       ],
       "rewards": [
-        "82 GP",
-        "Archive access for later research",
-        "A certified copy of a rare plan or registry"
+        "82 GM",
+        "Archivzugang fuer spaetere Recherchen",
+        "Eine beglaubigte Kopie eines seltenen Plans oder Registers"
       ],
       "outcomes": {
-        "success": "The files are secured and a theft pattern becomes visible.",
-        "partial": "The damage is limited, but an important file remains.",
-        "failure": "The archive is sealed and the political situation is deteriorating."
+        "success": "Die Akten werden gesichert und ein Diebstahlmuster wird sichtbar.",
+        "partial": "Der Schaden wird begrenzt, aber eine wichtige Akte bleibt weg.",
+        "failure": "Das Archiv wird versiegelt und die politische Lage verhaertet sich."
       }
     },
     "14": {
       "id": "AG-043",
-      "titel": "The Caravan of Silent Hooves",
+      "titel": "Die Karawane der stillen Hufe",
       "tier": "Silver",
-      "aushang": "Wanted: experienced companion for a caravan whose draft animals hardly make sounds since two nights, but then suddenly panic. Goods and animals are valuable; discreet examination is desirable.",
-      "auftraggeber": "Master of Caravan Jara Venn",
-      "briefing": "A silver order between escort and investigation, the group is supposed to take the caravan safely to the nearest transhipment point, find out the cause of the strange animal behavior and decide whether a competitor or a batch of deliveries is behind it.",
+      "aushang": "Gesucht: erfahrene Begleitung fuer eine Karawane, deren Zugtiere seit zwei Naechten kaum noch Laute von sich geben, dann aber ploetzlich panisch ausschlagen. Ware und Tiere sind wertvoll; diskrete Untersuchung erwuenscht.",
+      "auftraggeber": "Karawanenmeisterin Jara Venn",
+      "briefing": "Ein Silberauftrag zwischen Eskorte und Ermittlung. Die Gruppe soll die Karawane sicher bis zum naechsten Umschlagplatz bringen, die Ursache des merkwuerdigen Tierverhaltens finden und klaeren, ob ein Konkurrent oder eine Liefercharge dahintersteckt.",
       "objectives": [
-        "Caravan, drivers and train animals on the risked route.",
-        "feed, hoof care, dishes and water fibers.",
-        "Identify the last transshipment point or a saboteur."
+        "Karawane, Treiber und Zugtiere auf der gefaehrdeten Strecke sichern.",
+        "Futter, Hufpflege, Geschirr und Wasserfaesser untersuchen.",
+        "Den letzten Umschlagplatz oder einen Saboteur identifizieren."
       ],
       "complications": [
-        "A part of the caravan guard secretly works for a rival knight.",
-        "The animals react to certain whistles and metal clays with delayed panic."
+        "Ein Teil der Karawanenwache arbeitet heimlich fuer einen rivalisierenden Haendler.",
+        "Die Tiere reagieren auf bestimmte Pfeifsignale und Metallklirren mit verzogerter Panik."
       ],
       "clues": [
-        "Several husks have an odorless, reactive oil.",
-        "The quietest animals were all trodden at the same well."
+        "An mehreren Hufriemen sitzt ein geruchloses, reaktives Oel.",
+        "Die stillsten Tiere wurden alle am selben Brunnen getraenkt."
       ],
       "rewards": [
-        "98 GP",
-        "Transportation place for a later journey",
-        "Trade contact with caravans and transhipment areas"
+        "98 GM",
+        "Transportplatz fuer eine spaetere Reise",
+        "Handelskontakt zu Karawanen und Umschlagplaetzen"
       ],
       "outcomes": {
-        "success": "The caravan reaches its destination and a transhipment point is digestible as a distribution point.",
-        "partial": "The goods arrive, but an animal is lost and the saboteur escapes.",
-        "failure": "The caravan disperses on the road, and several traces disappear with the cargo."
+        "success": "Die Karawane erreicht ihr Ziel und ein Umschlagplatz wird als Verteilerpunkt belastbar verdaechtig.",
+        "partial": "Die Ware kommt an, aber ein Tier geht verloren und der Saboteur entkommt.",
+        "failure": "Die Karawane zerstreut sich auf der Strasse, und mehrere Spuren verschwinden mit der Ladung."
       }
     },
     "15": {
       "id": "AG-044",
-      "titel": "The red bricks",
+      "titel": "Die roten Ziegel",
       "tier": "Silver",
-      "aushang": "Special order for the bauhuette: a new shipment of red bricks bursts in heat, grows camphouse owners and makes workers sick. Cause unknown. Resilient people are sought for investigation.",
+      "aushang": "Sonderauftrag fuer die Bauhuette: Eine neue Lieferung roter Ziegel zerplatzt bei Hitze, verraeuchert Lagerhaeuser und macht Arbeiter krank. Ursache unbekannt. Gesucht werden belastbare Leute zur Untersuchung.",
       "auftraggeber": "Bauhuette der Stadt",
-      "briefing": "A silver order with a material and sabotage focus, the group is tasked with examining warehouses, kilns and delivery routes, preventing further shales and determining whether the bricks have been intentionally manipulated.",
+      "briefing": "Ein Silberauftrag mit Material- und Sabotagefokus. Die Gruppe soll Lager, Brennofen und Lieferwege untersuchen, weitere Schaeden verhindern und feststellen, ob die Ziegel absichtlich manipuliert wurden.",
       "objectives": [
-        "Securing the bearing and furnace area.",
-        "Compare delivered bricks with old batches.",
-        "Check the delivery route, brands and burning logs."
+        "Lager und Ofenbereich absichern.",
+        "Gelieferte Ziegel mit alten Chargen vergleichen.",
+        "Lieferweg, Brandzeichen und Brennprotokolle pruefen."
       ],
       "complications": [
-        "A construction project for an influential client is waiting for exactly these stones.",
-        "The master of the oven tries to disguise his own negligence as sabotage."
+        "Ein Bauprojekt fuer einen einflussreichen Auftraggeber wartet auf genau diese Steine.",
+        "Der Ofenmeister versucht, eigene Nachlaessigkeit als Sabotage zu tarnen."
       ],
       "clues": [
-        "Only the youngest batches show a violet dark core.",
-        "Several carts were transhipped at the same intermediate station."
+        "Nur die juengsten Chargen zeigen einen violett dunklen Kern.",
+        "Mehrere Karren wurden an derselben Zwischenstation umgeladen."
       ],
       "rewards": [
-        "86 GP",
-        "Building contacts and storage aid",
-        "Building materials or craftsman assistance worth 20 GP"
+        "86 GM",
+        "Baukontakte und Lagerraumhilfe",
+        "Baumaterial oder Handwerkerunterstuetzung im Wert von 20 GM"
       ],
       "outcomes": {
-        "success": "The rotten batches are recognized and the intermediate station is digested.",
-        "partial": "Further disruptions are prevented, but the supply chain remains lukewarm.",
-        "failure": "A warehouse fire or collapse makes the situation worse."
+        "success": "Die faulen Chargen werden erkannt und die Zwischenstation wird verdaechtig.",
+        "partial": "Weitere Schaeden werden verhindert, aber die Lieferkette bleibt lueckenhaft.",
+        "failure": "Ein Lagerhausbrand oder Einsturz verschlimmert die Lage."
       }
     },
     "16": {
       "id": "AG-045",
-      "titel": "In the shadow of the arena",
+      "titel": "Im Schatten der Arena",
       "tier": "Silver",
-      "aushang": "A neutral group is sought to ensure that the preparation and investigation of possible sabotage before the start of the game.",
-      "auftraggeber": "Arena manager Selka Dorn",
-      "briefing": "A silver order with public risk: the arena must not sink into chaos. The contractors should secure back rooms, find saboteurs and save the games or cancel them.",
+      "aushang": "Vor den naechsten Arenaspielen verschwinden Ausruestung, Siegespreise und Startlisten. Gesucht wird eine neutrale Gruppe zur Sicherung der Vorbereitung und Untersuchung moeglicher Sabotage vor Spielbeginn.",
+      "auftraggeber": "Arena-Verwalterin Selka Dorn",
+      "briefing": "Ein Silberauftrag mit oeffentlichem Risiko: Die Arena darf nicht im Chaos versinken. Die Auftragnehmer sollen Hinterraeume sichern, Saboteure finden und die Spiele retten oder gezielt absagen.",
       "objectives": [
-        "Secure the back room, the chambers and price warehouse.",
-        "Missing points and manipulated lists.",
-        "Identify possible saboteurs among staff, bettorship or fighters."
+        "Hinterraeume, Ruestkammern und Preislager absichern.",
+        "Fehlende Gegenstaende und manipulierte Listen aufspueren.",
+        "Moegliche Saboteure unter Personal, Wettmachern oder Kaempfern identifizieren."
       ],
       "complications": [
-        "Bettors are betting on a scandal and sting the investigation.",
-        "A famous gladiator protects a proven weapon master."
+        "Wettmacher setzen auf einen Skandal und stoeren die Ermittlungen.",
+        "Ein beruehmter Gladiator schuetzt einen verdaechtigen Waffenmeister."
       ],
       "clues": [
-        "Several start lists were modified with almost identical handwriting.",
-        "A winning blade appears in the pawn register of a nearby house."
+        "Mehrere Startlisten wurden mit fast identischer Handschrift geaendert.",
+        "Eine Siegerklinge taucht im Pfandregister eines nahegelegenen Hauses auf."
       ],
       "rewards": [
-        "92 GP",
-        "Free Entry and Contacts to the Arena",
-        "Betting vouchers or stadium stamps worth 15 GP"
+        "92 GM",
+        "Freier Eintritt und Kontakte in die Arena",
+        "Wettgutscheine oder Stadionmarken im Wert von 15 GM"
       ],
       "outcomes": {
-        "success": "The games remain controllable and a sabotage path is revealed.",
-        "partial": "The arena remains open, but a public incident damages the guild's reputation.",
-        "failure": "The games end in scandal and the track is bought up by betting makers."
+        "success": "Die Spiele bleiben kontrollierbar und ein Sabotagepfad wird offengelegt.",
+        "partial": "Die Arena bleibt offen, aber ein oeffentlicher Zwischenfall beschaedigt den Ruf der Gilde.",
+        "failure": "Die Spiele enden im Skandal und die Spur wird von Wettmachern aufgekauft."
       }
     },
     "id": "abenteuergilde-auftraege-silber",
-    "titel": "Adventurers' Guild Jobs (Silver)",
-    "description": "Silver contracts of the Adventurer Guild as a peculiar random table with full order entries.",
+    "titel": "Abenteuergilde-Auftraege Silber",
+    "description": "Silber-Auftraege der Abenteurergilde als eigenstaendige Zufallstabelle mit vollstaendigen Auftragseintraegen.",
     "tier": "Silver",
     "dice": 16,
     "parts": false
   },
   "ereignisse-nacht.json": {
     "id": "ereignisse-nacht",
-    "titel": "Minor Nighttime Events",
-    "description": "Low-stakes nighttime events for a rest, encampment, or inn stay. The results involve minor incidents, small sums of money, or ordinary objects.",
+    "titel": "Nächtliche harmlose Ereignisse",
+    "description": "Harmlose nächtliche Ereignisse für Rast, Lager oder Herberge. Alle Ergebnisse bleiben weitgehend folgenarm und betreffen höchstens Kleinigkeiten, geringe Geldbeträge oder unwichtige Gegenstände.",
     "dice": 100,
     "parts": false,
-    "1-60": "Nothing happens.",
-    "61-64": "You have a harmless dream that you remember only fragmentarily after waking up.",
-    "65-67": "You have a slight nightmare and wake up bathed in sweat for a short time, but can fall asleep again.",
-    "68-72": "Rats have nibbled on your luggage and 1d4 Proviant or a cheap bag (ammunition) damaged.",
-    "73-77": "A curious animal has carried a few copper coins or small stuff out of your open luggage. 1d6 KM.",
-    "78-80": "You’ll find tiny pawprints around your camp or bed in the morning, but nothing of any importance happened.",
-    "81-84": "You dream strikingly clearly of a symbol, animal or place, it seems meaningful but has no immediate effect.",
-    "85-86": "At dawn, a bird, frog or other small animal sits right on your luggage and looks at you before it flees.",
-    "86-90": "A beggar, a street boy or a night thief has tried his hand at your camp and only caught small stuff. 1d10 KM or a cheap everyday object.",
-    "91-94": "You will find a strange little thing in your luggage or next to your storage: a feather, marble, shell, nut or cheap coin.",
-    "95-100": "The night brings a remarkably clear but harmless omen: a dream, a shooting star, an animal sound or a whispering phrase that you may interpret as vague prophecy."
+    "1-60": "Nichts passiert.",
+    "61-64": "Du hast einen harmlosen Traum, an den du dich nach dem Aufwachen nur noch bruchstückhaft erinnerst.",
+    "65-67": "Du hast einen leichten Albtraum und wachst kurz schweißgebadet auf, kannst aber wieder einschlafen.",
+    "68-72": "Ratten haben an deinem Gepäck geknabbert und 1W4 Proviant oder einen billigen Beutel (Munition) beschädigt.",
+    "73-77": "Ein neugieriges Tier hat ein paar Kupfermünzen oder Kleinkram aus deinem offenen Gepäck verschleppt. Verlust: 1W6 KM.",
+    "78-80": "Du findest am Morgen winzige Pfotenabdrücke um dein Lager oder Bett, aber nichts von Bedeutung ist passiert.",
+    "81-84": "Du träumst auffallend klar von einem Symbol, Tier oder Ort. Es wirkt bedeutungsvoll, hat aber keine sofort erkennbare Wirkung.",
+    "85-86": "Im Morgengrauen sitzt ein Vogel, Frosch oder anderes kleines Tier direkt auf deinem Gepäck und betrachtet dich, bevor es davonhuscht.",
+    "86-90": "Ein Bettlerkind, Straßenjunge oder nächtlicher Dieb hat sich an deinem Lager versucht und nur Kleinkram erwischt. Verlust: 1W10 KM oder ein billiger Alltagsgegenstand.",
+    "91-94": "Du findest am Morgen eine merkwürdige Kleinigkeit in deinem Gepäck oder neben deinem Lager: eine Feder, Murmel, Muschel, Nuss oder billige Münze.",
+    "95-100": "Die Nacht bringt ein bemerkenswert klares, aber harmloses Omen: ein Traum, eine Sternschnuppe, ein Tierlaut oder ein flüsternder Satz, den du als vage Prophezeiung deuten darfst."
   },
   "ereignisse-tempelbrand.json": {
-    "1": "A small statue of the Herd Goddess begins to shine calmly and golden despite the inferno; nothing burns in her circle.",
-    "2": "A row of roof beams breaks down and blocks the direct path to the main ship.",
-    "3": "Incense from the shrine of a dream deity mixes with smoke; all nearby have confused visions for a moment.",
-    "4": "A shrine of the sea deity breaks open and a wave of consecrated water extinguishes a fire at short notice.",
-    "5": "Panicked believers argue about which relics should be saved first.",
-    "6": "Bells start to ring on their own, although no one pulls the rope.",
-    "7": "A priest claims the flames are a divine trial and refuses to flee.",
-    "8": "Burning fabric banners fall from the ceiling, forming dangerous fire barriers.",
-    "9": "An altar of the god of fortune tips over and spills hundreds of coins across the floor.",
-    "10": "The flames in the shrine of a god of war take on for a moment the form of marching soldiers.",
-    "11": "A group of children's choir boys incarcerated calls for help from a side chapel.",
-    "12": "A sanctuary of the wind goddess suddenly produces a violent blast of air that drives the fire into another temple wing.",
-    "13": "The sacred oil of a lamp goddess explodes in a stab flame.",
-    "14": "A statue of the garden or harvest deity allows slope-like roots to grow from the cracks, blocking an escape route.",
-    "15": "The ground above an old tomb is sinking dangerously.",
-    "16": "From a sacrificial pool, silver sparks rise, dancing like tiny stars through the smoke.",
-    "17": "A novice carries out a false relic while the real one lies unnoticed in the fire.",
-    "18": "The icon of a cat deity remains intact, even though everything around it chars.",
-    "19": "A swarm of sacred pigeons panics and whirls through the main ship.",
-    "20": "The shrine of a trading god opens a secret shaft to the donations through heat.",
-    "21": "Two rival priests accuse each other of arson.",
-    "22": "A mural begins to melt and reveals an older, forgotten depiction underneath.",
-    "23": "The prayer wheels of a knowledge goddess suddenly turn on their own and mumble prophecies in the smoke.",
-    "24": "A traveller’s shrine briefly protects a corridor with cool, clear air.",
-    "25": "A shattering glass window rains burning shards on the courtyard.",
-    "26": "The metal of a sun shrine becomes hot and threatens to burn anyone who approaches it.",
-    "27": "The flames spread to the library niche with sacred texts.",
-    "28": "A possessed believer wants to save the bones of a local saint at all costs.",
-    "29": "The smoke turns violet in the area of a moon shrine, making noises dull and distant.",
-    "30": "An altar of justice tips exactly on the side of one of the factions in dispute.",
-    "31": "The sacrificial fire of a small war god reluctantly eats no more and forms a safe island.",
-    "32": "A shrine of childhood or family calls by flickering voices the names of those present.",
-    "33": "A huge chandelier breaks loose and falls burning into the middle ship.",
-    "34": "A statue suddenly cries blood, resin or molten gold.",
-    "35": "The relic of a weather shrine crackles and charges the air with static energy.",
-    "36": "A secret relic room is opened by the heat.",
-    "37": "A sacred fountain begins to cook.",
-    "38": "A beggar tries in chaos to take sacrifices and alms.",
-    "39": "In the shrine of the mask or theater deity, burning faces seem to laugh in smoke.",
-    "40": "A small temple dog leads someone to a trapped priest.",
-    "41": "The bell tower threatens to collapse, but it remains for a few moments.",
-    "42": "A hospital room with injured pilgrims fills dangerously quickly with smoke.",
-    "43": "A shrine of hunting is broken by panicked sacrificial animals kept in the temple.",
-    "44": "The fire reaches a chamber of sacred herbs and produces intoxicating fumes.",
-    "45": "A metal prayer chain glows red and burns into the stone floor.",
-    "46": "A shrine of night devours the light in its perimeter; there it is suddenly unnaturally dark.",
-    "47": "The flames reveal a hidden wall relief of a forbidden deity.",
-    "48": "A novice does not want to flee because he is still waiting for a sign of his divinity.",
-    "49": "The flames in front of the shrine of the forge deity strike blue and controlled instead of chaotic.",
-    "50": "A door is sealed by molten wax of hundreds of votive candles.",
-    "51": "The smoke gathers into a figure that resembles a local demigod or folk saint.",
-    "52": "A couple still wants to complete a vow or wedding in the burning temple.",
-    "53": "Burning scraps of parchment from the hall calendar chamber swirl around and carry names, dates or omens.",
-    "54": "A basin of sacrificial fish or sacred amphibians breaks and floods a corridor.",
-    "55": "The sacred bells fall silent abruptly – and in the following silence one hears only distant cries for help.",
-    "56": "A subordinate fire god seems to deliberately keep the flames away from his own shrine.",
-    "57": "A shrine of healing remains cool, but every person cared for there hears quiet whispering prayers.",
-    "58": "A relic box is locked and the key bearer is missing.",
-    "59": "The bottom of the treasury becomes so hot that coins and gemstones can only be recovered under danger.",
-    "60": "A pious procession tries to sing through the fire in order to ask for a miracle.",
-    "61": "A confessional contains an enclosed person who, out of fear, gives no answer.",
-    "62": "Through breaking roof windows, moonlight or sunlight falls directly on a single altar.",
-    "63": "A sacred tree in the courtyard catches fire and lets glowing seeds float through the temple.",
-    "64": "The chains of the large smoking pool tear and the boiler swings burning through the room.",
-    "65": "A statue of fertility or birth protects a hidden child under its plinth.",
-    "66": "In a shrine of truth, suddenly no one can lie anymore – even in panic.",
-    "67": "The offerings of a wine god ignite and turn the soil into a burning, sticky surface.",
-    "68": "A gold mosaic detaches itself from the wall and falls off in a chop.",
-    "69": "The shrine of a river deity breaks a narrow watercourse through the temple floor.",
-    "70": "A priest reports that he saw in the smoke the cause of the fire.",
-    "71": "Burning ropes loosen a net that used to be an ornament and can now arrest people.",
-    "72": "In the shrine of a god of fate, loose wands, bones or cards begin to fall by themselves.",
-    "73": "A side passage seems to be getting longer or shorter, as if a small way deity had lost its influence.",
-    "74": "The ashes in the sanctuary of a god of the dead move as if hands were reaching out.",
-    "75": "A dedicated sword or banner must be left behind or saved at risk.",
-    "76": "The heat blows up a wall and reveals a hidden secondary chapel.",
-    "77": "A shrine of music responds to the crackling of fire with ghostly singing.",
-    "78": "A temple thief pretends to be an aide in stealing a significant relic unnoticed.",
-    "79": "The flames in the shrine of a love god form for a moment intertwined silhouettes.",
-    "80": "From the ceiling, molten stained glass rains like colored hail.",
-    "81": "A shrine of messengers or travelers reveals a small escape door known only to initiated ones.",
-    "82": "An icon of hope shines so brightly that the smoke near it becomes briefly transparent.",
-    "83": "A sacrificial animal, temple deer or other sacred animal breaks out in panic.",
-    "84": "The flames reach a stock of alchemical cleaners and suddenly change color and intensity.",
-    "85": "A shrine of sleep radiates calm; exhausted people just want to stay there.",
-    "86": "A blind oracle priest describes a safe way, although he cannot see the flames.",
-    "87": "The smoke confuses the scents of various cults, triggering hallucinations or emotional memories.",
-    "88": "A shrine of order remains eerily untouched, as if the fire had respected an invisible border.",
-    "89": "The donation lists of the temple threaten to burn and with them burdening or protective secrets.",
-    "90": "A subordinate thunder god sends a short discharge that blows up a gate – or hurts someone.",
-    "91": "A wall of votive panels collapses and exposes hidden skeletons, treasures or evidence behind it.",
-    "92": "A shrine of forgiveness suddenly dampens panic; for a moment, even enemies lay down their weapons.",
-    "93": "A madman or truly inspired dances in the midst of the fire and calls out that the gods are present.",
-    "94": "The vault above the main altar cracks loudly and threatens to give in at any moment.",
-    "95": "A small guardian spirit, temple goblin or consecrated animal leads rescuers to an enclosed group.",
-    "96": "The flames burn a banner and reveal below it the symbol of a repressed cult.",
-    "97": "A shrine of the stars shows in smoke a constellation or an omen that could later become important.",
-    "98": "The heat breaks an ancient seal under which something hidden lay.",
-    "99": "Just when everything seems lost, a single prayer is heard from several shrines at the same time.",
-    "100": "In the midst of the inferno, a visible miracle of several lower deities manifests for a moment at once – water, light, wind, shadow or roots interlock – and dramatically changes the course of the fire.",
+    "1": "Eine kleine Statue der Herdgöttin beginnt trotz des Infernos ruhig und golden zu leuchten; in ihrem Umkreis brennt nichts.",
+    "2": "Eine Dachbalkenreihe bricht ein und versperrt den direkten Weg zum Hauptschiff.",
+    "3": "Weihrauch aus dem Schrein einer Traumgottheit vermischt sich mit Rauch; alle in der Nähe haben für einen Moment wirre Visionen.",
+    "4": "Ein Schrein der Meeresgottheit bricht auf und eine Welle aus geweihtem Wasser löscht kurzfristig einen Brandherd.",
+    "5": "Panische Gläubige streiten sich, welche Reliquien zuerst gerettet werden sollen.",
+    "6": "Glocken beginnen von selbst zu läuten, obwohl niemand am Seil zieht.",
+    "7": "Ein Priester behauptet, die Flammen seien eine göttliche Prüfung, und weigert sich zu fliehen.",
+    "8": "Brennende Stoffbanner fallen von der Decke und bilden gefährliche Feuerbarrieren.",
+    "9": "Ein Altar der Glücksgottheit kippt um und verschüttet Hunderte Münzen über den Boden.",
+    "10": "Die Flammen im Schrein eines Kriegsgottes nehmen für einen Augenblick die Form marschierender Soldaten an.",
+    "11": "Eine eingesperrte Gruppe Kinderchorknaben ruft aus einer Seitenskapelle um Hilfe.",
+    "12": "Ein Heiligtum der Windgöttin erzeugt plötzlich einen heftigen Luftstoß, der das Feuer in einen anderen Tempeltrakt treibt.",
+    "13": "Das heilige Öl einer Lampengöttin explodiert in einer Stichflamme.",
+    "14": "Eine Statue der Garten- oder Erntegottheit lässt rankenartige Wurzeln aus den Ritzen wachsen, die einen Fluchtweg blockieren.",
+    "15": "Der Boden über einer alten Gruft sackt gefährlich ab.",
+    "16": "Aus einem Opferbecken steigen silberne Funken auf, die wie winzige Sterne durch den Rauch tanzen.",
+    "17": "Ein Novize trägt eine falsche Reliquie heraus, während die echte unbeachtet im Feuer liegt.",
+    "18": "Die Ikone einer Katzengottheit bleibt unversehrt, obwohl alles um sie herum verkohlt.",
+    "19": "Ein Schwarm heiliger Tauben gerät in Panik und stürzt wirbelnd durch das Hauptschiff.",
+    "20": "Der Schrein eines Handelsgottes öffnet durch Hitze einen Geheimschacht zu den Spendengeldern.",
+    "21": "Zwei rivalisierende Priester beschuldigen sich gegenseitig der Brandstiftung.",
+    "22": "Ein Wandgemälde beginnt zu schmelzen und enthüllt darunter eine ältere, vergessene Darstellung.",
+    "23": "Die Gebetsmühlen einer Wissensgottheit drehen sich plötzlich von selbst und murmeln Prophezeiungen im Rauch.",
+    "24": "Ein Schrein der Reisenden schützt kurzzeitig einen Korridor mit kühler, klarer Luft.",
+    "25": "Ein zerspringendes Glasfenster regnet brennende Scherben auf den Innenhof.",
+    "26": "Das Metall eines Sonnenschreins wird glühend heiß und droht jeden zu verbrennen, der sich ihm nähert.",
+    "27": "Die Flammen greifen auf die Bibliotheksnische mit heiligen Texten über.",
+    "28": "Ein besessener Gläubiger will um jeden Preis die Gebeine eines lokalen Heiligen retten.",
+    "29": "Der Rauch färbt sich im Bereich eines Mondschreins violett und macht Geräusche dumpf und fern.",
+    "30": "Ein Altar der Gerechtigkeit kippt exakt auf die Seite einer der streitenden Fraktionen.",
+    "31": "Das Opferfeuer eines kleinen Kriegsgottes frisst sich widerwillig nicht weiter und bildet eine sichere Insel.",
+    "32": "Ein Schrein der Kindheit oder Familie ruft durch flackernde Stimmen die Namen Anwesender.",
+    "33": "Ein gewaltiger Kronleuchter reißt sich los und stürzt brennend ins Mittelschiff.",
+    "34": "Eine Statue weint plötzlich Blut, Harz oder geschmolzenes Gold.",
+    "35": "Die Reliquie eines Wetterschreins knistert und lädt die Luft mit statischer Energie auf.",
+    "36": "Ein geheimer Reliquienraum wird durch die Hitze geöffnet.",
+    "37": "Ein heiliger Brunnen beginnt zu kochen.",
+    "38": "Eine Bettlerschar versucht im Chaos, Opfergaben und Almosen an sich zu nehmen.",
+    "39": "Im Schrein der Masken- oder Theatergottheit scheinen brennende Gesichter im Rauch zu lachen.",
+    "40": "Ein kleiner Tempelhund führt jemanden zu einem eingeschlossenen Priester.",
+    "41": "Der Glockenturm droht einzustürzen, bleibt aber noch wenige Augenblicke stehen.",
+    "42": "Ein Krankenzimmer mit verletzten Pilgern füllt sich gefährlich schnell mit Rauch.",
+    "43": "Ein Schrein der Jagd wird von panischen, im Tempel gehaltenen Opfertieren durchbrochen.",
+    "44": "Das Feuer erreicht eine Kammer mit heiligen Kräutern und erzeugt berauschende Dämpfe.",
+    "45": "Eine Gebetskette aus Metall glüht rot und brennt sich in den Steinboden.",
+    "46": "Ein Schrein der Nacht verschlingt das Licht in seinem Umkreis; dort ist es plötzlich unnatürlich dunkel.",
+    "47": "Durch die Flammen wird ein verborgenes Wandrelief einer verbotenen Gottheit sichtbar.",
+    "48": "Ein Novize will nicht fliehen, weil er noch auf ein Zeichen seiner Gottheit wartet.",
+    "49": "Die Flammen vor dem Schrein der Schmiedegottheit schlagen blau und kontrolliert statt chaotisch.",
+    "50": "Eine Tür ist von geschmolzenem Wachs hunderter Votivkerzen versiegelt.",
+    "51": "Der Rauch sammelt sich zu einer Gestalt, die einem lokalen Halbgott oder Volksheiligen ähnelt.",
+    "52": "Ein Paar will noch im brennenden Tempel ein Gelübde oder eine Hochzeit vollenden.",
+    "53": "Brennende Pergamentfetzen aus der Hallenkalenderkammer wirbeln umher und tragen Namen, Daten oder Omen.",
+    "54": "Ein Becken mit Opferfischen oder heiligen Amphibien zerbricht und überschwemmt einen Gang.",
+    "55": "Die heiligen Glocken verstummen abrupt – und im folgenden Schweigen hört man nur entfernte Hilfeschreie.",
+    "56": "Ein untergeordneter Feuergott scheint die Flammen bewusst von seinem eigenen Schrein fernzuhalten.",
+    "57": "Ein Schrein der Heilung bleibt kühl, aber jede dort versorgte Person hört leise flüsternde Gebete.",
+    "58": "Ein Reliquienkasten ist abgeschlossen und der Schlüsselträger vermisst.",
+    "59": "Der Boden der Schatzkammer wird so heiß, dass Münzen und Edelsteine nur unter Gefahr geborgen werden können.",
+    "60": "Eine fromme Prozession versucht, singend durch das Feuer zu ziehen, um ein Wunder zu erbitten.",
+    "61": "Ein Beichtstuhl enthält einen Eingeschlossenen, der aus Angst keine Antwort gibt.",
+    "62": "Durch brechende Dachfenster fällt Mond- oder Sonnenlicht direkt auf einen einzigen Altar.",
+    "63": "Ein heiliger Baum im Innenhof fängt Feuer und lässt glühende Samen durch den Tempel treiben.",
+    "64": "Die Ketten des großen Räucherbeckens reißen und der Kessel schwingt brennend durch den Raum.",
+    "65": "Eine Statue der Fruchtbarkeit oder Geburt schützt ein verstecktes Kind unter ihrem Sockel.",
+    "66": "In einem Schrein der Wahrheit kann plötzlich niemand mehr lügen – selbst in Panik nicht.",
+    "67": "Die Opfergaben eines Weingottes entzünden sich und verwandeln den Boden in eine brennende, klebrige Fläche.",
+    "68": "Ein Goldmosaik löst sich von der Wand und fällt scheppernd herab.",
+    "69": "Der Schrein einer Flussgottheit lässt einen schmalen Wasserlauf durch den Tempelboden brechen.",
+    "70": "Ein Priester berichtet, im Rauch die Ursache des Brandes gesehen zu haben.",
+    "71": "Brennende Seile lösen ein Netz, das früher zur Zierde diente und nun Menschen festsetzen kann.",
+    "72": "Im Schrein eines Schicksalsgottes beginnen Losstäbe, Knochen oder Karten von selbst zu fallen.",
+    "73": "Ein Seitengang scheint länger oder kürzer zu werden, als hätte eine kleine Wegegottheit ihren Einfluss verloren.",
+    "74": "Die Asche im Heiligtum eines Totengottes bewegt sich, als würden Hände daraus greifen.",
+    "75": "Ein geweihtes Schwert oder Banner muss zurückgelassen oder unter Risiko gerettet werden.",
+    "76": "Die Hitze sprengt eine Mauer auf und offenbart eine verborgene Nebenkapelle.",
+    "77": "Ein Schrein der Musik antwortet auf das Knistern des Feuers mit geisterhaftem Gesang.",
+    "78": "Ein Tempeldieb gibt sich als Helfer aus, um unbemerkt eine bedeutende Reliquie zu stehlen.",
+    "79": "Die Flammen im Schrein eines Liebesgottes bilden für einen Moment ineinander verschlungene Silhouetten.",
+    "80": "Aus der Decke regnet geschmolzenes Buntglas wie farbiger Hagel.",
+    "81": "Ein Schrein der Boten oder Reisenden offenbart eine kleine, nur Eingeweihten bekannte Fluchttür.",
+    "82": "Eine Ikone der Hoffnung leuchtet so hell, dass der Rauch in ihrer Nähe kurz durchsichtig wird.",
+    "83": "Ein Opferstier, Tempelhirsch oder anderes heiliges Tier bricht in Panik los.",
+    "84": "Die Flammen erreichen ein Lager alchemistischer Reinigungsmittel und verändern plötzlich Farbe und Intensität.",
+    "85": "Ein Schrein des Schlafes strahlt Ruhe aus; erschöpfte Menschen wollen dort einfach liegenbleiben.",
+    "86": "Ein blinder Orakelpriester beschreibt einen sicheren Weg, obwohl er die Flammen nicht sehen kann.",
+    "87": "Der Rauch trägt die Düfte verschiedener Kulte durcheinander, was Halluzinationen oder emotionale Erinnerungen auslöst.",
+    "88": "Ein Schrein der Ordnung bleibt unheimlich unberührt, als hätte das Feuer eine unsichtbare Grenze respektiert.",
+    "89": "Die Spendenlisten des Tempels drohen zu verbrennen und mit ihnen belastende oder schützende Geheimnisse.",
+    "90": "Ein untergeordneter Donnergott sendet eine kurze Entladung, die ein Tor aufsprengt – oder jemanden verletzt.",
+    "91": "Eine Wand mit Votivtafeln stürzt ein und legt dahinter verborgene Skelette, Schätze oder Beweismaterial frei.",
+    "92": "Ein Schrein der Vergebung dämpft plötzlich Panik; für einen Moment legen selbst Feinde ihre Waffen nieder.",
+    "93": "Ein Verrückter oder wahrhaft Inspirierter tanzt mitten im Feuer und ruft, die Götter seien anwesend.",
+    "94": "Das Gewölbe über dem Hauptaltar knackt laut und droht jeden Augenblick nachzugeben.",
+    "95": "Ein kleiner Schutzgeist, Tempelkobold oder geweihtes Tier führt Retter zu einer eingeschlossenen Gruppe.",
+    "96": "Die Flammen verbrennen ein Banner und enthüllen darunter das Symbol eines verdrängten Kultes.",
+    "97": "Ein Schrein der Sterne zeigt im Rauch eine Konstellation oder ein Omen, das später wichtig werden könnte.",
+    "98": "Die Hitze lässt ein uraltes Siegel brechen, unter dem etwas Verborgenes lag.",
+    "99": "Gerade als alles verloren scheint, erklingt aus mehreren Schreinen gleichzeitig ein einziges gemeinsames Gebet.",
+    "100": "Mitten im Inferno manifestiert sich für einen Augenblick ein sichtbares Wunder mehrerer niederen Gottheiten zugleich – Wasser, Licht, Wind, Schatten oder Wurzeln greifen ineinander – und verändern den Verlauf des Brandes dramatisch.",
     "id": "ereignisse-tempelbrand",
-    "titel": "d100 Temple Fire Events",
-    "description": "Dramatic events, divine manifestations, and rescue complications during a fire in a temple devoted to several gods.",
+    "titel": "W100 Ereignisse bei einem Tempelbrand",
+    "description": "Dramatische, göttliche, chaotische und rettungsrelevante Ereignisse während eines Feuers in einem großen Vielgöttertempel.",
     "dice": 100,
     "parts": false,
     "header": "Events"
@@ -3192,15 +3192,15 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "2": [
       "Abern",
-      "-bach"
+      "Bach"
     ],
     "3": [
       "Achen",
-      "-berg"
+      "Berg"
     ],
     "4": [
       "Adler",
-      "-born"
+      "geboren"
     ],
     "5": [
       "Ahorn",
@@ -3211,16 +3211,16 @@ export const TABLE_DATA_BY_FILE = {
       "-brück"
     ],
     "7": [
-      "Amber",
+      "Bernstein",
       "-brunn"
     ],
     "8": [
-      "Anger",
+      "Wut",
       "-burg"
     ],
     "9": [
       "Arken",
-      "-busch"
+      "-Busch"
     ],
     "10": [
       "Aschen",
@@ -3232,47 +3232,47 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "12": [
       "Bären",
-      "-eck"
+      "Hals"
     ],
     "13": [
-      "Berg",
-      "-fels"
+      "Bergberg",
+      "-Felgen"
     ],
     "14": [
       "Bern",
-      "-feld"
+      "-Feld"
     ],
     "15": [
       "Birken",
       "-furt"
     ],
     "16": [
-      "blue",
-      "-garten"
+      "Blau",
+      "- Garten"
     ],
     "17": [
       "Blumen",
-      "-grund"
+      "-Grund"
     ],
     "18": [
       "Bracken",
-      "green"
+      "-grün"
     ],
     "19": [
-      "Brand",
+      "Brandmarke",
       "-hag"
     ],
     "20": [
-      "brown",
-      "-hain"
+      "Braun",
+      "-Hain"
     ],
     "21": [
       "Brom",
-      "-halde"
+      "Halt"
     ],
     "22": [
-      "Brunn",
-      "-hall"
+      "Brunnen",
+      "-Halle"
     ],
     "23": [
       "Buchen",
@@ -3280,19 +3280,19 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "24": [
       "Dämmer",
-      "-hof"
+      "-Hof"
     ],
     "25": [
-      "Dorn",
+      "Dornhaie",
       "-höhe"
     ],
     "26": [
       "Drachen",
-      "-horn"
+      "-Horn"
     ],
     "27": [
       "Dunkel",
-      "-kamp"
+      "-Kamp"
     ],
     "28": [
       "Eber",
@@ -3304,11 +3304,11 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "30": [
       "Eichen",
-      "-klippe"
+      "-Klippe"
     ],
     "31": [
       "Eisen",
-      "-mark"
+      "-Marke"
     ],
     "32": [
       "Elben",
@@ -3316,7 +3316,7 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "33": [
       "Erlen",
-      "-moor"
+      "-Moor"
     ],
     "34": [
       "Falken",
@@ -3324,11 +3324,11 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "35": [
       "Farn",
-      "-rain"
+      "-Regen"
     ],
     "36": [
       "Felsen",
-      "-ried"
+      "-gereift"
     ],
     "37": [
       "Fichten",
@@ -3336,11 +3336,11 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "38": [
       "Finster",
-      "-sand"
+      "Sand"
     ],
     "39": [
       "Flammen",
-      "-schacht"
+      "- Schacht"
     ],
     "40": [
       "Fluss",
@@ -3348,43 +3348,43 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "41": [
       "Forst",
-      "-see"
+      "- siehe"
     ],
     "42": [
       "Frost",
-      "-senke"
+      "-Senke"
     ],
     "43": [
       "Gold",
-      "-spitz"
+      "- Spitz"
     ],
     "44": [
-      "gray",
-      "-stadt"
+      "grau",
+      "- Stadt"
     ],
     "45": [
-      "Grim",
-      "-steg"
+      "Grimm",
+      "-Steg"
     ],
     "46": [
-      "green",
-      "-stein"
+      "Grün",
+      "-Stein"
     ],
     "47": [
-      "Hain",
-      "-tal"
+      "Haar",
+      "-Tal"
     ],
     "48": [
       "Hammer",
-      "-thal"
+      "-Tal"
     ],
     "49": [
-      "Hasel",
+      "Haselnuss",
       "-tor"
     ],
     "50": [
       "Hecken",
-      "-trift"
+      "-Trift"
     ],
     "51": [
       "Heide",
@@ -3396,7 +3396,7 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "53": [
       "Hirsch",
-      "-wang"
+      "-Wang"
     ],
     "54": [
       "Hoch",
@@ -3415,24 +3415,24 @@ export const TABLE_DATA_BY_FILE = {
       "-weiler"
     ],
     "58": [
-      "Hunter",
+      "Jäger",
       "-wiese"
     ],
     "59": [
-      "Kalten",
-      "-wind"
+      "Kalt",
+      "Wind"
     ],
     "60": [
       "Kiefer",
-      "-winkel"
+      "- Winkel"
     ],
     "61": [
       "Klingen",
-      "-zell"
+      "-Zell"
     ],
     "62": [
       "Königs",
-      "-zelln"
+      "-Zellen"
     ],
     "63": [
       "Kupfer",
@@ -3440,11 +3440,11 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "64": [
       "Lärchen",
-      "-strom"
+      "Strom"
     ],
     "65": [
-      "light",
-      "-hafen"
+      "Licht",
+      "- Hafen"
     ],
     "66": [
       "Lilien",
@@ -3452,99 +3452,99 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "67": [
       "Linden",
-      "-ring"
+      "Ring"
     ],
     "68": [
       "Marder",
-      "-graben"
+      "Graben"
     ],
     "69": [
       "Mistel",
-      "-quarz"
+      "Quarz"
     ],
     "70": [
       "Mond",
-      "-schlucht"
+      "-Schleift"
     ],
     "71": [
       "Moor",
-      "-plateau"
+      "Plateau"
     ],
     "72": [
       "Mühlen",
-      "-forst"
+      "-Forst"
     ],
     "73": [
       "Nacht",
-      "-auwald"
+      "Auwald"
     ],
     "74": [
       "Nebel",
-      "-nest"
+      "-Nest"
     ],
     "75": [
       "Nord",
       "-hainen"
     ],
     "76": [
-      "Ober",
+      "Oberschenkel",
       "-bruchwald"
     ],
     "77": [
       "Ochsen",
-      "-kuppe"
+      "-Kupppe"
     ],
     "78": [
-      "Pilger",
-      "-zahn"
+      "Pilgerfahrt",
+      "Zahn"
     ],
     "79": [
       "Quarz",
-      "-sporn"
+      "-Sporen"
     ],
     "80": [
       "Quell",
-      "-grat"
+      "-Grat"
     ],
     "81": [
       "Raben",
       "-hügel"
     ],
     "82": [
-      "Regen",
-      "-klippe"
+      "Regenregen",
+      "-Klippe"
     ],
     "83": [
       "Ried",
-      "-torf"
+      "Torf"
     ],
     "84": [
       "Rosen",
-      "-horst"
+      "Horst"
     ],
     "85": [
-      "red",
-      "-pfad"
+      "rot",
+      "-Weg"
     ],
     "86": [
       "Schatten",
-      "-ruhen"
+      "-still"
     ],
     "87": [
       "Schiefer",
       "-hort"
     ],
     "88": [
-      "Silver",
+      "Silber",
       "-blick"
     ],
     "89": [
-      "Sonnen",
-      "-felde"
+      "Sonnenbohnen",
+      "-Feld"
     ],
     "90": [
       "Stahl",
-      "-land"
+      "- Land"
     ],
     "91": [
       "Stein",
@@ -3552,23 +3552,23 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "92": [
       "Sturm",
-      "-strom"
+      "Strom"
     ],
     "93": [
       "Tannen",
-      "-wasser"
+      "-Wasser"
     ],
     "94": [
-      "Thorn",
-      "-pass"
+      "Dorn",
+      "-Pass"
     ],
     "95": [
       "Ulmen",
-      "-bronn"
+      "-Bronnen"
     ],
     "96": [
       "Wald",
-      "-hainwald"
+      "Hainwald"
     ],
     "97": [
       "Weiden",
@@ -3576,7 +3576,7 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "98": [
       "Winter",
-      "-krone"
+      "-Kron"
     ],
     "99": [
       "Wolf",
@@ -3584,11 +3584,11 @@ export const TABLE_DATA_BY_FILE = {
     ],
     "100": [
       "Zedern",
-      "-furten"
+      "Furten"
     ],
     "id": "ortsnamen-baukasten",
-    "titel": "d100 Place-Name Generator",
-    "description": "A two-part d100 table for medieval fantasy place names. Roll once for the prefix and once for the suffix.",
+    "titel": "W100 Ortsnamen-Baukastentabelle",
+    "description": "Zweiteilige W100-Baukastentabelle für Ortsnamen im Mittelalter-Fantasy-Setting. Ein Wurf für das Präfix, ein weiterer für das Suffix.",
     "dice": 100,
     "parts": true,
     "header": [
@@ -3598,51 +3598,51 @@ export const TABLE_DATA_BY_FILE = {
   },
   "ortsnamen.json": {
     "1": [
-      "The Golden Pitcher",
+      "Zum Goldenen Krug",
       "Avaron",
-      "Amberfall",
+      "Bernsteinfall",
       "Auenfeld",
       "Arkenhall",
       "Aderstrom",
       "Abendkamm",
       "Avarien",
-      "Aeloria"
+      "Aelorien"
     ],
     "2": [
-      "The Sleeping Dragon",
+      "Zum Schlafenden Drachen",
       "Belmoor",
       "Aschfurt",
       "Birkendorf",
       "Aurelstadt",
       "Albenfluss",
-      "Adlergrat",
+      "Adlergras",
       "Belmoor",
       "Alvaron"
     ],
     "3": [
-      "The Three Humps",
-      "Caldor",
+      "Die Drei Humpen",
+      "Kaldor",
       "Birkenhain",
       "Bruchheim",
       "Brackenhall",
       "Aschenstrom",
       "Aschenzahn",
-      "Caldor",
+      "Kaldor",
       "Amarith"
     ],
     "4": [
-      "The Black Aries",
+      "Zum Schwarzen Widder",
       "Durnheim",
       "Dornwacht",
       "Dämmerdorf",
       "Calenburg",
-      "Bernfluss",
+      "Bernflügler",
       "Bärenhorn",
       "Dornmark",
       "Arkenor"
     ],
     "5": [
-      "The Silver Goose",
+      "Zur Silbernen Gans",
       "Elmsfelde",
       "Eibenruh",
       "Eberfeld",
@@ -3653,18 +3653,18 @@ export const TABLE_DATA_BY_FILE = {
       "Avaron"
     ],
     "6": [
-      "The Red Rooster",
+      "Zum Roten Hahn",
       "Falkenried",
       "Falkenbrunn",
       "Eichenried",
       "Eberfels",
       "Blauwasser",
-      "Blutfels",
+      "Blutfelsen",
       "Falkenmark",
       "Belthara"
     ],
     "7": [
-      "The crooked spoon",
+      "Der Krumme Löffel",
       "Grauquell",
       "Graustein",
       "Falkendorf",
@@ -3675,7 +3675,7 @@ export const TABLE_DATA_BY_FILE = {
       "Caledoria"
     ],
     "8": [
-      "The Old Defense Tower",
+      "Zum Alten Wehrturm",
       "Hohenfels",
       "Hohenrain",
       "Fennheim",
@@ -3686,8 +3686,8 @@ export const TABLE_DATA_BY_FILE = {
       "Cindorath"
     ],
     "9": [
-      "The copper lantern",
-      "Isental",
+      "Die Kupferlaterne",
+      "Insel",
       "Ilmfurt",
       "Fichtenau",
       "Felsenhain",
@@ -3697,7 +3697,7 @@ export const TABLE_DATA_BY_FILE = {
       "Damaris"
     ],
     "10": [
-      "The dry throat",
+      "Zur Trockenen Kehle",
       "Jornwacht",
       "Jägerwald",
       "Forstweiler",
@@ -3708,7 +3708,7 @@ export const TABLE_DATA_BY_FILE = {
       "Durnakar"
     ],
     "11": [
-      "The Golden Apple",
+      "Zum Goldenen Apfel",
       "Karshain",
       "Kesselmark",
       "Grünbach",
@@ -3719,7 +3719,7 @@ export const TABLE_DATA_BY_FILE = {
       "Elarion"
     ],
     "12": [
-      "Of the fat carp",
+      "Der Fette Karpfen",
       "Lichtenau",
       "Lichtenquell",
       "Hainfeld",
@@ -3730,7 +3730,7 @@ export const TABLE_DATA_BY_FILE = {
       "Elyndra"
     ],
     "13": [
-      "The Last Stop",
+      "Zur Letzten Rast",
       "Mondhain",
       "Mondwacht",
       "Haselried",
@@ -3741,7 +3741,7 @@ export const TABLE_DATA_BY_FILE = {
       "Erythar"
     ],
     "14": [
-      "The limbing ox",
+      "Zum Hinkenden Ochsen",
       "Nebelbruch",
       "Nebelhain",
       "Heudorf",
@@ -3749,21 +3749,21 @@ export const TABLE_DATA_BY_FILE = {
       "Frostwasser",
       "Frostsporn",
       "Lichtenmark",
-      "Falvaris"
+      "Falvarien"
     ],
     "15": [
-      "The Brown Pony",
+      "Das Braune Pony",
       "Orinth",
       "Osenbruch",
       "Hirschweiler",
       "Hohenfels",
       "Glutbach",
-      "Gletscherhorn",
+      "Eishorn",
       "Lornheim",
       "Fendoria"
     ],
     "16": [
-      "The Green Linde",
+      "Zur Grünen Linde",
       "Rabenmark",
       "Pilgersteg",
       "Holzdorf",
@@ -3774,7 +3774,7 @@ export const TABLE_DATA_BY_FILE = {
       "Galadorn"
     ],
     "17": [
-      "The thirsty goblin",
+      "Zum Durstigen Kobold",
       "Silberfurt",
       "Quellenruh",
       "Hügelfeld",
@@ -3785,18 +3785,18 @@ export const TABLE_DATA_BY_FILE = {
       "Ghalyra"
     ],
     "18": [
-      "The salt port",
+      "Der Salzhafen",
       "Tannwacht",
-      "Rotschlucht",
+      "Rotschleif",
       "Kleeheim",
       "Kaldor",
       "Grünquell",
       "Grünzacke",
       "Nordmark",
-      "Graemora"
+      "Graemor"
     ],
     "19": [
-      "Iron barrel",
+      "Eisenrohr",
       "Uldheim",
       "Schattenau",
       "Knappendorf",
@@ -3807,29 +3807,29 @@ export const TABLE_DATA_BY_FILE = {
       "Halcyr"
     ],
     "20": [
-      "The Burning Torch",
-      "Valdorn",
+      "Die Brennende Fackel",
+      "Valdoren",
       "Steinwiese",
       "Kornau",
       "Königswacht",
       "Hirschlauf",
-      "Himmelsgrat",
+      "Himmelsgran",
       "Ostmark",
       "Ilaris"
     ],
     "21": [
-      "The Moon's Crucible",
-      "Winterhall",
+      "Der Schmelztiegel des Mondes",
+      "Winterhallen",
       "Talwacht",
       "Kräuterdorf",
-      "Kupferhall",
+      "Kupferhallen",
       "Ilmstrom",
       "Hochfels",
       "Quellheim",
-      "Isandria"
+      "Isandrien"
     ],
     "22": [
-      "The Leaning Tower",
+      "Der Schiefe Turm",
       "Ysmark",
       "Ulmenpfad",
       "Krugweiler",
@@ -3840,8 +3840,8 @@ export const TABLE_DATA_BY_FILE = {
       "Jadessar"
     ],
     "23": [
-      "The rusty sword",
-      "Zornfels",
+      "Zum Rostigen Schwert",
+      "Zornfelsen",
       "Waldsee",
       "Krummfurt",
       "Lichtentor",
@@ -3851,9 +3851,9 @@ export const TABLE_DATA_BY_FILE = {
       "Karador"
     ],
     "24": [
-      "The mist crow",
+      "Die Nebelkrähe",
       "Arkenwald",
-      "Windbruch",
+      "Windschutz",
       "Kupferdorf",
       "Löwentor",
       "Kornbach",
@@ -3862,29 +3862,29 @@ export const TABLE_DATA_BY_FILE = {
       "Kharanth"
     ],
     "25": [
-      "The Drunken Owl",
+      "Zur Trunkenen Eule",
       "Birkental",
       "Zedernruh",
       "Lindenau",
-      "Mondbruck",
+      "Mondbrüchig",
       "Krähenader",
       "Kalenfels",
       "Sternenmark",
       "Liorath"
     ],
     "26": [
-      "The rusty anchor",
+      "Zum Rostigen Anker",
       "Cindor",
       "Quellfurt",
       "Kornheim",
       "Kronwacht",
-      "Lichtenlauf",
+      "Lichtlauf",
       "Kaltgrat",
       "Lorenmark",
       "Lorandis"
     ],
     "27": [
-      "The Laughing Nixe",
+      "Zur Lachenden Nixe",
       "Dornau",
       "Rabenstein",
       "Lenzdorf",
@@ -3895,7 +3895,7 @@ export const TABLE_DATA_BY_FILE = {
       "Marnakar"
     ],
     "28": [
-      "The copper boiler",
+      "Der Kupferkessel",
       "Eberquell",
       "Rosenmark",
       "Lindengrund",
@@ -3906,7 +3906,7 @@ export const TABLE_DATA_BY_FILE = {
       "Myrathis"
     ],
     "29": [
-      "The Drunken Gryphon",
+      "Der Trunkene Greif",
       "Finsterried",
       "Schieferau",
       "Moorfurt",
@@ -3917,9 +3917,9 @@ export const TABLE_DATA_BY_FILE = {
       "Navoris"
     ],
     "30": [
-      "The amber rose",
+      "Die Bernsteinrose",
       "Goldhain",
-      "Silberrain",
+      "Silberrinden",
       "Ochsenfurt",
       "Nordhall",
       "Nordstrom",
@@ -3928,31 +3928,31 @@ export const TABLE_DATA_BY_FILE = {
       "Nythoria"
     ],
     "31": [
-      "The Watchful Wolf",
+      "Zum Wachsamen Wolf",
       "Harrowind",
       "Sonnenhang",
       "Pilgerheim",
       "Orinsbruck",
       "Osenquell",
       "Löwenzahn",
-      "Quarien",
-      "Ophirion"
+      "Quartier",
+      "Ophir"
     ],
     "32": [
-      "The Feiste pike",
-      "Ironthal",
+      "Der Feiste Hecht",
+      "Eisenthal",
       "Steinfeld",
       "Quellheim",
       "Oberwall",
       "Pilgerstrom",
       "Mondzacke",
       "Rabenwald",
-      "Orinthia"
+      "Orinthen"
     ],
     "33": [
-      "The White Boar",
+      "Zum Weißen Eber",
       "Jaderfels",
-      "Totenfurt",
+      "Totefurt",
       "Nebeldorf",
       "Praedor",
       "Quellwind",
@@ -3961,7 +3961,7 @@ export const TABLE_DATA_BY_FILE = {
       "Praedoria"
     ],
     "34": [
-      "The Torkelde Witch",
+      "Die Torkelnde Hexe",
       "Kronfurt",
       "Ulmengraben",
       "Riedfeld",
@@ -3972,10 +3972,10 @@ export const TABLE_DATA_BY_FILE = {
       "Quendor"
     ],
     "35": [
-      "The split helmet",
+      "Zum Gespaltenen Helm",
       "Lorenthal",
       "Wachtfels",
-      "Rinderau",
+      "Rinderaugen",
       "Rabenwall",
       "Regenlauf",
       "Ophirspitze",
@@ -3983,18 +3983,18 @@ export const TABLE_DATA_BY_FILE = {
       "Ravendor"
     ],
     "36": [
-      "The Nine Goats",
+      "Die Neun Ziegen",
       "Mornheim",
       "Weidensteg",
       "Rothain",
       "Rosengard",
       "Riedstrom",
       "Rabenhorn",
-      "Sonnenfels",
-      "Rhyndor"
+      "Sonnenfelsen",
+      "Rhyndon"
     ],
     "37": [
-      "The Fleak Raven",
+      "Zum Fahlen Raben",
       "Nordquell",
       "Wintersteg",
       "Schafsteg",
@@ -4002,54 +4002,54 @@ export const TABLE_DATA_BY_FILE = {
       "Rosenquell",
       "Regenkuppe",
       "Steinmark",
-      "Selvaris"
+      "Selvarien"
     ],
     "38": [
-      "The Dancing Troll",
+      "Der Tanzende Troll",
       "Ostwald",
       "Zinnenruh",
       "Schollenheim",
       "Silberstadt",
-      "Schaumfluss",
-      "Riesengrat",
+      "Schaumstoff",
+      "Riesengras",
       "Sturmwald",
       "Serephor"
     ],
     "39": [
-      "The incandescent hoof",
+      "Zum Glühenden Huf",
       "Perrinau",
       "Ahornmark",
       "Sonnenweiler",
       "Sonnenwall",
       "Schilfstrom",
-      "Rosenfels",
+      "Rosenfelsen",
       "Tannland",
       "Silvaron"
     ],
     "40": [
-      "The Nimble Swallow",
+      "Die Flinke Schwalbe",
       "Quelldorn",
       "Brackenfeld",
       "Steinweiler",
-      "Steinbruck",
+      "Steinbrücker",
       "Schattenader",
-      "Schildgrat",
+      "Schildgras",
       "Uldorien",
       "Sorandor"
     ],
     "41": [
-      "The Singing Stone",
+      "Der Singende Stein",
       "Rotsenke",
-      "Dornrain",
+      "Dornhai",
       "Taldorf",
       "Sturmhafen",
       "Silberstrom",
       "Schattenhorn",
-      "Valdorn",
-      "Stormara"
+      "Valdoren",
+      "Stürmer"
     ],
     "42": [
-      "The Elfalb",
+      "Die Elfalb",
       "Steinwacht",
       "Eichenwacht",
       "Ulmenau",
@@ -4057,10 +4057,10 @@ export const TABLE_DATA_BY_FILE = {
       "Sonnenlauf",
       "Silbergrat",
       "Waldheim",
-      "Sundarim"
+      "Sonnendarim"
     ],
     "43": [
-      "The Golden Trout",
+      "Die Goldene Forelle",
       "Trübersee",
       "Frostquell",
       "Waldheim",
@@ -4071,18 +4071,18 @@ export const TABLE_DATA_BY_FILE = {
       "Talandor"
     ],
     "44": [
-      "The Seventh Star",
+      "Zum Siebten Stern",
       "Ulmenau",
       "Glutsteg",
       "Wasserau",
-      "Valenbruck",
+      "Valenburg",
       "Steinquell",
       "Steinzahn",
       "Xeranthia",
       "Thamor"
     ],
     "45": [
-      "The growling bear",
+      "Der Knurrende Bär",
       "Varnheim",
       "Heidefurt",
       "Wiesengrund",
@@ -4093,29 +4093,29 @@ export const TABLE_DATA_BY_FILE = {
       "Uldorim"
     ],
     "46": [
-      "The Green Sailing",
+      "Das Grüne Segel",
       "Westmark",
       "Igelhain",
       "Winterheim",
       "Westfurt",
       "Tannenquell",
-      "Sturmgrat",
+      "Sturmgranat",
       "Zedoria",
       "Valoria"
     ],
     "47": [
-      "The Black Cat",
+      "Zur Schwarzen Katze",
       "Ylvenau",
       "Jadestein",
       "Wolfsau",
-      "Windmark",
+      "Windmarken",
       "Tiefwasser",
       "Tannhorn",
       "Abendmark",
       "Velaryn"
     ],
     "48": [
-      "The Honey Moon",
+      "Der Honigmond",
       "Zinnenwald",
       "Krähenfurt",
       "Zedernfeld",
@@ -4126,18 +4126,18 @@ export const TABLE_DATA_BY_FILE = {
       "Veyrath"
     ],
     "49": [
-      "The White Hirsch",
+      "Zum Weißen Hirsch",
       "Aschenfurt",
       "Lerchenfeld",
       "Ackerheim",
       "Zedernhall",
       "Uferstrom",
-      "Todesgrat",
+      "Todesgras",
       "Drachenmark",
       "Wyrmara"
     ],
     "50": [
-      "The amber barrel",
+      "Das Bernsteinfass",
       "Bromtal",
       "Mühlengraben",
       "Birkenweiler",
@@ -4148,30 +4148,30 @@ export const TABLE_DATA_BY_FILE = {
       "Xandria"
     ],
     "51": [
-      "The Green Boiler",
-      "Corvain",
+      "Zum Grünen Kessel",
+      "Korvain",
       "Sturmhain",
       "Steinau",
-      "Sternenfels",
+      "Sternenfelsen",
       "Sturmader",
       "Sturmzahn",
       "Sonnenmark",
       "Thalorien"
     ],
     "52": [
-      "The Silver Cup",
+      "Zum Silbernen Becher",
       "Drachenruh",
       "Tannengrund",
       "Tannheim",
-      "Sturmwacht",
+      "Sturmwache",
       "Taunfluss",
       "Talhorn",
       "Sturmreich",
       "Uldareth"
     ],
     "53": [
-      "The Old Bridge",
-      "Eibenhall",
+      "Die Alte Brücke",
+      "Eibenhallen",
       "Ulmenhof",
       "Uhlenried",
       "Talring",
@@ -4181,10 +4181,10 @@ export const TABLE_DATA_BY_FILE = {
       "Valerion"
     ],
     "54": [
-      "The blue deer",
+      "Zum Blauen Hirsch",
       "Falkenquell",
       "Veldenau",
-      "Weilerau",
+      "Langeweilrau",
       "Torenheim",
       "Velisar",
       "Velenspitze",
@@ -4192,10 +4192,10 @@ export const TABLE_DATA_BY_FILE = {
       "Vespera"
     ],
     "55": [
-      "The Traveller's Candle",
+      "Die Reisende Kerze",
       "Glutkamm",
       "Waldesruh",
-      "Winterried",
+      "Winterreifen",
       "Velenburg",
       "Waldstrom",
       "Waldkamm",
@@ -4203,29 +4203,29 @@ export const TABLE_DATA_BY_FILE = {
       "Westoria"
     ],
     "56": [
-      "The octopus",
-      "Hirschau",
+      "Der Oktopus",
+      "Hirschaugen",
       "Xerfall",
       "Ziegenhain",
       "Westmark",
       "Winterwasser",
-      "Wintergrat",
+      "Wintergras",
       "Westmark",
       "Xeranth"
     ],
     "57": [
-      "Lost Boots",
-      "Immerquell",
+      "Zum Verlorenen Stiefel",
+      "Tauchen",
       "Ysental",
       "Abendweiler",
-      "Winterhall",
+      "Winterhallen",
       "Zedernquell",
       "Zornspitze",
-      "Zorndor",
+      "Zorndorsch",
       "Ysoria"
     ],
     "58": [
-      "The crescent moon",
+      "Der Halbmond",
       "Jarnfels",
       "Zedernfurt",
       "Buchenried",
@@ -4236,7 +4236,7 @@ export const TABLE_DATA_BY_FILE = {
       "Zandorim"
     ],
     "59": [
-      "Soot chimney",
+      "Zum Rußigen Schornstein",
       "Königsried",
       "Abendstein",
       "Drosselheim",
@@ -4247,7 +4247,7 @@ export const TABLE_DATA_BY_FILE = {
       "Zorathia"
     ],
     "60": [
-      "The Happy Club",
+      "Die Frohe Keule",
       "Lornsee",
       "Bärenhang",
       "Eibenweiler",
@@ -4258,19 +4258,19 @@ export const TABLE_DATA_BY_FILE = {
       "Amberis"
     ],
     "61": [
-      "The Golden Ear",
+      "Zur Goldenen Ähre",
       "Marderfurt",
       "Calenau",
       "Furtheim",
       "Bernsteinfurt",
       "Eryndra",
-      "Donnergrat",
-      "Corvain",
+      "Donnergras",
+      "Korvain",
       "Bravaron"
     ],
     "62": [
-      "The Broken Spear",
-      "Nebelwacht",
+      "Zum Gebrochenen Speer",
+      "Nebelwache",
       "Dämmerbrunn",
       "Grünweiler",
       "Corvantis",
@@ -4280,7 +4280,7 @@ export const TABLE_DATA_BY_FILE = {
       "Caeloria"
     ],
     "63": [
-      "The Silent Source",
+      "Die Stille Quelle",
       "Oakenhall",
       "Eberfurt",
       "Heckenfeld",
@@ -4291,7 +4291,7 @@ export const TABLE_DATA_BY_FILE = {
       "Duskara"
     ],
     "64": [
-      "The Red Tower",
+      "Zum Roten Turm",
       "Praedor",
       "Fichtenruh",
       "Immenried",
@@ -4302,52 +4302,52 @@ export const TABLE_DATA_BY_FILE = {
       "Ebonreach"
     ],
     "65": [
-      "The Moon Sheep",
+      "Das Mondschaf",
       "Quarnheim",
       "Goldquell",
       "Kaltenau",
       "Flammfurt",
-      "Immerfluss",
+      "Tiefsee",
       "Hochzahn",
       "Grünmark",
       "Feralis"
     ],
     "66": [
-      "The crown of pigeons",
+      "Die Krone der Tauben",
       "Riedmark",
       "Haderwald",
       "Lärchenheim",
       "Grauburg",
       "Jorstrom",
-      "Immerfels",
+      "Taucher",
       "Hirschmark",
-      "Glavorn"
+      "Glavoren"
     ],
     "67": [
-      "The Old Customs Court",
-      "Sturmfels",
+      "Der Alte Zollhof",
+      "Sturmfelsen",
       "Isenklamm",
       "Marderfeld",
       "Hadermark",
       "Kelterbach",
       "Jadekuppe",
       "Immerreich",
-      "Highthera"
+      "Hochthéra"
     ],
     "68": [
-      "The Grey Wolf",
-      "Tormund",
-      "Klingenrain",
+      "Der Graue Wolf",
+      "Torf und",
+      "Klingenhai",
       "Nussdorf",
-      "Irongard",
+      "Eisengürtel",
       "Lornfluss",
-      "Knochengrat",
+      "Knochengranat",
       "Jadedor",
       "Iskandor"
     ],
     "69": [
-      "The sweet meadow",
-      "Ulvengrat",
+      "Zum Süßen Met",
+      "Ulvengran",
       "Lichtenau",
       "Oberried",
       "Jaspistor",
@@ -4357,18 +4357,18 @@ export const TABLE_DATA_BY_FILE = {
       "Jhaelor"
     ],
     "70": [
-      "The Wide Stairs",
+      "Die Weite Treppe",
       "Velisar",
       "Moorgrund",
       "Pflaumenheim",
       "Klingenwall",
-      "Nachtfluss",
+      "Nachtflügler",
       "Mondgrat",
       "Lorenwald",
       "Korvath"
     ],
     "71": [
-      "The Copper Rooster",
+      "Der Kupferne Hahn",
       "Wolfsquell",
       "Nebelsteg",
       "Quendelau",
@@ -4379,29 +4379,29 @@ export const TABLE_DATA_BY_FILE = {
       "Lumeria"
     ],
     "72": [
-      "The smoking barrel",
+      "Zum Rauchenden Fass",
       "Xandor",
       "Ochsengrund",
       "Rabenfeld",
       "Marmorhall",
-      "Perlfluss",
+      "Perlwasser",
       "Orinberg",
       "Nordorien",
       "Mythrassa"
     ],
     "73": [
-      "The Laughing Harp",
+      "Die Lachende Harfe",
       "Ysental",
       "Pappelrain",
       "Schlehdorf",
-      "Nordbruck",
+      "Nordbrust",
       "Quellenwind",
       "Praedorfels",
       "Ostrand",
       "Norathis"
     ],
     "74": [
-      "The stone cup",
+      "Zum Steinernen Kelch",
       "Zedernmark",
       "Riedwacht",
       "Silberau",
@@ -4412,8 +4412,8 @@ export const TABLE_DATA_BY_FILE = {
       "Olyndor"
     ],
     "75": [
-      "The Tired Pilgrim",
-      "Abendhain",
+      "Der Müde Pilger",
+      "Nachthain",
       "Sommerquell",
       "Sommerheim",
       "Pilgerhall",
@@ -4423,20 +4423,20 @@ export const TABLE_DATA_BY_FILE = {
       "Phaedoria"
     ],
     "76": [
-      "The scarlet fox",
+      "Zum Scharlachroten Fuchs",
       "Bärenfels",
       "Grünwacht",
       "Golddorf",
       "Goldhafen",
       "Goldstrom",
-      "Graugrat",
+      "Graugras",
       "Goldmark",
-      "Goldoria"
+      "Goldorea"
     ],
     "77": [
-      "The Leaning Shield",
+      "Zum Schiefen Schild",
       "Calenfurt",
-      "Himmelsrain",
+      "Himmelskriech",
       "Hagendorf",
       "Hohenbrück",
       "Hainfluss",
@@ -4445,18 +4445,18 @@ export const TABLE_DATA_BY_FILE = {
       "Hesperon"
     ],
     "78": [
-      "The boar tooth",
-      "Dunkelried",
+      "Der Eberzahn",
+      "Dunkeltrocken",
       "Eisenquell",
       "Igelheim",
       "Isenstadt",
       "Isenlauf",
       "Isengrat",
-      "Irondor",
+      "Eisendorsch",
       "Ilyrion"
     ],
     "79": [
-      "The shattered horn",
+      "Zum Zersprungenen Horn",
       "Eryndor",
       "Kranichmoor",
       "Jägerdorf",
@@ -4467,10 +4467,10 @@ export const TABLE_DATA_BY_FILE = {
       "Jorath"
     ],
     "80": [
-      "The Saffron Moon",
+      "Der Safranmond",
       "Felswacht",
       "Lärchenwacht",
-      "Kesselried",
+      "Schifffahrt",
       "Kesselburg",
       "Klingenfluss",
       "Kesselzahn",
@@ -4478,7 +4478,7 @@ export const TABLE_DATA_BY_FILE = {
       "Kaledor"
     ],
     "81": [
-      "The Four Winds",
+      "Die Vier Winde",
       "Graumark",
       "Mondensteg",
       "Lerchweiler",
@@ -4489,9 +4489,9 @@ export const TABLE_DATA_BY_FILE = {
       "Letharis"
     ],
     "82": [
-      "The whistling boiler",
+      "Der Pfeifende Kessel",
       "Hochquell",
-      "Nordbrunn",
+      "Nordbrunnen",
       "Mühlau",
       "Mondstadt",
       "Mondwasser",
@@ -4500,8 +4500,8 @@ export const TABLE_DATA_BY_FILE = {
       "Morvannon"
     ],
     "83": [
-      "The brass falcon",
-      "Ironshade",
+      "Der Messingfalke",
+      "Eisenschatten",
       "Ockerhain",
       "Nesselgrund",
       "Nebelmark",
@@ -4511,18 +4511,18 @@ export const TABLE_DATA_BY_FILE = {
       "Nordrien"
     ],
     "84": [
-      "The Last Barrel",
+      "Das Letzte Fass",
       "Jadekamm",
       "Pfauenfeld",
       "Ochsweiler",
       "Oakhall",
       "Ockerstrom",
       "Ockerhorn",
-      "Orinthia",
-      "Otherys"
+      "Orinthen",
+      "Sonstige"
     ],
     "85": [
-      "The Grey Coat",
+      "Der Graue Mantel",
       "Klingenau",
       "Quarzbach",
       "Pappelried",
@@ -4533,18 +4533,18 @@ export const TABLE_DATA_BY_FILE = {
       "Pyranor"
     ],
     "86": [
-      "The Golden Donkey",
+      "Zum Goldenen Esel",
       "Lyrendorf",
       "Rotkamm",
-      "Quellried",
-      "Quarzbruck",
+      "Quellwasser",
+      "Quarzbrügge",
       "Quarzlauf",
       "Quarzhorn",
       "Quellmark",
       "Quelthas"
     ],
     "87": [
-      "The Twelve Candles",
+      "Die Zwölf Kerzen",
       "Moorhain",
       "Salzwind",
       "Rosenau",
@@ -4555,7 +4555,7 @@ export const TABLE_DATA_BY_FILE = {
       "Rhenoria"
     ],
     "88": [
-      "The granate",
+      "Das Granulat",
       "Norrheim",
       "Ophira",
       "Tannwacht",
@@ -4566,7 +4566,7 @@ export const TABLE_DATA_BY_FILE = {
       "Solvaron"
     ],
     "89": [
-      "The Runestone",
+      "Der Runenstein",
       "Rabenquell",
       "Uferhall",
       "Sauerfeld",
@@ -4577,9 +4577,9 @@ export const TABLE_DATA_BY_FILE = {
       "Talvaria"
     ],
     "90": [
-      "The Hellenic Anvil",
-      "Sonnemark",
-      "Vierwinkel",
+      "Zum Hellen Amboss",
+      "Sonstige Mark",
+      "Viereck",
       "Tannengrund",
       "Ulmenstadt",
       "Uferlauf",
@@ -4588,29 +4588,29 @@ export const TABLE_DATA_BY_FILE = {
       "Umberon"
     ],
     "91": [
-      "Eel shimmering",
+      "Zum Schimmernden Aal",
       "Thalgrim",
       "Wildau",
       "Uferdorf",
       "Varnheim",
       "Vierquell",
-      "Viergrat",
-      "Varnor",
+      "Viergras",
+      "Lack",
       "Vardessa"
     ],
     "92": [
-      "The black broom",
+      "Der Schwarze Besen",
       "Umberwald",
       "Yorhain",
-      "Vogelried",
-      "Waldbruck",
+      "Vogelgärten",
+      "Waldbrügge",
       "Waldader",
       "Waldsporn",
-      "Waldor",
+      "Waldord",
       "Wyrandor"
     ],
     "93": [
-      "The Whispering Forest",
+      "Zum Flüsternden Wald",
       "Vesperau",
       "Zornfurt",
       "Weidenheim",
@@ -4621,7 +4621,7 @@ export const TABLE_DATA_BY_FILE = {
       "Xaloria"
     ],
     "94": [
-      "The crooked wheel",
+      "Das Krumme Rad",
       "Waldruh",
       "Amselried",
       "Wiesenau",
@@ -4632,18 +4632,18 @@ export const TABLE_DATA_BY_FILE = {
       "Ysvaris"
     ],
     "95": [
-      "The Iron Seagull",
+      "Zur Eisernen Möwe",
       "Xeranth",
       "Braunquell",
       "Zedernried",
-      "Zorngard",
+      "Zorngarde",
       "Zornquell",
       "Ysensporn",
       "Yrdor",
       "Zethar"
     ],
     "96": [
-      "The Sleepless Giant",
+      "Der Schlaflose Riese",
       "Yrdor",
       "Dornklamm",
       "Amselheim",
@@ -4654,8 +4654,8 @@ export const TABLE_DATA_BY_FILE = {
       "Avarith"
     ],
     "97": [
-      "The red plum",
-      "Zorngrat",
+      "Zur Roten Pflaume",
+      "Zorngranat",
       "Ebermark",
       "Braunweiler",
       "Brunnstadt",
@@ -4665,29 +4665,29 @@ export const TABLE_DATA_BY_FILE = {
       "Brackenor"
     ],
     "98": [
-      "The Wolf and the Krug",
-      "Aeloria",
+      "Der Wolf und Krug",
+      "Aelorien",
       "Felsengrün",
       "Dornweiler",
-      "Dornwall",
+      "Dornwand",
       "Drachenlauf",
-      "Braunfels",
+      "Braunfelsen",
       "Braunmark",
       "Corandis"
     ],
     "99": [
-      "The Golden Sleep",
+      "Zum Goldenen Schlaf",
       "Brackenhall",
       "Graubrück",
       "Eberried",
       "Eryndor",
       "Eibenquell",
       "Dämmerhorn",
-      "Calenor",
+      "Kalender",
       "Dravaria"
     ],
     "100": [
-      "The Queen's Rest",
+      "Die Königinnenruhe",
       "Callau",
       "Hohenbrunn",
       "Fichtenheim",
@@ -4695,11 +4695,11 @@ export const TABLE_DATA_BY_FILE = {
       "Fennfluss",
       "Erynkamm",
       "Dunmark",
-      "Everion"
+      "Etage"
     ],
     "id": "ortsnamen",
-    "titel": "Various Place Names",
-    "description": "Roll on this d100 table for ready-made names for taverns, villages, cities, rivers, mountains, countries, and continents.",
+    "titel": "Verschiedene Ortsnamen",
+    "description": "Direkte W100-Liste fertiger Namen für Tavernen, Städte, Dörfer, Flüsse, Länder, Kontinente, Berge und ähnliches.",
     "dice": 100,
     "parts": true,
     "header": [
@@ -4716,408 +4716,408 @@ export const TABLE_DATA_BY_FILE = {
   },
   "taverne-bauskasten.json": {
     "1": [
-      "Golden",
+      "Gold",
       "Pitcher"
     ],
     "2": [
-      "Sleeping",
-      "Dragon"
+      "Schlafen",
+      "Drachen"
     ],
     "3": [
-      "Red",
-      "Boar"
+      "Rot",
+      "Eber"
     ],
     "4": [
-      "Black",
+      "Schwarz",
       "Wolf"
     ],
     "5": [
-      "Silver",
-      "Stag"
+      "Silber",
+      "Hirsch"
     ],
     "6": [
-      "Green",
-      "Griffin"
+      "Grünen",
+      "Griff"
     ],
     "7": [
-      "Thirsty",
-      "Bear"
+      "Durst",
+      "Bären"
     ],
     "8": [
-      "Old",
-      "Anchor"
+      "alt",
+      "Anker"
     ],
     "9": [
-      "Rusty",
+      "Rustiger",
       "Helm"
     ],
     "10": [
-      "Drunken",
-      "Spear"
+      "Betrunken",
+      "Speer"
     ],
     "11": [
-      "Laughing",
-      "Cauldron"
+      "Lachen",
+      "Kessel"
     ],
     "12": [
-      "Burning",
-      "Tower"
+      "Brennen",
+      "Turm"
     ],
     "13": [
-      "Limping",
-      "Ox"
+      "Hinken",
+      "Ochse"
     ],
     "14": [
-      "Singing",
-      "Falcon"
+      "Singen",
+      "Falke"
     ],
     "15": [
-      "Barking",
-      "Dog"
+      "bellend",
+      "Hund"
     ],
     "16": [
-      "Howling",
-      "Raven"
+      "Heulen",
+      "Rabe"
     ],
     "17": [
-      "Copper",
-      "Chalice"
+      "Kupfer",
+      "Kelch"
     ],
     "18": [
-      "Iron",
-      "Shield"
+      "Eisen",
+      "Schild"
     ],
     "19": [
-      "Glass",
+      "Gläsernen",
       "Cup"
     ],
     "20": [
-      "Stone-Gray",
-      "Ram"
+      "Steingran",
+      "Rammen"
     ],
     "21": [
-      "Blue",
-      "Moon"
+      "Blau",
+      "Mond"
     ],
     "22": [
-      "White",
-      "Star"
+      "Weißen",
+      "Stern"
     ],
     "23": [
-      "Gray",
-      "Donkey"
+      "Grau",
+      "Esel"
     ],
     "24": [
-      "Brown",
-      "Stallion"
+      "Braun",
+      "Hengstallion"
     ],
     "25": [
-      "Weary",
-      "Pilgrim"
+      "Müden",
+      "Pilger"
     ],
     "26": [
-      "Watchful",
-      "Guard"
+      "Wachsam",
+      "Wächter"
     ],
     "27": [
-      "Swift",
-      "Fox"
+      "Schnell",
+      "Füchse"
     ],
     "28": [
       "Wild",
-      "Boar"
+      "Eber"
     ],
     "29": [
-      "Cunning",
+      "Listig",
       "Kobold"
     ],
     "30": [
-      "Whistling",
+      "Pfeifen",
       "Tomcat"
     ],
     "31": [
-      "Whispering",
-      "Forest"
+      "Flüsternden",
+      "Wald"
     ],
     "32": [
-      "Thundering",
-      "Anvil"
+      "Donner",
+      "Amboss"
     ],
     "33": [
-      "Glowing",
-      "Spark"
+      "Leuchten",
+      "Funken"
     ],
     "34": [
-      "Cracked",
-      "Tankard"
+      "Gebrochen",
+      "Tank"
     ],
     "35": [
-      "Lopsided",
-      "Spoon"
+      "Oberflächlich",
+      "Löffel"
     ],
     "36": [
-      "Crooked",
-      "Nail"
+      "Krumm",
+      "Nagel"
     ],
     "37": [
-      "Rune-Carved",
-      "Stone"
+      "Runengeschnitzt",
+      "Stein"
     ],
     "38": [
-      "Pale",
-      "Lion"
+      "Blätter",
+      "Löwen"
     ],
     "39": [
-      "Honey-Yellow",
-      "Mead"
+      "Honiggelb",
+      "Mehl"
     ],
     "40": [
       "Misty",
-      "Morningstar"
+      "Morgenstern"
     ],
     "41": [
-      "Sooty",
-      "Chimney"
+      "Rußigen",
+      "Schornstein"
     ],
     "42": [
-      "Sweet",
+      "Süßen",
       "Apple"
     ],
     "43": [
-      "Salty",
-      "Harbor"
+      "Salzig",
+      "Hafen"
     ],
     "44": [
-      "Distant",
+      "Entfernung",
       "Wanderer"
     ],
     "45": [
-      "Last",
-      "Road"
+      "Letzter",
+      "Straße"
     ],
     "46": [
-      "First",
+      "Erster",
       "Cup"
     ],
     "47": [
-      "Proud",
-      "Knight"
+      "Produs",
+      "Ritter"
     ],
     "48": [
-      "Lost",
+      "verloren",
       "Boot"
     ],
     "49": [
-      "Split",
-      "Skull"
+      "Splitter",
+      "Schädel"
     ],
     "50": [
-      "Glowing",
-      "Hoof"
+      "Glühenden",
+      "Hoden"
     ],
     "51": [
-      "Cold",
-      "Well"
+      "Kälte",
+      "gut"
     ],
     "52": [
       "Warm",
-      "Hearth"
+      "Herd"
     ],
     "53": [
-      "Blessed",
+      "Gesegnet",
       "Hammer"
     ],
     "54": [
-      "Forgotten",
-      "King"
+      "Vergessen",
+      "König"
     ],
     "55": [
-      "Hidden",
-      "Path"
+      "Versteckt",
+      "Wegstrecke"
     ],
     "56": [
-      "Silent",
+      "leise",
       "Messenger"
     ],
     "57": [
-      "Dancing",
+      "Tanzen",
       "Troll"
     ],
     "58": [
-      "Scarlet",
-      "Rooster"
+      "Scharlach",
+      "Hahn"
     ],
     "59": [
-      "Golden-Brown",
-      "Ram's Head"
+      "Goldbraun",
+      "Rams Kopf"
     ],
     "60": [
-      "Amber",
-      "Fish"
+      "Bernstein",
+      "Fisch"
     ],
     "61": [
-      "Dim",
-      "Cellar"
+      "Dämmerigen",
+      "Keller"
     ],
     "62": [
-      "Cheerful",
-      "Reveler"
+      "Fröhlich",
+      "Nachtschwärmer"
     ],
     "63": [
-      "Gloomy",
-      "Giant"
+      "Glorie",
+      "Riesisch"
     ],
     "64": [
-      "Storm-Tossed",
+      "Sturm geworfen",
       "Mast"
     ],
     "65": [
-      "Moonless",
-      "Sky"
+      "Mondlos",
+      "Himmel"
     ],
     "66": [
-      "Sunlit",
-      "Hall"
+      "Sonnenschein",
+      "Halle"
     ],
     "67": [
-      "Traveling",
-      "Wagon"
+      "Reisen",
+      "Wagen"
     ],
     "68": [
-      "Lone",
-      "Rider"
+      "Einsam",
+      "Reiter"
     ],
     "69": [
-      "Clinking",
-      "Pouch"
+      "Klinken",
+      "Beutel"
     ],
     "70": [
       "Clever",
-      "Raven's Head"
+      "Ravens Kopf"
     ],
     "71": [
-      "Red-Bearded",
-      "Dwarf"
+      "Rotbärtigen",
+      "Zwerg"
     ],
     "72": [
-      "Shiny",
+      "Glänzenden",
       "Penny"
     ],
     "73": [
-      "Fat",
-      "Griffin"
+      "Fett",
+      "Griff"
     ],
     "74": [
-      "Creaking",
-      "Wagon Wheel"
+      "Knarren",
+      "Wagenrad"
     ],
     "75": [
-      "Staggering",
-      "Buck"
+      "Staffelung",
+      "Buckel"
     ],
     "76": [
-      "Shimmering",
-      "Eel"
+      "Schimmern",
+      "Aal"
     ],
     "77": [
-      "Shady",
-      "Juggler"
+      "Schattich",
+      "Jongleur"
     ],
     "78": [
-      "Sparkling",
-      "Ruby"
+      "Schaum",
+      "Rubin"
     ],
     "79": [
       "Stranded",
-      "Sailor"
+      "Seemann"
     ],
     "80": [
-      "Enchanted",
-      "Mirror"
+      "Verzaubert",
+      "Spiegel"
     ],
     "81": [
-      "Still",
-      "Spring"
+      "noch",
+      "Frühling"
     ],
     "82": [
-      "Arrow-Swift",
-      "Hare"
+      "Pfeil-Swift",
+      "Hasen"
     ],
     "83": [
-      "Dark",
-      "Cellar Barrel"
+      "Dunkel",
+      "Kellerfass"
     ],
     "84": [
-      "Smoky",
-      "Barrel"
+      "Rauch",
+      "Fässer"
     ],
     "85": [
-      "Spiced",
+      "Würzigen",
       "Mead Jug"
     ],
     "86": [
-      "Broken",
-      "Arrow"
+      "gebrochen",
+      "Pfeil"
     ],
     "87": [
-      "Heavy",
-      "Hammerhead"
+      "Schwer",
+      "Hammerkopf"
     ],
     "88": [
-      "Deep",
-      "Shaft"
+      "tief",
+      "Welle"
     ],
     "89": [
-      "Surging",
-      "Seal"
+      "Überspannung",
+      "Siegel"
     ],
     "90": [
-      "Foaming",
+      "Schäumenden",
       "Cider Barrel"
     ],
     "91": [
-      "Three-Eyed",
+      "Dreiäugigen",
       "Billy Goat"
     ],
     "92": [
-      "One-Eyed",
-      "Giant"
+      "Einäugigen",
+      "Riesisch"
     ],
     "93": [
-      "Spotted",
-      "Stallion's Head"
+      "Flecken",
+      "Kopf des Stallions"
     ],
     "94": [
-      "Purple",
-      "Phoenix"
+      "Purpur",
+      "Phönix"
     ],
     "95": [
-      "Winter-Cold",
-      "Fireplace"
+      "Winterkalt",
+      "Feuerstelle"
     ],
     "96": [
-      "Summer-Warm",
-      "Garden"
+      "Sommer-Warm",
+      "Garten"
     ],
     "97": [
-      "Blood-Red",
-      "Dagger"
+      "Blutrot",
+      "Dolch"
     ],
     "98": [
-      "Gentle",
+      "Sanft",
       "Wind"
     ],
     "99": [
-      "Merry",
+      "Fröhlichen",
       "Minstrel"
     ],
     "100": [
-      "Royal",
-      "Griffin's Head"
+      "Königlichen",
+      "Kopf von Griffin"
     ],
     "id": "taverne-baukasten",
-    "titel": "d100 Tavern Name Generator",
-    "description": "Roll once for the adjective and once for the noun to create a tavern or inn name.",
+    "titel": "W100 Taverne-Baukastentabelle",
+    "description": "Rollen Sie einmal für das Adjektiv und einmal für das Substantiv, um einen Tavernen- oder Gasthausnamen zu erstellen.",
     "dice": 100,
     "parts": true,
     "header": [
@@ -5126,713 +5126,713 @@ export const TABLE_DATA_BY_FILE = {
     ]
   },
   "traeume-athene+poseidon.json": {
-    "1": "You stand on a cliff over the black sea, while an owl sits on your shield and looks into the surf as if it were expecting an enemy there.",
-    "2": "A bearded king silently puts a hand on your shoulder, but his shadow ends in a broken spear.",
-    "3": "You wander through burning walls without knowing their name, while behind you a single helmet remains in the dust.",
-    "4": "Athena hands you a spear of white light, but Poseidon is pulling with a wave on his shaft.",
-    "5": "You see a palace made of ithaca stone, but its doors open directly into the ruins of a foreign city.",
-    "6": "A man with tired eyes calls you son, while behind him the sea hisses liars.",
-    "7": "In your dream you kneel before an altar of Athena, but the holy water tastes like salt.",
-    "8": "You see a little boy on a battlefield who is carried away by two men at once: a victor and a dead man.",
-    "9": "An owl sits on a broken Trojan wall and looks at you as if she knows your true name.",
-    "10": "You hold a sword in your hand, but the metal reflects not your face, but the features of a fallen prince.",
-    "11": "Poseidon sends you a ship without rudder in a dream, on which only a spear and a child cape lie.",
-    "12": "You stand in the courtyard of a palace while Athena draws a chalk line that you should never cross.",
-    "13": "A man with the voice of Odysseus, but without a face, says: Staying away is not forgetting.",
-    "14": "You see a wooden horse, but from within it no warriors penetrate, but children's cries and prayers.",
-    "15": "A golden helmet rolls over marble floor and remains in front of your feet; inside is only a name that you cannot read.",
-    "16": "You will walk through a maze of ship jams that ends in a Trojan throne hall.",
-    "17": "Athena puts on you a laurel wreath that slowly turns into a wreath of spearheads.",
-    "18": "In the dream, Ithaka lies peacefully in the morning light, but under the island something like a sleeping heart of anger throbbs.",
-    "19": "You fight against waves with shield and sword until the sea itself adopts your fighting style.",
-    "20": "A strange old man calls you the heir of two defeats and disappears into the fog.",
-    "21": "You see Odysseus sitting on a throne, but instead of a scepter he holds a broken children’s chain in his hand.",
-    "22": "A voice whispers: It is not he who begat thee that formed thee, but blood remembers his way.",
-    "23": "You go through a library of Athena where all the maps lead to Troy, even those of Ithaca.",
-    "24": "Poseidon strikes into the sea with his trident, and each wave carries a different face of your father.",
-    "25": "You stand in front of a tomb without a name, but decorated with Trojan lions and ithak olive branches.",
-    "26": "In a dream, someone calls you from the deck of a ship, but you do not know whether it is a father or an enemy.",
-    "27": "An owl chops on a bronze helmet until black horse hair comes out underneath.",
-    "28": "You see yourself sitting at Odysseus’ table as a child, while an invisible hand arranges oracle shards in the background.",
-    "29": "Athena speaks to you in a soft voice, but behind her a storm surge is piling up.",
-    "30": "You carry a standard through a city of fire; at the front is the sign of Ithaka, on the back of Troy.",
-    "31": "In your dream, Odysseus gives you a knife with the warning: Not everything that cuts is betrayal.",
-    "32": "You will find a child sign on the beach with the Trojan horse on it – and you do not know why it seems familiar to you.",
-    "33": "Poseidon’s temple is empty, only a wet trail leads to an altar of Athena.",
-    "34": "A winged helmet is on a pillow, but when you put it on, you hear battle cries from a burning city.",
-    "35": "You see Penelope in the dream weaving a mantle, in whose pattern city walls and waves wind around each other.",
-    "36": "A blind seer points to you and says: Loved, sent and feared.",
-    "37": "You stand at a fork on the left, a palace under olive trees, and on the right a city of ashes and gold.",
-    "38": "Odysseus embraces you in a dream, but between you there is a spear in the ground.",
-    "39": "An owl flies over the sea and loses feathers that fall into the water as small ships.",
-    "40": "You hear a woman’s voice say in her sleep: Wisdom does not protect against the price of truth.",
-    "41": "A prince in Trojan armor kneels before you and takes off his helmet – underneath is your face.",
-    "42": "You wake up in a dream in a strange bed, while outside at the same time sound sea noise and battle drums.",
-    "43": "Athena shows you a chessboard of black and gold; the last character bears your name.",
-    "44": "Poseidon pulls a furrow through the sea with one finger, which turns into a scar on your chest.",
-    "45": "You see Odysseus as a young man from Troy, with a bundle in his arm and tears in view.",
-    "46": "In your dream, your shield is half owl, half jumping dolphin, and both sides argue with each other.",
-    "47": "An unfinished fresco shows the fall of Troy, but the most important figure has been knocked out.",
-    "48": "You wander through a temple full of statues of Athena; in each one stands another possible father.",
-    "49": "On a table are two loaves: one sprinkled with olives, one with pomegranate seeds; you may take only one.",
-    "50": "Poseidon whispers to you: Even wisdom has limits when it defies the sea.",
-    "51": "You dream of an oath that Odysseus swore before Athena while holding you in his arms as a baby.",
-    "52": "An old helmet from Troy is described inside with ithakian blessing formulas.",
-    "53": "You stand in full armor before a child who turns out to be both Odysseus and Hector at the same time.",
-    "54": "An owl sits on the mast of a ship until a wave pushes it away and it reappears as a spear.",
-    "55": "You go through the remains of a battle and find only two things intact: a toy and an Eidring.",
-    "56": "Athena holds a mirror for you; in it you see no hero, but a decision.",
-    "57": "In the dream, a choir of Trojan women calls you return, while ithak voices sing demise.",
-    "58": "You stand on a city wall and you don’t know whether to defend it or storm it.",
-    "59": "Odysseus sits alone by the fire and reads a prophecy that goes up in flames every time you get closer.",
-    "60": "A man with noble Trojan features silently puts a cape on you before the sea swallows it.",
-    "61": "Poseidon’s wrath is a ship’s graveyard where only your name is carved intact in wood.",
-    "62": "You see a sword that is in the earth of Ithaca, but its blade is made of Trojan bronze.",
-    "63": "Athena will take you to a garden of olive trees, under whose roots lie helmets and bones.",
-    "64": "A child asks you in a dream: If you knew whose son you are, whom would you betray?",
-    "65": "You walk through Ithaca’s halls, but all the servants wear Trojan mourning pads.",
-    "66": "An owl picks up a shell and inside it you will find the picture of a burning city.",
-    "67": "You dream, Odysseus will set you on a journey, but every way back to the palace is swallowed by waves.",
-    "68": "In a bronze bowl, Athena reads your future: fame, truth, loss and a dying king.",
-    "69": "Poseidon rises from the sea and speaks not to you, but to Athena: This is your plaything.",
-    "70": "A Trojan spear is in the bottom of an Ithakian temple, and no one seems to see it except you.",
-    "71": "You are sitting at the banquet with Odysseus, but every empty chair is marked with the name of a fallen man.",
-    "72": "In a dream, a woman kisses you on the forehead with light and says: You are loved even if love knows fear.",
-    "73": "A shadow with the attitude of Hector trains you silently in sword fighting, without ever turning around.",
-    "74": "Athena writes a single word on your shield, but saltwater always erases it.",
-    "75": "You will find a Trojan children’s amulet in your travel bag, even though you have never owned it.",
-    "76": "Poseidon lets a palace flood in a dream, but only a nursery remains dry.",
-    "77": "An oracle shouts: The son who was not allowed to stay will return one day when it is too late.",
-    "78": "You stand before Odysseus, who is wearing a crown that is slowly becoming a thorny ripe of ship’s nails.",
-    "79": "In a dream, Athena holds your hand while you walk across the sea, but behind you chains run through the water.",
-    "80": "You hear the word Father from two directions at once: from the sea and from a burning wall.",
-    "81": "An owl lands on a Trojan statue and turns it into a signpost to Ithaca.",
-    "82": "You dream of a last conversation with Odysseus that never happened, but hurts like memory.",
-    "83": "A small wooden horse swims in a puddle that expands into an ocean.",
-    "84": "Poseidon shows you an island of bones and says: There end cunning and wisdom.",
-    "85": "You kneel in a temple of Athena, but the ground beneath you is built of planks.",
-    "86": "A man in Trojan armor silently puts his hand on your heart, and you feel the same gesture of Odysseus’ hand about it.",
-    "87": "In the dream, Penelope stands between you and a locked door and weaves a border with tears.",
-    "88": "Athena shows you a spear that is only straight when you judge it against yourself.",
-    "89": "You see a throne room where every council is accompanied by owls, but seeps through each pillar of seawater.",
-    "90": "A raptor carries a bloody helmet across the sea until he lays it down in front of an altar.",
-    "91": "Odysseus calls you my son, while behind him an invisible voice not only complements.",
-    "92": "You dream of a tournament where you fight against an unknown Trojan knight who knows your movements.",
-    "93": "Poseidon dreams of breaking a statue of Athena, but from the ruins grows an olive tree.",
-    "94": "You are on a ship between Ithaca and Troy, and both coasts move away from you at the same time.",
-    "95": "An old oracle writes your name next to that of a king and a fallen hero.",
-    "96": "Athena says, Truth is not a blade; it is what remains when blades break.",
-    "97": "You see Odysseus at the end of his life, alone on the shore, and behind you falls the shadow of a spear upon him.",
-    "98": "An owl and seahorse pull in opposite directions on your coat until the fabric breaks.",
-    "99": "In the dream, the last door finally opens: behind it stand Odysseus, Hector and Athena silently next to each other.",
-    "100": "You stand on the walls of a nameless city over a storm-swept sea. Athena puts her hand on your shoulder, Poseidon’s waves strike against the foundation, and two voices – that of a loving father and that of a fallen hero – say at once: you will decide what remains of us.",
+    "1": "Du stehst auf einer Klippe über schwarzem Meer, während eine Eule auf deinem Schild sitzt und in die Brandung blickt, als erwarte sie dort einen Feind.",
+    "2": "Ein bärtiger König legt dir schweigend eine Hand auf die Schulter, doch sein Schatten endet in einem gebrochenen Speer.",
+    "3": "Du wanderst durch brennende Mauern, ohne ihren Namen zu kennen, während hinter dir ein einzelner Helm im Staub zurückbleibt.",
+    "4": "Athene reicht dir einen Speer aus weißem Licht, doch Poseidon zieht mit einer Welle an seinem Schaft.",
+    "5": "Du siehst einen Palast aus Ithaka-Stein, aber seine Türen öffnen sich direkt in die Ruinen einer fremden Stadt.",
+    "6": "Ein Mann mit müden Augen nennt dich Sohn, während hinter ihm das Meer Lügner zischt.",
+    "7": "In deinem Traum kniest du vor einem Altar der Athene, doch das Weihwasser schmeckt nach Salz.",
+    "8": "Du siehst einen kleinen Jungen auf einem Schlachtfeld, der von zwei Männern zugleich fortgetragen wird: einem Sieger und einem Toten.",
+    "9": "Eine Eule sitzt auf einer zerbrochenen trojanischen Mauer und blickt dich an, als kenne sie deinen wahren Namen.",
+    "10": "Du hältst ein Schwert in der Hand, aber im Metall spiegeln sich nicht dein Gesicht, sondern die Züge eines gefallenen Prinzen.",
+    "11": "Poseidon schickt dir im Traum ein Schiff ohne Ruder, auf dem nur ein Speer und ein Kinderumhang liegen.",
+    "12": "Du stehst im Hof eines Palastes, während Athene mit Kreide eine Linie zieht, die du niemals überschreiten sollst.",
+    "13": "Ein Mann mit der Stimme des Odysseus, aber ohne Gesicht, sagt: Fernhalten heißt nicht vergessen.",
+    "14": "Du siehst ein hölzernes Pferd, doch aus seinem Inneren dringen keine Krieger, sondern Kinderweinen und Gebete.",
+    "15": "Ein goldener Helm rollt über Marmorboden und bleibt vor deinen Füßen liegen; im Inneren steht nur ein Name, den du nicht lesen kannst.",
+    "16": "Du gehst durch ein Labyrinth aus Schiffstauen, das in einer trojanischen Thronhalle endet.",
+    "17": "Athene setzt dir einen Lorbeerkranz auf, der sich langsam in einen Kranz aus Speerspitzen verwandelt.",
+    "18": "Im Traum liegt Ithaka friedlich im Morgenlicht, doch unter der Insel pocht etwas wie ein schlafendes Herz aus Zorn.",
+    "19": "Du kämpfst gegen Wellen mit Schild und Schwert, bis die See selbst deinen Kampfstil annimmt.",
+    "20": "Ein fremder Greis nennt dich Erbe zweier Niederlagen und verschwindet im Nebel.",
+    "21": "Du siehst Odysseus auf einem Thron sitzen, doch statt eines Zepters hält er eine zerbrochene Kinderkette in der Hand.",
+    "22": "Eine Stimme flüstert: Nicht der, der dich zeugte, formte dich – aber Blut merkt sich seinen Weg.",
+    "23": "Du gehst durch eine Bibliothek der Athene, in der alle Karten nach Troja führen, selbst jene von Ithaka.",
+    "24": "Poseidon schlägt mit seinem Dreizack ins Meer, und jede Welle trägt dir ein anderes Gesicht deines Vaters zu.",
+    "25": "Du stehst vor einem Grab ohne Namen, aber mit trojanischen Löwen und ithakischen Olivenzweigen verziert.",
+    "26": "Im Traum ruft dich jemand vom Deck eines Schiffes, doch du erkennst nicht, ob es ein Vater oder ein Feind ist.",
+    "27": "Eine Eule hackt auf einen bronzenen Helm ein, bis darunter schwarzes Pferdehaar zum Vorschein kommt.",
+    "28": "Du siehst dich selbst als Kind an Odysseus’ Tisch sitzen, während eine unsichtbare Hand im Hintergrund Orakelscherben ordnet.",
+    "29": "Athene spricht mit sanfter Stimme zu dir, doch hinter ihr türmt sich eine Sturmflut auf.",
+    "30": "Du trägst eine Standarte durch eine Stadt aus Feuer; vorn prangt Ithakas Zeichen, auf der Rückseite Trojas.",
+    "31": "In deinem Traum gibt dir Odysseus ein Messer mit der Warnung: Nicht alles, was schneidet, ist Verrat.",
+    "32": "Du findest am Strand einen Kinderschild mit dem trojanischen Pferd darauf – und weißt nicht, warum er dir vertraut vorkommt.",
+    "33": "Poseidons Tempel ist leer, nur eine nasse Spur führt zu einem Altar der Athene.",
+    "34": "Ein geflügelter Helm liegt auf einem Kissen, aber als du ihn aufsetzt, hörst du Kampfgeschrei aus einer brennenden Stadt.",
+    "35": "Du siehst Penelope im Traum einen Mantel weben, in dessen Muster sich Stadtmauern und Wellen umeinander winden.",
+    "36": "Ein blinder Seher zeigt auf dich und sagt: Geliebt, gesandt und gefürchtet.",
+    "37": "Du stehst an einer Weggabelung: links ein Palast unter Olivenbäumen, rechts eine Stadt aus Asche und Gold.",
+    "38": "Odysseus umarmt dich im Traum, doch zwischen euch steckt ein Speer im Boden.",
+    "39": "Eine Eule fliegt über das Meer und verliert Federn, die als kleine Schiffe ins Wasser fallen.",
+    "40": "Du hörst im Schlaf eine Frauenstimme sagen: Weisheit schützt nicht vor dem Preis der Wahrheit.",
+    "41": "Ein Prinz in trojanischer Rüstung kniet vor dir und nimmt seinen Helm ab – darunter ist dein Gesicht.",
+    "42": "Du wachst im Traum in einem fremden Bett auf, während draußen zugleich Meeresrauschen und Schlachttrommeln erklingen.",
+    "43": "Athene zeigt dir ein Schachbrett aus Schwarz und Gold; die letzte Figur trägt deinen Namen.",
+    "44": "Poseidon zieht mit einem Finger eine Furche durchs Meer, die sich in eine Narbe auf deiner Brust verwandelt.",
+    "45": "Du siehst Odysseus als jungen Mann aus Troja treten, mit einem Bündel im Arm und Tränen im Blick.",
+    "46": "In deinem Traum ist dein Schild halb Eule, halb springender Delphin, und beide Seiten streiten miteinander.",
+    "47": "Ein unvollendetes Fresko zeigt den Fall Trojas, doch die wichtigste Figur wurde herausgeschlagen.",
+    "48": "Du wanderst durch einen Tempel voller Statuen der Athene; in jeder steht ein anderer möglicher Vater.",
+    "49": "Auf einem Tisch liegen zwei Brote: eins mit Oliven bestreut, eins mit Granatapfelkernen; du darfst nur eines nehmen.",
+    "50": "Poseidon flüstert dir zu: Selbst die Weisheit hat Grenzen, wenn sie dem Meer trotzt.",
+    "51": "Du träumst von einem Eid, den Odysseus vor Athene schwor, während er dich als Säugling im Arm hielt.",
+    "52": "Ein alter Helm aus Troja ist innen mit ithakischen Segensformeln beschrieben.",
+    "53": "Du stehst in voller Rüstung vor einem Kind, das sich als Odysseus und Hektor zugleich entpuppt.",
+    "54": "Eine Eule sitzt auf dem Mast eines Schiffes, bis eine Welle sie fortreißt und sie als Speer wieder auftaucht.",
+    "55": "Du gehst durch die Überreste einer Schlacht und findest nur zwei unversehrte Dinge: ein Spielzeug und einen Eidring.",
+    "56": "Athene hält dir einen Spiegel hin; darin siehst du keinen Helden, sondern eine Entscheidung.",
+    "57": "Im Traum nennt dich ein Chor trojanischer Frauen Wiederkehr, während ithakische Stimmen Untergang singen.",
+    "58": "Du stehst auf einer Stadtmauer und weißt nicht, ob du sie verteidigen oder stürmen sollst.",
+    "59": "Odysseus sitzt allein beim Feuer und liest eine Prophezeiung, die jedes Mal in Flammen aufgeht, wenn du näherkommst.",
+    "60": "Ein Mann mit edlen trojanischen Zügen legt dir schweigend einen Umhang um, bevor ihn das Meer verschluckt.",
+    "61": "Poseidons Zorn zeigt sich als Schiffsfriedhof, in dem nur dein Name unversehrt in Holz geritzt ist.",
+    "62": "Du siehst ein Schwert, das in der Erde Ithakas steckt, doch seine Klinge ist aus trojanischer Bronze.",
+    "63": "Athene führt dich in einen Garten aus Olivenbäumen, unter deren Wurzeln Helme und Knochen liegen.",
+    "64": "Ein Kind fragt dich im Traum: Wenn du wüsstest, wessen Sohn du bist – wen würdest du verraten?",
+    "65": "Du gehst durch Ithakas Hallen, aber alle Diener tragen trojanische Trauerbinden.",
+    "66": "Eine Eule pickt eine Muschel auf und darin findest du das Bild einer brennenden Stadt.",
+    "67": "Du träumst, Odysseus schickt dich auf Reise, doch jeder Weg zurück zum Palast wird von Wellen verschlungen.",
+    "68": "In einer bronzenen Schale liest Athene deine Zukunft: Ruhm, Wahrheit, Verlust und einen sterbenden König.",
+    "69": "Poseidon erhebt sich aus dem Meer und spricht nicht zu dir, sondern zu Athene: Dies ist dein Spielstein.",
+    "70": "Ein trojanischer Speer steckt im Boden eines ithakischen Tempels, und niemand außer dir scheint ihn zu sehen.",
+    "71": "Du sitzt am Bankett mit Odysseus, doch jeder leere Stuhl ist mit dem Namen eines Gefallenen beschriftet.",
+    "72": "Im Traum küsst dich eine Frau aus Licht auf die Stirn und sagt: Du bist geliebt, auch wenn Liebe Furcht kennt.",
+    "73": "Ein Schatten mit der Haltung Hektors trainiert dich schweigend im Schwertkampf, ohne sich je umzudrehen.",
+    "74": "Athene schreibt ein einziges Wort auf deinen Schild, aber Salzwasser löscht es immer wieder aus.",
+    "75": "Du findest ein trojanisches Kinderamulett in deiner Reisetasche, obwohl du es niemals besessen hast.",
+    "76": "Poseidon lässt im Traum einen Palast überfluten, doch nur ein Kinderzimmer bleibt trocken.",
+    "77": "Ein Orakel ruft: Der Sohn, der nicht bleiben durfte, wird einst zurückkehren, wenn es zu spät ist.",
+    "78": "Du stehst vor Odysseus, der eine Krone trägt, die langsam zu einem Dornenreif aus Schiffsnägeln wird.",
+    "79": "Im Traum hält Athene deine Hand, während du über das Meer gehst, aber hinter dir ziehen Ketten durchs Wasser.",
+    "80": "Du hörst das Wort Vater aus zwei Richtungen zugleich: vom Meer und von einer brennenden Mauer.",
+    "81": "Eine Eule landet auf einem trojanischen Standbild und verwandelt es in einen Wegweiser nach Ithaka.",
+    "82": "Du träumst von einem letzten Gespräch mit Odysseus, das nie stattgefunden hat, aber wie Erinnerung schmerzt.",
+    "83": "Ein kleines Holzpferd schwimmt in einer Pfütze, die sich zu einem Ozean ausweitet.",
+    "84": "Poseidon zeigt dir eine Insel aus Knochen und sagt: Dort enden List und Weisheit.",
+    "85": "Du kniest in einem Tempel der Athene, doch der Boden unter dir ist aus Schiffsplanken gebaut.",
+    "86": "Ein Mann in trojanischer Rüstung legt dir schweigend die Hand aufs Herz, und du spürst dieselbe Geste von Odysseus’ Hand darüber.",
+    "87": "Im Traum steht Penelope zwischen dir und einer verschlossenen Tür und webt mit Tränen eine Grenze.",
+    "88": "Athene zeigt dir einen Speer, der nur dann gerade ist, wenn du ihn gegen dich selbst richtest.",
+    "89": "Du siehst einen Thronsaal, in dem jeder Rat von Eulen begleitet wird, aber durch jede Säule Meerwasser sickert.",
+    "90": "Ein Greifvogel trägt einen blutigen Helm über das Meer, bis er ihn vor einem Altar niederlegt.",
+    "91": "Odysseus ruft dich mein Sohn, während hinter ihm eine unsichtbare Stimme nicht nur ergänzt.",
+    "92": "Du träumst von einem Turnier, in dem du gegen einen unbekannten trojanischen Ritter kämpfst, der deine Bewegungen genau kennt.",
+    "93": "Poseidon zerbricht im Traum eine Statue der Athene, doch aus den Trümmern wächst ein Olivenbaum.",
+    "94": "Du stehst auf einem Schiff zwischen Ithaka und Troja, und beide Küsten entfernen sich gleichzeitig von dir.",
+    "95": "Ein altes Orakel schreibt deinen Namen neben den eines Königs und eines gefallenen Helden.",
+    "96": "Athene sagt: Wahrheit ist keine Klinge. Sie ist das, was bleibt, wenn Klingen brechen.",
+    "97": "Du siehst Odysseus am Ende seines Lebens, allein am Ufer, und hinter dir fällt der Schatten eines Speers auf ihn.",
+    "98": "Eine Eule und ein Seepferd ziehen in entgegengesetzte Richtungen an deinem Mantel, bis der Stoff reißt.",
+    "99": "Im Traum öffnet sich endlich die letzte Tür: Dahinter stehen Odysseus, Hektor und Athene schweigend nebeneinander.",
+    "100": "Du stehst auf den Mauern einer namenlosen Stadt über einem sturmgepeitschten Meer. Athene legt dir die Hand auf die Schulter, Poseidons Wellen schlagen gegen das Fundament, und zwei Stimmen – die eines liebenden Vaters und die eines gefallenen Helden – sagen zugleich: Du wirst entscheiden, was von uns bleibt.",
     "id": "traeume-athene+poseidon",
-    "titel": "Dream Table for the Conflict between Athena and Poseidon",
-    "description": "Dreams of one for Astyax with reference to Athena, Poseidon, Ethaka, hidden origin and prophecy.",
+    "titel": "Traumtabelle für den Konflikt zwischen Athene und Poseidon",
+    "description": "Träume eines für Astyax mit Bezug auf Athene, Poseidon, Ethaka, verborgener Herkunft und Prophezeihungen.",
     "dice": 100,
     "parts": false,
     "header": "Dreams"
   },
   "traeume-druidin.json": {
-    "1": "You sit on a mossy stone as a child while your grandma shows you how to distinguish the whisper of young birches from ordinary wind.",
-    "2": "A robin lands on your finger and sings the same melody that your grandma used to call you to study with.",
-    "3": "You walk barefoot through taunasses grass and find the tiny traces of your parents crossing into a forest trail somewhere on the horizon.",
-    "4": "An ancient oak tree opens two eyes in its bark and asks you if you still know which mushroom heals and which only tells beautiful lies.",
-    "5": "Your grandma brews tea from fern tips and moon blooms, and each cup briefly shows you a different place your parents could be storing right now.",
-    "6": "You sleep in a nest of clover and moss, while fireflies above you draw constellations in the form of animals.",
-    "7": "A badger with a silver nose leads you to a hidden grove where every stone smells like rain.",
-    "8": "You hear your parents’ laughter among the trees, but as you go after them, you only find a circle of mushrooms and fresh hazel leaves.",
-    "9": "A snail carries a tiny house on her back that looks just like your grandma’s hut.",
-    "10": "Your grandma puts soil in your hand and says that every good druidin must first learn to listen before she speaks.",
-    "11": "You see a river where the fish swim upstream as little lights, humming stories from distant lands.",
-    "12": "A fox sleeps curled up in your lap, while on the edge of the forest two familiar figures move on without turning around.",
-    "13": "Between tree roots grows a wreath of mushrooms, and in each cap is reflected another evening with your grandma.",
-    "14": "You float on a large maple leaf over an endless forest landscape where somewhere your parents’ campfire flashes.",
-    "15": "A toad with friendly eyes carries a small walking stick in its mouth and solemnly lays it at your feet.",
-    "16": "The wind weaves a face similar to your grandma from birch pollen and nods silently at you.",
-    "17": "You plant seeds in a black soil, and from each one grows immediately a tiny tree with golden leaves.",
-    "18": "A squirrel steals a nut from you in a dream and hides it in an old magic book of your grandma.",
-    "19": "Your parents wave to you from a hill, but between you an entire forest grows in seconds.",
-    "20": "An old deer lowers his antlers so that you can hang small chimes of acorns and feathers on them.",
-    "21": "You follow a stream of clear water, in which the pebbles shine like small moons.",
-    "22": "Your grandma sits on a tree stump and carves tiny animal figures out of bark, which then run away alive.",
-    "23": "A whole swarm of butterflies carries scraps of letters through the forest; each one has only one word in your parents’ handwriting.",
-    "24": "You pitch a tent of ferns, and the tent buzzes at night quietly the same lullaby as your grandma used to.",
-    "25": "An owl brings you in the dream a smooth stone, in which the stars of last fall are enclosed.",
-    "26": "You’re going through a rain of petals that turn into little green runes on your skin.",
-    "27": "A tree trunk opens like a door and shows you your grandma’s secret storage hiding place for herbs and honey.",
-    "28": "In the moonlight, badgers, hares and foxes dance in a circle and politely leave a seat.",
-    "29": "You will find a path of mushroom circles that will always take you back to the same peaceful pond.",
-    "30": "Your parents are sitting by a distant campfire and roasting chestnuts while their shadows look like wandering trees.",
-    "31": "You hear the slow murmur of roots under the earth telling stories from the last century to each other.",
-    "32": "Your grandma will show you how to collect rope from spiderwebs without damaging the web.",
-    "33": "A wild cat brings you a bunch of herbs that contains the exact mixture your grandma always used for fever.",
-    "34": "A beaver builds a dam of colorful autumn leaves instead of wood and nods proudly as you praise it.",
-    "35": "You sit on a huge mushroom and look out over a forest that turns into a different season with every breath.",
-    "36": "A crane will pull over you and drop a single silver feather that smells of morning dew.",
-    "37": "The floor under your feet becomes soft like moss and carries you like a bed through a silent grove.",
-    "38": "You find a basket full of berries that your grandma must have packed for you, even though no one is to be seen.",
-    "39": "A rainbow does not end in the sky, but begins at the roots of an ancient pasture.",
-    "40": "You see your parents on a boat from reeds descending a river accompanied by otters.",
-    "41": "A hedgehog carries apple blossoms on its spines and bowed as if it had an important message for you.",
-    "42": "Your grandma asks you to feel the difference between silent earth and sleeping earth.",
-    "43": "A swarm of little frogs jumps to the beat of a song you know from your childhood.",
-    "44": "You sleep in the branches of an old oak tree while woodpeckers knock in the bark patterns like Druidic characters.",
-    "45": "A cloud in the form of a rabbit pulls deep over the ground and eats clover as it passes.",
-    "46": "You collect mushrooms with your grandma, but each mushroom contains a tiny starry sky on its bottom when it is turned over.",
-    "47": "A Bach speaks with your mother’s voice and laughs at a joke that only your family knows.",
-    "48": "A fox and a crow argue friendly about who can lead you to a hidden grove first.",
-    "49": "You see your old learning place in the forest, but every root is now covered with gently glowing moss.",
-    "50": "A dragonfly with emerald green wings circles three times around your head and then flies away towards sunrise.",
-    "51": "Your grandma lets seeds trickle out of her pocket to the ground, and from each grows a different sacred tree.",
-    "52": "A circle of mushrooms rises like small stools from the ground, as if the forest were waiting for a conversation with you.",
-    "53": "You hear your parents’ distant horn, but instead of echo, forest birds respond in the same tone sequence.",
-    "54": "An old deer leads you to a spring, in whose water you see yourself as a small child with muddy knees.",
-    "55": "Between ferns lies a small carved spoon, just like the one your grandma stirt healing potions with.",
-    "56": "A vineyard snail draws a silver track that turns out to be a map of an unknown forest.",
-    "57": "You pick elderberries, and each one contains a picture of your parents traveling for a heartbeat.",
-    "58": "A rabbit sits in front of you and washes itself with such seriousness as if he were performing a ritual.",
-    "59": "The stars sink deep between the branches until you can pick them like glowing fruit.",
-    "60": "Your grandma puts an acorn in your pocket and says that you only understand some ways when you take root.",
-    "61": "A waterfall rushes backwards and fills the clouds with rain.",
-    "62": "You see two small lights wandering through a dark forest and recognize in them the lanterns of your parents.",
-    "63": "An old raven speaks only in the name of trees and seems to expect you to answer.",
-    "64": "In a meadow, deer, rabbits and foxes sleep peacefully next to each other as if there were no fear in the world.",
-    "65": "You learn in the dream how to weave a blessing spell from three blades of grass and a dewdrop.",
-    "66": "A willow bends down low to you so that in its reflection under the roots you can see the sky.",
-    "67": "Your grandma has bound small figures of your parents from herbs and puts them on a window stick in the morning light.",
-    "68": "A dozen fireflies form the outline of a cozy cart, such as your parents could use when traveling.",
-    "69": "You follow the tracks of a badger and instead of a building you find a library of bark, leaves and stone.",
-    "70": "A squirrel will bury a nut and a tiny silver bell in front of you as if they were equally valuable.",
-    "71": "In the dream, it rains only on a single circle of wild flowers, while around the air remains dry.",
-    "72": "You smell fresh bread and wet soil and find your grandma sitting on a clay oven in the middle of the forest.",
-    "73": "A snake skinns, and the old skin becomes a fluttering band of ferns and moss.",
-    "74": "You see a camp of your parents, leaving only for a moment while a curious raccoon searches for cookies in it.",
-    "75": "A woodpecker hammers three clear beats on a tree, and then all pine cones in the grove open at the same time.",
-    "76": "A marmot carries a small travel bag and looks so determined that you have to laugh.",
-    "77": "The flowers of an entire field turn at night to the moon instead of the sun.",
-    "78": "Your grandma brushes earth on your forehead and says that every druidin must be blessed once by the world itself.",
-    "79": "A koi swims through the air as well as water, leaving shimmering drops that become margerites.",
-    "80": "You wander through a forest where each tree carries the bark of another tree.",
-    "81": "A bear snores in a bed of moss and is not even disturbed by dancing mice.",
-    "82": "You hear your parents tell a story by the fire, but only the animals of the forest listen to them.",
-    "83": "A spider weaves its web between two antler tips, and the web shows the course of the seasons.",
-    "84": "You hold a handful of forest floor and feel the calm pulsation of earthworms, roots and dormant seeds.",
-    "85": "Your grandma draws circles into the mud with a stick and each circle becomes a small pond.",
-    "86": "A swarm of bees buzzes at the beat of your heart and builds a golden honeycomb into the air from light.",
-    "87": "You find a walking stick that already carries buds as if it were still growing.",
-    "88": "A deer steps out of the undergrowth and carries around his neck a small string with a feather from your mother and a button from your father.",
-    "89": "A river arm dries up and immediately becomes a path of smooth, sun-warm stones.",
-    "90": "You sleep in the womb of an old oak tree, and the leaves above you tell you the names of all the winds.",
-    "91": "A marten brings you a shiny pebble and obviously expects you to trade it for something equally beautiful.",
-    "92": "The shadows of trees detach from their trunks in the moonlight and walk silently.",
-    "93": "Your grandma shows you a garden where every medicinal plant only blooms if you kindly say good morning.",
-    "94": "You see your parents’ bootprints in the snow, but a crocus grows immediately from every imprint.",
-    "95": "An old owl is perched on a signpost whose arrows instead of places only indicate seasons.",
-    "96": "You pick berries in your dream, and each tastes like a different place you haven’t traveled to yet.",
-    "97": "A gentle summer rain falls on a spider web and turns it into a glittering harp.",
-    "98": "Your grandma sits at a spring and says that sometimes the best way to find lost people is by thanking the water first.",
-    "99": "A whole forest bows in the wind as if to a bowing before you, and for a moment you feel completely at home.",
-    "100": "You stand in an ancient grove where your grandmother, parents and countless animals wait silently for you; when the sun rises, all trees begin to bloom at once.",
+    "1": "Du sitzt als Kind auf einem moosigen Stein, während deine Oma dir zeigt, wie man das Flüstern junger Birken von gewöhnlichem Wind unterscheidet.",
+    "2": "Ein Rotkehlchen landet auf deinem Finger und singt dieselbe Melodie, mit der deine Oma dich früher zum Lernen rief.",
+    "3": "Du läufst barfuß durch taunasses Gras und findest die winzigen Spuren deiner Eltern, die irgendwo am Horizont in einen Waldpfad übergehen.",
+    "4": "Eine uralte Eiche öffnet in ihrer Rinde zwei Augen und fragt dich, ob du noch weißt, welcher Pilz heilt und welcher nur schöne Lügen erzählt.",
+    "5": "Deine Oma braut Tee aus Farnspitzen und Mondblüten, und jede Tasse zeigt dir kurz einen anderen Ort, an dem deine Eltern gerade lagern könnten.",
+    "6": "Du schläfst in einem Nest aus Klee und Moos, während Glühwürmchen über dir Sternbilder in Form von Tieren zeichnen.",
+    "7": "Ein Dachs mit silberner Nase führt dich zu einem verborgenen Hain, in dem jeder Stein nach Regen riecht.",
+    "8": "Du hörst das Lachen deiner Eltern zwischen den Bäumen, aber als du ihnen nachgehst, findest du nur einen Kreis aus Pilzen und frische Haselblätter.",
+    "9": "Eine Schnecke trägt ein winziges Haus auf ihrem Rücken, das genauso aussieht wie die Hütte deiner Oma.",
+    "10": "Deine Oma legt dir Erde in die Hand und sagt, dass jede gute Druidin zuerst lernen müsse zuzuhören, bevor sie spricht.",
+    "11": "Du siehst einen Fluss, in dem die Fische als kleine Lichter stromaufwärts schwimmen und dabei Geschichten aus fernen Ländern summen.",
+    "12": "Ein Fuchs schläft zusammengerollt in deinem Schoß, während am Waldrand zwei vertraute Gestalten weiterziehen, ohne sich umzudrehen.",
+    "13": "Zwischen Baumwurzeln wächst ein Kranz aus Pilzen, und in jeder Kappe spiegelt sich ein anderer Abend mit deiner Oma.",
+    "14": "Du schwebst auf einem großen Ahornblatt über eine endlose Waldlandschaft, in der irgendwo das Lagerfeuer deiner Eltern blinkt.",
+    "15": "Eine Kröte mit freundlichen Augen trägt einen kleinen Wanderstab im Maul und legt ihn dir feierlich zu Füßen.",
+    "16": "Der Wind webt aus Birkenpollen ein Gesicht, das deiner Oma ähnelt, und nickt dir still zu.",
+    "17": "Du pflanzt Samen in einen schwarzen Boden, und aus jedem wächst sofort ein winziger Baum mit goldenen Blättern.",
+    "18": "Ein Eichhörnchen stiehlt dir im Traum eine Nuss und versteckt sie in einem alten Zauberbuch deiner Oma.",
+    "19": "Deine Eltern winken dir von einem Hügel aus zu, doch zwischen euch wächst in Sekunden ein ganzer Wald empor.",
+    "20": "Ein alter Hirsch senkt sein Geweih, damit du daran kleine Windspiele aus Eicheln und Federn hängen kannst.",
+    "21": "Du folgst einem Bachlauf aus klarem Wasser, in dem die Kiesel wie kleine Monde leuchten.",
+    "22": "Deine Oma sitzt auf einem Baumstumpf und schnitzt aus Rinde winzige Tierfiguren, die danach lebendig davonlaufen.",
+    "23": "Ein ganzer Schwarm Schmetterlinge trägt Brieffetzen durch den Wald; auf jedem steht nur ein einziges Wort in der Handschrift deiner Eltern.",
+    "24": "Du schlägst ein Zelt aus Farnen auf, und das Zelt summt nachts leise dieselben Schlaflieder wie früher deine Oma.",
+    "25": "Eine Eule bringt dir im Traum einen glatten Stein, in dem die Sterne des letzten Herbstes eingeschlossen sind.",
+    "26": "Du gehst durch einen Regen aus Blütenblättern, die sich auf deiner Haut in kleine grüne Runen verwandeln.",
+    "27": "Ein Baumstamm öffnet sich wie eine Tür und zeigt dir das geheime Vorratsversteck deiner Oma für Kräuter und Honig.",
+    "28": "Im Mondlicht tanzen Dachse, Hasen und Füchse in einem Kreis und lassen dir höflich einen Platz frei.",
+    "29": "Du findest einen Pfad aus Pilzkreisen, der dich immer wieder zu demselben friedlichen Teich zurückführt.",
+    "30": "Deine Eltern sitzen an einem fernen Lagerfeuer und rösten Kastanien, während ihre Schatten wie wandernde Bäume aussehen.",
+    "31": "Du hörst unter der Erde das langsame Murmeln von Wurzeln, die einander Geschichten aus dem letzten Jahrhundert erzählen.",
+    "32": "Deine Oma zeigt dir, wie man Tau von Spinnenweben sammelt, ohne das Netz zu beschädigen.",
+    "33": "Eine Wildkatze bringt dir ein Bündel Kräuter, das genau die Mischung enthält, die deine Oma immer für Fieber nutzte.",
+    "34": "Ein Biber baut einen Damm aus bunten Herbstblättern statt aus Holz und nickt stolz, als du ihn lobst.",
+    "35": "Du sitzt auf einem riesigen Pilz und blickst über einen Wald, der sich mit jedem Atemzug in eine andere Jahreszeit verwandelt.",
+    "36": "Ein Kranich zieht über dich hinweg und lässt eine einzelne silberne Feder fallen, die nach Morgentau duftet.",
+    "37": "Der Boden unter deinen Füßen wird weich wie Moos und trägt dich wie ein Bett durch einen stillen Hain.",
+    "38": "Du findest einen Korb voller Beeren, den deine Oma für dich gepackt haben muss, obwohl niemand zu sehen ist.",
+    "39": "Ein Regenbogen endet nicht am Himmel, sondern beginnt an den Wurzeln einer uralten Weide.",
+    "40": "Du siehst deine Eltern auf einem Boot aus Schilf einen Fluss hinabfahren, begleitet von Fischottern.",
+    "41": "Ein Igel trägt Apfelblüten auf seinen Stacheln und verbeugt sich, als hätte er eine wichtige Botschaft für dich.",
+    "42": "Deine Oma bittet dich, den Unterschied zwischen stiller Erde und schlafender Erde zu ertasten.",
+    "43": "Ein Schwarm kleiner Frösche hüpft im Takt eines Liedes, das du aus deiner Kindheit kennst.",
+    "44": "Du schläfst im Geäst einer alten Eiche, während Spechte in der Rinde Muster klopfen wie druidische Schriftzeichen.",
+    "45": "Eine Wolke in Form eines Kaninchens zieht tief über den Boden und frisst im Vorbeiziehen Klee.",
+    "46": "Du sammelst Pilze mit deiner Oma, aber jeder Pilz enthält beim Umdrehen einen winzigen Sternenhimmel auf seiner Unterseite.",
+    "47": "Ein Bach spricht mit der Stimme deiner Mutter und lacht über einen Witz, den nur eure Familie kennt.",
+    "48": "Ein Fuchs und eine Krähe streiten sich freundlich darüber, wer dich zuerst zu einem versteckten Hain führen darf.",
+    "49": "Du siehst deinen alten Lernplatz im Wald, doch jede Wurzel ist inzwischen von sanft leuchtendem Moos bedeckt.",
+    "50": "Eine Libelle mit smaragdgrünen Flügeln kreist dreimal um deinen Kopf und fliegt dann in Richtung Sonnenaufgang davon.",
+    "51": "Deine Oma lässt Samen aus ihrer Tasche auf den Boden rieseln, und aus jedem wächst ein anderer heiliger Baum.",
+    "52": "Ein Kreis aus Pilzen hebt sich wie kleine Hocker aus dem Boden, als warte der Wald auf ein Gespräch mit dir.",
+    "53": "Du hörst das entfernte Horn deiner Eltern, doch statt Echo antworten Waldvögel in derselben Tonfolge.",
+    "54": "Ein alter Hirsch führt dich zu einer Quelle, in deren Wasser du dich als kleines Kind mit schlammigen Knien siehst.",
+    "55": "Zwischen Farnen liegt ein kleiner geschnitzter Löffel, genau wie der, mit dem deine Oma Heiltränke umrührte.",
+    "56": "Eine Weinbergschnecke zieht eine silberne Spur, die sich als Karte eines unbekannten Waldes entpuppt.",
+    "57": "Du pflückst Holunderbeeren, und jede einzelne enthält für einen Herzschlag ein Bild deiner Eltern auf Reisen.",
+    "58": "Ein Hase sitzt vor dir und wäscht sich mit solcher Ernsthaftigkeit, als vollführe er ein Ritual.",
+    "59": "Die Sterne sinken tief zwischen die Äste herab, bis du sie wie leuchtende Früchte pflücken könntest.",
+    "60": "Deine Oma steckt dir eine Eichel in die Tasche und sagt, dass man manche Wege erst versteht, wenn man selbst Wurzeln schlägt.",
+    "61": "Ein Wasserfall rauscht rückwärts nach oben und füllt die Wolken neu mit Regen.",
+    "62": "Du siehst zwei kleine Lichter durch einen dunklen Wald wandern und erkennst in ihnen die Laternen deiner Eltern.",
+    "63": "Ein alter Rabe spricht nur in Namen von Bäumen und scheint zu erwarten, dass du antwortest.",
+    "64": "Auf einer Wiese schlafen Rehe, Kaninchen und Füchse friedlich nebeneinander, als gäbe es keine Angst in der Welt.",
+    "65": "Du lernst im Traum, wie man aus drei Grashalmen und einem Tautropfen einen Segenszauber webt.",
+    "66": "Eine Weide beugt sich tief zu dir hinunter, damit du in ihrem Spiegelbild unter den Wurzeln den Himmel sehen kannst.",
+    "67": "Deine Oma hat aus Kräutern kleine Figuren deiner Eltern gebunden und setzt sie auf einen Fensterstock im Morgenlicht.",
+    "68": "Ein Dutzend Glühwürmchen bildet den Umriss eines gemütlichen Wagens, wie ihn deine Eltern auf Reisen nutzen könnten.",
+    "69": "Du folgst den Spuren eines Dachses und findest statt eines Baus eine Bibliothek aus Rinde, Blättern und Stein.",
+    "70": "Ein Eichhörnchen vergräbt vor dir eine Nuss und ein winziges silbernes Glöckchen, als wären beide gleich wertvoll.",
+    "71": "Im Traum regnet es nur auf einen einzigen Kreis aus Wildblumen, während ringsum die Luft trocken bleibt.",
+    "72": "Du riechst frisches Brot und feuchte Erde und findest deine Oma an einem Lehmofen mitten im Wald.",
+    "73": "Eine Schlange häutet sich, und aus der alten Haut wird ein flatterndes Band aus Farnen und Moos.",
+    "74": "Du siehst ein Lager deiner Eltern, verlassen nur für einen Augenblick, während ein neugieriger Waschbär darin nach Keksen sucht.",
+    "75": "Ein Specht hämmert drei klare Schläge an einen Baum, und daraufhin öffnen sich alle Tannenzapfen im Hain gleichzeitig.",
+    "76": "Ein Murmeltier trägt eine kleine Reisetasche und sieht dabei so entschlossen aus, dass du lachen musst.",
+    "77": "Die Blumen eines ganzen Feldes drehen sich nachts zum Mond statt zur Sonne.",
+    "78": "Deine Oma streicht dir Erde über die Stirn und sagt, dass jede Druidin einmal von der Welt selbst gesegnet werden müsse.",
+    "79": "Ein Koi schwimmt durch die Luft wie durch Wasser und hinterlässt schimmernde Tropfen, die zu Margeriten werden.",
+    "80": "Du wanderst durch einen Wald, in dem jeder Baum die Rinde eines anderen Baumes trägt.",
+    "81": "Ein Bär schläft schnarchend in einem Bett aus Moos und lässt sich nicht einmal von tanzenden Mäusen stören.",
+    "82": "Du hörst deine Eltern eine Geschichte am Feuer erzählen, doch nur die Tiere des Waldes lauschen ihnen.",
+    "83": "Eine Spinne webt ihr Netz zwischen zwei Geweihspitzen, und das Netz zeigt den Verlauf der Jahreszeiten.",
+    "84": "Du hältst eine Handvoll Waldboden und spürst darin das ruhige Pulsieren von Regenwürmern, Wurzeln und schlafenden Samen.",
+    "85": "Deine Oma zeichnet mit einem Stock Kreise in den Schlamm und jeder Kreis wird zu einem kleinen Teich.",
+    "86": "Ein Schwarm Bienen summt im Takt deines Herzschlags und baut aus Licht einen goldenen Honigkamm in die Luft.",
+    "87": "Du findest einen Wanderstab, der bereits Knospen trägt, als würde er noch immer wachsen.",
+    "88": "Ein Reh tritt aus dem Unterholz und trägt um den Hals eine kleine Schnur mit einer Feder deiner Mutter und einem Knopf deines Vaters.",
+    "89": "Ein Flussarm trocknet aus und wird sofort zu einem Weg aus glatten, sonnenwarmen Steinen.",
+    "90": "Du schläfst im Schoß einer alten Eiche, und die Blätter über dir erzählen dir die Namen aller Winde.",
+    "91": "Ein Marder bringt dir einen glänzenden Kiesel und erwartet offensichtlich, dass du ihn gegen etwas ebenso Schönes tauschst.",
+    "92": "Die Schatten von Bäumen lösen sich im Mondlicht von ihren Stämmen und gehen still spazieren.",
+    "93": "Deine Oma zeigt dir einen Garten, in dem jede Heilpflanze nur dann blüht, wenn man ihr freundlich guten Morgen sagt.",
+    "94": "Du siehst die Stiefelabdrücke deiner Eltern im Schnee, doch aus jedem Abdruck wächst sofort ein Krokus.",
+    "95": "Ein alter Uhu hockt auf einem Wegweiser, dessen Pfeile statt Orten nur Jahreszeiten anzeigen.",
+    "96": "Du pflückst im Traum Beeren, und jede schmeckt nach einem anderen Ort, den du noch nicht bereist hast.",
+    "97": "Ein sanfter Sommerregen fällt auf ein Spinnennetz und verwandelt es in eine glitzernde Harfe.",
+    "98": "Deine Oma sitzt an einer Quelle und sagt, dass man verlorene Menschen manchmal am besten findet, indem man zuerst dem Wasser dankt.",
+    "99": "Ein ganzer Wald neigt sich im Wind wie zu einer Verbeugung vor dir, und für einen Moment fühlst du dich vollkommen zuhause.",
+    "100": "Du stehst in einem uralten Hain, in dem deine Oma, deine Eltern und zahllose Tiere schweigend auf dich warten; als die Sonne aufgeht, beginnen alle Bäume gleichzeitig zu blühen.",
     "id": "traeume-druidin",
-    "titel": "Dream Table for a Gnome Druid",
-    "description": "Jade’s nature-loving dreams about her grandma and her parents.",
+    "titel": "Traumtabelle für eine Gnom-Druidin",
+    "description": "Naturverbundene Träume von Jade über ihre Oma und ihre Eltern.",
     "dice": 100,
     "parts": false
   },
   "traeume-hera.json": {
-    "1": "You're standing in a marble-paved hall, while a golden woman with peacock feathers in her hair sits on a throne of dragon sheds, and behind her sleeps something tremendous under black cloths.",
-    "2": "You see your family coat of arms on a castle wall, but with each gust of wind it alternately turns into a dragon’s head and a tarrasquen eye.",
-    "3": "In your dream, you walk through a white stone wedding hall, and under the floor you hear slow, deep breathing like a titan locked up.",
-    "4": "Hera puts a scepter in your hand, but when you grasp it, it turns out to be a mighty claw.",
-    "5": "You stand in front of a nest of gold, marble and bones, with a dragon egg and a stone egg, both warm.",
-    "6": "A voice calls your family name in a language that sounds like thunder and hissing breath at the same time.",
-    "7": "You see a long banquet table with your ancestors, each wearing crowns, but one wearing bone horns instead.",
-    "8": "A peacock passes through a burned plain and picks out a single dragon's claw from the ashes.",
-    "9": "You kneel before a hearth fire that suddenly blazes and takes the form of a torn Tarrasquen mouth.",
-    "10": "In a quiet chapel of Hera hangs a banner that seems made of dragon skin but shines sacredly.",
-    "11": "You walk through the ancestral hall and all the portraits suddenly have reptile eyes.",
-    "12": "A queen with your mother’s face wears a veil of scales and tears.",
-    "13": "You dream of a golden crown that is much too heavy because small teeth grow inside.",
-    "14": "In a white stone rose garden, a young dragon wraps around an old family statue.",
-    "15": "You hear a judgment spoken by Hera herself, but instead of words sheds on the floor.",
-    "16": "Your hand is on a sacred oath book, but the sides are made of hardened monster skin.",
-    "17": "You see a dragon watching over your castle, but its shadow is much larger than its body and reminds of something monstrous in time.",
-    "18": "A mighty kick shatters your dream, and wine cups burst into a royal hall.",
-    "19": "You go in armor through a temple of Hera, but beasts chained to sleep in the niches.",
-    "20": "A golden door with ten locks bears the inscription: The family preserves what must not rule.",
-    "21": "You see your parents at an altar on which there are neither wedding rings nor swords, but teeth and scales.",
-    "22": "A peacock loses a feather, and when it touches the ground, it becomes a dragon spear.",
-    "23": "In a mirror, your own face appears to you, but behind you two huge eyes open in the darkness.",
-    "24": "A choir of noble voices sings a wedding song that slowly turns into a warning prayer.",
-    "25": "Hera puts on you a laurel wreath, but the leaves turn into small emerald-green dragon tongues.",
-    "26": "On a moon night, you see a silhouette with wings landing on the top of your family seat.",
-    "27": "The marble floor of a throne room is tearing open, and underneath it lies a sleeping tank of stone and anger.",
-    "28": "You carry a banner into battle, but the fabric is heavy as scale plates.",
-    "29": "An egg of black marble lies in a golden cradle basket, and everyone kneels before it.",
-    "30": "A voice says: Faithfulness protects, pride corrupts, while you stand between a dragon hoard and a family altar.",
-    "31": "You see a little half-elves boy with your face feeding a dragon with his bare hand.",
-    "32": "In a palace courtyard, a peacock drinks from a puddle of liquid gold in which scales are reflected.",
-    "33": "An old ancestor kisses your forehead and leaves a trail of a claw there.",
-    "34": "You walk through a tomb where, instead of sarcophagi, huge chains are anchored in the ground.",
-    "35": "A dragon head from mosaic starts to ask you questions about honor, family and obedience.",
-    "36": "Hera stands on a wall and looks at a valley full of bones, as if she were judging fallen kingdoms.",
-    "37": "You see a wedding ceremony where the vow is made on an ancient scale.",
-    "38": "In your dream, your sword carries a mirror shine until a monstrous pupil opens inside.",
-    "39": "Your family sits silently at the meal, but with each blink they have different faces: Elbian, draconian, Titanic, human again.",
-    "40": "A golden chain holds a huge beating heart under a temple floor.",
-    "41": "You stand on a balcony, and above you circles a dragon with peacock feathers on the wings.",
-    "42": "A signet ring of your house will be too hot until you drop it; where it lands, scales sprout from the stone.",
-    "43": "You hear the word inheritance and see at the same time a throne and an abyss.",
-    "44": "In a temple pool, instead of water, liquid sky floats, in it a huge back plate.",
-    "45": "A noble woman from your family tree opens a casket in which lies a dragon egg, wrapped by a wedding ring.",
-    "46": "You see a procession of white-clad priestesses wearing one giant horn.",
-    "47": "At your family cemetery, all the tombstones are provided with claw grooves.",
-    "48": "A dragon bows to Hera, but the next moment the ground breaks under his claws.",
-    "49": "You kneel before an altar of the Queen of the Gods, and behind the altar a tail slowly strikes against stone.",
-    "50": "A pair of golden doors opens and shows a cave that is at once treasure, crypt and dungeon.",
-    "51": "Your dream shows a family tree whose roots do not end in earth, but wind around an ancient scale.",
-    "52": "You see seven crowns on a table, but only one remains unharmed as fire rolls through the room.",
-    "53": "An ancient dragon speaks with your father’s voice and calls Hera a witness of our covenant.",
-    "54": "From a chalice full of wine, smoke rises, which takes the form of a beast with armor skin.",
-    "55": "A peacock repeatedly chops on a golden helmet until dragon bones become visible underneath.",
-    "56": "You walk through a rain of gems, but every stone is actually a tooth.",
-    "57": "A priestess of Hera draws a circle with chalk that is more like a banana than a blessing sign.",
-    "58": "In a long corridor, you can hear scales scratching over stone, although no one is seen.",
-    "59": "You see your family at court, snuggling and smiling, while a huge eye opens under the blackboard.",
-    "60": "Hera holds a scepter in one hand and a chain in the other, and you do not know what gift is meant for you.",
-    "61": "In a burning library, only two books remain intact: the marriage law and a bestiary of ancient titans.",
-    "62": "You dream of an oath sealed with blood, gold and a single drop of dragon fire.",
-    "63": "Your shield does not reflect you, but an armored back moving underground.",
-    "64": "In a cathedral, banners hang with your colors, but they flutter like living wings.",
-    "65": "A voice whispers: Not everything that is guarded should be freed.",
-    "66": "You see a royal wedding where the bridal veil is made of a wafer-thin membrane between sheds.",
-    "67": "An old ivory door bears the engraved names of your ancestors; the last place is empty.",
-    "68": "In a dream court, Hera throws scales on a scale to measure the guilt and dignity of your family.",
-    "69": "You walk through a menagerie of statues, but one of them breathes warm smoke.",
-    "70": "A dragon hoard lies in front of you, but in the middle of it is a single, dull, monstrously large claw.",
-    "71": "Your armor is decorated with gold until it suddenly turns into a tank of interlocking plates.",
-    "72": "An ancestral spirit shows you a cave where royal insignia stand next to feeding troughs.",
-    "73": "In the dream you have to take an oath, while behind you something tugs at chains.",
-    "74": "You see a peacock dancing on a mountain of shields, and under the shields grows a scale ridge.",
-    "75": "A silver bell rings, and with each sound another dragon’s eye opens in the darkness.",
-    "76": "A child in aristocratic clothing feeds white pigeons, but among them a small reptile boy creeps.",
-    "77": "You stand in front of a marble pedigree, where some names have been wiped out like with claws.",
-    "78": "In a glass hall, chains hang from the ceiling, each large enough for another monster.",
-    "79": "Hera looks at you in silence, while a golden ring is slowly pushed around a huge scale.",
-    "80": "A beast sleeps under a rose bed, and each rose grows from an old scar.",
-    "81": "A dragon raises its wings, and on the inside are written the names of ancient covenants.",
-    "82": "In a dream you wear a crown made of ten small dragon skulls, but Hera takes it from you wordlessly.",
-    "83": "You see your family home on fire, but the fire does not come from outside, but from within the walls.",
-    "84": "A golden peacock feather falls into an abyss and becomes a shed halfway.",
-    "85": "You stand in front of an ancestral statue, whose base is armored with Tarrasquen plates.",
-    "86": "A knight in your house’s armor rides on what seems like a draconian nightmare from legend.",
-    "87": "In a feast room, Hera knocks over a cup, and on the spilled wine appear the outlines of an old seal.",
-    "88": "You dream of a tomb where instead of bones only hides, pieces of armor and broken crowns are kept.",
-    "89": "A dragon queen kisses your forehead, and Hera wipes the track away with a strict look.",
-    "90": "You carry a torch through a cave of treasure until you realize that every treasure is part of a prison.",
-    "91": "In the dream you talk to an ancient dragon about duty, and he calls your family guardians against will.",
-    "92": "You see an altar with two offerings: a wedding ring and a dragon tooth; Hera demands that you choose.",
-    "93": "A black sky full of lightning briefly illuminates a huge armored silhouette behind your castle.",
-    "94": "Your paladin oath appears in flaming letters on a cave wall with deep scratch marks.",
-    "95": "A procession of your house passes through a temple, but instead of music you hear distant roaring.",
-    "96": "Hera shows you a golden key that would fit exactly into the breastplate of an ancient creature.",
-    "97": "You stand by a cradle of stone, in which lies not a child but a sleeping, scaly shadow.",
-    "98": "In a dream garden, instead of fruits, crowns, teeth and small egg shells grow.",
-    "99": "The Queen of the Gods says: Your line tied hunger, but the bond is not eternal.",
-    "100": "You're standing alone in the great hall of your family. Hera sits on the throne, a dragon winding to her right, a tarrasquential silhouette resting on the left in the shadows. She just says: Your blood is not merely an inheritance. It's responsibility.",
+    "1": "Du stehst in einer marmorgepflasterten Halle, während eine goldgekrönte Frau mit Pfauenfedern im Haar auf einem Thron aus Drachenschuppen sitzt. Hinter ihr schläft etwas Gewaltiges unter schwarzen Tüchern.",
+    "2": "Du siehst dein Familienwappen an einer Burgmauer, doch bei jedem Windstoß verwandelt es sich abwechselnd in einen Drachenkopf und ein tarrasquenartiges Auge.",
+    "3": "In deinem Traum läufst du durch einen Hochzeitssaal aus weißem Stein. Unter dem Boden hörst du langsames, tiefes Atmen wie von einem eingesperrten Titan.",
+    "4": "Hera legt dir ein Zepter in die Hand, doch als du es greifst, entpuppt es sich als gewaltige Klaue.",
+    "5": "Du stehst vor einem Nest aus Gold, Marmor und Knochen. Darin liegen ein Drachenei und ein steinernes Ei, beide warm.",
+    "6": "Eine Stimme ruft deinen Familiennamen in einer Sprache, die wie Donner und zischender Atem zugleich klingt.",
+    "7": "Du siehst einen langen Banketttisch mit deinen Ahnen. Jeder trägt Kronen, aber einer trägt stattdessen Hörner aus Knochen.",
+    "8": "Ein Pfau schreitet durch eine verbrannte Ebene und pickt aus der Asche eine einzelne Drachenkralle hervor.",
+    "9": "Du kniest vor einem Herdfeuer, das plötzlich auflodert und die Form eines aufgerissenen Tarrasquenmauls annimmt.",
+    "10": "In einer stillen Kapelle der Hera hängt ein Banner, das aus Drachenhaut gefertigt scheint, aber heilig leuchtet.",
+    "11": "Du gehst durch den Ahnensaal und alle Porträts haben plötzlich Reptilienaugen.",
+    "12": "Eine Königin mit dem Gesicht deiner Mutter trägt einen Schleier aus Schuppen und Tränen.",
+    "13": "Du träumst von einer goldenen Krone, die viel zu schwer ist, weil im Inneren kleine Zähne wachsen.",
+    "14": "In einem Rosengarten aus weißem Stein windet sich ein junger Drache um eine alte Familienstatue.",
+    "15": "Du hörst ein Urteil, gesprochen von Hera selbst, aber statt Worten fallen Schuppen auf den Boden.",
+    "16": "Deine Hand liegt auf einem heiligen Eidbuch, doch die Seiten bestehen aus gehärteter Monsterhaut.",
+    "17": "Du siehst einen Drachen, der über eure Burg wacht, doch sein Schatten ist viel größer als sein Körper und erinnert an etwas urzeitlich Monströses.",
+    "18": "Ein gewaltiger Fußtritt erschüttert deinen Traum, und Weinbecher zerspringen in einer königlichen Halle.",
+    "19": "Du gehst in Rüstung durch einen Tempel der Hera, doch in den Nischen schlafen an Ketten gelegte Bestien.",
+    "20": "Eine goldene Tür mit zehn Schlössern trägt die Inschrift: Die Familie bewahrt, was nicht herrschen darf.",
+    "21": "Du siehst deine Eltern an einem Altar, auf dem weder Eheringe noch Schwerter liegen, sondern Zähne und Schuppen.",
+    "22": "Ein Pfau verliert eine Feder, und als sie den Boden berührt, wird daraus ein Drachenspeer.",
+    "23": "In einem Spiegel erscheint dir dein eigenes Gesicht, aber hinter dir öffnen sich zwei gewaltige Augen in der Dunkelheit.",
+    "24": "Ein Chor aus adligen Stimmen singt ein Hochzeitslied, das langsam in ein Warngebet übergeht.",
+    "25": "Hera setzt dir einen Lorbeerkranz auf, doch die Blätter verwandeln sich in kleine smaragdgrüne Drachenzungen.",
+    "26": "In einer Mondnacht siehst du eine Silhouette mit Flügeln auf der Spitze eures Familiensitzes landen.",
+    "27": "Der Marmorboden eines Thronsaals reißt auf, und darunter liegt ein schlafender Panzer aus Stein und Zorn.",
+    "28": "Du trägst ein Banner in die Schlacht, doch der Stoff ist schwer wie Schuppenplatten.",
+    "29": "Ein Ei aus schwarzem Marmor liegt in einem goldenen Wiegenkorb, und alle knien davor.",
+    "30": "Eine Stimme sagt: Treue schützt, Stolz verdirbt, während du zwischen einem Drachenhort und einem Familienaltar stehst.",
+    "31": "Du siehst einen kleinen Halbelfenjungen mit deinem Gesicht, der einen Drachen mit bloßer Hand füttert.",
+    "32": "In einem Palasthof trinkt ein Pfau aus einer Pfütze aus flüssigem Gold, in der sich Schuppen spiegeln.",
+    "33": "Eine alte Ahnin küsst deine Stirn und hinterlässt dort die Spur einer Kralle.",
+    "34": "Du gehst durch eine Gruft, in der statt Sarkophagen riesige Ketten im Boden verankert sind.",
+    "35": "Ein Drachenkopf aus Mosaik beginnt dir Fragen über Ehre, Familie und Gehorsam zu stellen.",
+    "36": "Hera steht auf einer Mauer und blickt auf ein Tal voller Knochen, als würde sie über gefallene Königreiche richten.",
+    "37": "Du siehst eine Hochzeitszeremonie, bei der das Eheversprechen auf eine uralte Schuppe gesprochen wird.",
+    "38": "In deinem Traum trägt dein Schwert einen Spiegelglanz, bis sich darin eine monströse Pupille öffnet.",
+    "39": "Deine Familie sitzt schweigend beim Mahl, aber bei jedem Blinzeln haben sie andere Gesichter: elbisch, drakonisch, titanisch, wieder menschlich.",
+    "40": "Eine goldene Kette hält ein riesiges schlagendes Herz unter einem Tempelboden fest.",
+    "41": "Du stehst auf einem Balkon, und über dir kreist ein Drache mit Pfauenfedern an den Flügeln.",
+    "42": "Ein Siegelring deines Hauses wird zu heiß, bis du ihn fallen lässt; wo er landet, sprießen Schuppen aus dem Stein.",
+    "43": "Du hörst das Wort Erbe und siehst gleichzeitig einen Thron und einen Abgrund.",
+    "44": "In einem Tempelbecken schwimmt statt Wasser flüssiger Himmel, darin eine gewaltige Rückenplatte.",
+    "45": "Eine edle Frau aus deinem Stammbaum öffnet eine Schatulle, in der ein Drachenei liegt, umwickelt von einem Ehering.",
+    "46": "Du siehst eine Prozession weiß gekleideter Priesterinnen, die ein einziges riesiges Horn tragen.",
+    "47": "Auf deinem Familienfriedhof sind alle Grabsteine mit Krallenrillen versehen.",
+    "48": "Ein Drache verneigt sich vor Hera, doch im nächsten Moment zerbricht der Boden unter seinen Klauen.",
+    "49": "Du kniest vor einem Altar der Königin der Götter, und hinter dem Altar schlägt ein Schweif langsam gegen Stein.",
+    "50": "Ein Paar goldener Türen öffnet sich und zeigt eine Höhle, die zugleich Schatzkammer, Krypta und Kerker ist.",
+    "51": "Dein Traum zeigt einen Stammbaum, dessen Wurzeln nicht in Erde enden, sondern sich um eine uralte Schuppe winden.",
+    "52": "Du siehst sieben Kronen auf einem Tisch, aber nur eine bleibt unversehrt, als Feuer durch den Raum rollt.",
+    "53": "Ein uralter Drache spricht mit der Stimme deines Vaters und nennt Hera Zeugin unseres Bundes.",
+    "54": "Aus einem Kelch voller Wein steigt Rauch auf, der die Form einer Bestie mit Panzerhaut annimmt.",
+    "55": "Ein Pfau hackt wiederholt auf einen goldenen Helm ein, bis darunter Drachenknochen sichtbar werden.",
+    "56": "Du wanderst durch einen Regen aus Edelsteinen, doch jeder Stein ist in Wahrheit ein Zahn.",
+    "57": "Eine Priesterin der Hera zeichnet mit Kreide einen Kreis, der eher einer Bannrune als einem Segenszeichen gleicht.",
+    "58": "In einem langen Korridor hört man Schuppen über Stein kratzen, obwohl niemand zu sehen ist.",
+    "59": "Du siehst deine Familie bei Hofe, geschniegelt und lächelnd, während unter der Tafel ein riesiges Auge aufgeht.",
+    "60": "Hera hält in einer Hand ein Zepter und in der anderen eine Kette, und du weißt nicht, welches Geschenk für dich bestimmt ist.",
+    "61": "In einer brennenden Bibliothek bleiben nur zwei Bücher unversehrt: das Eherecht und ein Bestiarium uralter Titanen.",
+    "62": "Du träumst von einem Schwur, der mit Blut, Gold und einem einzelnen Tropfen Drachenfeuer besiegelt wird.",
+    "63": "Dein Schild spiegelt nicht dich, sondern einen gepanzerten Rücken, der sich unter Erde bewegt.",
+    "64": "In einer Kathedrale hängen Banner mit euren Farben, aber sie flattern wie lebendige Flügel.",
+    "65": "Eine Stimme flüstert: Nicht alles, was bewacht wird, soll befreit werden.",
+    "66": "Du siehst eine Königshochzeit, bei der der Brautschleier aus hauchdünner Membran zwischen Schuppen besteht.",
+    "67": "Eine alte Tür aus Elfenbein trägt die eingravierten Namen deiner Ahnen; der letzte Platz ist leer.",
+    "68": "In einem Traumgericht wirft Hera Schuppen auf eine Waage, um Schuld und Würde deiner Familie zu messen.",
+    "69": "Du gehst durch eine Menagerie aus Statuen, doch eine davon atmet warmen Rauch.",
+    "70": "Ein Drachenhort liegt vor dir, doch mitten darin steckt eine einzelne, stumpfe, monströs große Klaue.",
+    "71": "Deine Rüstung ist mit Gold verziert, bis sie sich plötzlich in einen Panzer aus ineinandergreifenden Platten verwandelt.",
+    "72": "Ein Ahnengeist zeigt dir eine Höhle, in der königliche Insignien neben Futtertrögen stehen.",
+    "73": "Im Traum musst du einen Eid sprechen, während hinter dir etwas an Ketten zerrt.",
+    "74": "Du siehst einen Pfau auf einem Berg aus Schilden tanzen, und unter den Schilden wächst ein Schuppenrücken hervor.",
+    "75": "Eine silberne Glocke läutet, und mit jedem Klang öffnet sich ein weiteres Drachenauge in der Dunkelheit.",
+    "76": "Ein Kind in Adelskleidung füttert weiße Tauben, doch unter ihnen schleicht ein kleines reptilisches Junges.",
+    "77": "Du stehst vor einem Stammbaum aus Marmor, in dem einige Namen wie mit Krallen ausgelöscht wurden.",
+    "78": "In einem gläsernen Saal hängen Ketten von der Decke, jede groß genug für ein anderes Ungeheuer.",
+    "79": "Hera blickt dich schweigend an, während ein goldener Ring langsam um eine gewaltige Schuppe geschoben wird.",
+    "80": "Eine Bestie schläft unter einem Rosenbeet, und jede Rose wächst aus einer alten Narbe.",
+    "81": "Ein Drache hebt seine Flügel, und auf der Innenseite stehen die Namen alter Bündnisse geschrieben.",
+    "82": "In einem Traum trägst du eine Krone, die aus zehn kleinen Drachenschädeln gefertigt ist, doch Hera nimmt sie dir wortlos wieder ab.",
+    "83": "Du siehst deinen Familiensitz in Flammen, aber das Feuer kommt nicht von außen, sondern aus dem Inneren der Mauern.",
+    "84": "Eine goldene Pfauenfeder fällt in einen Abgrund und wird auf halbem Weg zu einer Schuppe.",
+    "85": "Du stehst vor einer Ahnenstatue, deren Sockel mit Tarrasquenplatten gepanzert ist.",
+    "86": "Ein Ritter in der Rüstung deines Hauses reitet auf etwas, das wie ein drakonischer Albtraum aus Legenden wirkt.",
+    "87": "In einem Festraum stößt Hera einen Becher um, und auf dem verschütteten Wein erscheinen die Umrisse eines alten Siegels.",
+    "88": "Du träumst von einer Gruft, in der statt Knochen nur Häute, Panzerstücke und zerbrochene Kronen aufbewahrt werden.",
+    "89": "Eine Drachenkönigin küsst deine Stirn, und Hera wischt die Spur mit strengem Blick wieder fort.",
+    "90": "Du trägst eine Fackel durch eine Höhle voller Schätze, bis du erkennst, dass jeder Schatz Teil eines Gefängnisses ist.",
+    "91": "Im Traum sprichst du mit einem uralten Drachen über Pflicht, und er nennt deine Familie Wächter wider Willen.",
+    "92": "Du siehst einen Altar mit zwei Opfergaben: einen Ehering und einen Drachenzahn; Hera fordert, dass du wählst.",
+    "93": "Ein schwarzer Himmel voller Blitze erhellt kurz eine gewaltige gepanzerte Silhouette hinter eurer Burg.",
+    "94": "Dein Paladinschwur erscheint in flammenden Buchstaben an einer Höhlenwand mit tiefen Kratzspuren.",
+    "95": "Eine Prozession deines Hauses zieht durch einen Tempel, doch statt Musik hört man fernes Brüllen.",
+    "96": "Hera zeigt dir einen goldenen Schlüssel, der genau in die Brustplatte einer uralten Kreatur passen würde.",
+    "97": "Du stehst an einer Wiege aus Stein, in der kein Kind, sondern ein schlafender, geschuppter Schatten liegt.",
+    "98": "In einem Traumgarten wachsen anstelle von Früchten Kronen, Zähne und kleine Eierschalen.",
+    "99": "Die Königin der Götter spricht: Eure Linie band den Hunger, doch das Band ist nicht ewig.",
+    "100": "Du stehst allein in der großen Halle deiner Familie. Hera sitzt auf dem Thron, ein Drache windet sich rechts von ihr, eine tarrasquenhafte Silhouette ruht links im Schatten. Sie sagt nur: Dein Blut ist nicht bloß Erbe. Es ist Verantwortung.",
     "id": "traeume-hera",
-    "titel": "Dream Table for Hera",
-    "description": "Dynastic, mythical and threatening dreams for Tybald with reference to Hera and his family history.",
+    "titel": "Traumtabelle für Hera",
+    "description": "Dynastische, mythische und bedrohliche Träume für Tybald mit Bezug auf Hera und seine Familiengeschichte.",
     "dice": 100,
     "parts": false,
     "header": "Dreams"
   },
   "traeume-hestia.json": {
-    "1": "You sit at the home stove, but the flames are blue, and a quiet voice demands that you throw a silver ring into the fire so that an argument in the family ends.",
-    "2": "You see an abandoned dwarf hall full of cold fireplaces. Hestia demands a barrel of good beer to open at the stove and offer to the ancestors.",
-    "3": "In your dream, your mother kneads bread from burning ashes.The goddess demands a loaf of fine flour and herbs, baked only for those in need.",
-    "4": "A hearthstone jumps in half, and gold drips out of the crack. Hestia demands 10 GP in minted coins, melted down or sacrificed to spare the house.",
-    "5": "You hear children laughing from a fireplace where there is no fire, and the goddess calls for a carved wooden doll or a child's toy as a gift for protecting youth.",
-    "6": "An iron cauldron over the fire shows a stranger's face. Hestia demands that you donate a hot meal to a traveler.",
-    "7": "You walk through snow until a single hearth fire calls you, and the goddess demands your thickest woolen cloak for a cold man.",
-    "8": "A statue of ancestors sits by the fire and is silent. Hestia demands a gemstone worth at least 25 GP to remember a forgotten promise.",
-    "9": "You see bread that never burns, though it is in white flames.The goddess asks for a feast for your companions before she embarks on a dangerous project.",
-    "10": "A small flame jumps from your stove into your hand and does not hurt. Hestia demands a sacrifice of his own blood on the stove stone, just a drop, as a sign of personal attachment.",
-    "11": "You dream of a tavern where every place is covered but no one eats. Hestia demands a golden bowl or gilded cup as a hearth gift.",
-    "12": "Your ancestors are forging bread anvils on a stove, and the goddess demands a tool of your craft that you give to a young dwarf.",
-    "13": "A child asks you for soup, but his face is of glow. Hestia demands a meal for seven needy people.",
-    "14": "You see your parents' house, but all the doors are walled up.The goddess demands an iron key that must be sacrificed in the hearth fire.",
-    "15": "A brick crown rests on a stove. Hestia demands a precious crown, tiara or at least a gold-decorated symbol of the estate sacrificed for the benefit of the community.",
-    "16": "A black smoke forms the word hospitality, and the goddess asks for a stranger to be taken in for one night without question.",
-    "17": "In your dream, bowls and pots sing in the choir. Hestia calls for a set of good cooking utensils for a poor household or temple.",
-    "18": "An old hearth fire goes out until you throw a coin in it. 1d6 x 10 GP, which may not be withdrawn.",
-    "19": "You see a fox sleeping on the stove. Hestia demands milk, honey and bread as a simple but pure offering.",
-    "20": "A flaming hand puts a heavy family ring in your hand. Hestia demands that you sacrifice an heirloom temporarily or definitively to keep away a greater evil.",
-    "21": "You dream of a banquet where all seats are empty except one, and the goddess demands that you keep a place by the fire permanently free for guests.",
-    "22": "Maps of embers appear in the hearth fire. Hestia demands 15 GP travel provincial donations to pilgrims or refugees.",
-    "23": "A dwarf hall collapses, but a single stove stops. The goddess calls for a hewn stone with your clan sign, placed in the fire or in a temple.",
-    "24": "You hear the cracking of chestnuts, though there are none. Hestia demands a winter-time offering: nuts, flour, oil and salt.",
-    "25": "A hearth string of silver winds like a snake, Hestia demands a silver string or brooch to tie an oath.",
-    "26": "You see your reflection in the soup pot, older and more tired. The goddess calls for a night watch on the stove of a sick person.",
-    "27": "A small fire in a loaf of bread burns without eating it. Hestia demands the first bread of a new oven or store.",
-    "28": "You sit with your ancestors at a quiet table, and the goddess asks for a prayer of incense and oil, spoken in complete silence.",
-    "29": "Your dream shows a stove without a roof over it. Hestia demands wood, stone or money to rebuild a house.",
-    "30": "You wear a glowing anvil that turns into a loaf. Hestia asks for a donation to a temple or orphanage worth 25 GP.",
-    "31": "An old ram is curled up in front of the fire. Hestia demands a valuable animal product: wool, cheese or milk of the best quality.",
-    "32": "You see a copper boiler where stars are cooking. Hestia demands a copper donation of at least 20 GP value.",
-    "33": "The hearth flames form a cradle, and the goddess demands a blanket, clothing or food for a newborn.",
-    "34": "In your dream, a deceased ancestor asks for one last cup, and Hestia asks to pour expensive wine or strong dwarf brandy into the fire.",
-    "35": "A fire spirit slowly counts your coins. Hestia demands exactly 33 GP, no more and no less.",
-    "36": "You find a golden spoon in the ashes. Hestia demands cutlery or tableware made of good metal for a temple.",
-    "37": "From a hearthstone grows an olive tree of iron, and the goddess demands quality oil, rare herbs and clean salt.",
-    "38": "A door in the fireplace opens to a warm hall. Hestia demands an invitation for someone your clan avoids.",
-    "39": "Your dream shows a fire pit in the heart of a volcano. Hestia demands a ruby or carnelol worth 50 GP.",
-    "40": "You see two hands over a stove that almost touch each other.The goddess demands an atonement gift: bread and salt shared between enemies.",
-    "41": "A cat with eyes of coal sleeps on your lap. Hestia demands a small silver pendant in animal form.",
-    "42": "You hear hammers in the beat of a heartbeat. Hestia calls for a bell or bowl for a temple or shrine.",
-    "43": "A widow sits in the stove in white ashes, and the goddess asks for a candle and a prayer every evening for one week.",
-    "44": "A red coat hangs over the fireplace, but no one wears it. Hestia demands a fine garment, given away to someone in need.",
-    "45": "You see loaves of bread burned with runes of the clan. Hestia demands a feast for the whole clan, paid for from your own bag.",
-    "46": "The fireplace speaks with your grandmother's voice. Hestia demands a family recipe or family tradition to be shared with strangers.",
-    "47": "A hearth fire slowly eats a scroll, and the goddess demands a precious secret that you must give or give up.",
-    "48": "You see seven empty plates and one full. Hestia demands fasting until the evening and then sharing the only meal.",
-    "49": "An iron fork points north. Hestia demands a pilgrimage to a forgotten hearth shrine.",
-    "50": "In the dream, soup is cooked in your helmet. Hestia demands your helmet or equivalent piece of equipment as a pledge until a debt is paid off.",
-    "51": "Flames play around the names of your ancestors. The goddess demands an ancestral sacrifice in the form of gold dust or engraved tiles worth 40 GP.",
-    "52": "You see a stove in a cave where monsters eat peacefully. Hestia demands hospitality even to an enemy as long as he respects the fire.",
-    "53": "An icy wind puts out all the torches except a candle. Hestia demands pure beeswax and a silver candle holder.",
-    "54": "You carry burning coals in your bare hands and do not burn yourself.The goddess demands a test of devotion: an important personal gem in the fire.",
-    "55": "An old dwarf counts pieces of bread like coins, and Hestia demands ten freshly baked loaves for the poor or travellers.",
-    "56": "From your stove grows a tower of bowls. Hestia demands fine dishes worth 25 GP.",
-    "57": "Your shadow is already sitting by the fire before you arrive. Hestia calls for a night of silent prayer without weapons within reach.",
-    "58": "You see a ceiling full of smoke signs. Hestia demands a message of peace to a distant relative or rival.",
-    "59": "In the embers lies a single pearl, and the goddess demands a pearl or moonstone worth 50 GP.",
-    "60": "A child gives you burnt bread and smiles. Hestia demands humility: you must eat the simplest meal and give away the best.",
-    "61": "A hearthstone bleeds liquid copper, and Hestia demands a copper sacrifice and the forging of a symbol of protection.",
-    "62": "You dream of an endless table in a mine hall.The goddess demands a meal together for workers, guards or servants.",
-    "63": "Three flames talk to you one after the other: Home, clan, temple. Hestia demands that you prioritize one of three and put the others off for now.",
-    "64": "An iron cradle rocks in front of the stove, and the goddess demands a protection for mother and child, paid for by you.",
-    "65": "You see a ring of salt drawn around a fire. Hestia demands a cleansing ceremony with salt, oil and ashes.",
-    "66": "A soup kettle opens like an eye. Hestia demands your sincere confession before the hearth fire, before the next journey begins.",
-    "67": "You hear the voice of the goddess from a bread oven say, \"No home without price.\" She asks for 100 GP for a new stove or shrine.",
-    "68": "Your dream shows a hall where all the spears are laid down at the entrance. Hestia calls for a ceasefire on a sacred fire, even reluctantly.",
-    "69": "In the ashes lies a tooth of gold. The goddess demands a precious personal piece of jewelry, sacrificed freely.",
-    "70": "You see flames in the form of an anvil and a bowl. Hestia demands work and care at the same time: building during the day, eating in the evening.",
-    "71": "An old fireplace in a ruin calls your name. Hestia demands its rekindling with precious oil and prayer.",
-    "72": "In the dream you serve a beggar on golden plates.The goddess demands an abundant meal for someone who can not give anything back.",
-    "73": "You see a chain of hearth stones connecting a valley. Hestia asks for a donation to several households instead of just one temple.",
-    "74": "An open hand over the fire holds a sapphire. Hestia demands a blue gemstone worth 75 GP.",
-    "75": "Your ancestral home is abandoned, but the stove is still warm. Hestia demands a return to an old family town with sacrifices of bread, salt and coins.",
-    "76": "In the fireplace, a silent guest is in traveling robe. Hestia demands that you trust a traveler even though your instincts warn.",
-    "77": "You see a gold-plated oven, and the goddess demands an ornate sacred vessel or decorated cauldron.",
-    "78": "From the embers rises a wall of bread. Hestia demands a feeding of an entire community for danger or war.",
-    "79": "A single coal smolders in total darkness. Hestia demands that you share the last bit of hope or stock, not keep it to yourself.",
-    "80": "A hearth fire in the rain burns only because someone watches over it. Hestia calls for a night without sleep at a protective fire.",
-    "81": "You're wearing a golden cauldron on a pilgrimage road. Hestia demands a precious cooking vessel for a shrine.",
-    "82": "A family chronicle is open in the ashes.The goddess demands a story or truth that heals but shames the clan.",
-    "83": "You see loaves of bread in the shape of small houses. Hestia calls for the construction or financing of an emergency camp.",
-    "84": "A spark jumps out of the hearth into a wedding ring. Hestia demands a blessing, rescue or preservation of a covenant, if necessary at a great personal cost.",
-    "85": "A stone bowl fills with liquid silver. Hestia demands 50 GP of silver, but only honest profit, not stolen goods.",
-    "86": "You are sitting by a fire with your companions, but one is missing. Hestia demands a memorial meal and a sacrifice for a lost comrade.",
-    "87": "There's a cluster of stars in the hearth fire. Hestia demands a particularly rare frankincense, gemstone or meteor splinter if you can get it.",
-    "88": "A child of smoke asks who owns your fire, Hestia calls for the consecration of a new stove in her name.",
-    "89": "You see a golden spoon bending because soup is cooked for just one. Hestia demands generosity instead of stockpiling.",
-    "90": "A hall full of cold coals only warms when you put your amulet in it.The goddess demands your sacred symbol for a night in the fire, without any certainty that it will remain unharmed.",
-    "91": "Hestia asks for seven sacrifices in seven nights: bread, salt, oil, beer, milk, herbs and a coin.",
-    "92": "A flame sits like a crown on your head.The goddess demands the renunciation of pride or rank: give away something that shows your status.",
-    "93": "A tablecloth of embers spreads over a whole feast hall. Hestia demands a great reconciliation meal between hostile groups.",
-    "94": "Coins and bones lie peacefully side by side in the hearth fire, and the goddess demands both material and personal devotion: gold and a vow.",
-    "95": "An ancient dwarf priestess stirs in a golden pot. Hestia demands a sacrifice worth 100 GP or more to protect a house, temple or clan.",
-    "96": "Your dream shows a stove in the depths of the earth, fed by magma. Hestia calls a rare metal bar into the fire for a greater fire to be blessed.",
-    "97": "All your ancestors turn to you and wait silently, the goddess demands a heirloom of your clan that you can only sacrifice with a heavy heart.",
-    "98": "From the embers, a house of pure gold rises and falls apart. Hestia calls for the renunciation of wealth in favor of security and community.",
-    "99": "You stand alone in front of a huge stove burning your loved ones' names. Hestia demands a sacrifice that hurts: a treasure, a status symbol or an old entitlement.",
-    "100": "The goddess herself appears as a silent dwarf by the fire, saying, No home without devotion, and then she demands the most precious sacrifice so far, something worth at least 250 GP, a significant heirloom or a heavy personal vow, promising that a home, family or sacred place will be preserved.",
+    "1": "Du sitzt am heimischen Herd, doch die Flammen brennen blau. Eine ruhige Stimme verlangt, dass du einen Silberring ins Feuer wirfst, damit ein Streit in der Familie endet.",
+    "2": "Du siehst eine verlassene Zwergenhalle voller kalter Feuerstellen. Hestia fordert ein Fass guten Biers, das am Herd geöffnet und den Ahnen dargebracht werden soll.",
+    "3": "In deinem Traum knetet deine Mutter Brot aus glühender Asche. Die Göttin verlangt einen Laib aus bestem Mehl und Kräutern, gebacken nur für Bedürftige.",
+    "4": "Ein Herdstein springt entzwei, und aus dem Riss tropft Gold. Hestia verlangt 10 GM in geprägten Münzen, eingeschmolzen oder geopfert, damit das Haus verschont bleibt.",
+    "5": "Du hörst Kinderlachen aus einem Kamin, in dem kein Feuer brennt. Die Göttin fordert eine geschnitzte Holzpuppe oder ein Kinderspielzeug als Gabe für Schutz der Jugend.",
+    "6": "Ein eiserner Kessel über dem Feuer zeigt das Gesicht eines Fremden. Hestia verlangt, dass du eine warme Mahlzeit an einen Reisenden spendest.",
+    "7": "Du gehst durch Schnee, bis ein einziges Herdfeuer dich ruft. Die Göttin fordert deinen dicksten Wollumhang für einen Frierenden.",
+    "8": "Eine Ahnenstatue sitzt am Feuer und schweigt. Hestia verlangt einen Edelstein im Wert von mindestens 25 GM, damit ein vergessenes Versprechen erinnert wird.",
+    "9": "Du siehst Brot, das nie verbrennt, obwohl es in weißen Flammen liegt. Die Göttin verlangt ein Festmahl für deine Gefährten, ehe ihr ein gefährliches Vorhaben beginnt.",
+    "10": "Eine kleine Flamme springt von deinem Herd in deine Hand und schmerzt nicht. Hestia fordert ein Opfer von eigenem Blut auf dem Herdstein, nur einen Tropfen, als Zeichen persönlicher Bindung.",
+    "11": "Du träumst von einer Taverne, in der jeder Platz gedeckt ist, aber niemand isst. Hestia verlangt eine goldene Schale oder einen vergoldeten Becher als Herdgabe.",
+    "12": "Deine Ahnen schmieden an einem Herd Ambosse aus Brot. Die Göttin fordert ein Werkzeug deines Handwerks, das du einem jungen Zwerg schenkst.",
+    "13": "Ein Kind bittet dich um Suppe, doch sein Gesicht ist aus Glut. Hestia verlangt eine Mahlzeit für sieben Bedürftige.",
+    "14": "Du siehst dein Elternhaus, doch alle Türen sind zugemauert. Die Göttin fordert einen eisernen Schlüssel, der im Herdfeuer geopfert werden muss.",
+    "15": "Auf einem Herd ruht eine Krone aus Backstein. Hestia verlangt eine kostbare Krone, Tiara oder wenigstens ein goldverziertes Symbol des Standes, geopfert zugunsten der Gemeinschaft.",
+    "16": "Ein schwarzer Rauch formt das Wort Gastrecht. Die Göttin verlangt die Aufnahme eines Fremden für eine Nacht, ohne Fragen.",
+    "17": "In deinem Traum singen Schalen und Töpfe im Chor. Hestia fordert einen Satz guter Kochutensilien für einen armen Haushalt oder Tempel.",
+    "18": "Ein altes Herdfeuer erlischt, bis du eine Münze hineinwirfst. Die Göttin verlangt 1W6 x 10 GM, die nicht zurückgenommen werden dürfen.",
+    "19": "Du siehst einen Fuchs am Herd schlafen. Hestia verlangt Milch, Honig und Brot als einfache, aber reine Opfergabe.",
+    "20": "Eine flammende Hand legt einen schweren Familienring in deine Hand. Hestia fordert, dass du ein Erbstück vorübergehend oder endgültig opferst, um ein größeres Übel fernzuhalten.",
+    "21": "Du träumst von einem Bankett, bei dem alle Plätze leer bleiben bis auf einen. Die Göttin verlangt einen Platz am Feuer dauerhaft für Gäste freizuhalten.",
+    "22": "Im Herdfeuer erscheinen Landkarten aus Glut. Hestia verlangt Reiseproviant im Wert von 15 GM, gespendet an Pilger oder Flüchtlinge.",
+    "23": "Eine Zwergenhalle stürzt ein, doch ein einziger Herd bleibt stehen. Die Göttin fordert einen behauenen Stein mit deinem Clanzeichen, ins Feuer oder in einen Tempel gesetzt.",
+    "24": "Du hörst das Knacken von Kastanien, obwohl keine da sind. Hestia verlangt ein winterliches Vorratsopfer: Nüsse, Mehl, Öl und Salz.",
+    "25": "Eine Herdkette aus Silber windet sich wie eine Schlange. Hestia verlangt eine Silberkette oder Brosche, damit ein Eid gebunden wird.",
+    "26": "Du siehst dein Spiegelbild im Suppentopf, älter und müder. Die Göttin fordert eine Nachtwache am Herd eines Kranken.",
+    "27": "Ein kleines Feuer im Brotlaib brennt, ohne ihn zu verzehren. Hestia verlangt das erste Brot eines neuen Ofens oder Lagers.",
+    "28": "Du sitzt mit deinen Ahnen an einem stillen Tisch. Die Göttin fordert ein Gebet mit Weihrauch und Öl, das in völliger Stille gesprochen wird.",
+    "29": "Dein Traum zeigt einen Herd ohne Dach über sich. Hestia verlangt Holz, Stein oder Geld zum Wiederaufbau eines Hauses.",
+    "30": "Du trägst einen glühenden Amboss, der sich in einen Laib verwandelt. Hestia fordert eine Spende an einen Tempel oder Waisenhort im Wert von 25 GM.",
+    "31": "Ein alter Widder liegt zusammengerollt vorm Feuer. Hestia verlangt ein wertvolles Tierprodukt: Wolle, Käse oder Milch von bester Qualität.",
+    "32": "Du siehst einen Kupferkessel, in dem Sterne kochen. Hestia fordert eine Kupferspende von mindestens 20 GM Wert.",
+    "33": "Die Herdflammen formen eine Wiege. Die Göttin verlangt eine Decke, Kleidung oder Nahrung für ein Neugeborenes.",
+    "34": "In deinem Traum bittet ein verstorbener Ahne um einen letzten Becher. Hestia fordert teuren Wein oder starken Zwergenschnaps ins Feuer zu gießen.",
+    "35": "Ein Feuergeist zählt langsam deine Münzen. Hestia verlangt genau 33 GM, nicht mehr und nicht weniger.",
+    "36": "Du findest einen goldenen Löffel in der Asche. Hestia verlangt Besteck oder Tischgeschirr aus gutem Metall für einen Tempel.",
+    "37": "Aus einem Herdstein wächst ein Olivenbaum aus Eisen. Die Göttin fordert wertiges Öl, seltene Kräuter und sauberes Salz.",
+    "38": "Eine Tür im Kamin öffnet sich zu einem warmen Saal. Hestia verlangt eine Einladung an jemanden, den dein Clan meidet.",
+    "39": "Dein Traum zeigt eine Feuerstelle im Herzen eines Vulkans. Hestia fordert einen Rubin oder Karneol im Wert von 50 GM.",
+    "40": "Du siehst zwei Hände über einem Herd, die sich beinahe berühren. Die Göttin verlangt eine Versöhnungsgabe: Brot und Salz zwischen Feinden geteilt.",
+    "41": "Eine Katze mit Augen aus Kohlen schläft auf deinem Schoß. Hestia verlangt einen kleinen silbernen Anhänger in Tierform.",
+    "42": "Du hörst Hämmer im Takt eines Herzschlags. Hestia fordert eine Glocke oder Klangschale für einen Tempel oder Schrein.",
+    "43": "Am Herd sitzt eine Witwe in weißer Asche. Die Göttin verlangt eine Woche lang jeden Abend eine Kerze und ein Gebet für die Verstorbenen.",
+    "44": "Ein roter Mantel hängt über dem Kamin, aber niemand trägt ihn. Hestia verlangt ein edles Kleidungsstück, verschenkt an jemanden in Not.",
+    "45": "Du siehst Brotlaibe mit Runen des Clans gebrannt. Hestia fordert ein Festbrot für die ganze Sippe, bezahlt aus deinem eigenen Beutel.",
+    "46": "Die Feuerstelle spricht mit der Stimme deiner Großmutter. Hestia verlangt ein Familienrezept oder eine Familientradition, die mit Fremden geteilt werden soll.",
+    "47": "Ein Herdfeuer frisst langsam eine Schriftrolle. Die Göttin verlangt ein wertvolles Geheimnis, das du preisgeben oder aufgeben musst.",
+    "48": "Du siehst sieben leere Teller und einen vollen. Hestia verlangt Fasten bis zum Abend und dann das Teilen der einzigen Mahlzeit.",
+    "49": "Eine eiserne Gabel zeigt nach Norden. Hestia verlangt eine Wallfahrt zu einem vergessenen Herdschrein.",
+    "50": "Im Traum kocht Suppe in deinem Helm. Hestia fordert deinen Helm oder ein gleichwertiges Stück Ausrüstung als Pfand, bis eine Schuld beglichen ist.",
+    "51": "Flammen umspielen die Namen deiner Ahnen. Die Göttin verlangt ein Ahnenopfer in Form von Goldstaub oder gravierten Plättchen im Wert von 40 GM.",
+    "52": "Du siehst einen Herd in einer Höhle, an dem Monster friedlich essen. Hestia fordert Gastfreundschaft selbst gegenüber einem Feind, solange er das Feuer respektiert.",
+    "53": "Ein eisiger Wind löscht alle Fackeln außer einer Kerze. Hestia verlangt reines Bienenwachs und einen silbernen Kerzenhalter.",
+    "54": "Du trägst glühende Kohlen in bloßen Händen und verbrennst dich nicht. Die Göttin verlangt eine Prüfung der Hingabe: ein wichtiges persönliches Kleinod ins Feuer.",
+    "55": "Eine alte Zwergin zählt Brotstücke wie Münzen. Hestia fordert zehn frisch gebackene Laibe für die Armen oder Reisenden.",
+    "56": "Aus deinem Herd wächst ein Turm aus Schalen. Hestia verlangt edles Geschirr im Wert von 25 GM.",
+    "57": "Dein Schatten sitzt schon am Feuer, bevor du ankommst. Hestia fordert eine Nacht des stillen Gebets ohne Waffen in Reichweite.",
+    "58": "Du siehst eine Hallendecke voller Rauchzeichen. Hestia verlangt eine Botschaft des Friedens an einen entfernten Verwandten oder Rivalen.",
+    "59": "In der Glut liegt eine einzelne Perle. Die Göttin fordert eine Perle oder Mondstein im Wert von 50 GM.",
+    "60": "Ein Kind reicht dir verbranntes Brot und lächelt. Hestia fordert Demut: du sollst die einfachste Mahlzeit essen und die beste verschenken.",
+    "61": "Ein Herdstein blutet flüssiges Kupfer. Hestia verlangt ein Kupferopfer und das Schmieden eines Symbols des Schutzes.",
+    "62": "Du träumst von einem endlosen Tisch in einer Minenhalle. Die Göttin verlangt eine gemeinsame Mahlzeit für Arbeiter, Wachen oder Diener.",
+    "63": "Drei Flammen sprechen nacheinander mit dir: Heim, Clan, Tempel. Hestia verlangt, dass du eines von dreien priorisierst und die anderen vorerst zurückstellst.",
+    "64": "Eine eiserne Wiege schaukelt vor dem Herd. Die Göttin fordert eine Schutzgabe für Mutter und Kind, bezahlt von dir.",
+    "65": "Du siehst einen Ring aus Salz um ein Feuer gezogen. Hestia verlangt eine Reinigungszeremonie mit Salz, Öl und Asche.",
+    "66": "Ein Suppenkessel öffnet sich wie ein Auge. Hestia fordert dein aufrichtiges Geständnis vor dem Herdfeuer, ehe die nächste Reise beginnt.",
+    "67": "Du hörst die Stimme der Göttin aus einem Brotofen sagen: Kein Heim ohne Preis. Sie verlangt 100 GM für einen neuen Herd oder Schrein.",
+    "68": "Dein Traum zeigt eine Halle, in der alle Speere am Eingang abgelegt werden. Hestia fordert Waffenruhe an einem heiligen Feuer, selbst widerwillig.",
+    "69": "In der Asche liegt ein Zahn aus Gold. Die Göttin verlangt ein wertvolles persönliches Schmuckstück, geopfert aus freien Stücken.",
+    "70": "Du siehst Flammen in Form eines Ambosses und einer Schüssel. Hestia fordert Arbeit und Fürsorge zugleich: tagsüber bauen, abends speisen.",
+    "71": "Eine alte Feuerstelle in einer Ruine ruft deinen Namen. Hestia verlangt deren Wiederentfachung mit kostbarem Öl und Gebet.",
+    "72": "Im Traum servierst du einem Bettler auf goldenen Tellern. Die Göttin verlangt eine überreichliche Mahlzeit für jemanden, der nichts zurückgeben kann.",
+    "73": "Du siehst eine Kette aus Herdsteinen, die ein Tal verbindet. Hestia fordert eine Spende an mehrere Haushalte statt an nur einen Tempel.",
+    "74": "Eine geöffnete Hand über dem Feuer hält einen Saphir. Hestia verlangt einen blauen Edelstein im Wert von 75 GM.",
+    "75": "Dein Ahnenhaus ist verlassen, aber der Herd noch warm. Hestia fordert eine Rückkehr zu einem alten Familienort, samt Opfer von Brot, Salz und Münzen.",
+    "76": "Im Kamin sitzt ein schweigender Gast in Reisegewand. Hestia verlangt, dass du einem Reisenden vertraust, obwohl dein Instinkt warnt.",
+    "77": "Du siehst einen mit Gold ausgelegten Backofen. Die Göttin verlangt ein kunstvolles sakrales Gefäß oder einen verzierten Kessel.",
+    "78": "Aus der Glut erhebt sich eine Mauer aus Broten. Hestia fordert eine Speisung einer ganzen Gemeinschaft nach Gefahr oder Krieg.",
+    "79": "Eine einzelne Kohle glimmt in völliger Dunkelheit. Hestia verlangt, dass du das letzte Stück Hoffnung oder Vorrat teilst, nicht für dich behältst.",
+    "80": "Ein Herdfeuer im Regen brennt nur, weil jemand darüber wacht. Hestia fordert eine Nacht ohne Schlaf an einem Schutzfeuer.",
+    "81": "Du trägst einen goldenen Kessel auf einer Pilgerstraße. Hestia verlangt ein wertvolles Kochgefäß für einen Schrein.",
+    "82": "Eine Familienchronik liegt offen in der Asche. Die Göttin verlangt eine Geschichte oder Wahrheit, die den Clan heilt, aber beschämt.",
+    "83": "Du siehst Brotlaibe in Form kleiner Häuser. Hestia fordert den Bau oder die Finanzierung eines Notlagers.",
+    "84": "Aus dem Herd springt ein Funke in einen Ehering. Hestia verlangt eine Segnung, Rettung oder Bewahrung eines Bundes, notfalls mit großem persönlichem Preis.",
+    "85": "Eine Steinschüssel füllt sich mit flüssigem Silber. Hestia fordert Silber im Wert von 50 GM, aber nur ehrlichen Gewinn, kein geraubtes Gut.",
+    "86": "Du sitzt an einem Feuer mit deinen Gefährten, doch einer fehlt. Hestia verlangt eine Gedenkmahlzeit und ein Opfer für einen verlorenen Kameraden.",
+    "87": "Im Herdfeuer liegt ein Sternsplitter. Hestia verlangt einen besonders seltenen Weihrauch, Edelstein oder Meteoritensplitter, wenn du ihn beschaffen kannst.",
+    "88": "Ein Kind aus Rauch fragt, wem dein Feuer gehört. Hestia fordert die Weihe eines neuen Herds in ihrem Namen.",
+    "89": "Du siehst einen goldenen Löffel verbiegen, weil Suppe für nur einen gekocht wird. Hestia verlangt Großzügigkeit statt Vorratshaltung.",
+    "90": "Eine Halle voller kalter Kohlen erwärmt sich erst, als du dein Amulett hineinlegst. Die Göttin verlangt dein heiliges Symbol für eine Nacht ins Feuer, ohne Gewissheit, dass es unversehrt bleibt.",
+    "91": "Du träumst von sieben Herden, die einer nach dem anderen verlöschen. Hestia verlangt sieben Opfer in sieben Nächten: Brot, Salz, Öl, Bier, Milch, Kräuter und eine Münze.",
+    "92": "Eine Flamme sitzt wie eine Krone auf deinem Kopf. Die Göttin fordert den Verzicht auf Stolz oder Rang: verschenke etwas, das deinen Status zeigt.",
+    "93": "Ein Tischtuch aus Glut breitet sich über eine ganze Festhalle. Hestia verlangt ein großes Versöhnungsmahl zwischen verfeindeten Gruppen.",
+    "94": "Im Herdfeuer liegen Münzen und Knochen friedlich nebeneinander. Die Göttin verlangt sowohl materielle als auch persönliche Hingabe: Gold und ein Gelübde.",
+    "95": "Eine uralte Zwergenpriesterin rührt in einem goldenen Topf. Hestia verlangt ein Opfer im Wert von 100 GM oder mehr, damit ein Haus, Tempel oder Clan geschützt wird.",
+    "96": "Dein Traum zeigt einen Herd in den Tiefen der Erde, gespeist von Magma. Hestia fordert einen seltenen Metallbarren ins Feuer, damit ein größeres Feuer gesegnet wird.",
+    "97": "Alle deine Ahnen drehen sich zu dir und warten schweigend. Die Göttin verlangt ein Erbstück deines Clans, das du nur mit schwerem Herzen opfern kannst.",
+    "98": "Aus der Glut erhebt sich ein Haus aus reinem Gold und zerfällt wieder. Hestia fordert den Verzicht auf Reichtum zugunsten von Sicherheit und Gemeinschaft.",
+    "99": "Du stehst allein vor einem riesigen Herd, in dem die Namen deiner Lieben brennen. Hestia verlangt ein Opfer, das weh tut: ein Schatz, ein Statussymbol oder ein alter Anspruch.",
+    "100": "Die Göttin selbst erscheint als stille Zwergin am Feuer. Sie sagt: Kein Heim ohne Hingabe. Dann fordert sie das wertvollste Opfer bisher, etwas im Wert von mindestens 250 GM, ein bedeutendes Erbstück oder ein schweres persönliches Gelübde, und verspricht dafür, dass ein Heim, eine Familie oder ein heiliger Ort bewahrt wird.",
     "id": "traeume-hestia",
-    "titel": "d100 Dream Table for Hestia",
-    "description": "Prophetic, demanding and domestic-holy dreams for Mila with reference to Hestia.",
+    "titel": "W100 Traumtabelle für Hestia",
+    "description": "Prophetische, fordernde und häuslich-heilige Träume für Mila mit Bezug zu Hestia.",
     "dice": 100,
     "parts": false,
     "header": "Dreams"
   },
   "wanted-bronze.json": {
     "1": {
-      "name": "Tillo \"Fast finger\" Merz",
-      "vergehen": "Pickpocketing, bag cutting, escape from the city guard",
-      "beschreibung": "Male halfling, curly brown hair, striking green vest, always with too big a hat.",
-      "zuletzt_gesehen": "On the market square in Gerberviertel.",
-      "besonderer_hinweis": "She likes to work in crowds and use children or street vendors as a distraction.",
-      "belohnung": "25 gold pieces",
-      "hinweis": "Settle alive. Secure prey as much as possible."
+      "name": "Tillo \"Flinkfinger\" Merz",
+      "vergehen": "Taschendiebstahl, Beutelschneiderei, Flucht vor der Stadtwache",
+      "beschreibung": "Männlicher Halbling, lockiges braunes Haar, auffällig grüne Weste, stets mit zu großem Hut.",
+      "zuletzt_gesehen": "Auf dem Marktplatz im Gerberviertel.",
+      "besonderer_hinweis": "Arbeitet gern in Menschenmengen und nutzt Kinder oder Straßenhändler als Ablenkung.",
+      "belohnung": "25 Goldstücke",
+      "hinweis": "Lebend festsetzen. Beute möglichst vollständig sicherstellen."
     },
     "2": {
-      "name": "Alva crow tooth",
-      "vergehen": "Fraud with fake healing potions, selling worthless tinctures",
-      "beschreibung": "Human woman, black hair, weather-tanned face, often carries travel box and herbal bag.",
-      "zuletzt_gesehen": "In the outer streets near the south gate.",
-      "besonderer_hinweis": "She acts as a wandering healer and usually disappears before dawn.",
-      "belohnung": "30 gold pieces",
-      "hinweis": "Beware of smoke powder and glare dust."
+      "name": "Alva Krähenzahn",
+      "vergehen": "Betrug mit gefälschten Heiltränken, Verkauf wertloser Tinkturen",
+      "beschreibung": "Menschliche Frau, schwarzes Haar, wettergegerbtes Gesicht, trägt häufig Reisekiste und Kräutertasche.",
+      "zuletzt_gesehen": "In den Außengassen nahe dem Südtor.",
+      "besonderer_hinweis": "Gibt sich als wandernde Heilerin aus und verschwindet meist vor Tagesanbruch.",
+      "belohnung": "30 Goldstücke",
+      "hinweis": "Vorsicht vor Rauchpulvern und Blendstaub."
     },
     "3": {
-      "name": "Borch eyes",
-      "vergehen": "Brawl, highway, threat to traders",
-      "beschreibung": "Human man, tall, strong, left eye milky blind, shredded leather coat.",
-      "zuletzt_gesehen": "On the road to the northern mill path.",
-      "besonderer_hinweis": "Probably with 2–3 more scoundrels on the way.",
-      "belohnung": "35 gold pieces",
-      "hinweis": "Armed with a billet or rusty short sword."
+      "name": "Borkenaugen",
+      "vergehen": "Schlägerei, Wegelagerei, Bedrohung von Händlern",
+      "beschreibung": "Menschlicher Mann, groß, kräftig, linkes Auge milchig blind, zerfetzter Ledermantel.",
+      "zuletzt_gesehen": "An der Straße zum nördlichen Mühlenpfad.",
+      "besonderer_hinweis": "Vermutlich mit 2–3 weiteren Halunken unterwegs.",
+      "belohnung": "35 Goldstücke",
+      "hinweis": "Bewaffnet mit Knüppel oder rostigem Kurzschwert."
     },
     "4": {
-      "name": "Mira \"The Wrong Nun\"",
-      "vergehen": "Donation fraud, usurpation of office, theft of temples",
-      "beschreibung": "Human woman, middle age, simple gray robe, speaks gently and convincingly.",
-      "zuletzt_gesehen": "In front of small shrines in slums.",
-      "besonderer_hinweis": "She is a religious collector for orphans or temple repairs.",
-      "belohnung": "25 gold pieces",
-      "hinweis": "If possible, show the records and donation funds."
+      "name": "Mira \"Die Falsche Nonne\"",
+      "vergehen": "Spendenbetrug, Amtsanmaßung, Diebstahl von Tempelgut",
+      "beschreibung": "Menschliche Frau, mittleres Alter, einfache graue Robe, spricht sanft und überzeugend.",
+      "zuletzt_gesehen": "Vor kleinen Schreinen in Armenvierteln.",
+      "besonderer_hinweis": "Gibt sich als fromme Sammlerin für Waisen oder Tempelreparaturen aus.",
+      "belohnung": "25 Goldstücke",
+      "hinweis": "Möglichst mitsamt Aufzeichnungen und Spendenkasse vorführen."
     },
     "5": {
-      "name": "Ollo and Pell",
-      "vergehen": "House-caught, chicken and goat theft, minor burglaries",
-      "beschreibung": "Two young half-elves, often together, one red blonde, one black-haired.",
-      "zuletzt_gesehen": "In the case of farmsteads southwest of the city.",
-      "besonderer_hinweis": "Riding often on stolen donkeys.",
-      "belohnung": "20 gold pieces per person",
-      "hinweis": "Repatriate stolen animals intact."
+      "name": "Ollo und Pell",
+      "vergehen": "Stallraub, Hühner- und Ziegendiebstahl, kleinere Einbrüche",
+      "beschreibung": "Zwei junge Halbelfen, oft gemeinsam, einer rotblond, einer schwarzhaarig.",
+      "zuletzt_gesehen": "Bei Gehöften südwestlich der Stadt.",
+      "besonderer_hinweis": "Reiten häufig auf gestohlenen Eseln davon.",
+      "belohnung": "20 Goldstücke pro Person",
+      "hinweis": "Lebend erwünscht. Gestohlene Tiere unversehrt zurückführen."
     },
     "6": {
-      "name": "Grete's rocky",
-      "vergehen": "False game, marked dice, fraud in gambling",
-      "beschreibung": "Dwarf, copper braids, wide grin, wearing many rings on the fingers.",
-      "zuletzt_gesehen": "In taverns near the port.",
-      "besonderer_hinweis": "Claims loudly to win only out of luck.",
-      "belohnung": "30 gold pieces",
-      "hinweis": "Bring cubes, cards and coins as evidence."
+      "name": "Grete-Rocky",
+      "vergehen": "Falschspiel, gezinkte Würfel, Betrug bei Glücksspielen",
+      "beschreibung": "Zwergin, kupferrote Zöpfe, breites Grinsen, trägt viele Ringe an den Fingern.",
+      "zuletzt_gesehen": "In Schankhäusern beim Hafen.",
+      "besonderer_hinweis": "Behauptet lautstark, nur aus Glück zu gewinnen.",
+      "belohnung": "30 Goldstücke",
+      "hinweis": "Würfelbecher, Karten und Münzen als Beweise mitbringen."
     },
     "7": {
-      "name": "The Sackman",
-      "vergehen": "Break-in in warehouses, theft of flour, salt and supplies",
-      "beschreibung": "Identity unknown; wears sack hood with eye slots, narrow, nimble.",
-      "zuletzt_gesehen": "Lagergassen at the eastern port.",
-      "besonderer_hinweis": "Often leaves spilled grain and severed ropes.",
-      "belohnung": "40 gold pieces",
-      "hinweis": "Maybe just a single perpetrator, maybe an imitator."
+      "name": "Der Sackmann",
+      "vergehen": "Einbruch in Lagerhäuser, Diebstahl von Mehl, Salz und Vorräten",
+      "beschreibung": "Identität unbekannt; trägt Sackhaube mit Sehschlitzen, schmal, flink.",
+      "zuletzt_gesehen": "Lagergassen am östlichen Hafen.",
+      "besonderer_hinweis": "Hinterlässt häufig verschüttetes Korn und durchtrennte Seile.",
+      "belohnung": "40 Goldstücke",
+      "hinweis": "Möglicherweise nur ein einzelner Täter, möglicherweise Nachahmer."
     },
     "8": {
       "name": "Kella Riemenhand",
-      "vergehen": "Hidden small goods, resale of stolen belts, tools and knives",
-      "beschreibung": "Half-orc woman, bald-shaved skull, leather bracelet, sharp voice.",
-      "zuletzt_gesehen": "In the Gerber and Sattler quarter.",
-      "besonderer_hinweis": "Buys stolen goods cheaply and sells them unrecognizably.",
-      "belohnung": "35 gold pieces",
-      "hinweis": "Place of storage of stolen goods of particular interest."
+      "vergehen": "Hehlerei kleiner Waren, Weiterverkauf gestohlener Gürtel, Werkzeuge und Messer",
+      "beschreibung": "Halbork-Frau, kahl rasierter Schädel, lederne Armschiene, scharfe Stimme.",
+      "zuletzt_gesehen": "Im Viertel der Gerber und Sattler.",
+      "besonderer_hinweis": "Kauft Diebesgut billig auf und verkauft es unkenntlich weiter.",
+      "belohnung": "35 Goldstücke",
+      "hinweis": "Lagerort gestohlener Ware von besonderem Interesse."
     },
     "9": {
-      "name": "Father Enzio",
-      "vergehen": "Selling false blessings, superstition, blackmailing farmers",
-      "beschreibung": "Elderly man, thinning hair, false priest collar, wears bronze bell.",
-      "zuletzt_gesehen": "On roads between villages.",
-      "besonderer_hinweis": "Threatens with “divine curse” if no coins are paid.",
-      "belohnung": "20 gold pieces",
-      "hinweis": "If possible, without public brawl."
+      "name": "Vater Enzio",
+      "vergehen": "Verkauf falscher Segnungen, Aberglaubensbetrug, Erpressung von Bauern",
+      "beschreibung": "Älterer Mensch, schütteres Haar, falscher Priesterkragen, trägt bronzene Glocke.",
+      "zuletzt_gesehen": "Auf Landstraßen zwischen Dörfern.",
+      "besonderer_hinweis": "Droht mit „göttlichem Fluch“, falls keine Münzen gezahlt werden.",
+      "belohnung": "20 Goldstücke",
+      "hinweis": "Möglichst ohne öffentliche Prügelei festsetzen."
     },
     "10": {
-      "name": "Nib and Nab",
-      "vergehen": "Fire from will, vandalism, destruction of market stalls",
-      "beschreibung": "Two young gnomes, probably siblings, constantly smeared with soot, wear fuses.",
-      "zuletzt_gesehen": "Near the closed workshops.",
-      "besonderer_hinweis": "Use pop powder, smoke bullets and smelly alchemy.",
-      "belohnung": "40 gold pieces for both together",
-      "hinweis": "Beware of improvised traps."
+      "name": "Nib und Nab",
+      "vergehen": "Brandstiftung aus Mutwillen, Vandalismus, Zerstörung von Marktständen",
+      "beschreibung": "Zwei junge Gnome, vermutlich Geschwister, ständig rußverschmiert, tragen Zündschnüre.",
+      "zuletzt_gesehen": "In der Nähe stillgelegter Werkstätten.",
+      "besonderer_hinweis": "Nutzen Knallpulver, Rauchkugeln und stinkende Alchemie.",
+      "belohnung": "40 Goldstücke für beide zusammen",
+      "hinweis": "Vorsicht vor improvisierten Fallen."
     },
     "id": "wanted-poster-bronze-steckbriefe",
-    "titel": "Wanted Posters (Bronze)",
-    "description": "Roll for a bronze-rank wanted poster from the notice board.",
+    "titel": "Wanted Poster Bronze-Steckbriefe",
+    "description": "Rollen Sie für ein Bronze-Rank-Wunschposter vom Anzeigebrett.",
     "dice": 10,
     "parts": false
   },
   "wanted-gold.json": {
     "1": {
-      "name": "Rask \"Lantern knife\"",
-      "vergehen": "Multiple murders, robbery, escape from custody",
-      "beschreibung": "Human man, haggard, short black hair, deep cut scar over the right cheek.",
-      "zuletzt_gesehen": "In dark alleys near the harbour wall.",
-      "besonderer_hinweis": "Attacks preferably at night and from ambush.",
-      "belohnung": "300 gold pieces",
-      "hinweis": "To be classified as extremely dangerous."
+      "name": "Rask \"Laternenmesser\"",
+      "vergehen": "Mehrfacher Mord, Raub, Flucht aus Gewahrsam",
+      "beschreibung": "Menschlicher Mann, hager, kurze schwarze Haare, tiefe Schnittnarbe über der rechten Wange.",
+      "zuletzt_gesehen": "In dunklen Gassen nahe der Hafenmauer.",
+      "besonderer_hinweis": "Greift bevorzugt nachts und aus dem Hinterhalt an.",
+      "belohnung": "300 Goldstücke",
+      "hinweis": "Als äußerst gefährlich einzustufen."
     },
     "2": {
       "name": "Noreia Aschensang",
-      "vergehen": "Fire, blackmail, incitement to riot",
-      "beschreibung": "Half-elf, red hair, gold earrings, strikingly melodic voice.",
-      "zuletzt_gesehen": "In the case of poor kitchens, marketplaces and public gatherings.",
-      "besonderer_hinweis": "Use charm, music and targeted hate speech before setting fire.",
-      "belohnung": "325 gold pieces",
-      "hinweis": "As much as possible to identify the backers."
+      "vergehen": "Brandstiftung, Erpressung, Anstiftung zu Aufruhr",
+      "beschreibung": "Halbelfin, rot gefärbtes Haar, goldene Ohrringe, auffallend melodische Stimme.",
+      "zuletzt_gesehen": "Bei Armenküchen, Marktplätzen und öffentlichen Versammlungen.",
+      "besonderer_hinweis": "Nutzt Charme, Musik und gezielte Hetze, bevor Feuer gelegt wird.",
+      "belohnung": "325 Goldstücke",
+      "hinweis": "Möglichst lebend, um Hintermänner zu ermitteln."
     },
     "3": {
       "name": "Vargan stone fist",
-      "vergehen": "Reigning armed robbers, raids on caravans, killing guards",
-      "beschreibung": "Dwarf, massive, grey beard, iron prosthesis.",
-      "zuletzt_gesehen": "On the trade route through the hill pass.",
-      "besonderer_hinweis": "Leads a disciplined robber group with military rigour.",
-      "belohnung": "350 gold pieces",
-      "hinweis": "His gang is organized and well armed."
+      "vergehen": "Anführung bewaffneter Räuber, Überfälle auf Karawanen, Tötung von Wachen",
+      "beschreibung": "Zwerg, massig, grauer Bart, eiserne Faustprothese.",
+      "zuletzt_gesehen": "Auf der Handelsstraße durch den Hügelpass.",
+      "besonderer_hinweis": "Führt eine disziplinierte Räubergruppe mit militärischer Härte.",
+      "belohnung": "350 Goldstücke",
+      "hinweis": "Seine Bande ist organisiert und gut bewaffnet."
     },
     "4": {
-      "name": "General callidra",
-      "vergehen": "Prohibited necromancy, funerary desecration, trade in bones",
-      "beschreibung": "Human woman, pale skin, purple robe, often with bone rod.",
-      "zuletzt_gesehen": "In old cemeteries and dilapidated chapels.",
-      "besonderer_hinweis": "Presumably accompanied by undead or alchemical servants.",
-      "belohnung": "400 gold pieces",
-      "hinweis": "Priestly support is recommended."
+      "name": "General Callidra",
+      "vergehen": "Verbotene Nekromantie, Grabschändung, Handel mit Gebeinen",
+      "beschreibung": "Menschliche Frau, bleiche Haut, violette Robe, oft mit Knochenstab.",
+      "zuletzt_gesehen": "Bei alten Friedhöfen und verfallenen Kapellen.",
+      "besonderer_hinweis": "Vermutlich begleitet von Untoten oder alchemischen Dienern.",
+      "belohnung": "400 Goldstücke",
+      "hinweis": "Priesterliche Unterstützung empfohlen."
     },
     "5": {
-      "name": "Ordinance of the collectors",
-      "vergehen": "Kidnapping of artisans and scribes, forced labour, torture",
-      "beschreibung": "Human man, snailed, narrow nose, always with fine stick.",
-      "zuletzt_gesehen": "In abandoned townhouses near the river.",
-      "besonderer_hinweis": "Allegedly considers victims to be “useful resources.”",
-      "belohnung": "375 gold pieces",
-      "hinweis": "Victim rescue is a priority."
+      "name": "Orenz der Sammler",
+      "vergehen": "Entführung von Handwerkern und Schreiberlingen, erzwungene Arbeit, Folter",
+      "beschreibung": "Menschlicher Mann, geschniegelt, schmale Nase, stets mit feinem Stock.",
+      "zuletzt_gesehen": "In verlassenen Stadthäusern nahe dem Fluss.",
+      "besonderer_hinweis": "Hält Opfer angeblich für „nützliche Ressourcen“.",
+      "belohnung": "375 Goldstücke",
+      "hinweis": "Opferrettung hat Vorrang."
     },
     "6": {
-      "name": "The Grey Natters",
-      "vergehen": "Espionage, contract murder, selling state secrets",
-      "beschreibung": "True identity unknown; rumors speak of changing looks and many names.",
-      "zuletzt_gesehen": "No safe sighting.",
-      "besonderer_hinweis": "Possibly has contacts with court, guard or council.",
-      "belohnung": "450 gold pieces",
-      "hinweis": "Any reliable information is also subject to remuneration."
+      "name": "Die Graue Natter",
+      "vergehen": "Spionage, Auftragsmord, Verkauf von Staatsgeheimnissen",
+      "beschreibung": "Wahre Identität unbekannt; Gerüchte sprechen von wechselndem Aussehen und vielen Namen.",
+      "zuletzt_gesehen": "Keine sichere Sichtung.",
+      "besonderer_hinweis": "Hat möglicherweise Kontakte zu Hof, Wache oder Rat.",
+      "belohnung": "450 Goldstücke",
+      "hinweis": "Jeder belastbare Hinweis ist ebenfalls vergütungspflichtig."
     },
     "id": "wanted-poster-gold-steckbriefe",
-    "titel": "Wanted Posters (Gold)",
-    "description": "Roll for a gold-rank wanted poster from the notice board.",
+    "titel": "Wanted Poster Gold-Steckbriefe",
+    "description": "Roll für ein goldrangiges Poster vom Notenbrett.",
     "dice": 6,
     "parts": false
   },
   "wanted-platin.json": {
     "1": {
       "name": "Garrick Moorkrone",
-      "vergehen": "Treason, financing of armed uprisings, bribery of officers",
-      "beschreibung": "Human nobleman, grey hair, upright walk, often wears dark riding coat with silver brooch.",
-      "zuletzt_gesehen": "On country estates east of the capital, but often traveling under protection.",
-      "besonderer_hinweis": "Politically networked, has loyal armed followers.",
-      "belohnung": "1,000 gold pieces",
-      "hinweis": "Only with the permission of higher authorities or on behalf of the crown."
+      "vergehen": "Hochverrat, Finanzierung bewaffneter Aufstände, Bestechung von Offizieren",
+      "beschreibung": "Menschlicher Adliger, ergrautes Haar, aufrechter Gang, trägt oft dunklen Reitmantel mit Silberbrosche.",
+      "zuletzt_gesehen": "Auf Landsitzen östlich der Hauptstadt, jedoch oft unter Schutz reisend.",
+      "besonderer_hinweis": "Politisch vernetzt, besitzt loyale bewaffnete Gefolgsleute.",
+      "belohnung": "1.000 Goldstücke",
+      "hinweis": "Nur mit Genehmigung höherer Stellen oder im Namen der Krone zugreifen."
     },
     "2": {
-      "name": "Sereth the Black Bell",
-      "vergehen": "Cult leadership, human sacrifice, abduction, demon pact",
-      "beschreibung": "Elf of unclear age, white hair, black bell on the belt, dark ceremonial robes.",
-      "zuletzt_gesehen": "In ruins south of the King's Forest.",
-      "besonderer_hinweis": "Lead fanatical followers and use dark magic.",
-      "belohnung": "1,200 gold pieces",
-      "hinweis": "Priests, magicians and experienced fighters are highly recommended."
+      "name": "Sereth die Schwarze Glocke",
+      "vergehen": "Kultführung, Menschenopfer, Entführung, Dämonenpakt",
+      "beschreibung": "Elfe unklaren Alters, weißes Haar, schwarze Glocke am Gürtel, dunkle zeremonielle Gewänder.",
+      "zuletzt_gesehen": "In Ruinen südlich des Königsforstes.",
+      "besonderer_hinweis": "Führt fanatische Anhänger und bedient sich finsterer Magie.",
+      "belohnung": "1.200 Goldstücke",
+      "hinweis": "Priester, Magiekundige und erfahrene Kämpfer dringend empfohlen."
     },
     "3": {
-      "name": "King killer half-right",
-      "vergehen": "Attempted assassination of high-ranking dignitaries, multiple murders, escape from royal custody",
-      "beschreibung": "Human man, medium-sized, beardless, inconspicuous face, often disguised as a servant.",
-      "zuletzt_gesehen": "Last in the capital; since then no confirmed trace.",
-      "besonderer_hinweis": "Master of camouflage and poison use.",
-      "belohnung": "1,500 gold pieces",
-      "hinweis": "Proceed with extreme caution. Not pursue alone."
+      "name": "Königsmörder Halbrecht",
+      "vergehen": "Attentatsversuch auf hochgestellte Würdenträger, mehrfacher Mord, Flucht aus königlichem Gewahrsam",
+      "beschreibung": "Menschlicher Mann, mittelgroß, bartlos, unscheinbares Gesicht, oft als Diener verkleidet.",
+      "zuletzt_gesehen": "Zuletzt in der Hauptstadt; seitdem keine bestätigte Spur.",
+      "besonderer_hinweis": "Meister der Tarnung und des Giftgebrauchs.",
+      "belohnung": "1.500 Goldstücke",
+      "hinweis": "Mit äußerster Vorsicht vorgehen. Nicht allein verfolgen."
     },
     "4": {
-      "name": "Brynja Fire Chain",
-      "vergehen": "Piracy, fire pillage, sinking of royal merchant ships, murder",
-      "beschreibung": "Dwarf, braided black beard, burnt-grained face, chain coat with red metal rings.",
-      "zuletzt_gesehen": "On a fast black river ship with red sail.",
-      "besonderer_hinweis": "Leads a disciplined and cruel river robber gang.",
-      "belohnung": "1,300 gold pieces",
-      "hinweis": "Access preferably with water guard or armed escort."
+      "name": "Brynja-Feuerkette",
+      "vergehen": "Piraterie, Brandplünderung, Versenkung königlicher Handelsschiffe, Mord",
+      "beschreibung": "Zwergin, geflochtener schwarzer Bart, brandnarbiges Gesicht, Kettenmantel mit roten Metallringen.",
+      "zuletzt_gesehen": "Auf einem schnellen schwarzen Flussschiff mit rotem Segel.",
+      "besonderer_hinweis": "Führt eine disziplinierte und grausame Flussräuberbande.",
+      "belohnung": "1.300 Goldstücke",
+      "hinweis": "Zugriff vorzugsweise mit Wasserwache oder bewaffneter Eskorte."
     },
     "id": "wanted-poster-platin-steckbriefe",
-    "titel": "Wanted Posters (Platinum)",
-    "description": "Roll for a platinum-rank wanted poster from the notice board.",
+    "titel": "Wanted Poster Platin-Steckbriefe",
+    "description": "Rollen Sie für ein Platin-Rank-Wunschposter vom Plakat.",
     "dice": 4,
     "parts": false
   },
   "wanted-silber.json": {
     "1": {
-      "name": "Harlon \"The Cupper\"",
-      "vergehen": "Extortion of money, threat to shopkeepers, serious personal injury",
-      "beschreibung": "Human man, scars over his chin, grey coat, iron ring.",
-      "zuletzt_gesehen": "In the Kramer District.",
-      "besonderer_hinweis": "He has several intimidating thugs under him.",
-      "belohnung": "100 gold pieces",
-      "hinweis": "Live preferred to receive statements about his network."
+      "name": "Harlon \"Der Schröpfer\"",
+      "vergehen": "Schutzgelderpressung, Bedrohung von Ladenbesitzern, schwere Körperverletzung",
+      "beschreibung": "Menschlicher Mann, Narben über dem Kinn, grauer Mantel, eiserner Schlagring.",
+      "zuletzt_gesehen": "Im Krämerbezirk.",
+      "besonderer_hinweis": "Hat mehrere einschüchternde Schläger unter sich.",
+      "belohnung": "100 Goldstücke",
+      "hinweis": "Lebend bevorzugt, um Aussagen über sein Netzwerk zu erhalten."
     },
     "2": {
-      "name": "Salma smoke step",
-      "vergehen": "Break-in into wealthy homes, theft of jewelry and documents",
-      "beschreibung": "Elfin, dark cape, silver ear piercing, moves silently.",
-      "zuletzt_gesehen": "In the better residential areas near Ratsallee.",
-      "besonderer_hinweis": "Regarded as an excellent climber and lock cracker.",
-      "belohnung": "120 gold pieces",
-      "hinweis": "Keep an eye on roofs and balconies."
+      "name": "Salma Rauchstufe",
+      "vergehen": "Einbruch in wohlhabende Häuser, Diebstahl von Schmuck und Dokumenten",
+      "beschreibung": "Elfin, dunkler Umhang, silbernes Ohrpiercing, bewegt sich lautlos.",
+      "zuletzt_gesehen": "In den besseren Wohnvierteln nahe der Ratsallee.",
+      "besonderer_hinweis": "Gilt als ausgezeichnete Kletterin und Schlösserknackerin.",
+      "belohnung": "120 Goldstücke",
+      "hinweis": "Dächer und Balkone im Auge behalten."
     },
     "3": {
-      "name": "Brother Kalven",
-      "vergehen": "Forbidden sermons, incitement, dissemination of anti-state writings",
-      "beschreibung": "Human man, tonsure-like haircut, hoarse voice, simple dark robe.",
-      "zuletzt_gesehen": "In backyards and cellar devotions.",
-      "besonderer_hinweis": "Seduce listeners with fiery speeches and gather followers.",
-      "belohnung": "90 gold pieces",
-      "hinweis": "Writings and lists of its meetings."
+      "name": "Bruder Kalven",
+      "vergehen": "Verbotene Predigten, Aufwiegelung, Verbreitung staatsfeindlicher Schriften",
+      "beschreibung": "Menschlicher Mann, tonsurähnlicher Haarschnitt, heisere Stimme, einfache dunkle Robe.",
+      "zuletzt_gesehen": "In Hinterhöfen und Kellerandachten.",
+      "besonderer_hinweis": "Verführt Zuhörer mit feurigen Reden und sammelt Anhänger.",
+      "belohnung": "90 Goldstücke",
+      "hinweis": "Schriften und Listen seiner Versammlungen sicherstellen."
     },
     "4": {
-      "name": "Dorga Schiefhammer",
-      "vergehen": "Smuggling weapons into the city, bribery, forgery of documents",
-      "beschreibung": "Dwarf, heavily built, half bearded braid, dark chain shirt under work clothes.",
-      "zuletzt_gesehen": "On the western river quay.",
-      "besonderer_hinweis": "Works over harmless freight crates and fake delivery seals.",
-      "belohnung": "125 gold pieces",
-      "hinweis": "Contacts in the port are possible."
+      "name": "Dorga-Scheinhammer",
+      "vergehen": "Schmuggel von Waffen in die Stadt, Bestechung, Urkundenfälschung",
+      "beschreibung": "Zwergin, schwer gebaut, halber Bartzopf, dunkles Kettenhemd unter Arbeitskleidung.",
+      "zuletzt_gesehen": "Am westlichen Flusskai.",
+      "besonderer_hinweis": "Arbeitet über harmlose Frachtkisten und gefälschte Liefersiegel.",
+      "belohnung": "125 Goldstücke",
+      "hinweis": "Kontakte im Hafen möglich."
     },
     "5": {
       "name": "Jorin Fassbinder",
-      "vergehen": "Poisoning of competing barrels, sabotage, attempted murder",
-      "beschreibung": "Human man, pale skin, strong arms, usually wears a barrel knife.",
-      "zuletzt_gesehen": "For breweries and warehouses.",
-      "besonderer_hinweis": "Mixes bitters and poisons in drink stores.",
-      "belohnung": "110 gold pieces",
-      "hinweis": "Secure containers and tools as evidence."
+      "vergehen": "Vergiftung von Konkurrenzfässern, Sabotage, versuchter Mord",
+      "beschreibung": "Menschlicher Mann, blasse Haut, kräftige Arme, trägt meist ein Fassmesser.",
+      "zuletzt_gesehen": "Bei Brauereien und Lagerkellern.",
+      "besonderer_hinweis": "Mischt Bitterstoffe und Gifte in Getränkevorräte.",
+      "belohnung": "110 Goldstücke",
+      "hinweis": "Behälter und Werkzeuge als Beweise sichern."
     },
     "6": {
-      "name": "Mother soot",
-      "vergehen": "Recruitment of underage thieves, treasury, gang leadership",
-      "beschreibung": "Older woman of unknown origin, sooty face, limping, speaking friendly and cold at the same time.",
-      "zuletzt_gesehen": "In the chimney alleys of the slum.",
-      "besonderer_hinweis": "Use street children as messengers and scouts.",
-      "belohnung": "130 gold pieces",
-      "hinweis": "Discretion is recommended in order not to endanger the children unnecessarily."
+      "name": "Mutter Ruß",
+      "vergehen": "Anwerben minderjähriger Diebe, Hehlerei, Bandenführung",
+      "beschreibung": "Ältere Frau unbekannter Herkunft, verrußtes Gesicht, humpelnd, spricht freundlich und kalt zugleich.",
+      "zuletzt_gesehen": "In den Schornsteingassen des Armenviertels.",
+      "besonderer_hinweis": "Nutzt Straßenkinder als Boten und Späher.",
+      "belohnung": "130 Goldstücke",
+      "hinweis": "Diskretion empfohlen, um die Kinder nicht unnötig zu gefährden."
     },
     "7": {
-      "name": "Torvik and the Chain Dogs",
-      "vergehen": "Mercenary violence, intimidation, abduction of debtors",
-      "beschreibung": "Torvik is a broad-shouldered semi-ork with chain whip; 4–6 followers.",
-      "zuletzt_gesehen": "Along the storage and storage sites.",
-      "besonderer_hinweis": "Works against payment for loan sharks and dubious traders.",
-      "belohnung": "150 gold pieces for Torvik, smaller sums for confirmed followers",
-      "hinweis": "Only with sufficient fighting power."
+      "name": "Torvik und die Kettenhunde",
+      "vergehen": "Söldnergewalt, Einschüchterung, Entführung von Schuldnern",
+      "beschreibung": "Torvik ist ein breitschultriger Halbork mit Kettenpeitsche; 4–6 Gefolgsleute.",
+      "zuletzt_gesehen": "Entlang der Speicher und Lagerplätze.",
+      "besonderer_hinweis": "Arbeitet gegen Bezahlung für Kredithaie und dubiose Händler.",
+      "belohnung": "150 Goldstücke für Torvik, kleinere Summen für bestätigte Gefolgsleute",
+      "hinweis": "Nur mit ausreichender Kampfkraft angehen."
     },
     "8": {
-      "name": "Yselle by Dorn",
-      "vergehen": "Falsification of letters of nobility, sale of forged seals, extortion",
-      "beschreibung": "Noble appearance, dark hair, expensive clothes, always with gloves.",
-      "zuletzt_gesehen": "In the finer inns and in the Scribes' Quarter.",
-      "besonderer_hinweis": "It is charming and cultivated, but it is extremely dangerous when dealing with documents.",
-      "belohnung": "140 gold pieces",
-      "hinweis": "Type samples and sealing tools of particular value."
+      "name": "Yselle von Dorn",
+      "vergehen": "Fälschung von Adelsbriefen, Verkauf gefälschter Siegel, Erpressung",
+      "beschreibung": "Adlige Erscheinung, dunkles Haar, teure Kleidung, stets mit Handschuhen.",
+      "zuletzt_gesehen": "In besseren Gasthäusern und beim Schreiberviertel.",
+      "besonderer_hinweis": "Wirkt charmant und kultiviert, ist aber äußerst gefährlich im Umgang mit Dokumenten.",
+      "belohnung": "140 Goldstücke",
+      "hinweis": "Schriftproben und Siegelwerkzeuge von besonderem Wert."
     },
     "id": "wanted-poster-silber-steckbriefe",
-    "titel": "Wanted Posters (Silver)",
-    "description": "Roll for a silver-rank wanted poster from the notice board.",
+    "titel": "Wanted Poster Silber-Steckbriefe",
+    "description": "Roll für ein silbernes wolltes poster vom note board.",
     "dice": 8,
     "parts": false
   }

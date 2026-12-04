@@ -1,5 +1,5 @@
 {
-  "name": "Feathergale Knight",
+  "name": "Feathergale Ritter",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,7 +34,7 @@
   },
   "languages": [
     "Auran",
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "1",
@@ -43,13 +43,13 @@
   },
   "traits": [
     {
-      "name": "Spellcasting",
-      "text": "The knight is a 1st-level spellcaster. Its spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It knows the following sorcerer spell:\n\n* Cantrips (at will): <i>gust, light, message, ray of frost</i>\n\n* 1st level (2 slots): <i>expeditious retreat, feather fall</i>",
+      "name": "Zauberwirken",
+      "text": "Der Ritter ist ein 1Die Zauberei ist Charisma (Zauberrettungswurf-SG) 12, +4 Er kennt den Zauberspruch:\n\n* Cantrips (nach Belieben): <i>Böen, Licht, Nachricht, Froststrahl</i>\n\n* 1. Ebene (2 Slots): <i>Schneller Rückzug, Federfall</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 12,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -63,14 +63,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The knight makes two melee attacks."
+      "text": "Der Ritter macht zwei Nahkampfangriffe."
     },
     {
-      "name": "Longsword",
+      "name": "Langschwert",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 6 (1W8 + 2) Hiebschaden oder 7 (1W10 + 2) Hiegschaden, wenn mit zwei Händen verwendet.",
       "rolls": [
         {
           "kind": "attack",
@@ -99,9 +99,9 @@
       ]
     },
     {
-      "name": "Spear",
+      "name": "Speer",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d6 + 2) piercing damage, or 6 (1d8 + 2) piercing damage if used with two hands to make a melee attack.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m oder Reichweite 6/18 m, ein Ziel; Treffer: 5 (1W6 + 2) Stichschaden oder 6 (1W8 + 2) Stichschäden, wenn mit zwei Händen verwendet, um einen Nahkampfangriff zu machen.",
       "rolls": [
         {
           "kind": "attack",
@@ -131,6 +131,7 @@
     }
   ],
   "source": "creature",
-  "ac_note": "scale",
-  "senses": "passive Perception 10"
+  "ac_note": "Skala",
+  "senses": "Passive Wahrnehmung 10",
+  "rules_language": "de"
 }

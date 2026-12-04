@@ -1,12 +1,12 @@
 {
   "id": "hexenpfeil",
-  "name": "Witch Bolt",
+  "name": "Hexenpfeil",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a twig struck by lightning)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein Zweig, der vom Blitz getroffen wurde)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "A beam of crackling energy lances toward a creature within range, forming a sustained arc of lightning between you and the target. Make a ranged spell attack against it. On a hit, the target takes 2d12 Lightning damage.\n\nOn each of your subsequent turns, you can take a Bonus Action to deal 1d12 Lightning damage to the target automatically, even if the first attack missed.\n\nThe spell ends if the target is ever outside the spell's range or if it has Total Cover from you.\n\nUsing a Higher-Level Spell Slot. The initial damage increases by 2d12 for each spell slot level above 1.",
+  "text": "Ein Strahl knisternder Energie strahlt auf eine Kreatur in Reichweite zu und bildet einen anhaltenden Lichtbogen zwischen dir und dem Ziel. Machen Sie einen Fernzauberangriff dagegen. Bei einem Treffer nimmt das Ziel 2W12 Blitzschaden.\n\nBei jedem deiner nachfolgenden Runden kannst du eine Bonusaktion durchführen, um 1W12 Blitzschaden automatisch an das Ziel zu bringen, auch wenn der erste Angriff verfehlt wurde.\n\nDer Zauber endet, wenn das Ziel jemals außerhalb des Bereichs des Zaubers liegt oder wenn es Total Cover von Ihnen hat.\n\nDer anfängliche Schaden erhöht sich um 2W12 für jede Zauberplatzstufe über 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 343,
   "aliases": [
-    "Hexenpfeil"
+    "Hexenpfeil",
+    "Witch Bolt"
   ],
   "rolls": [
     {
@@ -36,13 +37,13 @@
       "type": "lightning",
       "dice": "2d12",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 2d12 Lightning damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 2W12 Blitzschaden.",
       "inferred_from_text": true
     },
     {
       "type": "lightning",
       "dice": "1d12",
-      "text": "On each of your subsequent turns, you can take a Bonus Action to deal 1d12 Lightning damage to the target automatically, even if the first attack missed.",
+      "text": "Auf jeder deiner folgenden Runden kannst du eine Bonusaktion durchführen, um 1W12 Blitzschaden automatisch an das Ziel zu bringen, auch wenn der erste Angriff verfehlt wurde.",
       "inferred_from_text": true
     }
   ],
@@ -56,7 +57,7 @@
         "dice": "2d12"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The initial damage increases by 2d12 for each spell slot level above 1.",
+      "text": "Der anfängliche Schaden erhöht sich um 2W12 für jede Zauberplatzstufe über 1.",
       "inferred_from_text": true,
       "verification_required": true
     }
@@ -80,5 +81,9 @@
     "damage",
     "damage-lightning",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Witch Bolt"
   ]
 }

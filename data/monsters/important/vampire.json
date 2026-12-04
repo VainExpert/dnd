@@ -1,5 +1,5 @@
 {
-  "name": "Vampire",
+  "name": "Vampir",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -42,9 +42,9 @@
     "Stealth": 9
   },
   "languages": [
-    "Common plus two other languages"
+    "Common plus zwei weitere Sprachen"
   ],
-  "senses": "Darkvision 120 ft.; Passive Perception 17",
+  "senses": "Dunkelsicht 36 m; Passive Wahrnehmung 17",
   "challenge": {
     "cr": "13",
     "xp": 10000,
@@ -53,20 +53,20 @@
   },
   "traits": [
     {
-      "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
-      "text": "If the vampire fails a saving throw, it can choose to succeed instead."
+      "name": "Legendärer Widerstand (3/Tag oder 4/Tag in der Höhle)",
+      "text": "Wenn der vampir einen sparwurf ausfällt, kann er stattdessen erfolg haben."
     },
     {
       "name": "Misty Escape",
-      "text": "If the vampire drops to 0 Hit Points outside its resting place, the vampire uses Shape-Shift to become mist (no action required). If it can't use Shape-Shift, it is destroyed.\n\nWhile it has 0 Hit Points in mist form, it can't return to its vampire form, and it must reach its resting place within 2 hours or be destroyed. Once in its resting place, it returns to its vampire form and has the Paralyzed condition until it regains any Hit Points, and it regains 1 Hit Point after spending 1 hour there."
+      "text": "Wenn der Vampir außerhalb seines Ruheplatzes auf 0 Trefferpunkte fällt, benutzt er Shape-Shift, um Nebel zu werden (keine Aktion erforderlich).\n\nWährend er 0 Trefferpunkte in Nebelform hat, kann er nicht zu seiner Vampirform zurückkehren und muss innerhalb von 2 Stunden seinen Ruheplatz erreichen oder zerstört werden. Einmal an seinem Ruheplatz kehrt er in seine Vampirform zurück und hat den Zustand Gelähmt, bis er irgendwelche Trefferpunkte wiedererlangt, und er gewinnt 1 Trefferpunkt zurück, nachdem er 1 Stunde dort verbracht hat."
     },
     {
-      "name": "Spider Climb",
-      "text": "The vampire can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      "name": "Spinnenklettern",
+      "text": "Der vampir kann schwierige oberflächen klettern, auch entlang der decke, ohne eine fähigkeitsprüfung durchführen zu müssen."
     },
     {
-      "name": "Vampire Weakness",
-      "text": "The vampire has these weaknesses:\n\nForbiddance. The vampire can't enter a residence without an invitation from an occupant.\nRunning Water. The vampire takes 20 Acid damage if it ends its turn in running water.\nStake to the Heart. If a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition in its resting place, the vampire has the Paralyzed condition until the weapon is removed.\nSunlight. The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.",
+      "name": "Vampirschwäche",
+      "text": "Der Vampir hat diese Schwächen:\n\nDer Vampir kann nicht ohne Einladung eines Bewohners in eine Residenz kommen. 20 Wenn eine Waffe, die Stichschaden austeilt, in das Herz des Vampirs getrieben wird, während der Vampir den Zustand Kampfunfähig an seinem Ruheplatz hat, hat der Vampir den Zustand Gelähmt, bis die Waffe entfernt ist. 20 Schaden, wenn er bei Sonnenlicht anfängt, während er bei Sonnenlicht Nachteile bei Angriffswurf und Fähigkeitsüberprüfungen hat.",
       "damage": [
         {
           "type": "acid",
@@ -83,12 +83,12 @@
   ],
   "actions": [
     {
-      "name": "Multiattack (Vampire Form Only)",
-      "text": "The vampire makes two Grave Strike attacks and uses Bite."
+      "name": "Multiangriff (nur Vampirformular)",
+      "text": "Der vampir macht zwei grave strike angriffe und benutzt bite."
     },
     {
-      "name": "Grave Strike (Vampire Form Only)",
-      "text": "Melee Attack Roll: +9, reach 5 ft. Hit: 8 (1d8 + 4) Bludgeoning damage plus 7 (2d6) Necrotic damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two hands.",
+      "name": "Grave Strike (nur Vampirform)",
+      "text": "Nahkampfangriffswurf: +9, Reichweite 1,5 m. Treffer: 8 (1W8 + 4) Wuchtschaden plus 7 (2W6) nekrotischen Schaden. Wenn das Ziel eine große oder kleinere Kreatur ist, hat es den Zustand Gepackt (Flucht SG 14) aus einer von zwei Händen.",
       "rolls": [
         {
           "kind": "attack",
@@ -99,7 +99,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -122,8 +122,8 @@
       ]
     },
     {
-      "name": "Bite (Bat or Vampire Form Only)",
-      "text": "Constitution Saving Throw: DC 17, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 6 (1d4 + 4) Piercing damage plus 13 (3d8) Necrotic damage. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount. A Humanoid reduced to 0 Hit Points by this damage and then buried rises the following sunset as a Vampire Spawn under the vampire's control.",
+      "name": "Biss (nur Bad oder Vampirform)",
+      "text": "Konstitutionsrettungswurf: SG 17, eine Kreatur innerhalb von 1,5 m, die bereit ist oder die den Zustand Festgesetzt hat. Misserfolg: 6 (1W4 + 4) Stichschaden plus 13 (3W8) nekrotischen Schaden. Das Ziel-Hitpunktmaximum nimmt um einen Betrag ab, der dem nekrotischen Verlust entspricht, und der Vampir gewinnt Trefferpunkte zurück, die diesem Betrag entsprechen. Ein Humanoid, der durch diesen Schaden auf 0 Trefferpunkte reduziert und dann begraben wird, steigt am nächsten Sonnenuntergang als Vampir-Spawn unter der Kontrolle des Vampirs auf.",
       "rolls": [
         {
           "kind": "save",
@@ -161,21 +161,21 @@
     "cha": 9
   },
   "damage_resistances": [
-    "necrotic"
+    "Nekrotisch"
   ],
   "bonus_actions": [
     {
-      "name": "Shape-Shift",
-      "text": "If the vampire isn't in sunlight or running water, it shape-shifts into a Tiny bat (Speed 5 ft., Fly Speed 30 ft.) or a Medium cloud of mist (Speed 5 ft., Fly Speed 20 ft. [hover]), or it returns to its vampire form. Anything it is wearing transforms with it.\n\nWhile in bat form, the vampire can't speak. Its game statistics, other than its size and Speed, are unchanged.\n\nWhile in mist form, the vampire can't take any actions, speak, or manipulate objects. It is weightless and can enter an enemy's space and stop there. If air can pass through a space, the mist can do so, but it can't pass through liquid. It has Resistance to all damage, except the damage it takes from sunlight."
+      "name": "Formumkehr",
+      "text": "Wenn der Vampir nicht im Sonnenlicht oder fließendem Wasser ist, verschiebt er sich in eine winzige Fledermaus (Speed 1,5 m, Fly Speed 9 m) oder eine mittlere Nebelwolke (Speed 1,5 m,Fly Speed 6 m [Hover]), oder er kehrt zu seiner Vampirform zurück. Alles, was er trägt, verwandelt sich mit ihm.\n\nWährend er in Fledermausform ist, kann der Vampir nicht sprechen. Seine Spielstatistiken, abgesehen von Größe und Geschwindigkeit, sind unverändert.\n\nWährend er sich in Nebelform befindet, kann der Vampir keine Handlungen ausführen, sprechen oder Objekte manipulieren. Er ist schwerelos und kann in den Raum eines Feindes eindringen und dort anhalten. Wenn Luft durch einen Raum hindurchgehen kann, kann der Nebel das tun, aber er kann nicht durch Flüssigkeit hindurchgehen. Er hat Widerstand gegen jeglichen Schaden, außer dem Schaden, den er durch Sonnenlicht nimmt."
     },
     {
-      "name": "Charm (Recharge 5–6)",
-      "text": "The vampire casts Charm Person, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 17), and the duration is 24 hours. The Charmed target is a willing recipient of the vampire's Bite, the damage of which doesn't end the spell. When the spell ends, the target is unaware it was Charmed by the vampire.",
+      "name": "Charm (Aufladung 5–6)",
+      "text": "Der Vampir wirft Person bezaubern, benötigt keine Zauberkomponenten und benutzt Charisma als Zaubereifähigkeit (Zauberrettungswurf SG 17), und die Dauer beträgt 24 Stunden. Das bezauberte Ziel ist ein bereitwilliger Empfänger des Bisses des Vampirs, dessen Schaden den Zauber nicht beendet. Wenn der Zauber endet, weiß das Ziel nicht, dass es vom Vampir bezaubert wurde.",
       "rolls": [
         {
           "kind": "save",
           "dc": 17,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -183,17 +183,17 @@
   ],
   "legendary_actions": [
     {
-      "name": "Deathless Strike",
-      "text": "The vampire moves up to half its Speed, and it makes one Grave Strike attack."
+      "name": "Todloser Streik",
+      "text": "Der vampir bewegt sich bis zur hälfte seiner geschwindigkeit und macht einen grave strike angriff."
     },
     {
-      "name": "Beguile",
-      "text": "The vampire casts Command, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 17). The vampire can't take this action again until the start of its next turn.",
+      "name": "Betörung",
+      "text": "Der Vampir zaubert Befehl, benötigt keine Zauberkomponenten und benutzt Charisma als Zaubereifähigkeit (Zauberrettungswurf SG 17).",
       "rolls": [
         {
           "kind": "save",
           "dc": 17,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -201,17 +201,18 @@
   ],
   "legendary_actions_per_round": 3,
   "legendary_actions_in_lair": 4,
-  "legendary_actions_intro": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "legendary_actions_intro": "Legendäre Aktion verwendet: 3 (4 in Lair). Unmittelbar nach dem Umdrehen einer anderen Kreatur kann die Kreatur eine Verwendung aufwenden, um eine der folgenden Aktionen auszuführen.",
   "habitat": [
-    "Underdark",
-    "Urban"
+    "Unterreich",
+    "Stadt"
   ],
   "treasure": [
-    "Any"
+    "Beliebig"
   ],
   "regional_effects": [
-    "The region containing a vampire's lair is warped by its presence, creating the following effects:",
-    "Children of the Night. The vampire exerts influence over the animals in its domain. From dusk until dawn, Medium or smaller Beasts have the Charmed condition while within 1 mile of the lair.\nLooming Shadows. Shadows within 1 mile of the lair seem to move as if alive. Any creature (excluding the vampire and its allies) that finishes a Short Rest while within 1 mile of the lair must succeed on a DC 15 Wisdom saving throw or gain no benefit from that rest.\nMists. The area within 1 mile of the lair is Lightly Obscured by a persistent, creeping fog. The vampire and any creatures of its choice are unaffected by the fog.",
+    "Die region, die das höhlen eines vampirs enthält, ist durch ihre anwesenheit verzerrt und erzeugt folgende effekte.",
+    "Kinder der Nacht. Der Vampir beeinflusst die Tiere in seinem Reich. Von der Abenddämmerung bis zum Morgengrauen haben mittelgroße und kleinere Tiere im Umkreis von 1.584 m um seinen Hort den Zustand Bezaubert.\n\nBedrohliche Schatten. Die Schatten im Umkreis von 1.584 m um den Hort scheinen sich wie lebendig zu bewegen. Beendet dort eine Kreatur außer dem Vampir und seinen Verbündeten eine Kurze Rast, muss sie einen Weisheitsrettungswurf gegen SG 15 bestehen. Bei einem Misserfolg zieht sie keinen Nutzen aus der Rast.\n\nNebel. Schleichender Nebel verhüllt den Bereich im Umkreis von 1.584 m um den Hort leicht. Der Vampir und Kreaturen seiner Wahl werden vom Nebel nicht beeinträchtigt.",
     "If the vampire dies or moves its lair elsewhere, these effects end immediately."
-  ]
+  ],
+  "rules_language": "de"
 }

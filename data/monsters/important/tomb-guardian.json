@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "understands the languages of its creator but can’t speak"
+    "versteht die Sprachen seines Schöpfers, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "6",
@@ -38,27 +38,27 @@
   },
   "traits": [
     {
-      "name": "Immutable Form",
-      "text": "The guardian is immune to any\nspell or effect that would alter its form."
+      "name": "Unveränderliche Form",
+      "text": "Der Wächter ist immun gegen jeden Zauberspruch oder Effekt, der seine Form verändern würde."
     },
     {
-      "name": "Magic Resistance",
-      "text": "The guardian has advantage on\nsaving throws against spell and other magical\neffects."
+      "name": "Magieresistenz",
+      "text": "Der Wächter hat einen Vorteil beim Sparen von Würfen gegen Zauber und andere magische Effekte."
     },
     {
-      "name": "Magic Weapons",
-      "text": "The guardian's weapon attacks are\nmagical."
+      "name": "Zauberwaffen",
+      "text": "Die Waffenangriffe der Wächter sind magisch."
     },
     {
-      "name": "Bound Regeneration",
-      "text": "The guardian is bound to an\nitem or set of items within the tomb it guards. At\nthe beginning of the guardian's turn, it regains 10\nhit points as long as that item is not destroyed. This\nregeneration continues even after the guardian is\nreduced to 0 hit points and it can only be\npermanently killed when this item (or these items)\nhave been removed."
+      "name": "Gebundene Regeneration",
+      "text": "Der Wächter ist an einen Gegenstand oder eine Gruppe von Gegenständen innerhalb des Grabes gebunden, den er bewacht. Am Anfang des Wächterzugs gewinnt er 10 Trefferpunkte zurück, solange dieser Gegenstand nicht zerstört wird. Diese Regeneration setzt sich fort, auch wenn der Wächter auf 0 Trefferpunkte reduziert wurde und nur dann dauerhaft getötet werden kann, wenn dieser Gegenstand (oder diese Gegenstände) entfernt wurden."
     }
   ],
   "actions": [
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft.,\none target. Hit: 14 (2d8 + 5) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +8, Reichweite 1,5 m, ein Ziel. Treffer: 14 (2W8 + 5) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -79,9 +79,9 @@
       ]
     },
     {
-      "name": "Debris Toss",
+      "name": "Wurf",
       "type": "special",
-      "text": "Ranged Weapon Attack: +8 to hit,\nrange 30/90 ft., one target. Hit: 12 (2d6 + 5)\nbludgeoning damage.",
+      "text": "Fernkampfwaffenangriff: +8, Reichweite 9/27 m, ein Ziel. Treffer: 12 (2W6 + 5) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -103,22 +103,22 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60ft., passive Perception 8",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, Passive Wahrnehmung 8",
   "damage_immunities": [
-    "poison, psychic"
+    "Gift, Psyche"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
   ],
   "legendary_actions": [
     {
       "name": "Pummel",
-      "text": "The guardian makes a slam attack."
+      "text": "Der Wächter macht einen Slam-Angriff."
     },
     {
-      "name": "Spark of Power",
-      "text": "A spark of energy lashes out from\nthe item to which the guardian is bound. Target\ncreature within 10 feet of that item must make a\nDC 15 Dexterity saving throw, taking 14 (4d6)\nlightning damage on a failed save, or half as much\ndamage on a successful one.",
+      "name": "Funken der Macht",
+      "text": "Zielkreatur innerhalb von 3 m von diesem Gegenstand muss einen SG-15-Geschicklichkeitsrettungswurf machen, wobei 14 (4W6) Blitzschaden auf einem fehlgeschlagenen Save oder halb so viel Schaden auf einem erfolgreichen.",
       "rolls": [
         {
           "kind": "save",
@@ -139,6 +139,7 @@
       ]
     }
   ],
-  "legendary_actions_intro": "The guardian can take 2 legendary actions,\nchoosing from the options below. Only one\nlegendary action option can be used at a time and\nonly at the end of another creature's turn. The\nguardian regains spent legendary actions at the\nstart of its turn.",
-  "lair_actions_intro": "On initiative count 20 (losing initiative ties), the guardian\ntakes a lair action to cause one of the following effects; the\nguardian can’t use the same effect two rounds in a row:\n\n* Poisonous gas floods out of a crack in the floor or ceiling and fills a 20 foot cube at a point it can see within 120 feet. Any creature that starts its turn within this cloud of gas or enters it for the first time on a turn must succeed on a DC 15 Constitution saving throw or become poisoned until the end of its next turn. This cloud persists for one minute or until dispersed by a powerful wind.\n* A bloated corpse within the room rises from the dead and begins to shamble towards the nearest hostile creature. This zombie moves 25 feet per round, moving on initiative count 20 (losing initiative ties). This zombie his 15 hit points and AC 10. When the zombie reaches a target or is reduced to 0 hit points, it swells and then explodes in a gruesome wave of putrid organs and bile. Each creature within 5 feet of the zombie must make a DC 15 Dexterity saving throw, taking 14 (4d6) necrotic damage on a failed save, or have as much damage on a successful one.\n* The spirits of the dead rise to haunt a creature within 120 feet that the guardian can see. That creature must succeed on a DC 15 Wisdom saving throw or become frightened until the end of its next turn. While frightened, that creature’s movement speed is reduced to 0."
+  "legendary_actions_intro": "Der Wächter kann 2 Legendäre Aktionen, die aus den folgenden Optionen auswählen. Nur eine legendäre Aktionsoption kann gleichzeitig und nur am Ende des Zuges einer anderen Kreatur verwendet werden. Der Wächter erhält zu Beginn seines Zuges verbrauchte legendäre Aktionen zurück.",
+  "lair_actions_intro": "Auf Initiative zählen 20 (Verlieren der Initiativbindungen), die Vormundin\nnimmt eine Versteckaktion vor, um einen der folgenden Effekte zu verursachen;\nGuardian kann nicht den gleichen Effekt zwei Runden hintereinander verwenden:\n\nGiftiges Gas strömt aus einem Riss im Boden oder in der Decke und füllt einen 6 m großen Würfel an einer Stelle, die es innerhalb von 36 m sehen kann. Jedes Geschöpf, das seine Wende in dieser Gaswolke beginnt oder zum ersten Mal in sie eintritt, muss auf einem SG-15-Konstitutionsrettungswurf erfolgreich sein oder bis zum Ende seiner nächsten Runde vergiftet werden. Diese Wolke bleibt eine Minute lang bestehen oder bis sie von einem starken Wind zerstreut wird.\nEin aufgeblähter Leichnam im Raum steigt von den Toten auf und beginnt sich in Richtung der nächsten feindlichen Kreatur zu bewegen. Dieser Zombie bewegt sich 7,5 m pro Runde, bewegt sich auf Initiative Zählen 20 (verlieren Initiative Bindungen). Dieser Zombie seine 15 Trefferpunkte und AC 10. Wenn der Zombie ein Ziel erreicht oder auf 0 Trefferpunkte reduziert wird, schwillt er an und explodiert dann in einer grausamen Welle von faulen Organen und Galle. Jede Kreatur innerhalb von 1,5 m des Zombies muss einen SG-15-Geschicklichkeitsrettungswurf machen, wobei 14 (4W6) nekrotischen Schaden auf einem gescheiterten Save nehmen, oder so viel Schaden auf einem erfolgreichen haben.\nDie Geister der Toten steigen auf, um eine Kreatur innerhalb von 36 m zu verfolgen, die der Wächter sehen kann. Diese Kreatur muss auf einem SG-15-Weisheitsrettungswurf erfolgreich sein oder sich bis zum Ende ihrer nächsten Runde fürchten. Während sie Angst hat, wird die Bewegungsgeschwindigkeit dieser Kreatur auf 0 reduziert.",
+  "rules_language": "de"
 }

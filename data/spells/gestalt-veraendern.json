@@ -1,12 +1,12 @@
 {
   "id": "gestalt-veraendern",
-  "name": "Alter Self",
+  "name": "Gestalt verändern",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "Self",
-  "components": "V, S",
-  "duration": "Concentration, up to 1 hour",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 1 Stunde",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,19 +14,20 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You alter your physical form. Choose one of the following options. Its effects last for the duration, during which you can take a Magic action to replace the option you chose with a different one.\n\nAquatic Adaptation. You sprout gills and grow webs between your fingers. You can breathe underwater and gain a Swim Speed equal to your Speed.\n\nChange Appearance. You alter your appearance. You decide what you look like, including your height, weight, facial features, sound of your voice, hair length, coloration, and other distinguishing characteristics. You can make yourself appear as a member of another species, though none of your statistics change. You can't appear as a creature of a different size, and your basic shape stays the same; if you're bipedal, you can't use this spell to become quadrupedal, for instance. For the duration, you can take a Magic action to change your appearance in this way again.\n\nNatural Weapons. You grow claws (Slashing), fangs (Piercing), horns (Piercing), or hooves (Bludgeoning). When you use your Unarmed Strike to deal damage with that new growth, it deals 1d6 damage of the type in parentheses instead of dealing the normal damage for your Unarmed Strike, and you use your spellcasting ability modifier for the attack and damage rolls rather than using Strength.",
+  "text": "Du veränderst deine physische Gestalt. Entscheide dich für eine der folgenden Optionen. Die Effekte bleiben für die Wirkungsdauer bestehen. Währenddessen kannst du eine magische Aktion ausführen, um die ausgewählte Option durch eine andere zu ersetzen. Aquatische Anpassung: Dir wachsen Kiemen und Schwimmhäute. Du kannst unter Wasser atmen und erhältst eine Schwimmbewegungsrate in Höhe deiner Bewegungsrate. Erscheinungsbild ändern: Du veränderst dein Erscheinungsbild. Du bestimmst, wie du aussiehst: Größe, Gewicht, Gesichtszüge, Stimme, Haarlänge, Haarfarbe und andere besondere Merkmale. Du kannst dich auch als Mitglied einer anderen Spezies ausgeben. Deine Spielwerte bleiben jedoch unverändert. Du kannst nicht als Kreatur einer anderen Größenkategorie erscheinen. Deine grundlegende Gestalt bleibt ebenfalls gleich, beispielsweise kannst du dich mit diesem Zauber nicht von einem Zweibeiner in einen Vierbeiner verwandeln. Für die Wirkungsdauer kannst du eine magische Aktion ausführen, um dein Erscheinungsbild erneut auf diese Art zu ändern. Natürliche Waffen: Dir wachsen Klauen (Hieb), Fangzähne (Stich), Hörner (Stich) oder Hufe (Wucht). Verwendest du deinen waffenlosen Angriff, um mit diesen natürlichen Waffen Schaden zu bewirken, so bewirkt dieser Angriff 1W6 Schaden der in Klammern angegebenen Art statt des normalen Schadens deines waffenlosen Angriffs, und du verwendest für die Angriffs- und Schadenswürfe deinen Zauberwirken-Attributsmodifikator statt Stärke.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 239,
   "aliases": [
-    "Gestalt verändern"
+    "Gestalt verändern",
+    "Alter Self"
   ],
   "damage": [
     {
       "type": "varies",
       "dice": "1d6",
-      "text": "When you use your Unarmed Strike to deal damage with that new growth, it deals 1d6 damage of the type in parentheses instead of dealing the normal damage for your Unarmed Strike, and you use your spellcasting ability modifier for the attack and damage rolls rather than using Strength.",
+      "text": "Wenn du deinen Unbewaffneten Schlag verwendest, um mit diesem neuen Wachstum Schaden zu verursachen, verursacht er 1W6-Schaden des Typs in Klammern, anstatt den normalen Schaden für deinen UnbewaffNETEN Schlag zu verursachen, und du verwendest deinen Zaubersprüche-Fähigkeitsmodifikator für die Angriffs- und Schadenswürfe, anstatt Stärke zu verwenden.",
       "inferred_from_text": true
     }
   ],
@@ -34,7 +35,7 @@
   "effects": [
     {
       "kind": "movement",
-      "text": "You can breathe underwater and gain a Swim Speed equal to your Speed.",
+      "text": "Sie können unter Wasser atmen und eine Schwimmgeschwindigkeit erreichen, die Ihrer Geschwindigkeit entspricht.",
       "inferred_from_text": true
     }
   ],
@@ -54,5 +55,9 @@
     "damage",
     "damage-varies",
     "movement"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Alter Self"
   ]
 }

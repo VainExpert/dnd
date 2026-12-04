@@ -1,5 +1,5 @@
 {
-  "name": "Storm Magistrate",
+  "name": "Sturmrichter",
   "size": "Large",
   "type": {
     "type": "elemental",
@@ -30,7 +30,7 @@
   "skills": {},
   "languages": [
     "Auran",
-    "Common",
+    "Gemeinsprache",
     "Ignan"
   ],
   "challenge": {
@@ -40,13 +40,13 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The Magistrate is a 13th-level\nspellcaster. Its spellcasting ability is Wisdom\n(spell save DC 17, +9 to hit with spell attacks). It\ncan innately cast the following spells, requiring\nno components:\n\n* At will: <i>enhance ability</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Der Magistrat ist ein Zauberer der 13. Stufe. Seine Zaubereifähigkeit ist Weisheit (Zaubern Sie SG 17, +9, um mit Zauberangriffen zu treffen). Er kann von Natur aus die folgenden Zauber wirken, ohne dass Komponenten erforderlich sind:\n\n* Nach Belieben: <i>Verbesserung der Fähigkeit</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 17,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -58,20 +58,20 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The Magistrate has the following\ncleric spells prepared:\n\n* Cantrips (at will): <i>light, guidance, sacred flame, spare the dying</i>\n\n* 1st level (4 slots): <i>bane, bless, healing word, shield of faith</i>\n\n* 2nd level (3 slots): <i>aid, lesser restoration, magic weapon, prayer of healing, hold person</i>\n\n* 3rd level (3 slots): <i>beacon of hope, magic circle, dispel magic, revivify, spirit guardians, mass healing word</i>\n\n* 4th level (3 slots): <i>banishment, freedom of movement, guardian of faith, stoneskin</i>\n\n* 5th level (1 slot): <i>flame strike, mass cure wounds, hold monster</i>"
+      "name": "Zauberwirken",
+      "text": "Der Magistrat hat folgende geistliche Zaubersprüche vorbereitet:\n\n* Cantrips (nach Belieben): <i>Licht, Führung, heilige Flamme, schonen das Sterbende</i>\n\n* 1. Ebene (4 Slots): <i>Fluch, Segen, heilendes Wort, Schild des Glaubens</i>\n\n* 2. Ebene (3 Slots): <i>Hilfe, geringere Wiederherstellung, magische Waffe, Gebet der Heilung, halten Person</i>\n\n* 3. Ebene (3 Slots): <i>Leuchtfeuer der Hoffnung, magischer Kreis, zerstreue Magie, belebe, Geistwächter, Massenheilungswort</i>\n\n* 4. Ebene (3 Slots): <i>Verbannung, Bewegungsfreiheit, Hüter des Glaubens, Steinfell</i>\n\n* 5. Ebene (1 Slot): <i>Flammenschlag, Massenheilung Wunden, halten Monster</i>"
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The Magistrate makes two attacks\nwith its morningstar."
+      "text": "Der Magistrat macht zwei Angriffe mit seinem Morgenstern."
     },
     {
-      "name": "Morningstar",
+      "name": "Morgenstern",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach\n10 ft., one target. Hit: 12 (2d8 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 3 m, ein Ziel. Treffer: 12 (2W8 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -92,9 +92,9 @@
       ]
     },
     {
-      "name": "Storm Strike (Recharge 6)",
+      "name": "Storm Strike (Aufladung 6)",
       "type": "special",
-      "text": "Lightning arcs from the\nMagistrate toward up to three targets it can see\nwithin 120 feet. Three bolts then leap from those\ntargets to as many as three other targets, each of\nwhich must be within 10 feet of the first target. A\ncreature can be targeted by only one bolt.\nA target must make a DC 17 Dexterity saving\nthrow. A creature takes 14 (4d6) lightning damage\nand 14 (4d6) radiant damage on a failed save, or\nhalf as much damage on a successful one.",
+      "text": "Blitze vom Magistrat aus bis zu drei Ziele, die er innerhalb von 36 m sehen kann. Drei Bolzen springen dann von diesen Zielen zu bis zu drei anderen Zielen, von denen jedes innerhalb von 3 m vom ersten Ziel liegen muss. Eine Kreatur kann mit nur einem Bolzen anvisiert werden. Ein Ziel muss einen SG-17-Geschicklichkeitsrettungswurf machen. Eine Kreatur nimmt 14 (4W6) Blitzschaden und 14 (4W6) Glättungsschaden bei einem fehlgeschlagenen Save oder halb so viel Schaden bei einem erfolgreichen.",
       "damage": [
         {
           "type": "lightning",
@@ -116,16 +116,17 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Int +6, Wis +9, Cha +7",
-  "senses": "darkvision 60 ft., passive Perception 19",
+  "senses": "Dunkelsicht 18 m, Passive Wahrnehmung 19",
   "damage_immunities": [
-    "fire, lightning"
+    "Feuer, Blitze"
   ],
   "condition_immunities": [
-    "exhaustion, paralyzed, petrified, poisoned"
+    "Erschöpfung, gelähmt, versteinert, vergiftet"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical attacks"
-  ]
+    "Prügeln, Stich und Hieb von nicht-magischen Angriffen"
+  ],
+  "rules_language": "de"
 }

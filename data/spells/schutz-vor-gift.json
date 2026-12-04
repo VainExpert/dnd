@@ -1,12 +1,12 @@
 {
   "id": "schutz-vor-gift",
-  "name": "Protection from Poison",
+  "name": "Schutz vor Gift",
   "level": 2,
-  "school": "Abjuration",
-  "casting_time": "1 Action",
-  "range": "Touch",
-  "components": "V, S",
-  "duration": "1 hour",
+  "school": "Bannmagie",
+  "casting_time": "1 Aktion",
+  "range": "Berührung",
+  "components": "V, G",
+  "duration": "1 Stunde",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -16,13 +16,14 @@
     "Paladin",
     "Ranger"
   ],
-  "text": "You touch a creature and end the Poisoned condition on it. For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.",
+  "text": "Man berührt eine Kreatur und beendet den Zustand Vergiftet darauf. Für die Dauer hat das Ziel einen Vorteil beim Speichern von Würfen, um den Zustand Vergiftett zu vermeiden oder zu beenden, und es hat Widerstand gegen Giftschaden.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 310,
   "aliases": [
-    "Schutz vor Gift"
+    "Schutz vor Gift",
+    "Protection from Poison"
   ],
   "damage": [],
   "healing": [],
@@ -31,21 +32,21 @@
       "kind": "condition",
       "condition": "poisoned",
       "operation": "remove",
-      "text": "You touch a creature and end the Poisoned condition on it.",
+      "text": "Du berührst eine Kreatur und beendest den Zustand Vergiftet darauf.",
       "inferred_from_text": true
     },
     {
       "kind": "condition",
       "condition": "poisoned",
       "operation": "remove",
-      "text": "For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.",
+      "text": "Für die Dauer hat das Ziel den Vorteil, Würfe zu sparen, um den Zustand Vergiftet zu vermeiden oder zu beenden, und es hat Widerstand gegen Giftschaden.",
       "inferred_from_text": true
     },
     {
       "kind": "damage-defense",
       "operation": "resistance",
       "damage_type": "poison",
-      "text": "For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.",
+      "text": "Für die Dauer hat das Ziel den Vorteil, Würfe zu sparen, um den Zustand Vergiftet zu vermeiden oder zu beenden, und es hat Widerstand gegen Giftschaden.",
       "inferred_from_text": true
     }
   ],
@@ -63,5 +64,9 @@
     "condition",
     "condition-poisoned",
     "damage-defense"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Protection from Poison"
   ]
 }

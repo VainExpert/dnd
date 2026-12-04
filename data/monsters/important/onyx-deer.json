@@ -1,5 +1,5 @@
 {
-  "name": "Onyx Deer",
+  "name": "Onyx deer",
   "size": "Large",
   "type": {
     "type": "monstrosity",
@@ -31,7 +31,7 @@
     "Perception": 3
   },
   "languages": [
-    "understands Sylvan but can't speak"
+    "versteht Sylvan, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "4",
@@ -40,24 +40,24 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The onyx deer has advantage on Wisdom (Perception)\nchecks that rely on smell."
+      "name": "Scharfer Geruchssinn",
+      "text": "Der Onyxhirsch hat einen Vorteil bei Weisheits- (Wahrnehmungs-) Kontrollen, die auf Geruch angewiesen sind."
     },
     {
-      "name": "Onyx Bite",
-      "text": "Creatures bitten by an onyx deer must succeed on a\nConstitution saving throw or slowly begin to turn into onyx (included in\nthe attack)."
+      "name": "Onyx-Biss",
+      "text": "Kreaturen, die von einem Onyxhirsch gebissen werden, müssen auf einem konstitutionsrettenden Wurf erfolgreich sein oder langsam beginnen, sich in Onyx zu verwandeln (inklusive des Angriffs)."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The onyx deer makes four attacks: one bite, one gore,\nand two with its hooves."
+      "text": "Der Onyxhirsch macht vier Angriffe: einen Biss, einen Blutkörperchen und zwei mit seinen Hufen."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage and the creature must make a DC 14\nConstitution saving throw. On a failed save, the creature magically begins\nto turn to onyx and is restrained. It must repeat the saving throw at the end\nof its next turn. On a success, the effect ends. On a failure, the creature is\npetrified in onyx until freed by a greater restoration spell or other magic.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 8 (1W8 + 4) Stichschaden und die Kreatur müssen einen SG-14-Konstitutionsrettungswurf machen. Bei einem gescheiterten Save beginnt sich die Kreatur magisch in Onyx zu drehen und wird zurückgehalten. Sie muss den Rettungswurf am Ende ihres nächsten Turns wiederholen. Bei einem Erfolg endet der Effekt. Bei einem Misserfolg wird die Kreatur in Onyx versteinert, bis sie durch einen größeren Restaurationszauber oder eine andere Magie befreit wird.",
       "rolls": [
         {
           "kind": "save",
@@ -86,7 +86,7 @@
     {
       "name": "Gore",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (1d10 + 4) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +6, Reichweite 1,5 m, ein Ziel. Treffer: 9 (1W10 + 4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -107,9 +107,9 @@
       ]
     },
     {
-      "name": "Hooves",
+      "name": "Hufe",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +6, Reichweite 1,5 m, ein Ziel. Treffer: 7 (1W6 + 4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -130,9 +130,9 @@
       ]
     },
     {
-      "name": "Bellow (Recharge 5–6)",
+      "name": "Bellow (Aufladung 5–6)",
       "type": "special",
-      "text": "The onyx deer unleashes a rumbling bellow.\nEach creature that is within 60 feet of the onyx deer and able to hear it\nmust succeed on a DC 14 Wisdom saving throw or be frightened for 1\nminute. The frightened creature can repeat the saving throw at the end of\neach of its turns, ending the effect on itself on a success.",
+      "text": "Das Onyxhirsch löst einen Grollenbrüllen aus. Jede Kreatur, die sich innerhalb von 18 m um das Onyxhirm befindet und es hören kann, muss auf einem SG-14-Weisheitsrettungswurf erfolgreich sein oder für 1 Minute erschreckt sein. Die verängstigte Kreatur kann den Rettungswurf am Ende jeder ihrer Drehungen wiederholen, was die Wirkung auf sich selbst auf einen Erfolg beendet.",
       "rolls": [
         {
           "kind": "save",
@@ -144,9 +144,10 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 13",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
   "condition_immunities": [
-    "petrified"
-  ]
+    "Versteinert"
+  ],
+  "rules_language": "de"
 }

@@ -33,9 +33,9 @@
     "Stealth": 8
   },
   "languages": [
-    "understands Abyssal",
-    "Elvish",
-    "and Undercommon but can't speak"
+    "Versteht Abyssal",
+    "Elfisch",
+    "und Undercommon, aber kann nicht sprechen"
   ],
   "challenge": {
     "cr": "14",
@@ -44,17 +44,17 @@
   },
   "traits": [
     {
-      "name": "Faultless Tracker",
-      "text": "The retriever is given a quarry by its master. The quarry can be a specific creature or object the master is personally acquainted with, or it can be a general type of creature or object the master has seen before. The retriever knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The retriever can have only one such quarry at a time. The retriever also always knows the location of its master."
+      "name": "Fehlerloser Tracker",
+      "text": "Der Bergmann erhält von seinem Meister einen Steinbruch. Der Steinbruch kann eine bestimmte Kreatur oder ein Objekt sein, das der Meister persönlich kennt, oder es kann eine allgemeine Art von Kreatur oder Objekt sein, das er zuvor gesehen hat. Der Bergmann kennt die Richtung und Entfernung zu seinem Steinbruch, solange sich beide auf derselben Existenzebene befinden. Der Bergmann kann nur einen solchen Steinbruch gleichzeitig haben. Der Bergmann weiß auch immer den Standort seines Meisters."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The retriever's innate spellcasting ability is Wisdom (spell save DC 13). The retriever can innately cast the following spells, requiring no material components.\n\n* 3/day each: <i>plane shift </i>(only self and up to one incapacitated creature which is considered willing for the spell)<i>, web</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Fähigkeit des Retrievers, sich zu zaubern, ist Weisheit (Zauberrettungswurf SG 13), der Retriever kann von Natur aus die folgenden Zauber wirken, ohne dass es materieller Komponenten bedarf.\n\n* jeweils 3/Tag: <i>Planverschiebung </i>(nur sich selbst und bis zu einer handlungsunfähigen Kreatur, die als bereit für den Zauber angesehen wird)<i>Webmaterial</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -62,14 +62,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The retriever makes two foreleg attacks and uses its force or paralyzing beam once, if available."
+      "text": "Der Retriever macht zwei Vorderbein-Angriffe und verwendet seine Kraft oder lähmenden Strahl einmal, wenn verfügbar."
     },
     {
-      "name": "Foreleg",
+      "name": "Vorderbein",
       "type": "special",
-      "text": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 15 (2d8 + 6) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +11, Reichweite 3 m, ein Ziel. Treffer: 15 (2W8 + 6) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -90,9 +90,9 @@
       ]
     },
     {
-      "name": "Force Beam",
+      "name": "Kraftstrahl",
       "type": "special",
-      "text": "The retriever targets one creature it can see within 60 feet of it. The target must make a DC 16 Dexterity saving throw, taking 27 (5d10) force damage on a failed save, or half as much damage on a successful one.",
+      "text": "Der Retriever zielt auf eine Kreatur, die er innerhalb von 18 m sehen kann. Das Ziel muss einen SG-16-Geschicklichkeitsrettungswurf machen, der 27 (5W10) Energieschaden bei einem gescheiterten Save oder halb so viel Schaden bei einem erfolgreichen bringt.",
       "rolls": [
         {
           "kind": "save",
@@ -113,9 +113,9 @@
       ]
     },
     {
-      "name": "Paralyzing Beam (Recharge 5-6)",
+      "name": "Paralysierender Strahl (Aufladung 5-6)",
       "type": "special",
-      "text": "The retriever targets one creature it can see within 60 feet of it. The target must succeed on a DC 18 Constitution saving throw or be paralyzed for 1 minute. The paralyzed target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\nIf the paralyzed creature is Medium or smaller, the retriever can pick it up as part of the retriever's move and walk or climb with it at full speed.",
+      "text": "Der Retriever zielt auf eine Kreatur, die er innerhalb von 18 m sehen kann. Das Ziel muss auf einem SG-18-Konstitutionsrettungswurf erfolgreich sein oder für 1 Minute gelähmt sein. Das gelähmte Ziel kann den Rettungswurf am Ende jeder seiner Umdrehungen wiederholen und den Effekt auf sich selbst bei einem Erfolg beenden. Wenn das gelähmte Wesen mittelgroß oder kleiner ist, kann der Retriever es als Teil des Retrievers aufheben und mit voller Geschwindigkeit gehen oder klettern.",
       "rolls": [
         {
           "kind": "save",
@@ -128,13 +128,14 @@
   ],
   "source": "creature",
   "source_page_number": 222,
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +8, Con +10, Wis +5",
-  "senses": "blindsight 30 ft., darkvision 60 ft., passive Perception 15",
+  "senses": "Blindsicht 9 m, Dunkelsicht 18 m, Passive Wahrnehmung 15",
   "damage_immunities": [
-    "necrotic, poison, psychic; bludgeoning, piercing, and slashing from nonmagical attacks that aren't adamantine"
+    "Nekrotisch, Gift, psychisch; Knüppeln, Stich und Zerkleinern von nicht-magischen Angriffen, die nicht unnachgiebig sind"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, frightened, paralyzed, poisoned"
-  ]
+    "bezaubert, Erschöpfung, verängstigt, gelähmt, vergiftet"
+  ],
+  "rules_language": "de"
 }

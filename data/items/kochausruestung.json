@@ -1,16 +1,16 @@
 {
   "id": "kochausruestung",
   "type": "item",
-  "name": "Cook's Utensils",
+  "name": "Kochausrüstung",
   "vendors": [
-    "Black Market",
-    "Blacksmith",
-    "Dwarven Smith",
-    "Adventurer's Shop",
-    "Apothecary",
+    "Schwarzmarkt",
+    "Schmiede",
+    "Zwergen Smith",
+    "Abenteurershop",
+    "Apotheker",
     "Alchemist",
     "Tool Shop",
-    "Tavern"
+    "Taverne"
   ],
   "rules_version": "2024",
   "source": "XPHB",
@@ -44,7 +44,7 @@
   "granted_action_ids": [],
   "granted_spell_ids": [],
   "effects": [],
-  "text": "- Ability: Wisdom\n- Utilize: Improve food's flavor (DC 10), or detect spoiled or poisoned food (DC 15)\n- Craft: Rations",
+  "text": "Fähigkeit: Weisheit\n- Verwendung: Verbessern Sie den Geschmack von Lebensmitteln (SG 10) oder erkennen Sie verdorbene oder vergiftete Lebensmittel (SG 15)\nCraft: Rationen",
   "tags": [
     "adventuring-gear",
     "utility",
@@ -55,19 +55,20 @@
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/items-base.json",
   "source_page_number": 220,
   "aliases": [
-    "Kochausrüstung"
+    "Kochausrüstung",
+    "Cook's Utensils"
   ],
   "rolls": [
     {
       "kind": "check",
-      "label": "Improve food's flavor",
+      "label": "Verbessern Sie den Geschmack von Lebensmitteln",
       "ability": "wis",
       "dc": 10,
       "inferred_from_text": true
     },
     {
       "kind": "check",
-      "label": "detect spoiled or poisoned food",
+      "label": "verdorbene oder vergiftete Lebensmittel erkennen",
       "ability": "wis",
       "dc": 15,
       "inferred_from_text": true
@@ -77,5 +78,6 @@
   "inferred_equipment": true,
   "inferred_tags": [
     "adventuring-gear"
-  ]
+  ],
+  "rules_language": "de"
 }

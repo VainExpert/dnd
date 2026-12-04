@@ -148,12 +148,12 @@ test("generated publication metadata derives only from approved record identitie
 
 test("actual detail pages fetch one record, retain old links and eliminate duplicate requests", async () => {
   for (const [page, query, name, total] of [
-    ["pages/items/item.html", "id=zauberstab-des-feuerwerks", "Wand of Fireworks", 2],
-    ["pages/items/item.html", "id=grossxaxt", "Greataxe", 2],
-    ["pages/zauber/spell.html", "id=brennende-haende", "Burning Hands", 2],
-    ["pages/zauber/spell.html", `id=${encodeURIComponent("Brennende Hände")}`, "Burning Hands", 2],
-    ["pages/bestiarium/monster.html", "id=erwachsener-silberdrache", "Adult Silver Dragon", 3],
-    ["pages/bestiarium/monster.html", "id=important/adult-silver-dragon.json", "Adult Silver Dragon", 3],
+    ["pages/items/item.html", "id=zauberstab-des-feuerwerks", "Zauberstab des Feuerwerks", 2],
+    ["pages/items/item.html", "id=grossxaxt", "Großaxt", 2],
+    ["pages/zauber/spell.html", "id=brennende-haende", "Brennende Hände", 2],
+    ["pages/zauber/spell.html", `id=${encodeURIComponent("Burning Hands")}`, "Brennende Hände", 2],
+    ["pages/bestiarium/monster.html", "id=erwachsener-silberdrache", "Ausgewachsener Silberdrache", 3],
+    ["pages/bestiarium/monster.html", "id=important/adult-silver-dragon.json", "Ausgewachsener Silberdrache", 3],
     ["pages/bestiarium/npc.html", "id=amalia-scaleheart", "Amalia Scaleheart", 3]
   ]) {
     const { dom, requests, warnings } = await renderDetailPage(page, query);

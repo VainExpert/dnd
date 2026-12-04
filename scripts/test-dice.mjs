@@ -47,6 +47,9 @@ test("rule extraction distinguishes saving throws, spell attacks, and ability ch
   assert.deepEqual(extractRolls({ text: "Gain the effect of the Detect Thoughts spell (save DC 13)." }, "item"), [
     { kind: "save", spell_name: "Detect Thoughts", dc: 13 }
   ]);
+  assert.deepEqual(extractRolls({ text: "Das Ziel muss einen SG-15-Geschicklichkeitsrettungswurf bestehen." }, "creature"), [
+    { kind: "save", ability: "dex", dc: 15 }
+  ]);
   const fire = JSON.parse(fs.readFileSync(path.join(projectRoot, "data/spells/feuerpfeil.json"), "utf8"));
   assert.equal(fire.rolls.find(roll => roll.kind === "attack").bonus_source, "caster");
 });
@@ -82,18 +85,18 @@ test("creature extraction distinguishes alternative damage and effects on a succ
   const cold = creatureDamage({ text: "Each target makes a Dexterity saving throw. A target takes 9 (2d8) cold damage on a failed save or half as much on a successful one." })[0];
   assert.deepEqual([cold.timing, cold.on_success], ["failed-save", "half"]);
   const dragon = JSON.parse(fs.readFileSync(path.join(projectRoot, "data/monsters/important/adult-silver-dragon.json"), "utf8"));
-  const breath = dragon.actions.find(action => action.name.startsWith("Cold Breath"));
+  const breath = dragon.actions.find(action => action.name.startsWith("Kälteodem"));
   assert.equal(breath.rolls[0].dc, 20);
   assert.deepEqual(breath.damage[0], { type: "cold", dice: "12d8", average: 54, timing: "failed-save", on_success: "half", inferred_from_text: true });
-  const spellcasting = dragon.actions.find(action => action.name === "Spellcasting");
+  const spellcasting = dragon.actions.find(action => action.name === "Zauberwirken");
   assert.equal(spellcasting.rolls.find(roll => roll.kind === "save").dc, 19);
   assert.equal(spellcasting.rolls.find(roll => roll.kind === "attack").bonus, 11);
 });
 
 test("GM monster and legacy NPC pages show roll links while player views show summaries", async t => {
   for (const [page, id, action, roll, dc] of [
-    ["monster", "adult-silver-dragon", "Cold Breath", "12d8 cold Schaden", "SG 20"],
-    ["npc", "doppel", "Light Crossbow", "3d6 poison Schaden", "SG 14"]
+    ["monster", "adult-silver-dragon", "Kälteodem", "12W8 Kälteschaden", "SG 20"],
+    ["npc", "doppel", "Leichte Armbrust", "3W6 Giftschaden", "SG 14"]
   ]) {
     const render = async view => {
       const { dom, warnings } = await renderDetailPage(`pages/bestiarium/${page}.html`, `id=${id}&view=${view}`);

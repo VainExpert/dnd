@@ -1,24 +1,25 @@
 {
   "id": "flammen-erzeugen",
-  "name": "Produce Flame",
+  "name": "Flammen erzeugen",
   "level": 0,
-  "school": "Conjuration",
-  "casting_time": "1 Bonus Action",
-  "range": "Self",
-  "components": "V, S",
-  "duration": "10 minutes",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Bonusaktion",
+  "range": "Selbst",
+  "components": "V, G",
+  "duration": "10 Minuten",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Druid"
   ],
-  "text": "A flickering flame appears in your hand and remains there for the duration. While there, the flame emits no heat and ignites nothing, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The spell ends if you cast it again.\n\nUntil the spell ends, you can take a Magic action to hurl fire at a creature or an object within 60 feet of you. Make a ranged spell attack. On a hit, the target takes 1d8 Fire damage.\n\nCantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+  "text": "In deiner Hand erscheint für die Wirkungsdauer eine flackernde Flamme. Sie strahlt keine Wärme aus und kann nichts entzünden, spendet jedoch in einem Radius von sechs Metern helles Licht und in einem Radius von weiteren sechs Metern dämmriges Licht. Der Zauber endet vorzeitig, wenn du ihn erneut wirkst. Bis der Zauber endet, kannst du eine magische Aktion ausführen, um Feuer auf eine Kreatur oder einen Gegenstand im Abstand von bis zu 18 Metern von dir zu schleudern. Führe einen Fernkampf- Zauberangriff aus. Bei einem Treffer erleidet das Ziel 1W8 Feuerschaden.\n\nZaubertrick-Aufwertung: Der Schaden wird um jeweils 1W8 erhöht, wenn du die 5. (2W8), die 11. (3W8) und die 17. (4W8) Stufe erreichst. Flammende Wolke",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 308,
   "aliases": [
-    "Flammen erzeugen"
+    "Flammen erzeugen",
+    "Produce Flame"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "type": "fire",
       "dice": "1d8",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d8 Fire damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W8 Feuerschaden.",
       "inferred_from_text": true
     }
   ],
@@ -42,7 +43,7 @@
   "effects": [
     {
       "kind": "light",
-      "text": "While there, the flame emits no heat and ignites nothing, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
+      "text": "Während dort, die Flamme keine Wärme abgibt und nichts entzündet, und es wirft helles Licht in einem 6-m-Radius und Dim Light für weitere 6 m.",
       "inferred_from_text": true
     }
   ],
@@ -64,7 +65,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W8, wenn Sie die Stufen 5 (2W8), 11 (3W8) und 17 (4W8) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -87,5 +88,9 @@
     "damage-fire",
     "light",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Produce Flame"
   ]
 }

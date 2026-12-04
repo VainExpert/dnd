@@ -1,12 +1,12 @@
 {
   "id": "bannstoss",
-  "name": "Wardaway",
+  "name": "Bannstoß",
   "level": 1,
-  "school": "Abjuration",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a miniature clay hand)",
-  "duration": "Instantaneous",
+  "school": "Bannmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein Miniatur-Tonhand)",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Paladin",
     "Wizard"
   ],
-  "text": "You hurl a disorienting magical force toward one creature within range. The target makes a Constitution saving throw; Constructs and Undead automatically succeed on this save.\n\nOn a failed save, the target takes 2d4 Force damage, its Speed is halved until the start of your next turn, and on its next turn, it can take only an action or a Bonus Action (but not both). On a successful save, the target takes half as much damage only.\n\nUsing a Higher-Level Spell Slot. The damage increases by 2d4 for every spell slot level above 1.",
+  "text": "Du schleuderst eine desorientierende magische Kraft auf ein Lebewesen in Reichweite. Das Ziel macht einen konstitutionellen Rettungswurf; Konstrukte und Undead sind automatisch erfolgreich bei diesem Save.\n\nBei einem fehlgeschlagenen Save nimmt das Ziel 2W4 Energieschaden, seine Geschwindigkeit wird bis zum Start des nächsten Zuges halbiert und bei dem nächsten Turn kann es nur eine Aktion oder eine Bonusaktion (aber nicht beides) nehmen.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 2W4 für jeden Zauberplatz über 1.",
   "source": "FRHoF",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-frhof.json",
   "source_page_number": 147,
   "aliases": [
-    "Bannstoß"
+    "Bannstoß",
+    "Wardaway"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "type": "force",
       "dice": "2d4",
       "timing": "failed-save",
-      "text": "On a failed save, the target takes 2d4 Force damage, its Speed is halved until the start of your next turn, and on its next turn, it can take only an action or a Bonus Action (but not both).",
+      "text": "Bei einem fehlgeschlagenen Save nimmt das Ziel 2W4 Energieschaden, seine Geschwindigkeit wird bis zum Start der nächsten Runde halbiert und bei der nächsten Runde kann es nur eine Aktion oder eine Bonusaktion (aber nicht beides) ausführen.",
       "inferred_from_text": true
     }
   ],
@@ -45,7 +46,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 2d4 for every spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 2W4 für jeden Zauberplatz über 1.",
       "inferred_from_text": true
     }
   ],
@@ -66,5 +67,9 @@
     "damage",
     "damage-force",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Wardaway"
   ]
 }

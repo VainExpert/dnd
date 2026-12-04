@@ -4,12 +4,12 @@
       "name": "Sam “Nightshade”",
       "player_name": "Marco",
       "class": {
-        "name": "Rogue",
+        "name": "Schurke",
         "level": 3,
-        "subclass": "Thief"
+        "subclass": "Dieb"
       },
-      "race": "Human",
-      "background": "Criminal",
+      "race": "Mensch",
+      "background": "Straftäter",
       "alignment": "Chaotic Neutral",
       "deity": null,
       "gender": "Male",
@@ -119,8 +119,8 @@
             "*-effect"
           ],
           "notes": [
-            "Tuned Magic Item (see Features/Talents).",
-            "*-effect: apply bonus action poison; on the next hit within 1 minute: DC 15 KON-RW, in case of failure 2d10 Poison damage and 1 minute poisoned (RW repeats not mentioned in the sheet)."
+            "Eingestimmtes magisches Item (siehe Merkmale/Talente).",
+            "*-Effekt: Bonusaktion Gift auftragen; beim nächsten Treffer innerhalb 1 Minute: SG 15 KON-RW, bei Misslingen 2W10 Giftschaden und 1 Minute vergiftet (RW-Wiederholungen nicht im Sheet genannt)."
           ],
           "item_ref": {
             "id": "giftdolch",
@@ -145,7 +145,7 @@
           }
         },
         {
-          "name": "Shortsword",
+          "name": "Kurzschwert",
           "attack_bonus": 4,
           "damage": "1d6+2 Strike",
           "properties": [
@@ -159,7 +159,7 @@
           }
         },
         {
-          "name": "Shortbow",
+          "name": "Kurzbogen",
           "attack_bonus": 5,
           "damage": "1d6+2 Strike",
           "properties": [
@@ -200,10 +200,10 @@
         "bonus_actions": [
           "Raffinierte Aktion (Flucht / Sprint / Verstecken) (1/Zug)",
           "Flinke Finger (1/Zug)",
-          "Quiet hands"
+          "Ruhige Hände"
         ],
         "reactions": [
-          "Attack of opportunity",
+          "Gelegenheitsangriff",
           "Initiativentausch (Alarmiert)"
         ],
         "special": [
@@ -230,11 +230,11 @@
         "Forgery Kit"
       ],
       "languages": [
-        "Common",
-        "Dwarvish",
-        "Gnomish",
+        "Gemeinsprache",
+        "Zwergisch",
+        "Gnomisch",
         "Orcic",
-        "Theft talks"
+        "Diebstahlgespräche"
       ]
     },
     "spellcasting": null,
@@ -242,21 +242,22 @@
       "class": [
         {
           "name": "Diebessprech",
-          "description": "You know the thieves talk."
+          "description": "Du kennst Diebessprech."
         },
         {
           "name": "Expertise",
-          "description": "You are an expert in 2 skills, and your practice bonus will be doubled for those skills.",
+          "description": "Du bist Experte in 2 Fertigkeiten. Dein Übungsbonus wird für diese Fertigkeiten verdoppelt.",
           "expertise_skills": [
-            "Sleight of Hand",
+            "Fingerfertigkeit",
             "Stealth"
           ]
         },
         {
-          "name": "Devious attack",
+          "name": "Hinterhältiger Angriff",
           "uses": "1/Zug",
           "extra_damage": "2d6",
-          "description": "If you have an advantage in an attack with a finesse or range weapon, you can hit 2d6 You can't take advantage if an ally is 1.5 meters away from your target and you aren't incapable of fighting."
+          "description": "Wenn du bei einem Angriff mit einer Finesse- oder Reichweite-Waffe Vorteil hast, kannst du bei einem Treffer 2W6 Extraschaden des Waffentyps machen. Vorteil ist nicht nötig, wenn ein Verbündeter in 1,5 m um dein Ziel steht und nicht kampfunfähig ist. Du darfst keinen Nachteil auf den Angriff haben.",
+          "resource_key": "Devious attack"
         },
         {
           "name": "Raffinierte Aktion",
@@ -269,92 +270,93 @@
           ]
         },
         {
-          "name": "Weapons masters",
-          "description": "See the talents."
+          "name": "Waffenführer",
+          "description": "Sehen Sie die Talente."
         }
       ],
       "subclass": [
         {
-          "name": "Quiet hands",
+          "name": "Ruhige Hände",
           "activation": "Bonus action",
-          "effect": "As a bonus action, you can take advantage of your next attack throw if you haven’t moved or are about to move.",
+          "effect": "Als Bonusaktion kannst du dir Vorteil auf deinen nächsten Angriffswurf geben, wenn du dich nicht bewegt hast oder bewegen wirst.",
           "always_prepared_spells": []
         },
         {
-          "name": "Flinke Finger",
+          "name": "Flinkfinger",
           "uses": "1/Zug",
           "activation": "Bonus action",
           "options": [
-            "Dexterity throw with thief tool (cracking lock / defuse trap) or pickpocketing",
-            "Using the Magic Action to Make a Magic Item",
-            "Using an object with the use action"
+            "Fingerfertigkeit-Wurf mit Diebeswerkzeug (Schloss knacken / Falle entschärfen) oder Taschendiebstahl",
+            "Mit der Magie-Aktion ein magisches Item nutzen",
+            "Mit der Verwenden-Aktion einen Gegenstand nutzen"
           ],
-          "always_prepared_spells": []
+          "always_prepared_spells": [],
+          "resource_key": "Flinke Finger"
         },
         {
-          "name": "Work on the second floor",
+          "name": "Arbeit im Zweiten Stockwerk",
           "effects": [
-            "You get a climbing speed.",
-            "You can determine your jump distance by your DEX value instead of your STR value."
+            "Du bekommst eine Klettergeschwindigkeit.",
+            "Du kannst deine Sprungdistanz über deinen DEX-Wert bestimmen, anstelle deines STR-Wertes."
           ],
           "always_prepared_spells": []
         }
       ],
       "racial": [
         {
-          "name": "Einfallsreich",
-          "description": "After each long rest, you get 1 Heroic Inspiration."
+          "name": "Einfallreich",
+          "description": "Nach jeder Langen Rast bekommst du 1 Heroische Inspiration."
         }
       ],
       "background": [
         {
           "name": "Krimineller Kontakt",
-          "description": "You have a trustworthy and reliable contact with criminal networks, you can always exchange messages with them and (he) knows all the characters of the underground with whom you can communicate."
+          "description": "Du hast einen vertrauenswürdigen und zuverlässlichen Kontakt zu Kriminellen-Netzwerken. Du kannst mit diesem immer Nachrichten austauschen und (er)kennst alle Gestalten des Untergrunds, mit denen du kommunizieren kannst."
         }
       ],
       "talents": [
         {
           "name": "Wilder Angreifer",
-          "effect": "Once per turn, if you hit your target with a weapon, you can throw the damage die 2x and use the roll of your choice against the target."
+          "effect": "Einmal pro Zug, wenn du dein Ziel mit einer Waffe triffst, kannst du den Schadenswürfel 2x werfen und den Wurf deiner Wahl gegen das Ziel verwenden."
         },
         {
-          "name": "Alert",
+          "name": "Alarm",
           "subfeatures": [
             {
-              "name": "Initiativentausch",
-              "activation": "Reaction (directly after the initiative roll)",
-              "effect": "You can exchange your initiative with a willing ally as long as neither of you is incapable of fighting."
+              "name": "Initiativen tauschen",
+              "activation": "Reaktion (direkt nach dem Initiativenwurf)",
+              "effect": "Du kannst deine Initiative mit einem willigen Verbündeten tauschen, solange keiner von euch beiden kampfunfähig ist."
             }
           ]
         },
         {
-          "name": "Weapons masters",
-          "description": "You have mastered 2 types of weapons of your choice, and you can trade one of the masteries on each long rest.",
+          "name": "Waffenführer",
+          "description": "Du hast 2 Arten von Waffen deiner Wahl gemeistert. Du kannst eine der Meisterungen bei jeder Langen Rast tauschen.",
           "masteries": [
             {
               "name": "Kerben",
               "weapon": "Dagger",
               "cost": "1 Aktion",
-              "effect": "Once per turn, you can make the Extra Attack of the Light Property as part of the main attack action instead of as a bonus action."
+              "effect": "Einmal pro Zug kannst du den Extra-Angriff der Leicht-Eigenschaft als Teil der Hauptangriffs-Aktion machen, statt als Bonusaktion."
             },
             {
               "name": "Peinigen",
               "weapon": "Shortbow",
               "cost": "1 Aktion",
-              "effect": "If you hit a creature and cause damage, you have an advantage on your next attack throw against the creature before the end of your next turn."
+              "effect": "Wenn du eine Kreatur triffst und Schaden verursachst, hast du Vorteil bei deinem nächsten Angriffswurf gegen die Kreatur vor dem Ende deines nächsten Zuges."
             }
           ]
         }
       ],
       "attuned_magic_items_text": [
         {
-          "name": "Dagger of Venom",
+          "name": "Dolch von Venom",
           "type": "Magic object (constrained)",
           "activation": "Bonus action",
-          "duration": "1 minute or until the next hit",
+          "duration": "1 Minute oder bis zum nächsten Treffer",
           "effects": [
-            "You can put the dagger on black poison.",
-            "Next hit against a creature: DC 15 KON rescue throw; failure 2d10 Poison damage and poisoned for 1 minute."
+            "Du kannst den Dolch mit schwarzem Gift überziehen.",
+            "Beim nächsten Treffer gegen eine Kreatur: SG 15 KON-Rettungswurf; bei Fehlschlag 2W10 Giftschaden und 1 Minute vergiftet."
           ],
           "item_ref": {
             "id": "giftdolch",
@@ -377,7 +379,7 @@
       },
       "items": [
         {
-          "name": "Leather armour (lightweight, RK = 11 + DEX modifier)",
+          "name": "Lederrüstung (Leicht, RK = 11 + DEX-Modifikator)",
           "quantity": 1,
           "weight": 4.5,
           "item_ref": {
@@ -386,7 +388,7 @@
           }
         },
         {
-          "name": "Dagger of Venom",
+          "name": "Dolch von Venom",
           "quantity": 1,
           "weight": 0.5,
           "item_ref": {
@@ -395,7 +397,7 @@
           }
         },
         {
-          "name": "Dagger",
+          "name": "Dolch",
           "quantity": 2,
           "weight": 1,
           "item_ref": {
@@ -404,7 +406,7 @@
           }
         },
         {
-          "name": "Shortsword",
+          "name": "Kurzschwert",
           "quantity": 1,
           "weight": 1,
           "item_ref": {
@@ -413,7 +415,7 @@
           }
         },
         {
-          "name": "Shortbow",
+          "name": "Kurzbogen",
           "quantity": 1,
           "weight": 1,
           "item_ref": {
@@ -422,7 +424,7 @@
           }
         },
         {
-          "name": "Quiver",
+          "name": "Köcher",
           "quantity": 1,
           "weight": 0.5,
           "item_ref": {
@@ -431,12 +433,12 @@
           }
         },
         {
-          "name": "Pfeile",
+          "name": "Pfeil",
           "quantity": 10,
           "weight": 0.5,
           "item_ref": {
             "id": "pfeile",
-            "name": "Pfeile"
+            "name": "Pfeil"
           }
         },
         {
@@ -445,7 +447,7 @@
           "weight": 2
         },
         {
-          "name": "Thieves' Tools",
+          "name": "Diebe Werkzeuge",
           "quantity": 1,
           "weight": 0.5,
           "item_ref": {
@@ -454,7 +456,7 @@
           }
         },
         {
-          "name": "Forgery Kit",
+          "name": "Fälscherausrüstung",
           "quantity": 1,
           "weight": 2.5,
           "item_ref": {
@@ -468,7 +470,7 @@
           "weight": 2.5,
           "contents_listed": [
             {
-              "name": "Oil",
+              "name": "Öl",
               "quantity": 7,
               "weight": 3.5,
               "item_ref": {
@@ -496,7 +498,7 @@
               }
             },
             {
-              "name": "Tinderbox",
+              "name": "Zunderkästchen",
               "quantity": 1,
               "weight": 0.5,
               "item_ref": {
@@ -524,7 +526,7 @@
               "weight": 2.5
             },
             {
-              "name": "Bedroll",
+              "name": "Bettwäsche",
               "quantity": 1,
               "weight": 3.5,
               "item_ref": {
@@ -542,23 +544,23 @@
     },
     "personality": {
       "traits": [
-        "You speak in a whisper when you are nervous."
+        "Du sprichst im Flüsterton, wenn du nervös bist."
       ],
       "ideals": [
-        "Justice. No one should be able to mistreat others and get away with it."
+        "Gerechtigkeit. Niemand sollte andere misshandeln können und damit davon kommen."
       ],
       "motivation": [
-        "You don’t want a child to be as hard as you were then."
+        "Du willst, dass es kein Kind so schwer hat, wie du damals."
       ],
       "flaws": [
-        "You don’t like to go into a fight where you don’t think you can win it."
+        "Du gehst ungern einen Kampf ein, bei dem du nicht denkst, dass du ihn gewinnen kannst."
       ]
     },
     "backstory": {
-      "summary": "You grew up on the streets of the capital, and often you didn't have enough food, you didn't know your family name, you gave yourself the last name \"Nightshade,\" and at some point you started stealing food and other goods from the docks and warehouses -- just to get yourself through it, and then you increasingly supported other children in the city, and most of what you loot today you donate.",
+      "summary": "Du bist auf den Straßen der Hauptstadt aufgewachsen und hattest oft nicht genug Essen. Deinen Familiennamen kennst du nicht; den Nachnamen „Nightshade“ hast du dir selbst gegeben. Irgendwann hast du angefangen, Essen und andere Waren von den Docks und aus Lagerhallen zu stehlen – erst nur, um dich selbst durchzubringen. Dann hast du zunehmend andere Kinder der Stadt unterstützt. Das meiste, was du heute erbeutest, spendest du.",
       "allies": [
-        "You've known Brutus since you were a teenager, and you helped him get smuggled goods and stolen goods into the city and drive them out.",
-        "You met Tybald at a donation gala, and he was unsympathetic to you at first, but now he seems nice to you."
+        "Brutus kennst du schon seit ihr Teenager seid. Du hast ihm geholfen Schmuggelware und Diebesgut in die Stadt zu schleusen und zu vertreiben.",
+        "Tybald hast du auf einer Spendengala kennengelernt. Seine Art war dir erst unsympathisch; mittlerweile kommt er dir aber ganz nett vor. Du hast gemerkt, dass er aufrichtig Leuten helfen möchte."
       ]
     }
   },

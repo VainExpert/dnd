@@ -1,24 +1,25 @@
 {
   "id": "schwaechender-stich",
-  "name": "Sapping Sting",
+  "name": "Schwächender Stich",
   "level": 0,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Wizard"
   ],
-  "text": "You sap the vitality of one creature you can see in range. The target must succeed on a Constitution saving throw or take 1d4 necrotic damage and fall prone.\n\nThis spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).",
+  "text": "Man saugt die Vitalität einer Kreatur aus, die man in Reichweite sehen kann. Das Ziel muss mit einem Verfassungsschutzwurf gelingen oder 1W4 nekrotischen Schaden nehmen und anfällig werden.\n\nDer Schaden dieses Zaubers erhöht sich um 1W4, wenn du die 5. Stufe (2W4), die 11. Stufe (3W4) und die 17. Stufe (4W4) berücksichtigst.",
   "source": "EGW",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-egw.json",
   "source_page_number": 189,
   "aliases": [
-    "Schwächender Stich"
+    "Schwächender Stich",
+    "Sapping Sting"
   ],
   "rolls": [
     {
@@ -33,7 +34,7 @@
       "type": "necrotic",
       "dice": "1d4",
       "timing": "failed-save",
-      "text": "The target must succeed on a Constitution saving throw or take 1d4 necrotic damage and fall prone.",
+      "text": "Das Ziel muss mit einem Verfassungsrettungswurf gelingen oder 1W4 nekrotischen Schaden nehmen und anfällig werden.",
       "inferred_from_text": true
     }
   ],
@@ -57,7 +58,7 @@
         }
       ],
       "target": "damage",
-      "text": "This spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).",
+      "text": "Der Schaden dieses Zaubers erhöht sich um 1W4, wenn du die 5. Stufe (2W4), die 11. Stufe (3W4) und die 17. Stufe (4W4) berücksichtigst.",
       "inferred_from_text": true
     }
   ],
@@ -78,5 +79,9 @@
     "damage",
     "damage-necrotic",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Sapping Sting"
   ]
 }

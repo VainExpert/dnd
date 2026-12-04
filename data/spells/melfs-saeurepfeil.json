@@ -1,24 +1,25 @@
 {
   "id": "melfs-saeurepfeil",
-  "name": "Melf's Acid Arrow",
+  "name": "Melfs Säurepfeil",
   "level": 2,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "90 feet",
-  "components": "V, S, M (powdered rhubarb leaf)",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "27 m",
+  "components": "V, G, M (powdered rhubarb leaf)",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Wizard"
   ],
-  "text": "A shimmering green arrow streaks toward a target within range and bursts in a spray of acid. Make a ranged spell attack against the target. On a hit, the target takes 4d4 Acid damage and 2d4 Acid damage at the end of its next turn. On a miss, the arrow splashes the target with acid for half as much of the initial damage only.\n\nUsing a Higher-Level Spell Slot. The damage (both initial and later) increases by 4d4;2d4 for each spell slot level above 2.",
+  "text": "Ein schimmernder grüner Pfeil streicht auf ein Ziel in Reichweite zu und platzt in einem Säurestrahl. Führen Sie einen Fernzauberangriff gegen das Ziel aus. Bei einem Treffer nimmt das Ziel 4W4 Säureschaden und 2W4 Säureschaten am Ende seiner nächsten Runde. Bei einem Fehlschlag spritzt der Pfeil das Ziel nur für die Hälfte des anfänglichen Schadens mit Säure.\n\nDer Schaden (sowohl anfänglich als auch später) erhöht sich für jeden Zauberplatz über 2 um 4W4;2W4.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 297,
   "aliases": [
-    "Melfs Säurepfeil"
+    "Melfs Säurepfeil",
+    "Melf's Acid Arrow"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "type": "acid",
       "dice": "4d4",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 4d4 Acid damage and 2d4 Acid damage at the end of its next turn.",
+      "text": "Bei einem Treffer nimmt das Ziel 4W4 Säureschaden und 2W4 Säureschader am Ende seiner nächsten Runde.",
       "inferred_from_text": true
     }
   ],
@@ -43,7 +44,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. The damage (both initial and later) increases by 4d4;2d4 for each spell slot level above 2.",
+      "text": "Der Schaden (sowohl anfänglich als auch später) erhöht sich für jeden Zauberplatz über 2 um 4W4;2W4.",
       "inferred_from_text": true
     }
   ],
@@ -64,5 +65,9 @@
     "damage",
     "damage-acid",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Melf's Acid Arrow"
   ]
 }

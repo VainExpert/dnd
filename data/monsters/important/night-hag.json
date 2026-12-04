@@ -1,5 +1,5 @@
 {
-  "name": "Night Hag",
+  "name": "Nachtvettel",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -42,12 +42,12 @@
     "Stealth": 5
   },
   "languages": [
-    "Abyssal",
-    "Common",
-    "Infernal",
-    "Primordial"
+    "Abyssisch",
+    "Gemeinsprache",
+    "Infernalisch",
+    "Urtümlich"
   ],
-  "senses": "Darkvision 120 ft.; Passive Perception 15",
+  "senses": "Dunkelsicht 36 m; Passive Wahrnehmung 15",
   "challenge": {
     "cr": "5",
     "xp": 1800,
@@ -55,21 +55,21 @@
   },
   "traits": [
     {
-      "name": "Magic Resistance",
-      "text": "The hag has Advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Die Hag hat Vorteil beim Sparen von Würfen gegen Zauber und andere magische Effekte."
     },
     {
-      "name": "Soul Bag",
-      "text": "The hag has a soul bag. While holding or carrying the bag, the hag can use its Nightmare Haunting action.\n\nThe bag has AC 15, HP 20, and Resistance to all damage. The bag turns to dust if reduced to 0 Hit Points. If the bag is destroyed, any souls the bag is holding are released. The hag can create a new bag after 7 days."
+      "name": "Seelentasche",
+      "text": "Während sie die Tasche halten oder tragen, kann die Hag ihre Albtraum-Geister-Aktion nutzen.\n\nDie Tasche hat AC 15, HP 20 und Widerstand gegen alle Schäden. Die Tasche wird zu Staub, wenn sie auf 0 Trefferpunkte reduziert wird. Wenn die Tasche zerstört wird, werden alle Seelen, die die Tasche hält, freigegeben. Der Schleier kann nach 7 Tagen eine neue Tasche erzeugen."
     },
     {
       "name": "Coven Magic",
-      "text": "While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save DC 14): Augury, Find Familiar, Identify, Locate Object, Scrying, or Unseen Servant. The hag must finish a Long Rest before using this trait to cast that spell again.",
+      "text": "Während innerhalb von 9 m von mindestens zwei hag Verbündeten, kann die hag einen der folgenden Zauber wirken, keine Materialkomponenten erfordern, mit dem Zauberspruch normale Casting-Zeit, und Intelligenz als Zauberei Fähigkeit verwenden (Zauberrettungswurf SG 14): Augury, Vertrauten finden, Identifizieren, Objekt lokalisieren, Scrying oder Unsichtbar Diener.",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -77,12 +77,12 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The hag makes two Claw attacks."
+      "name": "Mehrfachangriff",
+      "text": "Die Hag macht zwei Claw-Angriffe."
     },
     {
-      "name": "Claw",
-      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage.",
+      "name": "Klaue",
+      "text": "Nahkampfangriffswurf: +7, Reichweite 1,5 m. Treffer: 13 (2W8 + 4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -103,39 +103,40 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The hag casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 14):\n\nAt Will: Detect Magic, Etherealness, Magic Missile (level 4 version)\n\n2/Day Each: Phantasmal Killer, Plane Shift (self only)",
+      "name": "Zauberwirken",
+      "text": "Die Hag wirft einen der folgenden Zauber, erfordert keine Materialkomponenten und verwendet Intelligenz als Zauberei Fähigkeit (Zauberrettungswurf SG 14):\n\nBeliebig: Magie entdecken, Etherealness, Magisches Geschoss (Version Level 4)\n\n2 pro Tag Jeder: Phantasmal Killer, Plane Shift (nur selbst)",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Nightmare Haunting (1/Day; Requires Soul Bag)",
-      "text": "While on the Ethereal Plane, the hag casts Dream, using the same spellcasting ability as Spellcasting. Only the hag can serve as the spell's messenger, and the target must be a creature the hag can see on the Material Plane. The spell fails and is wasted if the target is under the effect of the Protection from Evil and Good spell or within a Magic Circle spell.\n\nIf the target takes damage from the Dream spell, the target's Hit Point maximum decreases by an amount equal to that damage. If the spell kills the target, its soul is trapped in the hag's soul bag, and the target can't be raised from the dead until its soul is released."
+      "name": "Nightmare Haunting (1 Pro Tag; Erfordert Soul Bag)",
+      "text": "Während auf der Ätherebene, wirft die Hag Dream, mit der gleichen Zauberei Fähigkeit wie Spellcasting. Nur die Hag kann als Zauberbote dienen, und das Ziel muss eine Kreatur sein, die die Hag auf der materiellen Ebene sehen kann. Der Zauber versagt und wird verschwendet, wenn das Ziel unter der Wirkung des Schutzes vor Bösem und Gutem Zauber oder innerhalb eines Zauberkreises ist.\n\nWenn das Ziel Schaden durch den Traumzauber nimmt, verringert sich das Ziel-Hitpoint-Maximum um einen Betrag, der dem Schaden entspricht. Wenn der Zauber das Ziel tötet, ist seine Seele in der Seelentasche des Hengstes gefangen und das Ziel kann nicht von den Toten auferweckt werden, bis seine Seele freigegeben wird."
     }
   ],
   "damage_resistances": [
-    "cold",
-    "fire"
+    "Kälte",
+    "Feuer"
   ],
   "condition_immunities": [
-    "charmed"
+    "Bezaubert"
   ],
   "bonus_actions": [
     {
-      "name": "Shape-Shift",
-      "text": "The hag shape-shifts into a Small or Medium Humanoid, or it returns to its true form. Other than its size, its game statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed."
+      "name": "Formumkehr",
+      "text": "Die hag Form-Verschiebung in ein kleines oder mittleres Humanoid, oder es kehrt zu seiner wahren Form. Abgesehen von seiner Größe, seine Spielstatistiken sind die gleichen in jeder Form."
     }
   ],
   "habitat": [
-    "Planar, Lower"
+    "Planar, tiefer"
   ],
   "treasure": [
-    "Arcana"
-  ]
+    "Arkane Kunde"
+  ],
+  "rules_language": "de"
 }

@@ -1,12 +1,12 @@
 {
   "id": "magie-entdecken",
-  "name": "Detect Magic",
+  "name": "Magie entdecken",
   "level": 1,
-  "school": "Divination",
-  "casting_time": "1 Action",
-  "range": "Self (30-foot-radius Sphere)",
-  "components": "V, S",
-  "duration": "Concentration, up to 10 minutes",
+  "school": "Erkenntnismagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Kugel von 9 m)",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 10 Minuten",
   "concentration": true,
   "ritual": true,
   "classes": [
@@ -20,20 +20,21 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "For the duration, you sense the presence of magical effects within 30 feet of yourself. If you sense such effects, you can take the Magic action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's 7.\n\nThe spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.",
+  "text": "Während der Dauer spürt man die Präsenz magischer Effekte innerhalb von 9 m um sich herum. Wenn man solche Effekte spürt, kann man die magische Aktion ausführen, um eine schwache Aura um jede sichtbare Kreatur oder jedes Objekt in dem Bereich zu sehen, der die Magie trägt, und wenn ein Effekt durch einen Zauber erzeugt wurde, lernt man, dass der Zauber 7 ist.\n\nDer Zauber wird durch 0,3 m Stein, Schmutz oder Holz blockiert; 1 Zoll Metall; oder eine dünne Bleifolie.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 262,
   "aliases": [
-    "Magie entdecken"
+    "Magie entdecken",
+    "Detect Magic"
   ],
   "damage": [],
   "healing": [],
   "effects": [
     {
       "kind": "detection",
-      "text": "For the duration, you sense the presence of magical effects within 30 feet of yourself.",
+      "text": "Für die Dauer spürst du das Vorhandensein von magischen Effekten innerhalb von 9 m von dir selbst.",
       "inferred_from_text": true
     }
   ],
@@ -51,5 +52,9 @@
     "concentration",
     "ritual",
     "detection"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Detect Magic"
   ]
 }

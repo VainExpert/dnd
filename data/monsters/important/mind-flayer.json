@@ -1,5 +1,5 @@
 {
-  "name": "Mind Flayer",
+  "name": "Mind-Flayer",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -43,10 +43,10 @@
     "Stealth": 4
   },
   "languages": [
-    "Deep Speech",
-    "Undercommon; telepathy 120 ft."
+    "Tiefensprache",
+    "Undercommon; telepathy 36 m."
   ],
-  "senses": "Darkvision 120 ft.; Passive Perception 16",
+  "senses": "Dunkelsicht 36 m; Passive Wahrnehmung 16",
   "challenge": {
     "cr": "7",
     "xp": 2900,
@@ -54,14 +54,14 @@
   },
   "traits": [
     {
-      "name": "Magic Resistance",
-      "text": "The mind flayer has Advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Mind Flayer hat den Vorteil, Würfe gegen Zauber und andere magische Effekte zu retten."
     }
   ],
   "actions": [
     {
-      "name": "Tentacles",
-      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 22 (4d8 + 4) Psychic damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 14) from all the mind flayer's tentacles, and the target has the Stunned condition until the grapple ends.",
+      "name": "Tentakel",
+      "text": "Nahkampfangriffswurf: +7, Reichweite 1,5 m. Treffer: 22 (4W8 + 4) psychischer Schaden. Wenn das Ziel ein mittleres oder kleineres Geschöpf ist, hat es den Zustand Gepackt (Flucht SG 14) aus allen Tentakeln des Geistfälschers, und das Ziel hat den Zustand Betäubt, bis der Greifer endet.",
       "rolls": [
         {
           "kind": "attack",
@@ -72,7 +72,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -88,8 +88,8 @@
       ]
     },
     {
-      "name": "Extract Brain",
-      "text": "Constitution Saving Throw: DC 15, one creature that is Grappled by the mind flayer's Tentacles. Failure: 55 (10d10) Piercing damage. Success: Half damage. Failure or Success: If this damage reduces the target to 0 Hit Points, the mind flayer kills it and devours its brain.",
+      "name": "Extrahieren Gehirn",
+      "text": "Konstitutionsrettungswurf: SG 15, eine Kreatur, die von den Tentakeln des Mindflayers erfasst wird. Misserfolg: 55 (10W10) Stichschaden. Erfolg: Halbschaden. Erfolg oder Misserfolg: Wenn dieser Schaden das Ziel auf 0 Trefferpunkte reduziert, tötet der Mindflayer es und verschlingt sein Gehirn.",
       "rolls": [
         {
           "kind": "save",
@@ -110,8 +110,8 @@
       ]
     },
     {
-      "name": "Mind Blast (Recharge 5–6)",
-      "text": "Intelligence Saving Throw: DC 15, each creature in a 60-foot Cone. Failure: 31 (6d8 + 4) Psychic damage, and the target has the Stunned condition until the end of the mind flayer's next turn. Success: Half damage only.",
+      "name": "Mind Blast (Aufladung 5–6)",
+      "text": "Intelligenzrettungswurf: SG 15, jede Kreatur in einem Kegel von 18 m. Misserfolg: 31 (6W8 + 4) psychischer Schaden, und das Ziel hat den Zustand Betäubt bis zum Ende des nächsten Zuges des Mind-Flayers. Erfolg: nur halber Schaden.",
       "rolls": [
         {
           "kind": "save",
@@ -132,19 +132,19 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The mind flayer casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 15):\n\nAt Will: Detect Thoughts\n\n1/Day Each: Dominate Monster, Plane Shift (self only)",
+      "name": "Zauberwirken",
+      "text": "Der Mind Flayer wirft einen der folgenden Zauber, erfordert keine Zauberkomponenten und verwendet Intelligenz als Zaubereifähigkeit (Zauberrettungswurf SG 15):\n\nBeliebig: Gedanken entdecken\n\n1 Pro Tag Jeder: Dominate Monster, Plane Shift (nur selbst)",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     }
   ],
-  "speed_note": "Fly 15 ft. (hover)",
+  "speed_note": "Fly 4,5 m (Hover)",
   "saving_throws": {
     "dex": 4,
     "int": 7,
@@ -152,15 +152,16 @@
     "cha": 6
   },
   "damage_resistances": [
-    "psychic"
+    "Psychisch"
   ],
   "gear": [
-    "Breastplate"
+    "Brustplatte"
   ],
   "habitat": [
-    "Underdark"
+    "Unterreich"
   ],
   "treasure": [
-    "Arcana"
-  ]
+    "Arkane Kunde"
+  ],
+  "rules_language": "de"
 }

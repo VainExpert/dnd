@@ -1,5 +1,5 @@
 {
-  "name": "Ghost Knight",
+  "name": "Geisterritter",
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -34,7 +34,7 @@
     "Stealth": 5
   },
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "6",
@@ -43,8 +43,8 @@
   },
   "traits": [
     {
-      "name": "Charge",
-      "text": "If the ghost knight is mounted and moves at least 30 feet in a straight line toward a target and hits it with a melee attack on the same turn, the target takes an extra 7 (2d6) damage.",
+      "name": "Gebühr",
+      "text": "Wenn der Geisterritter montiert ist und sich mindestens 9 m in einer geraden Linie auf ein Ziel zubewegt und es mit einem Nahkampfangriff in derselben Runde trifft, nimmt das Ziel einen zusätzlichen Schaden von 7 (2W6).",
       "damage": [
         {
           "type": "varies",
@@ -55,28 +55,28 @@
       ]
     },
     {
-      "name": "Mounted Warrior",
-      "text": "When mounted, the ghost knight has advantage on attacks against unmounted creatures smaller than its mount. If the ghost knight's mount is subjected to an effect that allows it to take half damage with a successful Dexterity saving throw, the mount instead takes no damage if it succeeds on the saving throw and half damage if it fails."
+      "name": "Bestiegener Krieger",
+      "text": "Wenn das Reittier des Geisterritters einem Effekt ausgesetzt ist, der es ihm ermöglicht, mit einem erfolgreichen Geschicklichkeits-Ritterwurf halben Schaden zu nehmen, nimmt das Reittier stattdessen keinen Schaden, wenn es beim Rettungswurf gelingt und halben Schaden, wenn es ausfällt."
     },
     {
-      "name": "Turning Defiance",
-      "text": "The ghost knight and all darakhul or ghouls within 30 feet of it have advantage on saving throws against effects that turn undead."
+      "name": "Turning Defiance (Drehwiderstand)",
+      "text": "Der Geisterritter und alle Darakhul oder Ghouls innerhalb von 9 m davon haben den Vorteil, Würfe gegen Effekte zu retten, die Untote werden."
     },
     {
-      "name": "Undead Nature",
-      "text": "A ghost knight doesn't require air, food, drink, or sleep"
+      "name": "Untote Natur",
+      "text": "Ein Geisterritter braucht keine Luft, Nahrung, Trinken oder Schlaf"
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The ghost knight makes three melee attacks."
+      "text": "Der Geisterritter macht drei Nahkampfangriffe."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +6, Reichweite 1,5 m, ein Ziel. Treffer: 10 (2W6 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -97,9 +97,9 @@
       ]
     },
     {
-      "name": "Claws",
+      "name": "Klauen",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) slashing damage. If the target is a creature other than an elf or undead, it must succeed on a DC 13 Constitution saving throw or be paralyzed for 1 minute. A paralyzed target repeats the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 8 (2W4 + 3) Hiebschaden. Ist das Ziel eine andere Kreatur als ein Elf oder Untoter, muss es auf einem SG-13-Konstitutionsrettungswurf erfolgreich sein oder für 1 Minute gelähmt sein. Ein gelähmtes Ziel wiederholt den Rettungswurf am Ende jeder seiner Umdrehungen und beendet die Wirkung auf sich selbst auf einen Erfolg.",
       "rolls": [
         {
           "kind": "save",
@@ -126,9 +126,9 @@
       ]
     },
     {
-      "name": "Battleaxe",
+      "name": "Streitaxt",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage or 8 (1d10 + 3) slashing damage if used with two hands, plus 10 (3d6) necrotic damage.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 7 (1W8 + 3) Hiebschaden oder 8 (1W10 + 3) Hiegschaden bei zwei Händen plus 10 (3W6) nekrotischen Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -164,9 +164,9 @@
       ]
     },
     {
-      "name": "Lance",
+      "name": "Lanze",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 9 (1d12 + 3) piercing damage plus 10 (3d6) necrotic damage.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 3 m, ein Ziel; Treffer: 9 (1W12 + 3) Stichschaden plus 10 (3W6) nekrotischen Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -195,15 +195,16 @@
     }
   ],
   "source": "creature",
-  "ac_note": "half plate",
-  "senses": "darkvision 60 ft., passive Perception 13",
+  "ac_note": "Halbplatte",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "charmed, exhaustion, poisoned"
+    "bezaubert, Erschöpfung, vergiftet"
   ],
   "damage_resistances": [
-    "necrotic"
-  ]
+    "Nekrotisch"
+  ],
+  "rules_language": "de"
 }

@@ -64,7 +64,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, normalizeItem, renderRichText, renderEntityArtwork, setupCatalog, itemKindLabel } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, loadIndex, loadMany, normalizeItem, renderRichText, renderEntityArtwork, setupCatalog, itemKindLabel, ruleTermLabel, rulesSourceLabel } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -110,13 +110,13 @@
       if (isMeaningful(uses?.max) || isMeaningful(uses?.recharge)) {
         return [
           isMeaningful(uses?.max) ? `${uses.max} Nutzung${Number(uses.max) === 1 ? "" : "en"}` : "",
-          isMeaningful(uses?.recharge) ? `Reset: ${uses.recharge}` : ""
+          isMeaningful(uses?.recharge) ? `Erholung: ${uses.recharge}` : ""
         ].filter(Boolean).join(" - ");
       }
       if (isMeaningful(charges?.max) || isMeaningful(charges?.recharge)) {
         return [
           isMeaningful(charges?.max) ? `${charges.max} Aufladung${Number(charges.max) === 1 ? "" : "en"}` : "",
-          isMeaningful(charges?.recharge) ? `Reset: ${charges.recharge}` : ""
+          isMeaningful(charges?.recharge) ? `Aufladen: ${charges.recharge}` : ""
         ].filter(Boolean).join(" - ");
       }
       return "";
@@ -127,7 +127,7 @@
       const href = `./item.html?id=${encodeURIComponent(id)}`;
       const vendor = vendorDisplay(item);
       const usage = usageDisplay(item);
-      const tagSummary = (item.tags ?? []).slice(0, 3).map(escapeHtml).join(", ");
+      const tagSummary = (item.tags ?? []).slice(0, 3).map(tag => escapeHtml(ruleTermLabel(tag))).join(", ");
 
       return `
         <div class="mini-card">
@@ -136,7 +136,7 @@
             <div class="mini-title"><a href="${href}">${escapeHtml(item.name)}</a></div>
             <div class="mini-sub">${escapeHtml(kindDisplay(item))}${item.rarity ? " &bull; " + escapeHtml(item.rarity) : ""}</div>
             <div class="pillbar">
-              ${item.requires_attunement ? `<span class="pill"><b>Bindung</b> ${escapeHtml(attunementDisplay(item))}</span>` : ""}
+              ${item.requires_attunement ? `<span class="pill"><b>Einstimmung</b> ${escapeHtml(attunementDisplay(item))}</span>` : ""}
               ${item.price ? `<span class="pill"><b>Preis</b> ${escapeHtml(item.price)}</span>` : ""}
               ${usage ? `<span class="pill"><b>Nutzung</b> ${escapeHtml(usage)}</span>` : ""}
               ${vendor ? `<span class="pill"><b>Händler</b> ${vendor}</span>` : ""}
@@ -144,8 +144,8 @@
           </div>
           <div class="mini-body">
             ${item.text ? `<div class="mini-box"><div class="mini-box-title">Effekt</div><div class="mini-box-text">${renderRichText(excerpt(item.text), { inlineOnly: true })}</div></div>` : ""}
-            ${tagSummary ? `<div class="mini-footer muted">Tags: ${tagSummary}</div>` : ""}
-            ${item.source ? `<div class="mini-footer muted">Quelle: ${escapeHtml(item.source)}</div>` : ""}
+            ${tagSummary ? `<div class="mini-footer muted">Schlagwörter: ${tagSummary}</div>` : ""}
+            ${item.source ? `<div class="mini-footer muted">Quelle: ${escapeHtml(rulesSourceLabel(item.source))}</div>` : ""}
           </div>
           <a class="catalog-open" href="${href}">Alle Gegenstandsdetails <span aria-hidden="true">↗</span></a>
         </div>

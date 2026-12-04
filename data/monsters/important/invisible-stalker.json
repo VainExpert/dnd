@@ -1,5 +1,5 @@
 {
-  "name": "Invisible Stalker",
+  "name": "Unsichtbarer Pirscher",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -41,10 +41,10 @@
     "Stealth": 10
   },
   "languages": [
-    "Common",
+    "Gemeinsprache",
     "Primordial (Auran)"
   ],
-  "senses": "Darkvision 60 ft.; Passive Perception 18",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 18",
   "challenge": {
     "cr": "6",
     "xp": 2300,
@@ -52,22 +52,22 @@
   },
   "traits": [
     {
-      "name": "Air Form",
-      "text": "The stalker can enter an enemy's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
+      "name": "Luftformblatt",
+      "text": "Der Stalker kann in den Raum eines Feindes eindringen und dort anhalten. Er kann sich durch einen Raum bewegen, der so schmal wie 1 Zoll ist, ohne dafür zusätzliche Bewegung aufzuwenden."
     },
     {
-      "name": "Invisibility",
-      "text": "The stalker has the Invisible condition."
+      "name": "Unsichtbarkeit",
+      "text": "Der Stalker hat den Zustand Unsichtbar."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The stalker makes three Wind Swipe attacks. It can replace one attack with a use of Vortex."
+      "name": "Mehrfachangriff",
+      "text": "Der Stalker macht drei Wind Swipe-Angriffe. Er kann einen Angriff durch Vortex ersetzen."
     },
     {
-      "name": "Wind Swipe",
-      "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 11 (2d6 + 4) Force damage.",
+      "name": "Windstreich",
+      "text": "Nahkampfangriffswurf: +7, Reichweite 1,5 m. Treffer: 11 (2W6 + 4) Energieschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -88,8 +88,8 @@
       ]
     },
     {
-      "name": "Vortex",
-      "text": "Constitution Saving Throw: DC 14, one Large or smaller creature in the stalker's space. Failure: 7 (1d8 + 3) Thunder damage, and the target has the Grappled condition (escape DC 13). Until the grapple ends, the target can't cast spells with a Verbal component and takes 7 (2d6) Thunder damage at the start of each of the stalker's turns.",
+      "name": "Wirbel",
+      "text": "Konstitutionsrettungswurf: SG 14, eine große oder kleinere Kreatur im Stalkerraum. Misserfolg: 7 (1W8 + 3) Schallschaden, und das Ziel hat den Zustand Gepackt (Flucht SG 13). Bis zum Ende des Greifers kann das Ziel keine Zauber mit einer verbalen Komponente wirken und nimmt 7 (2W6) Schallschaden am Anfang jeder der Stalkerrunden.",
       "rolls": [
         {
           "kind": "save",
@@ -99,7 +99,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -121,26 +121,27 @@
       ]
     }
   ],
-  "speed_note": "Fly 50 ft. (hover)",
+  "speed_note": "Fly 15 m (Hover)",
   "damage_resistances": [
-    "bludgeoning",
-    "piercing",
-    "slashing"
+    "Wucht",
+    "Stich",
+    "Hieb"
   ],
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion",
-    "grappled",
-    "paralyzed",
-    "petrified",
-    "poisoned",
-    "prone",
-    "restrained",
-    "unconscious"
+    "Erschöpfung",
+    "Gepackt",
+    "Gelähmt",
+    "Versteinert",
+    "Vergiftet",
+    "Liegend",
+    "Festgesetzt",
+    "Bewusstlos"
   ],
   "habitat": [
-    "Urban"
-  ]
+    "Stadt"
+  ],
+  "rules_language": "de"
 }

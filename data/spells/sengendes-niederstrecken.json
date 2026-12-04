@@ -1,24 +1,25 @@
 {
   "id": "sengendes-niederstrecken",
-  "name": "Searing Smite",
+  "name": "Sengendes Niederstrecken",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike",
-  "range": "Self",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Bonusaktion, die du unmittelbar nach dem Auftreffen eines Ziels mit einer Melee-Waffe oder einem unbewaffneten Schlag ausführst",
+  "range": "Selbst",
   "components": "V",
-  "duration": "1 minute",
+  "duration": "1 Minute",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "As you hit the target, it takes an extra 1d6 Fire damage from the attack. At the start of each of its turns until the spell ends, the target takes 1d6 Fire damage and then makes a Constitution saving throw. On a failed save, the spell continues. On a successful save, the spell ends.\n\nUsing a Higher-Level Spell Slot. All the damage increases by 1d6 for each spell slot level above 1.",
+  "text": "Wenn du das Ziel triffst, erleidet es zusätzlich 1W6 Feuerschaden durch den Angriff. Für die Wirkungsdauer erleidet das Ziel zu Beginn jedes seiner Züge 1W6 Feuerschaden und führt dann einen Konstitutionsrettungswurf aus. Misslingt der Wurf, so wirkt der Zauber weiter. Bei einem erfolgreichen Rettungswurf endet der Zauber.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. wird jeder Schaden um 1W6 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 314,
   "aliases": [
-    "Sengendes Niederstrecken"
+    "Sengendes Niederstrecken",
+    "Searing Smite"
   ],
   "rolls": [
     {
@@ -32,14 +33,14 @@
     {
       "type": "fire",
       "dice": "1d6",
-      "text": "As you hit the target, it takes an extra 1d6 Fire damage from the attack.",
+      "text": "Wenn du das Ziel triffst, braucht es einen zusätzlichen 1W6 Feuerschaden vom Angriff.",
       "inferred_from_text": true
     },
     {
       "type": "fire",
       "dice": "1d6",
       "timing": "start-of-turn",
-      "text": "At the start of each of its turns until the spell ends, the target takes 1d6 Fire damage and then makes a Constitution saving throw.",
+      "text": "Zu Beginn jeder Runde, bis der Zauber endet, nimmt das Ziel 1W6 Feuerschaden und macht dann einen Verfassungs-Sparwurf.",
       "inferred_from_text": true
     }
   ],
@@ -53,7 +54,7 @@
         "dice": "1d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. All the damage increases by 1d6 for each spell slot level above 1.",
+      "text": "Der gesamte Schaden erhöht sich um 1W6 für jede Zauberplatzstufe über 1.",
       "inferred_from_text": true
     }
   ],
@@ -74,5 +75,9 @@
     "damage",
     "damage-fire",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Searing Smite"
   ]
 }

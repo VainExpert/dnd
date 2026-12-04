@@ -1,24 +1,25 @@
 {
   "id": "dornenwand",
-  "name": "Wall of Thorns",
+  "name": "Dornenwand",
   "level": 6,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S, M (a handful of thorns)",
-  "duration": "Concentration, up to 10 minutes",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G, M (eine Handvoll Dornen)",
+  "duration": "Konzentration bis zu 10 Minuten",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Druid"
   ],
-  "text": "You create a wall of tangled brush bristling with needle-sharp thorns. The wall appears within range on a solid surface and lasts for the duration. You choose to make the wall up to 60 feet long, 10 feet high, and 5 feet thick or a circle that has a 20-foot diameter and is up to 20 feet high and 5 feet thick. The wall blocks line of sight.\n\nWhen the wall appears, each creature in its area makes a Dexterity saving throw, taking 7d8 Piercing damage on a failed save or half as much damage on a successful one.\n\nA creature can move through the wall, albeit slowly and painfully. For every 1 foot a creature moves through the wall, it must spend 4 feet of movement. Furthermore, the first time a creature enters a space in the wall on a turn or ends its turn there, the creature makes a Dexterity saving throw, taking 7d8 Slashing damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn.\n\nUsing a Higher-Level Spell Slot. Both types of damage increase by 7d8 for each spell slot level above 6.",
+  "text": "Man erschafft eine Wand aus wirren Bürsten, die mit nadelscharfen Dornen gespickt ist. Die Wand erscheint in Reichweite auf einer festen Oberfläche und hält für die Dauer. Man wählt die Wand bis zu 18 m lang, 3 m hoch und 1,5 m dick oder einen Kreis mit einem Durchmesser von 6 m und bis zu 6 m hoch und 1,5 m dick. Die Wand blockiert die Sichtlinie.\n\nWenn die Mauer erscheint, macht jede Kreatur in ihrem Bereich einen Geschicklichkeits-Sparwurf, wobei 7W8 Stichschaden auf einem gescheiterten Save oder halb so viel Schaden auf einem erfolgreichen genommen wird.\n\nEine Kreatur kann sich durch die Wand bewegen, wenn auch langsam und schmerzhaft. Für jeden 0,3 m, den eine Kreatur durch die Wand bewegt, muss sie 1,2 m Bewegung aufwenden. Außerdem macht die Kreatur beim ersten Mal, wenn sie einen Raum in der Wand betritt oder dort ihre Wendung beendet, einen Geschicklichkeits-Sparwurf, wobei sie 7W8 Hiebschaden bei einem gescheiterten Save oder halb so viel Schaden bei einem erfolgreichen nimmt. Eine Kreatur spart das nur einmal pro Turn.\n\nBeide Arten von Schäden erhöhen sich um 7W8 für jede Zauberplatzstufe über 6.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 339,
   "aliases": [
-    "Dornenwand"
+    "Dornenwand",
+    "Wall of Thorns"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "dice": "7d8",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "When the wall appears, each creature in its area makes a Dexterity saving throw, taking 7d8 Piercing damage on a failed save or half as much damage on a successful one.",
+      "text": "Wenn die Wand erscheint, macht jede Kreatur in ihrem Bereich einen Geschicklichkeits-Sparwurf, wobei 7W8 Stichschaden auf einem gescheiterten Save oder halb so viel Schaden auf einem erfolgreichen genommen wird.",
       "inferred_from_text": true
     },
     {
@@ -42,7 +43,7 @@
       "dice": "7d8",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "Furthermore, the first time a creature enters a space in the wall on a turn or ends its turn there, the creature makes a Dexterity saving throw, taking 7d8 Slashing damage on a failed save or half as much damage on a successful one.",
+      "text": "Wenn eine Kreatur zum ersten Mal einen Raum in der Wand betritt oder dort ihre Wendung beendet, macht die Kreatur einen Geschicklichkeits-Sparwurf und nimmt 7W8 Hiebschaden bei einem fehlgeschlagenen Save oder halb so viel Schaden bei einem erfolgreichen.",
       "inferred_from_text": true
     }
   ],
@@ -51,7 +52,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. Both types of damage increase by 7d8 for each spell slot level above 6.",
+      "text": "Beide Arten von Schäden erhöhen sich um 7W8 für jede Zauberplatzstufe über 6.",
       "inferred_from_text": true
     }
   ],
@@ -76,5 +77,9 @@
     "damage-piercing",
     "damage-slashing",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Wall of Thorns"
   ]
 }

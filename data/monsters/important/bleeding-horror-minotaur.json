@@ -1,5 +1,5 @@
 {
-  "name": "Bleeding Horror Minotaur",
+  "name": "Blutender Horror Minotaurus",
   "size": "Large",
   "type": {
     "type": "undead",
@@ -32,7 +32,7 @@
     "Survival": 6
   },
   "languages": [
-    "Giant"
+    "Riesisch"
   ],
   "challenge": {
     "cr": "6",
@@ -41,8 +41,8 @@
   },
   "traits": [
     {
-      "name": "Charge",
-      "text": "If the minotaur moves at least 10 feet straight toward a target\nand then hits it with a gore attack on the same turn, the target takes an\nextra 9 (2d8) piercing damage. If the target is a creature, it must succeed\non a DC 15 Strength saving throw or be pushed up to 10 feet away and\nknocked prone.",
+      "name": "Gebühr",
+      "text": "Wenn sich der Minotaurus mindestens 3 m gerade auf ein Ziel zubewegt und es dann mit einem Gore-Angriff in derselben Kurve trifft, nimmt das Ziel zusätzliche 9 (2W8) Stichschaden. Wenn das Ziel eine Kreatur ist, muss es auf einem SG-15-Stärkerettungswurf erfolgreich sein oder bis zu 3 m entfernt und geschlagen werden anfällig.",
       "rolls": [
         {
           "kind": "save",
@@ -61,8 +61,8 @@
       ]
     },
     {
-      "name": "Horrific Appearance",
-      "text": "All creatures who directly look at the minotaur\nmust make a DC 14 Wisdom saving throw or be frightened for 1 minute. A\ncreature can repeat the saving throw at the end of each of its turns, ending\nthe effect on itself on a success. If a creature’s saving throw is successful\nor the effect ends for it, the creature is immune to the minotaur’s horrific\nappearance for the next 24 hours.",
+      "name": "Schreckliches Aussehen",
+      "text": "Alle Kreaturen, die direkt auf den Minotaurus schauen, müssen einen SG-14-Weisheitsrettungswurf machen oder 1 Minute lang Angst haben. Eine Kreatur kann den Rettungswurf am Ende jeder ihrer Drehungen wiederholen und damit die Wirkung auf sich selbst bei einem Erfolg beenden. Wenn der Rettungswurf einer Kreatur erfolgreich ist oder der Effekt für sie endet, ist die Kreatur in den nächsten 24 Stunden immun gegen das schreckliche Aussehen des Minotaurus.",
       "rolls": [
         {
           "kind": "save",
@@ -73,24 +73,24 @@
       ]
     },
     {
-      "name": "Magic Resistance",
-      "text": "The minotaur has advantage on saving throws\nagainst spells and other magic effects."
+      "name": "Magieresistenz",
+      "text": "Der Minotaurus hat den Vorteil, Würfe gegen Zauber und andere magische Effekte zu retten."
     },
     {
-      "name": "Magic Weapons",
-      "text": "The minotaur’s attacks are magical."
+      "name": "Zauberwaffen",
+      "text": "Die Angriffe des Minotaurus sind magisch."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The bleeding horror minotaur uses its gore attack, and\nmakes one attack with its claw and one with its greataxe, or two with its\nclaws."
+      "text": "Der blutende Horrorminotaurus benutzt seinen Gore-Angriff und macht einen Angriff mit seiner Klaue und einen mit seiner Greataxe oder zwei mit seinen Klauen."
     },
     {
       "name": "Gore",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 13\n(2d8 + 4) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 3 m, ein Ziel. Treffer: 13 (2W8 + 4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -111,9 +111,9 @@
       ]
     },
     {
-      "name": "Greataxe",
+      "name": "Zweihandaxt",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit:\n11 (2d6 + 4) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 3 m, ein Ziel. Treffer: 11 (2W6 + 4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -134,9 +134,9 @@
       ]
     },
     {
-      "name": "Claws",
+      "name": "Klauen",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 13\n(2d8 + 4) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 3 m, ein Ziel. Treffer: 13 (2W8 + 4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -158,20 +158,21 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +3, Con +5, Wis +3",
-  "senses": "darkvision 60 ft., passive Perception 16",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 16",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion, poisoned"
+    "Erschöpfung, vergiftet"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical weapons"
+    "Prügeln, Stich und Hieb von nicht-magischen Waffen"
   ],
   "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/bleeding-horror-minotaur",
   "aliases": [
     "Blutiger Horror: Minotaurus"
-  ]
+  ],
+  "rules_language": "de"
 }

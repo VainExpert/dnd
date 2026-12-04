@@ -1,5 +1,5 @@
 {
-  "name": "Kobold Scale Sorcerer",
+  "name": "Kobold Scale Zauberer",
   "size": "Small",
   "type": {
     "type": "humanoid",
@@ -33,8 +33,8 @@
     "Medicine": 1
   },
   "languages": [
-    "Common",
-    "Draconic"
+    "Gemeinsprache",
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "1",
@@ -43,13 +43,13 @@
   },
   "traits": [
     {
-      "name": "Spellcasting",
-      "text": "The kobold is a 3rd-level spellcaster. Its spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It has the following sorcerer spells prepared:\n\n* Cantrips (at will): <i>fire bolt, mage hand, mending, poison spray</i>\n\n* 1st level (4 slots): <i>charm person, chromatic orb, expeditious retreat</i>\n\n* 2nd level (2 slots): <i>scorching ray</i>",
+      "name": "Zauberwirken",
+      "text": "Der Kobold ist ein Zauberer der 3. Stufe. Seine Zaubereifähigkeit ist Charisma (Zauberrettungswurf SG 12, +4, um mit Zauberangriffen zu treffen).\n\n* Cantrips (nach Belieben): <i>Feuerbolzen, Magierhand, Ausbesserung, Giftspray</i>\n\n* 1. Ebene (4 Slots): <i>Person bezaubern, chromatische Kugel, schnelle Rückzug</i>\n\n* 2. Ebene (2 Slots): <i>brennende Rochen</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 12,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -61,23 +61,23 @@
       ]
     },
     {
-      "name": "Sorcery Points",
-      "text": "Sorcery Points. The kobold has 3 sorcery points. It can spend 1 or more sorcery points as a bonus action to gain one of the following benefits:\n\n* <i>Heightened Spell:</i> When it casts a spell that forces a creature to a saving throw to resist the spell's effects, the kobold can spend 3 sorcery points to give one target of the spell disadvantage on its first saving throw against the spell.\n\n* <i>Subtle Spell:</i> When the kobold casts a spell, it can spend 1 sorcery point to cast the spell without any somatic or verbal components."
+      "name": "Zaubereipunkte",
+      "text": "Der Kobold hat 3 Zauberpunkte. Er kann 1 oder mehr Zauberpunkte als Bonusaktion ausgeben, um einen der folgenden Vorteile zu erhalten:\n\n* <i>Erhöhter Zauber:</i> Wenn es einen Zauber wirkt, der eine Kreatur zu einem Rettungswurf zwingt, um den Auswirkungen des Zaubers zu widerstehen, kann der Kobold 3 Zauberpunkte ausgeben, um ein Ziel des Zaubers auf seinem ersten Rettungswurf gegen den Zauber zu geben.\n\n* <i>Subtiler Zauber:</i> Wenn der Kobold einen Zauberspruch ausspricht, kann er 1 Zaubereipunkt ausgeben, um den Zauberspruch ohne somatische oder verbale Komponenten auszulösen."
     },
     {
-      "name": "Pack Tactics",
-      "text": "The kobold has advantage on an attack roll against a creature it at least one of the kobold's allies is within 5 feet of the creature and the ally isn't incapacitated."
+      "name": "Rudeltaktik",
+      "text": "Der Kobold hat einen Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn mindestens einer der Verbündeten des Kobolds innerhalb von 1,5 m von der Kreatur ist und der Verbündete nicht handlungsunfähig ist."
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat der Kobold Nachteil auf Angriffswurf, sowie auf Weisheit (Wahrnehmung) Kontrollen, die auf Anblick angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 it, one target. Hit: 4 (1d4+2) piercing damage.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m oder Reichweite 20/60 es, ein Ziel. Treffer: 4 (1W4+2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -99,6 +99,7 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 9"
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 9",
+  "rules_language": "de"
 }

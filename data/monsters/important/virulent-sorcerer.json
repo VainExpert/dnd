@@ -1,5 +1,5 @@
 {
-  "name": "Virulent Sorcerer",
+  "name": "Virulenter Zauberer",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,7 +34,7 @@
     "Sleight of Hand": 5
   },
   "languages": [
-    "Any two languages"
+    "Zwei beliebige Sprachen"
   ],
   "challenge": {
     "cr": "3",
@@ -43,12 +43,12 @@
   },
   "traits": [
     {
-      "name": "Draconic Resilience",
-      "text": "The sorcerer's hit points are\nincreased by 1 per level and its AC is 13 + Dexterity\nmodifier."
+      "name": "Drakone Resilienz",
+      "text": "Die Trefferpunkte des Zauberers werden um 1 pro Level erhöht und sein AC ist 13 + Geschicklichkeitsmodifikator."
     },
     {
-      "name": "Poison Affinity",
-      "text": "The sorcerer has green dragon\nancestry. When the sorcerer casts a spell that deals\npoison damage, it deals 3 additional damage. In\naddition, the sorcerer can spend one sorcery point\nto gain resistance to poison for 1 hour.",
+      "name": "Giftaffinität",
+      "text": "Der Zauberer hat grüne Drachenabstammung. Wenn der Zauberer einen Zauberspruch ausspricht, der Giftschaden austeilt, verursacht er 3 zusätzlichen Schaden. Zusätzlich kann der Zauberer einen Hexenpunkt ausgeben, um 1 Stunde lang Widerstand gegen Gift zu erlangen.",
       "damage": [
         {
           "type": "varies",
@@ -58,13 +58,13 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The sorcerer is a 6th-level spellcaster.\nIts spellcasting ability is Charisma (spell save DC\n14, +6 to hit with spell attacks). The sorcerer has\nthe following sorcerer spells prepared:\n\n* Cantrips (at will): <i>acid splash, dancing lights, poison spray</i>\n\n* 1st level (4 slots): <i>false life, ray of sickness</i>\n\n* 2nd level (3 slots): <i>crown of madness, mirror image, spider climb</i>\n\n* 3rd level (3 slots): <i>fly, slow, stinking cloud</i>",
+      "name": "Zauberwirken",
+      "text": "Der Zauberer ist ein Zauberer der 6. Stufe. Seine Zaubereifähigkeit ist Charisma (Zauberrettungswurf SG 14, +6 to Treffer with Zauberangriffe).\n\n* Cantrips (nach Belieben): <i>Säurespritzer, Tanzlichter, Giftspray</i>\n\n* 1. Ebene (4 Slots): <i>Falsches Leben, Krankheitsstrahl</i>\n\n* 2. Ebene (3 Slots): <i>Krone des Wahnsinns, Spiegelbild, Spinnenklettern</i>\n\n* 3. Ebene (3 Slots): <i>Fliegen, langsam, stinkende Wolke</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -76,15 +76,15 @@
       ]
     },
     {
-      "name": "Sorcery Points",
-      "text": "The sorcerer has 6 sorcery points. It\ncan spend 1 or more sorcery points as a bonus\naction to gain one of the following benefits:\n* Distant Spell. When the sorcerer casts a spell that\nhas a range of 5 feet or greater, it can spend 1\nsorcery point to double the range of the spell.\nWhen the sorcerer casts a spell that has a range\nof touch, you can spend 1 sorcery point to make\nthe range of the spell 30 feet.\n* Extended Spell. When the sorcerer casts a spell\nthat has a duration of 1 minute or longer, it can\nspend 1 sorcery point to double its duration, to a\nmaximum of 24 hours."
+      "name": "Zaubereipunkte",
+      "text": "Der Zauberer hat 6 Zauberpunkte. Er kann 1 oder mehr Zauberpunkte als Bonusaktion ausgeben, um einen der folgenden Vorteile zu erhalten:\n* Fernzauber. Wenn der Zauberer einen Zauber mit einer Reichweite von 1,5 m oder mehr ausgibt, kann er 1 Zauberpunkt ausgeben, um die Reichweite des Zaubers zu verdoppeln. Wenn der Zaubermeister einen Zauber mit einer Bandbreite von Berührungen ausführt, können Sie 1 Zauberpunkt ausgeben um die Reichweite des Magiers 9 m zu machen.\nWenn der Zauberer einen Zauberspruch mit einer Dauer von 1 Minute oder länger ausgibt, kann er 1 Zaubereipunkt ausgeben, um seine Dauer zu verdoppeln, auf maximal 24 Stunden."
     }
   ],
   "actions": [
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +5 to hit,\nreach 5 ft. or range 20/60 ft., one target. Hit: 4\n(1d4 + 2) piercing damage.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +5, Reichweite 1,5 m oder Reichweite 6/18 m, ein Ziel. Treffer: 4 (1W4 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -106,7 +106,8 @@
     }
   ],
   "source": "creature",
-  "ac_note": "draconic resilience",
+  "ac_note": "drakonische Resilienz",
   "saving_throws": "Con +6, Cha +6",
-  "senses": "passive Perception 11"
+  "senses": "passive Wahrnehmung 11",
+  "rules_language": "de"
 }

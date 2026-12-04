@@ -1,24 +1,25 @@
 {
   "id": "waffe-des-glaubens",
-  "name": "Spiritual Weapon",
+  "name": "Waffe des Glaubens",
   "level": 2,
-  "school": "Evocation",
-  "casting_time": "1 Bonus Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Bonusaktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Cleric"
   ],
-  "text": "You create a floating, spectral force that resembles a weapon of your choice and lasts for the duration. The force appears within range in a space of your choice, and you can immediately make one melee spell attack against one creature within 5 feet of the force. On a hit, the target takes Force damage equal to 1d8 plus your spellcasting ability modifier.\n\nAs a Bonus Action on your later turns, you can move the force up to 20 feet and repeat the attack against a creature within 5 feet of it.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for every slot level above 2.",
+  "text": "Du erzeugst eine schwebende geisterhafte Kraft, die wie eine Waffe deiner Wahl aussieht und für die Wirkungsdauer bestehen bleibt. Die Kraft erscheint in einem Bereich deiner Wahl in Reichweite, und du kannst sofort einen Nahkampf-Zauberangriff gegen eine Kreatur im Abstand von bis zu 1,5 Metern von der Kraft ausführen. Bei einem Treffer erleidet das Ziel Energieschaden in Höhe von 1W8 plus deinem Zauberwirken-Attributsmodifikator. In deinen folgenden Zügen kannst du die Waffe als Bonusaktion um bis zu sechs Meter bewegen und einen weiteren Angriff gegen eine Kreatur im Abstand von bis zu 1,5 Metern von ihr ausführen.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 2. wird der Schaden um 1W8 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 319,
   "aliases": [
-    "Waffe des Glaubens"
+    "Waffe des Glaubens",
+    "Spiritual Weapon"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "dice": "1d8",
       "add_ability_modifier": true,
       "timing": "on-hit",
-      "text": "On a hit, the target takes Force damage equal to 1d8 plus your spellcasting ability modifier.",
+      "text": "Bei einem Treffer nimmt das Ziel Energieschaden gleich 1W8 plus Ihren Zauberei-Fähigkeitsmodifikator.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for every slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W8 für jede Slot-Ebene über 2.",
       "inferred_from_text": true
     }
   ],
@@ -67,5 +68,9 @@
     "damage",
     "damage-force",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Spiritual Weapon"
   ]
 }

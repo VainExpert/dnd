@@ -1,5 +1,5 @@
 {
-  "name": "Mimic",
+  "name": "Mimik",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -39,7 +39,7 @@
     "Stealth": 5
   },
   "languages": [],
-  "senses": "Darkvision 60 ft.; Passive Perception 11",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 11",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -47,12 +47,12 @@
   },
   "traits": [
     {
-      "name": "Adhesive (Object Form Only)",
-      "text": "The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic has the Grappled condition (escape DC 13). Ability checks made to escape this grapple have Disadvantage.",
+      "name": "Klebstoff (nur Gegenstandsform)",
+      "text": "Die Mimik haftet an allem, was sie berührt. Eine riesige oder kleinere Kreatur, die an der Mimik haftet, hat den Zustand Gepackt (escape SG 13).",
       "rolls": [
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -61,8 +61,8 @@
   ],
   "actions": [
     {
-      "name": "Bite",
-      "text": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by the mimic), reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage—or 12 (2d8 + 3) Piercing damage if the target is Grappled by the mimic—plus 4 (1d8) Acid damage.",
+      "name": "Biss",
+      "text": "Nahkampfangriffswurf: +5 (mit Vorteil, wenn das Ziel von der Mimik erfasst wird), Reichweite 1,5 m. Treffer: 7 (1W8 + 3) Stichschaden - oder 12 (2W8 + 3), wenn das Ziel von dem Mimik erfasst ist - plus 4 (1W8) Säureschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -99,8 +99,8 @@
       ]
     },
     {
-      "name": "Pseudopod",
-      "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Bludgeoning damage plus 4 (1d8) Acid damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13). Ability checks made to escape this grapple have Disadvantage.",
+      "name": "Scheinfuß",
+      "text": "Nahkampfangriffswurf: +5, Reichweite 1,5 m. Treffer: 7 (1W8 + 3) Wuchtschaden plus 4 (1W8) Säureschaden. Ist das Ziel eine große oder kleinere Kreatur, hat es den Zustand Gepackt (Flucht SG 13).",
       "rolls": [
         {
           "kind": "attack",
@@ -111,7 +111,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -135,22 +135,23 @@
     }
   ],
   "damage_immunities": [
-    "acid"
+    "Säure"
   ],
   "condition_immunities": [
-    "prone"
+    "Liegend"
   ],
   "bonus_actions": [
     {
-      "name": "Shape-Shift",
-      "text": "The mimic shape-shifts to resemble a Medium or Small object while retaining its game statistics, or it returns to its true blob form. Any equipment it is wearing or carrying isn't transformed."
+      "name": "Formumkehr",
+      "text": "Die nachahmende Form verändert sich, um einem mittleren oder kleinen Objekt zu ähneln, während die Spielstatistik beibehalten wird, oder es kehrt zu seiner wahren Blob-Form zurück."
     }
   ],
   "habitat": [
-    "Underdark",
-    "Urban"
+    "Unterreich",
+    "Stadt"
   ],
   "treasure": [
-    "Any"
-  ]
+    "Beliebig"
+  ],
+  "rules_language": "de"
 }

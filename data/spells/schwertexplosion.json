@@ -1,12 +1,12 @@
 {
   "id": "schwertexplosion",
-  "name": "Sword Burst",
+  "name": "Schwertexplosion",
   "level": 0,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "Self (5-foot-radius)",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Radius 1,5 m)",
   "components": "V",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You create a momentary circle of spectral blades that sweep around you. All other creatures within 5 feet of you must succeed on a Dexterity saving throw or take 1d6 force damage.\n\nThis spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+  "text": "Du erschaffst einen momentanen Kreis von Spektralblättern, die dich umkreisen. Alle anderen Kreaturen innerhalb von 1,5 m müssen auf einem Geschicklichkeits-Sparwurf erfolgreich sein oder 1W6 Energieschaden nehmen.\n\nDer Schaden dieses Zaubers erhöht sich um 1W6, wenn du die 5. Stufe (2W6), die 11. Stufe (3W6) und die 17. Stufe (4W6) berücksichtigst.",
   "source": "TCE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-tce.json",
   "source_page_number": 115,
   "aliases": [
-    "Schwertexplosion"
+    "Schwertexplosion",
+    "Sword Burst"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "type": "force",
       "dice": "1d6",
       "timing": "failed-save",
-      "text": "All other creatures within 5 feet of you must succeed on a Dexterity saving throw or take 1d6 force damage.",
+      "text": "Alle anderen Kreaturen innerhalb von 1,5 m von dir müssen auf einem Geschicklichkeits-Sparwurf erfolgreich sein oder 1W6 Energieschaden nehmen.",
       "inferred_from_text": true
     }
   ],
@@ -60,7 +61,7 @@
         }
       ],
       "target": "damage",
-      "text": "This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+      "text": "Der Schaden dieses Zaubers erhöht sich um 1W6, wenn du die 5. Stufe (2W6), die 11. Stufe (3W6) und die 17. Stufe (4W6) berücksichtigst.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "damage",
     "damage-force",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Sword Burst"
   ]
 }

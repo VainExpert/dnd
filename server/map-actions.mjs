@@ -27,7 +27,7 @@ function controlledCharacters(db, campaignId, mapId, username) {
 
 export function projectMap(db, campaign, id, username) {
   const map = readMap(db, campaign.id, id);
-  requireValue(map, "Map not found.", 404);
+  requireValue(map, "Karte nicht gefunden.", 404);
   if (campaign.role === "dm") return { ...map, canUndo: Boolean(undoableMove(db, campaign.id, map)) };
   const fog = activeFog(map.objects);
   const owned = controlledCharacters(db, campaign.id, id, username);
@@ -51,7 +51,7 @@ function recordMove(db, campaignId, mapId, before, after) {
 
 function saveMap(db, campaignId, map, objects, record = true) {
   const result = updateMap(db, campaignId, map.id, map.revision, objects);
-  requireValue(result, "Map changed. Reload before saving.", 409);
+  requireValue(result, "Die Karte wurde geändert. Lade die Seite vor dem Speichern neu.", 409);
   if (record) {
     const previous = new Map(map.objects.map(object => [object.id, object]));
     for (const object of objects) {
@@ -68,18 +68,18 @@ function saveMap(db, campaignId, map, objects, record = true) {
 export function changeMap(db, campaign, id, username, method, body, icons) {
   return transaction(db, () => {
     const map = readMap(db, campaign.id, id);
-    requireValue(map, "Map not found.", 404);
+    requireValue(map, "Karte nicht gefunden.", 404);
     if (method === "PUT" || body.action === "undo") {
       requireDm(campaign);
-      requireValue(isRevision(body.revision) && body.revision === map.revision, "Map changed. Reload before saving.", 409);
+      requireValue(isRevision(body.revision) && body.revision === map.revision, "Die Karte wurde geändert. Lade die Seite vor dem Speichern neu.", 409);
       if (method === "PUT") {
         const characters = new Set(db.prepare("SELECT id FROM characters WHERE campaign_id = ?").all(campaign.id).map(row => row.id));
         const objects = validateMapObjects(body.objects, id, icons, characters);
-        requireValue(objects, "Invalid map objects.");
+        requireValue(objects, "Ungültige Kartenobjekte.");
         return saveMap(db, campaign.id, map, objects);
       }
       const move = undoableMove(db, campaign.id, map);
-      requireValue(move, "There is no move to undo.", 422);
+      requireValue(move, "Es gibt keine Bewegung zum Rückgängigmachen.", 422);
       const objects = map.objects.map(object => object.id === move.object_id
         ? { ...object, x: move.from_x, y: move.from_y, updatedAt: new Date().toISOString() } : object);
       const result = saveMap(db, campaign.id, map, objects, false);
@@ -87,13 +87,13 @@ export function changeMap(db, campaign, id, username, method, body, icons) {
       return { ...result, objects, canUndo: Boolean(undoableMove(db, campaign.id, { ...map, objects })) };
     }
     const { x, y, fromX, fromY } = body;
-    requireValue(body.action === "move" && [x, y, fromX, fromY].every(value => isNumber(value, 0, 1)), "Invalid movement.");
+    requireValue(body.action === "move" && [x, y, fromX, fromY].every(value => isNumber(value, 0, 1)), "Ungültige Bewegung.");
     const object = map.objects.find(candidate => candidate.id === body.id);
     const fog = activeFog(map.objects);
     const owned = controlledCharacters(db, campaign.id, id, username);
     const playerAllowed = object && visibleMapObject(object, fog) && owned.has(object.characterId) && !coveredByFog(x, y, fog);
-    requireValue(object && !object.locked && (campaign.role === "dm" || playerAllowed), "This token cannot be moved there now.", 403);
-    requireValue(object.x === fromX && object.y === fromY, "This token has moved. Try again.", 409);
+    requireValue(object && !object.locked && (campaign.role === "dm" || playerAllowed), "Du kannst die Figur gerade nicht dorthin bewegen.", 403);
+    requireValue(object.x === fromX && object.y === fromY, "Die Figur wurde inzwischen bewegt. Versuche es erneut.", 409);
     if (object.x !== x || object.y !== y) {
       const objects = map.objects.map(candidate => candidate === object ? { ...object, x, y, updatedAt: new Date().toISOString() } : candidate);
       saveMap(db, campaign.id, map, objects);

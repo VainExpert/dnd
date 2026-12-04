@@ -1,12 +1,12 @@
 {
   "id": "lagerfeuer-erschaffen",
-  "name": "Create Bonfire",
+  "name": "Lagerfeuer erschaffen",
   "level": 0,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -16,13 +16,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You create a bonfire on ground that you can see within range. Until the spell ends, the magic bonfire fills a 5-foot cube. Any creature in the bonfire's space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage. A creature must also make the saving throw when it moves into the bonfire's space for the first time on a turn or ends its turn there.\n\nThe bonfire ignites flammable objects in its area that aren't being worn or carried.\n\nThe spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
+  "text": "Du erschaffst ein Lagerfeuer auf dem Boden, das du in Reichweite sehen kannst. Bis zum Ende des Zaubers füllt das magische Lagerfeuer einen Würfel von 1,5 m. Jede Kreatur im Lagerfeuerraum, wenn du den Zauber wirfst, muss mit einem Geschicklichkeits-Rettungswurf erfolgreich sein oder 1W8 Feuerschaden nehmen. Eine Kreatur muss auch den Rettungswurf machen, wenn sie sich zum ersten Mal in den Lagerfeuerraum bewegt oder dort endet.\n\nDas Lagerfeuer entzündet brennbare Objekte in seinem Bereich, die nicht getragen oder getragen werden.\n\nDer Zauberschaden steigt um 1W8, wenn Sie die 5. Stufe (2W8), die 11. Stufe (3W8) und die 17. Stufe (4W8) erreichen.",
   "source": "XGE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
   "source_page_number": 152,
   "aliases": [
-    "Lagerfeuer erschaffen"
+    "Lagerfeuer erschaffen",
+    "Create Bonfire"
   ],
   "rolls": [
     {
@@ -37,7 +38,7 @@
       "type": "fire",
       "dice": "1d8",
       "timing": "failed-save",
-      "text": "Any creature in the bonfire's space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage.",
+      "text": "Jede Kreatur im Lagerfeuer, wenn Sie den Zauber wirken, muss mit einem Geschicklichkeits-Rettungswurf erfolgreich sein oder 1W8 Feuerschaden nehmen.",
       "inferred_from_text": true
     }
   ],
@@ -61,7 +62,7 @@
         }
       ],
       "target": "damage",
-      "text": "The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
+      "text": "Der Zauberschaden steigt um 1W8, wenn Sie die 5. Stufe (2W8), die 11. Stufe (3W8) und die 17. Stufe (4W8) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -88,5 +89,9 @@
     "scaling",
     "area",
     "area-cube"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Create Bonfire"
   ]
 }

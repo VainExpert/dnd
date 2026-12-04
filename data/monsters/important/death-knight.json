@@ -1,5 +1,5 @@
 {
-  "name": "Death Knight",
+  "name": "Todesritter",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -38,10 +38,10 @@
   },
   "skills": {},
   "languages": [
-    "Abyssal",
-    "Common"
+    "Abyssisch",
+    "Gemeinsprache"
   ],
-  "senses": "Darkvision 120 ft.; Passive Perception 13",
+  "senses": "Dunkelsicht 36 m; Passive Wahrnehmung 13",
   "challenge": {
     "cr": "17",
     "xp": 18000,
@@ -49,30 +49,30 @@
   },
   "traits": [
     {
-      "name": "Legendary Resistance (3/Day)",
-      "text": "If the death knight fails a saving throw, it can choose to succeed instead."
+      "name": "Legendärer Widerstand (3/Tag)",
+      "text": "Wenn der Todesritter einen Rettungswurf nicht schafft, kann er stattdessen Erfolg haben."
     },
     {
-      "name": "Magic Resistance",
-      "text": "The death knight has Advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Todesritter hat den Vorteil, dass er gegen Zaubersprüche und andere magische Effekte spart."
     },
     {
-      "name": "Marshal Undead",
-      "text": "Undead creatures of the death knight's choice (excluding itself) in a 60-foot Emanation originating from it have Advantage on attack rolls and saving throws. It can't use this trait if it has the Incapacitated condition."
+      "name": "Marschall Untote",
+      "text": "Untote Kreaturen, die der Todesritter nach seiner Wahl wählt (ausgenommen sich selbst) in einer 18-m-Emanation, die von ihm stammt, haben Vorteile bei Angriffswurf und Rettungswürfen."
     },
     {
-      "name": "Undead Restoration",
-      "text": "If the death knight is destroyed before it atones for its evil, it gains a new body in 1d10 days, reviving with all its Hit Points. The new body appears in a location significant to the death knight."
+      "name": "Untote Restaurierung",
+      "text": "Wenn der Todesritter zerstört wird, bevor er für sein Böses sühnt, erhält er in 1W10 Tagen einen neuen Körper, der mit all seinen Trefferpunkten wiederbelebt wird."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The death knight makes three Dread Blade attacks."
+      "name": "Mehrfachangriff",
+      "text": "Der Todesritter macht drei Dread Blade Angriffe."
     },
     {
-      "name": "Dread Blade",
-      "text": "Melee Attack Roll: +11, reach 5 ft. Hit: 12 (2d6 + 5) Slashing damage plus 13 (3d8) Necrotic damage.",
+      "name": "Dread-Klinge",
+      "text": "Nahkampfangriffswurf: +11, Reichweite 1,5 m. Treffer: 12 (2W6 + 5) Hiebschaden plus 13 (3W8) nekrotischen Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -100,8 +100,8 @@
       ]
     },
     {
-      "name": "Hellfire Orb (Recharge 5–6)",
-      "text": "Dexterity Saving Throw: DC 18, each creature in a 20-foot-radius Sphere centered on a point the death knight can see within 120 feet. Failure: 35 (10d6) Fire damage plus 35 (10d6) Necrotic damage. Success: Half damage.",
+      "name": "Hellfire Orb (Aufladung 5–6)",
+      "text": "Geschicklichkeitsrettungswurf: SG 18, jede Kreatur in einer 6-m-Radius-Sphäre, die sich auf einen Punkt konzentriert, den der Todesritter innerhalb von 36 m sehen kann. Misserfolg: 35 (10W6) Feuerschaden plus 35 (10W6) nekrotischen Schaden. Erfolg: Halbschaden.",
       "rolls": [
         {
           "kind": "save",
@@ -130,13 +130,13 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The death knight casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 18):\n\nAt Will: Command, Phantom Steed\n\n2/Day Each: Destructive Wave (Necrotic), Dispel Magic",
+      "name": "Zauberwirken",
+      "text": "Der Todesritter wirft einen der folgenden Zauber aus, erfordert keine materiellen Komponenten und verwendet Charisma als Zaubereifähigkeit (Zauberrettungswurf SG 18):\n\nBeliebig: Kommando, Phantom Steed\n\n2 pro Tag Jeder: Zerstörende Welle (nekrotisch), Dispel Magic",
       "rolls": [
         {
           "kind": "save",
           "dc": 18,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -151,28 +151,28 @@
     "wis": 9
   },
   "damage_immunities": [
-    "necrotic",
-    "poison"
+    "Nekrotisch",
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion",
-    "frightened",
-    "poisoned"
+    "Erschöpfung",
+    "Verängstigt",
+    "Vergiftet"
   ],
   "reactions": [
     {
       "name": "Parry",
-      "text": "Trigger: The death knight is hit by a melee attack roll while holding a weapon. Response: The death knight adds 6 to its AC against that attack, possibly causing it to miss."
+      "text": "Trigger: Der Todesritter wird von einem Nahkampf-Angriffswurf getroffen, während er eine Waffe hält. Antwort: Der Todesritzel fügt 6 zu seinem Wechselstrom gegen diesen Angriff hinzu, was möglicherweise dazu führt, dass er fehlschlägt."
     }
   ],
   "legendary_actions": [
     {
       "name": "Dread Authority",
-      "text": "The death knight uses Spellcasting to cast Command. The death knight can't take this action again until the start of its next turn."
+      "text": "Der Todesritter benutzt Spellcasting, um Befehle zu wirken. Der Todesritter kann diese Aktion nicht vor dem Beginn seiner nächsten Runde wiederholen."
     },
     {
       "name": "Fell Word",
-      "text": "Constitution Saving Throw: DC 18, one creature the death knight can see within 120 feet. Failure: 17 (5d6) Necrotic damage, and the target's Hit Point maximum decreases by an amount equal to the damage taken. Failure or Success: The death knight can't take this action again until the start of its next turn.",
+      "text": "Konstitutionsrettungswurf: SG 18, eine Kreatur, die der Todesritter innerhalb von 36 m sehen kann. Misserfolg: 17 (5W6) nekrotischer Schaden, und das Zieltreffpunktmaximum nimmt um einen Betrag ab, der dem erlittenen Schaden entspricht. Erfolg oder Misserfolg: Der Todesritter kann diese Aktion erst wieder ausführen, wenn er den nächsten Zug beginnt.",
       "rolls": [
         {
           "kind": "save",
@@ -193,15 +193,16 @@
     },
     {
       "name": "Lunge",
-      "text": "The death knight moves up to half its Speed, and it makes one Dread Blade attack."
+      "text": "Der Todesritter bewegt sich bis zur Hälfte seiner Geschwindigkeit und macht einen Dread Blade-Angriff."
     }
   ],
   "legendary_actions_per_round": 3,
-  "legendary_actions_intro": "Legendary Action Uses: 3. Immediately after another creature’s turn, the creature can expend a use to take one of the following actions. It regains all expended uses at the start of each of its turns.",
+  "legendary_actions_intro": "Legendäre Aktionsverwendungen: 3. Unmittelbar nach dem Umdrehen einer anderen Kreatur kann die Kreatur eine Verwendung aufwenden, um eine der folgenden Aktionen auszuführen.",
   "habitat": [
-    "Any"
+    "Beliebig"
   ],
   "treasure": [
-    "Armaments"
-  ]
+    "Waffen"
+  ],
+  "rules_language": "de"
 }

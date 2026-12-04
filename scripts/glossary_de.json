@@ -1,38 +1,34 @@
 {
   "language": "de",
-  "description": "Normalization rules to keep common D&D terms consistent after translation. Edit to your preference.",
+  "description": "Terminologie und Schreibweisen des deutschen Systemreferenzdokuments 5.2.1.",
   "rules": [
     {
-      "pattern": "(?i)\\bRettungsprobe(n)?\\b",
-      "replace": "Rettungswurf\\1"
+      "pattern": "(?i)\\bRettungsprobe\\b",
+      "replace": "Rettungswurf"
     },
     {
-      "pattern": "(?i)\\bAttributscheck(s)?\\b",
-      "replace": "Attributsprobe\\1"
+      "pattern": "(?i)\\bRettungsproben\\b",
+      "replace": "Rettungswürfe"
     },
     {
-      "pattern": "(?i)\\bEigenschaftsprobe(n)?\\b",
-      "replace": "Attributsprobe\\1"
+      "pattern": "(?i)\\b(?:Attributscheck|Attributsprobe|Eigenschaftsprobe)\\b",
+      "replace": "Attributswurf"
     },
     {
-      "pattern": "(?i)\\bAngriffsprobe(n)?\\b",
-      "replace": "Angriffswurf\\1"
+      "pattern": "(?i)\\b(?:Attributschecks|Attributsproben|Eigenschaftsproben)\\b",
+      "replace": "Attributswürfe"
     },
     {
-      "pattern": "(?i)\\bAngriffswürfe(n)?\\b",
-      "replace": "Angriffswürfe\\1"
+      "pattern": "(?i)\\bAngriffsprobe\\b",
+      "replace": "Angriffswurf"
     },
     {
-      "pattern": "(?i)\\bTreffer:\\b",
-      "replace": "Treffer:"
+      "pattern": "(?i)\\bAngriffsproben\\b",
+      "replace": "Angriffswürfe"
     },
     {
-      "pattern": "(?i)\\bBonusaktion(en)?\\b",
-      "replace": "Bonus Aktion\\1"
-    },
-    {
-      "pattern": "(?i)\\bZusatzaktion(en)?\\b",
-      "replace": "Bonus Aktion\\1"
+      "pattern": "(?i)\\b(?:Bonus[ -]Aktion|Zusatzaktion)(en)?\\b",
+      "replace": "Bonusaktion\\1"
     },
     {
       "pattern": "(?i)\\bReaktion(en)?\\b",
@@ -67,16 +63,16 @@
       "replace": "Nachteil"
     },
     {
-      "pattern": "(?i)\\bMelee Weapon Attack:\\b",
-      "replace": "Melee Weapon Attack:"
+      "pattern": "(?i)\\bMelee Attack Roll:",
+      "replace": "Nahkampfangriffswurf:"
     },
     {
-      "pattern": "(?i)\\bRanged Weapon Attack:\\b",
-      "replace": "Ranged Weapon Attack:"
+      "pattern": "(?i)\\bRanged Attack Roll:",
+      "replace": "Fernkampfangriffswurf:"
     },
     {
-      "pattern": "(?i)\\bHit:\\b",
-      "replace": "Hit:"
+      "pattern": "(?i)\\bHit:",
+      "replace": "Treffer:"
     }
   ]
 }

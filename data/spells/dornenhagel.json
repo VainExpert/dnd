@@ -1,24 +1,25 @@
 {
   "id": "dornenhagel",
-  "name": "Hail of Thorns",
+  "name": "Dornenhagel",
   "level": 1,
-  "school": "Conjuration",
-  "casting_time": "1 Bonus Action, which you take immediately after hitting a creature with a Ranged weapon",
-  "range": "Self",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Bonusaktion, die du sofort nach dem Schlagen einer Kreatur mit einer Fernkampfwaffe ausführst",
+  "range": "Selbst",
   "components": "V",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Ranger"
   ],
-  "text": "As you hit the creature, this spell creates a rain of thorns that sprouts from your Ranged weapon or ammunition. The target of the attack and each creature within 5 feet of it make a Dexterity saving throw, taking 1d10 Piercing damage on a failed save or half as much damage on a successful one.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+  "text": "Wenn du die Kreatur triffst, erzeugt dieser Zauber einen Dornenregen, der aus deiner Fernkampfwaffe oder Munition sprießt. Das Ziel des Angriffs und jede Kreatur innerhalb von 1,5 m davon machen einen Geschicklichkeits-Sparwurf, wobei 1W10 Stichschaden auf eine gescheiterte Rettung oder halb so viel Schaden auf eine erfolgreiche genommen wird.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 1W10 für jeden Zauberplatz über 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 283,
   "aliases": [
-    "Dornenhagel"
+    "Dornenhagel",
+    "Hail of Thorns"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "dice": "1d10",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "The target of the attack and each creature within 5 feet of it make a Dexterity saving throw, taking 1d10 Piercing damage on a failed save or half as much damage on a successful one.",
+      "text": "Das Ziel des Angriffs und jede Kreatur innerhalb von 1,5 m davon machen einen Geschicklichkeits-Sparwurf, wobei 1W10 Stichschaden auf einem gescheiterten Save oder halb so viel Schaden auf einem erfolgreichen genommen wird.",
       "inferred_from_text": true
     }
   ],
@@ -48,7 +49,7 @@
         "dice": "1d10"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W10 für jeden Zauberplatz über 1.",
       "inferred_from_text": true
     }
   ],
@@ -69,5 +70,9 @@
     "damage",
     "damage-piercing",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Hail of Thorns"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Corrupting Ooze",
+  "name": "Korrupte Oze",
   "size": "Large",
   "type": {
     "type": "ooze",
@@ -41,8 +41,8 @@
   },
   "traits": [
     {
-      "name": "Corrupting Touch",
-      "text": "When a corrupting ooze scores a critical hit or starts its turn with a foe grappled, it can dissolve one leather, metal, or wood item of its choosing in the possession of the target creature. A mundane item is destroyed automatically; a magical item is destroyed if its owner fails to make a successful DC 16 Dexterity saving throw.",
+      "name": "Korrupte Berührung",
+      "text": "Wenn ein korrumpierender Oze einen kritischen Treffer erzielt oder mit einem Feind an die Reihe kommt, kann er ein Leder-, Metall- oder Holzstück seiner Wahl im Besitz der Zielkreatur auflösen. Ein weltlicher Gegenstand wird automatisch zerstört; ein magischer Gegenstand wird zerstört, wenn sein Besitzer keinen erfolgreichen SG-16-Geschicklichkeitsrettungswurf macht.",
       "rolls": [
         {
           "kind": "save",
@@ -53,15 +53,15 @@
       ]
     },
     {
-      "name": "Strong Swimmer",
-      "text": "A corrupting ooze naturally floats on the surface of water. It swims with a pulsating motion that propels it faster than walking speed."
+      "name": "Starker Schwimmer",
+      "text": "Ein korrumpierender Schlamm schwebt auf natürliche Weise auf der Wasseroberfläche. Er schwimmt mit einer pulsierenden Bewegung, die ihn schneller als Gehgeschwindigkeit antreibt."
     }
   ],
   "actions": [
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) bludgeoning damage plus 3 (1d6) acid damage, and the target is grappled (escape DC 13).",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 12 (2W8 + 3) Wuchtschaden plus 3 (1W6) Säureschaden, und das Ziel wird erwischt (Flucht SG 13).",
       "rolls": [
         {
           "kind": "attack",
@@ -72,7 +72,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -96,15 +96,16 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "blindsight 60 ft., tremorsense 60 ft., passive Perception 5",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Blindsicht 18 m, Erschütterungssinn 18 m. Passive Wahrnehmung 5",
   "damage_immunities": [
-    "acid, fire, poison"
+    "Säure, Feuer, Gift"
   ],
   "condition_immunities": [
-    "exhaustion, frightened, paralyzed, petrified, poisoned"
+    "Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
   ],
   "damage_resistances": [
-    "slashing, bludgeoning"
-  ]
+    "Knüppeln, Knüppel"
+  ],
+  "rules_language": "de"
 }

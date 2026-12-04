@@ -54,7 +54,7 @@
         <div class="collection-intro"><div><span class="section-eyebrow">Die Sammlungen des Abenteuerkodex</span><h1>Das Zauberbuch</h1><p>Von kleinen Zaubertricks bis zu mächtiger Magie. Finde den passenden Zauber und lies seine vollständige Wirkung.</p></div><span class="collection-mark" aria-hidden="true">✧</span></div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
           <select id="level" class="select">
-            <option value="">Alle Level</option>
+            <option value="">Alle Grade</option>
             <option value="0">Zaubertrick</option>
             <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option>
             <option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option>
@@ -71,7 +71,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { escapeHtml, loadIndex, loadMany, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, setupCatalog } from "../../lib.js?v=codex-20261008";
+    import { escapeHtml, loadIndex, loadMany, normalizeSpell, buildLookupIndex, renderRichText, renderEntityArtwork, setupCatalog, characterClassLabel } from "../../lib.js?v=codex-20261008";
 
     const grid = document.getElementById("grid");
     const qEl = document.getElementById("q");
@@ -84,11 +84,11 @@
 
     const classes = Array.from(new Set(
       spells.flatMap(s => Array.isArray(s.classes) ? s.classes : [])
-    )).sort((a,b)=>a.localeCompare(b));
+    )).sort((a, b) => characterClassLabel(a).localeCompare(characterClassLabel(b), "de"));
     for (const c of classes) {
       const opt = document.createElement("option");
       opt.value = c;
-      opt.textContent = c;
+      opt.textContent = characterClassLabel(c);
       classEl.appendChild(opt);
     }
 
@@ -103,7 +103,7 @@
       const href = `./spell.html?id=${encodeURIComponent(id)}`;
 
       const level = Number(s.level ?? 0);
-      const levelLabel = level === 0 ? "Zaubertrick" : `Level ${level}`;
+      const levelLabel = level === 0 ? "Zaubertrick" : `Grad ${level}`;
       const tags = [
         s.school ? s.school : null,
         s.ritual ? "Ritual" : null,
@@ -125,7 +125,7 @@
           <div class="mini-body">
             ${s.components ? `<div class="mini-box"><div class="mini-box-title">Komponenten</div><div class="mini-box-text">${escapeHtml(s.components)}</div></div>` : ""}
             ${(s.text || s.html) ? `<div class="mini-box"><div class="mini-box-title">Effekt</div><div class="mini-box-text">${renderRichText(excerpt(s.text || ""), { lookups: { spell: spellLookup }, inlineOnly: true })}</div></div>` : ""}
-            ${(s.classes && s.classes.length) ? `<div class="mini-footer muted">Klassen: ${escapeHtml(s.classes.join(", "))}</div>` : ""}
+            ${(s.classes && s.classes.length) ? `<div class="mini-footer muted">Klassen: ${escapeHtml(s.classes.map(characterClassLabel).join(", "))}</div>` : ""}
           </div>
           <a class="catalog-open" href="${href}">Alle Zauberdetails <span aria-hidden="true">↗</span></a>
         </div>
@@ -136,7 +136,7 @@
       const hay = [
         s.id,
         s.name, s.school, s.casting_time, s.time, s.range, s.duration, s.components,
-        ...(s.classes || []),
+        ...(s.classes || []).map(characterClassLabel),
         s.text, JSON.stringify(s)
       ].join(" ").toLowerCase();
 

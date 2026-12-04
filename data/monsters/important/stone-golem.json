@@ -1,5 +1,5 @@
 {
-  "name": "Stone Golem",
+  "name": "Steingolem",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -37,9 +37,9 @@
   },
   "skills": {},
   "languages": [
-    "understands Common plus two other languages but can't speak"
+    "versteht Common plus zwei andere Sprachen, kann aber nicht sprechen"
   ],
-  "senses": "Darkvision 120 ft.; Passive Perception 10",
+  "senses": "Dunkelsicht 36 m; Passive Wahrnehmung 10",
   "challenge": {
     "cr": "10",
     "xp": 5900,
@@ -47,22 +47,22 @@
   },
   "traits": [
     {
-      "name": "Immutable Form",
-      "text": "The golem can't shape-shift."
+      "name": "Unveränderliche Form",
+      "text": "Der Golem kann sich nicht formen."
     },
     {
-      "name": "Magic Resistance",
-      "text": "The golem has Advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Golem hat den Vorteil, dass er Würfe gegen Zaubersprüche und andere magische Effekte rettet."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The golem makes two attacks, using Slam or Force Bolt in any combination."
+      "name": "Mehrfachangriff",
+      "text": "Der Golem macht zwei Angriffe, mit Slam oder Force Bolt in jeder Kombination."
     },
     {
       "name": "Slam",
-      "text": "Melee Attack Roll: +10, reach 5 ft. Hit: 15 (2d8 + 6) Bludgeoning damage plus 9 (2d8) Force damage.",
+      "text": "Nahkampfangriffswurf: +10, Reichweite 1,5 m. Treffer: 15 (2W8 + 6) Wuchtschaden plus 9 (2W8) Energieschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -90,8 +90,8 @@
       ]
     },
     {
-      "name": "Force Bolt",
-      "text": "Ranged Attack Roll: +9, range 120 ft. Hit: 22 (4d10) Force damage.",
+      "name": "Energiegeschoss",
+      "text": "Fernkampfangriffswurf: +9, Reichweite 36 m. Treffer: 22 (4W10) Energieschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -113,32 +113,33 @@
     }
   ],
   "damage_immunities": [
-    "poison",
-    "psychic"
+    "Gift",
+    "Psychisch"
   ],
   "condition_immunities": [
-    "charmed",
-    "exhaustion",
-    "frightened",
-    "paralyzed",
-    "petrified",
-    "poisoned"
+    "Bezaubert",
+    "Erschöpfung",
+    "Verängstigt",
+    "Gelähmt",
+    "Versteinert",
+    "Vergiftet"
   ],
   "bonus_actions": [
     {
-      "name": "Slow (Recharge 5–6)",
-      "text": "The golem casts the Slow spell, requiring no spell components and using Constitution as the spellcasting ability (spell save DC 17).",
+      "name": "Langsam (Aufladung 5–6)",
+      "text": "Der Golem wirft den Slow-Zauber aus, erfordert keine Zauberkomponenten und verwendet Konstitution als Zaubereifähigkeit (Zauberrettungswurf SG 17).",
       "rolls": [
         {
           "kind": "save",
           "dc": 17,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     }
   ],
   "habitat": [
-    "Any"
-  ]
+    "Beliebig"
+  ],
+  "rules_language": "de"
 }

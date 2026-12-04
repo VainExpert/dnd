@@ -1,24 +1,25 @@
 {
   "id": "dissonantes-fluestern",
-  "name": "Dissonant Whispers",
+  "name": "Dissonantes Flüstern",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "60 feet",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
   "components": "V",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Bard"
   ],
-  "text": "One creature of your choice that you can see within range hears a discordant melody in its mind. The target makes a Wisdom saving throw. On a failed save, it takes 3d6 Psychic damage and must immediately use its Reaction, if available, to move as far away from you as it can, using the safest route. On a successful save, the target takes half as much damage only.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+  "text": "Eine Kreatur deiner Wahl in Reichweite, die du sehen kannst, hört im Geiste eine misstönende Melodie. Das Ziel führt einen Weisheitsrettungswurf aus. Misslingt der Wurf, so erleidet das Ziel 3W6 psychischen Schaden und muss sofort seine Reaktion verwenden, sofern verfügbar, um sich so weit wie möglich von dir zu entfernen. Dabei nimmt es die sicherste Route. Bei einem erfolgreichen Rettungswurf erleidet das Ziel nur halb so viel Schaden.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. wird der Schaden um 1W6 erhöht. Donnerwoge",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 264,
   "aliases": [
-    "Dissonantes Flüstern"
+    "Dissonantes Flüstern",
+    "Dissonant Whispers"
   ],
   "rolls": [
     {
@@ -33,7 +34,7 @@
       "type": "psychic",
       "dice": "3d6",
       "timing": "failed-save",
-      "text": "On a failed save, it takes 3d6 Psychic damage and must immediately use its Reaction, if available, to move as far away from you as it can, using the safest route.",
+      "text": "Bei einem fehlgeschlagenen Save braucht es 3W6 psychischen Schaden und muss sofort seine Reaktion nutzen, wenn verfügbar, um sich so weit wie möglich von dir weg zu bewegen, auf der sichersten Route.",
       "inferred_from_text": true
     }
   ],
@@ -47,7 +48,7 @@
         "dice": "1d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 1.",
       "inferred_from_text": true
     }
   ],
@@ -68,5 +69,9 @@
     "damage",
     "damage-psychic",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Dissonant Whispers"
   ]
 }

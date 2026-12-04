@@ -1,5 +1,5 @@
 {
-  "name": "Lich Hound",
+  "name": "Leichnamshund",
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -33,7 +33,7 @@
     "Perception": 4
   },
   "languages": [
-    "understands Darakhul"
+    "Darakhul versteht"
   ],
   "challenge": {
     "cr": "4",
@@ -42,15 +42,15 @@
   },
   "traits": [
     {
-      "name": "Keen Hearing and Smell",
-      "text": "The lich hound has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      "name": "Scharfes Gehör und scharfer Geruchssinn",
+      "text": "Der Lichhund hat einen Vorteil bei Weisheits- (Wahrnehmungs-)Schecks, die auf Gehör oder Geruch angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 10 (1W12 + 4) Stichschaden. Ist das Ziel eine Kreatur, muss es auf einem SG-14-Stärkerettungswurf gelingen oder anfällig geschlagen werden.",
       "rolls": [
         {
           "kind": "save",
@@ -77,14 +77,14 @@
       ]
     },
     {
-      "name": "Ethereal Jaunt",
+      "name": "Ätherisches Jaunt",
       "type": "special",
-      "text": "As a bonus action, the lich hound can magically shift from the Material Plane to the Ethereal Plane, or vice versa."
+      "text": "Als Bonusaktion kann sich der Lichhund magisch von der materiellen Ebene zur ätherischen Ebene verschieben oder umgekehrt."
     },
     {
       "name": "Gut Rip",
       "type": "special",
-      "text": "As a bonus action, the lich hound tears into any adjacent prone creature, inflicting 19 (3d12) slashing damage. The target must succeed on a DC 14 Constitution saving throw or be incapacitated for 1d4 rounds. An incapacitated creature repeats the saving throw at the end of each of its turns; a successful save ends the condition early.",
+      "text": "Als Bonusaktion reißt der Lichhund in jede benachbarte anfällige Kreatur und verursacht 19 (3W12) Hiebschaden. Das Ziel muss auf einem SG-14-Konstitutionsrettungswurf erfolgreich sein oder für 1W4-Runden außer Gefecht gesetzt werden. Eine unfähig gemachte Kreatur wiederholt den Rettungswurf am Ende jeder ihrer Drehungen; ein erfolgreiches Save beendet den Zustand vorzeitig.",
       "rolls": [
         {
           "kind": "save",
@@ -103,9 +103,9 @@
       ]
     },
     {
-      "name": "Howl",
+      "name": "Heulen",
       "type": "special",
-      "text": "The eerie howl of lich hounds as they close in on their prey plays havoc on the morale of living creatures that hear it. Howling requires and action, and creatures that hear the howl of a lich hound within 100 feet must succeed on a DC 14 Wisdom saving throw or become frightened for 5 rounds. Creatures that successfully save against this effect cannot be affected by a lich hound's howl for 24 hours.",
+      "text": "Das unheimliche Heulen von Lichhunden, wenn sie sich ihrer Beute nähern, verwüstet die Moral der Lebewesen, die es hören. Heulen erfordert und Handeln, und Kreaturen, die das Heulen eines Lichhundes innerhalb von 30 m hören, müssen auf einem SG-14-Weisheitsrettungswurf erfolgreich sein oder 5 Runden lang Angst haben. Kreaturen, welche erfolgreich gegen diesen Effekt sparen, können nicht 24 Stunden lang durch ein Heulen eines Lechhundes beeinflusst werden.",
       "rolls": [
         {
           "kind": "save",
@@ -118,14 +118,15 @@
   ],
   "source": "creature",
   "saving_throws": "Dex +4, Con +4, Cha +3",
-  "senses": "blindsight 100 ft., passive Perception 14",
+  "senses": "Blindsicht 30 m, Passive Wahrnehmung 14",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion, poisoned"
+    "Erschöpfung, vergiftet"
   ],
   "damage_resistances": [
-    "piercing and bludgeoning from nonmagical weapons"
-  ]
+    "Stich und Prügel von nicht-magischen Waffen"
+  ],
+  "rules_language": "de"
 }

@@ -468,8 +468,17 @@ function normalizeVendors(vendors){
     ? vendors
     : (vendors == null || vendors === "" ? [] : [vendors]);
 
+  const names = {
+    "ishmars-magical-sundries": "Ishmars magisches Allerlei", "wizards-tower": "Zaubererturm",
+    "adventurers-shop": "Abenteurerladen", alchemist: "Alchemist", apothecary: "Apotheke",
+    "dwarven-smith": "Zwergenschmied", blacksmith: "Schmied", jeweler: "Juwelier", carpenter: "Schreiner",
+    tailor: "Schneider", "mount-dealer": "Reittierhändler", "tool-shop": "Werkzeugladen",
+    "black-market": "Schwarzmarkt", fishmonger: "Fischhändler", tavern: "Taverne", "fine-arts": "Feine Künste",
+    bookshop: "Bücherladen", leatherworker: "Lederer", temple: "Tempel", loot: "Beute"
+  };
   return source
     .map(entry => repairText(String(entry ?? "")).trim())
+    .map(name => names[slugify(name)] ?? name)
     .filter(Boolean);
 }
 
@@ -754,6 +763,28 @@ export function rollSkill(value) {
   return Object.hasOwn(SKILL_KEYS, key) ? SKILL_KEYS[key] : key;
 }
 
+const SKILL_LABELS = {
+  acrobatics: "Akrobatik", "animal-handling": "Mit Tieren umgehen", arcana: "Arkane Kunde",
+  athletics: "Athletik", deception: "Täuschen", history: "Geschichte", insight: "Motiv erkennen",
+  intimidation: "Einschüchtern", investigation: "Nachforschungen", medicine: "Heilkunde", nature: "Naturkunde",
+  perception: "Wahrnehmung", performance: "Auftreten", persuasion: "Überzeugen", religion: "Religion",
+  "sleight-of-hand": "Fingerfertigkeit", stealth: "Heimlichkeit", survival: "Überlebenskunst"
+};
+
+export function skillLabel(value) {
+  return SKILL_LABELS[rollSkill(value)] ?? value;
+}
+
+const DAMAGE_LABELS = {
+  acid: "Säure", bludgeoning: "Wucht", cold: "Kälte", fire: "Feuer", force: "Energie",
+  lightning: "Blitz", necrotic: "Nekrotisch", piercing: "Stich", poison: "Gift", psychic: "Psychisch",
+  radiant: "Gleißend", slashing: "Hieb", thunder: "Schall"
+};
+
+export function damageTypeLabel(value) {
+  return DAMAGE_LABELS[slugify(value)] ?? value;
+}
+
 function rulesText(record) {
   const description = record.description;
   const text = record.text || (typeof description === "string" ? description : description?.text || description?.html) || record.html ||
@@ -774,9 +805,9 @@ export function extractRolls(record, source) {
   const rolls = new Map();
   const add = entry => rolls.set(JSON.stringify(entry), entry);
   const fixed = new Set();
-  const dcPattern = "(?:DC|SG)\\s*[:=]?\\s*([1-9]\\d?)\\b";
+  const dcPattern = "(?:DC|SG)\\s*[:=–-]?\\s*([1-9]\\d?)\\b";
   for (const [pattern, reverse] of [
-    [`\\b${dcPattern}\\s+${SAVE_PATTERN}\\b`, true],
+    [`\\b${dcPattern}(?:\\s+|\\s*[-–]\\s*)${SAVE_PATTERN}\\b`, true],
     [`\\b${SAVE_PATTERN}\\s*(?::|\\(|,|mit)?\\s*${dcPattern}`, false],
     [`\\b(?:Rettungswurf|Saving Throw)\\s*(?:auf|gegen|:)\\s*(${ABILITY_PATTERN})\\s*[:(,]?\\s*${dcPattern}`, false]
   ]) {
@@ -1419,7 +1450,72 @@ const CODEX_FIELD_LABELS = {
   actions:"Aktionen", bonus_actions:"Bonusaktionen", reactions:"Reaktionen", traits:"Eigenschaften", legendary_actions:"Legendäre Aktionen", legendary_actions_intro:"Legendäre Aktionen – Regeln", legendary_actions_per_round:"Legendäre Aktionen pro Runde", lair_actions:"Hortaktionen", regional_effects:"Regionale Effekte", mythic_actions:"Mythische Aktionen", legendary_description:"Legendäre Beschreibung", cost:"Kosten",
   saving_throws:"Rettungswürfe", skills:"Fertigkeiten", senses:"Sinne", languages:"Sprachen", spellcasting:"Zauberwirken", spells:"Zauber", inventory:"Inventar", background:"Hintergrund", personality:"Persönlichkeit", notes:"Notizen", public_text:"Öffentliches Wissen",
   damage_resistances:"Schadensresistenzen", damage_immunities:"Schadensimmunitäten", damage_vulnerabilities:"Schadensanfälligkeiten", condition_immunities:"Zustandsimmunitäten", darkvision:"Dunkelsicht", blindsight:"Blindsicht", truesight:"Wahrsicht", passive_perception:"Passive Wahrnehmung",
-  description:"Beschreibung", summary:"Überblick", entries:"Regeldetails", prerequisites:"Voraussetzungen", choice_sets:"Auswahlmöglichkeiten", license:"Lizenz", translation_note:"Übersetzungshinweis", levels:"Klassenstufen", starting_equipment:"Startausrüstung", ability_scores:"Attributswerte", ability_score_choices:"Attributsauswahl", skill_proficiencies:"Fertigkeiten", tool_proficiencies:"Werkzeuge", language_choices:"Sprachauswahl", spellcasting_overrides:"Zauberregeln", multiclass_requirements:"Mehrklassen-Voraussetzungen"
+  description:"Beschreibung", summary:"Überblick", entries:"Regeldetails", prerequisites:"Voraussetzungen", choice_sets:"Auswahlmöglichkeiten", license:"Lizenz", translation_note:"Übersetzungshinweis", levels:"Klassenstufen", starting_equipment:"Startausrüstung", ability_scores:"Attributswerte", ability_score_choices:"Attributsauswahl", skill_proficiencies:"Fertigkeiten", tool_proficiencies:"Werkzeuge", language_choices:"Sprachauswahl", spellcasting_overrides:"Zauberregeln", multiclass_requirements:"Mehrklassen-Voraussetzungen",
+  stat_block_name:"Wertekasten", habitat:"Lebensraum", treasure:"Schätze", gear:"Ausrüstung", source_page_number:"Quellenseite", speed_note:"Hinweis zur Bewegungsrate",
+  rolls:"Würfe", healing:"Heilung", dice:"Würfel", timing:"Zeitpunkt", on_success:"Bei Erfolg", alternative:"Alternative", ability:"Attribut", skill:"Fertigkeit", dc:"Schwierigkeitsgrad", kind:"Art", label:"Bezeichnung", attack_type:"Angriffsart", bonus:"Bonus", targets:"Ziele", type_choices:"Arten zur Auswahl",
+  hands_required:"Benötigte Hände", damage_dice:"Schadenswürfel", versatile_damage_dice:"Vielseitiger Schadenswürfel", regional_effects_intro:"Regionale Effekte", lair_actions_intro:"Hortaktionen"
+};
+
+const INTERNAL_RECORD_FIELDS = new Set(["sourceFile", "aliases", "public_aliases", "original_name", "original_text", "rules_language", "resource_key", "inferred_from_text", "inferred_tags", "inferred_equipment"]);
+const ITEM_KINDS = {
+  "wondrous-item":"Wundersamer Gegenstand", "adventuring-gear":"Abenteuerausrüstung", weapon:"Waffe", armor:"Rüstung",
+  wand:"Zauberstab", potion:"Trank", ammunition:"Munition", scroll:"Schriftrolle", ring:"Ring", staff:"Magischer Stab", rod:"Zepter",
+  item:"Gegenstand", instrument:"Instrument", clothing:"Kleidung", container:"Behälter", tool:"Werkzeug", jewelry:"Schmuck",
+  "spellcasting-focus":"Zauberfokus", "equipment-modification":"Ausrüstungsverbesserung", "mount-gear":"Reitzubehör", "holy-symbol":"Heiliges Symbol",
+  modification:"Verbesserung", service:"Dienstleistung", pack:"Ausrüstungspaket", camping:"Lagerausrüstung", "magic-item":"Magischer Gegenstand"
+};
+const RARITY_LABELS = { mundane:"Alltäglich", common:"Gewöhnlich", uncommon:"Ungewöhnlich", rare:"Selten", "very-rare":"Sehr selten", legendary:"Legendär", varies:"Variiert", artifact:"Artefakt" };
+const MASTERY_LABELS = { cleave:"Spalten", graze:"Streifen", nick:"Einkerben", push:"Stoßen", sap:"Auslaugen", slow:"Verlangsamen", topple:"Umstoßen", vex:"Plagen" };
+const CLASS_LABELS = {
+  artificer:"Artifizient", barbarian:"Barbar", bard:"Barde", cleric:"Kleriker", druid:"Druide", fighter:"Kämpfer",
+  monk:"Mönch", paladin:"Paladin", ranger:"Waldläufer", rogue:"Schurke", sorcerer:"Zauberer", warlock:"Hexenmeister", wizard:"Magier"
+};
+
+export function characterClassLabel(value) {
+  return CLASS_LABELS[slugify(value)] ?? value;
+}
+const RULE_TERMS = {
+  magic:"Magie", equippable:"Ausrüstbar", adventuring:"Abenteuer", consumable:"Verbrauchbar", consumed:"Verbrauchbar",
+  utility:"Nützlich", combat:"Kampf", attunement:"Einstimmung", action:"Aktion", defense:"Verteidigung", loads:"Ladungen",
+  bonuses:"Boni", liquid:"Flüssig", travel:"Reise", light:"Licht", movement:"Bewegung", damage:"Schaden", healing:"Heilung",
+  melee:"Nahkampf", ranged:"Fernkampf", both:"Nah- und Fernkampf", concentration:"Konzentration", "saving-throw":"Rettungswurf",
+  "attack-roll":"Angriffswurf", attack:"Angriff", save:"Rettungswurf", check:"Attributswurf", spell:"Zauber", other:"Sonstiger",
+  cantrip:"Zaubertrick", "leveled-spell":"Zauber mit Grad", scaling:"Skalierung", area:"Wirkungsbereich", condition:"Zustand",
+  "bonus-action":"Bonusaktion", reaction:"Reaktion", "on-hit":"Bei einem Treffer", "on-miss":"Bei einem Fehlschlag",
+  "failed-save":"Rettungswurf misslungen", "successful-save":"Rettungswurf gelungen", half:"Halber Schaden",
+  "two-handed":"Zweihändig", finesse:"Finesse", heavy:"Schwer", loading:"Laden", thrown:"Wurfwaffe", versatile:"Vielseitig",
+  reach:"Reichweite", special:"Speziell", armor:"Rüstung", shield:"Schild", hand:"Hand", hands:"Hände",
+  head:"Kopf", eyes:"Augen", neck:"Hals", chest:"Brust", cloak:"Umhang", wrists:"Handgelenke", feet:"Füße", waist:"Taille", back:"Rücken", body:"Körper",
+  ally:"Verbündeter", antagonist:"Gegenspieler", merchant:"Händler", "supporting-character":"Nebenfigur", creature:"Kreatur",
+  feat:"Talent", subclass:"Unterklasse", class:"Klasse", species:"Spezies", race:"Spezies", background:"Hintergrund"
+};
+
+export function ruleTermLabel(value) {
+  const key = slugify(value);
+  const save = key.match(/^save-(str|dex|con|int|wis|cha)$/);
+  if (save) return `${CODEX_FIELD_LABELS[save[1]]}-Rettungswurf`;
+  const damage = key.match(/^damage-(.+)$/);
+  if (damage && DAMAGE_LABELS[damage[1]]) return `Schaden · ${DAMAGE_LABELS[damage[1]]}`;
+  const slot = key.match(/^slot-(.+)$/);
+  if (slot && RULE_TERMS[slot[1]]) return `Ausrüstungsplatz · ${RULE_TERMS[slot[1]]}`;
+  return RULE_TERMS[key] ?? ITEM_KINDS[key] ?? DAMAGE_LABELS[key] ?? value;
+}
+
+export function rulesSourceLabel(value) {
+  if (typeof value !== "string") return "Hausregeln";
+  return value
+    .replace(/\bPlayer['’]s Handbook\b/gi, "Spielerhandbuch")
+    .replace(/\bDungeon Master['’]s Guide\b/gi, "Spielleiterhandbuch")
+    .replace(/\bMonster Manual\b/gi, "Monsterhandbuch")
+    .replace(/^Homebrew$/i, "Hausregeln");
+}
+
+const localizedFieldValues = {
+  rarity: value => RARITY_LABELS[slugify(value)] ?? value,
+  classes: characterClassLabel, item_category: ruleTermLabel, timing: ruleTermLabel, kind: ruleTermLabel, type: ruleTermLabel, range: ruleTermLabel, attack_type: ruleTermLabel, on_success: ruleTermLabel,
+  tags: ruleTermLabel, properties: value => slugify(value) === "light" ? "Leicht" : ruleTermLabel(value), equip_slot: ruleTermLabel, damage_type: damageTypeLabel, type_choices: damageTypeLabel,
+  source: rulesSourceLabel, mastery: value => MASTERY_LABELS[slugify(value)] ?? value,
+  skill: skillLabel, ability: value => CODEX_FIELD_LABELS[rollAbility(value)] ?? value
 };
 
 export function renderRecordValue(value, { lookups = {}, key = "" } = {}){
@@ -1436,24 +1532,23 @@ export function renderRecordValue(value, { lookups = {}, key = "" } = {}){
     const href = safeContentUrl(String(value));
     if (href) return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(value)}</a>`;
   }
-  return renderRichText(String(value), { lookups });
+  return renderRichText(String(localizedFieldValues[key]?.(value) ?? value), { lookups });
 }
 
 export function renderRecordFields(record, { omit = [], lookups = {}, includeEmpty = true } = {}){
   const meaningful = value => value != null && value !== "" && (Array.isArray(value) ? value.some(meaningful) : typeof value === "object" ? Object.values(value).some(meaningful) : true);
-  const fields = Object.entries(record || {}).filter(([key,value]) => !omit.includes(key) && (includeEmpty || meaningful(value)));
+  const fields = Object.entries(record || {}).filter(([key,value]) => !omit.includes(key) && !INTERNAL_RECORD_FIELDS.has(key) && (includeEmpty || meaningful(value)));
   return `<dl class="record-fields">${fields.map(([key,value]) => `<div class="record-field"><dt>${escapeHtml(CODEX_FIELD_LABELS[key] || key.replaceAll("_", " ").replaceAll("-", " "))}</dt><dd>${renderRecordValue(value, { lookups, key })}</dd></div>`).join("")}</dl>`;
 }
 
 export function renderCompleteRecord(record, { lookups = {} } = {}){
-  return `<details class="record-details"><summary>Vollständiger Eintrag · alle Angaben</summary>${renderRecordFields(record, { lookups, omit:["sourceFile"] })}</details>`;
+  return `<details class="record-details"><summary>Vollständiger Eintrag</summary>${renderRecordFields(record, { lookups })}</details>`;
 }
 
 export function itemKindLabel(entry){
-  const labels = { "wondrous-item":"Wundersamer Gegenstand", "adventuring-gear":"Abenteuerausrüstung", weapon:"Waffe", armor:"Rüstung", wand:"Zauberstab", potion:"Trank", ammunition:"Munition", scroll:"Schriftrolle", ring:"Ring", staff:"Magischer Stab", rod:"Zepter", item:"Gegenstand" };
   const type = String(entry.type || "").trim();
   const category = String(entry.item_category || "").trim();
-  const translated = value => labels[value.toLowerCase()] || value;
+  const translated = value => ITEM_KINDS[slugify(value)] || value;
   if (!type || type.toLowerCase() === "item") return translated(category) || "Gegenstand";
   if (!category || category.toLowerCase() === type.toLowerCase()) return translated(type);
   return `${translated(type)} · ${translated(category)}`;
@@ -1552,6 +1647,7 @@ export function normalizeItem(raw){
     description_html: cleanHtml,
     attunement_text: attText,
     attunement: attBool,
+    rarity: RARITY_LABELS[slugify(raw.rarity)] ?? raw.rarity,
     price: formatPrice(raw.price),
     weight: formatWeight(raw.weight),
     weight_value: weightValue(raw.weight),
@@ -1628,27 +1724,23 @@ function normalizeMonsterChallenge(challenge){
 }
 
 function normalizeMonsterAlignment(al){
-  return mapValue(al, {
-    "lawful good": "gesetzestreu-gut",
-    "gesetzestreu-gut": "gesetzestreu-gut",
-    "gesetztreu-gut": "gesetzestreu-gut",
-    "neutral good": "neutral-gut",
-    "neutral-gut": "neutral-gut",
-    "chaotic good": "chaotisch-gut",
-    "chaotisch-gut": "chaotisch-gut",
-    "lawful neutral": "gesetzestreu-neutral",
-    "gesetzestreu-neutral": "gesetzestreu-neutral",
-    "gesetztreu-neutral": "gesetzestreu-neutral",
+  const value = typeof al === "string" ? al.replaceAll("-", " ") : al;
+  return mapValue(value, {
+    "lawful good": "rechtschaffen gut",
+    "gesetzestreu gut": "rechtschaffen gut",
+    "gesetztreu gut": "rechtschaffen gut",
+    "neutral good": "neutral gut",
+    "chaotic good": "chaotisch gut",
+    "lawful neutral": "rechtschaffen neutral",
+    "gesetzestreu neutral": "rechtschaffen neutral",
+    "gesetztreu neutral": "rechtschaffen neutral",
     neutral: "neutral",
-    "chaotic neutral": "chaotisch-neutral",
-    "chaotisch-neutral": "chaotisch-neutral",
-    "lawful evil": "gesetzestreu-böse",
-    "gesetzestreu-böse": "gesetzestreu-böse",
-    "gesetztreu-böse": "gesetzestreu-böse",
-    "neutral evil": "neutral-böse",
-    "neutral-böse": "neutral-böse",
-    "chaotic evil": "chaotisch-böse",
-    "chaotisch-böse": "chaotisch-böse",
+    "chaotic neutral": "chaotisch neutral",
+    "lawful evil": "rechtschaffen böse",
+    "gesetzestreu böse": "rechtschaffen böse",
+    "gesetztreu böse": "rechtschaffen böse",
+    "neutral evil": "neutral böse",
+    "chaotic evil": "chaotisch böse",
     unaligned: "gesinnungslos",
     gesinnungslos: "gesinnungslos"
   });
@@ -1723,11 +1815,13 @@ export function normalizeMonster(raw){
   if (!raw || typeof raw !== "object") return raw;
   raw = deepRepair(raw);
   const rawType = raw.type_data ?? raw.type;
+  const id = raw.id || raw.slug || raw.sourceFile?.split("/").at(-1)?.replace(/\.json$/i, "");
 
   // If it already looks like the site schema, keep it.
   if (raw.abilities && raw.hp && raw.speed && raw.ac != null) {
     return {
       ...raw,
+      ...(id ? { id } : {}),
       ...creatureActionFields(raw),
       size: normalizeMonsterSize(raw.size),
       type: rawType && typeof rawType === "object"
@@ -1784,6 +1878,7 @@ export function normalizeMonster(raw){
 
   return {
     ...raw,
+    ...(id ? { id } : {}),
     size,
     type,
     alignment,
@@ -1814,19 +1909,22 @@ function lowerAbilityMap(scores){
   return out;
 }
 
-function formatMovementDistance(value){
-  if (value == null || value === "") return "";
-  if (typeof value === "number" && Number.isFinite(value)) return `${trimTrailingZeros(value)} m`;
+const distanceNumber = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 2 });
 
+export function formatDistanceInMetres(value, unit = "ft") {
+  if (value == null || value === "") return "";
   const text = repairText(String(value)).trim();
-  if (!text) return "";
-  if (/^-?\d+(?:[.,]\d+)?$/.test(text)) return `${text} m`;
-  return text;
+  const distance = text.match(/^(-?\d+(?:[.,]\d+)?)\s*(m|ft\.?|feet|Fuß)?(\s*\([^)]+\))?$/i);
+  if (!distance) return text;
+  const number = Number(distance[1].replace(",", "."));
+  const inMetres = (distance[2] ?? unit).toLowerCase() === "m";
+  const qualifier = (distance[3] || "").replace(/\(hover\)/i, "(Schweben)");
+  return `${distanceNumber.format(inMetres ? number : number * 0.3)} m${qualifier}`;
 }
 
-export function formatSpeedList(speed){
+export function formatSpeedList(speed, unit = "m"){
   if (!speed) return "";
-  if (typeof speed === "string" || typeof speed === "number") return formatMovementDistance(speed);
+  if (typeof speed === "string" || typeof speed === "number") return formatDistanceInMetres(speed, unit);
   if (typeof speed !== "object") return "";
 
   const order = ["walk", "fly", "swim", "climb", "burrow"];
@@ -1840,7 +1938,7 @@ export function formatSpeedList(speed){
 
   return order
     .map(key => {
-      const text = formatMovementDistance(speed[key]);
+      const text = formatDistanceInMetres(speed[key], unit);
       return text ? `${labels[key]} ${text}` : "";
     })
     .filter(Boolean)
@@ -2084,8 +2182,8 @@ export function renderRuleRolls(record, source) {
   const names = { str: "Stärke", dex: "Geschicklichkeit", con: "Konstitution", int: "Intelligenz", wis: "Weisheit", cha: "Charisma" };
   const parts = extractRolls(record, source).map(roll => {
     if (roll.kind === "check" && Number.isSafeInteger(roll.dc)) {
-      const subject = roll.label || (roll.skill ? roll.skill.replaceAll("-", " ") : names[rollAbility(roll.ability)]);
-      return escapeHtml([subject, `Attributsprobe · SG ${roll.dc}`].filter(Boolean).join(" · "));
+      const subject = roll.label || (roll.skill ? skillLabel(roll.skill) : names[rollAbility(roll.ability)]);
+      return escapeHtml([subject, `Attributswurf · SG ${roll.dc}`].filter(Boolean).join(" · "));
     }
     if (roll.kind === "save" && (rollAbility(roll.ability) || Number.isSafeInteger(roll.dc))) {
       const dc = Number.isSafeInteger(roll.dc) ? `SG ${roll.dc}` : roll.dc_source === "caster" ? "SG des Zaubernden" : "";
@@ -2100,11 +2198,14 @@ export function renderRuleRolls(record, source) {
   }).filter(Boolean);
   if (source === "creature" && Array.isArray(record.damage)) {
     const timings = { "on-hit": "Treffer", "on-miss": "Fehlschlag", "failed-save": "Rettungswurf misslungen", "successful-save": "Rettungswurf gelungen" };
+    const damageName = type => ({ necrotic: "Nekrotischer Schaden", psychic: "Psychischer Schaden", radiant: "Gleißender Schaden" })[type]
+      ?? (DAMAGE_LABELS[type] ? `${DAMAGE_LABELS[type]}schaden` : type && type !== "varies" ? `${type} · Schaden` : "Schaden");
     for (const damage of record.damage) {
       const value = damage.dice || (Number.isSafeInteger(damage.amount) ? String(damage.amount) : "");
       if (!value) continue;
-      const type = damage.type_choices?.join(" / ") || (damage.type === "ability-score" ? damage.ability : damage.type === "varies" ? "" : damage.type);
-      const label = [value, type, damage.type === "ability-score" ? "Attributsschaden" : "Schaden", timings[damage.timing],
+      const type = damage.type === "ability-score" ? ["Attributsschaden", names[rollAbility(damage.ability)]].filter(Boolean).join(" · ")
+        : damage.type_choices?.map(damageName).join(" / ") || damageName(damage.type);
+      const label = [damage.dice ? formatRollExpression(value) : value, type, timings[damage.timing],
         damage.on_success === "half" ? "halbiert bei Erfolg" : "", damage.alternative ? "alternativ" : ""].filter(Boolean).join(" ");
       parts.push(damage.dice ? renderRollExpressionHtml(damage.dice, label) : escapeHtml(label));
     }

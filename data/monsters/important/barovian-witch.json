@@ -1,5 +1,5 @@
 {
-  "name": "Barovian Witch",
+  "name": "Barovische Hexe",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,7 +33,7 @@
     "Perception": 2
   },
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "1/2",
@@ -42,13 +42,13 @@
   },
   "traits": [
     {
-      "name": "Spellcasting",
-      "text": "The witch is a 3rd-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). The witch has the following wizard spells prepared:\n\n* Cantrips (at will): <i>mage hand, prestidigitation, ray of frost</i>\n\n* 1st level (4 slots): <i>ray of sickness, sleep, Tasha's hideous laughter</i>\n\n* 2nd level (2 slots): <i>alter self, invisibility</i>",
+      "name": "Zauberwirken",
+      "text": "Die Hexe ist eine 3Zauberer der rd-level. Seine Zaubererfähigkeit ist Intelligenz (Zauberrettungswurf-SG) 12, +4 Die Hexe hat folgende Zaubersprüche vorbereitet:\n\n* Cantrips (nach Belieben): <i>Magierhand, Prestidigitation, Froststrahl</i>\n\n* 1. Ebene (4 Slots): <i>Krankheitsstrahl, Schlaf, Taschas abscheuliches Gelächter</i>\n\n* 2. Ebene (2 Slots): <i>Selbst verändern, Unsichtbarkeit</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 12,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -62,9 +62,9 @@
   ],
   "actions": [
     {
-      "name": "Claws (Requires Alter Self)",
+      "name": "Claws (erfordert Gestalt verändern)",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6+1) slashing damage. This attack is magical.",
+      "text": "Nahkampfwaffenangriff: +3 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W6+1) Hiebschaden. Dieser Angriff ist magisch.",
       "rolls": [
         {
           "kind": "attack",
@@ -85,9 +85,9 @@
       ]
     },
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 2 (1d4) piercing damage.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +2, Reichweite 1,5 m oder Reichweite 6/18 m, ein Ziel. Treffer: 2 (1W4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -109,9 +109,10 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60 ft.",
+  "senses": "Dunkelsicht 18 m.",
   "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/barovian-witch",
   "aliases": [
     "Barovianische Hexe"
-  ]
+  ],
+  "rules_language": "de"
 }

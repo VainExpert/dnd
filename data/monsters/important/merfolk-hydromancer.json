@@ -36,7 +36,7 @@
   },
   "languages": [
     "Aquan",
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "9",
@@ -45,21 +45,21 @@
   },
   "traits": [
     {
-      "name": "Amphibious",
-      "text": "The merfolk can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Das Merfolk kann Luft und Wasser atmen."
     },
     {
-      "name": "Aquatic Travel",
-      "text": "The merfolk uses surges of conjured\nwater to propel its body forward when on land, allowing\nit to move rapidly despite its lack of standard ground\ntravel."
+      "name": "Aquatische Reisen",
+      "text": "Das Merfolk verwendet Wellen von beschworenem Wasser, um seinen Körper an Land vorwärts zu treiben, so dass es sich trotz seines Mangels an Standard-Bodenreisen schnell bewegen kann."
     },
     {
-      "name": "Spellcasting",
-      "text": "The merfolk is a 12th-level spellcaster. Its\nspellcasting ability is Intelligence (spell save DC 16, +8\nto hit with spell attacks). It has the following Wizard\nspells prepared:\n\n* Cantrips (at will): <i>dancing lights, frostbite, shape water</i>\n\n* 1st level (4 slots): <i>comprehend languages, shield, silent image</i>\n\n* 2nd level (3 slots): <i>blur, hold person</i>\n\n* 3rd level (3 slots): <i>tidal wave, wall of water</i>\n\n* 4th level (3 slots): <i>control water, greater invisibility, watery sphere</i>\n\n* 5th level (2 slots): <i>cone of cold, dominate person</i>\n\n* 6th level (1 slots): <i>globe of invulnerability, otiluke’s freezing sphere</i>",
+      "name": "Zauberwirken",
+      "text": "Der Merfolk ist ein Zauberer der 12. Stufe. Seine Zaubereifähigkeit ist Intelligenz (Zauberrettungswurf SG 16, +8, um mit Zauberangriffen zu treffen).\n\n* Cantrips (nach Belieben): <i>Tanzlampen, Erfrierungen, Formwasser</i>\n\n* 1. Ebene (4 Slots): <i>Sprachen verstehen, Schild, stilles Bild</i>\n\n* 2. Ebene (3 Slots): <i>Unschärfer, Halteperson</i>\n\n* 3. Ebene (3 Slots): <i>Gezeitenwelle, Wasserwand</i>\n\n* 4. Ebene (3 Slots): <i>Kontrollwasser, größere Unsichtbarkeit, wässrige Kugel</i>\n\n* 5. Ebene (2 Slots): <i>Kegel der Kälte, dominierende Person</i>\n\n* 6. Ebene (1 Slots): <i>Globus der Unverwundbarkeit, Otiluke Gefrierkugel</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 16,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -73,14 +73,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The merfolk makes two attacks with its\nstaff."
+      "text": "Der Merfolk macht zwei Angriffe mit seinen Mitarbeitern."
     },
     {
-      "name": "Staff",
+      "name": "Personal",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5ft., one\ntarget. Hit: 6 (1d8 + 2) bludgeoning damage plus 14\n(3d8) cold damage.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 6 (1W8 + 2) Wuchtschaden plus 14 (3W8) Kälteschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -108,9 +108,9 @@
       ]
     },
     {
-      "name": "Torrent of Water",
+      "name": "Wasserströmung",
       "type": "special",
-      "text": "Target creature within 60 feet must\nsucceed on a DC 16 Dexterity saving throw or take 33\n(6d10) cold damage as a powerful torrent of freezing\nwater flows over them. If a creature fails this saving\nthrow by 10 or more, its movement speed is reduced\nto 10 ft. on its next turn.",
+      "text": "Zielkreatur innerhalb 18 m muss auf einem DC erfolgreich sein 16 Geschicklichkeit sparend werfen oder nehmen 33 (6W10Kälteschaden als ein mächtiger Strom von eiskaltem Wasser fließt über sie. Wenn eine Kreatur versagt diese rettende werfen durch 10 oder mehr, seine Bewegungsgeschwindigkeit ist reduziert auf 3 m. Bei seinem nächsten Turn.",
       "rolls": [
         {
           "kind": "save",
@@ -130,9 +130,9 @@
       ]
     },
     {
-      "name": "Tether of the Tides (Recharge 5-6)",
+      "name": "Tether der Gezeiten (Aufladung 5-6)",
       "type": "special",
-      "text": "The merfolk binds\ntwo targets together with a stream of ice cold water. If\neither target tries to move more than 20 feet away\nfrom its bound partner, it must expend 2 feet of\nmovement for every 1 foot traveled and it takes 11\n(2d10) cold damage for every 5 feet traveled.",
+      "text": "Wenn eines der beiden Ziele versucht, sich mehr als 6 m von seinem gebundenen Partner zu entfernen, muss es 0,6 m Bewegung für jeden 0,3 m aufwenden und es braucht 11 (2W10) Kälteschaden für jeden 1,5 m.",
       "damage": [
         {
           "type": "cold",
@@ -144,10 +144,11 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Int +8, Wis +7, Cha +6",
-  "senses": "darkvision 60 ft., passive Perception 13",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
-  ]
+    "Prügeln, Stich und Zerkleinern von Schäden durch nicht-magische Waffen"
+  ],
+  "rules_language": "de"
 }

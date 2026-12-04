@@ -1,5 +1,5 @@
 {
-  "name": "Remote Traveler",
+  "name": "Fernreisende",
   "size": "Medium",
   "type": {
     "type": "construct",
@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "2",
@@ -38,12 +38,12 @@
   },
   "traits": [
     {
-      "name": "Antimagic Susceptibility",
-      "text": "The traveler is incapacitated\nwhile in the area of an antimagic field. If targeted by\ndispel magic, the armor must succeed on a Constitution\nsaving throw against the caster's spell save DC or fall\nunconscious for 1 minute."
+      "name": "Antimagische Anfälligkeit",
+      "text": "Wenn die Panzerung durch Magie abgefeuert wird, muss sie auf einen konstitutionssichernden Wurf gegen den Zauber des Zauberers, Save DC, erfolgreich sein oder für 1 Minute bewusstlos fallen."
     },
     {
-      "name": "Homunculus Cage",
-      "text": "The flail on the traveler's polearm flail\nis actually a small metal cage containing an angry\nhomunculus. While the traveler is grappled, restrained,\nor incapacitated, a creature can use its action to make a\nDC 14 Dexterity (Sleight of Hand) check to open the\ncage, releasing the homunculus. Once freed, the\nhomunculus doesn't attack when the traveler attacks\nwith the cage, and the homunculus becomes hostile to\nthe traveler.",
+      "name": "Homunculus-Käfig",
+      "text": "Die Schlägerei auf dem Polarmschlag des Reisenden ist eigentlich ein kleiner Metallkäfig, der einen wütenden Homunkulus enthält. Während der Reisende mitgenommen, zurückgehalten oder handlungsunfähig gemacht wird, kann eine Kreatur ihre Aktion dazu verwenden, einen SG 14 Geschicklichkeits-Check (Sleight of Hand) durchzuführen, um den Käfig zu öffnen und den Homunkulus freizugeben. Einmal befreit, greift der Homunkulus nicht an, wenn der Reisende mit dem Käfig angreift, und der Homunkuluß wird feindselig gegenüber dem Reisenden.",
       "rolls": [
         {
           "kind": "check",
@@ -55,15 +55,15 @@
       ]
     },
     {
-      "name": "Remote Bond",
-      "text": "The traveler follows its pilot's telepathic\ncommands as long as they are both on the same plane\nof existence. In the absence of any such commands, the\ntraveler defends itself (and its pilot, if present). The\ntraveler does not need a command to use its reaction,\nfor example to make an attack of opportunity.\nThe traveler adds its pilot's proficiency bonus to its\ndamage rolls, and its proficiency bonus times its level to\nits hit point maximum (included in its statistics)."
+      "name": "Fernanleihen",
+      "text": "Der Reisende folgt den telepathischen Befehlen seines Piloten, solange sie sich beide auf derselben Existenzebene befinden. In Ermangelung solcher Befehle verteidigt sich der Reisende selbst (und gegebenenfalls sein Pilot). Der Reisende braucht keinen Befehl, um seine Reaktion zu nutzen, beispielsweise um einen Angriff der Gelegenheit durchzuführen. Der Reisende fügt seinen Leistungsbonus zu seinen Schadenswürfen hinzu und sein Leistungsbonus mal seinem Niveau bis zum Trefferpunktmaximum (in seinen Statistiken enthalten)."
     }
   ],
   "actions": [
     {
       "name": "Slam",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one\ntarget. Hit: 5 (1d6 + 4) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 5 (1W6 + 4) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -84,9 +84,9 @@
       ]
     },
     {
-      "name": "Homunculus Cage",
+      "name": "Homunculus-Käfig",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit,\nreach 10 ft., one target. Hit: 7 (1d6 + 4) bludgeoning\ndamage, and if the target is a creature, the homunculus\nmakes a bite attack against it.\n\nThe homunculus' bite attack has a +4 to hit. On hit,\nthe attack deals 1 piercing damage, and the target must\nsucceed on a DC 10 Constitution saving throw or be\npoisoned for 1 minute. If the saving throw fails by 5 or\nmore, the target is instead poisoned for 5 (1d10)\nminutes and unconscious while poisoned in this way.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 3 m, ein Ziel. Treffer: 7 (1W6 + 4) Wuchtschaden, und wenn das Ziel eine Kreatur ist, macht der Homunkulus einen Bissangriff gegen sie.\n\nDer Bissangriff des Homunkulus hat eine +4 zu treffen. Beim Treffer handelt der Angriff 1 Stichschaden, und das Ziel muss auf einem SG-10-Vertrauenswurf erfolgreich sein oder für 1 Minute vergiftet werden. Wenn der Rettungswurf um 5 oder mehr fehlschlägt, wird das Ziel stattdessen für 5 (1W10) Minuten und bewusstlos vergiftet, während es auf diese Weise vergiftet wird.",
       "rolls": [
         {
           "kind": "save",
@@ -118,18 +118,19 @@
       ]
     },
     {
-      "name": "Mend (3/Day)",
+      "name": "Mend (3 pro Tag)",
       "type": "special",
-      "text": "The traveler's pilot remotely casts\nmending on the traveler, causing it to regain 6 (1d6 + 3)\nhit points."
+      "text": "Der Pilot des Reisenden greift den Reisenden aus der Ferne aus und lässt ihn 6 (1W6 + 3) Trefferpunkte zurückgewinnen."
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 12",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Blindsicht 18 m (blind über diesen Radius hinaus), passive Wahrnehmung 12",
   "damage_immunities": [
-    "poison, psychic"
+    "Gift, Psyche"
   ],
   "condition_immunities": [
-    "blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned"
-  ]
+    "geblendet, bezaubert, ohnmächtig, Erschöpfung, verängstigt, gelähmt, versteinert, vergiftet"
+  ],
+  "rules_language": "de"
 }

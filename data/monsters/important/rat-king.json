@@ -1,5 +1,5 @@
 {
-  "name": "Rat King",
+  "name": "Rattenkönig",
   "size": "Medium",
   "type": {
     "type": "monstrosity",
@@ -32,8 +32,8 @@
     "Stealth": 6
   },
   "languages": [
-    "Common",
-    "Thieves' Cant"
+    "Gemeinsprache",
+    "Diebessprache"
   ],
   "challenge": {
     "cr": "5",
@@ -42,12 +42,12 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The rat king has advantage on Wisdom (Perception) checks that rely on smell."
+      "name": "Scharfer Geruchssinn",
+      "text": "Der Rattenkönig hat einen Vorteil bei Weisheits- (Wahrnehmungs-)Schecks, die auf Geruch angewiesen sind."
     },
     {
-      "name": "Plague of Ill Omen",
-      "text": "The rat king radiates a magical aura of misfortune in a 30-foot radius. A foe of the rat king that starts its turn in the aura must make a successful DC 14 Charisma saving throw or be cursed with bad luck until the start of its next turn. When a cursed character makes an attack roll, ability check, or saving throw, it must subtract 1d4 from the result.",
+      "name": "Pest von Ill Omen",
+      "text": "Der Rattenkönig strahlt eine magische Aura des Unglücks in einem Radius von 9 m aus. Ein Feind des Rattenkönigs, der seine Wendung in der Aura beginnt, muss einen erfolgreichen SG-14-Charismarettungswurf machen oder bis zum Beginn seiner nächsten Wendung mit Pech verflucht werden. Wenn ein verfluchter Charakter einen Angriffswurf, eine Fähigkeitsprüfung oder einen Rettungswurf macht, muss er 1W4 vom Ergebnis abziehen.",
       "rolls": [
         {
           "kind": "save",
@@ -60,14 +60,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The rat king makes four bite attacks."
+      "text": "Der Rattenkönig macht vier Bissangriffe."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage, and a bitten creature must succeed on a DC 15 Constitution saving throw or be infected with a disease. A diseased creature gains one level of exhaustion immediately. When the creature finishes a long rest, it must repeat the saving throw. On a failure, the creature gains another level of exhaustion. On a success, the disease does not progress. The creature recovers from the disease if its saving throw succeeds after two consecutive long rests or if it receives a lesser restoration spell or comparable magic. The creature then recovers from one level of exhaustion after each long rest.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 10 (2W6 + 3) Stichschaden, und eine gebissene Kreatur muss auf einem SG-15-Konstitutionsrettungswurf erfolgreich sein oder mit einer Krankheit infiziert sein. Eine erkrankte Kreatur erhält sofort eine Erschöpfungsstufe. Wenn die Kreatur eine lange Pause beendet, muss sie den Rettungswurf wiederholen. Bei einem Misserfolg gewinnt die Kreatur eine weitere Erschöpfungsstufe an. Bei einem Erfolg schreitet die Krankheit nicht voran. Die Kreatur erholt sich von der Krankheit, wenn ihr Rettungswurf nach zwei aufeinander folgenden langen Ruhepausen erfolgreich ist oder wenn sie einen geringeren Wiederherstellungszauber oder vergleichbaren Zauber erhält. Die Kreatur genest dann nach jeder langen Ruhepause von einer Erschöpfungsstufe wieder.",
       "rolls": [
         {
           "kind": "save",
@@ -94,27 +94,28 @@
       ]
     },
     {
-      "name": "Summon Swarm (1/Day)",
+      "name": "Summon Swarm (1 pro Tag)",
       "type": "special",
-      "text": "The rat king summons three swarms of rats. The swarms appear immediately within 60 feet of the rat king. They can appear in spaces occupied by other creatures. The swarms act as allies of the rat king. They remain for 1 hour or until the rat king dies."
+      "text": "Der Rattenkönig ruft drei Rattenschwärme herbei. Die Schwärme erscheinen unmittelbar im Umkreis von 18 m um den Rattenkönig. Sie können in Räumen erscheinen, die von anderen Lebewesen besetzt sind. Die Schwärme fungieren als Verbündete des Rattenkönigs. Sie bleiben 1 Stunde oder bis der Rattenkönig stirbt."
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 12",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 12",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "charmed, frightened, paralyzed, petrified, prone, restrained, stunned"
+    "bezaubert, verängstigt, gelähmt, versteinert, anfällig, zurückhaltend, betäubt"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, slashing"
+    "Prügeln, Stich, Aufschneiden"
   ],
   "reactions": [
     {
       "name": "Absorption",
-      "text": "When the rat king does damage to a rat or rat swarm, it can absorb the rat, or part of the swarm, into its own mass. The rat king regains hit points equal to the damage it did to the rat or swarm."
+      "text": "Wenn der Rattenkönig einer Ratte oder einem Rattenschwarm Schaden zufügt, kann er die Ratte oder einen Teil des Schwarms in seine eigene Masse aufnehmen. Der Rattenkönig gewinnt Trefferpunkte zurück, die dem Schaden entsprechen, den er der Ratte oder dem Schwarm zugefügt hat."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

@@ -34,8 +34,8 @@
     "Stealth": 6
   },
   "languages": [
-    "Celestial",
-    "Common; telepathy 100 ft."
+    "Celestisch",
+    "Common; telepathy 30 m."
   ],
   "challenge": {
     "cr": "4",
@@ -44,19 +44,19 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The ratatosk's spellcasting attribute is Charisma (save DC 14). It can innately cast the following spells without requiring material or somatic components:\n\nAt will: animal messenger, message, vicious mockery\n\n1/day each: commune, mirror image\n\n3/day each: sending, suggestion"
+      "name": "Angeborenes Zauberwirken",
+      "text": "Das Zauberattribut des Ratatosk lautet Charisma (außer SG 14), das von Natur aus die folgenden Zauber wirken kann, ohne dass materielle oder somatische Komponenten erforderlich sind:\n\nBeliebig: Tierbote, Botschaft, bösartiger Spott\n\n1 pro Tag: Gemeinde, Spiegelbild\n\n3 pro Tag jeweils: Senden, Vorschlag"
     },
     {
       "name": "Skitter",
-      "text": "The ratatosk can take the Dash, Disengage, or Hide action as a bonus action on each of its turns."
+      "text": "Der Ratatosk kann die Aktion Dash, Disengage oder Hide als Bonusaktion auf jeder seiner Umdrehungen nehmen."
     }
   ],
   "actions": [
     {
       "name": "Gore",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 1 piercing damage plus 14 (4d6) psychic damage and the target must make a successful DC 14 Wisdom saving throw or be charmed for 1 round. While charmed in this way, the creature regards one randomly determined ally as a foe.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 1 Stichschaden plus 14 (4W6) psychischer Schaden und das Ziel muss einen erfolgreichen SG-14-Weisheitsrettungswurf machen oder für 1 Runde verzaubert werden. Während auf diese Weise verzaubert wird, betrachtet die Kreatur einen zufällig bestimmten Verbündeten als Feind.",
       "rolls": [
         {
           "kind": "save",
@@ -89,21 +89,21 @@
       ]
     },
     {
-      "name": "Divisive Chatter (recharge 5-6)",
+      "name": "Divisive Chatter (Aufladung 5-6)",
       "type": "special",
-      "text": "Up to six creatures within 30 feet that can hear the ratatosk must make DC 14 Charisma saving throws. On a failure, the creature is affected as if by a confusion spell for 1 minute. An affected creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      "text": "Bis zu sechs Kreaturen innerhalb von 9 m, die den Ratatosk hören können, müssen SG 14 Charisma-Sparwürfe machen. Bei einem Misserfolg wird die Kreatur für 1 Minute wie durch einen Verwirrungszauber beeinflusst. Eine betroffene Kreatur wiederholt den Rettungswurf am Ende jeder ihrer Drehungen und beendet den Effekt auf sich selbst auf einen Erfolg."
     }
   ],
   "source": "creature",
   "saving_throws": "Wis +4, Cha +6",
-  "senses": "darkvision 60 ft., passive Perception 10",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 10",
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing damage from nonmagical weapons"
+    "Prügeln, Stich und Zerkleinern von Schäden durch nicht-magische Waffen"
   ],
   "reactions": [
     {
-      "name": "Desperate Lies",
-      "text": "A creature that can hear the ratatosk must make a DC 14 Wisdom saving throw when it attacks the ratatosk. If the saving throw fails, the creature still attacks, but it must choose a different target creature. An ally must be chosen if no other enemies are within the attack's reach or range. If no other target is in the attack's range or reach, the attack is still made (and ammunition or a spell slot is expended, if appropriate) but it automatically misses and has no effect.",
+      "name": "Verzweifelte Lügen",
+      "text": "Eine Kreatur, die den Ratatosk hören kann, muss einen SG-14-Weisheitsrettungswurf machen, wenn sie den Ratatosk angreift. Wenn der Rettungswurf fehlschlägt, greift die Kreatur immer noch an, aber sie muss eine andere Zielkreatur wählen. Ein Verbündeter muss gewählt werden, wenn keine anderen Feinde in Reichweite oder Reichweite des Angriffs sind. Wenn kein anderes Ziel in Reichweite oder Reichweite ist, wird der Angriff immer noch durchgeführt (und Munition oder ein Zauberplatz wird gegebenenfalls ausgegeben), aber es geht automatisch aus und hat keine Wirkung.",
       "rolls": [
         {
           "kind": "save",
@@ -113,5 +113,6 @@
         }
       ]
     }
-  ]
+  ],
+  "rules_language": "de"
 }

@@ -1,24 +1,25 @@
 {
   "id": "zauberhafte-explosion",
-  "name": "Sorcerous Burst",
+  "name": "Zauberhafte Explosion",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer"
   ],
-  "text": "You cast sorcerous energy at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.\n\nIf you roll an 8 on a d8 for this spell, you can roll another d8, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier.\n\nCantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+  "text": "Du wirfst zauberhafte Energie auf eine Kreatur oder ein Objekt in Reichweite. Führe einen Fernzauberangriff gegen das Ziel aus. Bei einem Treffer nimmt das Ziel 1W8 Schaden von einem Typ, den du wählst: Säure, Kälte, Feuer, Blitz, Gift, Psychic oder Donner.\n\nWenn du einen 8 bei einem d8 Für diesen Zauber kannst du ein weiteres d rollen8, und fügen Sie es dem Schaden hinzu.8s, die Sie dem Schaden des Zaubers hinzufügen können, entspricht Ihrem Zauberkraft-Modifikator.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W8, wenn Sie die Stufen 5 (2W8), 11 (3W8) und 17 (4W8) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 318,
   "aliases": [
-    "Zauberhafte Explosion"
+    "Zauberhafte Explosion",
+    "Sorcerous Burst"
   ],
   "rolls": [
     {
@@ -43,7 +44,7 @@
         "thunder"
       ],
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d8 damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W8 Schaden eines Typs, den Sie wählen: Säure, Kälte, Feuer, Blitz, Gift, Psychic oder Thunder.",
       "inferred_from_text": true
     }
   ],
@@ -67,7 +68,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W8, wenn Sie die Stufen 5 (2W8), 11 (3W8) und 17 (4W8) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -100,5 +101,9 @@
     "damage-psychic",
     "damage-thunder",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Sorcerous Burst"
   ]
 }

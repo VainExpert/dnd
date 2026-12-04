@@ -1,25 +1,26 @@
 {
   "id": "magisches-geschoss",
-  "name": "Magic Missile",
+  "name": "Magisches Geschoss",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.\n\nUsing a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level above 1.",
+  "text": "Du erschaffst drei leuchtende Wurfpfeile aus magischer Energie. Jeder Wurfpfeil trifft eine Kreatur deiner Wahl in Reichweite, die du sehen kannst. Ein Wurfpfeil fügt seinem Ziel 1W4+1 Energieschaden zu. Die Wurfpfeile treffen alle gleichzeitig. Du kannst bestimmen, ob sie dieselbe oder verschiedene Kreaturen treffen.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. erzeugt der Zauber einen weiteren Wurfpfeil.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 295,
   "aliases": [
-    "Magisches Geschoss"
+    "Magisches Geschoss",
+    "Magic Missile"
   ],
   "damage": [
     {
@@ -34,7 +35,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erzeugt der Zauber einen weiteren Pfeil für jede Zauberschlitzstufe über 1.",
       "inferred_from_text": true
     }
   ],
@@ -51,5 +52,9 @@
     "damage",
     "damage-force",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Magic Missile"
   ]
 }

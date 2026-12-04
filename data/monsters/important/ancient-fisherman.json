@@ -1,5 +1,5 @@
 {
-  "name": "Ancient Fisherman",
+  "name": "Alte Fischer",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -35,7 +35,7 @@
     "Survival": 6
   },
   "languages": [
-    "any three languages"
+    "Drei beliebige Sprachen"
   ],
   "challenge": {
     "cr": "5",
@@ -44,17 +44,17 @@
   },
   "traits": [
     {
-      "name": "Aquatic Expert",
-      "text": "The fisherman can hold his breath\nfor up to 10 minutes and his abilities are\nunimpeded when engaging in underwater combat."
+      "name": "Wasserexperte",
+      "text": "Der Fischer kann bis zu 10 Minuten lang den Atem anhalten und seine Fähigkeiten sind beim Unterwasserkampf ungehindert."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The fisherman’s innate\nspellcasting ability is Wisdom (spell save DC 14).\nThe fisherman can innately cast the following\nspells, requiring no material components:\n\n* At will: <i>dancing lights, shape water</i>\n\n* 1/day each: <i>control water, tidal wave, wall of water, watery sphere</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Fähigkeit des Fischers, sich zu zaubern, ist Weisheit (Zauberrettungswurf SG 14), und der Fischer kann von Natur aus die folgenden Zauber wirken, ohne dass er materielle Bestandteile benötigt:\n\n* Nach Belieben: <i>Tanzlichter, Formwasser</i>\n\n* jeweils 1/Tag: <i>Kontrollwasser, Gezeitenwelle, Wasserwand, wässrige Kugel</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -62,14 +62,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The fisherman makes three attacks: one\nwith his harpoon and two with his hook."
+      "text": "Der Fischer macht drei Angriffe: einen mit seiner Harpune und zwei mit seinem Haken."
     },
     {
-      "name": "Giant Hook",
+      "name": "Riesenhaken",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach\n5ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +6, Reichweite 1,5 m, ein Ziel. Treffer: 7 (1W8 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -90,9 +90,9 @@
       ]
     },
     {
-      "name": "Harpoon",
+      "name": "Klauen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +6 to hit, range\n20/60 ft., one target. Hit: 6 (1d6 + 3) piercing\ndamage and the target is grappled (escape DC 14).\n\nThe fisherman may use his bonus action to pull the\ntarget up to 30 feet towards him, dealing an\nadditional 9 (2d8) piercing damage. If the\nfisherman uses this attack with a target already\ngrappled, the target is pulled up to an additional 30\nfeet and takes 9 (2d8) piercing damage. Whenever\nthe grappled creature attempts to break free of the\ngrapple, they immediately take 9 (2d8) piercing\ndamage at the harpoon tears at them.",
+      "text": "Fernkampfwaffenangriff: +6 zu treffen, Reichweite 6/18 m, ein Ziel. Treffer: 6 (1W6 + 3) Stichschaden und das Ziel wird erwischt (Flucht SG 14).\n\nDer Fischer kann seine Bonusaktion nutzen, um das Ziel bis zu 9 m auf ihn zu ziehen, und zusätzliche 9 (2W8) Stichschaden austeilen. Wenn der Fischer diesen Angriff mit einem bereits erkämpften Ziel einsetzt, wird das Ziel auf weitere 9 m gezogen und nimmt 9 (2W8) Stiftschaden. Wann immer die ergriffene Kreatur versucht, sich vom Greifer zu befreien, nehmen sie sofort 9 (2W8) Hiebschaden bei den Harpunentränen an ihnen.",
       "rolls": [
         {
           "kind": "attack",
@@ -103,7 +103,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -137,9 +137,9 @@
       ]
     },
     {
-      "name": "Catch and Release (Recharge 5-6)",
+      "name": "Fangen und Freigeben (Aufladung 5-6)",
       "type": "special",
-      "text": "The fisherman\nperforms a vicious attack on a target grappled by\nhis harpoon within 5 feet. He makes an attack roll\nwith advantage using his giant hook. On a hit, he\npierces through the target with the hook, then rips\nit from their body, dealing an additional 33 (6d10)\npiercing damage with the attack.",
+      "text": "Der Fischer führt einen bösartigen Angriff auf ein Ziel aus, das von seiner Harpune innerhalb von 1,5 m angegriffen wird. Er macht einen Angriffswurf mit Vorteil mit seinem riesigen Haken. Bei einem Treffer durchstößt er das Ziel mit dem Haken, reißt es dann aus ihrem Körper und behandelt einen zusätzlichen 33 (6W10) Stichschaden mit dem Angriff.",
       "damage": [
         {
           "type": "piercing",
@@ -154,9 +154,10 @@
   "source": "creature",
   "ac_note": "mithril chainmail",
   "saving_throws": "Str +6, Wis +6",
-  "senses": "passive Perception 19",
+  "senses": "passive Wahrnehmung 19",
   "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/ancient-fisherman",
   "aliases": [
     "Der alte Fischer"
-  ]
+  ],
+  "rules_language": "de"
 }

@@ -1,24 +1,25 @@
 {
   "id": "jims-magisches-geschoss",
-  "name": "Jim's Magic Missile",
+  "name": "Jims Magisches Geschoss",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Wizard"
   ],
-  "text": "Jim's magic missile is an ancient and powerful spell, as well as being the name of my band in Wizard Academy.\n\nAny apprentice wizard can cast a boring old magic missile. Sure, it always strikes its target. Yawn. Do away with the drudgery of your grandfather's magic with this improved version of the spell, as used by Jim Darkmagic!\n\nYou create three twisting, whistling, hypoallergenic, gluten-free darts of magical force. Each dart targets a creature of your choice that you can see within range. Make a ranged spell attack for each missile. On a hit, a missile deals 2d4 force damage to its target.\n\nIf the attack roll scores a critical hit, the target of that missile takes 5d4 force damage instead of you rolling damage twice for a critical hit. If the attack roll for any missile is a 1, all missiles miss their targets and blow up in your face, dealing 1 force damage per missile to you.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart, and the royalty component increases by 1 gp, for each slot level above 1st.",
+  "text": "Jims magische Rakete ist ein alter und mächtiger Zauberspruch, sowie der Name meiner Band in der Wizard Academy.\n\nJeder Lehrlings-Zauberer kann eine langweilige alte Zauberrakete werfen. Sicher, sie trifft immer ihr Ziel. Gähnen. Beseitigen Sie die Plackerei der Magie Ihres Großvaters mit dieser verbesserten Version des Zaubers, wie er von Jim Darkmagic verwendet wird!\n\nMan erschafft drei verdrehende, pfeifende, hypoallergene, glutenfreie Pfeile magischer Kraft. Jeder Pfeil zielt auf eine Kreatur Ihrer Wahl, die Sie in Reichweite sehen können. Machen Sie einen Fernzauberangriff für jede Rakete. Bei einem Treffer gibt eine Rakete 2W4 Energieschaden an ihr Ziel.\n\nWenn der Angriffswurf einen kritischen Treffer erzielt, nimmt das Ziel dieser Rakete 5W4 Energieschaden, anstatt dass Sie zweimal Schaden für einen kritischen Treffer rollen. Wenn der Angriffsschlag für eine Rakete 1 ist, verfehlen alle Raketen ihre Ziele und explodieren in Ihrem Gesicht, was Ihnen 1 Energieschaden pro Rakete ausgibt.\n\nAuf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher ausspielen, erzeugt der Zauber einen weiteren Dart und die Lizenzgebühr erhöht sich um 1 GM für jede Slot-Ebene über dem 1.",
   "source": "AI",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-ai.json",
   "source_page_number": 76,
   "aliases": [
-    "Jims Magisches Geschoss"
+    "Jims Magisches Geschoss",
+    "Jim's Magic Missile"
   ],
   "rolls": [
     {
@@ -40,13 +41,13 @@
     {
       "type": "force",
       "dice": "5d4",
-      "text": "If the attack roll scores a critical hit, the target of that missile takes 5d4 force damage instead of you rolling damage twice for a critical hit.",
+      "text": "Wenn der Angriffswurf einen kritischen Treffer erzielt, nimmt das Ziel dieser Rakete 5W4 Energieschaden, anstatt dass Sie zweimal Schaden für einen kritischen Treffer rollen.",
       "inferred_from_text": true
     },
     {
       "type": "force",
       "amount": 1,
-      "text": "If the attack roll for any missile is a 1, all missiles miss their targets and blow up in your face, dealing 1 force damage per missile to you.",
+      "text": "Wenn die Angriffswurf für jede Rakete eine 1 ist, verfehlen alle Raketen ihre Ziele und explodieren in deinem Gesicht, was dir 1 Energieschaden pro Rakete ausgibt.",
       "inferred_from_text": true
     }
   ],
@@ -55,7 +56,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart, and the royalty component increases by 1 gp, for each slot level above 1st.",
+      "text": "Auf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 2. Ebene oder höher ausspielen, erzeugt der Zauber einen weiteren Dart und die Lizenzgebühr erhöht sich um 1 GM für jede Slot-Ebene über dem 1.",
       "inferred_from_text": true
     }
   ],
@@ -76,5 +77,9 @@
     "damage",
     "damage-force",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Jim's Magic Missile"
   ]
 }

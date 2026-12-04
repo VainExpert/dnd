@@ -1,5 +1,5 @@
 {
-  "name": "Serpent Guard",
+  "name": "Schlangenwächter",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,7 +34,7 @@
     "Survival": 7
   },
   "languages": [
-    "Draconic"
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "5",
@@ -43,32 +43,32 @@
   },
   "traits": [
     {
-      "name": "Capitalize (1/Turn)",
-      "text": "If the Amazon hits a creature\nthat she can see with a melee weapon attack, she can\nuse her bonus action to immediately make another\nmelee weapon attack against the same creature. This\nextra attack has disadvantage."
+      "name": "Kapitalisieren (1/Turn)",
+      "text": "Wenn der Amazonas eine Kreatur trifft, die sie mit einer Nahkampfwaffe sehen kann, kann sie ihre Bonusaktion nutzen, um sofort einen weiteren Nahkampfwaffenangriff gegen dieselbe Kreatur durchzuführen."
     },
     {
-      "name": "Fear of Magic",
-      "text": "If a creature casts a spell or uses another\nmagical effect within 30 feet of the Amazon and the\nAmazon can see it, the Amazon must succeed on a\nWisdom saving throw with a DC equal to the\nspellcaster's spell save DC. On a failed saving throw,\nthe Amazon is frightened of the spellcaster for 1\nminute. The Amazon can repeat her saving throw at the\nend of each of her turns, ending the frightened effect\non a success. If the Amazon succeeds on her initial\nsaving throw or the effect ends for her, this trait does\nnot function for 1 hour."
+      "name": "Angst vor Magie",
+      "text": "Wenn eine Kreatur einen Zauberspruch ausspricht oder einen anderen magischen Effekt innerhalb von 9 m vom Amazonas benutzt und der Amazonas ihn sehen kann, muss der Amazonas auf einem Weisheits-Sparwurf mit einem DC erfolgreich sein, das dem Zaubersprüch-DC des Zaubersprechers entspricht. Bei einem fehlgeschlagenen Rettungswurf hat der Amazonas 1 Minute Angst vor dem Zaubersprüche. Der Amazonas kann seinen Rettungswurf am Ende jeder ihrer Umdrehungen wiederholen, was den verängstigten Effekt auf einen Erfolg beendet. Wenn der Amazonas bei seinem ersten Rettungswurf erfolgreich ist oder der Effekt für sie endet, funktioniert diese Eigenschaft nicht für 1 Stunde."
     },
     {
       "name": "Serpent Whisperer",
-      "text": "Through sounds and gestures, the\nAmazon can communicate simple ideas with snakes\nand other serpents."
+      "text": "Durch Klänge und Gesten kann der Amazonas einfache Ideen mit Schlangen und anderen Schlangen kommunizieren."
     },
     {
-      "name": "Shield Guardian",
-      "text": "When the Amazon takes the Dodge\naction and she is wielding a shield, she gains a +3\nbonus to her AC."
+      "name": "Schildwächter",
+      "text": "Wenn der Amazonas die Dodge-Aktion durchführt und sie einen Schild trägt, erhält sie einen +3-Bonus für ihren AC."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The Amazon makes three attacks with her\ntepoztopilli."
+      "text": "Der Amazonas macht drei Angriffe mit ihrem Tepoztopilli."
     },
     {
-      "name": "Tepoztopilli",
+      "name": "Tepoztopillin",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 10\nft., one target. Hit: 8 (1d8 + 4) bludgeoning damage, or\n9 (1d10 + 4) bludgeoning when wielded with two\nhands.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 3 m, ein Ziel; Treffer: 8 (1W8 + 4) Wuchtschaden oder 9 (1W10 + 4) Prügeln, wenn sie mit zwei Händen geführt werden.",
       "rolls": [
         {
           "kind": "attack",
@@ -89,9 +89,9 @@
       ]
     },
     {
-      "name": "Sling",
+      "name": "Schleusen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 30/120\nft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+      "text": "Fernkampfwaffenangriff: +5, Reichweite 9/36 m, ein Ziel. Treffer: 4 (1W4 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -112,9 +112,9 @@
       ]
     },
     {
-      "name": "Shield Bash",
+      "name": "Schildbasche",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5\nft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.\nIf the target is a Medium or smaller creature, it must\nsucceed on a DC 15 Strength saving throw or be\nknocked prone.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 11 (2W6 + 4) Wuchtschaden. Ist das Ziel eine mittlere oder kleinere Kreatur, muss es auf einem SG-15-Stärkerettungswurf gelingen oder anfällig geschlagen werden.",
       "rolls": [
         {
           "kind": "save",
@@ -142,10 +142,11 @@
     }
   ],
   "source": "creature",
-  "ac_note": "breastplate, shield",
+  "ac_note": "Brustplatte, Schild",
   "saving_throws": "Str +7, Dex 5, Con +7, Wis +5",
-  "senses": "passive Perception 15",
+  "senses": "passive Wahrnehmung 15",
   "damage_resistances": [
-    "poison"
-  ]
+    "Gift"
+  ],
+  "rules_language": "de"
 }

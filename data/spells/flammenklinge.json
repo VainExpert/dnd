@@ -1,25 +1,26 @@
 {
   "id": "flammenklinge",
-  "name": "Flame Blade",
+  "name": "Flammenklinge",
   "level": 2,
-  "school": "Evocation",
-  "casting_time": "1 Bonus Action",
-  "range": "Self",
-  "components": "V, S, M (a sumac leaf)",
-  "duration": "Concentration, up to 10 minutes",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Bonusaktion",
+  "range": "Selbst",
+  "components": "V, G, M (ein Sumachblatt)",
+  "duration": "Konzentration bis zu 10 Minuten",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Druid",
     "Sorcerer"
   ],
-  "text": "You evoke a fiery blade in your free hand. The blade is similar in size and shape to a scimitar, and it lasts for the duration. If you let go of the blade, it disappears, but you can evoke it again as a Bonus Action.\n\nAs a Magic action, you can make a melee spell attack with the fiery blade. On a hit, the target takes Fire damage equal to 3d6 plus your spellcasting ability modifier.\n\nThe flaming blade sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+  "text": "Du erschaffst eine feurige Klinge in deiner freien Hand. Die Klinge ähnelt einem Krummsäbel und bleibt für die Wirkungsdauer bestehen. Wenn du die Klinge loslässt, verschwindet sie. Du kannst sie jedoch als Bonusaktion erneut beschwören. Du kannst als magische Aktion einen Nahkampf- Zauberangriff mit der Flammenklinge ausführen. Bei einem Treffer erleidet das Ziel Feuerschaden in Höhe von 3W6 plus deinem Zauberwirken- Attributsmodifikator. Die Flammenklinge spendet in einem Radius von drei Metern helles Licht und in einem Radius von weiteren drei Metern dämmriges Licht.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 2. wird der Schaden um 1W6 erhöht. Flammenkugel",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 275,
   "aliases": [
-    "Flammenklinge"
+    "Flammenklinge",
+    "Flame Blade"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "dice": "3d6",
       "add_ability_modifier": true,
       "timing": "on-hit",
-      "text": "On a hit, the target takes Fire damage equal to 3d6 plus your spellcasting ability modifier.",
+      "text": "Bei einem Treffer nimmt das Ziel Feuerschaden gleich 3W6 plus deinen Zauberkraft-Modifikator.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
   "effects": [
     {
       "kind": "light",
-      "text": "The flaming blade sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.",
+      "text": "Die flammende Klinge wirft helles Licht in einem 3-m-Radius und Dim Light für weitere 3 m ab.",
       "inferred_from_text": true
     }
   ],
@@ -56,7 +57,7 @@
         "dice": "1d6"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 2.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "damage-fire",
     "light",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Flame Blade"
   ]
 }

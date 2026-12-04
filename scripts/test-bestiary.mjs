@@ -13,6 +13,19 @@ const siteRecord = { name: "Testmonster", size: "Medium", type: "humanoid", ac: 
 const values = (document, id) => [...document.getElementById(id).options].map(option => option.value);
 const names = document => [...document.querySelectorAll("#grid .mini-title a")].map(link => link.textContent);
 
+test("the translated Goblinkrieger keeps the old detail link and dice formulas", async () => {
+  const { dom, warnings } = await renderDetailPage("pages/bestiarium/monster.html", "id=goblin");
+  try {
+    const view = dom.window.document.getElementById("view");
+    assert.deepEqual(warnings, []);
+    assert.equal(view.querySelector("h1").textContent, "Goblinkrieger");
+    assert.match(view.textContent, /Nahkampfangriffswurf: \+4, Reichweite 1,5 m/);
+    assert.match(view.textContent, /Bewegungsrate: Gehen 9 m/);
+    const rolls = [...view.querySelectorAll('a[href*="dice.html"]')].map(link => new URL(link.href).searchParams.get("expr"));
+    for (const formula of ["1d20+4", "1d6+2", "1d4"]) assert(rolls.includes(formula), formula);
+  } finally { dom.window.close(); }
+});
+
 function select(window, id, value){
   const control = window.document.getElementById(id);
   control.value = value;
@@ -91,7 +104,7 @@ test("English Medium records and the revised Aarakocra use combined filters", as
     select(window, "type", "Elementar");
     select(window, "cr", "1/4");
     assert.deepEqual(names(document), ["Aarakocra"]);
-    assert.equal(document.querySelector("#grid .mini-title a").getAttribute("href"), "./monster.html?id=Aarakocra");
+    assert.equal(document.querySelector("#grid .mini-title a").getAttribute("href"), "./monster.html?id=aarakocra");
     for (const [id, wrongValue, correctValue] of [["size", "Klein", "Mittel"], ["type", "Drache", "Elementar"], ["cr", "1/2", "1/4"]]) {
       select(window, id, wrongValue);
       assert.equal(names(document).length, 0, `${id} must combine with the other filters`);
@@ -120,11 +133,11 @@ test("generated options include every high CR and omitted creature type, with nu
     for (const id of ["size", "type", "cr"]) assert.equal(new Set(values(document, id)).size, values(document, id).length);
 
     select(window, "cr", "30");
-    assert.deepEqual(names(document), ["Shipbreaker Sea Serpent"]);
+    assert.deepEqual(names(document), ["Schiffsbrecher-Seeschlange"]);
     select(window, "size", "Gigantisch");
     select(window, "type", "Drache");
     search(window, "shipbreaker");
-    assert.deepEqual(names(document), ["Shipbreaker Sea Serpent"]);
+    assert.deepEqual(names(document), ["Schiffsbrecher-Seeschlange"]);
 
     search(window, "");
     select(window, "cr", "");
@@ -132,10 +145,10 @@ test("generated options include every high CR and omitted creature type, with nu
     select(window, "type", "Schwarm");
     const swarmRecords = records.filter(({ record }) => record.type?.type === "swarm");
     assert(swarmRecords.length > 0);
-    assert.deepEqual(names(document), swarmRecords.map(({ record }) => record.name));
+    assert.deepEqual(names(document), swarmRecords.map(({ record }) => record.name).sort((a, b) => a.localeCompare(b, "de", { numeric: true })));
     select(window, "type", "");
     select(window, "cr", "—");
-    assert.deepEqual(names(document), ["Angulotl Yegg", "Avatar of Death"]);
+    assert.deepEqual(names(document), ["Angulotl Yegg", "Avatar des Todes"]);
   } finally { dom.window.close(); }
 });
 

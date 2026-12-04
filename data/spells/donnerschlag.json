@@ -1,12 +1,12 @@
 {
   "id": "donnerschlag",
-  "name": "Thunderclap",
+  "name": "Donnerschlag",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "Self (5-foot Emanation)",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Ausstrahlung von 1,5 m)",
   "components": "S",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -17,13 +17,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "Each creature in a 5-foot Emanation originating from you must succeed on a Constitution saving throw or take 1d6 Thunder damage. The spell's thunderous sound can be heard up to 100 feet away.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "text": "Jedes Geschöpf in einer 1,5-m-Emanation, das von dir stammt, muss mit einem konstitutionellen Wurf oder 1W6 Schallschaden erfolgreich sein. Der donnernde Klang des Zaubers kann bis zu 30 m entfernt gehört werden.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 333,
   "aliases": [
-    "Donnerschlag"
+    "Donnerschlag",
+    "Thunderclap"
   ],
   "rolls": [
     {
@@ -38,7 +39,7 @@
       "type": "thunder",
       "dice": "1d6",
       "timing": "failed-save",
-      "text": "Each creature in a 5-foot Emanation originating from you must succeed on a Constitution saving throw or take 1d6 Thunder damage.",
+      "text": "Jede Kreatur in einer 1,5-m-Emanation, die von dir stammt, muss mit einem konstitutionsrettenden Wurf oder 1W6 Schallschaden erfolgreich sein.",
       "inferred_from_text": true
     }
   ],
@@ -62,7 +63,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -87,5 +88,9 @@
     "scaling",
     "area",
     "area-emanation"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Thunderclap"
   ]
 }

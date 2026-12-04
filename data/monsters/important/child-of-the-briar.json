@@ -1,5 +1,5 @@
 {
-  "name": "Child Of The Briar",
+  "name": "Kind des Briar",
   "size": "Tiny",
   "type": {
     "type": "plant",
@@ -34,8 +34,8 @@
   },
   "languages": [
     "Briarclick",
-    "Common",
-    "Sylvan"
+    "Gemeinsprache",
+    "Sylvanisch"
   ],
   "challenge": {
     "cr": "1",
@@ -45,27 +45,27 @@
   "traits": [
     {
       "name": "Fey Blood",
-      "text": "Children of the briar count as both plant and fey for any effect related to type."
+      "text": "Kinder der Braut zählen sowohl als Pflanze und Fee für jede Wirkung im Zusammenhang mit Typ."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "A child of the briar makes two claw attacks. If both attacks hit the same target, the target is grappled (escape DC 13) and the child of the briar uses its Thorny Grapple on it.",
+      "text": "Ein Kind der Braut macht zwei Klauenangriffe, treffen beide Angriffe auf dasselbe Ziel, wird das Ziel erwischt (Flucht SG 13) und das Kind der Braut benutzt seinen Thorny Grapple darauf.",
       "rolls": [
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 6 (1W6 + 3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -86,9 +86,9 @@
       ]
     },
     {
-      "name": "Spitdart Tongue (Recharge 4-6)",
+      "name": "Spitdart Tongue (Aufladung 4-6)",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 20/60 ft., one target. Hit: 6 (1d6 + 3) piercing damage. Every child of the briar can shoot thorns from its mouth.",
+      "text": "Fernkampfwaffenangriff: +5 zu treffen, Reichweite 6/18 m, ein Ziel. Treffer: 6 (1W6 + 3) Stichschaden. Jedes Kind des Brautpaares kann Dornen aus dem Mund schießen.",
       "rolls": [
         {
           "kind": "attack",
@@ -109,9 +109,9 @@
       ]
     },
     {
-      "name": "Entangle",
+      "name": "Entlange",
       "type": "special",
-      "text": "Two children of the briar working together can cast a version of the entangle spell with no components, at will. Both creatures must be within 10 feet of each other, and both must use their action to cast the spell. The entangled area must include at least one of the casters but doesn't need to be centered on either caster. Creatures in the area must make a DC 13 Strength saving throw or be restrained. All children of the briar are immune to the spell's effects.",
+      "text": "Zwei Kinder der Braut können eine Version des Verschränkungszaubers ohne Komponenten nach Belieben wirken. Beide Kreaturen müssen sich innerhalb von 3 m voneinander befinden und beide müssen ihre Wirkung nutzen, um den Zauber zu wirken. Der verstrickte Bereich muss mindestens einen der Rollen enthalten, muss aber nicht auf beide Rollen zentriert sein. Die Kreaturen in dem Bereich müssen einen SG-13-Stärkerettungswurf machen oder zurückgehalten werden. Alle Kinder der Braut sind immun gegen die Auswirkungen des Zaubers.",
       "rolls": [
         {
           "kind": "save",
@@ -124,7 +124,7 @@
     {
       "name": "Thorny Grapple",
       "type": "special",
-      "text": "A child of the briar's long thorny limbs help it grapple creatures up to Medium size. A grappled creature takes 2 (1d4) piercing damage at the end of the child's turn for as long as it remains grappled.",
+      "text": "Ein Kind mit den langen Dornengliedern der Braut hilft ihm, Kreaturen bis zu mittlerer Größe zu bekämpfen. Eine gerungene Kreatur nimmt 2 (1W4) Stichschaden am Ende des Zuges des Kindes, solange es gerungen bleibt.",
       "damage": [
         {
           "type": "piercing",
@@ -136,8 +136,9 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60 ft., passive Perception 14",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 14",
   "damage_vulnerabilities": [
-    "fire"
-  ]
+    "Feuer"
+  ],
+  "rules_language": "de"
 }

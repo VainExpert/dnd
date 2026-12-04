@@ -1,5 +1,5 @@
 {
-  "name": "Furious Zealot",
+  "name": "Furorischer Zealot",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -35,7 +35,7 @@
     "Religion": 4
   },
   "languages": [
-    "Any two languages"
+    "Zwei beliebige Sprachen"
   ],
   "challenge": {
     "cr": "5",
@@ -44,16 +44,16 @@
   },
   "traits": [
     {
-      "name": "Combat Caster",
-      "text": "The zealot can perform the somatic\ncomponents of spells even when it has weapons or a\nshield in one or both hands."
+      "name": "Kampfsänger",
+      "text": "Der Eiferer kann die somatischen Komponenten von Zaubersprüchen ausführen, auch wenn er Waffen oder einen Schild in einer oder beiden Händen hat."
     },
     {
-      "name": "Danger Sense",
-      "text": "The zealot has advantage on Dexterity\nsaving throws."
+      "name": "Gefährlicher Sinn",
+      "text": "Der Eiferer hat einen Vorteil bei Geschicklichkeits-Sparwürfen."
     },
     {
-      "name": "Rage (2/Day)",
-      "text": "As a bonus action, the zealot can enter a\nrage for 1 minute. While raging, the zealot gains the\nfollowing benefits:\n* Advantage on Strength checks and Strength saving\nthrows\n* Melee weapon attacks deal an addition 2 damage.\n* The zealot gains resistance to bludgeoning, piercing,\nand slashing damage.",
+      "name": "Wut (2/Tag)",
+      "text": "Als Bonusaktion kann der Eiferer für 1 Minute in Wut geraten. Während er tobt, erhält er folgende Vorteile:\n* Vorteil bei Stärke-Checks und Kraft sparen Würfe\n* Nahkampf Waffenangriffe verursachen zusätzlich 2 Schaden.\n* Der Eiferer gewinnt Widerstand gegen Prügeln, Stich und Hiebschaden.",
       "damage": [
         {
           "type": "varies",
@@ -63,32 +63,32 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The zealot is a 6th-level spellcaster. Its\nspellcasting ability is wisdom (spell save DC 15, +7 to\nhit with spell attacks). The zealot has the following\ncleric spells prepared:\nCantrips (at will): guidance, sacred flame\n\n* 1st level (4 slots): <i>fog cloud, thunderwave</i>\n\n* 2nd level (3 slots): <i>gust of wind, shatter</i>\n\n* 3rd level (3 slots): <i>call lightning, sleet storm</i>",
+      "name": "Zauberwirken",
+      "text": "Der Eiferer ist ein Zauberkundiger der 6. Stufe. Seine Fähigkeit, Zauberei zu wirken, ist Weisheit (Zaubern Sie SG 15, +7, um mit Zauberangriffen zu treffen).\n\n* 1. Ebene (4 Slots): <i>fog cloud, thunderwave</i>\n\n* 2. Ebene (3 Slots): <i>gust of wind, shatter</i>\n\n* 3. Ebene (3 Slots): <i>Blitz rufen, Sturm</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
       "name": "Thunderbolt Strike",
-      "text": "When the zealot deals damage to a\nLarge or smaller creature, it can also push it up to 10\nfeet away from it."
+      "text": "Wenn der Eiferer einer großen oder kleineren Kreatur Schaden zufügt, kann er sie auch bis zu 3 m von ihr wegschieben."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The zealot makes three attacks with its\nwarhammer."
+      "text": "Der Eiferer macht drei Angriffe mit seinem Warhammer."
     },
     {
-      "name": "Warhammer",
+      "name": "Kriegshammer",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5\nft., one target. Hit: 8 (1d8 + 4) bludgeoning damage, or\n10 (1d8 + 6) bludgeoning damage while raging.",
+      "text": "Nahkampfwaffenangriff: +8 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 8 (1W8 + 4) Wuchtschaden oder 10 (1W8 + 6) Wuchtschad während tobend.",
       "rolls": [
         {
           "kind": "attack",
@@ -118,13 +118,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "unarmored defense, shield",
+  "ac_note": "unbepanzerte Verteidigung, Schild",
   "saving_throws": "Wis +7, Cha +6",
-  "senses": "passive Perception 13",
+  "senses": "Passive Wahrnehmung 13",
   "reactions": [
     {
-      "name": "Storm's Wrath (3/Day)",
-      "text": "When a creature within 5 feet of\nthe zealot hits it with an attack, it can use its reaction\nto cause that creature to make a DC 15 Dexterity\nsaving throw. The creature takes 9 (2d8) lightning\ndamage on a failed saving throw, or half as much\ndamage on a successful one.",
+      "name": "Storm's Wrath (3 Pro Tag)",
+      "text": "Wenn ein Geschöpf in 1,5 m des Eiferers trifft es mit einem Angriff, kann es seine Reaktion verwenden, um diese Kreatur zu veranlassen, einen DC zu machen 15 Geschicklichkeits-Sparwurf. Die Kreatur erleidet 9 (2W8Blitzschaden auf einem gescheiterten Rettungswurf, oder halb so viel Schaden auf einem erfolgreichen.",
       "rolls": [
         {
           "kind": "save",
@@ -142,5 +142,6 @@
         }
       ]
     }
-  ]
+  ],
+  "rules_language": "de"
 }

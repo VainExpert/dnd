@@ -1,5 +1,5 @@
 {
-  "name": "Decaying Zoblin",
+  "name": "Zerfallender Zoblin",
   "size": "Small",
   "type": {
     "type": "undead",
@@ -30,7 +30,7 @@
   },
   "skills": {},
   "languages": [
-    "understands the languages it knew in life but can’t speak"
+    "versteht die Sprachen, die es im Leben kannte, aber nicht sprechen kann"
   ],
   "challenge": {
     "cr": "1/8",
@@ -39,12 +39,12 @@
   },
   "traits": [
     {
-      "name": "Undead Fortitude",
-      "text": "If damage reduces the zoblin to 0\nhit points, it must make a Constitution saving\nthrow with a DC of 10 + the damage taken, unless\nthe damage is radiant or from a critical hit. On a\nsuccess, the zoblin drops to 1 hit point instead."
+      "name": "Untote Stärke",
+      "text": "Wenn Schäden den Zoblin 0 Trefferpunkte, muss es einen Verfassungs-Sparwurf mit einem DC von 10 + der erlittene Schaden, es sei denn, der Schaden strahlt oder stammt aus einem kritischen Treffer. 1 Trefferpunkt stattdessen."
     },
     {
-      "name": "Putrid",
-      "text": "A creature that touches the zoblin or hits it\nwith a melee attack while within 5 feet of it takes 1\nnecrotic damage.",
+      "name": "Putrin",
+      "text": "Eine Kreatur, die den Zoblin berührt oder ihn mit einem Nahkampfangriff trifft, während sie innerhalb von 1,5 m 1 nekrotischen Schaden nimmt.",
       "damage": [
         {
           "type": "necrotic",
@@ -56,9 +56,9 @@
   ],
   "actions": [
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5ft.,\none target. Hit: 2 (1d4) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +2, Reichweite 1,5 m, ein Ziel. Treffer: 2 (1W4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -80,12 +80,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "leather armor",
-  "senses": "darkvision 60 ft., passive Perception 8",
+  "ac_note": "Lederrüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 8",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
-  ]
+    "Vergiftet"
+  ],
+  "rules_language": "de"
 }

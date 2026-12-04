@@ -42,12 +42,12 @@
   },
   "traits": [
     {
-      "name": "Keen Smell",
-      "text": "The doppelrat has advantage on Wisdom (Perception) checks that rely on smell."
+      "name": "Scharfer Geruchssinn",
+      "text": "Der Doppelgänger hat einen Vorteil bei Weisheits- (Wahrnehmungs-)Schecks, die auf Geruch angewiesen sind."
     },
     {
-      "name": "Running Doppelrats",
-      "text": "The hardest part of this monster is the sheer volume of attacks they generate. To model this, run them in groups of 4 for attack purposes and have those groups all use the same +5 to attack and do 1d4 damage. That way you need not roll 20 times for all of them, and you reduce the number of rolls required by a factor of 4.",
+      "name": "Laufende Doppelratten",
+      "text": "Der schwierigste Teil dieses Monsters ist das schiere Volumen der Angriffe, die sie erzeugen. Um dies zu modellieren, führen Sie sie in Gruppen von 4 für Angriffszwecke aus und lassen Sie diese Gruppen alle die gleichen +5 verwenden, um anzugreifen und 1W4 Schaden zu verursachen. Auf diese Weise müssen Sie nicht 20 Mal für alle rollen und reduzieren Sie die Anzahl der erforderlichen Wurfs um den Faktor 4.",
       "damage": [
         {
           "type": "varies",
@@ -59,9 +59,9 @@
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 1 piercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 1 Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -81,14 +81,14 @@
       ]
     },
     {
-      "name": "Arcane Doubling (recharges after 10 minutes)",
+      "name": "Arcane Verdopplung (Aufladung nach 10 Minuten)",
       "type": "special",
-      "text": "A doppelrat under duress creates clones of itself at the beginning of its turn. Each round for 4 rounds, the number of live doppelrats quadruples but never exceeds 20. For example, when the doppelrat triggers arcane doubling, 1 rat becomes 4; at the start of the rat's next turn, those 4 become 16; and at the start of the rat's third turn, those 16 become 20, the maximum allowed. If one of the duplicates was destroyed between the original doppelrat's 1st and 2nd turns, then the surviving 3 would become 12, and so on. Each duplicate appears in the same space as any other rat, can either move or take an action the round it appears, and has 4 hit points and AC 13. Any surviving duplicates perish 1 minute (10 rounds) after the first ones were created. If the original doppelrat dies, its clones stop duplicating but the preexisting clones remain until their time expires. A creature can identify the original doppelrat from its duplicates as an action by making a successful DC 15 Intelligence (Nature) or Wisdom (Perception) check."
+      "text": "Ein Doppelgänger unter Zwang schafft zu Beginn seiner Wendung Klone von sich selbst. Jede Runde für 4 Runden vervierfacht sich die Anzahl der Live-Doppelraten, überschreitet jedoch nie 20. Wenn der Doppelgänger beispielsweise eine arkane Verdopplung auslöst, wird 1 Ratte zu 4; zu Beginn des nächsten Umdrehens der Ratte werden diese 4 zu 16; und zu Beginn des dritten Umdrehens werden diese 16 zu 20, das Maximum, das erlaubt ist. Wenn eines der Duplikate zwischen dem 1. und 2. Umdrehungen des ursprünglichen Doppelgängers zerstört wurde, dann würden die überlebenden 3 zu 12 werden und so weiter. Jedes Duplikat erscheint im gleichen Raum wie jede andere Ratte, kann sich entweder bewegen oder eine Aktion in der Runde ausführen, in der es erscheint, und hat 4 Trefferpunkte und AC 13. Alle überlebenden Duplikate gehen 1 Minute (10 Runden) nach der Erstellung der ersten um. Wenn der ursprüngliche Doppelgänger stirbt, hören seine Klone auf zu duplizieren, aber die bereits vorhandenen Klone bleiben bis zum Ablauf ihrer Zeit. Eine Kreatur kann den ursprünglichen Doppelgänger anhand ihrer Duplikate als Aktion identifizieren, indem sie eine erfolgreiche SG 15 Intelligenz (Natur) oder Weisheit (Wahrnehmung) Überprüfung durchführt."
     },
     {
-      "name": "Doppeling Disease",
+      "name": "Doppelkrankheit",
       "type": "special",
-      "text": "At the end of a dopplerat encounter, every creature bitten by a doppelrat or its duplicates must succeed on a DC 12 Constitution saving throw or contract the degenerate cloning disease. During each long rest, the diseased creature grows and sloughs off a stillborn clone. The doppeling process leaves the diseased creature incapacitated for 1 hour, unable to move and barely able to speak (spellcasting is impossible in this state). When the incapacitation wears off, the creature makes a DC 12 Constitution saving throw; it recovers from the disease when it makes its second successful save. Humanoid clones created by the disease cannot be brought to life in any manner.",
+      "text": "Am Ende einer Dopplerat-Begegnung muss jede Kreatur, die von einem Doppelgänger oder ihren Duplikaten gebissen wird, einen SG-12-Konstitutionsrettungswurf erfolgreich durchführen oder sich mit der degenerierten Klonkrankheit zusammenziehen. Während jeder langen Ruhezeit wächst die erkrankte Kreatur und schlürft einen totgeborenen Klon ab. Der Doppelvorgang lässt die erkrankte kreatur für 1 Stunde außer Gefecht und kaum noch sprechen (Spellcasting ist in diesem Zustand unmöglich). Wenn die Handlungsunfähigkeit nachlässt, macht die Kreatur einen SG-12 -Konstitution-rettungswurf; sie erholt sich von der Krankheit, wenn sie ihre zweite erfolgreiche Rettung macht. Humanoide Klone, die durch die Krankheit geschaffen wurden, können in keiner Weise zum Leben erweckt werden.",
       "rolls": [
         {
           "kind": "save",
@@ -101,5 +101,6 @@
   ],
   "source": "creature",
   "saving_throws": "Dex +5",
-  "senses": "darkvision 60 ft., passive Perception 11"
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 11",
+  "rules_language": "de"
 }

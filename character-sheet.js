@@ -33,10 +33,10 @@ export function sheetFeatureCounters(raw) {
     const name = value.name || (path.at(-1) === "resource" ? parent : null) || (path[0] === "skills" ? path.at(-1) : null);
     const count = value.uses ?? value.charges ?? (path.at(-1) === "resource" ? value.max ?? value.max_hp : null);
     const printed = count?.max ?? count;
-    const cadence = typeof printed === "string" ? printed.trim().match(/^(\d+)\s*(?:\/\s*|per\s+)(zug|runde|tag|turn|round|day|short rest|long rest|kurze rast|lange rast)$/i) : null;
+    const cadence = typeof printed === "string" ? printed.trim().match(/^(\d+)\s*(?:\/\s*|(?:per|pro)\s+)(zug|runde|tag|turn|round|day|short rest|long rest|kurze rast|lange rast)$/i) : null;
     const maximum = sheetInteger(printed) ?? (cadence ? Number(cadence[1]) : null);
     if (typeof name === "string" && maximum > 0 && maximum <= 999) {
-      const id = ["feature", ...path, slugify(name)].join(".");
+      const id = ["feature", ...path, slugify(value.resource_key || name)].join(".");
       counters[id] = { name: path.at(-1) === "resource" && parent && parent !== name ? `${parent} · ${name}` : name,
         maximum, remaining: maximum, recovery: value.recovery ?? count?.recovery ?? (cadence ? cadence[2] : {}),
         ...(cadence ? { cadence: cadence[2] } : {}), source };
@@ -116,7 +116,9 @@ export function sheetAdvance(progress, resources, klass, roll) {
       const match = String(heading).trim().match(/^([1-9])(?:st|nd|rd|th)?$/i);
       const maximum = sheetInteger(row[index]) ?? 0;
       if (!match) {
-        if (maximum > 0) classCounts[slugify(heading)] = maximum;
+        const key = slugify(heading);
+        const resource = { zaubereipunkte: "sorcery-points", kampfrausche: "rages", "gottliche-macht": "channel-divinity" }[key] || key;
+        if (maximum > 0) classCounts[resource] = maximum;
         return;
       }
       if (maximum > 0 && maximum <= 100) {
@@ -129,9 +131,9 @@ export function sheetAdvance(progress, resources, klass, roll) {
     let maximum;
     if (id.startsWith("feature.features.class.")) {
       if (/magic points|sorcery points|zaubereipunkte/i.test(count.name)) maximum = classCounts["sorcery-points"];
-      else if (/^(?:rage|wut)$/i.test(count.name)) maximum = classCounts.rages;
+      else if (/^(?:rage|wut|kampfrausch)$/i.test(count.name)) maximum = classCounts.rages;
       else if (/channel divinity|divine power|göttliche macht/i.test(count.name)) maximum = classCounts["channel-divinity"];
-      else if (/^(?:lay on hands|hand auflegen)\b/i.test(count.name) && count.maximum === progress.level * 5) maximum = level * 5;
+      else if (/^(?:lay on hands|hand\s?auflegen)\b/i.test(count.name) && count.maximum === progress.level * 5) maximum = level * 5;
     }
     return [id, maximum ? { ...count, ...resizeCounter(count, maximum) } : count];
   }));

@@ -32,7 +32,7 @@
     "Perception": 4
   },
   "languages": [
-    "the languages it knew in life"
+    "die Sprachen, die sie im Leben kannte"
   ],
   "challenge": {
     "cr": "3",
@@ -41,40 +41,40 @@
   },
   "traits": [
     {
-      "name": "Source",
-      "text": "tales from the yawning portal,  page 233"
+      "name": "Quelle",
+      "text": "Geschichten aus dem Gähnen Portal, Seite 233"
     },
     {
-      "name": "Undead Nature",
-      "text": "A wight doesn't require air, food, drink, or sleep."
+      "name": "Untote Natur",
+      "text": "Ein Wight erfordert keine Luft, Nahrung, Trinken oder Schlaf."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The wight's innate spellcasting ability is Charisma (spell save DC 13). It can innately cast the following spells, requiring no verbal or material components:\n\n* At will: <i>detect magic, disguise self, mage armor</i>\n\n* 1/day each: <i>fear, hold person, misty step</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die angeborene Zauberei des Wight ist Charisma (Zauberrettungswurf SG 13), kann von Natur aus die folgenden Zauber wirken, ohne dass verbale oder materielle Komponenten erforderlich sind:\n\n* Nach Belieben: <i>Erkenne Magie, verkleide dich selbst, Magierrüstung</i>\n\n* jeweils 1/Tag: <i>Angst, halten Person, nebligen Schritt</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the wight has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat der Wight Nachteil auf Angriffswurf, sowie auf Weisheit (Wahrnehmung) Kontrollen, die auf Anblick angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The wight attacks twice with Grave Bolt."
+      "text": "Der Wight greift zweimal mit Grave Bolt an."
     },
     {
-      "name": "Grave Bolt",
+      "name": "Grabbolzen",
       "type": "special",
-      "text": "Ranged Spell Attack: +5 to hit, range 120 ft., one target. Hit: 7 (1d8 + 3) necrotic damage.",
+      "text": "Fernkampfzauberangriff: +5, Reichweite 36 m, ein Ziel. Treffer: 7 (1W8 + 3) nekrotischer Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -95,9 +95,9 @@
       ]
     },
     {
-      "name": "Life Drain",
+      "name": "Lebensentzug",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 9 (2d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.\n\nA humanoid slain by this attack rises 24 hours later as a zombie under the wight's control, unless the humanoid is restored to life or its body is destroyed. The wight can have no more than twelve zombies under its control at one time.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Geschöpf. Treffer: 9 (2W6 + 2) nekrotischer Schaden. Das Ziel muss auf einem SG-13-Verfassungsrückschlag erfolgreich sein oder sein Trefferpunktmaximum wird um einen Betrag reduziert, der dem aufgenommenen Schaden entspricht. Diese Reduktion dauert bis zum Ende einer langen Ruhezeit des Ziels. Das Ziel stirbt, wenn dieser Effekt sein TrefferpunktMaximum auf 0 reduziert.\n\nEin Humanoid, der durch diesen Angriff getötet wurde, steigt 24 Stunden später als Zombie unter der Kontrolle des Wight auf, es sei denn, der Humanoide wird wieder zum Leben erweckt oder sein Körper wird zerstört.",
       "rolls": [
         {
           "kind": "save",
@@ -125,16 +125,17 @@
     }
   ],
   "source": "creature",
-  "ac_note": "15 with mage armor",
+  "ac_note": "15 mit Magierrüstung",
   "saving_throws": "Wis +4",
-  "senses": "darkvision 60 ft.",
+  "senses": "Dunkelsicht 18 m.",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "exhaustion, poisoned"
+    "Erschöpfung, vergiftet"
   ],
   "damage_resistances": [
-    "necrotic; bludgeoning, piercing, and slashing from nonmagical attacks"
-  ]
+    "Nekrotische; Knüppeln, Stich und Hieb von nicht-magischen Angriffen"
+  ],
+  "rules_language": "de"
 }

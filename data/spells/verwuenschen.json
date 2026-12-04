@@ -1,30 +1,31 @@
 {
   "id": "verwuenschen",
-  "name": "Hex",
+  "name": "Verwünschen",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Bonus Action",
-  "range": "90 feet",
-  "components": "V, S, M (the petrified eye of a newt)",
-  "duration": "Concentration, up to 1 hour",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Bonusaktion",
+  "range": "27 m",
+  "components": "V, G, M (das versteinerte Auge eines Molches)",
+  "duration": "Konzentration bis zu 1 Stunde",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Warlock"
   ],
-  "text": "You place a curse on a creature that you can see within range. Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll. Also, choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability.\n\nIf the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.\n\nUsing a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3-4 (up to 8 hours), or 5+ (24 hours).",
+  "text": "Du legst einen Fluch auf eine Kreatur, die du in Reichweite sehen kannst. Bis zum Ende des Zaubers gibst du dem Ziel einen zusätzlichen 1W6 nekrotischen Schaden zu, wenn du es mit einem Angriffswurf triffst. Wählen Sie auch eine Fähigkeit, wenn Sie den Zauber wirken. Das Ziel hat Nachteile bei der Fähigkeitsprüfung mit der gewählten Fähigkeit.\n\nWenn das Ziel auf 0 Trefferpunkte fällt, bevor dieser Zauber endet, kannst du eine Bonusaktion bei einem späteren Zug durchführen, um eine neue Kreatur zu verfluchen.\n\nVerwenden eines Zauberschlitzes auf höherer Ebene. Ihre Konzentration kann mit einem Zauberplatz von Stufe 2 (bis zu 4 Stunden), 3-4 (bis zu 8 Stunden) oder 5+ (24 Stunden) länger dauern.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 285,
   "aliases": [
-    "Verwünschen"
+    "Verwünschen",
+    "Hex"
   ],
   "damage": [
     {
       "type": "necrotic",
       "dice": "1d6",
-      "text": "Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll.",
+      "text": "Bis zum Ende des Zauberspruchs gibst du dem Ziel einen zusätzlichen 1W6 nekrotischen Schaden zu, wenn du ihn mit einem Angriffswurf triffst.",
       "inferred_from_text": true
     }
   ],
@@ -33,7 +34,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3-4 (up to 8 hours), or 5+ (24 hours).",
+      "text": "Verwenden eines Zauberschlitzes auf höherer Ebene. Ihre Konzentration kann mit einem Zauberplatz von Stufe 2 (bis zu 4 Stunden), 3-4 (bis zu 8 Stunden) oder 5+ (24 Stunden) länger dauern.",
       "inferred_from_text": true
     }
   ],
@@ -52,5 +53,9 @@
     "damage",
     "damage-necrotic",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Hex"
   ]
 }

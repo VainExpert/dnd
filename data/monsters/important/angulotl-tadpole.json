@@ -1,5 +1,5 @@
 {
-  "name": "Angulotl Tadpole",
+  "name": "Angulotl-Tadpole",
   "size": "Small",
   "type": {
     "type": "humanoid",
@@ -41,8 +41,8 @@
   },
   "traits": [
     {
-      "name": "Acid Burst",
-      "text": "When the tadpole is reduced to 0 hit points,\ntheir body pops, spraying acid around them. Each creature\nwithin 5 feet of the tadpole takes 1 acid damage.",
+      "name": "Säurestoß",
+      "text": "Wenn die Kaulquappe auf 0 Trefferpunkte reduziert wird, platzt ihr Körper und sprüht Säure um sie herum. Jede Kreatur innerhalb von 1,5 m von der Kaulquappe nimmt 1 Säureschaden.",
       "damage": [
         {
           "type": "acid",
@@ -52,23 +52,23 @@
       ]
     },
     {
-      "name": "Amphibious",
-      "text": "The tadpole can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Die Kaulquappe kann Luft und Wasser atmen."
     },
     {
-      "name": "Minion",
-      "text": "If the tadpole takes damage from an attack or as the\nresult of a failed saving throw, their hit points are reduced to\n0. If the tadpole takes damage from another effect, they die\nif the damage equals or exceeds their hit point maximum;\notherwise they take no damage."
+      "name": "Minus",
+      "text": "Wenn die Kaulquappe durch einen Angriff oder durch einen fehlgeschlagenen Rettungswurf Schaden nimmt, werden ihre Trefferpunkte auf 0 reduziert. Wenn die Kaulkaule durch einen anderen Effekt Schaden nimmt, sterben sie, wenn der Schaden ihrem maximalen Trefferpunkt entspricht oder diesen übersteigt; andernfalls nehmen sie keinen Schaden."
     },
     {
-      "name": "Noxious Skin",
-      "text": "When a creature starts their turn within 5 feet\nof three or more tadpoles, that creature must succeed on a\nConstitution saving throw or be poisoned until the start of\ntheir next turn. The DC for this saving throw equals 10 plus\nthe number of tadpoles within 5 feet of the creature."
+      "name": "Schädliche Haut",
+      "text": "Wenn ein Geschöpf beginnt, sich in 1,5 m Die DK für diesen Rettungswurf ist gleich dem, was die DK für diesen Sparwurf bedeutet. 10 plus die Anzahl der Kaulquappen innerhalb 1,5 m von der Kreatur."
     }
   ],
   "actions": [
     {
-      "name": "Bite (Group Attack)",
+      "name": "Bite (Gruppenangriff)",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach\n5 ft., one target. Hit: 1 piercing damage.",
+      "text": "Nahkampfwaffenangriff: +3, Reichweite 1,5 m, ein Ziel. Treffer: 1 Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -89,12 +89,13 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60 ft., passive Perception 9",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 9",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "source_url": "https://dr-eigenvalue.github.io/bestiary/creature/angulotl-tadpole",
   "aliases": [
     "Angulotl-Kaulquappe"
-  ]
+  ],
+  "rules_language": "de"
 }

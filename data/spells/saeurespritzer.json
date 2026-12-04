@@ -1,12 +1,12 @@
 {
   "id": "saeurespritzer",
-  "name": "Acid Splash",
+  "name": "Säurespritzer",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "text": "Man erzeugt eine saure Blase an einem Punkt in Reichweite, wo sie in einer 1,5-m-Radius-Sphäre explodiert. Jede Kreatur in dieser Sphäre muss mit einem Geschicklichkeits-Sparwurf erfolgreich sein oder 1W6 Säureschaden nehmen.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 239,
   "aliases": [
-    "Säurespritzer"
+    "Säurespritzer",
+    "Acid Splash"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "type": "acid",
       "dice": "1d6",
       "timing": "failed-save",
-      "text": "Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.",
+      "text": "Jede Kreatur in dieser Sphäre muss auf einem Geschicklichkeits-Sparwurf erfolgreich sein oder 1W6 Säureschaden nehmen.",
       "inferred_from_text": true
     }
   ],
@@ -59,7 +60,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -84,5 +85,9 @@
     "scaling",
     "area",
     "area-sphere"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Acid Splash"
   ]
 }

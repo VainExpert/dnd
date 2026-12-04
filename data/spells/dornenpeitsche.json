@@ -1,25 +1,26 @@
 {
   "id": "dornenpeitsche",
-  "name": "Thorn Whip",
+  "name": "Dornenpeitsche",
   "level": 0,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S, M (the stem of a plant with thorns)",
-  "duration": "Instantaneous",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G, M (Stängel einer Pflanze mit Dornen)",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Artificer",
     "Druid"
   ],
-  "text": "You create a vine-like whip covered in thorns that lashes out at your command toward a creature in range. Make a melee spell attack against the target. On a hit, the target takes 1d6 Piercing damage, and if it is Large or smaller, you can pull it up to 10 feet closer to you.\n\nCantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+  "text": "Man erschafft eine weinartige Peitsche, die mit Dornen bedeckt ist und auf deinen Befehl zu einer Kreatur in Reichweite hin peitscht. Machen Sie einen Nahkampf-Angriff gegen das Ziel. Bei einem Treffer nimmt das Ziel 1W6 Stichschaden und wenn es groß oder kleiner ist, können Sie es bis zu 3 m näher an sich ziehen.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 333,
   "aliases": [
-    "Dornenpeitsche"
+    "Dornenpeitsche",
+    "Thorn Whip"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "type": "piercing",
       "dice": "1d6",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d6 Piercing damage, and if it is Large or smaller, you can pull it up to 10 feet closer to you.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W6 Stichschaden, und wenn es groß oder kleiner ist, kannst du es bis zu 3 m näher an dich heranziehen.",
       "inferred_from_text": true
     }
   ],
@@ -59,7 +60,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W6, wenn Sie die Stufen 5 (2W6), 11 (3W6) und 17 (4W6) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -80,5 +81,9 @@
     "damage",
     "damage-piercing",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Thorn Whip"
   ]
 }

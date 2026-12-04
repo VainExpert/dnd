@@ -32,8 +32,8 @@
     "Medicine": 3
   },
   "languages": [
-    "Common",
-    "Draconic"
+    "Gemeinsprache",
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "2",
@@ -42,24 +42,24 @@
   },
   "traits": [
     {
-      "name": "Pack Tactics",
-      "text": "The kobold has advantage on an attack roll against a target if at least one of the kobold's allies is within 5 feet of the target and the ally isn't incapacitated."
+      "name": "Rudeltaktik",
+      "text": "Der Kobold hat einen Vorteil bei einem Angriffswurf gegen ein Ziel, wenn sich mindestens einer der Verbündeten des Kobolds innerhalb von 1,5 m vom Ziel befindet und der Verbündete nicht handlungsunfähig ist."
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kobold has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat der Kobold Nachteil auf Angriffswurf und Weisheit (Wahrnehmung) Kontrollen, die auf Sicht angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The kobold makes two attacks."
+      "text": "Der Kobold macht zwei Angriffe."
     },
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage plus 5 (2d4) poison damage.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 5 (1W4 + 3) Stichschaden plus 5 (2W4) Giftschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -89,7 +89,7 @@
     {
       "name": "Dart",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage plus 5 (2d4) poison damage.",
+      "text": "Fernkampfwaffenangriff: +5 zu treffen, Reichweite 6/18 m, ein Ziel; Treffer: 5 (1W4 + 3) Stichschaden plus 5 (2W4) Giftschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -117,14 +117,14 @@
       ]
     },
     {
-      "name": "Alchemical Protection (Recharge after a Short or Long Rest)",
+      "name": "Alchemistischer Schutz (Aufladung nach kurzer oder langer Ruhezeit)",
       "type": "special",
-      "text": "The kobold chooses up to six allied creatures within 10 feet. It releases alchemical vapors that grant those allies resistance to poison damage for 10 minutes. Instead of poison damage, the kobold can grant resistance to the damage type currently in effect for its Apothecary trait."
+      "text": "Der Kobold wählt bis zu sechs alliierte Kreaturen innerhalb von 3 m. Er setzt alchemistische Dämpfe frei, die diesen Verbündeten für 10 Minuten Widerstand gegen Giftschaden gewähren. Anstelle von Giftschaden kann der Kobold Widerstand gegen den Schadenstyp gewähren, der derzeit wegen seiner apothekären Eigenschaft in Kraft ist."
     },
     {
-      "name": "Explosive Flask (Recharge 5-6)",
+      "name": "Sprengstoffflocken (Aufladung 5-6)",
       "type": "special",
-      "text": "The kobold throws a flask of volatile substances at a point within 30 feet. The flask explodes in a 15-foot radius. Creatures in the area take 17 (5d6) poison damage and are poisoned for 1 minute, or take half damage and are not poisoned with a successful DC 13 Dexterity saving throw. A poisoned creature repeats the saving throw at the end of each of its turns, ending the poisoned condition on a success. Instead of poison damage, the kobold can deal the damage type currently in effect for its Apothecary trait.",
+      "text": "Der Kobold wirft eine Flasche mit flüchtigen Substanzen an einem Punkt innerhalb von 9 m. Die Flasche explodiert in einem Radius von 4,5 m. Kreaturen in der Gegend nehmen 17 (5W6) Giftschaden und werden für 1 Minute vergiftet oder nehmen halben Schaden und werden nicht mit einem erfolgreichen SG-13-Geschicklichkeitsrettungswurf vergiftet. Eine vergiftete Kreatur wiederholt den Rettungswurf am Ende jeder ihrer Umdrehungen, was den Zustand Vergiftet bei einem Erfolg beendet. Anstelle von Giftschaden kann der Kobold den Schadenstyp behandeln, der derzeit wegen seines Apothekenmerkmals in Kraft ist.",
       "rolls": [
         {
           "kind": "save",
@@ -144,19 +144,20 @@
     }
   ],
   "source": "creature",
-  "ac_note": "studded leather",
+  "ac_note": "Stippleder",
   "saving_throws": "Dex +5",
-  "senses": "darkvision 60 ft., passive Perception 9",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 9",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
+    "Vergiftet"
   ],
   "bonus_actions": [
     {
-      "name": "Apothecary",
-      "text": "The kobold selects one of the following damage types: acid, cold, or fire. Until it uses this bonus action again, the kobold has resistance to the chosen damage type. Additionally, the kobold is proficient with a poisoner's kit."
+      "name": "Apotheker",
+      "text": "Der Kobold wählt einen der folgenden Schadensarten aus: Säure, Kälte oder Feuer. Bis er diese Bonusaktion wieder einsetzt, hat der Kobold Widerstand gegen den gewählten Schadenstyp. Zusätzlich ist der Kobold mit einem Giftstoff-Kit vertraut."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

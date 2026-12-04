@@ -32,7 +32,7 @@
     "Perception": 5
   },
   "languages": [
-    "Infernal"
+    "Infernalisch"
   ],
   "challenge": {
     "cr": "7",
@@ -41,28 +41,28 @@
   },
   "traits": [
     {
-      "name": "Bloodied",
-      "text": ". When the Wendigo's hit points are reduced to half or fewer (65 HP) it becomes bloodied.  Its Strength increases to 22.  It gets access to Legendar Actions and regains its Legendary Resistance, if it has already used it."
+      "name": "Blutig",
+      "text": "Wenn die Trefferpunkte des Wendigos auf die Hälfte oder weniger (65 PS) reduziert werden, wird er blutig. Seine Stärke erhöht sich auf 22. Er erhält Zugang zu legendären Aktionen und gewinnt seinen legendären Widerstand zurück, wenn er ihn bereits benutzt hat."
     },
     {
-      "name": "Legendary Resistance (1/Day)",
-      "text": ". If the Wendigo fails a saving throw, it can choose to succeed instead."
+      "name": "Legendäre Resistenz (1/Tag)",
+      "text": "Wenn der Wendigo einen Rettungswurf nicht schafft, kann er sich stattdessen für den Erfolg entscheiden."
     },
     {
-      "name": "Natural Hunter",
-      "text": "The Wendigo has advantage on Stealth checks made while it is hunting."
+      "name": "Natürlicher Jäger",
+      "text": "Der Wendigo hat Vorteile bei Stealth-Checks, die während der Jagd durchgeführt werden."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The Wendigo makes one claw and one bite attack."
+      "text": "Der Wendigo macht eine Klaue und einen Bissangriff."
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "+7 to hit (+9 when bloodied), reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage; 13 (1d12 + 6) slashing damage when bloodied.",
+      "text": "+7 zu treffen (+9 bei Blutvergießen), Reichweite 1,5 m, ein Ziel Treffer: 10 (1W12 + 4) Hiebschaden; 13 (1W12 + 6) HiebschaDEN bei Blutverguß.",
       "damage": [
         {
           "type": "slashing",
@@ -81,9 +81,9 @@
       ]
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "+7 to hit (+9 when bloodied), reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage; 15 (2d8 + 6) piercing damage when bloodied.\n\nIf a target is bitten, it must make a DC 15 Constitution saving throw.  It takes 10 (3d6) necrotic damage on a failure, or half as much on a success.",
+      "text": "+7 zu treffen (+9 bei Blutvergießen), Reichweite 1,5 m, ein Ziel Treffer: 13 (2W8 + 4) Stichschaden; 15 (2W8 + 6) Stichschaden bei Blutverguß.\n\nWenn ein Ziel gebissen wird, muss es einen SG-15-Verfassungsschutz werfen. Es braucht 10 (3W6) nekrotischen Schaden bei einem Misserfolg oder halb so viel bei einem Erfolg.",
       "rolls": [
         {
           "kind": "save",
@@ -118,28 +118,29 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Str +7 (+9 when bloodied), Dex +5, Con +7",
-  "senses": "darkvision 60 ft., passive Perception 15",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 15",
   "damage_immunities": [
-    "cold, poison"
+    "Kälte, Gift"
   ],
   "damage_resistances": [
-    "necrotic; bludgeoning, piercing, and slashing from nonmagical weapons"
+    "Nekrotische; Knüppeln, Stich und Zerkleinern von nicht-magischen Waffen"
   ],
   "legendary_actions_bloodied": [
     {
-      "name": "Move (costs one point)",
-      "text": "The Wendigo moves up to its speed."
+      "name": "Bewegen (kostet einen Punkt)",
+      "text": "Der Wendigo bewegt sich bis zu seiner Geschwindigkeit."
     },
     {
-      "name": "Bite (costs two points)",
-      "text": "The Wendigo makes a bite attack."
+      "name": "Biss (kostet zwei Punkte)",
+      "text": "Der Wendigo macht einen Bissangriff."
     },
     {
-      "name": "Shriek (costs three points)",
-      "text": "The Wendigo screams.  Each creature that can hear it within a 30 ft. radius must make a DC 15 Wisdom saving throw.  On a failure, the creature becomes stunned for one minute.  The creature can remake the save at the end of each of its turns, ending the effect on a success.  If a creature succeeds on the save, it is immune to the Wendigo's shriek for the next hour."
+      "name": "Shriek (Kosten drei Punkte)",
+      "text": "Der Wendigo schreit. Jede Kreatur, die ihn innerhalb eines Radius von 9 m hören kann, muss einen SG-15-Weisheitsrettungswurf machen. Bei einem Misserfolg wird die Kreatur für eine Minute betäubt. Die Kreatur kann den Save am Ende jeder ihrer Umdrehungen neu erstellen und den Effekt auf einen Erfolg beenden. Wenn eine Kreatur beim Save erfolgreich ist, ist sie für die nächste Stunde immun gegen das Schreien des Wendigo."
     }
   ],
-  "legendary_actions_bloodied_intro": "The Wendigo can take 3 legendary actions, choosing from the options below.  Only one legendary action can be used at a time, and only at the end of another creature's turn.  The Wendigo regains all spent legendary actions at the start of its turn."
+  "legendary_actions_bloodied_intro": "The Wendigo can take 3 legendary actions, choosing from the options below.  Only one legendary action can be used at a time, and only at the end of another creature's turn.  The Wendigo regains all spent legendary actions at the start of its turn.",
+  "rules_language": "de"
 }

@@ -60,8 +60,8 @@
     "Heimlichkeit": 9
   },
   "damage_resistances": [
-    "fire",
-    "poison"
+    "Feuer",
+    "Gift"
   ],
   "damage_immunities": [],
   "damage_vulnerabilities": [],
@@ -84,16 +84,16 @@
   "proficiency_bonus": 3,
   "traits": [
     {
-      "name": "Assassinate",
-      "text": "During his first move, Düwel has an advantage over attacks against creatures that weren't on the train. [[condition:ueberrascht|surprised]] creature lands, is [[rule:kritisch]]."
+      "name": "Assassinat",
+      "text": "Während seinem ersten Zug hat Düwel, Vorteil auf Angriffe gegen Kreaturen, die noch nicht am Zug waren. Jeden Treffer den der Assassine gegen eine [[condition:ueberrascht|überraschte]] Kreatur landet, ist [[rule:kritisch]]."
     },
     {
-      "name": "Evasion",
-      "text": "If Düwel is exposed to an effect that has made him a DEX bailout for half damage, he gets no damage at all if successful and only half damage in case of failure."
+      "name": "Evakuierung",
+      "text": "Wenn Düwel einem Effekt ausgesetzt ist, der ist der ihn einen DEX-Rettungswurf für halbierten Schaden machen ließ, bekommt er bei Erfolg gar keinen und bei Misserfolg nur den halben Schaden."
     },
     {
-      "name": "Devious Attack (1/turn)",
-      "text": "Düwel makes an additional [[roll:4W6|12 (4W6)]] Weapon type damage if it hits a target with a weapon attack and had an advantage in the attack throw or if the target is at 1.5 m from an ally of Düwel who does not [[condition:kampfunfaehig]] and Düwel has no disadvantage on the attack throw.",
+      "name": "Hinterhältiger Angriff (1/Zug)",
+      "text": "Düwel macht zusätzlich [[roll:4W6|12 (4W6)]] Schaden des Waffentyps, wenn er ein Ziel mit einem Waffenangriff trifft und beim Angriffswurf Vorteil hatte oder wenn das Ziel in 1,5 m von einem Verbündeten von Düwel ist, der nicht [[condition:kampfunfaehig]] ist und Düwel keinen Nachteil auf den Angriffswurf hat.",
       "damage": [
         {
           "type": "varies",
@@ -106,8 +106,8 @@
   ],
   "spellcasting": [
     {
-      "name": "Spellcasting",
-      "text": "Due to its Deepling lineage, Düwel can cast magic. His spellcasting ability is INT (spell save DC 12, spell attack bonus +4).",
+      "name": "Zauberwirken",
+      "text": "Durch seine Tiefling-Abstammung kann Düwel zaubern. Seine Zauberfähigkeit ist INT (Zauberrettungs-SG 12, Zauberangriffsbonus +4). Er kann die folgenden Zauber wirken:",
       "spells": {
         "cantrips_at_will": [
           "[[spell:feuerpfeil]]",
@@ -131,7 +131,7 @@
         {
           "kind": "save",
           "dc": 12,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -145,12 +145,12 @@
   ],
   "actions": [
     {
-      "name": "Multi-attack",
-      "text": "Düwel makes two attacks with his Shortsword or Light Crossbow."
+      "name": "Multi-Attacken",
+      "text": "Düwel macht zwei Angriffe mit seinem Shortsword oder Light Crossbow."
     },
     {
       "name": "[[item:kurzschwert]]",
-      "text": "*Melee Weapon Attack:* +6, 1.5 m, 1 target. *Hit:* [[roll:1W6+3|6 (1W6 + 3)]] piercing damage, and the target must make a DC 15 CON saving throw, taking [[roll:7W6|21 (7W6)]] poison damage on a failed save or half as much on a successful one.",
+      "text": "*Nahkampfwaffenangriff:* +6, 1,5 m, 1 Ziel. *Treffer:* [[roll:1W6+3|6 (1W6 + 3)]] Stichschaden, und das Ziel muss einen SG 15 CON-Rettungswurf machen. Misserfolg: [[roll:7W6|21 (7W6)]] Giftschaden. Bei Erfolg: Die Hälfte.",
       "rolls": [
         {
           "kind": "save",
@@ -185,7 +185,7 @@
     },
     {
       "name": "[[item:leichte-armbrust]]",
-      "text": "*Ranged Weapon Attack:* +6, 24/96 m, 1 target. *Hit:* [[roll:1W8+3|7 (1W8 + 3)]] piercing damage, and the target must make a DC 15 CON saving throw, taking [[roll:7W6|21 (7W6)]] poison damage on a failed save or half as much on a successful one.",
+      "text": "*Fernkampfwaffenangriff:* +6, 24/96 m, 1 Ziel. *Treffer:* [[roll:1W8+3|7 (1W8 + 3)]] Stichschaden, und das Ziel muss einen SG 15 CON-Rettungswurf machen. Misserfolg: [[roll:7W6|21 (7W6)]] Giftschaden. Bei Erfolg: Die Hälfte.",
       "rolls": [
         {
           "kind": "save",
@@ -227,7 +227,7 @@
     },
     {
       "name": "Parry",
-      "text": "While holding his [[item:kurzschwert|Shortsword]], Düwel can add 2 to his AC to parry an attack that would hit him."
+      "text": "Wenn Düwel sein [[item:kurzschwert]] hält, kann er einmal seiner RK +2 hinzufügen um einen Angriff zu parieren, der ihn trifft."
     }
   ],
   "legendary_actions": [],
@@ -236,7 +236,7 @@
   "mythic_actions": [],
   "lair_actions": [],
   "regional_effects": [],
-  "background": "A simple lowling, raised as an orphan. He has struggled with theft and has become increasingly undetected. He was accepted by the man with the thousand secures as a teenager and carried out missions and murders for him. At some point he became too good and detached himself from his boss to travel in the country. On his travels, on a delicate mission against the nobility, he met Marlowe. Together they developed a hatred of the nobility and their use of power. Later they met Ladrian and Edison in Deltahl.",
+  "background": "Ein einfacher Tiefling, aufgewachsen als Waisenkind. Hat sich mit Diebstahl durchs Leben geschlagen und wurde immer besser unentdeckt zu bleiben. Wurde als Teenager vom Mann mit den Tausend Gesichern aufgenommen und hat für ihn Aufträge und Morde ausgeführt. Irgendwann wurde er zu gut und hat sich losgelöst von seinem Boss um im Land zu reisen. Auf seinen Reisen, bei einem heiklen Auftrag gegen den Adel, traf er auf Marlowe. Gemeinsam entwickelten sie einen Hass auf den Adel und deren Machtausnutzung. Später traffen sie auf Ladrian und Edison in Deltahl.",
   "personality": "arrogant, mysterious, very self-confident",
   "inventory": [
     "[[item:kurzschwert]]",
@@ -246,6 +246,7 @@
     "[[item:beschlagene-lederruestung]]",
     "[[item:armbrustbolzen-schachtel]]",
     "20 [[item:Armbrustbolzen]]",
-    "[[item:beutel|Purse with 110 GP]]"
-  ]
+    "[[item:beutel|Geldbeutel mit 110 GM]]"
+  ],
+  "rules_language": "de"
 }

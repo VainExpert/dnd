@@ -1,12 +1,12 @@
 {
   "id": "gift-verspruehen",
-  "name": "Poison Spray",
+  "name": "Gift versprühen",
   "level": 0,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -16,13 +16,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You spray toxic mist at a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d12 Poison damage.\n\nCantrip Upgrade. The damage increases by 1d12 when you reach levels 5 (2d12), 11 (3d12), and 17 (4d12).",
+  "text": "Du sprühst giftigen Nebel auf eine Kreatur in Reichweite. Führe einen Fernzauberangriff gegen das Ziel aus. Bei einem Treffer nimmt das Ziel 1W12 Giftschaden.\n\nZaubertrick-Aufwertung. Der Schaden steigt um 1W12, wenn Sie die Stufen 5 (2W12), 11 (3W12) und 17 (4W12) erreichen.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 306,
   "aliases": [
-    "Gift versprühen"
+    "Gift versprühen",
+    "Poison Spray"
   ],
   "rolls": [
     {
@@ -38,7 +39,7 @@
       "type": "poison",
       "dice": "1d12",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 1d12 Poison damage.",
+      "text": "Bei einem Treffer nimmt das Ziel 1W12 Giftschaden.",
       "inferred_from_text": true
     }
   ],
@@ -62,7 +63,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d12 when you reach levels 5 (2d12), 11 (3d12), and 17 (4d12).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W12, wenn Sie die Stufen 5 (2W12), 11 (3W12) und 17 (4W12) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -83,5 +84,9 @@
     "damage",
     "damage-poison",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Poison Spray"
   ]
 }

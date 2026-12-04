@@ -1,5 +1,5 @@
 {
-  "name": "Sacred Stone Monk",
+  "name": "Heiliger Steinmönch",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,7 +34,7 @@
     "Perception": 4
   },
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "1/2",
@@ -43,24 +43,24 @@
   },
   "traits": [
     {
-      "name": "Unarmored Defense",
-      "text": "While the monk is wearing no armor and wielding no shield, its AC includes its Wisdom modifier."
+      "name": "Rüstungslose Verteidigung",
+      "text": "Während der Mönch keine Rüstung trägt und keinen Schild trägt, enthält sein AC seinen Weisheitsmodifikator."
     },
     {
-      "name": "Unarmored Movement",
-      "text": "While the monk is wearing no armor and wielding no shield, its walking speed increases by 10 feet (included in its speed)."
+      "name": "Rüstungslose Bewegung",
+      "text": "Während der Mönch keine Rüstung trägt und keinen Schild trägt, erhöht sich seine Gehgeschwindigkeit um 3 m (inklusive seiner Geschwindigkeit)."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The monk makes two melee attacks."
+      "text": "Der Mönch macht zwei Nahkampfangriffe."
     },
     {
-      "name": "Unarmed Strike",
+      "name": "Waffenloser Angriff",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, ein Ziel. Treffer: 5 (1W6 + 2) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -82,11 +82,12 @@
     }
   ],
   "source": "creature",
-  "senses": "tremorsense 10 ft., passive Perception 14",
+  "senses": "Erschütterungssinn 3 m, Passive Wahrnehmung 14",
   "reactions": [
     {
       "name": "Parry",
-      "text": "The monk adds 2 to its AC against one melee or ranged weapon attack that would hit it. To do so, the monk must see the attacker."
+      "text": "Der Mönch fügt 2 zu seinem AC hinzu, gegen einen Nahkampf- oder Fernwaffenangriff, der ihn treffen würde."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

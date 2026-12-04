@@ -1,5 +1,5 @@
 {
-  "name": "Dwarf Priest",
+  "name": "Zwergpriester",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,7 +34,7 @@
     "Religion": 4
   },
   "languages": [
-    "any two languages"
+    "Zwei beliebige Sprachen"
   ],
   "challenge": {
     "cr": "2",
@@ -43,12 +43,12 @@
   },
   "traits": [
     {
-      "name": "Dwarven Resilience",
-      "text": "The dwarf has advantage on saving throws against poison and has resistance to poison damage"
+      "name": "Zwergenresilienz",
+      "text": "Der Zwerg hat den Vorteil, Würfe gegen Gift zu retten und ist resistent gegen Giftschaden"
     },
     {
-      "name": "Divine Eminence",
-      "text": "As a bonus action, the priest can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If the priest expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st.",
+      "name": "Göttliche Eminenz",
+      "text": "Als Bonusaktion kann der Priester einen Zauberplatz aufwenden, um seine Nahkampfwaffenangriffe dazu zu bringen, einem Ziel bei einem Treffer auf magische Weise zusätzliche 10 (3W6) gleißenden Schaden zuzufügen. Dieser Vorteil dauert bis zum Ende des Zuges. Wenn der Priester einen Zauberplatz der 2. Stufe oder höher ausgibt, erhöht sich der zusätzliche Schaden für jede Stufe über dem 1. um 1W6.",
       "damage": [
         {
           "type": "radiant",
@@ -59,13 +59,13 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The priest is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 14, +6 to hit with spell attacks). The priest has the following cleric spells prepared:\n\n* Cantrips (at will): <i>light, sacred flame, thaumaturgy</i>\n\n* 1st level (4 slots): <i>cure wounds, guiding bolt, sanctuary</i>\n\n* 2nd level (3 slots): <i>lesser restoration, spiritual weapon</i>\n\n* 3rd level (2 slots): <i>dispel magic, spirit guardians</i>",
+      "name": "Zauberwirken",
+      "text": "Der Priester ist ein Zauberkundiger der 5. Stufe. Seine Zaubereifähigkeit ist Weisheit (Zauberrettungswurf SG 14, +6 to Treffer with Zauberangriffe).\n\n* Cantrips (nach Belieben): <i>Licht, heilige Flamme, Thaumaturgie</i>\n\n* 1. Ebene (4 Slots): <i>Wunden heilen, Führungsbolzen, Heiligtum</i>\n\n* 2. Ebene (3 Slots): <i>geringere Wiederherstellung, spirituelle Waffe</i>\n\n* 3. Ebene (2 Slots): <i>Vertreibt Magie, Geisterwächter</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -79,9 +79,9 @@
   ],
   "actions": [
     {
-      "name": "Mace",
+      "name": "Streitkolben",
       "type": "special",
-      "text": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +2, Reichweite 1,5 m, ein Ziel. Treffer: 3 (1W6) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -104,9 +104,10 @@
   ],
   "source": "creature",
   "source_page_number": 999,
-  "ac_note": "chain shirt",
-  "senses": "darkvision, passive Perception 13",
+  "ac_note": "Kettenhemd",
+  "senses": "Dunkelsicht, Passive Wahrnehmung 13",
   "damage_resistances": [
-    "poison"
-  ]
+    "Gift"
+  ],
+  "rules_language": "de"
 }

@@ -1,30 +1,31 @@
 {
   "id": "brandmarkendes-niederstrecken",
-  "name": "Shining Smite",
+  "name": "Strahlendes Niederstrecken",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Bonus Action, which you take immediately after hitting a creature with a Melee weapon or an Unarmed Strike",
-  "range": "Self",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Bonusaktion, die du sofort nach dem Schlagen einer Kreatur mit einer Melee-Waffe oder einem unbewaffneten Schlag machst",
+  "range": "Selbst",
   "components": "V",
-  "duration": "Concentration, up to 1 minute",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "The target hit by the strike takes an extra 2d6 Radiant damage from the attack. Until the spell ends, the target sheds Bright Light in a 5-foot radius, attack rolls against it have Advantage, and it can't benefit from the Invisible condition.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+  "text": "Das Ziel des Schlags erleidet zusätzlich 2W6 gleißenden Schaden. Bis der Zauber endet, spendet das Ziel in einem Radius von 1,5 Metern helles Licht, Angriffswürfe gegen es sind im Vorteil, und es kann nicht unsichtbar werden.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 2. wird der Schaden um 1W6 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 316,
   "aliases": [
-    "Brandmarkendes Niederstrecken"
+    "Brandmarkendes Niederstrecken",
+    "Shining Smite"
   ],
   "damage": [
     {
       "type": "radiant",
       "dice": "2d6",
-      "text": "The target hit by the strike takes an extra 2d6 Radiant damage from the attack.",
+      "text": "Das Ziel, das vom Angriff getroffen wird, nimmt einen zusätzlichen 2W6 Gläsernen Schaden aus dem Angriff.",
       "inferred_from_text": true
     }
   ],
@@ -32,7 +33,7 @@
   "effects": [
     {
       "kind": "light",
-      "text": "Until the spell ends, the target sheds Bright Light in a 5-foot radius, attack rolls against it have Advantage, and it can't benefit from the Invisible condition.",
+      "text": "Bis der Zauber endet, wirft das Ziel helles Licht in einem 1,5-m-Radius ab, Angriffswurf dagegen haben Vorteil und es kann nicht von den Zustand Unsichtbar profitieren.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
         "dice": "1d6"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 2.",
       "inferred_from_text": true
     }
   ],
@@ -65,5 +66,9 @@
     "damage-radiant",
     "light",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Shining Smite"
   ]
 }

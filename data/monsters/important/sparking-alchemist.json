@@ -38,13 +38,13 @@
   },
   "traits": [
     {
-      "name": "Spellcasting",
-      "text": "The alchemist is a 3rd-level spellcaster. His\nspellcasting ability is Intelligence (spell save DC 13, +5\nto hit with spell attacks). He has the following Wizard\nspells prepared:\n\n* Cantrips (at will): <i>mage hand, shocking grasp</i>\n\n* 1st level (4 slots): <i>chromatic orb, magic missile, witch bolt</i>\n\n* 2nd level (3 slots): <i>mirror image, shatter</i>",
+      "name": "Zauberwirken",
+      "text": "Der Alchemist ist ein Zauberer der 3. Ebene. Seine Zaubereifähigkeit ist Intelligenz (Zauberrettungswurf SG 13, +5, um mit Zauberangriffen zu treffen). Er hat folgende Zaubersprüche vorbereitet:\n\n* Cantrips (nach Belieben): <i>Magierhand, schockierender Griff</i>\n\n* 1. Ebene (4 Slots): <i>chromatische Kugel, magische Rakete, Hexenbolzen</i>\n\n* 2. Ebene (3 Slots): <i>mirror image, shatter</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -58,14 +58,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The alchemist makes two attacks with its\nsparking strike."
+      "text": "Der Alchemist macht zwei Angriffe mit seinem Funkenschlag."
     },
     {
-      "name": "Sparking Strike",
+      "name": "Funkenstreik",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach\n5ft., one target. Hit: 2 (1d4) bludgeoning damage plus\n3 (1d6) lightning damage.",
+      "text": "Nahkampfwaffenangriff: +3 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 2 (1W4) Wuchtschaden plus 3 (1W6) Blitzschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -94,8 +94,9 @@
     }
   ],
   "source": "creature",
-  "senses": "passive Perception 11",
+  "senses": "passive Wahrnehmung 11",
   "damage_immunities": [
-    "lightning"
-  ]
+    "Blitz"
+  ],
+  "rules_language": "de"
 }

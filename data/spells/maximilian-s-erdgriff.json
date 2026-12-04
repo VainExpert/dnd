@@ -1,25 +1,26 @@
 {
   "id": "maximilian-s-erdgriff",
-  "name": "Maximilian's Earthen Grasp",
+  "name": "Maximilians Erdgriff",
   "level": 2,
-  "school": "Transmutation",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S, M (a miniature hand sculpted from clay)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verwandlungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G, M (eine Miniaturhand aus Ton geformt)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You choose a 5-foot-square unoccupied space on the ground that you can see within range. A Medium hand made from compacted soil rises there and reaches for one creature you can see within 5 feet of it. The target must make a Strength saving throw. On a failed save, the target takes 2d6 bludgeoning damage and is restrained for the spell's duration.\n\nAs an action, you can cause the hand to crush the restrained target, which must make a Strength saving throw. The target takes 2d6 bludgeoning damage on a failed save, or half as much damage on a successful one.\n\nTo break out, the restrained target can use its action to make a Strength check against your spell save DC. On a success, the target escapes and is no longer restrained by the hand.\n\nAs an action, you can cause the hand to reach for a different creature or to move to a different unoccupied space within range. The hand releases a restrained target if you do either.",
+  "text": "Du wählst einen 1,5 m großen, unbesetzten Raum auf dem Boden, den du in Reichweite sehen kannst. Eine mittlere Hand aus verdichtetem Boden steigt dort auf und greift nach einer Kreatur, die du innerhalb von 1,5 m sehen kannst. Das Ziel muss einen Kraft-Ersparniswurf machen. Bei einem fehlgeschlagenen Save nimmt das Ziel 2W6 Wuchtschaden und wird für die Dauer des Zaubers zurückgehalten.\n\nAls Aktion kannst du die Hand dazu bringen, das zurückhaltende Ziel zu zerquetschen, was einen Kraft-Ersparnis-Wurf machen muss. Das Ziel erleidet 2W6 Wuchtschaden bei einem fehlgeschlagenen Save oder halb so viel Schaden bei einem erfolgreichen.\n\nUm auszubrechen, kann das zurückhaltende Ziel seine Aktion nutzen, um eine Stärkeprüfung gegen Ihren Zauber zu machen, speichern Sie DC. Bei einem Erfolg entweicht das Ziel und wird nicht mehr von der Hand zurückgehalten.\n\nAls Aktion kannst du die Hand dazu bringen, nach einer anderen Kreatur zu greifen oder sich in einen anderen unbesetzten Raum innerhalb der Reichweite zu bewegen. Die Hand gibt ein zurückhaltendes Ziel frei, wenn du es tust.",
   "source": "XGE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
   "source_page_number": 161,
   "aliases": [
-    "Maximilian's Erdgriff"
+    "Maximilian's Erdgriff",
+    "Maximilian's Earthen Grasp"
   ],
   "rolls": [
     {
@@ -34,14 +35,14 @@
       "type": "bludgeoning",
       "dice": "2d6",
       "timing": "failed-save",
-      "text": "On a failed save, the target takes 2d6 bludgeoning damage and is restrained for the spell's duration.",
+      "text": "Bei einem fehlgeschlagenen Save nimmt das Ziel 2W6 Wuchtschaden und wird für die Dauer des Zaubers zurückgehalten.",
       "inferred_from_text": true
     },
     {
       "type": "bludgeoning",
       "dice": "2d6",
       "on_success": "half",
-      "text": "The target takes 2d6 bludgeoning damage on a failed save, or half as much damage on a successful one.",
+      "text": "Das Ziel erleidet 2W6 Wuchtschaden auf ein fehlgeschlagenes Save, oder halb so viel Schaden auf ein erfolgreiches.",
       "inferred_from_text": true
     }
   ],
@@ -51,7 +52,7 @@
       "kind": "condition",
       "condition": "restrained",
       "operation": "apply",
-      "text": "On a failed save, the target takes 2d6 bludgeoning damage and is restrained for the spell's duration.",
+      "text": "Bei einem fehlgeschlagenen Save nimmt das Ziel 2W6 Wuchtschaden und wird für die Dauer des Zaubers zurückgehalten.",
       "inferred_from_text": true
     }
   ],
@@ -77,5 +78,9 @@
     "damage-bludgeoning",
     "condition",
     "condition-restrained"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Maximilian's Earthen Grasp"
   ]
 }

@@ -104,7 +104,7 @@
               <div class="vtt-toolbar">
                 <button id="zoomOutBtn" class="vtt-btn" type="button">-</button>
                 <button id="zoomInBtn" class="vtt-btn" type="button">+</button>
-                <button id="resetViewBtn" class="vtt-btn" type="button">Reset</button>
+                <button id="resetViewBtn" class="vtt-btn" type="button">Ansicht zurücksetzen</button>
                 <label class="vtt-field">Grid <input id="gridToggle" type="checkbox"></label>
                 <label class="vtt-field">Snap <input id="snapToggle" type="checkbox"></label>
                 <label class="vtt-field">Gridgroesse (px) <input id="gridSizeInput" class="vtt-input" type="number" min="1" max="240" step="0.001" value="70" style="width:84px;"></label>
@@ -130,8 +130,8 @@
               <label><input type="checkbox" data-layer-toggle="tokens" checked> Tokens</label>
               <label><input type="checkbox" data-layer-toggle="markers" checked> Marker</label>
               <label><input type="checkbox" data-layer-toggle="notes" checked> Notizen/Text</label>
-              <label><input type="checkbox" data-layer-toggle="player" checked> Player Layer</label>
-              <label><input type="checkbox" data-layer-toggle="gm" checked> GM Layer</label>
+              <label><input type="checkbox" data-layer-toggle="player" checked> Spielerebene</label>
+              <label><input type="checkbox" data-layer-toggle="gm" checked> Ebene für die Spielleitung</label>
             </section>
 
             <section class="vtt-panel">
@@ -642,7 +642,7 @@
             sharedCharacters = (await campaignRequest(campaignEndpoint(campaignId))).characters;
           }
           maps = maps.filter(map => getMapId(map) === shared.id);
-          if (!maps.length) throw new Error("Map missing from current public build.");
+          if (!maps.length) throw new Error("Diese Karte ist in der öffentlichen Version nicht enthalten.");
         } catch (error) {
           sharedStatus.textContent = campaignError(error);
           return;

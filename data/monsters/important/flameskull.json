@@ -1,5 +1,5 @@
 {
-  "name": "Flameskull",
+  "name": "Flammenschädel",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -41,9 +41,9 @@
     "Perception": 2
   },
   "languages": [
-    "Common plus two other languages"
+    "Common plus zwei weitere Sprachen"
   ],
-  "senses": "Darkvision 60 ft.; Passive Perception 12",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 12",
   "challenge": {
     "cr": "4",
     "xp": 1100,
@@ -51,26 +51,26 @@
   },
   "traits": [
     {
-      "name": "Illumination",
-      "text": "The flameskull sheds Bright Light in a 15-foot radius and Dim Light for an additional 15 feet."
+      "name": "Beleuchtung",
+      "text": "Der Flammenschädel wirft helles Licht in einem Radius von 4,5 m und Dim Light für weitere 4,5 m ab."
     },
     {
-      "name": "Magic Resistance",
-      "text": "The flameskull has Advantage on saving throws against spells and other magical effects."
+      "name": "Magieresistenz",
+      "text": "Der Flammenschädel hat den Vorteil, dass er Würfe gegen Zauber und andere magische Effekte speichert."
     },
     {
-      "name": "Undead Restoration",
-      "text": "If the flameskull is destroyed, it regains all its Hit Points in 1 hour unless Holy Water is sprinkled on its remains or the Dispel Evil and Good spell is cast on them."
+      "name": "Untote Restaurierung",
+      "text": "Wenn der Flammenschädel zerstört wird, gewinnt er alle seine Trefferpunkte in 1 Stunde zurück, es sei denn, das heilige Wasser wird auf seine Überreste gestreut oder der Zauber des Bösen und Guten wird auf sie geworfen."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The flameskull makes two Fire Ray attacks."
+      "name": "Mehrfachangriff",
+      "text": "Der Flammenschädel macht zwei Fire Ray Angriffe."
     },
     {
-      "name": "Fire Ray",
-      "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 60 ft. Hit: 13 (3d6 + 3) Fire damage.",
+      "name": "Feuerstrahl",
+      "text": "Nah- oder Fernkampfangriffswurf: +5, Reichweite 1,5 m oder Reichweite 18 m. Treffer: 13 (3W6 + 3) Feuerschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -91,36 +91,37 @@
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The flameskull casts one of the following spells, requiring no Somatic or Material components and using Intelligence as the spellcasting ability (spell save DC 13):\n\nAt Will: Mage Hand\n\n1/Day: Fireball\n\n2/Day: Magic Missile (level 2 version)",
+      "name": "Zauberwirken",
+      "text": "Der Flammenschädel wirft einen der folgenden Zauber aus, erfordert keine somatischen oder materiellen Komponenten und verwendet Intelligenz als Zaubereifähigkeit (Zauberrettungswurf SG 13):\n\nBeliebig: Magierhand\n\n1/Tag: Feuerball\n\n2 pro Tag: Magisches Geschoss (Version Level 2)",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     }
   ],
-  "speed_note": "Fly 40 ft. (hover)",
+  "speed_note": "Fly 12 m (Hover)",
   "damage_immunities": [
-    "fire",
-    "necrotic",
-    "poison"
+    "Feuer",
+    "Nekrotisch",
+    "Gift"
   ],
   "condition_immunities": [
-    "charmed",
-    "exhaustion",
-    "frightened",
-    "paralyzed",
-    "poisoned",
-    "prone"
+    "Bezaubert",
+    "Erschöpfung",
+    "Verängstigt",
+    "Gelähmt",
+    "Vergiftet",
+    "Liegend"
   ],
   "habitat": [
-    "Underdark"
+    "Unterreich"
   ],
   "treasure": [
-    "Arcana"
-  ]
+    "Arkane Kunde"
+  ],
+  "rules_language": "de"
 }

@@ -1,12 +1,12 @@
 {
   "id": "fangschlinge",
-  "name": "Snare",
+  "name": "Fangschlinge",
   "level": 1,
-  "school": "Abjuration",
-  "casting_time": "1 minute",
-  "range": "Touch",
-  "components": "S, M (25 feet of rope, which the spell consumes)",
-  "duration": "8 hours",
+  "school": "Bannmagie",
+  "casting_time": "1 Minute",
+  "range": "Berührung",
+  "components": "S, M (7,5 m Seil, das der Zauber konsumiert)",
+  "duration": "8 Stunden",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Ranger",
     "Wizard"
   ],
-  "text": "As you cast this spell, you use the rope to create a circle with a 5-foot radius on the ground or the floor. When you finish casting, the rope disappears and the circle becomes a magic trap.\n\nThis trap is nearly invisible, requiring a successful Intelligence (Investigation) check against your spell save DC to be discerned.\n\nThe trap triggers when a Small, Medium, or Large creature moves onto the ground or the floor in the spell's radius. That creature must succeed on a Dexterity saving throw or be magically hoisted into the air, leaving it hanging upside down 3 feet above the ground or the floor. The creature is restrained there until the spell ends.\n\nA restrained creature can make a Dexterity saving throw at the end of each of its turns, ending the effect on itself on a success. Alternatively, the creature or someone else who can reach it can use an action to make an Intelligence (Arcana) check against your spell save DC. On a success, the restrained effect ends.\n\nAfter the trap is triggered, the spell ends when no creature is restrained by it.",
+  "text": "Wenn du diesen Zauber ausgibst, benutzt du das Seil, um einen Kreis mit einem Radius von 1,5 m auf dem Boden oder dem Boden zu erzeugen. Wenn du fertig bist, verschwindet das Seil und der Kreis wird zu einer magischen Falle.\n\nDiese Falle ist fast unsichtbar, was eine erfolgreiche Intelligenz (Untersuchung) Überprüfung gegen Ihren Zauberspruch erfordert.\n\nDie Falle löst aus, wenn sich eine kleine, mittlere oder große Kreatur im Radius des Zaubers auf den Boden oder den Boden bewegt. Diese Kreatur muss mit einem Geschicklichkeits-Sparwurf erfolgreich sein oder magisch in die Luft gehisst werden, so dass sie 0,9 m über dem Boden oder dem Boden kopfüber hängt. Die Kreatur wird dort zurückgehalten, bis der Zauber endet.\n\nEine zurückhaltende Kreatur kann am Ende jeder ihrer Umdrehungen einen Geschicklichkeits-Ersparniswurf machen, der die Wirkung auf sich selbst bei einem Erfolg beendet. Alternativ kann die Kreatur oder jemand anderes, der sie erreichen kann, eine Aktion verwenden, um eine Intelligenz (Arcana) zu überprüfen, um Ihren Zauber zu retten DC. Bei einem Erfolg endet der zurückhaltende Effekt.\n\nNachdem die Falle ausgelöst wurde, endet der Zauber, wenn kein Geschöpf von ihr zurückgehalten wird.",
   "source": "XGE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
   "source_page_number": 165,
   "aliases": [
-    "Fangschlinge"
+    "Fangschlinge",
+    "Snare"
   ],
   "rolls": [
     {
@@ -38,14 +39,14 @@
       "kind": "condition",
       "condition": "restrained",
       "operation": "apply",
-      "text": "The creature is restrained there until the spell ends.",
+      "text": "Die Kreatur wird dort zurückgehalten, bis der Zauber endet.",
       "inferred_from_text": true
     },
     {
       "kind": "condition",
       "condition": "restrained",
       "operation": "apply",
-      "text": "After the trap is triggered, the spell ends when no creature is restrained by it.",
+      "text": "Nachdem die Falle ausgelöst wurde, endet der Zauber, wenn kein Geschöpf von ihr zurückgehalten wird.",
       "inferred_from_text": true
     }
   ],
@@ -65,5 +66,9 @@
     "save-dex",
     "condition",
     "condition-restrained"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Snare"
   ]
 }

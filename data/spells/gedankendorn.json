@@ -1,12 +1,12 @@
 {
   "id": "gedankendorn",
-  "name": "Mind Spike",
+  "name": "Gedankendorn",
   "level": 2,
-  "school": "Divination",
-  "casting_time": "1 Action",
-  "range": "120 feet",
+  "school": "Erkenntnismagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
   "components": "S",
-  "duration": "Concentration, up to 1 hour",
+  "duration": "Konzentration bis zu 1 Stunde",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "You drive a spike of psionic energy into the mind of one creature you can see within range. The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one. On a failed save, you also always know the target's location until the spell ends, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the Invisible condition, it gains no benefit from that condition against you.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 2.",
+  "text": "Du treibst einen Spike psionischer Energie in den Verstand einer Kreatur, die du in Reichweite sehen kannst. Das Ziel macht einen Weisheits-Ersparnis-Wurf, nimmt 3W8 psychischen Schaden bei einem gescheiterten oder halb so viel Schaden bei einem erfolgreichen. Bei einem fehlgeschlagenen Save kennst du auch immer den Standort des Ziels, bis der Zauber endet, aber nur, während ihr beide auf der gleichen Ebene der Existenz seid. Während ihr dieses Wissen habt, kann das Ziel nicht vor euch verborgen werden, und wenn es den Zustand Unsichtbar hat, gewinnt es keinen Nutzen aus dieser Bedingung gegen dich.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 1W8 für jeden Zauberplatz über 2.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 298,
   "aliases": [
-    "Gedankendorn"
+    "Gedankendorn",
+    "Mind Spike"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "dice": "3d8",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "The target makes a Wisdom saving throw, taking 3d8 Psychic damage on a failed save or half as much damage on a successful one.",
+      "text": "Das Ziel macht einen Weisheits-Sparwurf und nimmt 3W8 psychische Schäden bei einem gescheiterten Save oder halb so viel Schaden bei einem erfolgreichen.",
       "inferred_from_text": true
     }
   ],
@@ -46,7 +47,7 @@
       "kind": "condition",
       "condition": "invisible",
       "operation": "apply",
-      "text": "While you have this knowledge, the target can't become hidden from you, and if it has the Invisible condition, it gains no benefit from that condition against you.",
+      "text": "Während du dieses Wissen hast, kann das Ziel nicht vor dir verborgen werden, und wenn es den Zustand Unsichtbar hat, gewinnt es keinen Nutzen aus dieser Bedingung gegen dich.",
       "inferred_from_text": true
     }
   ],
@@ -58,7 +59,7 @@
         "dice": "1d8"
       },
       "base_level": 2,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 2.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W8 für jeden Zauberplatz über 2.",
       "inferred_from_text": true
     }
   ],
@@ -85,5 +86,9 @@
     "condition",
     "condition-invisible",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Mind Spike"
   ]
 }

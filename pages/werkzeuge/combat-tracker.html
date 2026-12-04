@@ -741,7 +741,7 @@
       const monsterCount = pendingEncounter.monsters.reduce((sum, entry) => sum + (Number(entry.count) || 0), 0);
       els.pendingImport.innerHTML = `
         <div class="notice">
-          <b>Uebernommener Encounter vorhanden</b>
+          <b>Übernommene Begegnung vorhanden</b>
           <div class="muted">${escapeHtml(pendingEncounter.party?.length || 0)} SCs, ${escapeHtml(monsterCount)} Kreaturen aus dem Encounterbuilder.</div>
           <div class="import-actions" style="margin-top:8px;">
             <button class="btn" type="button" data-import-pending="append">Importieren</button>
@@ -840,7 +840,7 @@
       return `
         <div class="save-dots">${successDots}</div>
         <div class="save-dots" style="margin-top:4px;">${failureDots}</div>
-        <button class="btn" type="button" data-reset-death="${escapeHtml(p.id)}" style="margin-top:6px;">Reset</button>
+        <button class="btn" type="button" data-reset-death="${escapeHtml(p.id)}" style="margin-top:6px;">Zurücksetzen</button>
       `;
     }
 

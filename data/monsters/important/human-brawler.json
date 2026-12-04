@@ -1,5 +1,5 @@
 {
-  "name": "Human Brawler",
+  "name": "Menschlicher Schlepper",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,7 +33,7 @@
     "Intimidation": 3
   },
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "2",
@@ -42,20 +42,20 @@
   },
   "traits": [
     {
-      "name": "Exploit Opening (3/Day)",
-      "text": "When the brawler makes an\nattack, they have advantage on the attack roll."
+      "name": "Exploit Opening (3 pro Tag)",
+      "text": "Wenn der Brawler einen Angriff macht, haben sie einen Vorteil auf dem Angriffswurf."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The brawler makes two attacks using Grab,\nHaymaker, or both."
+      "text": "Der Brawler macht zwei Angriffe mit Grab, Haymaker oder beides."
     },
     {
-      "name": "Grab",
+      "name": "Leichter Hammer",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft., one\nMedium or smaller creature. Hit: 5 (1d4 + 3) bludgeoning\ndamage, and the target is grappled (escape DC 13). Until this\ngrapple ends, the brawler can’t grab another creature.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein mittleres oder kleineres Geschöpf. Treffer: 5 (1W4 + 3) Wuchtschaden, und das Ziel wird erwischt (Flucht SG 13). Bis dieser Greifer endet, kann der Schlepper kein anderes Geschöpf greifen.",
       "rolls": [
         {
           "kind": "attack",
@@ -66,7 +66,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -82,9 +82,9 @@
       ]
     },
     {
-      "name": "Haymaker",
+      "name": "Heuschrecken",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5 ft.,\none target. Hit: 5 (1d4 + 3) bludgeoning damage, or\n10 (3d4 + 3) bludgeoning damage against a grappled target.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 5 (1W4 + 3) Wuchtschaden oder 10 (3W4 + 3), Wuchtschaden gegen ein erkämpftes Ziel.",
       "rolls": [
         {
           "kind": "attack",
@@ -113,9 +113,9 @@
       ]
     },
     {
-      "name": "Throw",
+      "name": "Werfen",
       "type": "special",
-      "text": "The brawler throws one Medium or smaller creature\nthey are grappling or object they are holding up to 30 feet\nhorizontally. If the thrown target is a creature, they fall prone\nafter this throw. If the thrown target would enter the space\nof a creature or solid object that is no more than one size\nsmaller than it, the thrown target collides with it and stops in\nthe nearest unoccupied space, taking 3 (1d6) bludgeoning\ndamage for every 10 feet it was thrown. A Large or smaller\ncreature hit by this thrown target must succeed on a DC 13\nDexterity saving throw or take the same amount of damage\nand fall prone.",
+      "text": "Der Schläger wirft eine mittlere oder kleinere Kreatur, die er packt oder hält, bis zu 9 m horizontal. Wenn das geworfene Ziel eine Kreatur ist, fallen sie nach diesem Wurf anfällig. Wenn das gestoßene Ziel in den Raum einer Kreatur oder eines festen Objekts gelangen würde, das nicht mehr als eine Größe kleiner ist als es, kollidiert das geworfene Objekt mit ihm und stoppt im nächsten unbesetzten Raum, wobei 3 (1W6) Wuchtschaden für jede 3 m genommen wird, die es geworfen wurde. Eine große oder kleinere Kreatur muss auf einem SG-13-Geschicklichkeitsrettungswurf erfolgreich sein oder die gleiche Menge an Schaden nehmen und fallen anfällig.",
       "rolls": [
         {
           "kind": "save",
@@ -135,12 +135,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "studded leather",
-  "senses": "passive Perception 10",
+  "ac_note": "Stippleder",
+  "senses": "Passive Wahrnehmung 10",
   "reactions": [
     {
-      "name": "Meat Shield",
-      "text": "When the brawler is grappling a target and is\nhit by a ranged attack made by another creature the brawler\ncan see, the brawler gains a +2 bonus to AC against the\ntriggering attack. If this bonus causes the attack to miss the\nbrawler, it hits the grappled target instead."
+      "name": "Fleischschild",
+      "text": "Wenn der Brawler ein Ziel ergreift und von einem Fernangriff getroffen wird, den ein anderes Wesen ausführt, das der Brawler sehen kann, erhält der Brawler einen +2-Bonus auf AC gegen den auslösenden Angriff."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

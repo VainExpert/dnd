@@ -1,5 +1,5 @@
 {
-  "name": "Devourer",
+  "name": "Verschlinger",
   "size": "Large",
   "type": {
     "type": "fiend",
@@ -29,8 +29,8 @@
   },
   "skills": {},
   "languages": [
-    "Abyssal",
-    "telepathy 120 ft."
+    "Abyssisch",
+    "Telepathie 36 m."
   ],
   "challenge": {
     "cr": "13",
@@ -40,14 +40,14 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The devourer makes two claw attacks and can use either Imprison Soul or Soul Rend."
+      "text": "Der Verschlinger macht zwei Krallenangriffe und kann entweder Imprison Soul oder Soul Rend verwenden."
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 12 (2d6+5) slashing damage plus 21 (6d6) necrotic damage.",
+      "text": "Nahkampfwaffenangriff: +10 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 12 (2W6+5) Hiebschaden plus 21 (6W6) nekrotischen Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -75,14 +75,14 @@
       ]
     },
     {
-      "name": "Imprison Soul",
+      "name": "Seele einsperren",
       "type": "special",
-      "text": "The devourer chooses a living humanoid with 0 hit points that it can see within 30 feet of it. That creature is teleported inside the devourer's ribcage and imprisoned there. A creature imprisoned in this manner has disadvantage on death saving throws. If it dies while imprisoned, the devourer regains 25 hit points, immediately recharges Soul Rend, and gains an additional action on its next turn. Additionally, at the start of its next turn, the devourer regurgitates the slain creature as a bonus action, and the creature becomes an undead. If the victim had 2 or fewer Hit Dice, it becomes a zombie. if it had 3 to 5 Hit Dice, it becomes a ghoul. Otherwise, it becomes a wight. A devourer can imprison only one creature at a time."
+      "text": "Der Verschlinger wählt einen lebenden Humanoiden mit 0 Trefferpunkten, die er innerhalb von 9 m sehen kann. Diese Kreatur wird in den Brustkorb des Verschlingers teleportiert und dort eingesperrt. Eine Kreatur, die auf diese Weise gefangen gehalten wird, hat Nachteile bei todesrettenden Würfen. Wenn er im Gefängnis stirbt, gewinnt der Verschlinger 25 Trefferpunkte zurück, lädt sofort Soul Rend auf und erhält eine zusätzliche Aktion bei seinem nächsten Zug. Zusätzlich, zu Beginn seiner nächsten Runde, erbrechen die Verschlinger die getötete Kreatur als Bonusaktion, und die Kreatur wird ein Untoter. Wenn das Opfer 2 oder weniger Treffer Dice hatte, wird es ein Zombie. Wenn es 3 bis 5 Treffer dice hatte, wird es ein ghoul. Andernfalls wird es zu einem Wight. Ein Verschlinger kann nur ein Geschöpf auf einmal einsperren."
     },
     {
-      "name": "Soul Rend (Recharge 6)",
+      "name": "Soul Rend (Aufladung 6)",
       "type": "special",
-      "text": "The devourer creates a vortex of life-draining energy in a 20-foot radius centered on itself. Each humanoid in that area must make a DC 18 Constitution saving throw, taking 44 (8d10) necrotic damage on a failed save, or half as much damage on a successful one. Increase the damage by 10 for each living humanoid with 0 hit points in that area.",
+      "text": "Der Verschlinger erzeugt einen Wirbel lebensentziehender Energie in einem Radius von 6 m, der auf sich selbst zentriert ist. Jeder Humanoide in diesem Bereich muss einen SG-18-Konstitutionsrettungswurf machen, wobei 44 (8W10) nekrotische Schäden bei einem gescheiterten Speicher oder halb so viel Schaden bei einem erfolgreichen aufgenommen werden. Erhöhen Sie den Schaden um 10 für jeden lebenden Humanoiden mit 0 Trefferpunkten in diesem Bereich.",
       "rolls": [
         {
           "kind": "save",
@@ -104,15 +104,16 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 120 ft., passive Perception 10",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 10",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
+    "Vergiftet"
   ],
   "damage_resistances": [
-    "cold, fire, lightning"
-  ]
+    "Kälte, Feuer, Blitze"
+  ],
+  "rules_language": "de"
 }

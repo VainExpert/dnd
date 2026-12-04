@@ -1,24 +1,25 @@
 {
   "id": "fesselnder-schlag",
-  "name": "Ensnaring Strike",
+  "name": "Fesselnder Schlag",
   "level": 1,
-  "school": "Conjuration",
-  "casting_time": "1 Bonus Action, which you take immediately after hitting a creature with a weapon",
-  "range": "Self",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Bonusaktion, die du sofort nach dem Schlagen einer Kreatur mit einer Waffe ausführst",
+  "range": "Selbst",
   "components": "V",
-  "duration": "Concentration, up to 1 minute",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Ranger"
   ],
-  "text": "As you hit the target, grasping vines appear on it, and it makes a Strength saving throw. A Large or larger creature has Advantage on this save. On a failed save, the target has the Restrained condition until the spell ends. On a successful save, the vines shrivel away, and the spell ends.\n\nWhile Restrained, the target takes 1d6 Piercing damage at the start of each of its turns. The target or a creature within reach of it can take an action to make a Strength (Athletics) check against your spell save DC. On a success, the spell ends.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+  "text": "Wenn du das Ziel triffst, erscheinen greifende Ranken an ihm, und es führt einen Stärkerettungswurf aus. Kreaturen von mindestens großer Größe sind bei diesem Rettungswurf im Vorteil. Misslingt der Wurf, so ist das Ziel festgesetzt, bis der Zauber endet. Bei einem erfolgreichen Rettungswurf verwelken die Ranken, und der Zauber endet. Während das Ziel festgesetzt ist, erleidet es zu Beginn jedes seiner Züge 1W6 Stichschaden. Das Ziel oder eine Kreatur in seiner Reichweite kann mit einer Aktion einen Stärkewurf (Athletik) gegen deinen Zauberrettungswurf-SG ausführen. Bei einem Erfolg endet der Zauber.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. wird der Schaden um 1W6 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 268,
   "aliases": [
-    "Fesselnder Schlag"
+    "Fesselnder Schlag",
+    "Ensnaring Strike"
   ],
   "rolls": [
     {
@@ -32,7 +33,7 @@
     {
       "type": "piercing",
       "dice": "1d6",
-      "text": "While Restrained, the target takes 1d6 Piercing damage at the start of each of its turns.",
+      "text": "Während Zurückgehalten, nimmt das Ziel 1W6 Stichschaden am Anfang jeder seiner Züge.",
       "inferred_from_text": true
     }
   ],
@@ -42,7 +43,7 @@
       "kind": "condition",
       "condition": "restrained",
       "operation": "apply",
-      "text": "On a failed save, the target has the Restrained condition until the spell ends.",
+      "text": "Bei einem fehlgeschlagenen Save hat das Ziel den Zustand Festgesetzt, bis der Zauber endet.",
       "inferred_from_text": true
     }
   ],
@@ -54,7 +55,7 @@
         "dice": "1d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 1.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "condition",
     "condition-restrained",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Ensnaring Strike"
   ]
 }

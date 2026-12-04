@@ -1,5 +1,5 @@
 {
-  "name": "Savager",
+  "name": "Wilder",
   "size": "Large",
   "type": {
     "type": "beast",
@@ -41,12 +41,12 @@
   },
   "traits": [
     {
-      "name": "Mighty Swing",
-      "text": "When a savager attacks without moving during its turn, it makes its claw attack with advantage."
+      "name": "Mächtiger Swing",
+      "text": "Wenn ein Wilder angreift, ohne sich während seines Zuges zu bewegen, macht er seinen Klauenangriff mit Vorteil."
     },
     {
       "name": "Quills",
-      "text": "A creature takes 4 (1d8) piercing damage at the start of its turn while it is grappling a savager.",
+      "text": "Eine Kreatur nimmt 4 (1W8) Stichschaden zu Beginn ihrer Runde, während sie einen Wilden kämpft.",
       "damage": [
         {
           "type": "piercing",
@@ -59,14 +59,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The savager makes one bite attack and one claw attack."
+      "text": "Der Wilde macht einen Bissangriff und einen Klauenangriff."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 19 (2d12 + 6) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +9, Reichweite 1,5 m, ein Ziel. Treffer: 19 (2W12 + 6) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -87,9 +87,9 @@
       ]
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 38 (5d12 + 6) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +9, Reichweite 3 m, ein Ziel. Treffer: 38 (5W12 + 6) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -111,13 +111,14 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +5, Con +9",
-  "senses": "darkvision 60 ft., passive Perception 13",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 13",
   "condition_immunities": [
-    "charmed, frightened"
+    "bezaubert, verängstigt"
   ],
   "damage_resistances": [
-    "bludgeoning, piercing, and slashing from nonmagical weapons"
-  ]
+    "Prügeln, Stich und Hieb von nicht-magischen Waffen"
+  ],
+  "rules_language": "de"
 }

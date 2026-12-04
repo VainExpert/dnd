@@ -1,5 +1,5 @@
 {
-  "name": "Warlock of the Archfey",
+  "name": "Warlock von Archfey",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -35,7 +35,7 @@
     "Persuasion": 6
   },
   "languages": [
-    "any two languages (usually Sylvan)"
+    "zwei beliebige Sprachen (normalerweise Sylvan)"
   ],
   "challenge": {
     "cr": "4",
@@ -44,25 +44,25 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material components:\n\n* At will: <i>disguise self, mage armor </i>(self only)<i>, silent image, speak with animals</i>\n\n* 1/day: <i>conjure fey</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Fähigkeit des Hexenmeisters, sich zu zaubern, ist Charisma. Er kann von Natur aus die folgenden Zauber wirken (Zauberrettungswurf SG 15), wobei keine wesentlichen Bestandteile erforderlich sind:\n\n* Nach Belieben: <i>Verkleidung Selbst, Magier Rüstung </i>(nur selbst)<i>, stilles Bild, sprechen mit Tieren</i>\n\n* 1/Tag: <i>Conjure Fey</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Spellcasting",
-      "text": "The warlock is a 11th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:\n\n* Cantrips (at will): <i>dancing lights, eldritch blast, friends, mage hand, minor illusion, prestidigitation, vicious mockery</i>\n\n* 1st-5th level (3 5th-level slots): <i>blink, charm person, dimension door, dominate beast, faerie fire, fear, hold monster, misty step, phantasmal force, seeming, sleep</i>",
+      "name": "Zauberwirken",
+      "text": "Der Hexenmeister ist ein Zauberer der 11. Stufe. Seine Zaubereifähigkeit ist Charisma (Zauberrettungswurf SG 14, +6, um mit Zauberangriffen zu treffen). Er gewinnt seine verbrauchten Zauberplätze zurück, wenn er eine kurze oder lange Pause beendet hat.\n\n* Cantrips (nach Belieben): <i>Tanzlichter, eldritch Explosion, Freunde, Magier Hand, Moll Illusion, Prestidigitation, bösartige Spott</i>\n\n* 1. bis 5. Ebene (3 Slots der 5. Ebene): <i>blinken, Charme Person, Dimension Tür, dominierende Bestie, Feenfeuer, Angst, halten Monster, nebligen Schritt, phantasmal Kraft, scheinen, Schlaf</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -76,9 +76,9 @@
   ],
   "actions": [
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.",
+      "text": "Nah- oder Fernkampfwaffenangriff: +3, Reichweite 1,5 m oder Reichweite 6/18 m, ein Ziel. Treffer: 4 (1W4+2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -100,16 +100,17 @@
     }
   ],
   "source": "creature",
-  "ac_note": "14 with mage armor",
+  "ac_note": "14 mit Magierrüstung",
   "saving_throws": "Wis +3, Cha +6",
   "condition_immunities": [
-    "charmed"
+    "Bezaubert"
   ],
   "reactions": [
     {
-      "name": "Misty Escape (Recharges after a Short or Long Rest)",
-      "text": "In response to taking damage, the warlock turns invisible and teleports up to 60 feet to an unoccupied space it can see. It remains invisible until the start of its next turn or until it attacks, makes a damage roll, or casts a spell."
+      "name": "Misty Escape (Aufladung nach einer kurzen oder langen Pause)",
+      "text": "Als Reaktion auf Schadenserfassung wird der Hexenmeister unsichtbar und teleportiert sich bis zu 18 m in einen unbesetzten Raum, den er sehen kann. Er bleibt unsichtbar bis zum Beginn seiner nächsten Runde oder bis er angreift, Schadensrollen macht oder einen Zauberspruch ausspricht."
     }
   ],
-  "senses": "passive Perception 11"
+  "senses": "passive Wahrnehmung 11",
+  "rules_language": "de"
 }

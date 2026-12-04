@@ -253,8 +253,8 @@
       if (catalogCampaign) return `<a class="select" href="${escapeHtml(catalogEditorUrl(catalogCampaign, "npcs", id))}">JSON bearbeiten</a>`;
       const currentId = encodeURIComponent(n.id || id || n.name || "");
       return `<div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;">
-        <a class="select" href="npc.html?id=${currentId}&view=${isPublicSite ? "player" : isPlayerView ? "gm" : "player"}">${isPublicSite ? "Spieler-URL" : isPlayerView ? "GM-Ansicht" : "Spieler-URL"}</a>
-        <a class="select" href="../werkzeuge/creature-builder.html?npc=${currentId}">Im Builder bearbeiten</a>
+        <a class="select" href="npc.html?id=${currentId}&view=${isPublicSite ? "player" : isPlayerView ? "gm" : "player"}">${isPublicSite ? "Spielerlink" : isPlayerView ? "Ansicht für die Spielleitung" : "Spielerlink"}</a>
+        <a class="select" href="../werkzeuge/creature-builder.html?npc=${currentId}">NSC bearbeiten</a>
       </div>`;
     }
 

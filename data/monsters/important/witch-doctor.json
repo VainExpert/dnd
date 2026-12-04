@@ -1,5 +1,5 @@
 {
-  "name": "Witch Doctor",
+  "name": "Hexenarzt",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,8 +33,8 @@
     "Sleight of Hand": 5
   },
   "languages": [
-    "Common",
-    "Primordial"
+    "Gemeinsprache",
+    "Urtümlich"
   ],
   "challenge": {
     "cr": "5",
@@ -43,32 +43,32 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The witch doctor’s innate\nspellcasting ability is Wisdom (spell save DC 14).\nThe witch doctor can innately cast the following\nspells, requiring no material components:\n\n* 3/day each: <i>darkness, hex, hellish rebuke</i>\n\n* 1/day each: <i>counterspell, fear, magic circle</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die angeborene Zauberei des Hexendoktors ist Weisheit (Zauberrettungswurf SG 14), der von Natur aus die folgenden Zauber wirken kann, ohne dass es materieller Bestandteile bedarf:\n\n* jeweils 3/Tag: <i>Dunkelheit, hex, höllischer Tadel</i>\n\n* jeweils 1/Tag: <i>Counterspell, Angst, magischer Kreis</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 14,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
       "name": "Totemic Ritualist",
-      "text": "Whenever the witch doctor uses\nits action to cast a spell, it may use its bonus action\nto conjure a totem if able."
+      "text": "Wann immer der Hexenarzt seine Aktion benutzt, um einen Zauberspruch auszusprechen, kann er seine Bonusaktion verwenden, um ein Totem zu beschwören, wenn es möglich ist."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The witch doctor conjures a totem is\nable. It then makes two attacks with its claws or\ntwo with its blowgun."
+      "text": "Der Hexendoktor beschwört ein Totem, das fähig ist. Dann macht er zwei Angriffe mit seinen Klauen oder zwei mit seiner Blasflinte."
     },
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 4 (1d4 + 2) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W4 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -91,7 +91,7 @@
     {
       "name": "Blowgun",
       "type": "special",
-      "text": "Ranged Weapon Attack: +5 to hit, range\n20/60 ft., one target. Hit: 5 (1d6 + 2) piercing\ndamage plus 14 (4d6) poison damage.",
+      "text": "Fernkampfwaffenangriff: +5 zu treffen, Reichweite 6/18 m, ein Ziel; Treffer: 5 (1W6 + 2) Stichschaden plus 14 (4W6) Giftschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -119,9 +119,9 @@
       ]
     },
     {
-      "name": "Conjure Totem (Recharge 4-6)",
+      "name": "Conjure Totem (Aufladung 4-6)",
       "type": "special",
-      "text": "The Witch Doctor\ncreates a powerful, magical totem in an unoccupied\nspace within 30 feet. This totem is a tiny object\nwith 15 hit points and AC 12. The totem provides\nbonuses to the witch doctor and its allies until\ndestroyed. The witch doctor may only have one\ntotem of each type active at a time. When the witch\ndoctor summons a totem it chooses from the\nfollowing options:\n* ***Invigorating Totem.*** On initiative count 20\n(losing ties), evil creatures within 30 feet of the\ntotem regain 5 (1d10) hit points.\n* ***Empowering Totem.*** Evil creatures within 30\nfeet of the totem deal an additional 5 (1d10)\nforce damage on all weapon attacks.\n* ***Impeding Totem.*** The area within 30 feet of the\ntotem is considered difficult terrain for non-evil\ncreatures.",
+      "text": "Der Hexendoktor schafft ein mächtiges, magisches Totem in einem unbesetzten Raum innerhalb von 9 m. Dieses Totem ist ein winziges Objekt mit 15 Trefferpunkten und AC 12. Das Totem bietet Boni für den Hexendoctor und seine Verbündeten bis zur Zerstörung. Der Hexenarzt kann nur ein Totem jeder Art gleichzeitig aktiv haben. Wenn der Hexendocter ein Totem beschwört, wählt er aus den folgenden Optionen:\n* ***Belebendes Totem.*** Auf Initiative zählen 20 (Verlieren von Bindungen), böse Kreaturen innerhalb von 9 m des Totems wieder 5 (1W10) Trefferpunkte.\n* ***Befähigung Totem.*** Böse Kreaturen innerhalb von 9 m des Totems behandeln weitere 5 (1W10) Energieschaden bei allen Waffenangriffen.\n* *** Totem behindern.*** Der Bereich innerhalb von 9 m des Totems gilt als schwieriges Gelände für nicht-böse Kreaturen.",
       "damage": [
         {
           "type": "force",
@@ -133,7 +133,8 @@
     }
   ],
   "source": "creature",
-  "ac_note": "leather armor",
+  "ac_note": "Lederrüstung",
   "saving_throws": "Con +5, Wis +6",
-  "senses": "passive Perception 13"
+  "senses": "Passive Wahrnehmung 13",
+  "rules_language": "de"
 }

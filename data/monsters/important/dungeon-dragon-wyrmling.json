@@ -1,5 +1,5 @@
 {
-  "name": "Dungeon Dragon Wyrmling",
+  "name": "Verliesdrachennestling",
   "size": "Medium",
   "type": {
     "type": "dragon",
@@ -34,7 +34,7 @@
     "Survival": 4
   },
   "languages": [
-    "all"
+    "alle"
   ],
   "challenge": {
     "cr": "4",
@@ -43,13 +43,13 @@
   },
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "text": "The dungeon dragon’s innate spellcasting ability\nis Charisma (spell save DC 12, +4 to hit with spell attacks). It can cast\nthe following spells, requiring no material components.\n\n* At will: <i>alarm, arcane lock, detect magic, identify, knock</i>\n\n* 1/day each: <i>find traps, scrying, stone shape, wall of stone</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die angeborene Zauberei des Dungeon-Drachen ist Charisma (Zauberrettungswurf SG 12, +4, um mit Zauberangriffen zu treffen).\n\n* Nach Belieben: <i>Alarm, arkane Sperre, erkennen Magie, identifizieren, klopfen</i>\n\n* jeweils 1/Tag: <i>Fallen finden, scrying, Steinform, Wand aus Stein</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 12,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -61,19 +61,19 @@
       ]
     },
     {
-      "name": "Labyrinthine Recall",
-      "text": "The dungeon dragon can perfectly recall any path\nit has traveled."
+      "name": "Labyrinthrückruf",
+      "text": "Der Dungeon-Drache kann sich perfekt an jeden Weg erinnern, den er zurückgelegt hat."
     },
     {
-      "name": "Trap Master",
-      "text": "The dungeon dragon has advantage on saving throws\nagainst the effects of traps."
+      "name": "Fallenführer",
+      "text": "Der Dungeon-Drache hat den Vorteil, Würfe gegen die Auswirkungen von Fallen zu retten."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9\n(1d10 + 4) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +6, Reichweite 1,5 m, ein Ziel. Treffer: 9 (1W10 + 4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -94,9 +94,9 @@
       ]
     },
     {
-      "name": "Confusion Breath (Recharge 5–6)",
+      "name": "Verwirrung Atem (Aufladung 5-6)",
       "type": "special",
-      "text": "The dragon exhales gas in a\n15-foot cone that spreads around corners. Each creature in that area\nmust succeed on a DC 13 Constitution saving throw. On a failed save,\nthe creature is confused for 1 minute. While confused, the creature\nuses its action to Dash in a random direction, even if that movement\ntakes the creature into dangerous areas. A confused creature can\nrepeat the saving throw at the end of each of its turns, ending the\neffect on a success.",
+      "text": "Der Drache atmet Gas in einem Kegel von 4,5 m aus, der sich um Ecken ausbreitet. Jede Kreatur in diesem Bereich muss mit einem SG-13-Konstitutionsrettungswurf erfolgreich sein. Bei einer fehlgeschlagenen Rettung wird die Kreatur für 1 Minute verwirrt. Während sie verwirrt ist, benutzt die Kreatur ihre Aktion, um in eine zufällige Richtung zu schießen, selbst wenn diese Bewegung die Kreatur in gefährliche Bereiche bringt. Eine verwirrte Kreatur kann den Rettungswurf am Ende jeder ihrer Drehungen wiederholen und den Effekt auf einen Erfolg beenden.",
       "rolls": [
         {
           "kind": "save",
@@ -108,7 +108,8 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +2, Con +5, Wis +4, Cha +4",
-  "senses": "blindsight 10 ft., darkvision 30 ft., passive Perception 16"
+  "senses": "Blindsicht 3 m, Dunkelsicht 9 m, Passive Wahrnehmung 16",
+  "rules_language": "de"
 }

@@ -1,25 +1,26 @@
 {
   "id": "rime-s-bindendes-eis",
-  "name": "Rime's Binding Ice",
+  "name": "Rime's Bindendes Eis",
   "level": 2,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "Self (30-foot Cone)",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "Selbst (Kegel von 9 m)",
   "components": "S, M (a vial of meltwater)",
-  "duration": "Instantaneous",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer",
     "Wizard"
   ],
-  "text": "A burst of cold energy emanates from you in a 30-foot cone. Each creature in that area must make a Constitution saving throw. On a failed save, a creature takes 3d8 cold damage and is hindered by ice formations for 1 minute, or until it or another creature within reach of it uses an action to break away the ice. A creature hindered by ice has its speed reduced to 0. On a successful save, a creature takes half as much damage and isn't hindered by ice.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, increase the cold damage by 3d8 for each slot level above 2nd.",
+  "text": "Ein Ausbruch kalter Energie geht von dir in einem Kegel von 9 m aus. Jede Kreatur in diesem Bereich muss einen konstitutionellen Rettungswurf machen. Bei einer gescheiterten Rettung nimmt eine Kreatur 3W8 Kälteschaden und wird für 1 Minute durch Eisformationen behindert, oder bis sie oder eine andere Kreatur in Reichweite davon eine Aktion einsetzt, um das Eis zu brechen. Eine durch Eis behinderte Kreatur wird auf 0 reduziert. Bei einer erfolgreichen Rettung nimmt eine Kreation halb so viel Schaden und wird nicht durch Eis behindert.\n\nAuf höheren Ebenen. Wenn du diesen Zauber mit einem Zauberplatz der 3. Stufe oder höher ausübst, erhöhe den Kälteschaden um 3W8 für jede Slotstufe oberhalb des 2.",
   "source": "FTD",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-ftd.json",
   "source_page_number": 21,
   "aliases": [
-    "Rime's Bindendes Eis"
+    "Rime's Bindendes Eis",
+    "Rime's Binding Ice"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "type": "cold",
       "dice": "3d8",
       "timing": "failed-save",
-      "text": "On a failed save, a creature takes 3d8 cold damage and is hindered by ice formations for 1 minute, or until it or another creature within reach of it uses an action to break away the ice.",
+      "text": "Bei einem fehlgeschlagenen Save nimmt eine Kreatur 3W8 Kälteschaden und wird für 1 Minute durch Eisformationen behindert, oder bis sie oder eine andere Kreatur in Reichweite ist, um das Eis zu brechen.",
       "inferred_from_text": true
     }
   ],
@@ -43,7 +44,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, increase the cold damage by 3d8 for each slot level above 2nd.",
+      "text": "Auf höheren Ebenen. Wenn du diesen Zauber mit einem Zauberplatz der 3. Stufe oder höher ausübst, erhöhe den Kälteschaden um 3W8 für jede Slotstufe oberhalb des 2.",
       "inferred_from_text": true
     }
   ],
@@ -68,5 +69,9 @@
     "scaling",
     "area",
     "area-cone"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Rime's Binding Ice"
   ]
 }

@@ -1,25 +1,26 @@
 {
   "id": "segnen",
-  "name": "Bless",
+  "name": "Segnen",
   "level": 1,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "30 feet",
-  "components": "V, S, M (a Holy Symbol worth 5+ GP)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "9 m",
+  "components": "V, G, M (a Holy Symbol worth 5+ GP)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
     "Cleric",
     "Paladin"
   ],
-  "text": "You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.\n\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+  "text": "Du segnest bis zu drei Kreaturen in Reichweite. Immer wenn ein Ziel einen Angriffswurf oder einen Rettungswurf vor dem Ende des Zauberspruchs macht, fügt das Ziel 1W4 zum Angriffswurf hinzu oder speichert.\n\nVerwenden eines höheren Zauberschlitzes. Du kannst eine zusätzliche Kreatur für jede Zauberschlitzstufe oben anvisieren 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 247,
   "aliases": [
-    "Segnen"
+    "Segnen",
+    "Bless"
   ],
   "damage": [],
   "healing": [],
@@ -32,7 +33,7 @@
         "attack-roll",
         "saving-throw"
       ],
-      "text": "Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.",
+      "text": "Immer wenn ein Ziel einen Angriffswurf oder einen Rettungswurf vor dem Ende des Zauberspruchs ausführt, fügt das Ziel 1W4 zum Angriffswurf hinzu.",
       "inferred_from_text": true
     }
   ],
@@ -44,7 +45,7 @@
         "amount": 1
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+      "text": "Verwenden eines höheren Zauberschlitzes. Du kannst eine zusätzliche Kreatur für jede Zauberschlitzstufe oben anvisieren 1.",
       "inferred_from_text": true
     }
   ],
@@ -61,5 +62,9 @@
     "concentration",
     "roll-modifier",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Bless"
   ]
 }

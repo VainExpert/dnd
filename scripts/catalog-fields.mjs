@@ -36,6 +36,10 @@ const clothing = [
 ];
 
 export function itemFields(item) {
+  if (item.rules_language === "de" && Object.hasOwn(item, "equip_slot")) {
+    return { category: item.item_category, slot: item.equip_slot, hands: item.hands_required ?? 0,
+      consumed: item.consumable === true, tags: item.tags ?? [] };
+  }
   const override = itemOverrides.get(item.id);
   const name = String(item.name || "").toLowerCase().replace(/^\+\d+\s+/, "");
   const form = name.split(/\s+of\s+|\s*\(/)[0];
@@ -245,6 +249,10 @@ function effectEntries(text) {
 }
 
 export function spellFields(spell) {
+  if (spell.rules_language === "de") {
+    const { damage = [], healing = [], effects = [], scaling = [], tags = [] } = spell;
+    return { damage, healing, effects, scaling, tags };
+  }
   const text = String(spell.text || (typeof spell.description === "string" ? spell.description : spell.description?.text) || "").replace(/\r\n?/g, "\n");
   const { damage, healing } = amountEntries(text);
   const effects = effectEntries(text);

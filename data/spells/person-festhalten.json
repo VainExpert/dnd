@@ -1,12 +1,12 @@
 {
   "id": "person-festhalten",
-  "name": "Hold Person",
+  "name": "Person festhalten",
   "level": 2,
-  "school": "Enchantment",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a straight piece of iron)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Verzauberungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (ein gerades Stück Eisen)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -17,13 +17,14 @@
     "Warlock",
     "Wizard"
   ],
-  "text": "Choose a Humanoid that you can see within range. The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration. At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.\n\nUsing a Higher-Level Spell Slot. You can target one additional Humanoid for each spell slot level above 2.",
+  "text": "Wähle einen Humanoiden, den du in Reichweite sehen kannst. Das Ziel muss auf einem Weisheits-Rettungswurf erfolgreich sein oder den Zustand Gelähmt für die Dauer haben. Am Ende jeder Runde wiederholt das Ziel das Speichern und beendet den Zauberspruch auf sich selbst bei einem Erfolg.\n\nVerwenden eines höheren Zauber-Slots. Sie können ein zusätzliches Humanoid für jede Zauber-Slot-Ebene über 2 anvisieren.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 286,
   "aliases": [
-    "Person festhalten"
+    "Person festhalten",
+    "Hold Person"
   ],
   "rolls": [
     {
@@ -40,14 +41,14 @@
       "kind": "condition",
       "condition": "paralyzed",
       "operation": "apply",
-      "text": "The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration.",
+      "text": "Das Ziel muss auf einem Weisheits-Sparwurf gelingen oder den Zustand Gelähmt für die Dauer haben.",
       "inferred_from_text": true
     }
   ],
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. You can target one additional Humanoid for each spell slot level above 2.",
+      "text": "Verwenden eines höheren Zauber-Slots. Sie können ein zusätzliches Humanoid für jede Zauber-Slot-Ebene über 2 anvisieren.",
       "inferred_from_text": true
     }
   ],
@@ -70,5 +71,9 @@
     "condition",
     "condition-paralyzed",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Hold Person"
   ]
 }

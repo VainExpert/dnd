@@ -35,7 +35,7 @@
     "Stealth": 6
   },
   "languages": [
-    "understands Common but can’t speak"
+    "Versteht Common, kann aber nicht sprechen"
   ],
   "challenge": {
     "cr": "6",
@@ -44,24 +44,24 @@
   },
   "traits": [
     {
-      "name": "Shadowstep",
-      "text": "As a bonus action, the gloomstalker can teleport up to 40 feet to an unoccupied space it can see."
+      "name": "Schattenschritt",
+      "text": "Als bonusaktion kann sich der gloomstalker bis zu 12 m in einen unbesetzten raum teleportieren, den er sehen kann."
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the gloomstalker has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat der Glomstalker Nachteil auf Angriffswurf, sowie auf Weisheit (Wahrnehmung) Kontrollen, die auf Sicht angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The gloomstalker makes two attacks: one with its bite and one with its claws."
+      "text": "Der düstere Stalker macht zwei Angriffe: einen mit seinem Biss und einen mit seinen Krallen."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one creature. Hit: 15 (2d8 + 6) piercing damage plus 7 (2d6) necrotic damage.",
+      "text": "Nahkampfwaffenangriff: +9 zu treffen, Reichweite 1,5 m, ein Wesen; Treffer: 15 (2W8 + 6) Stichschaden plus 7 (2W6) nekrotischen Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -89,9 +89,9 @@
       ]
     },
     {
-      "name": "Claws",
+      "name": "Klauen",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) necrotic damage.",
+      "text": "Nahkampfwaffenangriff: +9 zu treffen, Reichweite 1,5 m, ein Ziel; Treffer: 13 (2W6 + 6) Hiebschaden plus 7 (2W6) nekrotischen Schaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -119,9 +119,9 @@
       ]
     },
     {
-      "name": "Snatch",
+      "name": "Schnappschnappschnauze",
       "type": "special",
-      "text": "Melee Weapon Attack: +9 to hit, reach 5 ft., one Medium or smaller creature. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) necrotic damage, and the target is grappled (escape DC 17). While grappled in this way, the target is restrained.",
+      "text": "Nahkampfwaffenangriff: +9 zu treffen, Reichweite 1,5 m, ein mittleres oder kleineres Wesen. Treffer: 13 (2W6 + 6) Hiebschaden plus 7 (2W6) nekrotischen Schaden, und das Ziel wird erwischt (Flucht SG 17), während auf diese Weise das Ziel zurückgehalten wird.",
       "rolls": [
         {
           "kind": "attack",
@@ -132,7 +132,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 17,
           "inferred_from_text": true
         }
@@ -155,9 +155,9 @@
       ]
     },
     {
-      "name": "Shriek (Recharge 6)",
+      "name": "Shriek (Aufladung 6)",
       "type": "special",
-      "text": "The gloomstalker emits a terrible shriek. Each enemy within 60 feet of the gloomstalker that can hear it must succeed on a DC 13 Constitution saving throw or be paralyzed until the end of the enemy’s next turn.",
+      "text": "Jeder Gegner, der sich in einem Umkreis von 18 m um den Dunkelstalker befindet, muss auf einem SG-13-Konstitutionsrettungswurf erfolgreich sein oder bis zum Ende des nächsten Zuges des Feindes gelähmt sein.",
       "rolls": [
         {
           "kind": "save",
@@ -169,10 +169,11 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Str +9, Dex +6",
-  "senses": "darkvision 240 ft., passive Perception 16",
+  "senses": "Dunkelsicht 72 m, Passive Wahrnehmung 16",
   "damage_vulnerabilities": [
-    "radiant"
-  ]
+    "Gleißend"
+  ],
+  "rules_language": "de"
 }

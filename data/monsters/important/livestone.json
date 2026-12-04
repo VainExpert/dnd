@@ -38,24 +38,24 @@
   },
   "traits": [
     {
-      "name": "False Appearance",
-      "text": "While the livestone is solidified and remains\nmotionless, it is indistinguishable from a typical stone."
+      "name": "Falscher Schein",
+      "text": "Während der lebende Stein verfestigt ist und bewegungslos bleibt, ist er von einem typischen Stein nicht zu unterscheiden."
     },
     {
-      "name": "Stone Camouflage",
-      "text": "The livestone has advantage on Dexterity (Stealth)\nchecks made to hide in rocky terrain."
+      "name": "Steintarnung",
+      "text": "Der Livestone hat Vorteile bei Geschicklichkeitskontrollen (Stealth), die gemacht werden, um sich in felsigem Gelände zu verstecken."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The livestone makes two attacks with its pseudopod."
+      "text": "Der Livestone macht zwei Angriffe mit seinem Pseudopod."
     },
     {
-      "name": "Pseudopod",
+      "name": "Scheinfuß",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target.\nHit: 14 (2d8 + 5) bludgeoning damage. If the target is Medium or smaller,\nit is grappled (escape DC 15) and restrained until the grapple ends. The\nlivestone can grapple two targets.",
+      "text": "Nahkampfwaffenangriff: +8 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 14 (2W8 + 5) Wuchtschaden. Ist das Ziel mittelgroß oder kleiner, wird es mitgenommen (entkommen SG 15) und bis zum Ende des Greifers zurückgehalten. Der Livestone kann zwei Ziele mitnehmen.",
       "rolls": [
         {
           "kind": "attack",
@@ -66,7 +66,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 15,
           "inferred_from_text": true
         }
@@ -82,9 +82,9 @@
       ]
     },
     {
-      "name": "Engulf",
+      "name": "Engulfat",
       "type": "special",
-      "text": "The livestone engulfs a Medium or smaller creature grappled\nby it. The engulfed target is blinded, restrained, and unable to breathe, and\nit must succeed on a DC 15 Constitution saving throw at the start of each\nof the livestone’s turns or take 14 (2d8 + 5) bludgeoning damage. If the\nlivestone moves, the engulfed target moves with it. The livestone can have\nonly one creature engulfed at a time.",
+      "text": "Der lebende Stein verschlingt eine mittlere oder kleinere Kreatur, die von ihr ergriffen wird. Das verschlungene Ziel ist geblendet, zurückgehalten und kann nicht atmen, und es muss auf einem SG-15-Konstitutionsrettungswurf zu Beginn jeder Runde des lebenden Steins erfolgreich sein oder 14 (2W8 + 5) Wuchtschaden nehmen. Wenn sich der lebende Stein bewegt, bewegt sich das verschlungene Objekt mit ihm. Der lebende Stein kann nur eine Kreatur gleichzeitig verschlungen haben.",
       "rolls": [
         {
           "kind": "save",
@@ -105,17 +105,18 @@
     }
   ],
   "source": "creature",
-  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 5",
+  "senses": "Blindsicht 18 m (blind über diesen Radius hinaus), passive Wahrnehmung 5",
   "damage_immunities": [
-    "acid, cold, fire, poison"
+    "Säure, Kälte, Feuer, Gift"
   ],
   "condition_immunities": [
-    "blinded, charmed, deafened, exhaustion, frightened, poisoned, prone"
+    "geblendet, bezaubert, ohrenbetäubt, Erschöpfung, verängstigt, vergiftet, anfällig"
   ],
   "reactions": [
     {
-      "name": "Solidify",
-      "text": "As a reaction, the livestone can solidify all or part of itself into\nmaterial with the same consistency of solid rock. The livestone adds 4 to\nits AC against one melee attack that would hit it. The livestone does not\nhave to see the attack to use this ability. A livestone cannot take attack or\nmove actions if its entire form is solidified. A livestone must use an action\nto desolidify itself."
+      "name": "fest",
+      "text": "Als Reaktion kann der lebende Stein sich ganz oder teilweise zu Material mit derselben Konsistenz von festem Gestein verfestigen. Der lebende Stein fügt 4 zu seinem AC hinzu, gegen einen Nahkampfangriff, der ihn treffen würde. Der lebende Stein muss den Angriff nicht sehen, um diese Fähigkeit zu nutzen. Ein lebender Stein kann keine Angriffe ausführen oder Aktionen bewegen, wenn seine gesamte Form verfestigt ist. Ein lebenderstein muss eine Aktion verwenden, um sich selbst zu entfestigen."
     }
-  ]
+  ],
+  "rules_language": "de"
 }

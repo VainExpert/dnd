@@ -1,5 +1,5 @@
 {
-  "name": "Bone Drake",
+  "name": "Knochen-Drake",
   "size": "Large",
   "type": {
     "type": "undead",
@@ -33,7 +33,7 @@
     "Perception": 2
   },
   "languages": [
-    "understands Draconic but can't speak"
+    "Draconic versteht, aber nicht sprechen kann"
   ],
   "challenge": {
     "cr": "2",
@@ -42,20 +42,20 @@
   },
   "traits": [
     {
-      "name": "Pack Tactics",
-      "text": "The bone drake has advantage on an attack roll against a creature if at least one of the drake's allies is within 5 feet of the creature and the ally isn't incapacitated."
+      "name": "Rudeltaktik",
+      "text": "Der Knochendrochen hat einen Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens einer der Verbündeten des Drakes innerhalb von 1,5 m um die Kreatur befindet und der Verbündete nicht handlungsunfähig ist."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The bone drake makes two attacks: one with its bite and one with its tail."
+      "text": "Der Knochendrogen macht zwei Angriffe: einen mit seinem Biss und einen mit seinem Schwanz."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee weapon attack: +5 to hit, reach 5 ft., one target.  Hit: 7 (1d8+3)\npiercing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 7 (1W8+3) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -76,9 +76,9 @@
       ]
     },
     {
-      "name": "Tail",
+      "name": "Schwanz",
       "type": "special",
-      "text": "Melee weapon attack: +5 to hit, reach 10 ft., one target.  Hit: 6 (1d6+3)\nbludgeoning damage, and the target must succeed on a DC 12 Constitution saving throw or\nbecome poisoned for 1 minute.  The target can repeat the saving throw at the end of each of\nits turns, ending the effect on itself on a success.  A creature poisoned in this way has their\nspeed halved and cannot take reactions.",
+      "text": "Nahkampfwaffenangriff: +5 zu treffen, Reichweite 3 m, ein Ziel. Treffer: 6 (1W6+3) Wuchtschaden, und das Ziel muss auf einem SG-12-Konstitutionsrettungswurf erfolgreich sein oder für 1 Minute vergiftet werden. Das Ziel kann den Rettungswurf am Ende jeder seiner Umdrehungen wiederholen und die Wirkung auf einen Erfolg beenden. Eine so vergiftete Kreatur wird halbiert und kann keine Reaktionen nehmen.",
       "rolls": [
         {
           "kind": "save",
@@ -106,6 +106,7 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 12"
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 12",
+  "rules_language": "de"
 }

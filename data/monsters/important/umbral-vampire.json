@@ -1,5 +1,5 @@
 {
-  "name": "Umbral Vampire",
+  "name": "Schattenvampir",
   "size": "Medium",
   "type": {
     "type": "fiend",
@@ -33,9 +33,9 @@
     "Stealth": 7
   },
   "languages": [
-    "Common",
+    "Gemeinsprache",
     "Umbral",
-    "Void Speech"
+    "Leere Rede"
   ],
   "challenge": {
     "cr": "7",
@@ -44,8 +44,8 @@
   },
   "traits": [
     {
-      "name": "Incorporeal Movement",
-      "text": "The umbral vampire can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.",
+      "name": "Körperliche Bewegung",
+      "text": "Der Vampir kann sich durch andere Kreaturen und Objekte bewegen, als wären sie schwieriges Terrain. Es braucht 5 (1W10) Energieschaden, wenn er seine Wende innerhalb eines Objekts beendet.",
       "damage": [
         {
           "type": "force",
@@ -56,35 +56,35 @@
       ]
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The umbral vampire's innate spellcasting ability is Charisma (spell save DC 15). The umbral vampire can innately cast the following spells, requiring no material components:\n\n* At will: <i>mirror image, plane shift </i>(plane of shadows only)\n\n* 1/day each: <i>bane </i>(when in dim light or darkness only)<i>, black tentacles</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Fähigkeit des Vampirs, sich in seinem Inneren zu zaubern, ist Charisma (Zauberrettungswurf SG 15), der Vampir kann von Natur aus die folgenden Zauber wirken, ohne dass er materielle Bestandteile benötigt:\n\n* Nach Belieben: <i>mirror image, plane shift </i>(nur Schattenebene)\n\n* jeweils 1/Tag: <i>Bann </i>(nur bei schwachem Licht oder Dunkelheit)<i>, schwarze Tentakeln</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
     },
     {
-      "name": "Shadow Blend",
-      "text": "When in dim light or darkness, the umbral vampire can Hide as a bonus action, even while being observed."
+      "name": "Schattenblende",
+      "text": "Wenn in schwachem licht oder dunkelheit, kann der umbral vampir als bonusaktion verstecken, auch während er beobachtet wird."
     },
     {
-      "name": "Strike from Shadow",
-      "text": "The reach of the umbral vampire's umbral grasp attack increases by 10 feet and its damage increases by 4d6 when both the umbral vampire and the target of the attack are in dim light or darkness and the umbral vampire is hidden from its target."
+      "name": "Strike aus Shadow",
+      "text": "Die Reichweite des Umbral-Vampirs erhöht sich um 3 m und sein Schaden um 4W6, wenn sowohl der Umbral- Vampir als auch das Ziel des Angriffs in schwachem Licht oder Dunkelheit sind und der Umbralvampir vor seinem Ziel verborgen ist."
     },
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in direct sunlight, the umbral vampire has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während in direktem Sonnenlicht, hat der Umbral Vampir Nachteil auf Angriffswurf und Weisheit (Wahrnehmung) Kontrollen, die auf Sicht angewiesen sind."
     }
   ],
   "actions": [
     {
-      "name": "Umbral Grasp",
+      "name": "Umbral-Graps",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 18 (4d6 + 4) cold damage and the target's Strength score is reduced by 1d6. The target dies if this reduces its Strength to 0. Otherwise, the reduction lasts until the target finishes a short or long rest. If a non-evil humanoid dies from this attack, a shadow rises from the corpse 1d4 hours later.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 18 (4W6 + 4) Kälteschaden und der Stärkewert des Ziels wird um 1W6 reduziert. Das Ziel stirbt, wenn dies seine Stärke auf 0 reduziert. Andernfalls dauert die Reduktion bis das Ziel eine kurze oder lange Pause beendet. Wenn ein nicht böser Humanoid bei diesem Angriff stirbt, steigt ein Schatten 1W4 Stunden später aus dem Leichnam auf.",
       "rolls": [
         {
           "kind": "attack",
@@ -107,15 +107,16 @@
   ],
   "source": "creature",
   "saving_throws": "Dex +7, Cha +7",
-  "senses": "darkvision 60 ft., passive Perception 15",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 15",
   "damage_immunities": [
-    "cold, necrotic, poison"
+    "kalt, nekrotisch, Gift"
   ],
   "condition_immunities": [
-    "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained"
+    "Erschöpfung, mit dem Boden befangen, gelähmt, versteinert, vergiftet, anfällig, zurückgehalten"
   ],
   "damage_resistances": [
-    "acid, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons"
+    "Säure, Feuer, Blitze, Donner; Prügeln, Stich und Zerschneiden von nichtmagischen Waffen"
   ],
-  "speed_note": "0 ft., fly 40 ft. (hover)"
+  "speed_note": "0 m, fliegen 12 m (Hover)",
+  "rules_language": "de"
 }

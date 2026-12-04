@@ -1,25 +1,26 @@
 {
   "id": "chromatische-kugel",
-  "name": "Chromatic Orb",
+  "name": "Chromatische Kugel",
   "level": 1,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "90 feet",
-  "components": "V, S, M (a diamond worth 50+ GP)",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "27 m",
+  "components": "V, G, M (ein Diamant im Wert von 50+ GP)",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You hurl an orb of energy at a target within range. Choose Acid, Cold, Fire, Lightning, Poison, or Thunder for the type of orb you create, and then make a ranged spell attack against the target. On a hit, the target takes 3d8 damage of the chosen type.\n\nIf you roll the same number on two or more of the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an attack roll against the new target, and make a new damage roll. The orb can't leap again unless you cast the spell with a level 2+ spell slot.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.",
+  "text": "Du schleuderst eine Energiekugel auf ein Ziel in Reichweite. Wähle für die Art der Kugel Blitz, Feuer, Gift, Kälte, Säure oder Schall aus und führe dann einen Fernkampf-Zauberangriff gegen das Ziel aus. Bei einem Treffer erleidet das Ziel 3W8 Schaden der ausgewählten Art. Wenn du mit mindestens zwei der W8 dasselbe Ergebnis würfelst, springt die Kugel zu einem weiteren Ziel deiner Wahl im Abstand von bis zu neun Metern vom Ziel. Führe einen Angriffswurf gegen das neue Ziel sowie einen neuen Schadenswurf aus. Die Kugel kann nicht noch einmal springen, sofern du den Zauber nicht mit einem Zauberplatz ab dem 2. Grad wirkst.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. wird der Schaden um 1W8 erhöht. Die Kugel kann höchstens so oft springen, wie es dem Grad des verbrauchten Zauberplatzes entspricht, und jede Kreatur kann nur einmal das Ziel dieses Zaubers sein. Dauerhafte Flamme",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 249,
   "aliases": [
-    "Chromatische Kugel"
+    "Chromatische Kugel",
+    "Chromatic Orb"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "type": "varies",
       "dice": "3d8",
       "timing": "on-hit",
-      "text": "On a hit, the target takes 3d8 damage of the chosen type.",
+      "text": "Bei einem Treffer nimmt das Ziel 3W8 Schaden des gewählten Typs.",
       "inferred_from_text": true
     }
   ],
@@ -49,7 +50,7 @@
         "dice": "1d8"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.",
+      "text": "Der Schaden steigt um 1W8 für jede Zauberschlitzstufe über 1. Die Kugel kann maximal so oft springen wie die Höhe des aufgewendeten Schlitzes, und eine Kreatur kann nur einmal durch jedes Ausspielen dieses Zaubers angegriffen werden.",
       "inferred_from_text": true
     }
   ],
@@ -70,5 +71,9 @@
     "damage",
     "damage-varies",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Chromatic Orb"
   ]
 }

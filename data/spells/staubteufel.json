@@ -1,12 +1,12 @@
 {
   "id": "staubteufel",
-  "name": "Dust Devil",
+  "name": "Staubteufel",
   "level": 2,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S, M (a pinch of dust)",
-  "duration": "Concentration, up to 1 minute",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G, M (eine Prise Staub)",
+  "duration": "Konzentration bis zu 1 Minute",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "Choose an unoccupied 5-foot cube of air that you can see within range. An elemental force that resembles a dust devil appears in the cube and lasts for the spell's duration.\n\nAny creature that ends its turn within 5 feet of the dust devil must make a Strength saving throw. On a failed save, the creature takes 1d8 bludgeoning damage and is pushed 10 feet away from the dust devil. On a successful save, the creature takes half as much damage and isn't pushed.\n\nAs a bonus action, you can move the dust devil up to 30 feet in any direction. If the dust devil moves over sand, dust, loose dirt, or light gravel, it sucks up the material and forms a 10-foot-radius cloud of debris around itself that lasts until the start of your next turn. The cloud heavily obscures its area.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+  "text": "Wähle einen unbesetzten, 1,5 m großen Luftwürfel, den du in Reichweite sehen kannst. Eine elementare Kraft, die einem Staubteufel ähnelt, erscheint im Würfel und dauert die Dauer des Zaubers an.\n\nJede Kreatur, die ihre Wende innerhalb beendet 1,5 m Der Staub Teufel muss eine Kraft sparen werfen. 1W8 Wuchtschaden und wird gestoßen 3 m Bei einem erfolgreichen Save nimmt die Kreatur halb so viel Schaden und wird nicht gestoßen.\n\nAls Bonusaktion kannst du den Staubteufel bis zu 9 m in jede Richtung bewegen. Wenn sich der Staubteufel über Sand, Staub, losen Schmutz oder leichten Kies bewegt, saugt er das Material auf und bildet eine 3-m-Radiuswolke aus Trümmern um sich herum, die bis zum Beginn deiner nächsten Runde anhält. Die Wolke verdeckt ihre Fläche stark.\n\nAuf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 3. Ebene oder höher auswerfen, erhöht sich der Schaden um 1W8 für jede Slot-Ebene über 2.",
   "source": "XGE",
   "rules_version": "2014",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xge.json",
   "source_page_number": 154,
   "aliases": [
-    "Staubteufel"
+    "Staubteufel",
+    "Dust Devil"
   ],
   "rolls": [
     {
@@ -35,7 +36,7 @@
       "type": "bludgeoning",
       "dice": "1d8",
       "timing": "failed-save",
-      "text": "On a failed save, the creature takes 1d8 bludgeoning damage and is pushed 10 feet away from the dust devil.",
+      "text": "Bei einem gescheiterten Save nimmt die Kreatur 1W8 Wuchtschaden und wird 3 m vom Staubteufel entfernt.",
       "inferred_from_text": true
     }
   ],
@@ -49,7 +50,7 @@
         "dice": "1d8"
       },
       "base_level": 2,
-      "text": "At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+      "text": "Auf höheren Ebenen. Wenn Sie diesen Zauber mit einem Zauberplatz der 3. Ebene oder höher auswerfen, erhöht sich der Schaden um 1W8 für jede Slot-Ebene über 2.",
       "inferred_from_text": true
     }
   ],
@@ -76,5 +77,9 @@
     "scaling",
     "area",
     "area-cube"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Dust Devil"
   ]
 }

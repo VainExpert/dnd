@@ -1,5 +1,5 @@
 {
-  "name": "War Priest",
+  "name": "Kriegspriester",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,7 +33,7 @@
     "Religion": 4
   },
   "languages": [
-    "any two languages"
+    "Zwei beliebige Sprachen"
   ],
   "challenge": {
     "cr": "9",
@@ -42,13 +42,13 @@
   },
   "traits": [
     {
-      "name": "Spellcasting",
-      "text": "The priest is a 9th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks). It has the following cleric spells prepared:\n\n* Cantrips (at will): <i>light, mending, sacred flame, spare the dying</i>\n\n* 1st level (4 slots): <i>divine favor, guiding bolt, healing word, shield of faith</i>\n\n* 2nd level (3 slots): <i>lesser restoration, magic weapon, prayer of healing, silence, spiritual weapon</i>\n\n* 3rd level (3 slots): <i>beacon of hope, crusader's mantle, dispel magic, revivify, spirit guardians, water wall</i>\n\n* 4th level (3 slots): <i>banishment, freedom of movement, guardian of faith, stoneskin</i>\n\n* 5th level (1 slot): <i>flame strike, mass cure wounds, hold monster</i>",
+      "name": "Zauberwirken",
+      "text": "Der Priester ist ein Zauberer der 9. Stufe. Seine Zaubereifähigkeit ist Weisheit (Zaubern Sie SG 15, +7, um mit Zauberattacken zu treffen).\n\n* Cantrips (nach Belieben): <i>Licht, Ausbesserung, heilige Flamme, schonen das Sterben</i>\n\n* 1. Ebene (4 Slots): <i>göttliche Gunst, Führungsbolzen, heilendes Wort, Schild des Glaubens</i>\n\n* 2. Ebene (3 Slots): <i>geringere Wiederherstellung, magische Waffe, Gebet der Heilung, Stille, spirituelle Waffe</i>\n\n* 3. Ebene (3 Slots): <i>Leuchtturm der Hoffnung, Kreuzrittermantel, zerstreuen Magie, beleben, Geist Wächter, Wasserwand</i>\n\n* 4. Ebene (3 Slots): <i>Verbannung, Bewegungsfreiheit, Hüter des Glaubens, Steinfell</i>\n\n* 5. Ebene (1 Slot): <i>Flammenschlag, Massenheilung Wunden, halten Monster</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 15,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -62,14 +62,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The priest makes two melee attacks."
+      "text": "Der Priester macht zwei Nahkampfattacken."
     },
     {
       "name": "Maul",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (2d6 +3) bludgeoning damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 1,5 m, ein Ziel. Treffer: 10 (2W6 +3) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -91,13 +91,14 @@
     }
   ],
   "source": "creature",
-  "ac_note": "plate",
+  "ac_note": "Platte",
   "saving_throws": "Con +6, Wis +7",
   "reactions": [
     {
-      "name": "Guided Strike (Recharges after a Short or Long Rest)",
-      "text": "The priest grants a +10 bonus to an attack roll made by itself or another creature within 30 feet of it. The priest can make this choice after the roll is made but before it hits or misses."
+      "name": "Geführter Streik (Aufladungen nach einer kurzen oder langen Pause)",
+      "text": "Der Priester gewährt einen Bonus von +10 auf eine Angriffswurf, die er selbst oder ein anderes Wesen innerhalb von 9 m davon gemacht hat. Der Priester kann diese Entscheidung treffen, nachdem der Wurf gemacht wurde, aber bevor er trifft oder verfehlt wird."
     }
   ],
-  "senses": "passive Perception 13"
+  "senses": "Passive Wahrnehmung 13",
+  "rules_language": "de"
 }

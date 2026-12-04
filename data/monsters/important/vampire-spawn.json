@@ -1,5 +1,5 @@
 {
-  "name": "Vampire Spawn",
+  "name": "Vampirbrut",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -41,9 +41,9 @@
     "Stealth": 6
   },
   "languages": [
-    "Common plus one other language"
+    "Common plus eine andere Sprache"
   ],
-  "senses": "Darkvision 60 ft.; Passive Perception 13",
+  "senses": "Dunkelsicht 18 m; Passive Wahrnehmung 13",
   "challenge": {
     "cr": "5",
     "xp": 1800,
@@ -51,12 +51,12 @@
   },
   "traits": [
     {
-      "name": "Spider Climb",
-      "text": "The vampire can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+      "name": "Spinnenklettern",
+      "text": "Der vampir kann schwierige oberflächen klettern, auch entlang der decke, ohne eine fähigkeitsprüfung durchführen zu müssen."
     },
     {
-      "name": "Vampire Weakness",
-      "text": "The vampire has these weaknesses:\n\nForbiddance. The vampire can't enter a residence without an invitation from an occupant.\nRunning Water. The vampire takes 20 Acid damage if it ends its turn in running water.\nStake to the Heart. The vampire is destroyed if a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition.\nSunlight. The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.",
+      "name": "Vampirschwäche",
+      "text": "Der Vampir hat diese Schwächen:\n\nDer Vampir kann nicht ohne Einladung eines Bewohners in eine Residenz kommen. 20 Der Vampir wird zerstört, wenn eine Waffe, die Stichschaden austeilt, in das Herz des Vampirs getrieben wird, während der Vampir den Zustand Kampfunfähig hat. 20 Schaden, wenn er bei Sonnenlicht anfängt, während er bei Sonnenlicht Nachteile bei Angriffswurf und Fähigkeitsüberprüfungen hat.",
       "damage": [
         {
           "type": "acid",
@@ -73,12 +73,12 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The vampire makes two Claw attacks and uses Bite."
+      "name": "Mehrfachangriff",
+      "text": "Der vampir macht zwei krallenangriffe und benutzt biss."
     },
     {
-      "name": "Claw",
-      "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (2d4 + 3) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from one of two claws.",
+      "name": "Klaue",
+      "text": "Nahkampfangriffswurf: +6, Reichweite 1,5 m. Treffer: 8 (2W4 + 3) Hiebschaden. Wenn das Ziel ein mittleres oder kleineres Wesen ist, hat es den Zustand Gepackt (Flucht SG 13) aus einer von zwei Klauen.",
       "rolls": [
         {
           "kind": "attack",
@@ -89,7 +89,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -105,8 +105,8 @@
       ]
     },
     {
-      "name": "Bite",
-      "text": "Constitution Saving Throw: DC 14, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 5 (1d4 + 3) Piercing damage plus 10 (3d6) Necrotic damage. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount.",
+      "name": "Biss",
+      "text": "Konstitutionsrettungswurf: SG 14, eine Kreatur innerhalb von 1,5 m, die bereit ist oder die den Zustand Festgesetzt hat. Misserfolg: 5 (1W4 + 3) Stichschaden plus 10 (3W6) nekrotischen Schaden. Das Ziel-Hitpunktmaximum nimmt um einen Betrag ab, der dem nekrotischen Verlust entspricht, und der Vampir gewinnt Trefferpunkte in Höhe dieses Betrages zurück.",
       "rolls": [
         {
           "kind": "save",
@@ -142,19 +142,20 @@
     "wis": 3
   },
   "damage_resistances": [
-    "necrotic"
+    "Nekrotisch"
   ],
   "bonus_actions": [
     {
-      "name": "Deathless Agility",
-      "text": "The vampire takes the Dash or Disengage action."
+      "name": "Todlose Agilität",
+      "text": "Der vampir nimmt die dash- oder disengage-aktion."
     }
   ],
   "habitat": [
-    "Underdark",
-    "Urban"
+    "Unterreich",
+    "Stadt"
   ],
   "treasure": [
-    "Any"
-  ]
+    "Beliebig"
+  ],
+  "rules_language": "de"
 }

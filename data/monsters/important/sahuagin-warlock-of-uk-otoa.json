@@ -1,5 +1,5 @@
 {
-  "name": "Sahuagin Warlock of Uk'otoa",
+  "name": "Sahuagin Warlock von Uk'otoa",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -34,7 +34,7 @@
     "Persuasion": 5
   },
   "languages": [
-    "Common",
+    "Gemeinsprache",
     "Sahuagin"
   ],
   "challenge": {
@@ -44,17 +44,17 @@
   },
   "traits": [
     {
-      "name": "Blood Frenzy",
-      "text": "The warlock has advantage on melee attack rolls against any creature that doesn’t have all its hit points."
+      "name": "Blutfrenzyt",
+      "text": "Der Warlock hat Vorteile bei Nahkampfangriffen gegen jede Kreatur, die nicht alle Trefferpunkte hat."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The warlock’s innate spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\n* At will: <i>eldritch blast, minor illusion</i>\n\n* 1/day each: <i>armor of Agathys, arms of Hadar, counterspell, crown of madness, invisibility, hunger of Hadar.</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Fähigkeit des Hexenmeisters, sich zu zaubern, ist Charisma (Zauberrettungswurf SG 13, +5, um mit Zauberangriffen zu treffen), er kann von Natur aus die folgenden Zauber wirken, ohne dass materielle Komponenten erforderlich sind:\n\n* Nach Belieben: <i>Eldritch Explosion, kleine Illusion</i>\n\n* jeweils 1/Tag: <i>Rüstung von Agathys, Waffen von Hadar, Gegenspell, Krone des Wahnsinns, Unsichtbarkeit, Hunger von Hadar.</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 13,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         },
         {
@@ -66,24 +66,24 @@
       ]
     },
     {
-      "name": "Limited Amphibiousness",
-      "text": "The warlock can breathe air and water, but it needs to be submerged at least once every 4 hours to avoid suffocating."
+      "name": "Begrenzte Amphibienwirkung",
+      "text": "Der Hexenmeister kann Luft und Wasser atmen, muss aber mindestens einmal alle 4 Stunden untergetaucht werden, um ein Ersticken zu vermeiden."
     },
     {
-      "name": "Shark Telepathy",
-      "text": "The warlock can magically command any shark within 120 feet of it, using a limited telepathy."
+      "name": "Hai-Telepathie",
+      "text": "Der Hexenmeister kann jeden Hai innerhalb von 36 m um ihn herum magisch befehligen, indem er eine begrenzte Telepathie verwendet."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The warlock makes two attacks: one with its bite and one with its Sword of Fathoms."
+      "text": "Der Hexenmeister macht zwei Angriffe: einen mit seinem Biss und einen mit seinem Schwert der Fathoms."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +4, Reichweite 1,5 m, eine Kreatur. Treffer: 4 (1W4 + 2) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -104,9 +104,9 @@
       ]
     },
     {
-      "name": "Sword of Fathoms",
+      "name": "Schwert der Fathoms",
       "type": "special",
-      "text": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) slashing damage, and if the target is a creature, it must succeed on a DC 13 Constitution saving throw or begin choking. The choking creature is incapacitated until the end of its next turn, when the effect ends on it.",
+      "text": "Nahkampfwaffenangriff: +4 zu treffen, Reichweite 1,5 m, ein Ziel Treffer: 7 (1W10 + 2) Hiebschaden, und wenn das Ziel eine Kreatur ist, muss es auf einem SG-13-Konstitutionsrettungswurf erfolgreich sein oder mit dem Ersticken beginnen. Die erstickende Kreatur ist bis zum Ende ihres nächsten Zuges, wenn der Effekt auf sie endet, handlungsunfähig.",
       "rolls": [
         {
           "kind": "save",
@@ -133,9 +133,9 @@
       ]
     },
     {
-      "name": "Eldritch Blast (Cantrip)",
+      "name": "Schauriger Strahl (Kanapelle)",
       "type": "special",
-      "text": "Ranged Spell Attack: +5 to hit, range 120 ft., one creature. Hit: 5 (1d10) force damage.",
+      "text": "Fernkampfzauberangriff: +5, Reichweite 36 m, eine Kreatur. Treffer: 5 (1W10) Energieschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -157,6 +157,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 120 ft., passive Perception 9"
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 9",
+  "aliases": [
+    "Sahuagin Warlock of Uk'otoa"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Sahuagin Warlock of Uk'otoa"
+  ]
 }

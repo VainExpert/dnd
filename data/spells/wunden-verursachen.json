@@ -1,24 +1,25 @@
 {
   "id": "wunden-verursachen",
-  "name": "Inflict Wounds",
+  "name": "Wunden verursachen",
   "level": 1,
-  "school": "Necromancy",
-  "casting_time": "1 Action",
-  "range": "Touch",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Nekromantie",
+  "casting_time": "1 Aktion",
+  "range": "Berührung",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Cleric"
   ],
-  "text": "A creature you touch makes a Constitution saving throw, taking 2d10 Necrotic damage on a failed save or half as much damage on a successful one.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+  "text": "Eine Kreatur, die du berührst, führt einen Konstitutionsrettungswurf aus. Misslingt der Wurf, so erleidet sie 2W10 nekrotischen Schaden, anderenfalls die Hälfte.\n\nVerwenden von Zauberplätzen höheren Grades: Für jeden Zauberplatzgrad über dem 1. wird der Schaden um 1W10 erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 288,
   "aliases": [
-    "Wunden verursachen"
+    "Wunden verursachen",
+    "Inflict Wounds"
   ],
   "rolls": [
     {
@@ -34,7 +35,7 @@
       "dice": "2d10",
       "timing": "failed-save",
       "on_success": "half",
-      "text": "A creature you touch makes a Constitution saving throw, taking 2d10 Necrotic damage on a failed save or half as much damage on a successful one.",
+      "text": "Eine Kreatur, die du berührst, macht einen Verfassungs-Sparwurf und nimmt 2W10 nekrotischen Schaden bei einem gescheiterten Save oder halb so viel Schaden bei einem erfolgreichen.",
       "inferred_from_text": true
     }
   ],
@@ -48,7 +49,7 @@
         "dice": "1d10"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W10 für jeden Zauberplatz über 1.",
       "inferred_from_text": true
     }
   ],
@@ -69,5 +70,9 @@
     "damage",
     "damage-necrotic",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Inflict Wounds"
   ]
 }

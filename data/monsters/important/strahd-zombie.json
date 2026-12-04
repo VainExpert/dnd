@@ -1,5 +1,5 @@
 {
-  "name": "Strahd Zombie",
+  "name": "Strahds Zombie",
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "understands the languages it knew in life but can't speak"
+    "versteht die Sprachen, die es im Leben kannte, aber nicht sprechen kann"
   ],
   "challenge": {
     "cr": "1",
@@ -39,7 +39,7 @@
   "traits": [
     {
       "name": "Loathsome Limbs",
-      "text": "Whenever the zombie takes at least 5 bludgeoning or slashing damage at one time, roll a d20 to determine what else happens to it:\n\n1-8: One leg is severed from the zombie if it has any legs left.\n\n9-16: One arm is severed from the zombie if it has any arms left.\n\n17-20: The zombie is decapitated.\n\nIf the zombie is reduced to 0 hit points, all parts of it die. Until then, a severed part acts on the zombie's initiative and has its own action and movement. A severed part has AC 8. Any damage it takes is subtracted from the zombie's hit points.\n\nA severed leg is unable to attack and has a speed of 5 feet.\n\nA severed arm has a speed of 5 feet and can make one claw attack on its turn, with disadvantage on the attack roll. Each time the zombie loses an arm, it loses a claw attack.\n\nIf its head is severed, the zombie loses its bite attack and its body is blinded unless the head can see it. The severed head has a speed of 0 feet. It can make a bite attack but only against a target in its space.\n\nThe zombie's speed is halved if it's missing a leg. If it loses both legs, it falls prone. If it has both arms, it can crawl. With only one arm, it can still crawl, but its speed is halved. With no arms or legs, its speed is 0, and it can't benefit from bonuses to speed.",
+      "text": "Wann immer der Zombie mindestens 5 Schläge oder Hiebschaden auf einmal nimmt, rollen Sie einen d20, um zu bestimmen, was sonst noch damit passiert:\n\n1-8: Ein Bein wird vom Zombie abgetrennt, wenn es noch Beine hat.\n\n9-16: Ein Arm wird vom Zombie abgetrennt, wenn er noch Arme hat.\n\n17-20: Der Zombie wird enthauptet.\n\nWenn der Zombie auf 0 Trefferpunkte reduziert wird, sterben alle Teile davon. Bis dahin wirkt ein abgetrennter Teil auf die Initiative des Zombies und hat seine eigene Aktion und Bewegung. Ein abgetrennter Teil hat AC 8. Jeder Schaden, den er nimmt, wird von den Trefferpunkten des Zombies subtrahiert.\n\nEin abgetrenntes Bein ist nicht in der Lage anzugreifen und hat eine Geschwindigkeit von 1,5 m.\n\nEin abgetrennter Arm hat eine Geschwindigkeit von 1,5 m und kann einen Klauenangriff im Zuge machen, mit Nachteil auf dem Angriffswurf. Jedes Mal, wenn der Zombie einen Arm verliert, verliert er einen Klaueangriff.\n\nWenn der Kopf abgetrennt wird, verliert der Zombie seinen Bissangriff und sein Körper ist geblendet, wenn der Kopf ihn nicht sehen kann. Der abgetrennte Kopf hat eine Geschwindigkeit von 0 m. Er kann einen Bissangriff machen, aber nur gegen ein Ziel in seinem Raum.\n\nDie Geschwindigkeit des Zombies wird halbiert, wenn er ein Bein verliert. Wenn er beide Beine verliert, fällt er anfällig. Wenn er beide Arme hat, kann er kriechen. Mit nur einem Arm kann er immer noch kriechen, aber seine Geschwindigkeit ist halbiert. Ohne Arme oder Beine ist seine Geschwindigkeit 0 und es kann nicht von Boni auf die Geschwindigkeit profitieren.",
       "damage": [
         {
           "type": "varies",
@@ -55,14 +55,14 @@
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The zombie makes three attacks: one with its bite and two with its claws."
+      "text": "Der Zombie macht drei Angriffe: einen mit seinem Biss und zwei mit seinen Krallen."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +3, Reichweite 1,5 m, ein Ziel. Treffer: 3 (1W4+1) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -83,9 +83,9 @@
       ]
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6+1) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +3, Reichweite 1,5 m, ein Ziel. Treffer: 4 (1W6+1) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -109,11 +109,12 @@
   "source": "creature",
   "source_page_number": 241,
   "saving_throws": "Wis +0",
-  "senses": "darkvision 60 ft., passive Perception 8",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 8",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
-  ]
+    "Vergiftet"
+  ],
+  "rules_language": "de"
 }

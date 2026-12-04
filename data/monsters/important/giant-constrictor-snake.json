@@ -1,5 +1,5 @@
 {
-  "name": "Giant Constrictor Snake",
+  "name": "Riesenwürgeschlange",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -40,7 +40,7 @@
     "Perception": 2
   },
   "languages": [],
-  "senses": "Blindsight 10 ft.; Passive Perception 12",
+  "senses": "Blindsicht 3 m; Passive Wahrnehmung 12",
   "challenge": {
     "cr": "2",
     "xp": 450,
@@ -49,12 +49,12 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
-      "text": "The snake makes one Bite attack and uses Constrict."
+      "name": "Mehrfachangriff",
+      "text": "Die Schlange macht einen Biss-Angriff und verwendet Constrict."
     },
     {
-      "name": "Bite",
-      "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage.",
+      "name": "Biss",
+      "text": "Nahkampfangriffswurf: +6, Reichweite 3 m. Treffer: 11 (2W6 + 4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -75,8 +75,8 @@
       ]
     },
     {
-      "name": "Constrict",
-      "text": "Strength Saving Throw: DC 14, one Large or smaller creature the snake can see within 10 feet. Failure: 13 (2d8 + 4) Bludgeoning damage, and the target has the Grappled condition (escape DC 14).",
+      "name": "Einschnürung",
+      "text": "Stärkerettungswurf: SG 14, eine große oder kleinere Kreatur, die die Schlange innerhalb von 3 m sehen kann. Misserfolg: 13 (2W8 + 4) Wuchtschaden und das Ziel hat den Zustand Gepackt (Flucht aus SG 14).",
       "rolls": [
         {
           "kind": "save",
@@ -86,7 +86,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 14,
           "inferred_from_text": true
         }
@@ -103,9 +103,10 @@
     }
   ],
   "habitat": [
-    "Desert",
-    "Forest",
-    "Swamp",
-    "Underwater"
-  ]
+    "Wüste",
+    "Wald",
+    "Sumpf",
+    "Unter Wasser"
+  ],
+  "rules_language": "de"
 }

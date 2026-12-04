@@ -1,5 +1,5 @@
 {
-  "name": "Kobold Dragon Shaman",
+  "name": "Kobold Dragon Schamane",
   "size": "Small",
   "type": {
     "type": "humanoid",
@@ -30,8 +30,8 @@
   },
   "skills": {},
   "languages": [
-    "Common",
-    "Draconic"
+    "Gemeinsprache",
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "1",
@@ -40,21 +40,21 @@
   },
   "traits": [
     {
-      "name": "Sunlight Sensitivity",
-      "text": "While in sunlight, the kobold\nhas disadvantage on attack rolls, as well as on\nWisdom (Perception) checks that rely on sight."
+      "name": "Sonnenlichtempfindlichkeit",
+      "text": "Während im Sonnenlicht, hat der Kobold Nachteil auf Angriffswurf, sowie auf Weisheit (Wahrnehmung) Kontrollen, die auf Anblick angewiesen sind."
     },
     {
-      "name": "Pack Tactics",
-      "text": "The kobold has advantage on an attack\nroll against a creature if at least one of the kobold’s\nallies is within 5 feet of the creature and the ally\nisn’t incapacitated."
+      "name": "Rudeltaktik",
+      "text": "Der Kobold hat einen Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens einer der Verbündeten des Kobolds innerhalb von 1,5 m um die Kreatur befindet und der Verbündete nicht handlungsunfähig ist."
     },
     {
-      "name": "Innate Spellcasting",
-      "text": "The kobold’s innate spellcasting\nability is Charisma (spell save DC 11, +3 to hit with\nspell attacks). It can innately cast a number of\nspells, requiring no material components. The type\nof dragon the kobold worships determines the\nspells it has available, as shown below.\n* ***Black,*** 1/day each: <i>acid splash, fog cloud</i>\n* ***Blue,*** 1/day each: <i>shocking grasp, witch bolt</i>\n* ***Green,*** 1/day each: <i>poison spray, ray of sickness</i>\n* ***Red,*** 1/day each: <i>firebolt, burning hands</i>\n* ***White,*** 1/day each: <i>ray of frost, ice knife</i>",
+      "name": "Angeborenes Zauberwirken",
+      "text": "Die Fähigkeit des Kobolds, Zauber zu wirken, ist Charisma (Zauberrettungswurf SG 11, +3 für Zauberangriffe), er kann von Natur aus eine Reihe von Zaubern wirken, die keine materiellen Komponenten erfordern. Die Art des Drachen, den der Kobold verehrt, bestimmt die verfügbaren Zauber, wie unten gezeigt.\n* ***Schwarz,*** jeweils 1/Tag: <i>Säurespritzer, Nebelwolke</i>\n* ***Blau,*** jeweils 1/Tag: <i>Schockierender Griff, Hexenbolzen</i>\n* *** Grün,*** jeweils 1/Tag: <i>Giftspray, Krankheitsstrahl</i>\n* ***Rot,*** jeweils 1/Tag: <i>Feuerbolzen, brennende Hände</i>\n* *** Weiß,*** jeweils 1/Tag: <i>Froststrahl, Eismesser</i>",
       "rolls": [
         {
           "kind": "save",
           "dc": 11,
-          "label": "Spellcasting",
+          "label": "Zauberwirken",
           "inferred_from_text": true
         }
       ]
@@ -62,9 +62,9 @@
   ],
   "actions": [
     {
-      "name": "Dagger",
+      "name": "Dolch",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5ft.,\none target. Hit: 3 (1d4 + 1) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +3, Reichweite 1,5 m, ein Ziel. Treffer: 3 (1W4 + 1) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -85,9 +85,9 @@
       ]
     },
     {
-      "name": "Sling",
+      "name": "Schleusen",
       "type": "special",
-      "text": "Ranged Weapon Attack: +3 to hit, range\n30/120 ft., one target. Hit: 3 (1d4 + 1)\nbludgeoning damage.",
+      "text": "Fernkampfwaffenangriff: +3, Reichweite 9/36 m, ein Ziel. Treffer: 3 (1W4 + 1) Wuchtschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -109,5 +109,6 @@
     }
   ],
   "source": "creature",
-  "senses": "darkvision 60 ft., passive Perception 8"
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 8",
+  "rules_language": "de"
 }

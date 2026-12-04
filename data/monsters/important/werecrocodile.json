@@ -1,5 +1,5 @@
 {
-  "name": "Werecrocodile",
+  "name": "Werecrocodil",
   "size": "Medium",
   "type": {
     "type": "humanoid",
@@ -33,7 +33,7 @@
     "Stealth": 3
   },
   "languages": [
-    "Common (can't speak in crocodile form)"
+    "Common (kann nicht in Krokodilform sprechen)"
   ],
   "challenge": {
     "cr": "5",
@@ -42,24 +42,24 @@
   },
   "traits": [
     {
-      "name": "Shapechanger",
-      "text": "The werecrocodile can use its action to\npolymorph into a Large crocodile-humanoid hybrid or\ninto a Large crocodile, or back into its true form, which\nis humanoid. Its statistics, other than its size and AC,\nare the same in each form. Any equipment is is wearing\nor carrying isn't transformed. It reverts to its true form\nif it dies."
+      "name": "Formwechselvorrichtung",
+      "text": "Das Werkrokodil kann seine Wirkung nutzen, um sich in einen großen Krokodil-Humanoid-Hybrid oder in ein großes Krokodil zu verwandeln, oder zurück in seine wahre Form, die humanoid ist. Seine Statistiken, abgesehen von seiner Größe und AC, sind in jeder Form gleich. Jede Ausrüstung, die trägt oder trägt, wird nicht transformiert. Es kehrt zu seiner wahren Form zurück, wenn es stirbt."
     },
     {
-      "name": "Hold Breath",
-      "text": "The werecrocodile can hold its breath for\n15 minutes."
+      "name": "Halten Sie den Atem",
+      "text": "Das Werkrokodil kann 15 Minuten lang den Atem anhalten."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack (Humanoid or Hybrid Form Only)",
+      "name": "Multiattack (nur humanoid oder hybrid)",
       "type": "special",
-      "text": "The\nwerecrocodile makes two attacks with its halberd."
+      "text": "Das Werkrokodil macht zwei Angriffe mit seinem Halbbarden."
     },
     {
       "name": "Halberd",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 10 ft.,\none target. Hit: 8 (1d10 + 3) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +6, Reichweite 3 m, ein Ziel. Treffer: 8 (1W10 + 3) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -80,9 +80,9 @@
       ]
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +6 to hit, reach 5 ft., one\ncreature. Hit: 8 (1d10 + 3) piercing damage, and the\ntarget is grappled (escape DC 13). Until this grapple\nends, the target is restrained, and the crocodile can't\nbite another target. If the target is a humanoid, it must\nsucceed on a DC 13 Constitution saving throw or be\ncursed with werecrocodile lycanthropy.",
+      "text": "Nahkampfwaffenangriff: +6 zu treffen, Reichweite 1,5 m, ein Geschöpf. Treffer: 8 (1W10 + 3) Stichschaden, und das Ziel wird mitgenommen (Flucht SG 13). Bis dieses Greiferende wird das Ziel zurückgehalten und das Krokodil kann kein anderes Ziel beißen. Wenn das Ziel ein Humanoid ist, muss es auf einem SG-13-Konstitutionsrettungswurf erfolgreich sein oder mit Werkrokodillykanthropie verflucht werden.",
       "rolls": [
         {
           "kind": "save",
@@ -99,7 +99,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 13,
           "inferred_from_text": true
         }
@@ -116,10 +116,11 @@
     }
   ],
   "source": "creature",
-  "ac_note": "in humanoid form, 12 (natural armor) in crocodile or hybrid form",
-  "senses": "passive Perception 10",
+  "ac_note": "in humanoider Form, 12 (natürliche Rüstung) in Krokodil- oder Hybridform",
+  "senses": "Passive Wahrnehmung 10",
   "damage_immunities": [
-    "bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+    "Prügeln, Stich und Hieb von nicht-magischen Angriffen, die nicht mit versilberten Waffen gemacht wurden"
   ],
-  "speed_note": "30 ft. (20 ft., swim 30 ft. in crocodile or hybrid form)"
+  "speed_note": "9 m (6 m, schwimmen 9 m in Krokodil- oder Hybridform)",
+  "rules_language": "de"
 }

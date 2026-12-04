@@ -1,5 +1,5 @@
 {
-  "name": "Picnic Hag",
+  "name": "Picknick Hag",
   "size": "Medium",
   "type": {
     "type": "fey",
@@ -32,8 +32,8 @@
     "Perception": 5
   },
   "languages": [
-    "Common",
-    "Sylvan"
+    "Gemeinsprache",
+    "Sylvanisch"
   ],
   "challenge": {
     "cr": "6",
@@ -43,14 +43,14 @@
   "traits": [],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The hag makes three attacks: one\nwith her jaw and two with her claws."
+      "text": "Die Hexe macht drei Angriffe: einen mit ihrem Kiefer und zwei mit ihren Klauen."
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit, reach 5 ft.,\none target. Hit: 15 (3d6 + 5) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +8, Reichweite 1,5 m, ein Ziel. Treffer: 15 (3W6 + 5) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -73,7 +73,7 @@
     {
       "name": "Unhinge Jaw",
       "type": "special",
-      "text": "Melee Weapon Attack: +8 to hit,\nreach 5 ft., one target. Hit: 15 (3d6 + 5) piercing\ndamage, and the target is grappled (escape DC 15).\nUntil the grapple ends, the target is restrained, and\nthe hag can’t bite another target.",
+      "text": "Nahkampfwaffenangriff: +8 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 15 (3W6 + 5) Stichschaden, und das Ziel wird erwischt (Flucht SG 15). Bis der Greifer endet, wird das Ziel zurückgehalten, und die Hag kann kein anderes Ziel beißen.",
       "rolls": [
         {
           "kind": "attack",
@@ -84,7 +84,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 15,
           "inferred_from_text": true
         }
@@ -100,9 +100,9 @@
       ]
     },
     {
-      "name": "Swallow",
+      "name": "Schwalbe",
       "type": "special",
-      "text": "The hag makes a jaw attack against a Medium\nor smaller target it is grappling. If the attack\nhits, the target is swallowed, and the grapple ends.\nThe swallowed target is blinded and restrained,\nit has total cover against attacks and other effects\noutside the hag, and it takes 10 (4d4) acid damage\nat the start of each of the hag’s turns.\n\nThe hag can have only one target swallowed at\na time. If the hag takes 20 damage or more on a\nsingle turn from a creature inside it, the hag must\nsucceed on a DC 20 Constitution saving throw at\nthe end of that turn or regurgitate the creature,\nwhich falls prone in a space within 10 feet of the\nhag. If the hag dies, a swallowed creature is no longer\nrestrained by it and can escape from the corpse\nusing 5 feet of movement, exiting prone.",
+      "text": "Die Hag macht einen Kieferangriff gegen ein mittleres oder kleineres Ziel, das sie bekämpft. Wenn der Angriff trifft, wird das Ziel geschluckt und der Greifer endet. Das verschluckte Ziel ist geblendet und zurückgehalten, es hat eine totale Deckung gegen Angriffe und andere Effekte außerhalb der Hag, und es braucht 10 (4W4) Säureschaden am Anfang jeder der Drehungen der Hag.\n\nWenn die Hag 20 oder mehr Schaden von einer Kreatur in sich nimmt, muss die Hag am Ende dieser Drehung auf einem SG-20-Konstitutionsrettungswurf erfolgreich sein oder die Kreatur erbrechen, die in einem Raum innerhalb von 3 m um die Hag anfällig fällt. Wenn die Hag stirbt, wird eine verschluckte Kreatur nicht mehr durch sie zurückgehalten und kann mit 1,5 m Bewegung aus der Leiche entkommen und anfällig austreten.",
       "rolls": [
         {
           "kind": "save",
@@ -126,28 +126,28 @@
       ]
     },
     {
-      "name": "You Are What You Eat",
+      "name": "Du bist, was du isst",
       "type": "special",
-      "text": "If the hag has swallowed\na creature, it can use one of that creature’s actions\nas if it were that creature. The hag’s physical form\nmutates to reflect its stomach’s contents."
+      "text": "Wenn der Hag eine Kreatur verschluckt hat, kann er eine seiner Handlungen so verwenden, als wäre es diese Kreatur. Die physische Form des Hag mutiert, um den Inhalt seines Magens widerzuspiegeln."
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Con +8",
-  "senses": "darkvision 60 ft., Passive Perception 15",
+  "senses": "Dunkelsicht 18 m, Passive Wahrnehmung 15",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
+    "Vergiftet"
   ],
   "damage_resistances": [
-    "Bludgeoning, Piercing And Slashing From Nonmagical Attacks"
+    "Wucht, Stich und Hieb von nicht-magischen Angriffen"
   ],
   "reactions": [
     {
-      "name": "Belch",
-      "text": "When a creature damages the hag, she can\nchoose to belch noxious gas. Each creature in a\n15-foot cone originating from the hag must make\na DC 15 Constitution saving throw, taking 10 (3d6)\npoison damage on a failed save or half as much\ndamage on a successful one. If the hag has swallowed\na creature she can choose to eject the creature\nas part of her belch, depositing it prone within\n10 feet of her.",
+      "name": "Belg",
+      "text": "Wenn eine Kreatur den Schleier beschädigt, kann sie sich dafür entscheiden, schädliches Gas aufzustoßen. Jede Kreatur in einem Kegel von 4,5 m, der aus dem Schleier stammt, muss einen SG-15-Konstitutionsrettungswurf machen, wobei 10 (3W6) Giftschaden auf ein gescheitertes Retten oder halb so viel Schaden auf ein erfolgreiches genommen wird. Wenn die Schleier eine Kreatur geschluckt hat, kann sie sich entscheiden, die Kreatur als Teil ihres Riemens auszuwerfen und sie innerhalb von 3 m von ihr abzulagern.",
       "rolls": [
         {
           "kind": "save",
@@ -167,5 +167,6 @@
         }
       ]
     }
-  ]
+  ],
+  "rules_language": "de"
 }

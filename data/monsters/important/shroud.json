@@ -1,5 +1,5 @@
 {
-  "name": "Shroud",
+  "name": "Leichentuch",
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -32,7 +32,7 @@
     "Stealth": 3
   },
   "languages": [
-    "Common"
+    "Gemeinsprache"
   ],
   "challenge": {
     "cr": "1/8",
@@ -41,12 +41,12 @@
   },
   "traits": [
     {
-      "name": "Amorphous",
-      "text": "The shroud can move through a space as narrow as 1 inch wide without squeezing."
+      "name": "Amorph",
+      "text": "Das Deckband kann sich durch einen Raum so schmal wie 1 Zoll breit bewegen, ohne zu drücken."
     },
     {
-      "name": "Shadow Evolution",
-      "text": "Shrouds instantly become shadows once they cause a total of 12 damage. Any damage they've suffered is subtracted from the shadow's total hit points or abilities.",
+      "name": "Schattenentwicklung",
+      "text": "Die Tücher werden sofort zu Schatten, sobald sie insgesamt 12 Schäden verursachen. Jeder Schaden, den sie erlitten haben, wird von den gesamten Trefferpunkten oder Fähigkeiten des Schattens abgezogen.",
       "damage": [
         {
           "type": "varies",
@@ -56,19 +56,19 @@
       ]
     },
     {
-      "name": "Shroud Stealth",
-      "text": "When in dim light or darkness, the shroud can take the Hide action as a bonus action."
+      "name": "Schleierdecke",
+      "text": "Wenn in schwachem Licht oder Dunkelheit, kann das Leichentuch die Hide Aktion als Bonusaktion nehmen."
     },
     {
-      "name": "Sunlight Weakness",
-      "text": "While in sunlight, the shroud has disadvantage on attack rolls, ability checks, and saving throws."
+      "name": "Mängel bei Sonnenschein",
+      "text": "Während im Sonnenlicht hat das Leichentuch Nachteile bei Angriffswurf, Fähigkeitsüberprüfungen und Sparwürfen."
     }
   ],
   "actions": [
     {
-      "name": "Strength Drain",
+      "name": "Festigkeitsabfluss",
       "type": "special",
-      "text": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) necrotic damage, and the target's Strength score is reduced by one-half that amount. The target dies if this reduces its Strength to 0. Otherwise, the reduction lasts until the target finishes a short or long rest. If a non-evil humanoid dies from this attack, a new shadow rises from the corpse 1d4 hours later.",
+      "text": "Nahkampfwaffenangriff: +3 zu treffen, Reichweite 1,5 m, ein Geschöpf. Treffer: 3 (1W4 + 1) nekrotischen Schaden, und der Stärkewert des Ziels wird um die Hälfte reduziert. Das Ziel stirbt, wenn dies seine Stärke auf 0 reduziert. Andernfalls dauert die Reduktion bis das Ziel eine kurze oder lange Pause beendet. Wenn ein nicht böser Humanoider bei diesem Angriff stirbt, steigt 1W4 Stunden später ein neuer Schatten aus dem Leichnam auf.",
       "rolls": [
         {
           "kind": "attack",
@@ -90,19 +90,20 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
-  "senses": "darkvision 60 ft., passive Perception 10",
+  "ac_note": "Natürliche Rüstung",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 10",
   "damage_immunities": [
-    "necrotic, poison"
+    "nekrotisch, Gift"
   ],
   "condition_immunities": [
-    "exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+    "Erschöpfung, verängstigt, ausgegraben, gelähmt, versteinert, vergiftet, anfällig, zurückgehalten"
   ],
   "damage_resistances": [
-    "acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+    "Säure, Kälte, Feuer, Blitz, Donner; Prügeln, Stich und Zerschneiden von nicht-magischen Waffen, die nicht versilbert sind"
   ],
   "damage_vulnerabilities": [
-    "radiant"
+    "Gleißend"
   ],
-  "speed_note": "0 ft., fly 30 ft. (hover)"
+  "speed_note": "0 m, fliegen 9 m (Hover)",
+  "rules_language": "de"
 }

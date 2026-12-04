@@ -1,12 +1,12 @@
 {
   "id": "nebelwolke",
-  "name": "Fog Cloud",
+  "name": "Nebelwolke",
   "level": 1,
-  "school": "Conjuration",
-  "casting_time": "1 Action",
-  "range": "120 feet",
-  "components": "V, S",
-  "duration": "Concentration, up to 1 hour",
+  "school": "Beschwörungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "36 m",
+  "components": "V, G",
+  "duration": "Konzentration bis zu 1 Stunde",
   "concentration": true,
   "ritual": false,
   "classes": [
@@ -15,13 +15,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "You create a 20-foot-radius Sphere of fog centered on a point within range. The Sphere is Heavily Obscured. It lasts for the duration or until a strong wind (such as one created by Gust of Wind) disperses it.\n\nUsing a Higher-Level Spell Slot. The fog's radius increases by 20 feet for each spell slot level above 1.",
+  "text": "Man erzeugt eine 6 m große Nebelkugel, die auf einen Punkt in Reichweite zentriert ist. Die Kugel ist stark verdeckt. Sie dauert die Dauer oder bis ein starker Wind (wie einer, der von Windstoß erzeugt wurde) sie verteilt.\n\nDer Nebelradius wird für jede Zauberschlitzebene über 1 um 6 m erhöht.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 276,
   "aliases": [
-    "Nebelwolke"
+    "Nebelwolke",
+    "Fog Cloud"
   ],
   "damage": [],
   "healing": [],
@@ -29,7 +30,7 @@
   "scaling": [
     {
       "basis": "slot-level",
-      "text": "Using a Higher-Level Spell Slot. The fog's radius increases by 20 feet for each spell slot level above 1.",
+      "text": "Der Nebelradius wird für jede Zauberschlitzebene über 1 um 6 m erhöht.",
       "inferred_from_text": true
     }
   ],
@@ -50,5 +51,9 @@
     "area",
     "area-sphere",
     "utility"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Fog Cloud"
   ]
 }

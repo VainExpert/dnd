@@ -1,24 +1,25 @@
 {
   "id": "zorniges-niederstrecken",
-  "name": "Wrathful Smite",
+  "name": "Zorniges Niederstrecken",
   "level": 1,
-  "school": "Necromancy",
-  "casting_time": "1 Bonus Action, which you take immediately after hitting a creature with a Melee weapon or an Unarmed Strike",
-  "range": "Self",
+  "school": "Nekromantie",
+  "casting_time": "1 Bonusaktion, die du sofort nach dem Schlagen einer Kreatur mit einer Melee-Waffe oder einem unbewaffneten Schlag machst",
+  "range": "Selbst",
   "components": "V",
-  "duration": "1 minute",
+  "duration": "1 Minute",
   "concentration": false,
   "ritual": false,
   "classes": [
     "Paladin"
   ],
-  "text": "The target takes an extra 1d6 Necrotic damage from the attack, and it must succeed on a Wisdom saving throw or have the Frightened condition until the spell ends. At the end of each of its turns, the Frightened target repeats the save, ending the spell on itself on a success.\n\nUsing a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+  "text": "Das Ziel nimmt einen zusätzlichen 1W6 nekrotischen Schaden aus dem Angriff, und es muss mit einem Weisheits-Rettungswurf erfolgreich sein oder den Zustand Verängstigt haben, bis der Zauber endet. Am Ende jeder seiner Wendungen wiederholt das verängstigte Ziel das Sparen und beendet den Zauber auf sich selbst bei einem Erfolg.\n\nMit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 1.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 343,
   "aliases": [
-    "Zorniges Niederstrecken"
+    "Zorniges Niederstrecken",
+    "Wrathful Smite"
   ],
   "rolls": [
     {
@@ -32,7 +33,7 @@
     {
       "type": "necrotic",
       "dice": "1d6",
-      "text": "The target takes an extra 1d6 Necrotic damage from the attack, and it must succeed on a Wisdom saving throw or have the Frightened condition until the spell ends.",
+      "text": "Das Ziel nimmt einen zusätzlichen 1W6 nekrotischen Schaden aus dem Angriff, und es muss auf einem Weisheitsrettungswurf gelingen oder den Zustand Verängstigt haben, bis der Zauber endet.",
       "inferred_from_text": true
     }
   ],
@@ -42,7 +43,7 @@
       "kind": "condition",
       "condition": "frightened",
       "operation": "apply",
-      "text": "The target takes an extra 1d6 Necrotic damage from the attack, and it must succeed on a Wisdom saving throw or have the Frightened condition until the spell ends.",
+      "text": "Das Ziel nimmt einen zusätzlichen 1W6 nekrotischen Schaden aus dem Angriff, und es muss auf einem Weisheits-Rettungswurf gelingen oder den Zustand Verängstigt haben, bis der Zauber endet.",
       "inferred_from_text": true
     }
   ],
@@ -54,7 +55,7 @@
         "dice": "1d6"
       },
       "base_level": 1,
-      "text": "Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.",
+      "text": "Mit einem höheren Zauberplatz erhöht sich der Schaden um 1W6 für jeden Zauberplatz über 1.",
       "inferred_from_text": true
     }
   ],
@@ -79,5 +80,9 @@
     "condition",
     "condition-frightened",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Wrathful Smite"
   ]
 }

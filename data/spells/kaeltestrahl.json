@@ -1,12 +1,12 @@
 {
   "id": "kaeltestrahl",
-  "name": "Ray of Frost",
+  "name": "Kältestrahl",
   "level": 0,
-  "school": "Evocation",
-  "casting_time": "1 Action",
-  "range": "60 feet",
-  "components": "V, S",
-  "duration": "Instantaneous",
+  "school": "Hervorrufungsmagie",
+  "casting_time": "1 Aktion",
+  "range": "18 m",
+  "components": "V, G",
+  "duration": "Sofort",
   "concentration": false,
   "ritual": false,
   "classes": [
@@ -14,13 +14,14 @@
     "Sorcerer",
     "Wizard"
   ],
-  "text": "A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 Cold damage, and its Speed is reduced by 10 feet until the start of your next turn.\n\nCantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+  "text": "Ein eisiger Strahl blau-weißen Lichts schießt auf eine Kreatur in Reichweite zu. Führe einen Fernkampf-Zauberangriff gegen das Ziel aus. Bei einem Treffer erleidet es 1W8 Kälteschaden, und seine Bewegungsrate ist bis zum Beginn deines nächsten Zugs um drei Meter verringert.\n\nZaubertrick-Aufwertung: Der Schaden wird um jeweils 1W8 erhöht, wenn du die 5. (2W8), die 11. (3W8) und die 17. (4W8) Stufe erreichst.",
   "source": "XPHB",
   "rules_version": "2024",
   "source_url": "https://github.com/5etools-mirror-3/5etools-src/blob/main/data/spells/spells-xphb.json",
   "source_page_number": 311,
   "aliases": [
-    "Kältestrahl"
+    "Kältestrahl",
+    "Ray of Frost"
   ],
   "rolls": [
     {
@@ -36,7 +37,7 @@
       "type": "cold",
       "dice": "1d8",
       "timing": "on-hit",
-      "text": "On a hit, it takes 1d8 Cold damage, and its Speed is reduced by 10 feet until the start of your next turn.",
+      "text": "Bei einem Treffer dauert es 1W8 Kälteschaden, und seine Geschwindigkeit wird um 3 m bis zum Start Ihrer nächsten Runde reduziert.",
       "inferred_from_text": true
     }
   ],
@@ -60,7 +61,7 @@
         }
       ],
       "target": "damage",
-      "text": "Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+      "text": "Zaubertrick-Aufwertung. Der Schaden steigt um 1W8, wenn Sie die Stufen 5 (2W8), 11 (3W8) und 17 (4W8) erreichen.",
       "inferred_from_text": true
     }
   ],
@@ -81,5 +82,9 @@
     "damage",
     "damage-cold",
     "scaling"
+  ],
+  "rules_language": "de",
+  "public_aliases": [
+    "Ray of Frost"
   ]
 }

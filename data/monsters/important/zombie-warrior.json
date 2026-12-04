@@ -1,5 +1,5 @@
 {
-  "name": "Zombie Warrior",
+  "name": "Zombiekrieger",
   "size": "Medium",
   "type": {
     "type": "undead",
@@ -29,7 +29,7 @@
   },
   "skills": {},
   "languages": [
-    "understands the languages it knew in life but can’t speak"
+    "versteht die Sprachen, die es im Leben kannte, aber nicht sprechen kann"
   ],
   "challenge": {
     "cr": "2",
@@ -38,15 +38,15 @@
   },
   "traits": [
     {
-      "name": "Undead Fortitude",
-      "text": "If damage reduces the zombie to 0\nhit points, it must make a Constitution saving throw\nwith a DC of 5 + the damage taken, unless the damage\nis radiant or from a critical hit. On a success, the\nzombie drops to 1 hit point instead."
+      "name": "Untote Stärke",
+      "text": "Wenn der Schaden den Zombie reduziert 0 Trefferpunkte, muss es einen Verfassungs-Sparwurf mit einem DC von 5 + der erlittene Schaden, es sei denn, der Schaden strahlt aus oder stammt von einem kritischen Treffer. 1 Trefferpunkt stattdessen."
     }
   ],
   "actions": [
     {
-      "name": "Greatsword",
+      "name": "Zweihänder",
       "type": "special",
-      "text": "Melee Weapon Attack: +5 to hit, reach 5ft.,\none target. Hit: 10 (2d6 + 3) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +5, Reichweite 1,5 m, ein Ziel. Treffer: 10 (2W6 + 3) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -67,9 +67,9 @@
       ]
     },
     {
-      "name": "Spew Bile (recharge 5-6)",
+      "name": "Spew Bile (Aufladung 5-6)",
       "type": "special",
-      "text": "The zombie spews bile in 15-\nfoot line. Each creature in that line must make a DC 12\nConstitution saving throw, taking 17 (5d6) necrotic\ndamage on a failed save, or half as much damage on a\nsuccessful one.",
+      "text": "Der Zombie speit Galle in einer Linie von 4,5 m. Konstitutionsrettungswurf: SG 12, jede Kreatur in der Linie. Misserfolg: 17 (5W6) nekrotischer Schaden. Erfolg: Halber Schaden.",
       "rolls": [
         {
           "kind": "save",
@@ -90,12 +90,13 @@
     }
   ],
   "source": "creature",
-  "ac_note": "chainmail",
-  "senses": "darkvision 60 ft., passive Perception 10",
+  "ac_note": "Kettenname",
+  "senses": "Dunkelsicht 18 m, passive Wahrnehmung 10",
   "damage_immunities": [
-    "poison"
+    "Gift"
   ],
   "condition_immunities": [
-    "poisoned"
-  ]
+    "Vergiftet"
+  ],
+  "rules_language": "de"
 }

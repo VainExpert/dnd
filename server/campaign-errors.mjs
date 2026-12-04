@@ -14,10 +14,10 @@ export function requireValue(condition, message, status = 400) {
 }
 
 export function requireDm(campaign) {
-  requireValue(campaign.role === "dm", "Only a DM can make this change.", 403);
+  requireValue(campaign.role === "dm", "Nur die Spielleitung kann diese Änderung vornehmen.", 403);
 }
 
 export function textValue(value, label, max) {
-  requireValue(isText(value, max) && value.trim(), `${label} must contain 1–${max} characters.`);
+  requireValue(isText(value, max) && value.trim(), `${label} muss 1 bis ${max} Zeichen lang sein.`);
   return value.trim();
 }

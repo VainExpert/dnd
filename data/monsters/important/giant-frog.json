@@ -1,5 +1,5 @@
 {
-  "name": "Giant Frog",
+  "name": "Riesenfrosch",
   "rules_version": "2024",
   "source": "Monster Manual (2025)",
   "source_url": "https://www.dndbeyond.com/sources/dnd/mm-2024",
@@ -41,7 +41,7 @@
     "Stealth": 3
   },
   "languages": [],
-  "senses": "Darkvision 30 ft.; Passive Perception 12",
+  "senses": "Dunkelsicht 9 m; Passive Wahrnehmung 12",
   "challenge": {
     "cr": "1/4",
     "xp": 50,
@@ -49,18 +49,18 @@
   },
   "traits": [
     {
-      "name": "Amphibious",
-      "text": "The frog can breathe air and water."
+      "name": "Amphibisch",
+      "text": "Der Frosch kann Luft und Wasser atmen."
     },
     {
       "name": "Standing Leap",
-      "text": "The frog's Long Jump is up to 20 feet and its High Jump is up to 10 feet with or without a running start."
+      "text": "Der Frosch ist Long Jump bis zu 6 m und seine High Jump ist bis zu 3 m mit oder ohne einen laufenden Start."
     }
   ],
   "actions": [
     {
-      "name": "Bite",
-      "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 11).",
+      "name": "Biss",
+      "text": "Nahkampfangriffswurf: +3, Reichweite 1,5 m. Treffer: 5 (1W6 + 2) Stichschaden. Wenn das Ziel ein mittleres oder kleineres Geschöpf ist, hat es den Zustand Gepackt (Flucht SG 11).",
       "rolls": [
         {
           "kind": "attack",
@@ -71,7 +71,7 @@
         },
         {
           "kind": "check",
-          "label": "Escape",
+          "label": "Entkommen",
           "dc": 11,
           "inferred_from_text": true
         }
@@ -87,8 +87,8 @@
       ]
     },
     {
-      "name": "Swallow",
-      "text": "The frog swallows a Small or smaller target it is grappling. While swallowed, the target isn't Grappled but has the Blinded and Restrained conditions, and it has Total Cover against attacks and other effects outside the frog. While swallowing the target, the frog can't use Bite, and if the frog dies, the swallowed target is no longer Restrained and can escape from the corpse using 5 feet of movement, exiting with the Prone condition.\n\nAt the end of the frog's next turn, the swallowed target takes 5 (2d4) Acid damage. If that damage doesn't kill it, the frog disgorges it, causing it to exit Prone.",
+      "name": "Schwalbe",
+      "text": "Der Frosch schluckt ein kleines oder kleineres Ziel, das er packt. Während er geschluckt wird, ist das Ziel nicht gefasst, aber hat die geblendeten und zurückgehaltenen Bedingungen, und es hat totale Deckung gegen Angriffe und andere Effekte außerhalb des Frosches. Beim Schlucken des Ziels kann der Frosch keinen Biss benutzen, und wenn der Frosch stirbt, ist das verschluckte Ziel nicht mehr zurückgehalten und kann mit 1,5 m Bewegung aus dem Leichnam entkommen, wobei er mit dem Zustand Liegend aussteigt.\n\nAm Ende des nächsten Zugs des Frosches nimmt das verschluckte Ziel 5 (2W4) Säureschaden. Wenn dieser Schaden es nicht tötet, saugt der Frosch es aus und lässt es Prone verlassen.",
       "damage": [
         {
           "type": "acid",
@@ -101,7 +101,8 @@
     }
   ],
   "habitat": [
-    "Forest",
-    "Swamp"
-  ]
+    "Wald",
+    "Sumpf"
+  ],
+  "rules_language": "de"
 }

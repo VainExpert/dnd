@@ -34,7 +34,7 @@
     "Stealth": 6
   },
   "languages": [
-    "Draconic"
+    "Drakonisch"
   ],
   "challenge": {
     "cr": "7",
@@ -43,24 +43,24 @@
   },
   "traits": [
     {
-      "name": "Camouflage",
-      "text": "A coral drake's coloration and shape lend to its stealth, granting the creature advantage on all Stealth checks while it's underwater."
+      "name": "Tarnung",
+      "text": "Die Färbung und Form eines Korallendrachens verleihen seiner Tarnung einen Vorteil für alle Stealth-Checks, während er unter Wasser ist."
     },
     {
-      "name": "Water Breathing",
-      "text": "The coral drake can breathe only underwater."
+      "name": "Wasseratmung",
+      "text": "Der Korallendrogen kann nur unter Wasser atmen."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
+      "name": "Mehrfachangriff",
       "type": "special",
-      "text": "The coral drake makes one bite attack, one claw attack, and one stinger attack."
+      "text": "Der Korallendrachen macht einen Bissangriff, einen Klauenangriff und einen Stachelangriff."
     },
     {
-      "name": "Bite",
+      "name": "Biss",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15 (2d10 + 4) piercing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 1,5 m, ein Ziel. Treffer: 15 (2W10 + 4) Stichschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -81,9 +81,9 @@
       ]
     },
     {
-      "name": "Claw",
+      "name": "Klaue",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 22 (4d8 +4) slashing damage.",
+      "text": "Nahkampfwaffenangriff: +7, Reichweite 1,5 m, ein Ziel. Treffer: 22 (4W8 +4) Hiebschaden.",
       "rolls": [
         {
           "kind": "attack",
@@ -106,7 +106,7 @@
     {
       "name": "Stinger",
       "type": "special",
-      "text": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15 (2d10 + 4) piercing damage, and the target must succeed on a DC 15 Constitution saving throw or take 7 (2d6) poison damage at the start of each of its turns for 4 rounds. The creature can repeat the saving throw at the end of its turns, ending the effect on itself on a success.",
+      "text": "Nahkampfwaffenangriff: +7 zu treffen, Reichweite 1,5 m, ein Ziel. Treffer: 15 (2W10 + 4) Stichschaden, und das Ziel muss auf einem SG-15-Konstitutionsrettungswurf erfolgreich sein oder 7 (2W6) Giftschaden am Anfang jeder seiner Runden für 4 Runden nehmen. Die Kreatur kann den Rettungswurf am Ende ihrer Runden wiederholen, wodurch die Wirkung auf sich selbst auf einen Erfolg beendet wird.",
       "rolls": [
         {
           "kind": "save",
@@ -141,9 +141,9 @@
       ]
     },
     {
-      "name": "Breath Weapon (Recharge 5-6)",
+      "name": "Atemwaffe (Aufladung 5-6)",
       "type": "special",
-      "text": "Coral drakes nurture their offspring in specialized throat sacs. They can pressurize these sacs to spew forth a 15-foot cone of spawn. Each target in this area takes 21 (6d6) piercing damage from thousands of tiny bites and is blinded for 1d4 rounds; a successful DC 15 Dexterity saving throw reduces the damage by half and negates the blindness.",
+      "text": "Die Korallen-Drakes nähren ihre Nachkommen in speziellen Halssäcken. Sie können diese Säcke unter Druck setzen, um einen 4,5 m hohen Kegel von Spawn zu speien. Jedes Ziel in diesem Bereich nimmt 21 (6W6) Stichschaden aus Tausenden von winzigen Bissen und ist für 1 W4 Runden geblendet; ein erfolgreicher SG-15-Geschicklichkeitsrettungswurf reduziert den Schaden um die Hälfte und negiert die Blindheit.",
       "rolls": [
         {
           "kind": "save",
@@ -163,13 +163,14 @@
     }
   ],
   "source": "creature",
-  "ac_note": "natural armor",
+  "ac_note": "Natürliche Rüstung",
   "saving_throws": "Dex +6",
-  "senses": "darkvision 120 ft., passive Perception 17",
+  "senses": "Dunkelsicht 36 m, passive Wahrnehmung 17",
   "condition_immunities": [
-    "paralyzed, poisoned, prone, unconscious"
+    "Gelähmt, vergiftet, anfällig, bewusstlos"
   ],
   "damage_resistances": [
-    "cold"
-  ]
+    "Kälte"
+  ],
+  "rules_language": "de"
 }

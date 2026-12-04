@@ -3,6 +3,7 @@ import { isInteger, requireDm, requireValue, textValue } from "./campaign-errors
 import { initiativeForCharacter } from "./character-checks.mjs";
 import { isHp, updateCharacter } from "./state.mjs";
 import { transaction } from "./store.mjs";
+import { markTurnUse, recordActivity, watchActivity } from "./campaign-activity.mjs";
 
 export function encounterState(db, campaignId) {
   const row = db.prepare("SELECT state, revision FROM encounters WHERE campaign_id = ?").get(campaignId);
@@ -12,6 +13,19 @@ export function encounterState(db, campaignId) {
 
 function sortedCombatants(combatants) {
   return combatants.slice().sort((a, b) => b.initiative - a.initiative);
+}
+
+export function writeEncounter(db, campaignId, { revision, ...state }) {
+  db.prepare(`INSERT INTO encounters VALUES (?, ?, ?)
+    ON CONFLICT(campaign_id) DO UPDATE SET state = excluded.state, revision = excluded.revision`)
+    .run(campaignId, JSON.stringify(state), revision + 1);
+}
+
+export function startEncounter(state) {
+  requireValue(!state.active && state.name && state.combatants.length, "Gib der Begegnung einen Namen und füge einen Kampfteilnehmer hinzu.", 422);
+  state.active = true;
+  state.round = 1;
+  state.turnId = sortedCombatants(state.combatants)[0].id;
 }
 
 export function readEncounter(db, campaign, username) {
@@ -143,6 +157,11 @@ export function changeEncounter(db, campaign, username, body, root) {
   return transaction(db, () => {
     const { revision, ...state } = encounterState(db, campaign.id);
     requireValue(body.revision === revision, "Die Begegnung wurde geändert. Lade die Seite vor dem Speichern neu.", 409);
+    const hp = ["damage", "hp"].includes(body.action);
+    const characterId = hp ? state.combatants.find(actor => actor.id === body.id)?.characterId : null;
+    const watched = watchActivity(db, campaign.id, body.action === "next"
+      ? [["encounter"], ["turn", null, true], ...(state.mapId ? [["map", state.mapId, true]] : [])]
+      : hp ? [characterId ? ["hp", characterId] : ["encounter"]] : []);
     switch (body.action) {
       case "setup":
         state.name = textValue(body.name, "Der Name der Begegnung", 120);
@@ -151,10 +170,7 @@ export function changeEncounter(db, campaign, username, body, root) {
         state.mapId = body.mapId;
         break;
       case "start":
-        requireValue(!state.active && state.name && state.combatants.length, "Gib der Begegnung einen Namen und füge einen Kampfteilnehmer hinzu.", 422);
-        state.active = true;
-        state.round = 1;
-        state.turnId = sortedCombatants(state.combatants)[0].id;
+        startEncounter(state);
         break;
       case "next":
         requireValue(state.active, "Starte zuerst den Kampf.", 422);
@@ -174,9 +190,9 @@ export function changeEncounter(db, campaign, username, body, root) {
       default:
         changeCombatant(db, campaign.id, state, body, root);
     }
-    db.prepare(`INSERT INTO encounters VALUES (?, ?, ?)
-      ON CONFLICT(campaign_id) DO UPDATE SET state = excluded.state, revision = excluded.revision`)
-      .run(campaign.id, JSON.stringify(state), revision + 1);
+    if (characterId) markTurnUse(db, campaign.id, characterId);
+    else writeEncounter(db, campaign.id, { ...state, revision });
+    if (watched.length) recordActivity(db, campaign.id, username, hp ? "Trefferpunkte im Kampf geändert" : "Nächster Kampfzug", watched);
     return readEncounter(db, campaign, username);
   });
 }

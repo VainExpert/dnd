@@ -6,6 +6,7 @@
   <title>Charakteroption</title>
   <link rel="stylesheet" href="../../styles.css?v=codex-20261008"/>
   <script src="../../theme.js?v=codex-20261008"></script>
+  <style>body.embedded-rule .topbar{display:none}body.embedded-rule .main{padding-top:0}</style>
 </head>
 <body>
   <header class="topbar">
@@ -22,7 +23,7 @@
 
   <script src="../../nav.js?v=codex-20261008"></script>
   <script type="module">
-    import { buildLookupIndex, escapeHtml, findEntity, loadIndex, loadMany, renderRichText, sanitizeHtml, slugify, renderCompleteRecord, renderRecordFields } from "../../lib.js?v=codex-20261008";
+    import { buildLookupIndex, escapeHtml, findEntity, loadCollectionMetadata, loadIndex, loadMany, loadRecord, renderRichText, sanitizeHtml, slugify, renderCompleteRecord, renderRecordFields } from "../../lib.js?v=codex-20261008";
 
     const COLLECTIONS = {
       class: { label: "Klasse", basePath: "../../data/classes", indexPath: "../../data/classes/index.json" },
@@ -207,25 +208,32 @@
     const type = params.get("type") || "";
     const id = params.get("id") || "";
     const collection = COLLECTIONS[type];
+    const embedded = params.get("embedded") === "1";
+    if (embedded) document.body.classList.add("embedded-rule");
 
     if (!collection || !id) {
       view.innerHTML = "<p>Fehlende oder unbekannte Charakteroption.</p>";
       throw new Error("Fehlende Charakteroption");
     }
 
-    let files = [];
-    let entries = [];
+    let option;
     try {
-      files = await loadIndex(collection.indexPath);
-      entries = (await Promise.all(files.map(file => loadOptionFile(collection, file)))).filter(Boolean);
+      if (embedded) {
+        const record = await loadRecord(collection.basePath, id);
+        if (record) option = normalizeOption(record, collection, record.sourceFile);
+      } else {
+        const files = await loadIndex(collection.indexPath);
+        const entries = (await Promise.all(files.map(file => loadOptionFile(collection, file)))).filter(Boolean);
+        option = findEntity(entries, id);
+      }
     } catch (error) {
       console.warn("Charakteroptionen konnten nicht geladen werden.", error);
     }
 
     try {
       for (const [kind, definition] of Object.entries(LOOKUP_COLLECTIONS)) {
-        const lookupFiles = await loadIndex(definition.indexPath);
-        const lookupEntries = await loadMany(definition.basePath, lookupFiles);
+        const lookupEntries = embedded ? await loadCollectionMetadata(definition.basePath)
+          : await loadMany(definition.basePath, await loadIndex(definition.indexPath));
         optionLookups[kind] = buildLookupIndex(lookupEntries.map(entry => ({
           id: entry?.id || entry?.slug || slugify(entry?.name || entry?.title || entry?.titel || entry?.label || ""),
           name: entry?.name || entry?.title || entry?.titel || entry?.label || entry?.id || entry?.slug || "",
@@ -235,8 +243,6 @@
     } catch (error) {
       console.warn("Charakteroption-Lookups konnten nicht aufgebaut werden.", error);
     }
-
-    const option = findEntity(entries, id);
 
     if (!option) {
       view.innerHTML = `<p>${escapeHtml(collection.label)} nicht gefunden: <code>${escapeHtml(id)}</code></p>`;
@@ -271,6 +277,14 @@
       </div>
       ${renderCompleteRecord(Object.fromEntries(Object.entries(option).filter(([key]) => !["sourceFile","collectionLabel"].includes(key))), { lookups:optionLookups })}
     `;
+    const feature = slugify(params.get("feature") || "");
+    if (feature) {
+      const heading = [...view.querySelectorAll("h2,h3,h4,h5")].find(element => {
+        const key = slugify(element.textContent).replace(/^(?:level|stufe)-\d+-/, "");
+        return key === feature;
+      });
+      heading?.scrollIntoView?.({ block: "start" });
+    }
   </script>
 </body>
 </html>

@@ -199,19 +199,31 @@ workspace.
 - **Ressourcen und Inventar** tracks spell slots and hit dice for each character.
   Published character sheets provide initial counters where available. Players
   edit their character inventories. DMs manage the party stash and can transfer
-  all or part of a stack between inventories.
+  all or part of a stack between inventories. Players can request loot from
+  the stash. DMs can preview group rests and coin splits and decide loot claims.
 - **Journal und Kalender** supports quests, dated events, session notes, and
   Markdown handouts. Entries start as drafts unless the DM publishes them.
-- **Würfelprotokoll** rolls expressions on the server and shares the results
+- **Würfe und Anfragen** rolls expressions on the server and shares the results
   with the campaign. **Charakterwürfe** uses the selected character's saving
   throw, initiative, weapon and spell bonuses. To resolve a spell or item save,
   choose the effect and a character you are authorized to roll for. The log shows
-  the target's result against the DC. The DM can mark a roll private.
+  the target's result against the DC. The DM can mark a regular roll private.
+  For a roll request, the selected players roll from the workspace or their
+  character sheets. The party sees each result and outcome, and the DC is
+  visible to the DM.
+- **Begegnungen** saves reusable fight setups and pauses active fights. DMs can
+  launch or resume from this tab or from the associated battle map.
+- **Aktionsverlauf** lets DMs undo supported HP changes, item transfers, and
+  turn advances when their affected state still matches.
+- **Sitzungen** adds a dated event to the campaign calendar, tracks each
+  player's RSVP, and lets the DM draft a recap for publication from the journal.
 - **Verwaltung** lets DMs invite players, withdraw invitations, revoke player
   access, and assign published characters and maps. Invitation links expire
   after three days and work once. Existing accounts must sign in to accept their
   own invitation. When a DM removes a player, that DM becomes the owner of the
-  player's characters.
+  player's characters. Import previews accept JSON exports from the older
+  site's battle map, quest tracker, and session notes. The DM maps old map IDs
+  to assigned campaign maps. The import saves map layouts and journal drafts.
 
 Open **Verwaltung → JSON-Katalog bearbeiten** as a DM to create and edit monster,
 NPC, and item records. Choose an entry, start one with **Neu**, or load a file
@@ -220,6 +232,8 @@ Use **Gespeicherte Vorschau** to open the saved detail view or
 **JSON herunterladen** to export the current JSON.
 
 Open an assigned character from the campaign to use **Charakter verwalten**.
+Click a linked species, class, subclass, or feature to read its rule on the
+sheet while keeping the current form open.
 Under **Charakternotizen**, the character's owner and campaign DMs can write
 and save notes that are available when they reopen the sheet. Standalone sheets
 save notes in the current browser.
@@ -250,7 +264,14 @@ npm start
 Open `http://127.0.0.1:8787/pages/kampagne/campaign.html` and sign in. Character
 and map links on that page open the existing tools in shared mode. The console
 commands after the first `campaign` command are optional examples. Use the
-workspace to invite and assign players from the browser. Shared campaign data
+workspace to invite and assign players from the browser.
+
+To let an existing account create campaigns from the sign-in page, run
+`npm run campaign:admin -- host grant dm-alex` against the server's database.
+Use `host revoke dm-alex` to remove that permission. The creator becomes the
+DM of each campaign they create.
+
+Shared campaign data
 starts separately from browser-local saves.
 
 The server stores accounts, sessions and shared state in

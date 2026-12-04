@@ -255,12 +255,13 @@ test("actual character page reuses each collection and inventory/spell/level-up 
   const { window } = dom;
   try {
     assert.deepEqual(warnings, []);
-    const expected = 1 + ["items", "spells", "classes", "feats"].reduce((sum, collection) => sum + 1 + JSON.parse(fs.readFileSync(path.join(projectRoot, `data/${collection}/index.json`), "utf8")).files.length, 0);
+    const expected = 4 + ["items", "spells", "classes", "feats"].reduce((sum, collection) => sum + 1 + JSON.parse(fs.readFileSync(path.join(projectRoot, `data/${collection}/index.json`), "utf8")).files.length, 0);
     assert.equal(requestCounts(requests).total, expected);
     assert.equal(requestCounts(requests).duplicateCalls, 0);
     for (const collection of ["items", "spells", "classes", "feats"]) {
       const files = JSON.parse(fs.readFileSync(path.join(projectRoot, `data/${collection}/index.json`), "utf8")).files;
-      assert.equal(requests.filter(request => request.url.startsWith(`data/${collection}/`)).length, files.length + 1);
+      assert.equal(requests.filter(request => request.url.startsWith(`data/${collection}/`) &&
+        !request.url.startsWith("data/classes/subclasses/")).length, files.length + 1);
     }
     const search = window.document.getElementById("pcInvSearch");
     search.value = "Hoopak";
@@ -293,14 +294,29 @@ test("actual character page reuses each collection and inventory/spell/level-up 
   } finally { window.close(); }
 });
 
-test("player character page only loads identity metadata and does not alter GM inventory storage", async () => {
+test("player character rules use the approved catalog and preserve sheet state", async () => {
   const saved = JSON.stringify({ inventories: [{ id: "test", ownerPcId: "abraxas", entries: [] }] });
   const { dom, requests } = await renderDetailPage("pages/spieler/pc.html", "id=abraxas&view=player", { beforeRun: window => window.localStorage.setItem("dnd.inventory.v1", saved) });
   try {
-    assert.equal(requestCounts(requests).total, 3);
-    assert.equal(requestCounts(requests).records, 1);
+    assert.equal(requestCounts(requests).total, 9);
+    assert.equal(requestCounts(requests).records, 4);
+    assert.equal(requestCounts(requests).duplicateCalls, 0);
     assert.equal(dom.window.document.querySelector("#view h1").textContent, "Abraxas");
     assert.equal(dom.window.document.querySelector("#characterInventoryEditor,#levelUpPanel"), null);
+    const { document } = dom.window;
+    for (const [type, id] of [["race", "tiefling"], ["class", "zauberer"], ["subclass", "drakonische-zauberei"]]) {
+      assert([...document.querySelectorAll("a[data-pc-rule]")].some(link => new URL(link.href).search === `?type=${type}&id=${id}`), type);
+    }
+    const rule = [...document.querySelectorAll("a[data-pc-rule]")].find(link => link.textContent === "Metamagie");
+    assert(rule);
+    const dialog = document.getElementById("pcRuleDialog");
+    dialog.showModal = () => { dialog.open = true; };
+    const notes = document.querySelector("[data-sheet-notes] textarea, #characterEditor textarea");
+    notes.value = "Unsaved note";
+    rule.click();
+    assert(dialog.open);
+    assert.match(document.getElementById("pcRuleFrame").src, /feature=Metamagie&embedded=1/);
+    assert.equal(notes.value, "Unsaved note");
     assert.equal(dom.window.localStorage.getItem("dnd.inventory.v1"), saved);
   } finally { dom.window.close(); }
 });

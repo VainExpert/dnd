@@ -33,6 +33,14 @@
       </section>
       <section id="campaigns" hidden>
         <button id="logout" class="select" type="button">Abmelden</button>
+        <section id="hostCampaign" class="mini-box" hidden>
+          <h2 class="mini-box-title">Kampagne erstellen</h2>
+          <form id="createCampaign" class="mini-box-text" method="post">
+            <label>Name <input class="select" name="name" maxlength="120" required></label>
+            <label>Kampagnen-ID <input class="select" name="id" pattern="[a-z0-9][a-z0-9_\-]{0,63}" maxlength="64" required></label>
+            <button class="select" type="submit">Kampagne erstellen</button>
+          </form>
+        </section>
         <div id="campaignList"></div>
       </section>
     </div>
@@ -46,6 +54,8 @@
     const campaigns = document.getElementById("campaigns");
     const campaignList = document.getElementById("campaignList");
     const logout = document.getElementById("logout");
+    const hostCampaign = document.getElementById("hostCampaign");
+    const createForm = document.getElementById("createCampaign");
     const inviteForm = document.getElementById("acceptInvite");
     const invitePassword = document.getElementById("invitePassword");
     let inviteCode = new URLSearchParams(location.hash.slice(1)).get("invite");
@@ -75,6 +85,7 @@
     async function showCampaigns(username) {
       signIn.hidden = Boolean(username);
       campaigns.hidden = !username;
+      hostCampaign.hidden = true;
       document.getElementById("invitation").hidden = !inviteCode;
       document.getElementById("inviteInstructions").hidden = Boolean(username);
       invitePassword.hidden = Boolean(username);
@@ -82,7 +93,8 @@
       campaignList.replaceChildren();
       status.textContent = "";
       if (!username) return;
-      const memberships = await campaignRequest("campaigns");
+      const [memberships, session] = await Promise.all([campaignRequest("campaigns"), campaignRequest("session")]);
+      hostCampaign.hidden = !session.canCreateCampaign;
       const details = await Promise.all(memberships.map(({ id }) => campaignRequest(campaignEndpoint(id))));
       status.textContent = details.length ? `Angemeldet als ${username}` : `${username} ist noch keiner Kampagne zugeordnet.`;
       for (const { id, name, role, characters, maps } of details) {
@@ -116,6 +128,21 @@
         status.textContent = error.status === 401 ? "Benutzername oder Passwort ist falsch."
           : error.status === 429 ? "Zu viele Anmeldeversuche. Bitte warte eine Minute."
           : "Die Kampagne konnte nicht geladen werden.";
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    createForm.addEventListener("submit", async event => {
+      event.preventDefault();
+      const button = createForm.querySelector("button");
+      button.disabled = true;
+      try {
+        const body = Object.fromEntries(new FormData(createForm));
+        const campaign = await campaignRequest("campaigns", { method: "POST", body });
+        location.href = `workspace.html?${new URLSearchParams({ campaign: campaign.id, tab: "manage" })}`;
+      } catch (error) {
+        status.textContent = error.message || campaignError(error);
       } finally {
         button.disabled = false;
       }

@@ -81,6 +81,11 @@
         <div id="sharedMap" class="vtt-toolbar" hidden>
           <a href="../kampagne/campaign.html">Geteilte Kampagnen</a>
           <a id="mapCombatLink">Kampfbegegnung</a>
+          <form id="mapEncounterLauncher" class="vtt-toolbar" hidden>
+            <label>Gespeichert <select class="vtt-select" name="encounter" required></select></label>
+            <button type="submit" class="vtt-btn">Laden</button>
+            <button type="button" class="vtt-btn" id="refreshMapEncounters">Aktualisieren</button>
+          </form>
           <span id="sharedMapStatus" role="status">Karte wird geladen …</span>
           <button id="undoMapMove" class="vtt-btn" type="button" hidden>Bewegung rückgängig machen</button>
           <button id="retryMapSave" class="vtt-btn" type="button" hidden>Erneut speichern</button>
@@ -263,6 +268,8 @@
     const saveRetry = document.getElementById("retryMapSave");
     const sharedReload = document.getElementById("reloadSharedMap");
     const undoMove = document.getElementById("undoMapMove");
+    const mapEncounterLauncher = document.getElementById("mapEncounterLauncher");
+    let mapEncounters;
     const editMapLabels = document.getElementById("editMapLabels");
     const iconLabelControls = document.getElementById("iconLabelControls");
     const selectedIconTitle = document.getElementById("selectedIconTitle");
@@ -441,6 +448,53 @@
       undoMove.hidden = sharedRevision === undefined || playerView;
       undoMove.disabled = !canUndo || saving || saveConflict;
     }
+
+    async function refreshMapEncounters(){
+      mapEncounterLauncher.hidden = !sharedEndpoint || sharedRevision === undefined || playerView;
+      if (mapEncounterLauncher.hidden) return;
+      const select = mapEncounterLauncher.elements.encounter;
+      const selected = select.value;
+      try {
+        mapEncounters = await campaignRequest(campaignEndpoint(campaignId, "saved-encounters"));
+        const kinds = { preset: "Starten", paused: "Fortsetzen", layout: "Aufbau laden" };
+        const entries = mapEncounters.entries.filter(entry => entry.mapId === initialMapId);
+        select.replaceChildren(new Option(entries.length ? "Begegnung wählen" : "Keine Einträge", ""));
+        for (const entry of entries) select.add(new Option(`${entry.name} · ${kinds[entry.kind]}`, entry.id));
+        if (entries.some(entry => entry.id === selected)) select.value = selected;
+        mapEncounterLauncher.querySelector("button[type=submit]").disabled = mapEncounters.current.active || !entries.length;
+      } catch (error) {
+        sharedStatus.textContent = campaignError(error);
+      }
+    }
+
+    mapEncounterLauncher.addEventListener("submit", async event => {
+      event.preventDefault();
+      if (!mapEncounters || playerView || !currentMap || isEdited() || saveConflict) return;
+      const entry = mapEncounters.entries.find(entry => entry.id === mapEncounterLauncher.elements.encounter.value);
+      if (!entry || entry.mapId !== initialMapId) return;
+      const changed = entry.kind === "paused" && entry.savedMapRevision !== sharedRevision;
+      if (!confirm(changed ? "Geänderte Karte durch den gespeicherten Stand ersetzen und den Kampf fortsetzen?"
+        : "Den gespeicherten Kartenstand laden?")) return;
+      saving = true;
+      mapEncounterLauncher.inert = true;
+      mapWrap.inert = propsPanel.inert = true;
+      try {
+        await campaignRequest(campaignEndpoint(campaignId, "saved-encounters"), {
+          method: "POST", body: { action: "launch", id: entry.id, revision: mapEncounters.current.revision,
+            mapRevision: sharedRevision, replaceChangedMap: changed }
+        });
+        adoptSharedMap(await campaignRequest(sharedEndpoint));
+        sharedStatus.textContent = "Gespeicherter Stand geladen.";
+      } catch (error) {
+        sharedStatus.textContent = error.status === 409 ? error.message : campaignError(error);
+      } finally {
+        saving = mapEncounterLauncher.inert = false;
+        mapWrap.inert = propsPanel.inert = false;
+        renderUndo();
+        await refreshMapEncounters();
+      }
+    });
+    document.getElementById("refreshMapEncounters").addEventListener("click", () => void refreshMapEncounters());
 
     function isEdited(){
       return saving || drag || (sharedRevision !== undefined && JSON.stringify(getMapData().objects) !== savedObjects);
@@ -674,6 +728,7 @@
       if (shared) {
         adoptSharedMap(shared);
         sharedStatus.textContent = sharedRevision === undefined ? "Geteilte Spieleransicht" : "Geteilte Karte";
+        void refreshMapEncounters();
         setTimeout(refreshSharedView, 2000);
       }
     }
@@ -1130,6 +1185,7 @@
       if (sharedEndpoint) {
         currentTool = playerView ? "pan" : "select";
         document.getElementById("clearMapBtn").hidden = playerView;
+        void refreshMapEncounters();
       }
       const url = mapUrl(getMapId(currentMap)) + (playerView ? "&view=player" : "");
       history.replaceState(null, "", url);

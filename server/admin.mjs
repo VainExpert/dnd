@@ -1,5 +1,6 @@
 import { readCatalog } from "./catalog.mjs";
 import { createAccount, openStore, safeId } from "./store.mjs";
+import { createCampaign } from "./campaign-hosts.mjs";
 
 const [action, ...args] = process.argv.slice(2);
 
@@ -18,18 +19,14 @@ async function run(db) {
   }
   if (action === "campaign" && args.length === 3) {
     const [id, name, dm] = args;
-    requireId(id);
-    requireId(dm);
-    if (!name.trim() || name.length > 120) throw new Error("Use a campaign name between 1 and 120 characters.");
-    db.exec("BEGIN IMMEDIATE");
-    try {
-      db.prepare("INSERT INTO campaigns VALUES (?, ?)").run(id, name.trim());
-      db.prepare("INSERT INTO members VALUES (?, ?, 'dm')").run(id, dm);
-      db.exec("COMMIT");
-    } catch (error) {
-      db.exec("ROLLBACK");
-      throw error;
-    }
+    createCampaign(db, requireId(dm), { id, name }, { operator: true });
+    return;
+  }
+  if (action === "host" && args.length === 2 && ["grant", "revoke"].includes(args[0])) {
+    const username = requireId(args[1]);
+    if (!db.prepare("SELECT 1 FROM accounts WHERE username = ?").get(username)) throw new Error("Account not found.");
+    db.prepare(args[0] === "grant" ? "INSERT OR IGNORE INTO campaign_hosts VALUES (?)" :
+      "DELETE FROM campaign_hosts WHERE username = ?").run(username);
     return;
   }
   if (action === "member" && args.length === 3) {
@@ -57,7 +54,7 @@ async function run(db) {
     return;
   }
   throw new Error([
-    "account <username>", "campaign <id> <name> <dm-username>", "member <campaign> <username> <dm|player>",
+    "account <username>", "host <grant|revoke> <username>", "campaign <id> <name> <dm-username>", "member <campaign> <username> <dm|player>",
     "character <campaign> <published-character-id> <owner> <initial-hp>", "map <campaign> <published-map-id-or-file>"
   ].join("\n"));
 }

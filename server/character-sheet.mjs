@@ -6,6 +6,7 @@ import { readInventory, readResourceState, readSheetDefinition, writeResourceSta
 import { isInteger, isText, requireValue, textValue } from "./campaign-errors.mjs";
 import { isRevision, readCharacter, updateCharacter } from "./state.mjs";
 import { transaction } from "./store.mjs";
+import { markTurnUse, recordActivity, watchActivity } from "./campaign-activity.mjs";
 
 function snapshot(db, campaign, username, id, raw, lookup) {
   const hp = readCharacter(db, campaign, id, username);
@@ -74,12 +75,12 @@ function changeSupplies(db, campaignId, id, body, sheet, state, owned, lookup) {
   return { ...state, depleted };
 }
 
-export function campaignCharacterSheet(db, campaign, username, id, root, body) {
+export function campaignCharacterSheet(db, campaign, username, id, root, body, { inTransaction = false } = {}) {
   const raw = readSheetDefinition(id, root);
   const lookup = catalogReferences("items", root);
   const current = () => snapshot(db, campaign, username, id, raw, lookup);
   if (!body) return current().sheet;
-  return transaction(db, () => {
+  function apply() {
     const { sheet, state, owned } = current();
     if (body.action === "notes") {
       const notes = saveNotes(db, campaign.id, id, body, sheet.notes);
@@ -87,6 +88,10 @@ export function campaignCharacterSheet(db, campaign, username, id, root, body) {
     }
     requireValue(body.hpRevision === sheet.hp.revision && body.resourceRevision === state.revision,
       "Der Charakterbogen hat sich geändert. Lade ihn vor dem Speichern neu.", 409);
+    const hpChange = ["hp", "heal", "damage", "restore-hp", "hit-die"].includes(body.action);
+    const watched = hpChange ? watchActivity(db, campaign.id, [
+      ["hp", id], ...(body.action === "hit-die" ? [["resources", id]] : [])
+    ]) : [];
     let message = "";
     if (["import-supplies", "add-supply", "supply"].includes(body.action)) {
       writeResourceState(db, campaign.id, id, { ...changeSupplies(db, campaign.id, id, body, sheet, state, owned, lookup), progress: sheet.progress });
@@ -103,6 +108,9 @@ export function campaignCharacterSheet(db, campaign, username, id, root, body) {
       }
       message = result.message;
     }
+    if (watched.length) recordActivity(db, campaign.id, username, `Trefferpunkte geändert: ${sheet.hp.name}`, watched);
+    markTurnUse(db, campaign.id, id);
     return { ...current().sheet, message };
-  });
+  }
+  return inTransaction ? apply() : transaction(db, apply);
 }

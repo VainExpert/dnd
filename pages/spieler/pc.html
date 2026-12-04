@@ -176,12 +176,29 @@
     const raceRule = findEntity(raceEntries, p.race) || findEntity(raceEntries, Object.hasOwn(raceAliases, textKey(p.race)) ? raceAliases[textKey(p.race)] : "");
     const subclassAliases = { "schwur-des-ruhmes": "eid-der-herrlichkeit", "zirkel-des-landes": "kreis-des-landes",
       "schule-des-wissens": "hochschule-fur-uberlieferungen", lebensdomane: "lebensbereich", "schwur-der-hingabe": "eid-der-hingabe" };
-    const classRecord = isPlayerView && classRule?.sourceFile && p.subclass
+    const classRecord = isPlayerView && classRule?.sourceFile && (p.subclass || rawPc.character?.features?.class?.length)
       ? await fetchJson(`../../data/classes/${classRule.sourceFile}`).catch(() => null) : classRule;
     const subclasses = classRecord?.subclasses ?? [];
     const subclassKey = textKey(p.subclass);
     const subclassRule = findEntity(subclasses, p.subclass) || findEntity(subclasses, Object.hasOwn(subclassAliases, subclassKey) ? subclassAliases[subclassKey] : "");
     const ruleRefs = { class: classRule, race: raceRule, subclass: subclassRule };
+    const [raceRecord, subclassRecord] = await Promise.all([
+      raceRule?.sourceFile && rawPc.character?.features?.racial?.length
+        ? fetchJson(`../../data/races/${raceRule.sourceFile}`).catch(() => null) : null,
+      subclassRule?.file && rawPc.character?.features?.subclass?.length
+        ? fetchJson(`../../data/classes/${subclassRule.file}`).catch(() => null) : null
+    ]);
+    function featureKey(value){
+      return textKey(value).replace(/^(?:level|stufe)-\d+-/, "");
+    }
+    function featureNames(record){
+      return new Set([
+        ...(Array.isArray(record?.entries) ? record.entries.filter(entry => entry?.type === "heading").map(entry => entry.text) : []),
+        ...(Array.isArray(record?.traits) ? record.traits.map(trait => trait?.name || trait) : []),
+        ...Object.values(record?.levels ?? {}).flatMap(level => Array.isArray(level?.features) ? level.features.map(feature => feature?.name || feature) : [])
+      ].filter(value => typeof value === "string").map(featureKey));
+    }
+    const ruleFeatures = { class: featureNames(classRecord), race: featureNames(raceRecord), subclass: featureNames(subclassRecord) };
     const raceText = ruleLink("race", raceRule, p.race);
     const classText = ruleLink("class", classRule, p.class);
     const subclassText = ruleLink("subclass", subclassRule, p.subclass);
@@ -200,7 +217,7 @@
       if (!name) return "";
       if (group === "feats") return ruleLink("feat", findEntity(featEntries, value) || findEntity(featEntries, name), name);
       const type = group === "racial" ? "race" : group;
-      return Object.hasOwn(ruleRefs, type) ? ruleLink(type, ruleRefs[type], name, name) : escapeHtml(name);
+      return ruleFeatures[type]?.has(featureKey(name)) ? ruleLink(type, ruleRefs[type], name, name) : escapeHtml(name);
     }
 
     const portraitUrl = safeContentUrl(p.portrait, { image: true });
@@ -2116,8 +2133,12 @@
     }
 
     function featureRuleList(group, max = 8){
-      return publicList(features?.[group] || []).slice(0, max).map(entry =>
-        `<li>${featureLink(group, entry) || escapeHtml(scalar(entry))}</li>`).join("");
+      return publicList(features?.[group] || []).slice(0, max).map(entry => {
+        const name = typeof entry === "string" ? entry : entry?.name || entry?.title;
+        const line = scalar(entry).replace(/\s+/g, " ").trim();
+        return `<li>${name && line.includes(name) ? escapeHtml(line.slice(0, line.indexOf(name))) +
+          featureLink(group, entry) + escapeHtml(line.slice(line.indexOf(name) + name.length)) : escapeHtml(line)}</li>`;
+      }).join("");
     }
 
     function itemRows(values, max = 18){
@@ -2372,4 +2393,157 @@
         ${portrait}
         <div style="flex:1;min-width:260px;">
           <h1 style="margin:0;">${escapeHtml(p.name)}</h1>
-          <p cla
+          <p class="muted" style="margin:6px 0 0 0;">${subtitle || escapeHtml(p.player ? `Spieler: ${p.player}` : "")}</p>
+
+          <div class="mini-box" style="margin-top:12px;">
+            <div class="mini-box-title">Werte</div>
+            <div class="mini-box-text">
+              ${p.ac != null ? `<div><b>AC:</b> ${escapeHtml(p.ac)}</div>` : ""}
+              ${p.hp != null ? `<div><b>HP:</b> <span data-live-sheet-hp>${escapeHtml(p.hp)}</span></div>` : ""}
+              ${p.hit_dice ? `<div><b>Trefferwürfel:</b> ${formatScalar(p.hit_dice, "hit_dice")}</div>` : ""}
+              ${p.speed != null ? `<div><b>Bewegung:</b> ${escapeHtml(p.speed)}</div>` : ""}
+              ${p.player ? `<div><b>Spieler:</b> ${escapeHtml(p.player)}</div>` : ""}
+            </div>
+          </div>
+
+          ${resourceTrackerHtml}
+
+          ${characterInventoryEditorHtml}
+
+          ${levelUpHtml}
+
+          ${showAbilities ? `
+            <div class="mini-box" style="margin-top:12px;">
+              <div class="mini-box-title">Attribute</div>
+              <div class="mini-box-text">
+                <div>
+                  <b>STR</b> ${escapeHtml(ab.str ?? "-")} (${fmtSigned(mod(ab.str ?? 10))}) &bull;
+                  <b>DEX</b> ${escapeHtml(ab.dex ?? "-")} (${fmtSigned(mod(ab.dex ?? 10))}) &bull;
+                  <b>CON</b> ${escapeHtml(ab.con ?? "-")} (${fmtSigned(mod(ab.con ?? 10))}) &bull;
+                  <b>INT</b> ${escapeHtml(ab.int ?? "-")} (${fmtSigned(mod(ab.int ?? 10))}) &bull;
+                  <b>WIS</b> ${escapeHtml(ab.wis ?? "-")} (${fmtSigned(mod(ab.wis ?? 10))}) &bull;
+                  <b>CHA</b> ${escapeHtml(ab.cha ?? "-")} (${fmtSigned(mod(ab.cha ?? 10))})
+                </div>
+              </div>
+            </div>
+          ` : ""}
+
+          ${spellSections.length ? `
+            <div class="mini-box" style="margin-top:12px;">
+              <div class="mini-box-title">Zauber</div>
+              <div class="mini-box-text">
+                ${renderSectionList("spell", spellSections, "../zauber/")}
+              </div>
+            </div>
+          ` : ""}
+
+          ${itemSections.length ? `
+            <div class="mini-box" style="margin-top:12px;">
+              <div class="mini-box-title">Gegenstände</div>
+              <div class="mini-box-text">
+                ${renderSectionList("item", itemSections, "../items/")}
+              </div>
+            </div>
+          ` : ""}
+
+          ${p.notes ? `
+            <div class="mini-box" style="margin-top:12px;">
+              <div class="mini-box-title">Notizen</div>
+              <div class="mini-box-text">${renderMarkdownText(p.notes, { lookups: { spell: spellLookup, item: itemLookup } })}</div>
+            </div>
+          ` : ""}
+        </div>
+      </div>
+
+      <div style="margin-top:20px;">
+        <h2>Alle Charakterdaten</h2>
+        ${rawSections.map(([sectionTitle, html]) => renderInfoBox(sectionTitle, html)).join("")}
+      </div>
+    `;
+      view.insertAdjacentHTML("beforeend", renderCompleteRecord(rawPc, { lookups:{spell:spellLookup, item:itemLookup} }));
+      bindLevelUpPanel();
+      bindResourceTracker(resourceList);
+      bindCharacterInventoryEditor();
+    }
+
+    if (editorEnabled) {
+      mountEditableSheet(document.getElementById("characterEditor"), { id, campaign: activeCampaign, raw: basePc, initial: editableSheet });
+    }
+
+    const ruleDialog = document.getElementById("pcRuleDialog");
+    const ruleFrame = document.getElementById("pcRuleFrame");
+    let ruleTrigger;
+    view.addEventListener("click", event => {
+      const link = event.target.closest("[data-pc-rule]");
+      if (!link || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !ruleDialog.showModal) return;
+      event.preventDefault();
+      const embedded = new URL(link.href);
+      embedded.searchParams.set("embedded", "1");
+      ruleTrigger = link;
+      document.getElementById("pcRuleTitle").textContent = link.textContent;
+      document.getElementById("pcRuleTab").href = link.href;
+      ruleFrame.src = embedded.href;
+      ruleDialog.showModal();
+    });
+    ruleDialog.addEventListener("close", () => {
+      ruleFrame.removeAttribute("src");
+      ruleTrigger?.focus();
+    });
+
+    function mountRollRequests(){
+      const section = document.createElement("section");
+      section.className = "mini-box";
+      section.id = "pcRollRequests";
+      section.hidden = true;
+      section.innerHTML = '<h2 class="mini-box-title">Würfelanfragen</h2><p role="status"></p><ul></ul>';
+      view.before(section);
+      const notice = section.querySelector("[role=status]");
+      const list = section.querySelector("ul");
+      const endpoint = campaignEndpoint(activeCampaign, "roll-requests");
+      let pending = false;
+      let previous;
+      function showRequests(requests){
+        const rows = requests.map(request => ({ request, target: request.targets.find(target => target.id === id) }))
+          .filter(({ request, target }) => target?.canRoll || (!request.closed && target?.result));
+        section.hidden = !rows.length && !notice.textContent;
+        const signature = JSON.stringify(rows);
+        if (signature === previous) return;
+        previous = signature;
+        list.innerHTML = rows.map(({ request, target }) => `<li>${escapeHtml(request.label)}
+          ${target.canRoll ? `<button class="select" type="button" data-roll-request="${escapeHtml(request.id)}">Würfeln</button>` :
+            `· ${target.result.total}${target.result.passed === null ? "" : target.result.passed ? " · Erfolg" : " · Fehlschlag"}`}</li>`).join("");
+      }
+      async function refresh(){
+        if (pending || document.hidden || section.contains(document.activeElement)) return;
+        pending = true;
+        try {
+          showRequests(await campaignRequest(endpoint));
+        } catch {
+          showRequests([]);
+        } finally {
+          pending = false;
+        }
+      }
+      list.addEventListener("click", async event => {
+        const button = event.target.closest("[data-roll-request]");
+        if (!button || pending) return;
+        pending = button.disabled = true;
+        try {
+          const idOfRequest = button.dataset.rollRequest;
+          const requests = await campaignRequest(endpoint, { method: "POST", body: { action: "respond", id: idOfRequest, characterId: id } });
+          notice.textContent = "Wurf mit der Gruppe geteilt.";
+          showRequests(requests);
+        } catch (error) {
+          notice.textContent = error.status === 409 ? error.message : campaignError(error);
+        } finally {
+          pending = button.disabled = false;
+        }
+      });
+      void refresh();
+      setInterval(refresh, 3000);
+    }
+
+    if (activeCampaign) mountRollRequests();
+  </script>
+</body>
+</html>

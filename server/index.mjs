@@ -4,16 +4,23 @@ import { createServer } from "node:http";
 import { extname, isAbsolute, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { changeAssetLabels, readAssetLabels } from "./asset-labels.mjs";
+import { campaignActivity, markTurnUse, recordActivity, watchActivity } from "./campaign-activity.mjs";
 import { publicRoot, readCatalog } from "./catalog.mjs";
 import { addRoll, changeInventory, changeJournal, characterResources, readInventory, readJournal, readRolls } from "./campaign-data.mjs";
 import { RequestError } from "./campaign-errors.mjs";
+import { canHostCampaign, createCampaign } from "./campaign-hosts.mjs";
+import { legacyImport } from "./campaign-import.mjs";
+import { campaignParty } from "./campaign-party.mjs";
+import { rollRequests } from "./campaign-roll-requests.mjs";
+import { campaignSessions } from "./campaign-sessions.mjs";
 import { characterCheckOptions } from "./character-checks.mjs";
 import { campaignCatalog } from "./dm-catalog.mjs";
 import { campaignCharacterSheet } from "./character-sheet.mjs";
 import { changeEncounter, readEncounter } from "./encounter.mjs";
 import { acceptInvitation, changeManagement, readManagement } from "./management.mjs";
 import { changeMap, projectMap } from "./map-actions.mjs";
-import { campaignEntries, campaignList, campaignMember, databasePath, openStore, safeId, sessionLifetime, sessionUser, signIn, signOut } from "./store.mjs";
+import { savedEncounters } from "./saved-encounters.mjs";
+import { campaignEntries, campaignList, campaignMember, databasePath, openStore, safeId, sessionLifetime, sessionUser, signIn, signOut, transaction } from "./store.mjs";
 import { isHp, isRevision, readCharacter, updateCharacter } from "./state.mjs";
 
 const bodyLimit = 1024 * 1024;
@@ -114,7 +121,11 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
     if (method !== "GET" && req.headers.origin !== origin) throw new RequestError(403, "Anfragen von dieser Adresse sind nicht zulässig.");
     const token = req.headers.cookie?.split(/;\s*/).find(part => part.startsWith(`${cookieName}=`))?.slice(cookieName.length + 1);
     if (pathname === "/api/session") {
-      if (method === "GET") return sendJson(res, 200, { username: sessionUser(db, token) });
+      if (method === "GET") {
+        const username = sessionUser(db, token);
+        const capabilities = canHostCampaign(db, username) ? { canCreateCampaign: true } : {};
+        return sendJson(res, 200, { username, ...capabilities });
+      }
       if (method === "DELETE") {
         signOut(db, token);
         return sendJson(res, 200, { username: null }, { "Set-Cookie": cookie("", 0) });
@@ -148,6 +159,7 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
     const username = sessionUser(db, token);
     if (!username) throw new RequestError(401, "Anmeldung erforderlich.");
     if (campaignId === undefined && method === "GET") return sendJson(res, 200, campaignList(db, username));
+    if (campaignId === undefined && method === "POST") return sendJson(res, 201, createCampaign(db, username, body));
 
     const campaign = campaignMember(db, decodePath(campaignId ?? ""), username);
     if (!campaign) throw new RequestError(404, "Kampagne nicht gefunden.");
@@ -169,6 +181,19 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
           return sendJson(res, 200, body ? changeJournal(db, campaign, body) : readJournal(db, campaign));
         case "rolls":
           return sendJson(res, 200, body ? addRoll(db, campaign, username, body, root) : readRolls(db, campaign));
+        case "roll-requests":
+          return sendJson(res, 200, rollRequests(db, campaign, username, root, body));
+        case "activity":
+          return sendJson(res, 200, campaignActivity(db, campaign, username, body));
+        case "saved-encounters":
+          return sendJson(res, 200, savedEncounters(db, campaign, username, icons, body));
+        case "party":
+          return sendJson(res, 200, campaignParty(db, campaign, username, root, body));
+        case "sessions":
+          return sendJson(res, 200, campaignSessions(db, campaign, username, body));
+        case "legacy-import":
+          if (body) return sendJson(res, 200, legacyImport(db, campaign, username, icons, body));
+          break;
         case "manage":
           return sendJson(res, 200, body ? changeManagement(db, campaign, username, root, body) : readManagement(db, campaign, root));
       }
@@ -181,8 +206,14 @@ export function createCampaignServer({ db, root, origin, catalogSourceRoot }) {
       if (!character) throw new RequestError(404, "Charakter nicht gefunden.");
       if (method === "GET") return sendJson(res, 200, character);
       if (!isHp(body.hp) || !isHp(body.temp_hp) || !isRevision(body.revision)) throw new RequestError(400, "Ungültige Charakterwerte.");
-      const updated = updateCharacter(db, campaign.id, id, body);
-      if (!updated) throw new RequestError(409, "Die Charakterwerte wurden geändert. Lade die Seite vor dem Speichern neu.");
+      const updated = transaction(db, () => {
+        const watched = watchActivity(db, campaign.id, [["hp", id]]);
+        const result = updateCharacter(db, campaign.id, id, body);
+        if (!result) throw new RequestError(409, "Die Charakterwerte wurden geändert. Lade die Seite vor dem Speichern neu.");
+        markTurnUse(db, campaign.id, id);
+        recordActivity(db, campaign.id, username, `TP geändert: ${character.name || id}`, watched);
+        return result;
+      });
       return sendJson(res, 200, updated);
     }
     if (kind === "maps" && ["GET", "PUT", "PATCH"].includes(method)) {

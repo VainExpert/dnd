@@ -3,6 +3,7 @@ import { once } from "node:events";
 import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
+import { backup, DatabaseSync } from "node:sqlite";
 import test from "node:test";
 import { createCampaignServer } from "../server/index.mjs";
 import { createAccount, openStore } from "../server/store.mjs";
@@ -121,7 +122,7 @@ test("shared campaign API protects campaign state and persists authorized update
   server = createCampaignServer({ db, root, origin, catalogSourceRoot });
   server.listen(0, "127.0.0.1");
   await once(server, "listening");
-  const base = `http://127.0.0.1:${server.address().port}`;
+  let base = `http://127.0.0.1:${server.address().port}`;
 
   async function request(path, { method = "GET", body, cookie, from = origin } = {}) {
     const headers = {};
@@ -572,6 +573,247 @@ test("shared campaign API protects campaign state and persists authorized update
       assert.equal(row.text, text);
     } finally { reopened.close(); }
     assert.deepEqual((await save("", 1)).data.notes, { text: "", revision: 2 });
+  });
+
+  const secondPassword = await createAccount(db, "second-player");
+  const second = await login("second-player", secondPassword);
+  const run = async (resource, body, cookie) => {
+    const result = await post(resource, body, cookie);
+    assert.equal(result.status, 200, JSON.stringify(result.data));
+    return result.data;
+  };
+  await t.test("operator approval controls campaign creation even before membership", async () => {
+    const create = (id, cookie) => request("/api/campaigns", { method: "POST", cookie, body: { id, name: "New Campaign" } });
+    assert.deepEqual((await request("/api/campaigns", { cookie: second })).data, []);
+    assert.equal((await create("new-campaign", dm)).status, 403);
+    db.prepare("INSERT INTO campaign_hosts VALUES (?)").run("second-player");
+    assert.equal((await request("/api/session", { cookie: second })).data.canCreateCampaign, true);
+    assert.equal((await create("new-campaign", second)).status, 201);
+    assert.equal((await request("/api/campaigns/new-campaign", { cookie: second })).data.role, "dm");
+    assert.equal((await create("new-campaign", second)).status, 409);
+    db.prepare("DELETE FROM campaign_hosts WHERE username = ?").run("second-player");
+    assert.equal((await create("new-campaign-two", second)).status, 403);
+    assert.equal((await get("roll-requests", second)).status, 404);
+    db.prepare("INSERT INTO members VALUES ('main', ?, 'player')").run("second-player");
+    await run("manage", { action: "assign", id: "apprentice", previousOwner: "player", owner: "second-player" });
+  });
+
+  await t.test("two character rolls are public and idempotent while the DC stays with the DM", async () => {
+    const create = { action: "create", characterIds: ["hero", "apprentice"], optionId: "save-con", label: "Poison cloud", dc: 90 };
+    assert.equal((await post("roll-requests", create, player)).status, 403);
+    const [entry] = await run("roll-requests", create);
+    assert.equal(entry.dc, 90);
+    assert.equal((await get("roll-requests", player)).data[0].dc, undefined);
+    const respond = characterId => ({ action: "respond", id: entry.id, characterId });
+    assert.equal((await post("roll-requests", respond("hero"), second)).status, 403);
+    const first = (await run("roll-requests", respond("hero"), player))[0].targets.find(row => row.id === "hero").result;
+    const repeated = (await run("roll-requests", respond("hero"), player))[0].targets.find(row => row.id === "hero").result;
+    assert.deepEqual(first, repeated);
+    assert.match(first.expression, /^1d20(?:[+-]\d+)?$/);
+    await run("roll-requests", respond("apprentice"), second);
+    for (const viewer of [player, second]) {
+      const { data: [request] } = await get("roll-requests", viewer);
+      assert.equal(Object.hasOwn(request, "dc"), false);
+      assert(request.targets.every(row => row.result?.passed === false));
+      const { data: rolls } = await get("rolls", viewer);
+      assert.equal(rolls.filter(roll => roll.breakdown.includes("Fehlschlag")).length, 2);
+      assert(rolls.slice(0, 2).every(roll => !roll.breakdown.some(part => part.includes("90"))));
+    }
+  });
+
+  await t.test("undo guards affected HP, both transfer stacks, and actions on the new turn", async () => {
+    const activity = async () => (await get("activity")).data;
+    const undo = id => post("activity", { action: "undo", id });
+    const setHp = async hp => {
+      const { data: old } = await get("characters/hero", player);
+      const updated = await request(hero, { method: "PUT", cookie: player, body: { hp, temp_hp: 0, revision: old.revision } });
+      assert.equal(updated.status, 200, JSON.stringify(updated.data));
+      return old.hp;
+    };
+    const original = await setHp(9);
+    const damage = (await activity())[0];
+    const items = await run("inventory", { action: "add", name: "Undo test tonic", quantity: 3, characterId: null });
+    assert.equal((await undo(damage.id)).status, 200);
+    assert.equal((await get("characters/hero", player)).data.hp, original);
+    await setHp(7);
+    const damageBeforeHeal = (await activity())[0];
+    await setHp(11);
+    assert.equal((await undo(damageBeforeHeal.id)).status, 409);
+    assert.equal((await activity()).find(row => row.id === damageBeforeHeal.id).blocked, true);
+    assert.equal((await get("activity", player)).status, 403);
+
+    const tonic = items.find(row => row.name === "Undo test tonic");
+    const split = await run("inventory", { action: "transfer", id: tonic.id, revision: tonic.revision, quantity: 2, characterId: "hero" });
+    const transfer = (await activity())[0];
+    const bottle = split.find(row => row.name === tonic.name && row.characterId === "hero");
+    await run("inventory", { action: "update", ...bottle, quantity: 1 }, player);
+    assert.equal((await undo(transfer.id)).status, 409);
+
+    let combat = (await get("encounter")).data;
+    const advance = () => run("encounter", { action: "next", revision: combat.revision });
+    if (combat.combatants.find(row => row.id === combat.turnId).characterId === "hero") combat = await advance();
+    const before = combat;
+    combat = await advance();
+    const turn = (await activity())[0];
+    assert.equal((await undo(turn.id)).status, 200);
+    combat = (await get("encounter")).data;
+    assert.deepEqual([combat.turnId, combat.round], [before.turnId, before.round]);
+    combat = await advance();
+    const usedTurn = (await activity())[0];
+    const obj = (await request(map, { cookie: dm })).data.objects.find(piece => piece.characterId === "hero");
+    const moved = await request(map, { method: "PATCH", cookie: player, body: {
+      action: "move", id: obj.id, fromX: obj.x, fromY: obj.y, x: 0.29, y: 0.29
+    } });
+    assert.equal(moved.status, 200, JSON.stringify(moved.data));
+    assert.equal((await undo(usedTurn.id)).status, 409);
+  });
+
+  await t.test("saved encounters restore the turn and group actions confirm atomically", async () => {
+    const combat = (await get("encounter")).data;
+    assert.equal((await get("saved-encounters", player)).status, 403);
+    const paused = await run("saved-encounters", { action: "pause", revision: combat.revision });
+    assert.equal(paused.current.active, false);
+    const snapshot = paused.entries.find(row => row.kind === "paused");
+    const resumed = await run("saved-encounters", { action: "launch", id: snapshot.id, revision: paused.current.revision,
+      mapRevision: paused.maps.find(row => row.id === mapId).revision });
+    assert(!resumed.entries.some(row => row.id === snapshot.id));
+    const restored = (await get("encounter")).data;
+    assert.deepEqual([restored.round, restored.turnId, restored.combatants], [combat.round, combat.turnId, combat.combatants]);
+    const stopped = await run("encounter", { action: "finish", revision: restored.revision });
+    const saved = await run("saved-encounters", { action: "save", name: "Reusable ambush", revision: stopped.revision });
+    assert(saved.entries.some(row => row.name === "Reusable ambush" && row.mapId === mapId));
+
+    const revise = { action: "set-coins", denomination: "gp", amount: 11, revision: 0 };
+    assert.equal((await post("party", revise, player)).status, 403);
+    await run("party", revise);
+    const preview = await run("party", { action: "preview-coins", characterIds: ["hero", "apprentice"] });
+    const gold = preview.rows.find(row => row.denomination === "gp");
+    assert.deepEqual([gold.share, gold.remainder], [5, 1]);
+    const apply = { action: "apply-coins", id: preview.id };
+    const wallet = await run("party", apply);
+    assert.deepEqual(await run("party", apply), wallet);
+    assert.deepEqual(wallet.coins.filter(row => row.denomination === "gp").map(row => row.amount), [1, 5, 5]);
+    assert(!(await get("party", second)).data.coins.some(row => row.wallet === "hero"));
+
+    const rest = await run("party", { action: "preview-rest", kind: "long", characterIds: ["hero", "apprentice"] });
+    const applyRest = { action: "apply-rest", id: rest.id };
+    await run("party", applyRest);
+    const after = (await get("sheet/apprentice", second)).data;
+    assert.equal(after.hp.hp, rest.rows.find(row => row.id === "apprentice").afterHp);
+    await run("party", applyRest);
+    assert.deepEqual((await get("sheet/apprentice", second)).data, after);
+
+    const name = "Party rations";
+    const items = await run("inventory", { action: "add", name, quantity: 3, characterId: null });
+    const item = items.find(row => row.name === name);
+    const claim = { action: "claim", itemId: item.id, characterId: "hero", quantity: 1 };
+    assert.equal((await post("party", claim, second)).status, 404);
+    const { claims: [owned] } = await run("party", claim, player);
+    assert.equal((await get("party", second)).data.claims.length, 0);
+    const approve = { action: "approve", id: owned.id };
+    assert.equal((await post("party", approve, player)).status, 403);
+    await run("party", approve);
+    const { data: [latest] } = await get("activity");
+    await run("activity", { action: "undo", id: latest.id });
+    assert.equal((await get("party", player)).data.claims[0].status, "pending");
+    await run("party", approve);
+    assert.equal((await get("party", player)).data.claims[0].status, "approved");
+  });
+
+  await t.test("standalone exports preview and import into a single campaign", async () => {
+    const data = { version: 1, maps: { "Old Market.jpg": { objects: [
+      token("legacy", { iconId: "", imagePath: "../../assets/icons/hero.png" })
+    ] } } };
+    const preview = { action: "preview", data };
+    assert.equal((await post("legacy-import", preview, player)).status, 403);
+    const unmapped = await run("legacy-import", preview);
+    assert(unmapped.rows[0].unresolved);
+    const mapped = { ...preview, mappings: { "Old Market.jpg": mapId } };
+    const stale = await run("legacy-import", mapped);
+    const live = (await request(map, { cookie: dm })).data;
+    const write = await request(map, { method: "PUT", cookie: dm, body: { revision: live.revision, objects: live.objects } });
+    assert.equal(write.status, 200);
+    assert.equal((await post("legacy-import", { action: "apply", id: stale.id })).status, 409);
+    const verify = async entry => {
+      const ready = await run("legacy-import", entry);
+      assert(ready.id);
+      const confirm = { action: "apply", id: ready.id };
+      assert.equal((await run("legacy-import", confirm)).imported, 1);
+      assert.equal((await run("legacy-import", confirm)).imported, 0);
+      assert((await run("legacy-import", entry)).rows[0].duplicate);
+    };
+    await verify(mapped);
+    await verify({ action: "preview", data: { version: 1, quests: [
+      { title: "Legacy Quest", status: "aktiv", goals: [{ text: "Open the gate", done: true }], notes: "DM secret" }
+    ] } });
+    await verify({ action: "preview", data: { version: 1, session: {
+      title: "Legacy Session", date: "2026-10-10", secrets: [{ text: "Hidden door", discovered: false }]
+    } } });
+    assert((await get("journal")).data.some(row => row.title === "Legacy Quest" && row.status === "active" && !row.published));
+    assert(!(await get("journal", player)).data.some(row => row.title.startsWith("Legacy")));
+    const saved = (await get("saved-encounters")).data;
+    await run("saved-encounters", { action: "launch", id: saved.entries.find(row => row.kind === "layout").id,
+      revision: saved.current.revision, mapRevision: saved.maps.find(row => row.id === mapId).revision });
+    assert.equal((await request(map, { cookie: player })).data.objects.length, 0);
+    assert.equal((await request(map, { cookie: dm })).data.objects[0].iconId, "hero");
+    assert.equal((await request("/api/campaigns/new-campaign/saved-encounters", { cookie: second })).data.entries.length, 0);
+  });
+
+  await t.test("RSVP is per user and recaps use published material and party loot", async () => {
+    const date = new Date().toISOString().slice(0, 10);
+    const schedule = { action: "schedule", title: "At the market", body: "Meet at sunset", date };
+    assert.equal((await post("sessions", schedule, player)).status, 403);
+    const [event] = await run("sessions", schedule);
+    await run("sessions", { action: "rsvp", id: event.id, response: "maybe" }, player);
+    await run("sessions", { action: "rsvp", id: event.id, response: "yes", username: "player" }, second);
+    const [shared] = await run("sessions", { action: "rsvp", id: event.id, response: "no" }, player);
+    assert.deepEqual(shared.attendance, [{ username: "player", response: "no" }, { username: "second-player", response: "yes" }]);
+    for (const [title, body, published] of [["Shared note", "Saw a merchant", true], ["Private note", "Dungeon code", false]]) {
+      await run("journal", { action: "add", kind: "note", title, body, published, date });
+    }
+    await run("sessions", { action: "recap", id: event.id });
+    const recap = (await get("journal")).data.find(row => row.title === "Rückblick: At the market");
+    assert.match(recap.body, /Saw a merchant/);
+    assert.match(recap.body, /Party rations/);
+    assert.doesNotMatch(recap.body, /Dungeon code|DM secret/);
+    assert(!(await get("journal", player)).data.some(row => row.id === recap.id));
+    await run("journal", { ...recap, action: "update", published: true });
+    assert((await get("journal", second)).data.some(row => row.id === recap.id));
+    const reopened = openStore(filename);
+    try {
+      assert.equal(reopened.prepare("SELECT COUNT(*) AS count FROM roll_responses WHERE result IS NOT NULL").get().count, 2);
+      assert.equal(reopened.prepare("SELECT COUNT(*) AS count FROM campaign_attendance").get().count, 2);
+    } finally { reopened.close(); }
+  });
+
+  await t.test("SQLite backup, schema upgrade and server restart preserve campaign data", async () => {
+    const backupPath = join(dir, "restored.sqlite");
+    const { data: original } = await get("sheet/hero", player);
+    await backup(db, backupPath);
+    const legacy = new DatabaseSync(backupPath);
+    try {
+      legacy.exec(`DROP TABLE roll_responses; DROP TABLE roll_requests; DROP TABLE campaign_hosts;
+        DROP TABLE campaign_activity; DROP TABLE encounter_turn_uses; DROP TABLE saved_encounters;
+        DROP TABLE campaign_confirmations; DROP TABLE loot_claims; DROP TABLE campaign_coins;
+        DROP TABLE campaign_imports; DROP TABLE campaign_attendance; DROP TABLE campaign_sessions;`);
+    } finally { legacy.close(); }
+    const upgraded = openStore(backupPath);
+    try {
+      assert.equal(upgraded.prepare("SELECT hp FROM characters WHERE campaign_id = 'main' AND id = 'hero'").get().hp, original.hp.hp);
+      assert.equal(upgraded.prepare("SELECT COUNT(*) AS count FROM roll_requests").get().count, 0);
+      assert(upgraded.prepare("SELECT id FROM campaign_journal WHERE title = 'Legacy Quest'").get());
+    } finally { upgraded.close(); }
+
+    await new Promise((resolveClose, reject) => server.close(error => error ? reject(error) : resolveClose()));
+    db.close();
+    db = openStore(filename);
+    server = createCampaignServer({ db, root, origin, catalogSourceRoot });
+    server.listen(0, "127.0.0.1");
+    await once(server, "listening");
+    base = `http://127.0.0.1:${server.address().port}`;
+    assert.deepEqual((await get("sheet/hero", player)).data, original);
+    assert((await get("roll-requests", second)).data[0].targets.every(row => row.result));
+    assert.equal((await get("sessions", second)).data[0].response, "yes");
   });
   await request("/api/session", { method: "DELETE", cookie: player });
   assert.equal((await request(hero, { cookie: player })).status, 401);

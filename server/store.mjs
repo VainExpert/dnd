@@ -95,6 +95,65 @@ export function openStore(filename = databasePath()) {
       FOREIGN KEY (campaign_id, map_id) REFERENCES maps(campaign_id, id)
     ) STRICT;
     CREATE INDEX IF NOT EXISTS campaign_map_move_history ON map_moves(campaign_id, map_id, id);
+    CREATE TABLE IF NOT EXISTS campaign_hosts (
+      username TEXT PRIMARY KEY REFERENCES accounts(username)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS roll_requests (
+      campaign_id TEXT NOT NULL REFERENCES campaigns(id), id TEXT NOT NULL, label TEXT NOT NULL,
+      option_id TEXT NOT NULL, dc INTEGER, mode TEXT NOT NULL, closed INTEGER NOT NULL DEFAULT 0,
+      created_at TEXT NOT NULL, PRIMARY KEY (campaign_id, id)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS roll_responses (
+      campaign_id TEXT NOT NULL, request_id TEXT NOT NULL, character_id TEXT NOT NULL, result TEXT,
+      PRIMARY KEY (campaign_id, request_id, character_id),
+      FOREIGN KEY (campaign_id, request_id) REFERENCES roll_requests(campaign_id, id),
+      FOREIGN KEY (campaign_id, character_id) REFERENCES characters(campaign_id, id)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS campaign_activity (
+      id INTEGER PRIMARY KEY AUTOINCREMENT, campaign_id TEXT NOT NULL REFERENCES campaigns(id),
+      username TEXT NOT NULL, label TEXT NOT NULL, changes TEXT, undone INTEGER NOT NULL DEFAULT 0,
+      created_at TEXT NOT NULL
+    ) STRICT;
+    CREATE INDEX IF NOT EXISTS activity_campaign ON campaign_activity(campaign_id, id);
+    CREATE TABLE IF NOT EXISTS encounter_turn_uses (
+      campaign_id TEXT PRIMARY KEY REFERENCES campaigns(id), revision INTEGER NOT NULL
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS saved_encounters (
+      campaign_id TEXT NOT NULL REFERENCES campaigns(id), id TEXT NOT NULL, kind TEXT NOT NULL,
+      name TEXT NOT NULL, state TEXT NOT NULL, objects TEXT, map_revision INTEGER,
+      PRIMARY KEY (campaign_id, id)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS campaign_confirmations (
+      campaign_id TEXT NOT NULL REFERENCES campaigns(id), id TEXT NOT NULL, kind TEXT NOT NULL,
+      payload TEXT NOT NULL, expires INTEGER NOT NULL, applied INTEGER NOT NULL DEFAULT 0,
+      PRIMARY KEY (campaign_id, id)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS loot_claims (
+      campaign_id TEXT NOT NULL REFERENCES campaigns(id), id TEXT NOT NULL, item_id TEXT NOT NULL,
+      character_id TEXT NOT NULL, username TEXT NOT NULL, name TEXT NOT NULL,
+      quantity INTEGER NOT NULL, status TEXT NOT NULL,
+      PRIMARY KEY (campaign_id, id),
+      FOREIGN KEY (campaign_id, character_id) REFERENCES characters(campaign_id, id)
+    ) STRICT;
+    CREATE UNIQUE INDEX IF NOT EXISTS pending_loot_claim ON loot_claims(campaign_id, item_id, character_id)
+      WHERE status = 'pending';
+    CREATE TABLE IF NOT EXISTS campaign_coins (
+      campaign_id TEXT NOT NULL REFERENCES campaigns(id), wallet TEXT NOT NULL, denomination TEXT NOT NULL,
+      amount INTEGER NOT NULL CHECK (amount BETWEEN 0 AND 1000000000), revision INTEGER NOT NULL,
+      PRIMARY KEY (campaign_id, wallet, denomination)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS campaign_imports (
+      campaign_id TEXT NOT NULL REFERENCES campaigns(id), fingerprint TEXT NOT NULL,
+      PRIMARY KEY (campaign_id, fingerprint)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS campaign_attendance (
+      event_id TEXT NOT NULL REFERENCES campaign_journal(id) ON DELETE CASCADE,
+      username TEXT NOT NULL REFERENCES accounts(username), response TEXT NOT NULL,
+      PRIMARY KEY (event_id, username)
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS campaign_sessions (
+      event_id TEXT PRIMARY KEY REFERENCES campaign_journal(id) ON DELETE CASCADE
+    ) STRICT;
   `);
   return db;
 }

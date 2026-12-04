@@ -3,6 +3,7 @@ import { isNumber, requireDm, requireValue } from "./campaign-errors.mjs";
 import { encounterState } from "./encounter.mjs";
 import { isRevision, readMap, updateMap, validateMapObjects } from "./state.mjs";
 import { transaction } from "./store.mjs";
+import { markTurnUse } from "./campaign-activity.mjs";
 
 function movements(db, campaignId, mapId) {
   return db.prepare("SELECT * FROM map_moves WHERE campaign_id = ? AND map_id = ? ORDER BY id DESC").all(campaignId, mapId);
@@ -76,6 +77,7 @@ export function changeMap(db, campaign, id, username, method, body, icons) {
         const characters = new Set(db.prepare("SELECT id FROM characters WHERE campaign_id = ?").all(campaign.id).map(row => row.id));
         const objects = validateMapObjects(body.objects, id, icons, characters);
         requireValue(objects, "Ungültige Kartenobjekte.");
+        if (JSON.stringify(objects) !== JSON.stringify(map.objects)) markTurnUse(db, campaign.id, undefined, id);
         return saveMap(db, campaign.id, map, objects);
       }
       const move = undoableMove(db, campaign.id, map);
@@ -83,6 +85,7 @@ export function changeMap(db, campaign, id, username, method, body, icons) {
       const objects = map.objects.map(object => object.id === move.object_id
         ? { ...object, x: move.from_x, y: move.from_y, updatedAt: new Date().toISOString() } : object);
       const result = saveMap(db, campaign.id, map, objects, false);
+      markTurnUse(db, campaign.id, undefined, id);
       db.prepare("DELETE FROM map_moves WHERE id = ?").run(move.id);
       return { ...result, objects, canUndo: Boolean(undoableMove(db, campaign.id, { ...map, objects })) };
     }
@@ -97,6 +100,7 @@ export function changeMap(db, campaign, id, username, method, body, icons) {
     if (object.x !== x || object.y !== y) {
       const objects = map.objects.map(candidate => candidate === object ? { ...object, x, y, updatedAt: new Date().toISOString() } : candidate);
       saveMap(db, campaign.id, map, objects);
+      markTurnUse(db, campaign.id, object.characterId, id);
     }
     return { ok: true };
   });

@@ -6,6 +6,7 @@ import { optionalCatalog } from "./catalog.mjs";
 import { readCharacter } from "./state.mjs";
 import { safeId, transaction } from "./store.mjs";
 import { resolveCharacterCheck } from "./character-checks.mjs";
+import { markTurnUse, recordActivity, watchActivity } from "./campaign-activity.mjs";
 
 const hitDieTypes = new Set(["d6", "d8", "d10", "d12"]);
 const journalKinds = ["quest", "event", "note", "handout"];
@@ -70,6 +71,25 @@ function inventoryAccess(db, campaign, username, id) {
   requireValue(typeof id === "string" && readCharacter(db, campaign, id, username), "Charakter nicht gefunden.", 404);
 }
 
+export function transferInventory(db, campaign, username, item, characterId, quantity, claimId) {
+  requireDm(campaign);
+  inventoryAccess(db, campaign, username, characterId);
+  requireValue(item.character_id !== characterId && isInteger(quantity, 1, item.quantity), "Wähle ein anderes Inventar und eine verfügbare Menge.");
+  const destination = quantity === item.quantity ? item.id : randomUUID();
+  const watched = watchActivity(db, campaign.id, [...new Set([item.id, destination])].map(id => ["item", id]));
+  if (claimId) watched.push(...watchActivity(db, campaign.id, [["claim", claimId]]));
+  if (destination === item.id) {
+    db.prepare("UPDATE campaign_inventory SET character_id = ?, revision = revision + 1 WHERE id = ?").run(characterId, item.id);
+    db.prepare("DELETE FROM campaign_equipment WHERE item_id = ?").run(item.id);
+  } else {
+    db.prepare("UPDATE campaign_inventory SET quantity = quantity - ?, revision = revision + 1 WHERE id = ?").run(quantity, item.id);
+    db.prepare("INSERT INTO campaign_inventory (id, campaign_id, character_id, name, quantity) VALUES (?, ?, ?, ?, ?)")
+      .run(destination, campaign.id, characterId, item.name, quantity);
+  }
+  if (claimId) db.prepare("UPDATE loot_claims SET status = 'approved' WHERE campaign_id = ? AND id = ?").run(campaign.id, claimId);
+  recordActivity(db, campaign.id, username, `Beute übertragen: ${quantity} × ${item.name}`, watched);
+}
+
 export function changeInventory(db, campaign, username, body) {
   const { action, quantity } = body;
   const addItem = (character, name, amount) => db.prepare("INSERT INTO campaign_inventory (id, campaign_id, character_id, name, quantity) VALUES (?, ?, ?, ?, ?)")
@@ -104,16 +124,7 @@ export function changeInventory(db, campaign, username, body) {
       return;
     }
     requireValue(action === "transfer", "Unbekannte Inventaraktion.");
-    requireDm(campaign);
-    inventoryAccess(db, campaign, username, body.characterId);
-    requireValue(item.character_id !== body.characterId && quantity <= item.quantity, "Wähle ein anderes Inventar und eine verfügbare Menge.");
-    if (quantity === item.quantity) {
-      db.prepare("UPDATE campaign_inventory SET character_id = ?, revision = revision + 1 WHERE id = ?").run(body.characterId, item.id);
-      db.prepare("DELETE FROM campaign_equipment WHERE item_id = ?").run(item.id);
-    } else {
-      db.prepare("UPDATE campaign_inventory SET quantity = quantity - ?, revision = revision + 1 WHERE id = ?").run(quantity, item.id);
-      addItem(body.characterId, item.name, quantity);
-    }
+    transferInventory(db, campaign, username, item, body.characterId, quantity);
   });
   return readInventory(db, campaign, username);
 }
@@ -124,7 +135,7 @@ export function readJournal(db, campaign) {
     .all(campaign.id, campaign.role).map(entry => ({ ...entry, published: Boolean(entry.published) }));
 }
 
-function validDate(date) {
+export function validDate(date) {
   if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
   const value = new Date(`${date}T00:00:00Z`);
   return Number.isFinite(value.getTime()) && value.toISOString().slice(0, 10) === date;
@@ -185,13 +196,18 @@ export function addRoll(db, campaign, username, body, root) {
     roll.breakdown.push(`SG ${check.dc} · ${roll.total >= check.dc ? "Erfolg" : "Fehlschlag"}`);
   }
   transaction(db, () => {
-    const hidden = Number(body.private);
-    db.prepare(`INSERT INTO campaign_rolls (campaign_id, username, label, expression, total, breakdown, private, created_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?)`).run(campaign.id, username, label.trim(), expression, roll.total,
-      JSON.stringify(roll.breakdown), hidden, new Date().toISOString());
-    db.prepare(`DELETE FROM campaign_rolls WHERE campaign_id = ? AND private = ? AND id < (
-      SELECT id FROM campaign_rolls WHERE campaign_id = ? AND private = ? ORDER BY id DESC LIMIT 1 OFFSET 499)`)
-      .run(campaign.id, hidden, campaign.id, hidden);
+    saveRoll(db, campaign.id, username, label, expression, roll, body.private);
+    markTurnUse(db, campaign.id, body.check?.characterId);
   });
   return readRolls(db, campaign);
+}
+
+export function saveRoll(db, campaignId, username, label, expression, roll, privateRoll, date = new Date().toISOString()) {
+  const hidden = Number(privateRoll);
+  db.prepare(`INSERT INTO campaign_rolls (campaign_id, username, label, expression, total, breakdown, private, created_at)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?)`).run(campaignId, username, label.trim(), expression, roll.total,
+    JSON.stringify(roll.breakdown), hidden, date);
+  db.prepare(`DELETE FROM campaign_rolls WHERE campaign_id = ? AND private = ? AND id < (
+    SELECT id FROM campaign_rolls WHERE campaign_id = ? AND private = ? ORDER BY id DESC LIMIT 1 OFFSET 499)`)
+    .run(campaignId, hidden, campaignId, hidden);
 }

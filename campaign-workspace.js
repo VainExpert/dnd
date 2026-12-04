@@ -1,5 +1,6 @@
 import { campaignEndpoint, campaignError, campaignRequest } from "./campaign-client.js";
 import { escapeHtml, renderRichText } from "./lib.js";
+import { renderActivity, renderLegacyImport, renderPartyTools, renderRequests, renderSavedEncounters, renderSessions, submitCampaignTool } from "./campaign-tools.js";
 
 const query = new URLSearchParams(location.search);
 const campaignId = query.get("campaign");
@@ -7,7 +8,10 @@ const panel = document.getElementById("campaignPanel");
 const nav = document.getElementById("campaignNav");
 const status = document.getElementById("campaignStatus");
 const output = document.getElementById("inviteOutput");
-const routes = { combat: "encounter", supplies: "inventory", journal: "journal", dice: "rolls", manage: "manage" };
+const routes = { combat: "encounter", supplies: "inventory", journal: "journal", dice: "rolls", manage: "manage",
+  encounters: "saved-encounters", activity: "activity", sessions: "sessions" };
+const dmTabs = new Set(["manage", "encounters", "activity"]);
+const toolState = {};
 const journalTypes = { quest: "Quest", event: "Kalendertermin", note: "Sitzungsnotiz", handout: "Handout" };
 const questStates = { open: "Offen", active: "Aktiv", done: "Abgeschlossen" };
 const hitDice = ["d6", "d8", "d10", "d12"];
@@ -305,13 +309,17 @@ function render() {
     panel.innerHTML = renderCombat(data);
     for (const element of panel.querySelectorAll("[data-actor] details")) element.open = open.has(element.closest("[data-actor]").dataset.actor);
   }
-  if (tab === "supplies") panel.innerHTML = renderSupplies(data);
+  if (tab === "supplies") panel.innerHTML = renderSupplies(data) +
+    renderPartyTools(data.party, data.items, details, selectedCharacter, toolState.party);
   if (tab === "journal") {
     panel.innerHTML = renderJournal(data);
     updateJournalFields(panel.querySelector("form"));
   }
-  if (tab === "dice") panel.innerHTML = renderDice(data);
-  if (tab === "manage") panel.innerHTML = renderManagement(data);
+  if (tab === "dice") panel.innerHTML = renderRequests(data.requests, data.rules, details) + renderDice(data);
+  if (tab === "manage") panel.innerHTML = renderManagement(data) + renderLegacyImport(toolState.legacy, details.maps);
+  if (tab === "encounters") panel.innerHTML = renderSavedEncounters(data, details);
+  if (tab === "activity") panel.innerHTML = renderActivity(data);
+  if (tab === "sessions") panel.innerHTML = renderSessions(data, details);
 }
 
 function updateJournalFields(form) {
@@ -328,10 +336,10 @@ async function loadTab({ background = false } = {}) {
   reads++;
   try {
     const result = await (view === "supplies" ? Promise.all([
-      api("inventory"), character ? api("resources", character) : null
-    ]).then(([items, resources]) => ({ items, resources })) : view === "dice" ? Promise.all([
-      api("rolls"), character ? api("checks", character) : null
-    ]).then(([rolls, rules]) => ({ rolls, rules })) : api(routes[view]));
+      api("inventory"), character ? api("resources", character) : null, api("party")
+    ]).then(([items, resources, party]) => ({ items, resources, party })) : view === "dice" ? Promise.all([
+      api("rolls"), character ? api("checks", character) : null, api("roll-requests")
+    ]).then(([rolls, rules, requests]) => ({ rolls, rules, requests })) : api(routes[view]));
     if (!current()) return false;
     if (background && panel.contains(document.activeElement)) return false;
     const snapshot = JSON.stringify(result);
@@ -383,6 +391,12 @@ async function mutate(action, target, values = {}) {
   try {
     let result;
     const post = (resource, body) => api(resource, undefined, { method: "POST", body });
+    if (action.startsWith("tool:")) {
+      const notice = await submitCampaignTool(action.slice(5), target, post, toolState);
+      if (notice === null) status.textContent = "";
+      else if (await loadTab()) status.textContent = notice;
+      return;
+    }
     if (tab === "combat") await post("encounter", combatMutation(action, values, target));
     if (tab === "supplies") {
       if (action === "resources") await api("resources", selectedCharacter, { method: "PUT", body: resourceMutation(values) });
@@ -421,7 +435,8 @@ async function mutate(action, target, values = {}) {
       field.select();
     }
   } catch (error) {
-    status.textContent = campaignError(error);
+    status.textContent = action.startsWith("tool:") && error.status === 409 ? error.message : campaignError(error);
+    if (action.startsWith("tool:") && error.status === 409) await loadTab();
   } finally {
     busy = false;
     panel.inert = false;
@@ -486,8 +501,9 @@ try {
   document.getElementById("campaignTitle").textContent = details.name;
   document.title = details.name;
   selectCharacter();
-  if (isDm()) nav.querySelector('[data-tab="manage"]').hidden = false;
-  else if (tab === "manage") tab = "combat";
+  if (isDm()) {
+    for (const key of dmTabs) nav.querySelector(`[data-tab="${key}"]`).hidden = false;
+  } else if (dmTabs.has(tab)) tab = "combat";
   nav.hidden = false;
   await selectTab(tab);
   setInterval(() => {

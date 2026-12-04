@@ -19,6 +19,7 @@
     .campaign-form .campaign-wide{width:100%}
     .campaign-form textarea{min-height:110px;resize:vertical}
     .campaign-form .campaign-check{display:flex;align-items:center;gap:4px;min-height:42px}
+    .campaign-targets{display:flex;flex-wrap:wrap;gap:0 12px;border:1px solid currentColor;border-radius:4px}
     .campaign-form + .campaign-form,.campaign-actions + .campaign-form{margin-top:8px}
     .campaign-counters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;width:100%}
     .campaign-counters label{display:inline-flex;align-items:center;margin-right:8px}
@@ -39,7 +40,10 @@
         <button class="select" type="button" data-tab="combat">Kampf</button>
         <button class="select" type="button" data-tab="supplies">Ressourcen und Inventar</button>
         <button class="select" type="button" data-tab="journal">Journal und Kalender</button>
-        <button class="select" type="button" data-tab="dice">Würfelprotokoll</button>
+        <button class="select" type="button" data-tab="dice">Würfe und Anfragen</button>
+        <button class="select" type="button" data-tab="sessions">Sitzungen</button>
+        <button class="select" type="button" data-tab="encounters" hidden>Begegnungen</button>
+        <button class="select" type="button" data-tab="activity" hidden>Aktionsverlauf</button>
         <button class="select" type="button" data-tab="manage" hidden>Verwaltung</button>
         <button class="select" type="button" id="refreshCampaign">Aktualisieren</button>
       </nav>
